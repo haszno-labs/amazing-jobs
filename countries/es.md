@@ -1,12 +1,13 @@
 # Spain – Spanyolország
 
-241 open jobs · 113 companies · Haszno Score 73/100 · 🆕 11 new in 24 h
+242 open jobs · 114 companies · Haszno Score 73/100 · 🆕 12 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
 
 - [GenAI Engineer](https://haszno.com/hu/allasok/kulso/830450) – Minsait – Madrid, Community of Madrid, Spain · **69** · 🆕
+- [Basque (Euskara) &amp; English \| Remote Customer Support \| Phone &amp; Email \| Spain](https://haszno.com/hu/allasok/kulso/831920) – ModSquad – Spain · **78** · 🆕
 - [(Senior) Manager Quality Management Medical Devices &amp; Combination Products (m/f/](https://haszno.com/hu/allasok/kulso/827278) – Fresenius Group – Spain · **70** · 🆕
 - [(fluent Ukrainian) DevOps Engineer (Spain, remote)](https://haszno.com/hu/allasok/kulso/827393) – SupportYourApp – Spain · **77** · 🆕
 - [Quant Finance Expert (Spain)](https://haszno.com/hu/allasok/kulso/827470) – Anyone AI – Spain · **80** · 🆕
@@ -20,9 +21,9 @@
 
 ## 011h (1)
 
-Haszno Score: **64**/100
+Haszno Score: **59**/100
 
-- [AI Engineer](https://haszno.com/hu/allasok/kulso/595895) – Barcelona, Catalonia, Spain · **64**
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/595895) – Barcelona, Catalonia, Spain · **59**
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -186,9 +187,9 @@ Haszno Score: **74**/100
 
 ## Dexcom (1)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Veeva and Master Data Operations Analyst](https://haszno.com/hu/allasok/kulso/684486) – Spain · **70**
+- [Veeva and Master Data Operations Analyst](https://haszno.com/hu/allasok/kulso/684486) – Spain · **72**
 
 ## Docplanner (6)
 
@@ -414,6 +415,12 @@ Haszno Score: **69**/100
 
 - [GenAI Engineer](https://haszno.com/hu/allasok/kulso/830450) – Madrid, Community of Madrid, Spain · **69** · 🆕
 
+## ModSquad (1)
+
+Haszno Score: **78**/100
+
+- [Basque (Euskara) &amp; English \| Remote Customer Support \| Phone &amp; Email \| Spain](https://haszno.com/hu/allasok/kulso/831920) – Spain · **78** · 🆕
+
 ## Moniepoint (1)
 
 Haszno Score: **75**/100
@@ -560,9 +567,9 @@ Haszno Score: **69**/100
 
 ## Santander (1)
 
-Haszno Score: **68**/100
+Haszno Score: **71**/100
 
-- [Santander AI Lab - Frontier Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/585433) – Madrid, Community of Madrid, Spain · remote · **68**
+- [Santander AI Lab - Frontier Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/585433) – Madrid, Community of Madrid, Spain · remote · **71**
 
 ## SCI Serviclients (2)
 

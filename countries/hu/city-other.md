@@ -1,6 +1,6 @@
 # Other places – Többi település · Hungary – Magyarország
 
-1,005 open jobs
+1,006 open jobs
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -590,7 +590,7 @@
 - [Logisztikai koordinátor - Román nyelvtudással](https://haszno.com/hu/allasok/kulso/583512) – Global Meat Kft. – Dunakeszi · **76**
 - [Logisztikai Folyamatfejlesztési Szakértő](https://haszno.com/hu/allasok/kulso/507693) – Ba Ha Ma S Kft. – Dunakeszi · **70**
 - [Műszaki munkatárs](https://haszno.com/hu/allasok/kulso/357059) – MŰISZ Iskolaszövetkezet – Dunakeszi · **85**
-- [Quality specialist](https://haszno.com/hu/allasok/kulso/248647) – Tuttnauer Kft. – Dunakeszi · **70**
+- [Quality specialist](https://haszno.com/hu/allasok/kulso/248647) – Tuttnauer Kft. – Dunakeszi · **66**
 
 ## Dunaújváros (8)
 
@@ -935,8 +935,9 @@
 
 - [Labelling Operations Lead](https://haszno.com/hu/allasok/kulso/603523) – Castrol – Hungary - Budapest; Poland - Warsaw; Romania - Bucharest; Spain - Madrid; United Kingdom - Pangbourne · **86**
 
-## Hungary - Remote (4)
+## Hungary - Remote (5)
 
+- [Global Service Manager - Legal Entity Management](https://haszno.com/hu/allasok/kulso/831531) – HSP Group – Hungary - Remote · **96** · 🆕
 - [Senior Program Manager](https://haszno.com/hu/allasok/kulso/812698) – HSP Group – Hungary - Remote · **98**
 - [Technical Consultant - R&amp;D Cloud Solutions (Hungary - Remote)](https://haszno.com/hu/allasok/kulso/742706) – Veeva Systems – Hungary - Remote · **80**
 - [Global Service Associate - HR Administration](https://haszno.com/hu/allasok/kulso/588213) – HSP Group – Hungary - Remote · **95**
@@ -1420,7 +1421,7 @@
 
 ## Nagytarcsa (2)
 
-- [Termelésirányító / Műszakvezető](https://haszno.com/hu/allasok/kulso/813710) – Beck And Partners Kft. – Nagytarcsa · **85** · 🆕
+- [Termelésirányító / Műszakvezető](https://haszno.com/hu/allasok/kulso/813710) – Beck And Partners Kft. – Nagytarcsa · **85**
 - [Raktáros – operátor](https://haszno.com/hu/allasok/kulso/669300) – Conductive Kft. – Nagytarcsa · **73**
 
 ## Nemesvamos (1)

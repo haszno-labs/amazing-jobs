@@ -1,17 +1,16 @@
 # Finance – Pénzügy · Hungary – Magyarország
 
-356 open jobs · 215 companies · Haszno Score 77/100 · 🆕 6 new in 24 h
+355 open jobs · 214 companies · Haszno Score 77/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [Accounts Receivable Specialist, French-speaking](https://haszno.com/hu/allasok/kulso/829933) – Chart Industries, Inc. – Budapest · **88** · 🆕
 - [Aftersales Finance Analyst](https://haszno.com/hu/allasok/kulso/820440) – Ford Magyarország – Szentendre · **84** · 🆕
 - [Senior Accounts Receivables Accountant (m/f/d)](https://haszno.com/hu/allasok/kulso/817366) – TAKKT Group – Budapest · **84** · 🆕
 - [Senior Financial Accountant](https://haszno.com/hu/allasok/kulso/816674) – Chart Industries, Inc. – Budapest · **88** · 🆕
 - [Global Pricing Standardization](https://haszno.com/hu/allasok/kulso/816673) – wherewework Jobs – Budapest · remote · **84** · 🆕
-- [Improper Payment Prevention Super User (French speaking)](https://haszno.com/hu/allasok/kulso/812679) – GE HealthCare – Budapest · **85** · 🆕
 
 ## ABBYY (15)
 
@@ -520,7 +519,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **85**/100
 
-- [Improper Payment Prevention Super User (French speaking)](https://haszno.com/hu/allasok/kulso/812679) – Budapest · **85** · 🆕
+- [Improper Payment Prevention Super User (French speaking)](https://haszno.com/hu/allasok/kulso/812679) – Budapest · **85**
 
 ## Generali (1)
 
@@ -1195,9 +1194,9 @@ Haszno Score: **90**/100
 
 ## Shapr3D (2)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
-- [Finance Manager – Accounting, Statutory &amp; Consolidated Reporting](https://haszno.com/hu/allasok/kulso/735382) – Budapest · **77**
+- [Finance Manager – Accounting, Statutory &amp; Consolidated Reporting](https://haszno.com/hu/allasok/kulso/735382) – Budapest · **72**
 - [Finance Manager – Accounting, Statutory &amp; Consolidated Reporting](https://haszno.com/hu/allasok/kulso/221814) – Budapest, Hungary · **85**
 
 ## Sherry Tavasz Kft. (1)
@@ -1277,12 +1276,6 @@ Haszno Score: **68**/100
 - [Czech or Slovak Speaking Mall Finance Associate](https://haszno.com/hu/allasok/kulso/588092) – Budapest · **65**
 - [CZ/SK Speaking Finance Associate (fixed-term 6 months)](https://haszno.com/hu/allasok/kulso/574598) – Budapest · **69**
 - [Czech or Slovak Speaking Accounts Receivable Lead](https://haszno.com/hu/allasok/kulso/557054) – Budapest · **69**
-
-## Tessero (1)
-
-Haszno Score: **75**/100
-
-- [Commercial Controlling Specialist](https://haszno.com/hu/allasok/kulso/616520) – Budapest · **75**
 
 ## Tettye Forrásház Zrt. (1)
 

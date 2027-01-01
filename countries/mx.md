@@ -1,11 +1,15 @@
 # Mexico – Mexikó
 
-163 open jobs · 100 companies · Haszno Score 73/100 · 🆕 11 new in 24 h
+167 open jobs · 101 companies · Haszno Score 73/100 · 🆕 15 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
 
+- [Senior Applied AI Engineer (Python &amp; AI Agents) - México Only](https://haszno.com/hu/allasok/kulso/831840) – DaCodes – Mexico · **75** · 🆕
+- [Exchange Security Customer Engineer (Bilingual English)](https://haszno.com/hu/allasok/kulso/831851) – Concentrix – Costa Rica, Mexico, Nicaragua · **77** · 🆕
+- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/831853) – Infios – Mexico · **75** · 🆕
+- [Consultor Senior de Ventas Educativas](https://haszno.com/hu/allasok/kulso/831915) – TripleTen – Mexico · **75** · 🆕
 - [Senior Security Engineer](https://haszno.com/hu/allasok/kulso/827320) – Salesloft – Mexico · **75** · 🆕
 - [Mid-Market Account Executive - Mexico](https://haszno.com/hu/allasok/kulso/827325) – Samsara – Mexico · **77** · 🆕
 - [HR Service Partner - Americas](https://haszno.com/hu/allasok/kulso/827380) – Veralto – Mexico · **75** · 🆕
@@ -144,10 +148,11 @@ Haszno Score: **77**/100
 
 - [Incident Response (IR) Specialist](https://haszno.com/hu/allasok/kulso/782966) – Mexico · **77**
 
-## Concentrix (2)
+## Concentrix (3)
 
 Haszno Score: **77**/100
 
+- [Exchange Security Customer Engineer (Bilingual English)](https://haszno.com/hu/allasok/kulso/831851) – Costa Rica, Mexico, Nicaragua · **77** · 🆕
 - [Salesforce Marketing Cloud Engineer - Bilingual](https://haszno.com/hu/allasok/kulso/802561) – Mexico · **77**
 - [.NET Developer– React Experience Required](https://haszno.com/hu/allasok/kulso/782950) – Mexico · **77**
 
@@ -170,11 +175,12 @@ Haszno Score: **65**/100
 
 - [Aplicador de estudios estudios San Mateo Tlaltenango](https://haszno.com/hu/allasok/kulso/707549) – Mexico · **65**
 
-## DaCodes (1)
+## DaCodes (2)
 
-Haszno Score: **65**/100
+Haszno Score: **72**/100
 
-- [SR Full Stack Engineer \| PHP/Laravel &amp; Vue.js \| English Required \| MEXICO only](https://haszno.com/hu/allasok/kulso/622413) – Mexico · **65**
+- [Senior Applied AI Engineer (Python &amp; AI Agents) - México Only](https://haszno.com/hu/allasok/kulso/831840) – Mexico · **75** · 🆕
+- [SR Full Stack Engineer \| PHP/Laravel &amp; Vue.js \| English Required \| MEXICO only](https://haszno.com/hu/allasok/kulso/622413) – Mexico · **68**
 
 ## Dandy (2)
 
@@ -305,10 +311,11 @@ Haszno Score: **75**/100
 - [Marketing Science Lead](https://haszno.com/hu/allasok/kulso/788528) – Mexico · **75**
 - [Technical Support Analyst (SQL)](https://haszno.com/hu/allasok/kulso/784084) – Mexico · **75**
 
-## Infios (2)
+## Infios (3)
 
-Haszno Score: **72**/100
+Haszno Score: **73**/100
 
+- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/831853) – Mexico · **75** · 🆕
 - [GRC Analyst](https://haszno.com/hu/allasok/kulso/808319) – Mexico · **75**
 - [Incentive Compensation Analyst](https://haszno.com/hu/allasok/kulso/631251) – Mexico · **68**
 
@@ -552,9 +559,9 @@ Haszno Score: **75**/100
 
 ## Sweat Pants Agency (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Media Buyer / Creative Strategist](https://haszno.com/hu/allasok/kulso/798496) – Mexico · **73**
+- [Media Buyer / Creative Strategist](https://haszno.com/hu/allasok/kulso/798496) – Mexico · **75**
 
 ## Sweetcarolinatravels (1)
 
@@ -586,6 +593,12 @@ Haszno Score: **68**/100
 Haszno Score: **77**/100
 
 - [Business Analyst](https://haszno.com/hu/allasok/kulso/813075) – Mexico · **77**
+
+## TripleTen (1)
+
+Haszno Score: **75**/100
+
+- [Consultor Senior de Ventas Educativas](https://haszno.com/hu/allasok/kulso/831915) – Mexico · **75** · 🆕
 
 ## Truelogic (5)
 

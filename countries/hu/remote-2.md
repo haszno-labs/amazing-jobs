@@ -1,21 +1,12 @@
 # Remote work open from here – Innen is végezhető távmunka · Hungary – Magyarország
 
-3,482 open jobs · 1,267 companies · Haszno Score 73/100 · 🆕 63 new in 24 h
+3,478 open jobs · 1,266 companies · Haszno Score 73/100 · 🆕 61 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
-
-## The Emmes Company, LLC (4)
-
-Haszno Score: **81**/100
-
-- [Associate Project Delivery Manager (Ophthalmology) - OptymEdge](https://haszno.com/hu/allasok/kulso/462024) – remote · **81**
-- [Principal Statistical Programmer](https://haszno.com/hu/allasok/kulso/457657) – remote · **81**
-- [Associate Director Biostatistics](https://haszno.com/hu/allasok/kulso/450960) – remote · **81**
-- [Principal Biostatistician](https://haszno.com/hu/allasok/kulso/450313) – remote · **81**
 
 ## The Flex (2)
 
@@ -182,7 +173,7 @@ Haszno Score: **80**/100
 
 ## TransPerfect (18)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Search Marketing Specialist](https://haszno.com/hu/allasok/kulso/825216) – remote · **83** · 🆕
 - [TransPerfect \| Exciting Remote Game Linguist Opportunity \| ZHCN&gt;EN Game](https://haszno.com/hu/allasok/kulso/824925) – remote · **83** · 🆕
@@ -194,8 +185,8 @@ Haszno Score: **76**/100
 - [Player Support Agent (German) - Remote](https://haszno.com/hu/allasok/kulso/297858) – remote · **80**
 - [Language Champion - French](https://haszno.com/hu/allasok/kulso/293834) – remote · **76**
 - [Language Champion - Spanish](https://haszno.com/hu/allasok/kulso/289997) – remote · **76**
-- [Technical and Marketing MTPE EN&gt;NL-BE](https://haszno.com/hu/allasok/kulso/256441) – remote · **76**
-- [Linguist](https://haszno.com/hu/allasok/kulso/248843) – remote · **71**
+- [Technical and Marketing MTPE EN&gt;NL-BE](https://haszno.com/hu/allasok/kulso/256441) – remote · **72**
+- [Linguist](https://haszno.com/hu/allasok/kulso/248843) – remote · **67**
 - [Digital Analytics Engineer](https://haszno.com/hu/allasok/kulso/243325) – remote · **72**
 - [Freelance English into Mongolian - Technical Marketing](https://haszno.com/hu/allasok/kulso/198037) – remote · **74**
 - [Freelance Traditional Chinese (Taiwan) into English Investment Banking Translato](https://haszno.com/hu/allasok/kulso/1991) – remote · **72**
@@ -263,11 +254,11 @@ Haszno Score: **60**/100
 
 ## Tripledot Studios (3)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
 - [Data Analyst](https://haszno.com/hu/allasok/kulso/823698) – remote · **81** · 🆕
-- [Fraud Analyst](https://haszno.com/hu/allasok/kulso/256455) – remote · **76**
-- [Product Manager - Lion Studios](https://haszno.com/hu/allasok/kulso/256390) – remote · **76**
+- [Fraud Analyst](https://haszno.com/hu/allasok/kulso/256455) – remote · **72**
+- [Product Manager - Lion Studios](https://haszno.com/hu/allasok/kulso/256390) – remote · **72**
 
 ## TripleTen (1)
 
@@ -1203,11 +1194,11 @@ Haszno Score: **73**/100
 
 ## Your Personal AI (3)
 
-Haszno Score: **74**/100
+Haszno Score: **70**/100
 
-- [Video Session Moderator – AI Data Collection](https://haszno.com/hu/allasok/kulso/256460) – remote · **75**
-- [Research Participant\: AI Digital Trust &amp; Security Study](https://haszno.com/hu/allasok/kulso/256456) – remote · **71**
-- [Data Collection Operations Specialist (Contract)](https://haszno.com/hu/allasok/kulso/256393) – remote · **75**
+- [Video Session Moderator – AI Data Collection](https://haszno.com/hu/allasok/kulso/256460) – remote · **71**
+- [Research Participant\: AI Digital Trust &amp; Security Study](https://haszno.com/hu/allasok/kulso/256456) – remote · **67**
+- [Data Collection Operations Specialist (Contract)](https://haszno.com/hu/allasok/kulso/256393) – remote · **71**
 
 ## Yourhosting (4)
 

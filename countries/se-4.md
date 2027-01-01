@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-9,748 open jobs · 2,362 companies · Haszno Score 76/100 · 🆕 231 new in 24 h
+9,759 open jobs · 2,369 companies · Haszno Score 76/100 · 🆕 236 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -873,8 +873,8 @@ Haszno Score: **81**/100
 - [Operatör med känsla för teknik och kvalitet](https://haszno.com/hu/allasok/kulso/697590) – Markaryd · **84**
 - [Operatör med känsla för underhåll och mekanik sökes!](https://haszno.com/hu/allasok/kulso/697589) – Örkelljunga · **84**
 - [Eftermarknadsansvarig till Svensk Husproduktion](https://haszno.com/hu/allasok/kulso/677960) – Haninge · **77**
-- [Löneadministratör](https://haszno.com/hu/allasok/kulso/677959) – Kristianstad · **79**
-- [Fabrikschef till välrenommerad husfabrik](https://haszno.com/hu/allasok/kulso/677956) – Bromölla · **79**
+- [Löneadministratör](https://haszno.com/hu/allasok/kulso/677959) – Kristianstad · **77**
+- [Fabrikschef till välrenommerad husfabrik](https://haszno.com/hu/allasok/kulso/677956) – Bromölla · **77**
 - [Maskinoperatör till Kiviks musteri](https://haszno.com/hu/allasok/kulso/636597) – Simrishamn · **77**
 - [CNC-operatör fräs](https://haszno.com/hu/allasok/kulso/636517) – Ystad · **77**
 - [Montör till internationell industriverksamhet](https://haszno.com/hu/allasok/kulso/636501) – Trelleborg · **77**
@@ -890,6 +890,12 @@ Haszno Score: **81**/100
 - [Lager- och reservdelsadministratör med fokus på logistik och kundservice](https://haszno.com/hu/allasok/kulso/632503) – Trelleborg · **77**
 - [Elektriker till EIAB installation i Skellefteå](https://haszno.com/hu/allasok/kulso/615599) – Skellefteå · **77**
 - [Gillar du problemlösning? Bli vår nya reservdelsmedarbetare](https://haszno.com/hu/allasok/kulso/610767) – Karlskrona · **77**
+
+## Williams Blomsterservice AB (1)
+
+Haszno Score: **77**/100
+
+- [Blomsterleverantör i Haninge/Stockholm!](https://haszno.com/hu/allasok/kulso/831022) – Haninge · **77** · 🆕
 
 ## WiLLY\:S AB (41)
 
@@ -1155,9 +1161,9 @@ Haszno Score: **70**/100
 
 ## Yum Yum City AB (1)
 
-Haszno Score: **70**/100
+Haszno Score: **67**/100
 
-- [Servitör/Servisvikarie YumYum City](https://haszno.com/hu/allasok/kulso/541461) – Västerås · **70**
+- [Servitör/Servisvikarie YumYum City](https://haszno.com/hu/allasok/kulso/541461) – Västerås · **67**
 
 ## Zee Ride AB (2)
 

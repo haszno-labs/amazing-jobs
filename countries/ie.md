@@ -1,11 +1,12 @@
 # Ireland – Írország
 
-54 open jobs · 37 companies · Haszno Score 74/100 · 🆕 7 new in 24 h
+55 open jobs · 38 companies · Haszno Score 74/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
+- [Technical Program Manager](https://haszno.com/hu/allasok/kulso/831763) – Guidewire Software – Ireland · **70** · 🆕
 - [Technical Lead](https://haszno.com/hu/allasok/kulso/822530) – Bjak – Ireland · **80** · 🆕
 - [Product Engineer - AI Neobank](https://haszno.com/hu/allasok/kulso/822583) – Bjak – Ireland · **80** · 🆕
 - [Product Lead - AI Investing](https://haszno.com/hu/allasok/kulso/822631) – Bjak – Ireland · **80** · 🆕
@@ -132,6 +133,12 @@ Haszno Score: **70**/100
 Haszno Score: **71**/100
 
 - [Staff AI Engineer, Grafana AI/ML \| Ireland \| Remote](https://haszno.com/hu/allasok/kulso/591143) – Ireland · remote · **71**
+
+## Guidewire Software (1)
+
+Haszno Score: **70**/100
+
+- [Technical Program Manager](https://haszno.com/hu/allasok/kulso/831763) – Ireland · **70** · 🆕
 
 ## Huntress (4)
 

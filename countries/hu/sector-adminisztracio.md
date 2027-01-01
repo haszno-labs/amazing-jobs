@@ -23,9 +23,9 @@ Haszno Score: **75**/100
 
 ## Aeroplex Kozep Europai Legijarmu Muszaki Központ Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [HR kontroller](https://haszno.com/hu/allasok/kulso/507783) – Budapest · **78**
+- [HR kontroller](https://haszno.com/hu/allasok/kulso/507783) – Budapest · **75**
 
 ## Agromnia Holding Szövetkezet (1)
 
@@ -41,9 +41,9 @@ Haszno Score: **75**/100
 
 ## Alphaset Ker Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Back office munkatárs](https://haszno.com/hu/allasok/kulso/507709) – Budapest · **78**
+- [Back office munkatárs](https://haszno.com/hu/allasok/kulso/507709) – Budapest · **75**
 
 ## Alteo Nyrt. (1)
 

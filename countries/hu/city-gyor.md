@@ -189,9 +189,9 @@ Haszno Score: **75**/100
 
 ## Lpp Hungary Kft. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **71**/100
 
-- [Csoportvezető Győr új üzletek SINSAY (Győr Ménfőcsanak/Győr Interspar)](https://haszno.com/hu/allasok/kulso/248562) – Győr · **75**
+- [Csoportvezető Győr új üzletek SINSAY (Győr Ménfőcsanak/Győr Interspar)](https://haszno.com/hu/allasok/kulso/248562) – Győr · **71**
 
 ## Mateco-Hungary Kft. (1)
 

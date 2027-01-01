@@ -1,11 +1,17 @@
 # Canada – Kanada
 
-398 open jobs · 238 companies · Haszno Score 71/100 · 🆕 25 new in 24 h
+403 open jobs · 240 companies · Haszno Score 71/100 · 🆕 31 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (25)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (31)
 
+- [GRC Analyst](https://haszno.com/hu/allasok/kulso/831775) – Kaltura – Canada · **70** · 🆕
+- [Sales Representative (Contract)](https://haszno.com/hu/allasok/kulso/831781) – Envista – Canada · **73** · 🆕
+- [Senior DevOps Engineer - Robotics Simulation](https://haszno.com/hu/allasok/kulso/831789) – NVIDIA – Canada · **77** · 🆕
+- [Paid Social Strategist, Ecommerce](https://haszno.com/hu/allasok/kulso/831800) – Sweat Pants Agency – Canada · **75** · 🆕
+- [Head of Technology and AI](https://haszno.com/hu/allasok/kulso/831812) – Aequilibrium – Canada · **75** · 🆕
+- [Work From Home - Sales Representative](https://haszno.com/hu/allasok/kulso/831861) – American Income Life Insurance Company – Canada · **73** · 🆕
 - [Développeur Full Stack](https://haszno.com/hu/allasok/kulso/827295) – Harris – Canada · **77** · 🆕
 - [Mandat - Chef(fe) de projet TI principal(e) - Maintenance et chaîne d’approvisio](https://haszno.com/hu/allasok/kulso/827303) – M3C Recrutement Inc. – Canada · **78** · 🆕
 - [Design Specialist II - Interface Configuration, Data Import](https://haszno.com/hu/allasok/kulso/827311) – TELUS – Canada · **73** · 🆕
@@ -48,11 +54,12 @@ Haszno Score: **68**/100
 - [Digital Marketing Strategist](https://haszno.com/hu/allasok/kulso/689855) – Canada · **68**
 - [Digital Project Manager](https://haszno.com/hu/allasok/kulso/689851) – Canada · **68**
 
-## Aequilibrium (1)
+## Aequilibrium (2)
 
-Haszno Score: **65**/100
+Haszno Score: **72**/100
 
-- [Senior Technical Recruiter &amp; Talent Partner (Part-Time Contract)](https://haszno.com/hu/allasok/kulso/631284) – Canada · **65**
+- [Head of Technology and AI](https://haszno.com/hu/allasok/kulso/831812) – Canada · **75** · 🆕
+- [Senior Technical Recruiter &amp; Talent Partner (Part-Time Contract)](https://haszno.com/hu/allasok/kulso/631284) – Canada · **68**
 
 ## Agiloft (2)
 
@@ -100,17 +107,18 @@ Haszno Score: **65**/100
 
 - [Altra\: Sales Coordinator (Canada)](https://haszno.com/hu/allasok/kulso/666376) – Canada · **65**
 
-## American Income Life Insurance Company (1)
+## American Income Life Insurance Company (2)
 
 Haszno Score: **73**/100
 
+- [Work From Home - Sales Representative](https://haszno.com/hu/allasok/kulso/831861) – Canada · **73** · 🆕
 - [Client Service Representative - Remote](https://haszno.com/hu/allasok/kulso/822610) – Canada · **73** · 🆕
 
 ## AmerisourceBergen (3)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
-- [Reimbursement Specialist - Bilingual - French](https://haszno.com/hu/allasok/kulso/680046) – Canada · **72**
+- [Reimbursement Specialist - Bilingual - French](https://haszno.com/hu/allasok/kulso/680046) – Canada · **70**
 - [Bilingual Data Entry Specialist](https://haszno.com/hu/allasok/kulso/680036) – Canada · **72**
 - [Nursing Clinics Coordinator - 18-Month Contract](https://haszno.com/hu/allasok/kulso/679983) – Canada · **72**
 
@@ -473,10 +481,11 @@ Haszno Score: **81**/100
 
 - [Forward Deployed Engineer (FDE) – AI &amp; Agent Engineering](https://haszno.com/hu/allasok/kulso/635311) – Mississauga, Ontario, Canada · **81**
 
-## Envista (1)
+## Envista (2)
 
 Haszno Score: **73**/100
 
+- [Sales Representative (Contract)](https://haszno.com/hu/allasok/kulso/831781) – Canada · **73** · 🆕
 - [Sr. Product Manager, IT Digital &amp; eCommerce](https://haszno.com/hu/allasok/kulso/827447) – Canada · **73** · 🆕
 
 ## Estoras Group of Companies (3)
@@ -803,6 +812,12 @@ Haszno Score: **69**/100
 
 - [Senior AI/LLM Engineer (Python) - Remote](https://haszno.com/hu/allasok/kulso/655432) – Vancouver, British Columbia, Canada · remote · **69**
 
+## Kaltura (1)
+
+Haszno Score: **70**/100
+
+- [GRC Analyst](https://haszno.com/hu/allasok/kulso/831775) – Canada · **70** · 🆕
+
 ## Kinessor (1)
 
 Haszno Score: **70**/100
@@ -986,9 +1001,9 @@ Haszno Score: **78**/100
 
 ## Mud Club Inc. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [HR &amp; Finance Administrator](https://haszno.com/hu/allasok/kulso/680056) – Canada · **73**
+- [HR &amp; Finance Administrator](https://haszno.com/hu/allasok/kulso/680056) – Canada · **71**
 
 ## National General Management Corp (1)
 
@@ -1063,6 +1078,12 @@ Haszno Score: **65**/100
 
 - [Remote Canada Post Representative (Calls &amp; Chat) – Bilingual](https://haszno.com/hu/allasok/kulso/622354) – Canada · **65**
 
+## NVIDIA (1)
+
+Haszno Score: **77**/100
+
+- [Senior DevOps Engineer - Robotics Simulation](https://haszno.com/hu/allasok/kulso/831789) – Canada · **77** · 🆕
+
 ## ODESIA INTELLIGENCE (1)
 
 Haszno Score: **64**/100
@@ -1104,12 +1125,6 @@ Haszno Score: **67**/100
 Haszno Score: **65**/100
 
 - [Couples Therapist](https://haszno.com/hu/allasok/kulso/631322) – Canada · **65**
-
-## Parallels (1)
-
-Haszno Score: **65**/100
-
-- [AI Automation Engineer](https://haszno.com/hu/allasok/kulso/586392) – Canada · remote · **65**
 
 ## PerfectServe (1)
 
@@ -1320,11 +1335,17 @@ Haszno Score: **70**/100
 
 - [Global Head of Sales Engineering](https://haszno.com/hu/allasok/kulso/752327) – Canada · **70**
 
-## Sunlife (1)
+## Sun Life (1)
 
 Haszno Score: **66**/100
 
 - [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/655972) – Toronto, Ontario, Canada · **66**
+
+## Sweat Pants Agency (1)
+
+Haszno Score: **75**/100
+
+- [Paid Social Strategist, Ecommerce](https://haszno.com/hu/allasok/kulso/831800) – Canada · **75** · 🆕
 
 ## Syndesus, Inc. (1)
 

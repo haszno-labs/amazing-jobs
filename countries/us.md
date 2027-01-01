@@ -1,54 +1,54 @@
 # United States – Egyesült Államok
 
-10,804 open jobs · 7,762 companies · Haszno Score 71/100 · 🆕 383 new in 24 h
+10,912 open jobs · 7,799 companies · Haszno Score 71/100 · 🆕 491 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-**#–D** · [D–K](us-2.md) · [K–R](us-3.md) · [R–Z](us-4.md)
+**#–D** · [D–K](us-2.md) · [K–R](us-3.md) · [R–Z](us-4.md) · [Z](us-5.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (383)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (491)
 
-- [Financial Analyst Intern](https://haszno.com/hu/allasok/kulso/827279) – Avary.ai – United States · **70** · 🆕
-- [Claims Adjuster - General Liability \| Jurisdiction\: All States \| Licensing\: Home](https://haszno.com/hu/allasok/kulso/827281) – Sedgwick – United States · **77** · 🆕
-- [Employee Relations Business Partner](https://haszno.com/hu/allasok/kulso/827282) – Cracker Barrel Old Country Store – United States · **75** · 🆕
-- [Logistics Analyst](https://haszno.com/hu/allasok/kulso/827283) – Cracker Barrel Old Country Store – United States · **75** · 🆕
-- [Merchandise Planner](https://haszno.com/hu/allasok/kulso/827284) – Cracker Barrel Old Country Store – United States · **75** · 🆕
-- [Director Strategic Sourcing- Proteins](https://haszno.com/hu/allasok/kulso/827285) – Cracker Barrel Old Country Store – United States · **75** · 🆕
-- [Food Cost Analyst](https://haszno.com/hu/allasok/kulso/827286) – Cracker Barrel Old Country Store – United States · **75** · 🆕
-- [Director, Reporting and Analytics](https://haszno.com/hu/allasok/kulso/827288) – Centene Corporation – United States · **77** · 🆕
-- [Retail Operations Coordinator](https://haszno.com/hu/allasok/kulso/827287) – Cracker Barrel Old Country Store – United States · **75** · 🆕
-- [Intermediate Salesforce Administrator](https://haszno.com/hu/allasok/kulso/827289) – Cracker Barrel Old Country Store – United States · **75** · 🆕
-- [Fixed Assets Coordinator](https://haszno.com/hu/allasok/kulso/827290) – Cracker Barrel Old Country Store – United States · **75** · 🆕
-- [Outside Sales Executive](https://haszno.com/hu/allasok/kulso/827291) – DataOne Systems – United States · **70** · 🆕
-- [Compliance Coordinator](https://haszno.com/hu/allasok/kulso/827293) – Cracker Barrel Old Country Store – United States · **75** · 🆕
-- [Specialized Logistics Lead](https://haszno.com/hu/allasok/kulso/827294) – ThermalWorks – United States · **70** · 🆕
-- [Senior Supply Chain Manager - Demand Planning](https://haszno.com/hu/allasok/kulso/827296) – Cracker Barrel Old Country Store – United States · **75** · 🆕
-- [Analyst I, Falcon Complete](https://haszno.com/hu/allasok/kulso/827297) – Crowdstrike – United States · **77** · 🆕
-- [Analytics Engineer](https://haszno.com/hu/allasok/kulso/827298) – Cracker Barrel Old Country Store – United States · **75** · 🆕
-- [Financial Analyst](https://haszno.com/hu/allasok/kulso/827299) – Cracker Barrel Old Country Store – United States · **75** · 🆕
-- [Director, Property Tax](https://haszno.com/hu/allasok/kulso/827300) – DMA – United States · **75** · 🆕
-- [Senior Financial Analyst](https://haszno.com/hu/allasok/kulso/827301) – Cracker Barrel Old Country Store – United States · **75** · 🆕
-- [EverHealth - Staff Software Engineer (Remote, US)](https://haszno.com/hu/allasok/kulso/827302) – EverCommerce – United States · **77** · 🆕
-- [Senior Principal Analyst, AI Cybersecurity, Remote United States](https://haszno.com/hu/allasok/kulso/827304) – Gartner – United States · **80** · 🆕
-- [Marketing Department](https://haszno.com/hu/allasok/kulso/827305) – BASIC Studios – United States · **73** · 🆕
-- [Patient Account Sr Representative Remote](https://haszno.com/hu/allasok/kulso/827307) – Tenet Healthcare – United States · **70** · 🆕
-- [Manager, Account Management](https://haszno.com/hu/allasok/kulso/827308) – Grace Hill – United States · **70** · 🆕
-- [Manager, Vendor Management](https://haszno.com/hu/allasok/kulso/827309) – Centene Corporation – United States · **77** · 🆕
-- [Adoption Coordinator for Dog Rescue - Remote Volunteer (5 hr/wk)](https://haszno.com/hu/allasok/kulso/827312) – Path of Hope Rescue – United States · **70** · 🆕
-- [Product Marketing Manager, Interventional Oncology (Medical Device experience re](https://haszno.com/hu/allasok/kulso/827313) – Sirtex – United States · **75** · 🆕
-- [Financial Analyst-AHN](https://haszno.com/hu/allasok/kulso/827314) – Highmark Health – United States · **77** · 🆕
-- [Lifecycle Marketing Manager , SMS, Account Manager &amp; In-Product](https://haszno.com/hu/allasok/kulso/827315) – Newfold Digital – United States · **77** · 🆕
-- [Founding Account Executive, Home Services &amp; Multi-Location](https://haszno.com/hu/allasok/kulso/827316) – Revive Media – United States · **70** · 🆕
-- [General Clinical Interest Application – Therapists (LCSWs, LPCs, LMFTs)](https://haszno.com/hu/allasok/kulso/827319) – Iris Telehealth – United States · **70** · 🆕
-- [Payroll Analyst II](https://haszno.com/hu/allasok/kulso/827321) – Republic Services – United States · **75** · 🆕
-- [Website Master](https://haszno.com/hu/allasok/kulso/827324) – BASIC Studios – United States · **73** · 🆕
-- [Sr Replenishment Manager](https://haszno.com/hu/allasok/kulso/827329) – Jack Link's Protein Snacks – United States · **73** · 🆕
-- [Cloud Systems Engineer - Infrastructure](https://haszno.com/hu/allasok/kulso/827331) – TherapyNotes.com – United States · **70** · 🆕
-- [Account Manager](https://haszno.com/hu/allasok/kulso/827333) – Zivian Health – United States · **70** · 🆕
-- [Forward Deployed Engineer](https://haszno.com/hu/allasok/kulso/827335) – S&amp;P Global – United States · **78** · 🆕
-- [Clinical Pharmacist](https://haszno.com/hu/allasok/kulso/827336) – Blue Cross &amp; Blue Shield of Rhode Island – United States · **73** · 🆕
-- [Lead Clinical Reviewer, Nurse](https://haszno.com/hu/allasok/kulso/827337) – Evolent – United States · **73** · 🆕
-- … 343 more, marked 🆕 in the company list (all parts)
+- [Senior SEO Specialist](https://haszno.com/hu/allasok/kulso/831746) – DecisionPoint Corporation – United States · **75** · 🆕
+- [Patient Champion - Student Applicants!](https://haszno.com/hu/allasok/kulso/831748) – Grapefruit Health – United States · **70** · 🆕
+- [Certified Pharmacy Technician - Remote US (Any city, OK, US, 99999)](https://haszno.com/hu/allasok/kulso/831749) – Gainwell Technologies – United States · **75** · 🆕
+- [Machining Solutions Engineer](https://haszno.com/hu/allasok/kulso/831750) – JR Metal Works – United States · **73** · 🆕
+- [Workday Software Engineer](https://haszno.com/hu/allasok/kulso/831751) – Aurora Healthcare – United States · **77** · 🆕
+- [(1099) Subject Matter Expert - Generative and Agentic AI for Engineering Design](https://haszno.com/hu/allasok/kulso/831753) – Western Governors University – United States · **73** · 🆕
+- [REMOTE Loss Mitigation FHA Claims Specialist](https://haszno.com/hu/allasok/kulso/831754) – Carrington – United States · **75** · 🆕
+- [Tax Data Specialist](https://haszno.com/hu/allasok/kulso/831757) – OneSource Virtual – United States · **70** · 🆕
+- [Senior Revenue Operations Analyst](https://haszno.com/hu/allasok/kulso/831759) – Eptura – United States · **70** · 🆕
+- [VP, Sales - TPA Markets](https://haszno.com/hu/allasok/kulso/831760) – Valenz – United States · **70** · 🆕
+- [Principal Wastewater Engineer - Environmental and Industrial](https://haszno.com/hu/allasok/kulso/831761) – Parsons Corporation – United States · **77** · 🆕
+- [Data Analyst III](https://haszno.com/hu/allasok/kulso/831762) – Centene Corporation – United States · **77** · 🆕
+- [Commercial Contracts Attorney (US)\: AI Evaluation Expert](https://haszno.com/hu/allasok/kulso/831764) – Mindrift – United States · **77** · 🆕
+- [Account Executive 1 (Virtual Office, US)](https://haszno.com/hu/allasok/kulso/831767) – ALE – United States · **70** · 🆕
+- [Inside Sales Account Executive](https://haszno.com/hu/allasok/kulso/831768) – PaceMate™ – United States · **70** · 🆕
+- [Director, Provider Enrollment Operations and Process Assurance](https://haszno.com/hu/allasok/kulso/831769) – The Aspen Group (TAG) – United States · **70** · 🆕
+- [Infrastructure Software Engineer, Fleet Automation](https://haszno.com/hu/allasok/kulso/831771) – Dropbox – United States · **77** · 🆕
+- [Sales Activation Operations &amp; Insights Analyst](https://haszno.com/hu/allasok/kulso/831772) – Human Interest – United States · **75** · 🆕
+- [Global Account Manager, Developer Relations - Amazon](https://haszno.com/hu/allasok/kulso/831778) – NVIDIA – United States · **77** · 🆕
+- [Electrical Sr. Designer](https://haszno.com/hu/allasok/kulso/831779) – Leidos – United States · **77** · 🆕
+- [Sr. Manager, Global Presource Sourcing](https://haszno.com/hu/allasok/kulso/831780) – Cardinal Health – United States · **77** · 🆕
+- [Technical SEO Specialist](https://haszno.com/hu/allasok/kulso/831783) – DecisionPoint Corporation – United States · **75** · 🆕
+- [Senior QA Patent Analyst - PCT](https://haszno.com/hu/allasok/kulso/831784) – Clarivate – United States · **75** · 🆕
+- [Strategic Account Executive](https://haszno.com/hu/allasok/kulso/831787) – Copeland – United States · **75** · 🆕
+- [Accounting Manager](https://haszno.com/hu/allasok/kulso/831788) – Juno – United States · **70** · 🆕
+- [Delivery Project Manager](https://haszno.com/hu/allasok/kulso/831791) – Sapiens – United States · **75** · 🆕
+- [Regional Relationship Manager- Sales](https://haszno.com/hu/allasok/kulso/831795) – Nexplore – United States · **70** · 🆕
+- [Remote Sales Representative](https://haszno.com/hu/allasok/kulso/831798) – Liberty Roofing Pros LLC – United States · **78** · 🆕
+- [Customer Experience Solutions Sales Executive](https://haszno.com/hu/allasok/kulso/831799) – McorpCX – United States · **70** · 🆕
+- [Remote Licensed Insurance Specialist](https://haszno.com/hu/allasok/kulso/831802) – Assurant – United States · **75** · 🆕
+- [Admissions Representative](https://haszno.com/hu/allasok/kulso/831804) – South University – United States · **70** · 🆕
+- [Coder - Physician Practice - CPC Required](https://haszno.com/hu/allasok/kulso/831805) – Virtua Health – United States · **75** · 🆕
+- [Principal Systems Engineer - Defense](https://haszno.com/hu/allasok/kulso/831806) – Curtiss-Wright Corporation – United States · **73** · 🆕
+- [Engagement Manager, Professional Services' US (East)](https://haszno.com/hu/allasok/kulso/831813) – Neo4j – United States · **77** · 🆕
+- [Inpatient Coder - PT/FT - Sign on Bonus Eligible!](https://haszno.com/hu/allasok/kulso/831816) – e4.health – United States · **73** · 🆕
+- [Marketing Operations Coordinator](https://haszno.com/hu/allasok/kulso/831817) – Lincoln Investment – United States · **70** · 🆕
+- [Sales Agent](https://haszno.com/hu/allasok/kulso/831818) – Bliss Financial Corp – United States · **78** · 🆕
+- [Project Engineering Expert - Remote (Solon, OH, US, 44139)](https://haszno.com/hu/allasok/kulso/831824) – Nestlé Foods – United States · **77** · 🆕
+- [Contracts Specialist](https://haszno.com/hu/allasok/kulso/831826) – Red Carrot – United States · **70** · 🆕
+- [Bilingual/Spanish Speaking NBC-HWC Health Coach](https://haszno.com/hu/allasok/kulso/831827) – Cadence – United States · **75** · 🆕
+- … 451 more, marked 🆕 in the company list (all parts)
 
 ## 1M LLC (1)
 
@@ -151,6 +151,12 @@ Haszno Score: **69**/100
 Haszno Score: **72**/100
 
 - [Ag Equipment Operator](https://haszno.com/hu/allasok/kulso/701923) – Larned, KS · **72**
+
+## 3DR Labs, LLC. (1)
+
+Haszno Score: **78**/100
+
+- [Customer Care Specialist](https://haszno.com/hu/allasok/kulso/831879) – United States · **78** · 🆕
 
 ## 3G Landscaping, LLC (1)
 
@@ -694,10 +700,11 @@ Haszno Score: **59**/100
 
 - [Agricultural Equipment Operator](https://haszno.com/hu/allasok/kulso/705308) – Beulah, MS · **59**
 
-## ABB (2)
+## ABB (3)
 
 Haszno Score: **77**/100
 
+- [Product Marketing Specialist - Switchboards](https://haszno.com/hu/allasok/kulso/831929) – United States · **77** · 🆕
 - [Trade Compliance Quality Specialist](https://haszno.com/hu/allasok/kulso/808230) – United States · **77**
 - [Associate Project Manager - Small Projects &amp; Support](https://haszno.com/hu/allasok/kulso/771743) – United States · **77**
 
@@ -829,10 +836,11 @@ Haszno Score: **78**/100
 
 - [National Sales Director - Urology](https://haszno.com/hu/allasok/kulso/684421) – United States · **78**
 
-## Accenture (23)
+## Accenture (24)
 
 Haszno Score: **73**/100
 
+- [Sales Excellence - Sales Excellence Advisor - Avanade](https://haszno.com/hu/allasok/kulso/831902) – United States · **77** · 🆕
 - [Palo Alto - Network Security Consultant](https://haszno.com/hu/allasok/kulso/827451) – United States · **77** · 🆕
 - [Agentic Decision Intelligence Manager](https://haszno.com/hu/allasok/kulso/808259) – United States · **77**
 - [Enterprise Operating Model Senior Manager](https://haszno.com/hu/allasok/kulso/783760) – United States · **77**
@@ -944,14 +952,15 @@ Haszno Score: **71**/100
 - [Manager E-Commerce](https://haszno.com/hu/allasok/kulso/782960) – United States · **73**
 - [NonCom Sales Team](https://haszno.com/hu/allasok/kulso/747602) – United States · **68**
 
-## Acosta Group (4)
+## Acosta Group (5)
 
-Haszno Score: **69**/100
+Haszno Score: **72**/100
 
-- [Area Development Manager](https://haszno.com/hu/allasok/kulso/813039) – United States · **73**
-- [Business Account Manager II](https://haszno.com/hu/allasok/kulso/747627) – United States · **68**
-- [Retail District Manager](https://haszno.com/hu/allasok/kulso/747606) – United States · **68**
-- [NonCom Sales Team](https://haszno.com/hu/allasok/kulso/747604) – United States · **68**
+- [Cosmetic Beauty Sales Representative](https://haszno.com/hu/allasok/kulso/831854) – United States · **75** · 🆕
+- [Area Development Manager](https://haszno.com/hu/allasok/kulso/813039) – United States · **75**
+- [Business Account Manager II](https://haszno.com/hu/allasok/kulso/747627) – United States · **70**
+- [Retail District Manager](https://haszno.com/hu/allasok/kulso/747606) – United States · **70**
+- [NonCom Sales Team](https://haszno.com/hu/allasok/kulso/747604) – United States · **70**
 
 ## Acquia, Inc. (2)
 
@@ -1348,6 +1357,12 @@ Haszno Score: **65**/100
 
 - [AI Technical Lead](https://haszno.com/hu/allasok/kulso/657568) – United States · **65**
 
+## Agilent Technologies (1)
+
+Haszno Score: **77**/100
+
+- [G&amp;A Finance - Sr. Analyst](https://haszno.com/hu/allasok/kulso/831868) – United States · **77** · 🆕
+
 ## agilon health (1)
 
 Haszno Score: **70**/100
@@ -1527,13 +1542,19 @@ Haszno Score: **77**/100
 
 - [Landscape Laborer](https://haszno.com/hu/allasok/kulso/784436) – Denton, TX · **77**
 
+## ALE (1)
+
+Haszno Score: **70**/100
+
+- [Account Executive 1 (Virtual Office, US)](https://haszno.com/hu/allasok/kulso/831767) – United States · **70** · 🆕
+
 ## Aledade (9)
 
 Haszno Score: **72**/100
 
 - [Senior Associate, Strategy &amp; Operations, Point of Care, Remote](https://haszno.com/hu/allasok/kulso/813010) – United States · **77**
 - [Sr. Contract Operations Administrator](https://haszno.com/hu/allasok/kulso/782867) – United States · **77**
-- [Principal Technical Product Manager, Clinical Decision Support](https://haszno.com/hu/allasok/kulso/680076) – United States · **72**
+- [Principal Technical Product Manager, Clinical Decision Support](https://haszno.com/hu/allasok/kulso/680076) – United States · **70**
 - [Technical Product Manager, EHR Rules Engine](https://haszno.com/hu/allasok/kulso/680024) – United States · **72**
 - [Senior Technical Product Manager, Patient Identity Management](https://haszno.com/hu/allasok/kulso/675632) – United States · **70**
 - [Software Engineer II- Front End](https://haszno.com/hu/allasok/kulso/652672) – United States · **70**
@@ -1659,10 +1680,11 @@ Haszno Score: **75**/100
 
 - [Clinical Trial Coordinator II](https://haszno.com/hu/allasok/kulso/788454) – United States · **75**
 
-## Alkami Technology, Inc. (5)
+## Alkami Technology, Inc. (6)
 
-Haszno Score: **80**/100
+Haszno Score: **81**/100
 
+- [Strategic Account Executive (MANTL)](https://haszno.com/hu/allasok/kulso/831850) – United States · **85** · 🆕
 - [Sr. Strategic Account Executive](https://haszno.com/hu/allasok/kulso/827398) – United States · **85** · 🆕
 - [Enterprise Account Executive, Credit Unions (MANTL)](https://haszno.com/hu/allasok/kulso/684519) – United States · **80**
 - [Sr Staff Software Engineer](https://haszno.com/hu/allasok/kulso/684512) – United States · **80**
@@ -2015,6 +2037,12 @@ Haszno Score: **68**/100
 Haszno Score: **59**/100
 
 - [Ag Equipment Operator](https://haszno.com/hu/allasok/kulso/705432) – Alamo, ND · **59**
+
+## Ambry Genetics (1)
+
+Haszno Score: **70**/100
+
+- [Senior Software Engineer (Platform Engineering)-Remote, USA](https://haszno.com/hu/allasok/kulso/831870) – United States · **70** · 🆕
 
 ## American Avenue (1)
 
@@ -2897,11 +2925,12 @@ Haszno Score: **65**/100
 
 - [Screen Printer Helpers](https://haszno.com/hu/allasok/kulso/704723) – Norfolk, VA · **65**
 
-## Arthrex (1)
+## Arthrex (2)
 
-Haszno Score: **65**/100
+Haszno Score: **71**/100
 
-- [Sr. Director - Surgeon Engagement - West Coast (US, Remote)](https://haszno.com/hu/allasok/kulso/738469) – United States · **65**
+- [National Field Development Specialist - Foot and Ankle &amp; Trauma (US, Remote)](https://haszno.com/hu/allasok/kulso/831844) – United States · **73** · 🆕
+- [Sr. Director - Surgeon Engagement - West Coast (US, Remote)](https://haszno.com/hu/allasok/kulso/738469) – United States · **68**
 
 ## Arthur's Point Farm, LLC (1)
 
@@ -3021,10 +3050,11 @@ Haszno Score: **69**/100
 
 - [Ag Equipment Operator](https://haszno.com/hu/allasok/kulso/805311) – Mission, SD · **69**
 
-## Assurant (20)
+## Assurant (21)
 
 Haszno Score: **71**/100
 
+- [Remote Licensed Insurance Specialist](https://haszno.com/hu/allasok/kulso/831802) – United States · **75** · 🆕
 - [Sr. Claims Training &amp; Quality Auditor](https://haszno.com/hu/allasok/kulso/788539) – United States · **75**
 - [Remote Licensed Insurance Specialist](https://haszno.com/hu/allasok/kulso/767330) – United States · **75**
 - [Cybersecurity Compliance Analyst](https://haszno.com/hu/allasok/kulso/757769) – United States · **70**
@@ -3233,14 +3263,15 @@ Haszno Score: **70**/100
 - [TikTok Shop Growth Manager](https://haszno.com/hu/allasok/kulso/752246) – United States · **70**
 - [Affiliate Program Manager - TikTok Shop](https://haszno.com/hu/allasok/kulso/752244) – United States · **70**
 
-## Aurora Healthcare (4)
+## Aurora Healthcare (5)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
-- [Patient Coverage Representative](https://haszno.com/hu/allasok/kulso/812960) – United States · **75**
-- [Director of Philanthropy, Clinical Services](https://haszno.com/hu/allasok/kulso/652679) – United States · **68**
-- [Financial Analyst Senior](https://haszno.com/hu/allasok/kulso/631202) – United States · **68**
-- [Systems Engineer Sr](https://haszno.com/hu/allasok/kulso/626833) – United States · **68**
+- [Workday Software Engineer](https://haszno.com/hu/allasok/kulso/831751) – United States · **77** · 🆕
+- [Patient Coverage Representative](https://haszno.com/hu/allasok/kulso/812960) – United States · **77**
+- [Director of Philanthropy, Clinical Services](https://haszno.com/hu/allasok/kulso/652679) – United States · **70**
+- [Financial Analyst Senior](https://haszno.com/hu/allasok/kulso/631202) – United States · **70**
+- [Systems Engineer Sr](https://haszno.com/hu/allasok/kulso/626833) – United States · **70**
 
 ## Aurora Solar (2)
 
@@ -4359,7 +4390,7 @@ Haszno Score: **72**/100
 - [Director, Oncology Program Management](https://haszno.com/hu/allasok/kulso/783834) – United States · **77**
 - [Senior Director Regulatory Affairs, CMC](https://haszno.com/hu/allasok/kulso/747640) – United States · **72**
 - [Senior Director, Global Investigator Site Budget](https://haszno.com/hu/allasok/kulso/680084) – United States · **70**
-- [Senior Director, TEVIMBRA US Marketing Brand Lead](https://haszno.com/hu/allasok/kulso/680041) – United States · **72**
+- [Senior Director, TEVIMBRA US Marketing Brand Lead](https://haszno.com/hu/allasok/kulso/680041) – United States · **70**
 - [Senior Clinical Research Manager](https://haszno.com/hu/allasok/kulso/680016) – United States · **72**
 - [Senior Manager, Small Molecule &amp; IMP Disposition](https://haszno.com/hu/allasok/kulso/675611) – United States · **70**
 - [Director, Promotions – TEVIMBRA US Marketing](https://haszno.com/hu/allasok/kulso/671054) – United States · **70**
@@ -5351,6 +5382,12 @@ Haszno Score: **74**/100
 Haszno Score: **71**/100
 
 - [Agricultural Equipment Operator](https://haszno.com/hu/allasok/kulso/774048) – Conrad, MT · **71**
+
+## Bliss Financial Corp (1)
+
+Haszno Score: **78**/100
+
+- [Sales Agent](https://haszno.com/hu/allasok/kulso/831818) – United States · **78** · 🆕
 
 ## Bliss Nail Salon Inc (1)
 
@@ -6420,6 +6457,12 @@ Haszno Score: **70**/100
 
 - [Medical Coding Auditor](https://haszno.com/hu/allasok/kulso/813097) – United States · **70**
 
+## Braver Law PLLC (1)
+
+Haszno Score: **70**/100
+
+- [Asbestos Paralegal - Medical Records Department (Asbestos Experience Requred)](https://haszno.com/hu/allasok/kulso/831928) – United States · **70** · 🆕
+
 ## Bravium Consulting (4)
 
 Haszno Score: **68**/100
@@ -6826,6 +6869,12 @@ Haszno Score: **79**/100
 Haszno Score: **67**/100
 
 - [Nursery Farming](https://haszno.com/hu/allasok/kulso/826866) – Forest Hill, LA · **67**
+
+## Broward College (1)
+
+Haszno Score: **70**/100
+
+- [Adjunct, Modern Foreign Language - French](https://haszno.com/hu/allasok/kulso/831933) – United States · **70** · 🆕
 
 ## Brown &amp; Brown Insurance (3)
 
@@ -7409,12 +7458,15 @@ Haszno Score: **80**/100
 - [Senior Applications Programmer](https://haszno.com/hu/allasok/kulso/626821) – United States · **78**
 - [Applications Programmer](https://haszno.com/hu/allasok/kulso/622458) – United States · **78**
 
-## Cadence (2)
+## Cadence (5)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Patient Success Advocate - Weekends](https://haszno.com/hu/allasok/kulso/788535) – United States · **73**
-- [Patient Success Advocate - 4 day Schedule](https://haszno.com/hu/allasok/kulso/788530) – United States · **73**
+- [NBC-HWC Health Coach](https://haszno.com/hu/allasok/kulso/831900) – United States · **75** · 🆕
+- [Bilingual/Spanish Speaking Licensed Practical Nurse](https://haszno.com/hu/allasok/kulso/831831) – United States · **75** · 🆕
+- [Bilingual/Spanish Speaking NBC-HWC Health Coach](https://haszno.com/hu/allasok/kulso/831827) – United States · **75** · 🆕
+- [Patient Success Advocate - Weekends](https://haszno.com/hu/allasok/kulso/788535) – United States · **75**
+- [Patient Success Advocate - 4 day Schedule](https://haszno.com/hu/allasok/kulso/788530) – United States · **75**
 
 ## Cadence Design Systems (1)
 
@@ -7682,14 +7734,16 @@ Haszno Score: **65**/100
 
 - [Zoho Dev Analyst](https://haszno.com/hu/allasok/kulso/684446) – United States · **65**
 
-## Cardinal Health (4)
+## Cardinal Health (6)
 
-Haszno Score: **71**/100
+Haszno Score: **76**/100
 
-- [Sr Engineer, Software/Information Platform](https://haszno.com/hu/allasok/kulso/817649) – United States · **73** · 🆕
-- [Analyst, Data Analytics](https://haszno.com/hu/allasok/kulso/783050) – United States · **73**
-- [Sr. Coordinator, Individualized Care](https://haszno.com/hu/allasok/kulso/782890) – United States · **73**
-- [Scientist III, Medical Writing (Urology)](https://haszno.com/hu/allasok/kulso/675682) – United States · **66**
+- [Engineer, Genesys Cloud CX](https://haszno.com/hu/allasok/kulso/831890) – United States · **77** · 🆕
+- [Sr. Manager, Global Presource Sourcing](https://haszno.com/hu/allasok/kulso/831780) – United States · **77** · 🆕
+- [Sr Engineer, Software/Information Platform](https://haszno.com/hu/allasok/kulso/817649) – United States · **77** · 🆕
+- [Analyst, Data Analytics](https://haszno.com/hu/allasok/kulso/783050) – United States · **77**
+- [Sr. Coordinator, Individualized Care](https://haszno.com/hu/allasok/kulso/782890) – United States · **77**
+- [Scientist III, Medical Writing (Urology)](https://haszno.com/hu/allasok/kulso/675682) – United States · **70**
 
 ## Cardinal Stone Enterprises, Inc. (1)
 
@@ -7835,14 +7889,16 @@ Haszno Score: **68**/100
 
 - [Agricultural Equipment Operator](https://haszno.com/hu/allasok/kulso/704193) – Bonanza, OR · **68**
 
-## Carrington (4)
+## Carrington (6)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Escrow Analyst](https://haszno.com/hu/allasok/kulso/827435) – United States · **73** · 🆕
-- [Escrow Analyst](https://haszno.com/hu/allasok/kulso/822538) – United States · **73** · 🆕
-- [Senior Accountant](https://haszno.com/hu/allasok/kulso/808238) – United States · **73**
-- [Senior Accountant](https://haszno.com/hu/allasok/kulso/802641) – United States · **73**
+- [REMOTE Loss Mitigation FHA Claims Specialist](https://haszno.com/hu/allasok/kulso/831891) – United States · **75** · 🆕
+- [REMOTE Loss Mitigation FHA Claims Specialist](https://haszno.com/hu/allasok/kulso/831754) – United States · **75** · 🆕
+- [Escrow Analyst](https://haszno.com/hu/allasok/kulso/827435) – United States · **75** · 🆕
+- [Escrow Analyst](https://haszno.com/hu/allasok/kulso/822538) – United States · **75** · 🆕
+- [Senior Accountant](https://haszno.com/hu/allasok/kulso/808238) – United States · **75**
+- [Senior Accountant](https://haszno.com/hu/allasok/kulso/802641) – United States · **75**
 
 ## Carrol Mears Farms Inc (1)
 
@@ -7867,6 +7923,12 @@ Haszno Score: **76**/100
 Haszno Score: **77**/100
 
 - [Landscape Laborer](https://haszno.com/hu/allasok/kulso/784419) – Dallas, TX · **77**
+
+## Cars.com (1)
+
+Haszno Score: **70**/100
+
+- [Enterprise Client Ptr, Media &amp; Dig Solutions](https://haszno.com/hu/allasok/kulso/831921) – United States · **70** · 🆕
 
 ## Carson &amp; Shelley Womble (1)
 
@@ -8137,7 +8199,7 @@ Haszno Score: **73**/100
 - [Cisco Drop Ship Specialist](https://haszno.com/hu/allasok/kulso/747738) – United States · **72**
 - [Order Management Specialist](https://haszno.com/hu/allasok/kulso/747726) – United States · **72**
 - [Principal Solutions Engineer, Amazon Connect](https://haszno.com/hu/allasok/kulso/747725) – United States · **72**
-- [Sr. Partner Development Manager - Frontier Labs](https://haszno.com/hu/allasok/kulso/680052) – United States · **72**
+- [Sr. Partner Development Manager - Frontier Labs](https://haszno.com/hu/allasok/kulso/680052) – United States · **70**
 - [Senior Project Manager - Government](https://haszno.com/hu/allasok/kulso/638032) – United States · **70**
 
 ## CE Rental, Inc. - Charleston (1)
@@ -8189,10 +8251,12 @@ Haszno Score: **70**/100
 
 - [New Enterprise Business Development Director](https://haszno.com/hu/allasok/kulso/573525) – United States · **70**
 
-## Centene Corporation (21)
+## Centene Corporation (23)
 
 Haszno Score: **75**/100
 
+- [Care Management Support Coordinator II](https://haszno.com/hu/allasok/kulso/831835) – United States · **77** · 🆕
+- [Data Analyst III](https://haszno.com/hu/allasok/kulso/831762) – United States · **77** · 🆕
 - [Manager, Vendor Management](https://haszno.com/hu/allasok/kulso/827309) – United States · **77** · 🆕
 - [Director, Reporting and Analytics](https://haszno.com/hu/allasok/kulso/827288) – United States · **77** · 🆕
 - [Finance Analyst IV](https://haszno.com/hu/allasok/kulso/798399) – United States · **77**
@@ -9198,6 +9262,12 @@ Haszno Score: **68**/100
 
 - [Senior Principal Applied AI Engineer](https://haszno.com/hu/allasok/kulso/631215) – United States · **68**
 
+## Clarivate (1)
+
+Haszno Score: **75**/100
+
+- [Senior QA Patent Analyst - PCT](https://haszno.com/hu/allasok/kulso/831784) – United States · **75** · 🆕
+
 ## Clariyu Inc. (1)
 
 Haszno Score: **73**/100
@@ -9497,10 +9567,11 @@ Haszno Score: **65**/100
 
 - [Principal Forward Deployed Engineer](https://haszno.com/hu/allasok/kulso/643300) – United States · **65**
 
-## Cloudinary (2)
+## Cloudinary (3)
 
-Haszno Score: **69**/100
+Haszno Score: **70**/100
 
+- [Customer Success Manager, Enterprise Accounts](https://haszno.com/hu/allasok/kulso/831841) – United States · **73** · 🆕
 - [Enterprise Account Manager](https://haszno.com/hu/allasok/kulso/737400) – United States · remote · **69**
 - [Lead Field &amp; Partner Marketing Manager](https://haszno.com/hu/allasok/kulso/737396) – United States · remote · **69**
 
@@ -9712,11 +9783,11 @@ Haszno Score: **73**/100
 
 ## Cogstate (3)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Director, Clinical Science, Psychiatry](https://haszno.com/hu/allasok/kulso/746641) – United States · remote · **80**
-- [Manager, Rater Services](https://haszno.com/hu/allasok/kulso/746637) – United States · remote · **78**
-- [Senior Project Manager, Clinical Trials](https://haszno.com/hu/allasok/kulso/746634) – United States · remote · **76**
+- [Director, Clinical Science, Psychiatry](https://haszno.com/hu/allasok/kulso/746641) – United States · remote · **82**
+- [Manager, Rater Services](https://haszno.com/hu/allasok/kulso/746637) – United States · remote · **80**
+- [Senior Project Manager, Clinical Trials](https://haszno.com/hu/allasok/kulso/746634) – United States · remote · **78**
 
 ## Cohen Veterans Network (1)
 
@@ -10241,11 +10312,12 @@ Haszno Score: **74**/100
 
 - [Farmworkers and Laborers, Crop, Nursery, and Greenhouse](https://haszno.com/hu/allasok/kulso/703978) – Allensville, KY · **74**
 
-## Copeland (1)
+## Copeland (2)
 
-Haszno Score: **66**/100
+Haszno Score: **72**/100
 
-- [Firmware Manager - CRA Compliance, Marine](https://haszno.com/hu/allasok/kulso/675570) – United States · **66**
+- [Strategic Account Executive](https://haszno.com/hu/allasok/kulso/831787) – United States · **75** · 🆕
+- [Firmware Manager - CRA Compliance, Marine](https://haszno.com/hu/allasok/kulso/675570) – United States · **68**
 
 ## Coppell Lawn and Garden, Inc. (1)
 
@@ -10399,10 +10471,11 @@ Haszno Score: **68**/100
 - [Plasterer](https://haszno.com/hu/allasok/kulso/704145) – Telford, PA · **73**
 - [Construction laborer](https://haszno.com/hu/allasok/kulso/704080) – Telford, PA · **68**
 
-## Corpay (12)
+## Corpay (13)
 
 Haszno Score: **71**/100
 
+- [Accountant](https://haszno.com/hu/allasok/kulso/831914) – United States · **77** · 🆕
 - [Senior Product Manager](https://haszno.com/hu/allasok/kulso/813081) – United States · **77**
 - [Commercial Product Owner](https://haszno.com/hu/allasok/kulso/675746) – United States · **70**
 - [Product Manager, Salesforce](https://haszno.com/hu/allasok/kulso/671082) – United States · **70**
@@ -10537,6 +10610,12 @@ Haszno Score: **79**/100
 
 - [Farm Worker](https://haszno.com/hu/allasok/kulso/784571) – Gilbert, LA · **79**
 
+## Cottage Health (1)
+
+Haszno Score: **70**/100
+
+- [Website Coordinator Senior PD](https://haszno.com/hu/allasok/kulso/831931) – United States · **70** · 🆕
+
 ## COTTONWOOD CATFISH (1)
 
 Haszno Score: **65**/100
@@ -10635,11 +10714,12 @@ Haszno Score: **70**/100
 
 - [General Manager, AI Test &amp; Evaluation Products](https://haszno.com/hu/allasok/kulso/688740) – United States · remote · **70**
 
-## CoverMyMeds (1)
+## CoverMyMeds (2)
 
-Haszno Score: **65**/100
+Haszno Score: **72**/100
 
-- [Research Quality Manager](https://haszno.com/hu/allasok/kulso/657452) – United States · **65**
+- [Clinical Trial Central Screener](https://haszno.com/hu/allasok/kulso/831874) – United States · **75** · 🆕
+- [Research Quality Manager](https://haszno.com/hu/allasok/kulso/657452) – United States · **68**
 
 ## CovertSwarm (1)
 
@@ -10721,6 +10801,12 @@ Haszno Score: **75**/100
 Haszno Score: **71**/100
 
 - [Farmworkers &amp; Laborers, Crop, Nursery, Greenhouse](https://haszno.com/hu/allasok/kulso/773937) – Walnut Ridge, AR · **71**
+
+## CPa Medical Billing (1)
+
+Haszno Score: **70**/100
+
+- [Medical Biller](https://haszno.com/hu/allasok/kulso/831838) – United States · **70** · 🆕
 
 ## CPSI (1)
 
@@ -11134,6 +11220,13 @@ Haszno Score: **63**/100
 Haszno Score: **67**/100
 
 - [Ag Equipment Operator](https://haszno.com/hu/allasok/kulso/739778) – Flaxville, MT · **67**
+
+## Curtiss-Wright Corporation (2)
+
+Haszno Score: **73**/100
+
+- [Lead Embedded Software Engineer](https://haszno.com/hu/allasok/kulso/831908) – United States · **73** · 🆕
+- [Principal Systems Engineer - Defense](https://haszno.com/hu/allasok/kulso/831806) – United States · **73** · 🆕
 
 ## Curvion Blue (1)
 
@@ -11993,10 +12086,12 @@ Haszno Score: **70**/100
 
 - [Senior Manager, Clinical Data Management](https://haszno.com/hu/allasok/kulso/783697) – United States · **70**
 
-## DecisionPoint Corporation (6)
+## DecisionPoint Corporation (8)
 
-Haszno Score: **73**/100
+Haszno Score: **74**/100
 
+- [Technical SEO Specialist](https://haszno.com/hu/allasok/kulso/831783) – United States · **75** · 🆕
+- [Senior SEO Specialist](https://haszno.com/hu/allasok/kulso/831746) – United States · **75** · 🆕
 - [Knowledge Base Manager](https://haszno.com/hu/allasok/kulso/827414) – United States · **75** · 🆕
 - [Vulnerability Management Analyst](https://haszno.com/hu/allasok/kulso/827385) – United States · **75** · 🆕
 - [Senior Security Engineer](https://haszno.com/hu/allasok/kulso/827377) – United States · **75** · 🆕
@@ -12073,107 +12168,3 @@ Haszno Score: **69**/100
 Haszno Score: **74**/100
 
 - [Farmworker; Diversified (45-2092.00)](https://haszno.com/hu/allasok/kulso/703892) – Glassboro, NJ · **74**
-
-## Defector Media LLC (1)
-
-Haszno Score: **73**/100
-
-- [Editorial Fellowship (Reporting Fellow)](https://haszno.com/hu/allasok/kulso/689822) – United States · **73**
-
-## DEFENSEWERX (1)
-
-Haszno Score: **65**/100
-
-- [Assistant Project Manager](https://haszno.com/hu/allasok/kulso/666353) – United States · **65**
-
-## Degree Lawn &amp; Landscape LLC (1)
-
-Haszno Score: **63**/100
-
-- [Landscape Laborer](https://haszno.com/hu/allasok/kulso/704746) – Mason, OH · **63**
-
-## Dejay Farms (1)
-
-Haszno Score: **67**/100
-
-- [Ag Equipment Operator](https://haszno.com/hu/allasok/kulso/699464) – Ruthven, IA · **67**
-
-## Del Norte Harvesting, LLC (23)
-
-Haszno Score: **79**/100
-
-- [Nursery Workers](https://haszno.com/hu/allasok/kulso/826840) – Grand Saline, TX · **82**
-- [First-Line Supervisors of Farm Workers](https://haszno.com/hu/allasok/kulso/805349) – Hampshire, IL · **84**
-- [Nursery Workers](https://haszno.com/hu/allasok/kulso/805161) – Hampshire, IL · **82**
-- [First-Line Supervisors of Farm Workers](https://haszno.com/hu/allasok/kulso/805089) – Park Hill, OK · **84**
-- [Agricultural Equipment Operators](https://haszno.com/hu/allasok/kulso/805086) – Grand Saline, TX · **84**
-- [Nursery Workers](https://haszno.com/hu/allasok/kulso/805030) – Albers, IL · **84**
-- [Agricultural Equipment Operators](https://haszno.com/hu/allasok/kulso/784461) – Albers, IL · **84**
-- [Nursery Workers](https://haszno.com/hu/allasok/kulso/705297) – El Campo, TX · **72**
-- [Farmworkers and Laborers, Crop.](https://haszno.com/hu/allasok/kulso/705079) – Dearing, GA · **74**
-- [Nursery Workers](https://haszno.com/hu/allasok/kulso/705018) – Lakeland, FL · **72**
-- [Nursery Workers](https://haszno.com/hu/allasok/kulso/704309) – Kingsbury, TX · **75**
-- [Agricultural Equipment Operators](https://haszno.com/hu/allasok/kulso/704243) – Lakeland, FL · **79**
-- [Agricultural Equipment Operators](https://haszno.com/hu/allasok/kulso/702767) – Kingsbury, TX · **77**
-- [Agricultural Equipment Operators](https://haszno.com/hu/allasok/kulso/701780) – McMinnville, TN · **79**
-- [Nursery Workers](https://haszno.com/hu/allasok/kulso/701722) – McMinnville, TN · **77**
-- [Farmworkers and Laborers, Crop.](https://haszno.com/hu/allasok/kulso/701328) – Dearing, GA · **79**
-- [Nursery Workers](https://haszno.com/hu/allasok/kulso/700958) – Keymar, MD · **77**
-- [Nursery Workers](https://haszno.com/hu/allasok/kulso/700845) – Keymar, MD · **77**
-- [Nursery Workers](https://haszno.com/hu/allasok/kulso/700159) – Glen Flora, TX · **77**
-- [Agricultural Equipment Operators](https://haszno.com/hu/allasok/kulso/700032) – Keymar, MD · **79**
-- [Nursery Workers](https://haszno.com/hu/allasok/kulso/699947) – Hampshire, IL · **77**
-- [Agricultural Equipment Operators](https://haszno.com/hu/allasok/kulso/699832) – El Campo, TX · **82**
-- [First-Line Supervisors of Farm Workers](https://haszno.com/hu/allasok/kulso/699620) – Hampshire, IL · **82**
-
-## Del Sol Farms Inc (1)
-
-Haszno Score: **77**/100
-
-- [Farmworkers &amp; Laborers, Crop, Nursery, Greenhouse](https://haszno.com/hu/allasok/kulso/739777) – Calipatria, CA · **77**
-
-## Del Vacchio Landscapes, Inc. (1)
-
-Haszno Score: **70**/100
-
-- [Laborer, Landscape](https://haszno.com/hu/allasok/kulso/701221) – West Chester, PA · **70**
-
-## Del Valle Farms (1)
-
-Haszno Score: **67**/100
-
-- [Farm Worker](https://haszno.com/hu/allasok/kulso/699479) – Deming, NM · **67**
-
-## Delbosque Landscaping, Inc. (1)
-
-Haszno Score: **72**/100
-
-- [Landscape Laborer](https://haszno.com/hu/allasok/kulso/702891) – Rockwall, TX · **72**
-
-## DeleteMe (4)
-
-Haszno Score: **75**/100
-
-- [Revenue Operations Engineer](https://haszno.com/hu/allasok/kulso/824328) – United States · remote · **76** · 🆕
-- [Enterprise Account Executive, SaaS Sales -- Great Lakes](https://haszno.com/hu/allasok/kulso/814763) – United States · remote · **76**
-- [Product Manager, Consumer](https://haszno.com/hu/allasok/kulso/814756) – United States · remote · **78**
-- [Director of B2B Growth](https://haszno.com/hu/allasok/kulso/737460) – United States · remote · **71**
-
-## DeLine Farm Partnership (1)
-
-Haszno Score: **64**/100
-
-- [Ag Equipment Operator](https://haszno.com/hu/allasok/kulso/703836) – Elaine, AR · **64**
-
-## dell (1)
-
-Haszno Score: **77**/100
-
-- [Principal Engineer, Solutions Architecture](https://haszno.com/hu/allasok/kulso/813085) – United States · **77**
-
-## Dell Landscaping Inc (2)
-
-Haszno Score: **67**/100
-
-- [Landscape Laborer](https://haszno.com/hu/allasok/kulso/704830) – Kinnelon, NJ · **66**
-- [Hardscape Laborer](https://haszno.com/hu/allasok/kulso/704540) – Kinnelon, NJ · **68**

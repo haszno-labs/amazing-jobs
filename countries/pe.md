@@ -1,11 +1,12 @@
 # Peru
 
-96 open jobs · 21 companies · Haszno Score 75/100 · 🆕 8 new in 24 h
+97 open jobs · 21 companies · Haszno Score 75/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
+- [¡Trabaja desde casa! / Con entrega de PC. /Asesor de ventas / Turno Mañana - Ben](https://haszno.com/hu/allasok/kulso/831766) – Konecta Brasil – Peru · **77** · 🆕
 - [Inicia mañana mismo!! asesor de upgrade desde casa / Remoto/ turno mañana / semi](https://haszno.com/hu/allasok/kulso/827392) – Partner Service SAC – Peru · **75** · 🆕
 - [¡Trabaja desde CASA! Atención al Cliente / FIJO S/ 1300/ Turno PM /Te Damos LA P](https://haszno.com/hu/allasok/kulso/827431) – Konecta Brasil – Peru · **77** · 🆕
 - [Chemistry Expert (Peru)](https://haszno.com/hu/allasok/kulso/827477) – Anyone AI – Peru · **80** · 🆕
@@ -108,10 +109,11 @@ Haszno Score: **72**/100
 - [Recepcionista de llamadas/ Turno Mañana/ Mini Full / Remoto /Con o Sin Experienc](https://haszno.com/hu/allasok/kulso/657409) – Peru · **70**
 - [Recepcionista de llamadas/ Turno Mañana / Remoto / Mini Full/ Con o Sin Experien](https://haszno.com/hu/allasok/kulso/657406) – Peru · **70**
 
-## Konecta Brasil (8)
+## Konecta Brasil (9)
 
-Haszno Score: **71**/100
+Haszno Score: **72**/100
 
+- [¡Trabaja desde casa! / Con entrega de PC. /Asesor de ventas / Turno Mañana - Ben](https://haszno.com/hu/allasok/kulso/831766) – Peru · **77** · 🆕
 - [¡Trabaja desde CASA! Atención al Cliente / FIJO S/ 1300/ Turno PM /Te Damos LA P](https://haszno.com/hu/allasok/kulso/827431) – Peru · **77** · 🆕
 - [¡HOY! /Trabaja desde CASA/ Atención al Cliente / Turno PM/ Te damos la PC/ Capac](https://haszno.com/hu/allasok/kulso/808341) – Peru · **77**
 - [¡Trabaja desde casa! / Te entregamos la PC desde que firmas contrato/ Asesor de](https://haszno.com/hu/allasok/kulso/793607) – Peru · **77**

@@ -1,10 +1,10 @@
 # Argentina – Argentína
 
-71 open jobs · 50 companies · Haszno Score 72/100 · 🆕 8 new in 24 h
+71 open jobs · 50 companies · Haszno Score 72/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
 - [Sr CRA - Sponsor dedicated - Argentina Home Based](https://haszno.com/hu/allasok/kulso/827379) – Syneos Health India Private Limited – Argentina · **88** · 🆕
 - [(Fluent English) Technical Support Consultant (VPN &amp; Networking)](https://haszno.com/hu/allasok/kulso/827415) – SupportYourApp – Argentina · **77** · 🆕
@@ -13,13 +13,12 @@
 - [Back End Developer](https://haszno.com/hu/allasok/kulso/817690) – Toplent – Argentina · **73** · 🆕
 - [Assistant Video Editor](https://haszno.com/hu/allasok/kulso/817684) – HIGHSCALE – Argentina · **73** · 🆕
 - [Remote Travel Specialist](https://haszno.com/hu/allasok/kulso/817695) – Hello Sunshine Travels – Argentina · **73** · 🆕
-- [Senior Full Stack Engineer ID105572](https://haszno.com/hu/allasok/kulso/812694) – AgileEngine – Puerto Madryn, Chubut Province, Argentina · remote · **77** · 🆕
 
 ## AgileEngine (1)
 
 Haszno Score: **77**/100
 
-- [Senior Full Stack Engineer ID105572](https://haszno.com/hu/allasok/kulso/812694) – Puerto Madryn, Chubut Province, Argentina · remote · **77** · 🆕
+- [Senior Full Stack Engineer ID105572](https://haszno.com/hu/allasok/kulso/812694) – Puerto Madryn, Chubut Province, Argentina · remote · **77**
 
 ## Allata (1)
 
@@ -295,9 +294,9 @@ Haszno Score: **73**/100
 
 ## Tort Experts (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Data Analyst](https://haszno.com/hu/allasok/kulso/680044) – Argentina · **65**
+- [Data Analyst](https://haszno.com/hu/allasok/kulso/680044) – Argentina · **63**
 
 ## TransPerfect (1)
 

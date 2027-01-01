@@ -1,30 +1,12 @@
 # Remote work open from here – Innen is végezhető távmunka · Slovakia – Szlovákia
 
-3,268 open jobs · 1,232 companies · Haszno Score 73/100 · 🆕 55 new in 24 h
+3,264 open jobs · 1,231 companies · Haszno Score 73/100 · 🆕 53 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
-
-## Velixo (1)
-
-Haszno Score: **72**/100
-
-- [Technical Product Manager](https://haszno.com/hu/allasok/kulso/406636) – remote · **72**
-
-## Velsera (1)
-
-Haszno Score: **69**/100
-
-- [VP, Software Engineering- Clinical](https://haszno.com/hu/allasok/kulso/319237) – remote · **69**
-
-## Vencomatic Group (1)
-
-Haszno Score: **69**/100
-
-- [Key Account Manager - Central and Northeastern Europe](https://haszno.com/hu/allasok/kulso/243408) – remote · **69**
 
 ## Vendasta (1)
 
@@ -586,11 +568,11 @@ Haszno Score: **73**/100
 
 ## Your Personal AI (3)
 
-Haszno Score: **74**/100
+Haszno Score: **70**/100
 
-- [Video Session Moderator – AI Data Collection](https://haszno.com/hu/allasok/kulso/256460) – remote · **75**
-- [Research Participant\: AI Digital Trust &amp; Security Study](https://haszno.com/hu/allasok/kulso/256456) – remote · **71**
-- [Data Collection Operations Specialist (Contract)](https://haszno.com/hu/allasok/kulso/256393) – remote · **75**
+- [Video Session Moderator – AI Data Collection](https://haszno.com/hu/allasok/kulso/256460) – remote · **71**
+- [Research Participant\: AI Digital Trust &amp; Security Study](https://haszno.com/hu/allasok/kulso/256456) – remote · **67**
+- [Data Collection Operations Specialist (Contract)](https://haszno.com/hu/allasok/kulso/256393) – remote · **71**
 
 ## Yourhosting (4)
 

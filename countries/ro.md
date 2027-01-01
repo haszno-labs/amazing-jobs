@@ -1,11 +1,12 @@
 # Romania – Románia
 
-1,906 open jobs · 558 companies · Haszno Score 73/100 · 🆕 18 new in 24 h
+1,907 open jobs · 558 companies · Haszno Score 73/100 · 🆕 19 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (19)
 
+- [Senior Endpoint Management Engineer](https://haszno.com/hu/allasok/kulso/831867) – SAP Fioneer – Romania · **75** · 🆕
 - [Asistent/a medicina veterinara](https://haszno.com/hu/allasok/kulso/826981) – SACHE VET S.R.L. – Tărtășești · **67** · 🆕
 - [Lekarz/Lekarka Radiolog (Teleradiologia) - Opisy TK/MR](https://haszno.com/hu/allasok/kulso/820591) – Lux Med – Romania · remote · **76** · 🆕
 - [Electrician](https://haszno.com/hu/allasok/kulso/818684) – SAMCOM MEAT S.R.L. – Botoșani · **67** · 🆕
@@ -3726,10 +3727,11 @@ Haszno Score: **68**/100
 - [Contabil](https://haszno.com/hu/allasok/kulso/683125) – Botoșani · **65**
 - [Tranșator](https://haszno.com/hu/allasok/kulso/683073) – Botoșani · **70**
 
-## SAP Fioneer (1)
+## SAP Fioneer (2)
 
-Haszno Score: **68**/100
+Haszno Score: **72**/100
 
+- [Senior Endpoint Management Engineer](https://haszno.com/hu/allasok/kulso/831867) – Romania · **75** · 🆕
 - [Junior Software Developer (SAP ABAP) - German speaker](https://haszno.com/hu/allasok/kulso/657559) – Romania · **68**
 
 ## SARKKROM TRADING SRL (1)

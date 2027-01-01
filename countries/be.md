@@ -24,7 +24,7 @@ Haszno Score: **80**/100
 - [Heftruckchauffeur-2](https://haszno.com/hu/allasok/kulso/772341) – Belgia · **82**
 - [Global Specialist, Warehouse Management Systems](https://haszno.com/hu/allasok/kulso/683096) – Belgia · **86**
 - [Packaging Scheduler](https://haszno.com/hu/allasok/kulso/620185) – Belgia · **81**
-- [First Line Manager Utilities](https://haszno.com/hu/allasok/kulso/617945) – Belgia · **74**
+- [First Line Manager Utilities](https://haszno.com/hu/allasok/kulso/617945) – Belgia · **69**
 - [Customer Experience Representative Horeca](https://haszno.com/hu/allasok/kulso/617628) – Belgia · **74**
 - [First Line Manager Packaging Stella Artois Brouwerij](https://haszno.com/hu/allasok/kulso/617408) – Belgia · **76**
 - [Category Buyer Capex &amp; MRO](https://haszno.com/hu/allasok/kulso/614232) – Belgia · **81**

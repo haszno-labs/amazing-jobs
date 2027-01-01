@@ -1,11 +1,12 @@
 # Kenya
 
-9 open jobs · 8 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
+10 open jobs · 9 companies · Haszno Score 71/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Tana Fellowship Program (Technical Roles)](https://haszno.com/hu/allasok/kulso/831743) – Tana – Kenya · **70** · 🆕
 - [Business Intelligence &amp; Analytics Manager](https://haszno.com/hu/allasok/kulso/822699) – Fika – Kenya · **75** · 🆕
 
 ## Aiducation International (1)
@@ -56,3 +57,9 @@ Haszno Score: **73**/100
 Haszno Score: **68**/100
 
 - [Sales Engineer](https://haszno.com/hu/allasok/kulso/638082) – Kenya · **68**
+
+## Tana (1)
+
+Haszno Score: **70**/100
+
+- [Tana Fellowship Program (Technical Roles)](https://haszno.com/hu/allasok/kulso/831743) – Kenya · **70** · 🆕

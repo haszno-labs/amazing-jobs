@@ -1,11 +1,16 @@
 # Brazil – Brazília
 
-318 open jobs · 197 companies · Haszno Score 71/100 · 🆕 4 new in 24 h
+323 open jobs · 202 companies · Haszno Score 71/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
+- [Professor de espanhol - Online](https://haszno.com/hu/allasok/kulso/831747) – Grupo TD consulting – Brazil · **70** · 🆕
+- [Director of DFIR](https://haszno.com/hu/allasok/kulso/831834) – Latino Legends – Brazil · **73** · 🆕
+- [Security Engineer](https://haszno.com/hu/allasok/kulso/831852) – BEON.tech – Brazil · **70** · 🆕
+- [Promo Writer](https://haszno.com/hu/allasok/kulso/831878) – PocketFM – Brazil · **70** · 🆕
+- [Pessoa Analista de Atendimento a Titulares (LGPD)](https://haszno.com/hu/allasok/kulso/831918) – BigDataCorp – Brazil · **70** · 🆕
 - [Senior Backend Software Engineer \| CX Tech](https://haszno.com/hu/allasok/kulso/824297) – Wellhub – Brazil · remote · **78** · 🆕
 - [Arquiteto(a) de Soluções de Software](https://haszno.com/hu/allasok/kulso/817609) – MJV INNOVATION – Brazil · **77** · 🆕
 - [UGC Content Creator](https://haszno.com/hu/allasok/kulso/817622) – Lux Decor Collection – Brazil · **77** · 🆕
@@ -197,11 +202,23 @@ Haszno Score: **72**/100
 - [Developer Full Stack .Net - Pl.](https://haszno.com/hu/allasok/kulso/798320) – Brazil · **75**
 - [Senior Java Developer (Spring Boot)](https://haszno.com/hu/allasok/kulso/671005) – Brazil · **68**
 
+## BEON.tech (1)
+
+Haszno Score: **70**/100
+
+- [Security Engineer](https://haszno.com/hu/allasok/kulso/831852) – Brazil · **70** · 🆕
+
 ## Berlitz (1)
 
 Haszno Score: **70**/100
 
 - [Remote French Instructor (Government](https://haszno.com/hu/allasok/kulso/622393) – Brazil · **70**
+
+## BigDataCorp (1)
+
+Haszno Score: **70**/100
+
+- [Pessoa Analista de Atendimento a Titulares (LGPD)](https://haszno.com/hu/allasok/kulso/831918) – Brazil · **70** · 🆕
 
 ## Binance (1)
 
@@ -540,9 +557,9 @@ Haszno Score: **73**/100
 
 ## Grupo Boticário (2)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
-- [Cientista de Dados I (Tech Consumer) - Vaga afirmativa para pessoas com deficiên](https://haszno.com/hu/allasok/kulso/680062) – Brazil · **70**
+- [Cientista de Dados I (Tech Consumer) - Vaga afirmativa para pessoas com deficiên](https://haszno.com/hu/allasok/kulso/680062) – Brazil · **68**
 - [Pessoa Desenvolvedora Fullstack Java/Kotlin e React - Especialista I](https://haszno.com/hu/allasok/kulso/666375) – Brazil · **68**
 
 ## Grupo H&amp;W Publishing (2)
@@ -557,6 +574,12 @@ Haszno Score: **73**/100
 Haszno Score: **65**/100
 
 - [Desenvolvedor(a) Mobile Pleno \| Android e iOS](https://haszno.com/hu/allasok/kulso/684416) – Brazil · **65**
+
+## Grupo TD consulting (1)
+
+Haszno Score: **70**/100
+
+- [Professor de espanhol - Online](https://haszno.com/hu/allasok/kulso/831747) – Brazil · **70** · 🆕
 
 ## Grupo TecnoSpeed 💙 (1)
 
@@ -702,6 +725,12 @@ Haszno Score: **65**/100
 
 - [Senior Software Engineer - Fullstack Growth](https://haszno.com/hu/allasok/kulso/666530) – Brazil · **65**
 
+## Latino Legends (1)
+
+Haszno Score: **73**/100
+
+- [Director of DFIR](https://haszno.com/hu/allasok/kulso/831834) – Brazil · **73** · 🆕
+
 ## LBCA - Lee, Brock, Camargo Advogados (3)
 
 Haszno Score: **73**/100
@@ -834,9 +863,9 @@ Haszno Score: **73**/100
 
 ## MTP Métodos e Tecnologia – Brasil (2)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
-- [13071676 - Desenvolvedor CRM Dynamics Senior](https://haszno.com/hu/allasok/kulso/680047) – Brazil · **70**
+- [13071676 - Desenvolvedor CRM Dynamics Senior](https://haszno.com/hu/allasok/kulso/680047) – Brazil · **68**
 - [Analista QA Junior](https://haszno.com/hu/allasok/kulso/638053) – Brazil · **68**
 
 ## Nagro Crédito Agro (1)
@@ -938,6 +967,12 @@ Haszno Score: **63**/100
 Haszno Score: **70**/100
 
 - [Vistoriador de Prévia - Acompanhada](https://haszno.com/hu/allasok/kulso/757676) – Brazil · **70**
+
+## PocketFM (1)
+
+Haszno Score: **70**/100
+
+- [Promo Writer](https://haszno.com/hu/allasok/kulso/831878) – Brazil · **70** · 🆕
 
 ## Principia (1)
 
@@ -1049,10 +1084,10 @@ Haszno Score: **75**/100
 
 ## Sicredi (3)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [CAS \| Especialista de Engenharia de IA](https://haszno.com/hu/allasok/kulso/812982) – Brazil · **75**
-- [CAS \| Engenharia de Software SR (Afirmativa para Pessoa com Deficiência)](https://haszno.com/hu/allasok/kulso/680060) – Brazil · **70**
+- [CAS \| Engenharia de Software SR (Afirmativa para Pessoa com Deficiência)](https://haszno.com/hu/allasok/kulso/680060) – Brazil · **68**
 - [CAS \| Especialista de Estratégia de TI - Foco em IA](https://haszno.com/hu/allasok/kulso/638080) – Brazil · **68**
 
 ## Sigga Technologies (1)

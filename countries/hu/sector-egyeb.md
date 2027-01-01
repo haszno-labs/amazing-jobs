@@ -1,6 +1,6 @@
 # Other – Egyéb · Hungary – Magyarország
 
-208 open jobs · 115 companies · Haszno Score 76/100 · 🆕 4 new in 24 h
+208 open jobs · 115 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -564,9 +564,9 @@ Haszno Score: **85**/100
 
 ## Photon Energy Group (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Senior Power Originator](https://haszno.com/hu/allasok/kulso/760252) – Budapest · **75**
+- [Senior Power Originator](https://haszno.com/hu/allasok/kulso/760252) – Budapest · **70**
 
 ## Pokorny industries s.r.o. (2)
 

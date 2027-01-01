@@ -1,17 +1,16 @@
 # Manufacturing – Gyártás · Hungary – Magyarország
 
-303 open jobs · 179 companies · Haszno Score 77/100 · 🆕 6 new in 24 h
+303 open jobs · 179 companies · Haszno Score 77/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [Hagyományos forgácsoló](https://haszno.com/hu/allasok/kulso/823377) – M Tech Forgacsolo Kft. – Pécs · **81** · 🆕
 - [CNC gépkezelő](https://haszno.com/hu/allasok/kulso/823378) – M Tech Forgacsolo Kft. – Pécs · **81** · 🆕
 - [CNC forgácsoló](https://haszno.com/hu/allasok/kulso/823379) – M Tech Forgacsolo Kft. – Pécs · **81** · 🆕
 - [CNC gépbeállító](https://haszno.com/hu/allasok/kulso/823380) – M Tech Forgacsolo Kft. – Pécs · **81** · 🆕
 - [Hatóanyaggyártó](https://haszno.com/hu/allasok/kulso/819880) – Egis Pharmaceuticals PLC – Budapest · **92** · 🆕
-- [Termelésirányító / Műszakvezető](https://haszno.com/hu/allasok/kulso/813710) – Beck And Partners Kft. – Nagytarcsa · **85** · 🆕
 
 ## ABACUS MEDICINE (1)
 
@@ -98,7 +97,7 @@ Haszno Score: **81**/100
 
 - [Termelésirányító (Mágocs)](https://haszno.com/hu/allasok/kulso/823319) – Magocs · **85**
 - [Termelésirányító (Kaposvár)](https://haszno.com/hu/allasok/kulso/823318) – Kaposvár · **85**
-- [Termelésirányító / Műszakvezető](https://haszno.com/hu/allasok/kulso/813710) – Nagytarcsa · **85** · 🆕
+- [Termelésirányító / Műszakvezető](https://haszno.com/hu/allasok/kulso/813710) – Nagytarcsa · **85**
 - [Gyártási minőségirányítási vezető (orvostechnika)](https://haszno.com/hu/allasok/kulso/678573) – Biatorbágy · **78**
 - [Termelésvezető](https://haszno.com/hu/allasok/kulso/629799) – Hungary · **70**
 
@@ -351,10 +350,10 @@ Haszno Score: **77**/100
 
 ## Faerch Hungary Kft. (2)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Nyomdagép kezelő](https://haszno.com/hu/allasok/kulso/678670) – Szombathely · **78**
-- [Műszakvezető](https://haszno.com/hu/allasok/kulso/678669) – Szombathely · **78**
+- [Nyomdagép kezelő](https://haszno.com/hu/allasok/kulso/678670) – Szombathely · **76**
+- [Műszakvezető](https://haszno.com/hu/allasok/kulso/678669) – Szombathely · **76**
 
 ## Festo (1)
 
@@ -1087,9 +1086,9 @@ Haszno Score: **75**/100
 
 ## Tuttnauer Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **66**/100
 
-- [Quality specialist](https://haszno.com/hu/allasok/kulso/248647) – Dunakeszi · **70**
+- [Quality specialist](https://haszno.com/hu/allasok/kulso/248647) – Dunakeszi · **66**
 
 ## Vajda Real Estate Kft. (1)
 

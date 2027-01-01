@@ -1,19 +1,19 @@
 # Hungary – Magyarország
 
-4,525 open jobs · 1,807 companies · Haszno Score 77/100 · 🆕 123 new in 24 h
+4,526 open jobs · 1,807 companies · Haszno Score 77/100 · 🆕 121 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/hu.xml)
 
 - [All jobs by company (A–Z) – Minden állás cégek szerint (A–Z)](hu/companies.md) ([#–O](hu/companies.md) · [O–Z](hu/companies-2.md))
-- [Remote work open from here – Innen is végezhető távmunka](hu/remote.md) (3,482)
+- [Remote work open from here – Innen is végezhető távmunka](hu/remote.md) (3,478)
 
 ## By city – Települések szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [Budapest](hu/city-budapest.md) | 1,705 | 48 |
+| [Budapest](hu/city-budapest.md) | 1,703 | 47 |
 | [Debrecen](hu/city-debrecen.md) | 112 | 3 |
-| [Székesfehérvár](hu/city-szekesfehervar.md) | 86 | 3 |
+| [Székesfehérvár](hu/city-szekesfehervar.md) | 86 | 1 |
 | [Miskolc](hu/city-miskolc.md) | 84 | 1 |
 | [Győr](hu/city-gyor.md) | 70 |  |
 | [Pécs](hu/city-pecs.md) | 66 | 7 |
@@ -45,40 +45,42 @@
 | [Szekszárd](hu/city-szekszard.md) | 16 | 1 |
 | [Lukacshaza](hu/city-lukacshaza.md) | 15 |  |
 | [Maďarsko](hu/city-madarsko.md) | 15 |  |
-| [Other places – Többi település](hu/city-other.md) | 1,005 | 18 |
-| [Place not given – Hely nincs megadva](hu/city-unknown.md) | 643 | 35 |
+| [Other places – Többi település](hu/city-other.md) | 1,006 | 18 |
+| [Place not given – Hely nincs megadva](hu/city-unknown.md) | 645 | 36 |
 
 ## By sector – Szakterület szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
 | [**Student and casual work – Diákmunka, alkalmi munka**](hu/student.md) | 616 | 33 |
-| [Management – Menedzsment](hu/sector-menedzsment.md) | 582 | 21 |
-| [Sales – Értékesítés](hu/sector-ertekesites.md) | 440 | 10 |
-| [IT](hu/sector-it.md) | 377 | 12 |
+| [Management – Menedzsment](hu/sector-menedzsment.md) | 583 | 22 |
+| [Sales – Értékesítés](hu/sector-ertekesites.md) | 441 | 11 |
+| [IT](hu/sector-it.md) | 376 | 12 |
 | [Logistics – Logisztika](hu/sector-logisztika.md) | 359 | 5 |
-| [Finance – Pénzügy](hu/sector-penzugy.md) | 356 | 6 |
+| [Finance – Pénzügy](hu/sector-penzugy.md) | 355 | 5 |
 | [Administration – Adminisztráció](hu/sector-adminisztracio.md) | 312 | 2 |
-| [Manufacturing – Gyártás](hu/sector-gyartas.md) | 303 | 6 |
-| [Construction – Építőipar](hu/sector-epitoipar.md) | 298 | 7 |
-| [Engineering – Mérnöki munka](hu/sector-mernok.md) | 255 | 13 |
+| [Manufacturing – Gyártás](hu/sector-gyartas.md) | 303 | 5 |
+| [Construction – Építőipar](hu/sector-epitoipar.md) | 298 | 6 |
+| [Engineering – Mérnöki munka](hu/sector-mernok.md) | 255 | 11 |
 | [Other – Egyéb](hu/sector-egyeb.md) | 208 | 4 |
 | [Hospitality – Vendéglátás](hu/sector-vendeglatas.md) | 205 | 21 |
 | [Healthcare – Egészségügy](hu/sector-egeszsegugy.md) | 174 | 3 |
 | [Customer service – Ügyfélszolgálat](hu/sector-ugyfelszolgalat.md) | 165 | 5 |
 | [Marketing](hu/sector-marketing.md) | 159 | 2 |
 | [Education – Oktatás](hu/sector-oktatas.md) | 76 | 1 |
-| [Legal – Jog](hu/sector-jog.md) | 66 |  |
+| [Legal – Jog](hu/sector-jog.md) | 67 | 1 |
 | [Cleaning – Takarítás](hu/sector-takaritas.md) | 58 | 2 |
 | [AI – MI](hu/sector-ai.md) | 56 | 2 |
 | [Translation – Fordítás](hu/sector-forditas.md) | 43 |  |
 | [Agriculture – Mezőgazdaság](hu/sector-mezogazdasag.md) | 30 | 1 |
 | [Beauty – Szépségipar](hu/sector-szepsegipar.md) | 3 |  |
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (123)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (121)
 
 - [Project and Product Cost Analyst](https://haszno.com/hu/allasok/kulso/829934) – KUKA – Taksony · **77** · 🆕
 - [Accounts Receivable Specialist, French-speaking](https://haszno.com/hu/allasok/kulso/829933) – Chart Industries, Inc. – Budapest · **88** · 🆕
+- [Senior Program Manager](https://haszno.com/hu/allasok/kulso/831785) – HSP Group – Hungary · **75** · 🆕
+- [Ecommerce Optimization &amp; Content Specialist](https://haszno.com/hu/allasok/kulso/831786) – Tenengroup Ltd. – Hungary · **76** · 🆕
 - [Solution Architect](https://haszno.com/hu/allasok/kulso/829788) – MOL Group – Budapest · **82** · 🆕
 - [Operational Excellence Expert](https://haszno.com/hu/allasok/kulso/829787) – MOL Group – Budapest · **84** · 🆕
 - [Group Polyol Sales Operations Support Expert](https://haszno.com/hu/allasok/kulso/829786) – MOL Group – Budapest · **84** · 🆕
@@ -115,6 +117,4 @@
 - [Client Success Associate](https://haszno.com/hu/allasok/kulso/823333) – Swibeco SA – Hungary · **73** · 🆕
 - [Global Category Manager \*](https://haszno.com/hu/allasok/kulso/823334) – Schott Pharma Schweiz AG – Hungary · **70** · 🆕
 - [DevOps Engineer Expert](https://haszno.com/hu/allasok/kulso/823295) – Viseca Payment Services AG – Hungary · **70** · 🆕
-- [Development Engineer](https://haszno.com/hu/allasok/kulso/823356) – Vat Vakuumventile AG – Hungary · **77** · 🆕
-- [Cyber Detect &amp; Respond Advisor](https://haszno.com/hu/allasok/kulso/823296) – Deloitte AG – Hungary · **75** · 🆕
-- … 83 more, marked 🆕 in [the company list](hu/companies.md)
+- … 81 more, marked 🆕 in [the company list](hu/companies.md)

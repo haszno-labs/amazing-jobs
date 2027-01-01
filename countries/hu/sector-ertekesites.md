@@ -1,11 +1,12 @@
 # Sales – Értékesítés · Hungary – Magyarország
 
-440 open jobs · 261 companies · Haszno Score 76/100 · 🆕 10 new in 24 h
+441 open jobs · 261 companies · Haszno Score 76/100 · 🆕 11 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
+- [Ecommerce Optimization &amp; Content Specialist](https://haszno.com/hu/allasok/kulso/831786) – Tenengroup Ltd. – Hungary · **76** · 🆕
 - [Group Polyol Sales Operations Support Expert](https://haszno.com/hu/allasok/kulso/829786) – MOL Group – Budapest · **84** · 🆕
 - [Bolti munkatárs - Wolt Market Buda](https://haszno.com/hu/allasok/kulso/827053) – Wolt – Budapest · **87** · 🆕
 - [Sales Intern](https://haszno.com/hu/allasok/kulso/823332) – Swibeco SA – Hungary · **73** · 🆕
@@ -350,9 +351,9 @@ Haszno Score: **72**/100
 
 ## DEKRA Technology &amp; Services (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Senior Salesforce Developer / IT Architect (B2B Commerce)](https://haszno.com/hu/allasok/kulso/747371) – Budapest · **76**
+- [Senior Salesforce Developer / IT Architect (B2B Commerce)](https://haszno.com/hu/allasok/kulso/747371) – Budapest · **71**
 
 ## Delivery Hero (6)
 
@@ -859,9 +860,9 @@ Haszno Score: **78**/100
 
 ## Kovacs Autoalkatresz Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [E-kereskedelmi operatív munkatárs](https://haszno.com/hu/allasok/kulso/515919) – Szeged · **78**
+- [E-kereskedelmi operatív munkatárs](https://haszno.com/hu/allasok/kulso/515919) – Szeged · **75**
 
 ## Kramp (1)
 
@@ -1069,9 +1070,9 @@ Haszno Score: **73**/100
 
 ## Modivo Hungary Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Részmunkaidős eladó Corvin Plaza Worldbox (f/m)](https://haszno.com/hu/allasok/kulso/678577) – Budapest · **76**
+- [Részmunkaidős eladó Corvin Plaza Worldbox (f/m)](https://haszno.com/hu/allasok/kulso/678577) – Budapest · **74**
 
 ## MOL Group (1)
 
@@ -1304,15 +1305,15 @@ Haszno Score: **82**/100
 
 ## Pro Coffee Gear (1)
 
-Haszno Score: **77**/100
+Haszno Score: **73**/100
 
-- [Marketplace &amp; Merchandising Manager](https://haszno.com/hu/allasok/kulso/442749) – Hungary · remote · **77**
+- [Marketplace &amp; Merchandising Manager](https://haszno.com/hu/allasok/kulso/442749) – Hungary · remote · **73**
 
 ## Pro Futuro Consulting (1)
 
-Haszno Score: **69**/100
+Haszno Score: **65**/100
 
-- [Telesales Hungary](https://haszno.com/hu/allasok/kulso/256395) – Hungary · remote · **69**
+- [Telesales Hungary](https://haszno.com/hu/allasok/kulso/256395) – Hungary · remote · **65**
 
 ## Procter &amp; Gamble (1)
 
@@ -1553,11 +1554,12 @@ Haszno Score: **61**/100
 
 - [Business Development Manager](https://haszno.com/hu/allasok/kulso/816117) – Hungary · **61** · 🆕
 
-## Tenengroup Ltd. (1)
+## Tenengroup Ltd. (2)
 
-Haszno Score: **73**/100
+Haszno Score: **76**/100
 
-- [Ecommerce Optimization &amp; Content Specialist](https://haszno.com/hu/allasok/kulso/811496) – Hungary · **73**
+- [Ecommerce Optimization &amp; Content Specialist](https://haszno.com/hu/allasok/kulso/831786) – Hungary · **76** · 🆕
+- [Ecommerce Optimization &amp; Content Specialist](https://haszno.com/hu/allasok/kulso/811496) – Hungary · **76**
 
 ## Teya (6)
 

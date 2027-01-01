@@ -38,9 +38,9 @@ Haszno Score: **72**/100
 
 ## Agora (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Business Development Manager – Japan (Tokyo)](https://haszno.com/hu/allasok/kulso/680068) – Japan · **65**
+- [Business Development Manager – Japan (Tokyo)](https://haszno.com/hu/allasok/kulso/680068) – Japan · **63**
 
 ## Akamai Technologies (1)
 

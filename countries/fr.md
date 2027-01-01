@@ -166,10 +166,10 @@ Haszno Score: **81**/100
 
 ## Deloitte (3)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
 - [Manager AI Expert F/H](https://haszno.com/hu/allasok/kulso/806642) – Grenoble, Auvergne-Rhône-Alpes, France · **76**
-- [AI Engineer / Scientist confirmé F/H](https://haszno.com/hu/allasok/kulso/760270) – Lyon, Auvergne-Rhône-Alpes, France · **76**
+- [AI Engineer / Scientist confirmé F/H](https://haszno.com/hu/allasok/kulso/760270) – Lyon, Auvergne-Rhône-Alpes, France · **71**
 - [AI Engineer / Scientist confirmé F/H](https://haszno.com/hu/allasok/kulso/702970) – Grenoble, Auvergne-Rhône-Alpes, France · **73**
 
 ## Doctolib (1)
@@ -1112,10 +1112,10 @@ Haszno Score: **70**/100
 
 ## Theodo (2)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
 - [Software Engineer Fullstack Secteur Public - CDI Paris - Theodo GovTech](https://haszno.com/hu/allasok/kulso/786529) – Paris, Île-de-France, France · **76**
-- [Healthcare Software Engineer Fullstack - CDI Paris - Theodo HealthTech](https://haszno.com/hu/allasok/kulso/760272) – Paris, Île-de-France, France · **76**
+- [Healthcare Software Engineer Fullstack - CDI Paris - Theodo HealthTech](https://haszno.com/hu/allasok/kulso/760272) – Paris, Île-de-France, France · **71**
 
 ## ThrustMe (2)
 

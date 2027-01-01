@@ -1,12 +1,13 @@
 # Management – Menedzsment · Hungary – Magyarország
 
-582 open jobs · 364 companies · Haszno Score 76/100 · 🆕 21 new in 24 h
+583 open jobs · 364 companies · Haszno Score 76/100 · 🆕 22 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (21)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (22)
 
 - [Project and Product Cost Analyst](https://haszno.com/hu/allasok/kulso/829934) – KUKA – Taksony · **77** · 🆕
+- [Senior Program Manager](https://haszno.com/hu/allasok/kulso/831785) – HSP Group – Hungary · **75** · 🆕
 - [Operational Excellence Expert](https://haszno.com/hu/allasok/kulso/829787) – MOL Group – Budapest · **84** · 🆕
 - [Digital / Media Manager](https://haszno.com/hu/allasok/kulso/829259) – Opella – Budapest · **78** · 🆕
 - [Manager, Vendor Onboarding Design](https://haszno.com/hu/allasok/kulso/827056) – foodora – Budapest · **78** · 🆕
@@ -931,10 +932,11 @@ Haszno Score: **73**/100
 
 - [ISO Dokumentációs Koordinátor](https://haszno.com/hu/allasok/kulso/744890) – Budapest · **73**
 
-## HSP Group (1)
+## HSP Group (2)
 
-Haszno Score: **98**/100
+Haszno Score: **87**/100
 
+- [Senior Program Manager](https://haszno.com/hu/allasok/kulso/831785) – Hungary · **75** · 🆕
 - [Senior Program Manager](https://haszno.com/hu/allasok/kulso/812698) – Hungary - Remote · **98**
 
 ## Humanfield Kft. (2)
@@ -1219,13 +1221,13 @@ Haszno Score: **75**/100
 
 ## Lpp Hungary Kft. (5)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Csoportvezető Fót új üzlet SINSAY](https://haszno.com/hu/allasok/kulso/794385) – Fót · **85**
 - [Department Manager Szeged RESERVED](https://haszno.com/hu/allasok/kulso/484164) – Szeged · **80**
 - [Shift leader Budapest MOHITO](https://haszno.com/hu/allasok/kulso/375319) – Budapest · **72**
 - [Csoportvezető Salgótarján új üzlet SINSAY](https://haszno.com/hu/allasok/kulso/248628) – Salgótarján · **71**
-- [Csoportvezető Győr új üzletek SINSAY (Győr Ménfőcsanak/Győr Interspar)](https://haszno.com/hu/allasok/kulso/248562) – Győr · **75**
+- [Csoportvezető Győr új üzletek SINSAY (Győr Ménfőcsanak/Győr Interspar)](https://haszno.com/hu/allasok/kulso/248562) – Győr · **71**
 
 ## Lvc Diamond Kft. (1)
 
@@ -2098,9 +2100,9 @@ Haszno Score: **75**/100
 
 ## Tesco Global Zrt. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **80**/100
 
-- [CE CRM Campaign Analyst](https://haszno.com/hu/allasok/kulso/515921) – Budaörs · remote · **83**
+- [CE CRM Campaign Analyst](https://haszno.com/hu/allasok/kulso/515921) – Budaörs · remote · **80**
 
 ## Tessero (2)
 
@@ -2271,9 +2273,9 @@ Haszno Score: **78**/100
 
 ## Velux Magyarország Lkr Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Senior Operations Specialist](https://haszno.com/hu/allasok/kulso/687614) – Sopron · **78**
+- [Senior Operations Specialist](https://haszno.com/hu/allasok/kulso/687614) – Sopron · **76**
 
 ## Veolia (1)
 

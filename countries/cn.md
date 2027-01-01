@@ -1,11 +1,12 @@
 # China – Kína
 
-112 open jobs · 57 companies · Haszno Score 72/100 · 🆕 16 new in 24 h
+113 open jobs · 58 companies · Haszno Score 72/100 · 🆕 17 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
 
+- [Content Manager](https://haszno.com/hu/allasok/kulso/831833) – VT Markets – China · **70** · 🆕
 - [Senior MSL (Home Office, CN)](https://haszno.com/hu/allasok/kulso/827318) – Grifols – China · **73** · 🆕
 - [Lead Engineer (China)](https://haszno.com/hu/allasok/kulso/828999) – Bjak – China · remote · **76** · 🆕
 - [Gas Power China Resource Manager](https://haszno.com/hu/allasok/kulso/827421) – GE Vernova – China · **80** · 🆕
@@ -169,9 +170,9 @@ Haszno Score: **66**/100
 
 ## CENTRIC SOFTWARE INC (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Technical Consultant, Retail Planning](https://haszno.com/hu/allasok/kulso/680043) – China · **78**
+- [Technical Consultant, Retail Planning](https://haszno.com/hu/allasok/kulso/680043) – China · **76**
 
 ## Chainlink Labs (1)
 
@@ -223,12 +224,12 @@ Haszno Score: **80**/100
 
 ## Deloitte (4)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
 - [Delivery Analyst / Consultant （GRC） - Cyber - Global Delivery Center - Chongqing](https://haszno.com/hu/allasok/kulso/806635) – Chongqing, China · **78**
-- [Analyst -Business Tax- Chongqing GDC (107540)](https://haszno.com/hu/allasok/kulso/753163) – Chongqing, China · **80**
+- [Analyst -Business Tax- Chongqing GDC (107540)](https://haszno.com/hu/allasok/kulso/753163) – Chongqing, China · **75**
 - [Analyst （Payroll） - Business Process Solution-GDC -Guangzhou(107296)](https://haszno.com/hu/allasok/kulso/753161) – Guangzhou, Guangdong, China · **73**
-- [Assistant Manager/Manager(AI架构师) - GDC - CQ](https://haszno.com/hu/allasok/kulso/618217) – Chongqing, China · **71**
+- [Assistant Manager/Manager(AI架构师) - GDC - CQ](https://haszno.com/hu/allasok/kulso/618217) – Chongqing, China · **66**
 
 ## Ergomed (1)
 
@@ -346,6 +347,12 @@ Haszno Score: **73**/100
 Haszno Score: **74**/100
 
 - [Artificial Intelligence Engineer](https://haszno.com/hu/allasok/kulso/744243) – Wuhan, Hubei, China · **74**
+
+## VT Markets (1)
+
+Haszno Score: **70**/100
+
+- [Content Manager](https://haszno.com/hu/allasok/kulso/831833) – China · **70** · 🆕
 
 ## Watts Water Technologies (1)
 

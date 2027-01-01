@@ -90,10 +90,10 @@ Haszno Score: **85**/100
 
 ## Velux Magyarország Lkr Kft. (2)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Customer Service Representative - English-speaking](https://haszno.com/hu/allasok/kulso/703526) – Sopron · **78**
-- [Senior Operations Specialist](https://haszno.com/hu/allasok/kulso/687614) – Sopron · **78**
+- [Senior Operations Specialist](https://haszno.com/hu/allasok/kulso/687614) – Sopron · **76**
 
 ## WHC Diák Iskolaszövetkezet (2)
 

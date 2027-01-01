@@ -1,10 +1,24 @@
 # Sweden – Svédország
 
-9,748 open jobs · 2,362 companies · Haszno Score 76/100 · 🆕 231 new in 24 h
+9,759 open jobs · 2,369 companies · Haszno Score 76/100 · 🆕 236 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](se.md) · [2](se-2.md) · **3** · [4](se-4.md)
+
+## Posti Logistics Staffing AB (9)
+
+Haszno Score: **83**/100
+
+- [Truckförare till Utegården](https://haszno.com/hu/allasok/kulso/787442) – Stockholm · **84**
+- [Vi söker truckförare till utlastningen](https://haszno.com/hu/allasok/kulso/787440) – Stockholm · **84**
+- [Lagerarbetare till Returen](https://haszno.com/hu/allasok/kulso/787438) – Stockholm · **84**
+- [Vi söker lagerarbetare till kund i Bålsta](https://haszno.com/hu/allasok/kulso/787434) – Stockholm · **84**
+- [Lagermedarbetare till verksamhet i Mölnlycke](https://haszno.com/hu/allasok/kulso/779949) – Göteborg · **84**
+- [Lastbilsmontör till verksamhet i Göteborg](https://haszno.com/hu/allasok/kulso/779945) – Göteborg · **84**
+- [Motviktsförare sökes till kund i Malmö!](https://haszno.com/hu/allasok/kulso/755623) – Malmö · **84**
+- [Lastbilschaufförer sökes till uppdrag i Göteborg med omnejd](https://haszno.com/hu/allasok/kulso/752622) – Göteborg · **84**
+- [Truckförare med B5-behörighet sökes för heltidsuppdrag](https://haszno.com/hu/allasok/kulso/638925) – Eskilstuna · **73**
 
 ## PostNord Group AB (12)
 
@@ -896,7 +910,7 @@ Haszno Score: **72**/100
 
 ## REGION ÖSTERGÖTLAND (51)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Sjuksköterska till neuromottagningen](https://haszno.com/hu/allasok/kulso/792767) – Linköping · **76**
 - [Vårdadministratör till neurologiska kliniken](https://haszno.com/hu/allasok/kulso/792718) – Norrköping · **76**
@@ -948,7 +962,7 @@ Haszno Score: **73**/100
 - [Arbetsterapeut till Rörelse-och hälsa rehabenheten](https://haszno.com/hu/allasok/kulso/610549) – Linköping · **69**
 - [Sommarjobb - tillfällig legitimation](https://haszno.com/hu/allasok/kulso/610444) – Linköping · **74**
 - [Sommarjobb inom Folktandvården Östergötland](https://haszno.com/hu/allasok/kulso/607301) – Linköping · **74**
-- [USKA/omvårdnadsassistent, sommarvik hälso- och sjukvården](https://haszno.com/hu/allasok/kulso/541341) – Linköping · **74**
+- [USKA/omvårdnadsassistent, sommarvik hälso- och sjukvården](https://haszno.com/hu/allasok/kulso/541341) – Linköping · **71**
 
 ## REGION SKÅNE (99)
 
@@ -1264,7 +1278,7 @@ Haszno Score: **71**/100
 - [Enhetschef till Sjukhuset Arvika](https://haszno.com/hu/allasok/kulso/632577) – Arvika · **69**
 - [Lärare inom skoglig utbildning, Klarälvdalens folkhögskola](https://haszno.com/hu/allasok/kulso/632543) – Torsby · **69**
 - [Sjuksköterska till Akuten i Arvika](https://haszno.com/hu/allasok/kulso/632522) – Arvika · **69**
-- [Liggande sjuktransport, Ambulanssjukvård Värmland, sommarvikariat 2027](https://haszno.com/hu/allasok/kulso/541358) – Karlstad · **74**
+- [Liggande sjuktransport, Ambulanssjukvård Värmland, sommarvikariat 2027](https://haszno.com/hu/allasok/kulso/541358) – Karlstad · **71**
 
 ## REGION VÄSTERBOTTEN (11)
 
@@ -2080,9 +2094,9 @@ Haszno Score: **67**/100
 
 Haszno Score: **75**/100
 
-- [Drift och jour av Linuxsystem (SRE/DevOps)](https://haszno.com/hu/allasok/kulso/812160) – Stockholm · **78** · 🆕
-- [SRE/DevOps\: Drift av Linuxsystem (heltid, Stockholm)](https://haszno.com/hu/allasok/kulso/812159) – Stockholm · **78** · 🆕
-- [Extrajobb på distans utanför kontorstid\: Jour av Linuxsystem (SRE/DevOps)](https://haszno.com/hu/allasok/kulso/812158) – Sweden · **70** · 🆕
+- [Drift och jour av Linuxsystem (SRE/DevOps)](https://haszno.com/hu/allasok/kulso/812160) – Stockholm · **78**
+- [SRE/DevOps\: Drift av Linuxsystem (heltid, Stockholm)](https://haszno.com/hu/allasok/kulso/812159) – Stockholm · **78**
+- [Extrajobb på distans utanför kontorstid\: Jour av Linuxsystem (SRE/DevOps)](https://haszno.com/hu/allasok/kulso/812158) – Sweden · **70**
 
 ## Scan Sverige AB (1)
 
@@ -2224,10 +2238,10 @@ Haszno Score: **67**/100
 
 ## Segelstrand, Anton (2)
 
-Haszno Score: **60**/100
+Haszno Score: **59**/100
 
 - [Telefonförsäljare (B2B) distans](https://haszno.com/hu/allasok/kulso/789311) – Sweden · **62**
-- [Affärsutvecklare (B2B-telefonförsäljning, 100 % distans)](https://haszno.com/hu/allasok/kulso/677955) – Sweden · **57**
+- [Affärsutvecklare (B2B-telefonförsäljning, 100 % distans)](https://haszno.com/hu/allasok/kulso/677955) – Sweden · **55**
 
 ## Segerbergs Svets &amp; Mekanik AB (1)
 
@@ -2493,7 +2507,7 @@ Haszno Score: **82**/100
 
 Haszno Score: **75**/100
 
-- [Trädgårdsarbetare och utemiljöskötare extraarbete](https://haszno.com/hu/allasok/kulso/812155) – Borås · **75** · 🆕
+- [Trädgårdsarbetare och utemiljöskötare extraarbete](https://haszno.com/hu/allasok/kulso/812155) – Borås · **75**
 
 ## Sjuhäradsbygdens Assistansservice AB (1)
 
@@ -2629,10 +2643,11 @@ Haszno Score: **78**/100
 - [Busschaufför till Skellefteå buss - extra vid behov](https://haszno.com/hu/allasok/kulso/636588) – Skellefteå · **80**
 - [Busschaufförer till Skellefteå buss](https://haszno.com/hu/allasok/kulso/636572) – Skellefteå · **75**
 
-## Skellefteå kommun (7)
+## Skellefteå kommun (8)
 
 Haszno Score: **72**/100
 
+- [Förvaltare med inriktning mot lokaler och avtal](https://haszno.com/hu/allasok/kulso/831020) – Skellefteå · **76** · 🆕
 - [Arbetsterapeut till rehabenheten](https://haszno.com/hu/allasok/kulso/747947) – Skellefteå · **76**
 - [Sommarjobb, enhetschefer vård och omsorg](https://haszno.com/hu/allasok/kulso/701685) – Skellefteå · **71**
 - [Sommarjobb för sjuksköterskestudenter och erfarna undersköterskor](https://haszno.com/hu/allasok/kulso/701461) – Skellefteå · **71**
@@ -2840,9 +2855,9 @@ Haszno Score: **70**/100
 
 ## Social och pedagogisk utveckling Sverige AB (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Sveriges trevligaste assistansjobb](https://haszno.com/hu/allasok/kulso/677953) – Lund · **72**
+- [Sveriges trevligaste assistansjobb](https://haszno.com/hu/allasok/kulso/677953) – Lund · **70**
 
 ## Socialstyrelsen (4)
 
@@ -2935,7 +2950,7 @@ Haszno Score: **73**/100
 - [LSS-handläggare för barn till vård- och omsorgskontoret](https://haszno.com/hu/allasok/kulso/745660) – Sollentuna · **76**
 - [Livsmedelsinspektör med inriktning livsmedelskontroll och alkoholtillsyn](https://haszno.com/hu/allasok/kulso/633144) – Sollentuna · **69**
 - [Medarbetare inom bibliotekets seniorverksamhet](https://haszno.com/hu/allasok/kulso/632685) – Sollentuna · **69**
-- [Timvikarier till Tegelhagens skola](https://haszno.com/hu/allasok/kulso/541425) – Sollentuna · **69**
+- [Timvikarier till Tegelhagens skola](https://haszno.com/hu/allasok/kulso/541425) – Sollentuna · **66**
 
 ## Sollidens Slott AB (1)
 

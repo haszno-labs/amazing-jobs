@@ -1,11 +1,13 @@
 # South Africa – Dél-afrikai Köztársaság
 
-38 open jobs · 23 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+40 open jobs · 23 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [HR Generalist](https://haszno.com/hu/allasok/kulso/831901) – ReWorks Solutions – South Africa · **75** · 🆕
+- [Accounts Payable Specialist](https://haszno.com/hu/allasok/kulso/831937) – ReWorks Solutions – South Africa · **75** · 🆕
 - [Sr Solution Consultant](https://haszno.com/hu/allasok/kulso/827338) – ACI Worldwide – South Africa · **75** · 🆕
 - [Authorizations Specialist](https://haszno.com/hu/allasok/kulso/827343) – ReWorks Solutions – South Africa · **75** · 🆕
 - [(Fluent English) Customer Support Consultant, SaaS](https://haszno.com/hu/allasok/kulso/827418) – SupportYourApp – South Africa · **77** · 🆕
@@ -127,10 +129,12 @@ Haszno Score: **73**/100
 
 - [Clinical Account Learning Lead, South Africa](https://haszno.com/hu/allasok/kulso/680153) – South Africa · **73**
 
-## ReWorks Solutions (6)
+## ReWorks Solutions (8)
 
 Haszno Score: **74**/100
 
+- [Accounts Payable Specialist](https://haszno.com/hu/allasok/kulso/831937) – South Africa · **75** · 🆕
+- [HR Generalist](https://haszno.com/hu/allasok/kulso/831901) – South Africa · **75** · 🆕
 - [Authorizations Specialist](https://haszno.com/hu/allasok/kulso/827343) – South Africa · **75** · 🆕
 - [Data Entry Specialist](https://haszno.com/hu/allasok/kulso/798376) – South Africa · **75**
 - [Pharmacy Technician](https://haszno.com/hu/allasok/kulso/793645) – South Africa · **75**

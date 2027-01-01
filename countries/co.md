@@ -295,9 +295,9 @@ Haszno Score: **80**/100
 
 ## Sweat Pants Agency (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Paid Search Strategist, DTC eCommerce](https://haszno.com/hu/allasok/kulso/798493) – Colombia · **73**
+- [Paid Search Strategist, DTC eCommerce](https://haszno.com/hu/allasok/kulso/798493) – Colombia · **75**
 
 ## Sweetcarolinatravels (3)
 

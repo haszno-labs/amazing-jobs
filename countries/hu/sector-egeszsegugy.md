@@ -163,9 +163,9 @@ Haszno Score: **72**/100
 
 ## Cogstate (1)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Consulting Psychologist - Hungarian Fluency](https://haszno.com/hu/allasok/kulso/601700) – Hungary · remote · **78**
+- [Consulting Psychologist - Hungarian Fluency](https://haszno.com/hu/allasok/kulso/601700) – Hungary · remote · **80**
 
 ## Czinkóczky Implant Központ (1)
 
@@ -257,9 +257,9 @@ Haszno Score: **75**/100
 
 ## Humanfield Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **66**/100
 
-- [Egészségügyi Szolgáltatásvezető](https://haszno.com/hu/allasok/kulso/248653) – Hungary · **70**
+- [Egészségügyi Szolgáltatásvezető](https://haszno.com/hu/allasok/kulso/248653) – Hungary · **66**
 
 ## Indero (1)
 

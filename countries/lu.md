@@ -1,6 +1,6 @@
 # Luxembourg – Luxemburg
 
-166 open jobs · 18 companies · Haszno Score 75/100 · 🆕 7 new in 24 h
+165 open jobs · 17 companies · Haszno Score 75/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -109,15 +109,9 @@ Haszno Score: **78**/100
 - [Senior Account Executive](https://haszno.com/hu/allasok/kulso/662725) – Luxemburg · **78**
 - [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/662724) – Luxemburg · **78**
 
-## Deloitte (1)
-
-Haszno Score: **56**/100
-
-- [RPA and UiPath Agentic Automation Engineer](https://haszno.com/hu/allasok/kulso/586390) – Luxembourg · **56**
-
 ## Ferrero International S.A. (36)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Group Customs](https://haszno.com/hu/allasok/kulso/820594) – Luxemburg · **78** · 🆕
 - [Media Relations Specialist](https://haszno.com/hu/allasok/kulso/820583) – Luxemburg · **78** · 🆕
@@ -128,7 +122,7 @@ Haszno Score: **75**/100
 - [INTERNSHIP Area Operating Planning - Control Tower…](https://haszno.com/hu/allasok/kulso/680708) – Luxemburg · **78**
 - [Junior Digital Shelf &amp; Agentic commerce (6 months…](https://haszno.com/hu/allasok/kulso/618091) – Luxemburg · **68**
 - [Region Africa &amp; Levante Administration Specialist (12…](https://haszno.com/hu/allasok/kulso/617698) – Luxemburg · **75**
-- [Supply Chain Digital Transformation Manager](https://haszno.com/hu/allasok/kulso/617696) – Luxemburg · **68**
+- [Supply Chain Digital Transformation Manager](https://haszno.com/hu/allasok/kulso/617696) – Luxemburg · **63**
 - [INTERNSHIP Project Coordination &amp; Supplier Risk Management…](https://haszno.com/hu/allasok/kulso/614132) – Luxemburg · **73**
 - [Pricing Business Analyst](https://haszno.com/hu/allasok/kulso/612353) – Luxemburg · **76**
 - [Global Category Development Specialist - Chocolate…](https://haszno.com/hu/allasok/kulso/612350) – Luxemburg · **71**

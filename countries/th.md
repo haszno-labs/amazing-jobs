@@ -1,11 +1,12 @@
 # Thailand – Thaiföld
 
-31 open jobs · 14 companies · Haszno Score 75/100 · 🆕 12 new in 24 h
+32 open jobs · 15 companies · Haszno Score 75/100 · 🆕 13 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
 
+- [Security Project Engineer - Data Centres](https://haszno.com/hu/allasok/kulso/831845) – JLL – Thailand · **77** · 🆕
 - [Lead Engineer (Thailand)](https://haszno.com/hu/allasok/kulso/828998) – Bjak – Thailand · remote · **76** · 🆕
 - [Technical Product Lead - AI Investing](https://haszno.com/hu/allasok/kulso/822549) – Bjak – Thailand · **80** · 🆕
 - [Product Owner, Technical - AI Finance](https://haszno.com/hu/allasok/kulso/822559) – Bjak – Thailand · **80** · 🆕
@@ -76,6 +77,12 @@ Haszno Score: **80**/100
 Haszno Score: **70**/100
 
 - [Asia Manager](https://haszno.com/hu/allasok/kulso/763134) – Thailand · **70**
+
+## JLL (1)
+
+Haszno Score: **77**/100
+
+- [Security Project Engineer - Data Centres](https://haszno.com/hu/allasok/kulso/831845) – Thailand · **77** · 🆕
 
 ## NOUS AI, Inc. (1)
 

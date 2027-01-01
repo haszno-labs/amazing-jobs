@@ -1,14 +1,12 @@
 # Székesfehérvár · Hungary – Magyarország
 
-86 open jobs · 55 companies · Haszno Score 78/100 · 🆕 3 new in 24 h
+86 open jobs · 55 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Prés folyamatirányító](https://haszno.com/hu/allasok/kulso/827055) – Norsk Hydro – Székesfehérvár · **85** · 🆕
-- [Electrical Technician](https://haszno.com/hu/allasok/kulso/812680) – GRUNDFOS – Székesfehérvár · **78** · 🆕
-- [DuraBright lab technician](https://haszno.com/hu/allasok/kulso/812678) – Howmet Aerospace – Székesfehérvár · **80** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -106,7 +104,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **78**/100
 
-- [Electrical Technician](https://haszno.com/hu/allasok/kulso/812680) – Székesfehérvár · **78** · 🆕
+- [Electrical Technician](https://haszno.com/hu/allasok/kulso/812680) – Székesfehérvár · **78**
 
 ## Grundfos Pumps (1)
 
@@ -125,7 +123,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **74**/100
 
-- [DuraBright lab technician](https://haszno.com/hu/allasok/kulso/812678) – Székesfehérvár · **80** · 🆕
+- [DuraBright lab technician](https://haszno.com/hu/allasok/kulso/812678) – Székesfehérvár · **80**
 - [Folyamatfelelős](https://haszno.com/hu/allasok/kulso/745762) – Székesfehérvár · **75**
 - [Gépjárműszerelő](https://haszno.com/hu/allasok/kulso/694406) – Székesfehérvár · **68**
 - [Vízműkezelő](https://haszno.com/hu/allasok/kulso/620215) – Székesfehérvár · **71**

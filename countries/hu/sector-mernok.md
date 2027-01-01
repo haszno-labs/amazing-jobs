@@ -1,10 +1,10 @@
 # Engineering – Mérnöki munka · Hungary – Magyarország
 
-255 open jobs · 175 companies · Haszno Score 77/100 · 🆕 13 new in 24 h
+255 open jobs · 175 companies · Haszno Score 77/100 · 🆕 11 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
 - [R&amp;D Engineer Core Components](https://haszno.com/hu/allasok/kulso/823343) – Sensirion AG – Hungary · **77** · 🆕
 - [Intern Reliability Gas Sensors](https://haszno.com/hu/allasok/kulso/823344) – Sensirion AG – Hungary · **77** · 🆕
@@ -17,8 +17,6 @@
 - [Development Engineer - Embedded Systems](https://haszno.com/hu/allasok/kulso/823355) – Vat Vakuumventile AG – Hungary · **77** · 🆕
 - [Development Engineer](https://haszno.com/hu/allasok/kulso/823356) – Vat Vakuumventile AG – Hungary · **77** · 🆕
 - [EHS gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/823276) – Mind-Diák Iskolaszövetkezet – Fuzesgyarmat · **85** · 🆕
-- [Electrical Technician](https://haszno.com/hu/allasok/kulso/812680) – GRUNDFOS – Székesfehérvár · **78** · 🆕
-- [DuraBright lab technician](https://haszno.com/hu/allasok/kulso/812678) – Howmet Aerospace – Székesfehérvár · **80** · 🆕
 
 ## Adecco Kft. (2)
 
@@ -406,7 +404,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **78**/100
 
-- [Electrical Technician](https://haszno.com/hu/allasok/kulso/812680) – Székesfehérvár · **78** · 🆕
+- [Electrical Technician](https://haszno.com/hu/allasok/kulso/812680) – Székesfehérvár · **78**
 
 ## Grundfos Pumps (1)
 
@@ -460,7 +458,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **80**/100
 
-- [DuraBright lab technician](https://haszno.com/hu/allasok/kulso/812678) – Székesfehérvár · **80** · 🆕
+- [DuraBright lab technician](https://haszno.com/hu/allasok/kulso/812678) – Székesfehérvár · **80**
 
 ## Howmet Kofem Kft. Kerektermekgyar (1)
 
@@ -1126,10 +1124,10 @@ Haszno Score: **77**/100
 
 ## Wizz Air (2)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
 - [Talent Pool - Operations - Aviation Safety and Security](https://haszno.com/hu/allasok/kulso/783361) – Budapest · **78**
-- [Talent Pool - Operations - Engineering in Aviation](https://haszno.com/hu/allasok/kulso/760253) – Budapest · **78**
+- [Talent Pool - Operations - Engineering in Aviation](https://haszno.com/hu/allasok/kulso/760253) – Budapest · **73**
 
 ## Xeronext Kft. (1)
 

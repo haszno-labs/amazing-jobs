@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,644 open jobs · 1,086 companies · Haszno Score 77/100 · 🆕 41 new in 24 h
+4,658 open jobs · 1,091 companies · Haszno Score 77/100 · 🆕 53 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -385,9 +385,9 @@ Haszno Score: **79**/100
 
 ## Return on Investment Ltd (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Senior Software Developer](https://haszno.com/hu/allasok/kulso/680057) – United Kingdom · **73**
+- [Senior Software Developer](https://haszno.com/hu/allasok/kulso/680057) – United Kingdom · **71**
 
 ## Revalize (1)
 
@@ -397,9 +397,9 @@ Haszno Score: **73**/100
 
 ## RGB Recruitment (4)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
-- [Senior Design Manager Temporary Works](https://haszno.com/hu/allasok/kulso/785863) – Bristol · **76**
+- [Senior Design Manager Temporary Works](https://haszno.com/hu/allasok/kulso/785863) – Bristol · **73**
 - [Working Site Supervisor](https://haszno.com/hu/allasok/kulso/606238) – Okehampton · **72**
 - [Principal Civil Engineer](https://haszno.com/hu/allasok/kulso/557301) – Longbridge · **71**
 - [Principal Civil Engineer](https://haszno.com/hu/allasok/kulso/557298) – Bristol · **69**
@@ -699,10 +699,11 @@ Haszno Score: **77**/100
 - [Senior Media Planner](https://haszno.com/hu/allasok/kulso/612394) – London · **76**
 - [Principal Architect (Salesforce) - Enterprise level](https://haszno.com/hu/allasok/kulso/611996) – London · **76**
 
-## Samsara (11)
+## Samsara (12)
 
 Haszno Score: **74**/100
 
+- [Mid-Market Sales Engineer](https://haszno.com/hu/allasok/kulso/831752) – United Kingdom · **77** · 🆕
 - [Senior Sales Engineer - Enterprise UK&amp;I](https://haszno.com/hu/allasok/kulso/776550) – United Kingdom · remote · **80**
 - [Senior Sales Engineer - UK](https://haszno.com/hu/allasok/kulso/776549) – United Kingdom · remote · **80**
 - [Staff Engineer - Telematics](https://haszno.com/hu/allasok/kulso/706250) – United Kingdom · remote · **78**
@@ -749,9 +750,9 @@ Haszno Score: **74**/100
 
 ## SchoolGrid (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Finance Director (Remote UK)](https://haszno.com/hu/allasok/kulso/680074) – United Kingdom · **65**
+- [Finance Director (Remote UK)](https://haszno.com/hu/allasok/kulso/680074) – United Kingdom · **63**
 
 ## Scopely (1)
 
@@ -1217,9 +1218,9 @@ Haszno Score: **68**/100
 
 ## Sweat Pants Agency (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Media Buyer / Creative Strategist](https://haszno.com/hu/allasok/kulso/827332) – United Kingdom · **73** · 🆕
+- [Media Buyer / Creative Strategist](https://haszno.com/hu/allasok/kulso/827332) – United Kingdom · **75** · 🆕
 
 ## Sweetcarolinatravels (7)
 
@@ -1239,6 +1240,13 @@ Haszno Score: **72**/100
 
 - [Sales Development Representative - EMEA](https://haszno.com/hu/allasok/kulso/665662) – United Kingdom · remote · **76**
 - [Sales Development Representative - EMEA](https://haszno.com/hu/allasok/kulso/631312) – United Kingdom · **68**
+
+## Sygnia Consulting Ltd. (2)
+
+Haszno Score: **81**/100
+
+- [Incident Response Team Lead](https://haszno.com/hu/allasok/kulso/831897) – United Kingdom · **81** · 🆕
+- [Incident Response Expert](https://haszno.com/hu/allasok/kulso/831776) – United Kingdom · **81** · 🆕
 
 ## Syneos Health India Private Limited (1)
 
@@ -2561,11 +2569,11 @@ Haszno Score: **84**/100
 
 ## YourRecruit Ltd (4)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
 - [People Manager - TEMP](https://haszno.com/hu/allasok/kulso/820660) – Redhill · **79**
 - [Part-time Office Administrator - TEMP](https://haszno.com/hu/allasok/kulso/806091) – Caterham · **81**
-- [Finance Assistant - Part-time/Temp](https://haszno.com/hu/allasok/kulso/785862) – Whyteleafe · **82**
+- [Finance Assistant - Part-time/Temp](https://haszno.com/hu/allasok/kulso/785862) – Whyteleafe · **79**
 - [Lettings Negotiator - Part-time](https://haszno.com/hu/allasok/kulso/612189) – Caterham · **84**
 
 ## Zachary Daniels (24)

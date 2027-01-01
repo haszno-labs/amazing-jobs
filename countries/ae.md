@@ -1,13 +1,21 @@
 # United Arab Emirates – Egyesült Arab Emírségek
 
-34 open jobs · 30 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+36 open jobs · 32 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Business Development Manager](https://haszno.com/hu/allasok/kulso/831758) – Colab – United Arab Emirates · **70** · 🆕
+- [ADIA Lab Quantitative Graduate Internship](https://haszno.com/hu/allasok/kulso/831796) – Abu Dhabi Investment Authority – United Arab Emirates · **70** · 🆕
 - [Executive Assistant](https://haszno.com/hu/allasok/kulso/827432) – Bybit – United Arab Emirates · **80** · 🆕
 - [AVP - CRM &amp; Cognitive Technology](https://haszno.com/hu/allasok/kulso/817760) – Talents Tide – United Arab Emirates · **70** · 🆕
+
+## Abu Dhabi Investment Authority (1)
+
+Haszno Score: **70**/100
+
+- [ADIA Lab Quantitative Graduate Internship](https://haszno.com/hu/allasok/kulso/831796) – United Arab Emirates · **70** · 🆕
 
 ## AE Studio (1)
 
@@ -63,6 +71,12 @@ Haszno Score: **84**/100
 Haszno Score: **78**/100
 
 - [Forward Deployed Engineer, Agentic Platform](https://haszno.com/hu/allasok/kulso/807936) – Dubai, United Arab Emirates · remote · **78**
+
+## Colab (1)
+
+Haszno Score: **70**/100
+
+- [Business Development Manager](https://haszno.com/hu/allasok/kulso/831758) – United Arab Emirates · **70** · 🆕
 
 ## Core42 (1)
 

@@ -1,6 +1,6 @@
 # Latvia – Lettország
 
-704 open jobs · 215 companies · Haszno Score 61/100
+702 open jobs · 215 companies · Haszno Score 61/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1051,9 +1051,9 @@ Haszno Score: **62**/100
 - [Metodiķis](https://haszno.com/hu/allasok/kulso/614932) – Daugavpils · **62**
 - [Koncertmeistars](https://haszno.com/hu/allasok/kulso/614931) – Daugavpils · **62**
 
-## Reģ. Nr. 90000067986 (13)
+## Reģ. Nr. 90000067986 (12)
 
-Haszno Score: **63**/100
+Haszno Score: **64**/100
 
 - [Metodiķis](https://haszno.com/hu/allasok/kulso/810837) – Rīga · **66**
 - [Apkopējs](https://haszno.com/hu/allasok/kulso/810836) – Rīga · **66**
@@ -1064,7 +1064,6 @@ Haszno Score: **63**/100
 - [Pirmsskolas izglītības skolotājs](https://haszno.com/hu/allasok/kulso/614928) – Zaķumuiža · **64**
 - [Vispārējās pamatizglītības skolotājs](https://haszno.com/hu/allasok/kulso/614927) – Zaķumuiža · **64**
 - [Izglītības darba speciālists](https://haszno.com/hu/allasok/kulso/614926) – Rīga · **64**
-- [Teritorijas plānotājs](https://haszno.com/hu/allasok/kulso/614925) – Ulbroka · **54**
 - [Telpiskās attīstības plānotājs](https://haszno.com/hu/allasok/kulso/614924) – Ulbroka · **64**
 - [Skolotājs logopēds](https://haszno.com/hu/allasok/kulso/589608) – Langstiņi · **61**
 - [Vadītāja vietnieks /direktora vietnieks /izpilddirektors (izglītības jomā)](https://haszno.com/hu/allasok/kulso/589403) – Ropaži · **61**
@@ -1442,13 +1441,12 @@ Haszno Score: **59**/100
 
 - [Juriskonsults](https://haszno.com/hu/allasok/kulso/653428) – Rīga · **59**
 
-## Reģ. Nr. 90002056972 (3)
+## Reģ. Nr. 90002056972 (2)
 
-Haszno Score: **55**/100
+Haszno Score: **59**/100
 
 - [Vecākais lietvedis](https://haszno.com/hu/allasok/kulso/635933) – Rīga · **62**
 - [Vecākais lietvedis](https://haszno.com/hu/allasok/kulso/589807) – Rīga · **55**
-- [Vecākais lietvedis](https://haszno.com/hu/allasok/kulso/589739) – Liepāja · **49**
 
 ## Reģ. Nr. 90002064522 (1)
 

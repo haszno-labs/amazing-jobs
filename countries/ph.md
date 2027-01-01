@@ -1,11 +1,14 @@
 # Philippines – Fülöp-szigetek
 
-207 open jobs · 107 companies · Haszno Score 74/100 · 🆕 11 new in 24 h
+210 open jobs · 109 companies · Haszno Score 74/100 · 🆕 14 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
 
+- [Principal Mining Engineer (Australian Mining Experience)](https://haszno.com/hu/allasok/kulso/831755) – Remote Employee PH – Philippines · **70** · 🆕
+- [Commercial Finance Analyst](https://haszno.com/hu/allasok/kulso/831801) – Stranger Soccer – Philippines · **75** · 🆕
+- [Japanese OPI\\VRI Medical Interpretation Vacancy](https://haszno.com/hu/allasok/kulso/831823) – AsiaLocalize – Philippines · **77** · 🆕
 - [Manhattan OMS Production Support Specialist (L1/L2)](https://haszno.com/hu/allasok/kulso/827323) – Brixio – Philippines · **70** · 🆕
 - [Product Manager - AI Finance](https://haszno.com/hu/allasok/kulso/822540) – Bjak – Philippines · **80** · 🆕
 - [Technical Product Lead - AI Investing](https://haszno.com/hu/allasok/kulso/822572) – Bjak – Philippines · **80** · 🆕
@@ -56,6 +59,12 @@ Haszno Score: **72**/100
 
 - [Executive/Admin Assistant](https://haszno.com/hu/allasok/kulso/782876) – Philippines · **75**
 - [Senior Software Engineer / Solutions Architect](https://haszno.com/hu/allasok/kulso/643321) – Philippines · **68**
+
+## AsiaLocalize (1)
+
+Haszno Score: **77**/100
+
+- [Japanese OPI\\VRI Medical Interpretation Vacancy](https://haszno.com/hu/allasok/kulso/831823) – Philippines · **77** · 🆕
 
 ## AtlasBrands (1)
 
@@ -136,9 +145,9 @@ Haszno Score: **70**/100
 
 ## CatalyzeX (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Customer Service &amp; Scheduling Concierge \| Remote, PH](https://haszno.com/hu/allasok/kulso/680042) – Philippines · **65**
+- [Customer Service &amp; Scheduling Concierge \| Remote, PH](https://haszno.com/hu/allasok/kulso/680042) – Philippines · **63**
 
 ## Circle of Greatness (1)
 
@@ -525,6 +534,12 @@ Haszno Score: **65**/100
 
 - [IAM Tester](https://haszno.com/hu/allasok/kulso/652728) – Philippines · **65**
 
+## Remote Employee PH (1)
+
+Haszno Score: **70**/100
+
+- [Principal Mining Engineer (Australian Mining Experience)](https://haszno.com/hu/allasok/kulso/831755) – Philippines · **70** · 🆕
+
 ## Remote Raven (2)
 
 Haszno Score: **68**/100
@@ -628,10 +643,11 @@ Haszno Score: **70**/100
 
 - [Lead Digital Commerce Architect](https://haszno.com/hu/allasok/kulso/788387) – Philippines · **70**
 
-## Stranger Soccer (1)
+## Stranger Soccer (2)
 
 Haszno Score: **75**/100
 
+- [Commercial Finance Analyst](https://haszno.com/hu/allasok/kulso/831801) – Philippines · **75** · 🆕
 - [Specialist, Operations](https://haszno.com/hu/allasok/kulso/783754) – Philippines · **75**
 
 ## Study.com (2)

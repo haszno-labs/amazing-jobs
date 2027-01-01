@@ -34,10 +34,10 @@ Haszno Score: **78**/100
 
 ## Faerch Hungary Kft. (3)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
-- [Nyomdagép kezelő](https://haszno.com/hu/allasok/kulso/678670) – Szombathely · **78**
-- [Műszakvezető](https://haszno.com/hu/allasok/kulso/678669) – Szombathely · **78**
+- [Nyomdagép kezelő](https://haszno.com/hu/allasok/kulso/678670) – Szombathely · **76**
+- [Műszakvezető](https://haszno.com/hu/allasok/kulso/678669) – Szombathely · **76**
 - [HR coordinator](https://haszno.com/hu/allasok/kulso/507789) – Szombathely · **78**
 
 ## Furge Diak Iskolaszövetkezet (2)

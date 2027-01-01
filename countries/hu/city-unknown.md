@@ -445,9 +445,9 @@ Haszno Score: **80**/100
 
 ## Cogstate (1)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Consulting Psychologist - Hungarian Fluency](https://haszno.com/hu/allasok/kulso/601700) – Hungary · remote · **78**
+- [Consulting Psychologist - Hungarian Fluency](https://haszno.com/hu/allasok/kulso/601700) – Hungary · remote · **80**
 
 ## Colibri Kft. (1)
 
@@ -922,7 +922,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **70**/100
 
-- [Építésvezető](https://haszno.com/hu/allasok/kulso/823252) – Hungary · **70** · 🆕
+- [Építésvezető](https://haszno.com/hu/allasok/kulso/823252) – Hungary · **70**
 
 ## HR Energy Recruitment Agency (1)
 
@@ -930,10 +930,11 @@ Haszno Score: **75**/100
 
 - [Sales Representative (Hungary)](https://haszno.com/hu/allasok/kulso/499694) – Hungary · remote · **75**
 
-## HSP Group (1)
+## HSP Group (2)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
+- [Senior Program Manager](https://haszno.com/hu/allasok/kulso/831785) – Hungary · **75** · 🆕
 - [Senior Global Service Associate - Legal Entity Management](https://haszno.com/hu/allasok/kulso/812677) – Hungary · remote · **79**
 
 ## Huawei Technologies Hungary Kft. (1)
@@ -956,14 +957,14 @@ Haszno Score: **70**/100
 
 ## Humanfield Kft. (7)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Területi képviselő (Dunántúl)](https://haszno.com/hu/allasok/kulso/769654) – Hungary · **80**
 - [Szarvasmarha szakmai menedzser](https://haszno.com/hu/allasok/kulso/769653) – Hungary · **80**
 - [AI Security Expert](https://haszno.com/hu/allasok/kulso/467408) – Hungary · **70**
 - [NPI projektmenedzser](https://haszno.com/hu/allasok/kulso/324261) – Hungary · **75**
 - [NPI Mérnök](https://haszno.com/hu/allasok/kulso/276507) – Hungary · **75**
-- [Egészségügyi Szolgáltatásvezető](https://haszno.com/hu/allasok/kulso/248653) – Hungary · **70**
+- [Egészségügyi Szolgáltatásvezető](https://haszno.com/hu/allasok/kulso/248653) – Hungary · **66**
 - [MES mérnök](https://haszno.com/hu/allasok/kulso/234158) – Hungary · **66**
 
 ## Hustler Marketing (1)
@@ -1720,15 +1721,15 @@ Haszno Score: **71**/100
 
 ## Pro Coffee Gear (1)
 
-Haszno Score: **77**/100
+Haszno Score: **73**/100
 
-- [Marketplace &amp; Merchandising Manager](https://haszno.com/hu/allasok/kulso/442749) – Hungary · remote · **77**
+- [Marketplace &amp; Merchandising Manager](https://haszno.com/hu/allasok/kulso/442749) – Hungary · remote · **73**
 
 ## Pro Futuro Consulting (1)
 
-Haszno Score: **69**/100
+Haszno Score: **65**/100
 
-- [Telesales Hungary](https://haszno.com/hu/allasok/kulso/256395) – Hungary · remote · **69**
+- [Telesales Hungary](https://haszno.com/hu/allasok/kulso/256395) – Hungary · remote · **65**
 
 ## Prodiák Iskolaszövetkezet (2)
 
@@ -2088,11 +2089,12 @@ Haszno Score: **61**/100
 
 - [Business Development Manager](https://haszno.com/hu/allasok/kulso/816117) – Hungary · **61** · 🆕
 
-## Tenengroup Ltd. (1)
+## Tenengroup Ltd. (2)
 
-Haszno Score: **73**/100
+Haszno Score: **76**/100
 
-- [Ecommerce Optimization &amp; Content Specialist](https://haszno.com/hu/allasok/kulso/811496) – Hungary · **73**
+- [Ecommerce Optimization &amp; Content Specialist](https://haszno.com/hu/allasok/kulso/831786) – Hungary · **76** · 🆕
+- [Ecommerce Optimization &amp; Content Specialist](https://haszno.com/hu/allasok/kulso/811496) – Hungary · **76**
 
 ## teraleads (1)
 

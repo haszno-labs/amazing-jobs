@@ -181,9 +181,9 @@ Haszno Score: **70**/100
 
 ## Futurewhiz (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Tutor](https://haszno.com/hu/allasok/kulso/680040) – Netherlands · **65**
+- [Tutor](https://haszno.com/hu/allasok/kulso/680040) – Netherlands · **63**
 
 ## GitLab (3)
 

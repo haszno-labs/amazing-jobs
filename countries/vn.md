@@ -1,11 +1,13 @@
 # Vietnam – Vietnám
 
-23 open jobs · 13 companies · Haszno Score 74/100 · 🆕 5 new in 24 h
+25 open jobs · 15 companies · Haszno Score 74/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
+- [UX Designer (HCMC)](https://haszno.com/hu/allasok/kulso/831828) – Second Talent – Vietnam · **70** · 🆕
+- [Experienced Hmong Interpreter](https://haszno.com/hu/allasok/kulso/831871) – AsiaLocalize – Vietnam · **77** · 🆕
 - [Lead Engineer (Vietnam)](https://haszno.com/hu/allasok/kulso/828997) – Bjak – Vietnam · remote · **76** · 🆕
 - [Technical Product Lead - AI Investing](https://haszno.com/hu/allasok/kulso/822596) – Bjak – Vietnam · **80** · 🆕
 - [Product Lead - AI Finance](https://haszno.com/hu/allasok/kulso/822645) – Bjak – Vietnam · **80** · 🆕
@@ -23,6 +25,12 @@ Haszno Score: **71**/100
 Haszno Score: **78**/100
 
 - [Senior Quality Specialist, Training](https://haszno.com/hu/allasok/kulso/783710) – Vietnam · **78**
+
+## AsiaLocalize (1)
+
+Haszno Score: **77**/100
+
+- [Experienced Hmong Interpreter](https://haszno.com/hu/allasok/kulso/831871) – Vietnam · **77** · 🆕
 
 ## Binance (1)
 
@@ -93,6 +101,12 @@ Haszno Score: **73**/100
 Haszno Score: **70**/100
 
 - [Delivery Manager (Datacenter Field Services) - Vietnam](https://haszno.com/hu/allasok/kulso/662160) – Vietnam · **70**
+
+## Second Talent (1)
+
+Haszno Score: **70**/100
+
+- [UX Designer (HCMC)](https://haszno.com/hu/allasok/kulso/831828) – Vietnam · **70** · 🆕
 
 ## YCP (1)
 

@@ -1,6 +1,6 @@
 # IT · Hungary – Magyarország
 
-377 open jobs · 231 companies · Haszno Score 77/100 · 🆕 12 new in 24 h
+376 open jobs · 231 companies · Haszno Score 77/100 · 🆕 12 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -644,9 +644,9 @@ Haszno Score: **73**/100
 
 ## Hiflylabs (1)
 
-Haszno Score: **82**/100
+Haszno Score: **79**/100
 
-- [Databricks Center of Excellence Lead](https://haszno.com/hu/allasok/kulso/569872) – Budapest · **82**
+- [Databricks Center of Excellence Lead](https://haszno.com/hu/allasok/kulso/569872) – Budapest · **79**
 
 ## Hubner H Kft. (1)
 
@@ -1107,11 +1107,10 @@ Haszno Score: **78**/100
 
 - [Data engineer](https://haszno.com/hu/allasok/kulso/803208) – Budapest · **78**
 
-## Randstad Hungary (2)
+## Randstad Hungary (1)
 
-Haszno Score: **74**/100
+Haszno Score: **75**/100
 
-- [Head of IT Captive Center](https://haszno.com/hu/allasok/kulso/583513) – Budapest · **73**
 - [SAP SD inhouse consultant](https://haszno.com/hu/allasok/kulso/583510) – Budapest · remote · **75**
 
 ## Re Glass Kft. (1)

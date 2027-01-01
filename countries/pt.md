@@ -1,11 +1,15 @@
 # Portugal – Portugália
 
-75 open jobs · 45 companies · Haszno Score 73/100 · 🆕 8 new in 24 h
+78 open jobs · 48 companies · Haszno Score 74/100 · 🆕 12 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
 
+- [Deal Desk Specialist](https://haszno.com/hu/allasok/kulso/831765) – Bitsight – Portugal · **75** · 🆕
+- [Senior Java Backend Engineer \| Remote](https://haszno.com/hu/allasok/kulso/831777) – Grupo Data – Portugal · **70** · 🆕
+- [Payroll Portugal, Senior Associate (with SAP)](https://haszno.com/hu/allasok/kulso/831807) – Strada – Portugal · **80** · 🆕
+- [Art Producer](https://haszno.com/hu/allasok/kulso/831819) – Pole To Win International – Portugal · **80** · 🆕
 - [Sales Development Representative – UK Market – Remote within Northern Portugal](https://haszno.com/hu/allasok/kulso/827375) – Ayming – Portugal · **70** · 🆕
 - [(fluent Ukrainian) DevOps Engineer (Portugal, remote)](https://haszno.com/hu/allasok/kulso/827396) – SupportYourApp – Portugal · **77** · 🆕
 - [Technical Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822546) – Bjak – Portugal · **80** · 🆕
@@ -54,6 +58,12 @@ Haszno Score: **84**/100
 
 - [Customer Service Representative ( Polish &amp; English)](https://haszno.com/hu/allasok/kulso/761804) – Portugal · remote · **84**
 
+## Bitsight (1)
+
+Haszno Score: **75**/100
+
+- [Deal Desk Specialist](https://haszno.com/hu/allasok/kulso/831765) – Portugal · **75** · 🆕
+
 ## Bjak (7)
 
 Haszno Score: **78**/100
@@ -98,12 +108,6 @@ Haszno Score: **74**/100
 
 - [Junior Software Engineer](https://haszno.com/hu/allasok/kulso/794290) – Almada, Setúbal, Portugal · **74**
 - [Junior Software Engineer](https://haszno.com/hu/allasok/kulso/760806) – Aveiro, Portugal · **74**
-
-## Decskill (1)
-
-Haszno Score: **61**/100
-
-- [AI &amp; Automation Engineer (Python)](https://haszno.com/hu/allasok/kulso/614886) – Lisbon, Portugal · **61**
 
 ## Deloitte (1)
 
@@ -179,6 +183,12 @@ Haszno Score: **69**/100
 - [Administrative &amp; Support Agent](https://haszno.com/hu/allasok/kulso/661245) – Portugal · remote · **69**
 - [Administrative &amp; Support Agent](https://haszno.com/hu/allasok/kulso/626935) – Portugal · **68**
 
+## Grupo Data (1)
+
+Haszno Score: **70**/100
+
+- [Senior Java Backend Engineer \| Remote](https://haszno.com/hu/allasok/kulso/831777) – Portugal · **70** · 🆕
+
 ## Guesty (1)
 
 Haszno Score: **68**/100
@@ -243,6 +253,12 @@ Haszno Score: **75**/100
 
 - [Customer Success Manager - Remote, Portugal](https://haszno.com/hu/allasok/kulso/777801) – Portugal · **75**
 
+## Pole To Win International (1)
+
+Haszno Score: **80**/100
+
+- [Art Producer](https://haszno.com/hu/allasok/kulso/831819) – Portugal · **80** · 🆕
+
 ## Recruityard (1)
 
 Haszno Score: **65**/100
@@ -273,6 +289,12 @@ Haszno Score: **70**/100
 Haszno Score: **65**/100
 
 - [Android Developer](https://haszno.com/hu/allasok/kulso/697373) – Portugal · **65**
+
+## Strada (1)
+
+Haszno Score: **80**/100
+
+- [Payroll Portugal, Senior Associate (with SAP)](https://haszno.com/hu/allasok/kulso/831807) – Portugal · **80** · 🆕
 
 ## SupportYourApp (1)
 

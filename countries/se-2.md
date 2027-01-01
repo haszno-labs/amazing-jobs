@@ -1,10 +1,17 @@
 # Sweden – Svédország
 
-9,748 open jobs · 2,362 companies · Haszno Score 76/100 · 🆕 231 new in 24 h
+9,759 open jobs · 2,369 companies · Haszno Score 76/100 · 🆕 236 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](se.md) · **2** · [3](se-3.md) · [4](se-4.md)
+
+## Helsingborg Arena och Scen AB (2)
+
+Haszno Score: **75**/100
+
+- [Administrations- och produktionschef till Konserthuset](https://haszno.com/hu/allasok/kulso/615515) – Helsingborg · **75**
+- [Sufflör till Helsingborgs stadsteater](https://haszno.com/hu/allasok/kulso/610714) – Helsingborg · **75**
 
 ## Helsingborgs kommun (10)
 
@@ -722,9 +729,9 @@ Haszno Score: **69**/100
 
 ## Idrottens Bingo i Göteborg AB (1)
 
-Haszno Score: **72**/100
+Haszno Score: **69**/100
 
-- [Extrajobb som bingovärd i Uppsala!](https://haszno.com/hu/allasok/kulso/541367) – Uppsala · **72**
+- [Extrajobb som bingovärd i Uppsala!](https://haszno.com/hu/allasok/kulso/541367) – Uppsala · **69**
 
 ## Iduna AB (4)
 
@@ -1488,6 +1495,12 @@ Haszno Score: **65**/100
 - [Gymnasielärare 15% i Geografi](https://haszno.com/hu/allasok/kulso/641932) – Solna · **65**
 - [Matematik och Fysik](https://haszno.com/hu/allasok/kulso/615598) – Solna · **65**
 
+## Johanna &amp; Familj AB (1)
+
+Haszno Score: **70**/100
+
+- [Kock till Johanna &amp; Familj AB](https://haszno.com/hu/allasok/kulso/831017) – Helsingborg · **70** · 🆕
+
 ## Jokkmokks kommun (2)
 
 Haszno Score: **74**/100
@@ -2248,13 +2261,13 @@ Haszno Score: **74**/100
 
 ## kooperativet Hand i Hand ekonomisk förening (5)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Personlig assistent till 15-årig tjej- Laholm](https://haszno.com/hu/allasok/kulso/754191) – Laholm · **76**
 - [Engagerad assistent sökes till härlig 4-årig flicka i Lidhult\: 70% samt tim](https://haszno.com/hu/allasok/kulso/754180) – Ljungby · **76**
 - [Timvikarie personlig assistent till 15 årig kille – kvälls- och nattarbete](https://haszno.com/hu/allasok/kulso/753913) – Hässleholm · **76**
 - [Engagerad assistent sökes till livfull tjej i Farstorp - Varannan helg](https://haszno.com/hu/allasok/kulso/700333) – Hässleholm · **66**
-- [Timvikarie som personlig assistent till 80-årig kvinna](https://haszno.com/hu/allasok/kulso/541469) – Hässleholm · **69**
+- [Timvikarie som personlig assistent till 80-årig kvinna](https://haszno.com/hu/allasok/kulso/541469) – Hässleholm · **66**
 
 ## Kopparräven Sthlm AB (1)
 
@@ -3334,7 +3347,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **70**/100
 
-- [Pizzabagare](https://haszno.com/hu/allasok/kulso/812156) – Landskrona · **70** · 🆕
+- [Pizzabagare](https://haszno.com/hu/allasok/kulso/812156) – Landskrona · **70**
 
 ## Linck i Karlstad AB (1)
 
@@ -6979,17 +6992,3 @@ Haszno Score: **75**/100
 - [Senior Javautvecklare till Digitaliseringsmyndigheten](https://haszno.com/hu/allasok/kulso/710090) – Stockholm · **76**
 - [Senior Javautvecklare till Digitaliseringsmyndigheten](https://haszno.com/hu/allasok/kulso/710089) – Sundsvall · **76**
 - [Jurist med fokus på statsstöd och tillsyn till Digitaliseringsmyndigheten](https://haszno.com/hu/allasok/kulso/670555) – Stockholm · **69**
-
-## Posti Logistics Staffing AB (9)
-
-Haszno Score: **83**/100
-
-- [Truckförare till Utegården](https://haszno.com/hu/allasok/kulso/787442) – Stockholm · **84**
-- [Vi söker truckförare till utlastningen](https://haszno.com/hu/allasok/kulso/787440) – Stockholm · **84**
-- [Lagerarbetare till Returen](https://haszno.com/hu/allasok/kulso/787438) – Stockholm · **84**
-- [Vi söker lagerarbetare till kund i Bålsta](https://haszno.com/hu/allasok/kulso/787434) – Stockholm · **84**
-- [Lagermedarbetare till verksamhet i Mölnlycke](https://haszno.com/hu/allasok/kulso/779949) – Göteborg · **84**
-- [Lastbilsmontör till verksamhet i Göteborg](https://haszno.com/hu/allasok/kulso/779945) – Göteborg · **84**
-- [Motviktsförare sökes till kund i Malmö!](https://haszno.com/hu/allasok/kulso/755623) – Malmö · **84**
-- [Lastbilschaufförer sökes till uppdrag i Göteborg med omnejd](https://haszno.com/hu/allasok/kulso/752622) – Göteborg · **84**
-- [Truckförare med B5-behörighet sökes för heltidsuppdrag](https://haszno.com/hu/allasok/kulso/638925) – Eskilstuna · **73**

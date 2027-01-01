@@ -1,10 +1,10 @@
 # Singapore – Szingapúr
 
-100 open jobs · 53 companies · Haszno Score 71/100 · 🆕 15 new in 24 h
+100 open jobs · 53 companies · Haszno Score 71/100 · 🆕 14 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
 
 - [Practice Lead / Capability Lead (Modernisation / Cloud / AI Ops) - APAC](https://haszno.com/hu/allasok/kulso/827406) – FPT Asia Pacific Pte Ltd – Singapore · **81** · 🆕
 - [Lead Engineer (Singapore)](https://haszno.com/hu/allasok/kulso/829000) – Bjak – Singapore · remote · **76** · 🆕
@@ -20,7 +20,6 @@
 - [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/820446) – Codex Solutions – Singapore · **70** · 🆕
 - [Software Engineer](https://haszno.com/hu/allasok/kulso/820445) – Codex Solutions – Singapore · **70** · 🆕
 - [Forward Deployed Engineer, APJ](https://haszno.com/hu/allasok/kulso/824299) – Arize AI – Singapore · remote · **76** · 🆕
-- [Software Engineer (Applied AI), MOE IHL AI Capability Enablement Team](https://haszno.com/hu/allasok/kulso/812692) – GovTech Singapore – Singapore · **66** · 🆕
 
 ## A\*STAR - Agency for Science, Technology and Research (1)
 
@@ -182,7 +181,7 @@ Haszno Score: **79**/100
 
 Haszno Score: **62**/100
 
-- [Software Engineer (Applied AI), MOE IHL AI Capability Enablement Team](https://haszno.com/hu/allasok/kulso/812692) – Singapore · **66** · 🆕
+- [Software Engineer (Applied AI), MOE IHL AI Capability Enablement Team](https://haszno.com/hu/allasok/kulso/812692) – Singapore · **66**
 - [Staff / Senior / Software Engineer, Ministry of Education](https://haszno.com/hu/allasok/kulso/677993) – Singapore · **59**
 - [Senior/ Software Engineer, AI Programme](https://haszno.com/hu/allasok/kulso/677988) – Singapore · **61**
 
