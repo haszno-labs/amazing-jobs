@@ -1,18 +1,16 @@
 # Customer service – Ügyfélszolgálat · Hungary – Magyarország
 
-164 open jobs · 111 companies · Haszno Score 77/100 · 🆕 7 new in 24 h
+164 open jobs · 111 companies · Haszno Score 77/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [Contact center munkatárs](https://haszno.com/hu/allasok/kulso/814936) – NN – Budapest · **77** · 🆕
 - [Írásos ügyfélszolgálat csoportvezető](https://haszno.com/hu/allasok/kulso/813816) – Optesz Opus Zrt. – Hungary · **77** · 🆕
 - [On-Site support TeamLead (Hungary Romania)](https://haszno.com/hu/allasok/kulso/807185) – wherewework Jobs – Zalaegerszeg · **80** · 🆕
 - [Telefonos ügyfélszolgálat munkatárs](https://haszno.com/hu/allasok/kulso/813818) – Optesz Opus Zrt. – Miskolc · **85** · 🆕
 - [Czech/Slovak and English speaking Customer Service Student Representative](https://haszno.com/hu/allasok/kulso/813823) – Uni Smart Iskolaszövetkezet – Budapest · **81** · 🆕
-- [Karrier - Vevőszolgálati munkatárs](https://haszno.com/hu/allasok/kulso/803277) – Kv Kereskedelmi Kft. – Hungary · **73** · 🆕
-- [Szórakozóhelyi jegykezelő](https://haszno.com/hu/allasok/kulso/803278) – Con Work Szolgáltató és Kereskedelmi Iskolaszövetkezet – Hungary · **75** · 🆕
 
 ## A.P. Moller - Maersk (1)
 
@@ -122,7 +120,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **75**/100
 
-- [Szórakozóhelyi jegykezelő](https://haszno.com/hu/allasok/kulso/803278) – Hungary · **75** · 🆕
+- [Szórakozóhelyi jegykezelő](https://haszno.com/hu/allasok/kulso/803278) – Hungary · **75**
 
 ## Concentrix (9)
 
@@ -341,7 +339,7 @@ Haszno Score: **83**/100
 
 Haszno Score: **73**/100
 
-- [Karrier - Vevőszolgálati munkatárs](https://haszno.com/hu/allasok/kulso/803277) – Hungary · **73** · 🆕
+- [Karrier - Vevőszolgálati munkatárs](https://haszno.com/hu/allasok/kulso/803277) – Hungary · **73**
 
 ## Leadec Kft. (1)
 

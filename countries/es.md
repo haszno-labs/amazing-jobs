@@ -40,11 +40,11 @@ Haszno Score: **65**/100
 
 ## Affirm (3)
 
-Haszno Score: **79**/100
+Haszno Score: **81**/100
 
-- [Staff Software Engineer, Backend (Identity International)](https://haszno.com/hu/allasok/kulso/790113) – Spain · remote · **80**
-- [Senior Manager, Software Engineering (Card)](https://haszno.com/hu/allasok/kulso/770429) – Spain · remote · **80**
-- [Senior Software Engineer, Back-end, (Fraud)](https://haszno.com/hu/allasok/kulso/770423) – Spain · remote · **78**
+- [Staff Software Engineer, Backend (Identity International)](https://haszno.com/hu/allasok/kulso/790113) – Spain · remote · **82**
+- [Senior Manager, Software Engineering (Card)](https://haszno.com/hu/allasok/kulso/770429) – Spain · remote · **82**
+- [Senior Software Engineer, Back-end, (Fraud)](https://haszno.com/hu/allasok/kulso/770423) – Spain · remote · **80**
 
 ## Agentúra PRO-STAFF s.r.o. (2)
 
@@ -597,9 +597,9 @@ Haszno Score: **67**/100
 
 ## Sierra (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Marketing Manager, Spain](https://haszno.com/hu/allasok/kulso/670067) – Spain · remote · **78**
+- [Marketing Manager, Spain](https://haszno.com/hu/allasok/kulso/670067) – Spain · remote · **76**
 
 ## Skillbourg (48)
 
@@ -835,6 +835,6 @@ Haszno Score: **70**/100
 
 ## Zone &amp;\#038; Co (1)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
-- [Product Manager, Procure-to-Pay](https://haszno.com/hu/allasok/kulso/670068) – Spain · remote · **82**
+- [Product Manager, Procure-to-Pay](https://haszno.com/hu/allasok/kulso/670068) – Spain · remote · **80**

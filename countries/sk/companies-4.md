@@ -6,6 +6,28 @@ All jobs by company – Minden állás cégek szerint · Slovakia – Szlovákia
 
 [1](companies.md) · [2](companies-2.md) · [3](companies-3.md) · **4** · [5](companies-5.md)
 
+## Ptáček - veľkoobchod, a. s. (10)
+
+Haszno Score: **59**/100
+
+- [Projektový manažér/ka vrátane akvizície – Košice](https://haszno.com/hu/allasok/kulso/594960) – Košice · **52**
+- [Predajca/kyňa nášho inštalatércentra v Trnave](https://haszno.com/hu/allasok/kulso/588494) – Trnava · **57**
+- [Referent/ka nákupu - Bratislava](https://haszno.com/hu/allasok/kulso/588100) – Bratislava · **57**
+- [Poďte s nami predávať moderné kúpeľne - Bory](https://haszno.com/hu/allasok/kulso/588042) – Bratislava · **57**
+- [Obchodno-technický zástupca - Piešťany](https://haszno.com/hu/allasok/kulso/587189) – Piešťany · **57**
+- [Predajca (prac. doba max do 16\:30) - Spišská Nová Ves](https://haszno.com/hu/allasok/kulso/585428) – Spišská Nová Ves · **61**
+- [Vedúci pobočky - Spišská Nová Ves](https://haszno.com/hu/allasok/kulso/585426) – Spišská Nová Ves · **61**
+- [Obchodno-technický zástupca - Poprad](https://haszno.com/hu/allasok/kulso/585423) – Poprad · **61**
+- [Vodič C, jedna zmena, voľné víkendy - Žilina](https://haszno.com/hu/allasok/kulso/579058) – Žilina · **61**
+- [Skladník/logistický pracovník - práca s budúcnosťou v Bratislave](https://haszno.com/hu/allasok/kulso/557636) – Bratislava · **61**
+
+## PUELLAvone s.r.o. (2)
+
+Haszno Score: **75**/100
+
+- [Odborný predajca / Odborná predajkyňa do nášho voňavého sveta PUELLA v Bratislave](https://haszno.com/hu/allasok/kulso/595196) – Eurovea, Pribinova, Ružinov · **70**
+- [Puella Riaditeľ/ka retencie a CRM](https://haszno.com/hu/allasok/kulso/576646) – Rozvojová, Košice · **79**
+
 ## Pulse Europe s. r. o. (2)
 
 Haszno Score: **72**/100
@@ -320,12 +342,12 @@ Haszno Score: **62**/100
 
 ## REAL - K, s.r.o. (6)
 
-Haszno Score: **77**/100
+Haszno Score: **80**/100
 
+- [RealK\_Záskokár - Obsluha na čerpacej stanici (hlavne Svinná, Trenčín, Stará Turá a Veľké Rovné )](https://haszno.com/hu/allasok/kulso/818513) – Trenčiansky kraj · **86**
 - [Mzdový účtovník/Mzdová účtovníčka Real - K, s.r.o.](https://haszno.com/hu/allasok/kulso/805566) – Novozámocká cesta, Komárno-Malá Iža · **84**
 - [Manipulant/ka na čerpacej stanici REAL-K Baka](https://haszno.com/hu/allasok/kulso/785036) – Baka · **84**
 - [Odborný predajca/predajkyňa nových vozidiel](https://haszno.com/hu/allasok/kulso/588210) – Real-K, Novozámocká cesta, Tehelňa, Komárno · **77**
-- [RealK\_Záskokár - Obsluha na čerpacej stanici (hlavne Svinná, Trenčín, Stará Turá a Veľké Rovné )](https://haszno.com/hu/allasok/kulso/578337) – Trenčiansky kraj · **72**
 - [REAL-K - Manipulant/ka na čerpacej stanici - Záskokár/ka na Veľké Leváre, Gbely, Sološnica, Bratislava](https://haszno.com/hu/allasok/kulso/578336) – Bratislavský kraj, Trnavský kraj · **72**
 - [Manipulant/ka na čerpacej stanici Real - K v Gbeloch](https://haszno.com/hu/allasok/kulso/566435) – RealK, Naftárska, Gbely · **74**
 
@@ -3999,10 +4021,11 @@ Haszno Score: **74**/100
 - [Skúsený kalkulant s potenciálom prevziať vedenie tímu (m/ž)](https://haszno.com/hu/allasok/kulso/578330) – Mokráň Záhon, Bratislava · **74**
 - [Majster/asistent stavbyvedúceho](https://haszno.com/hu/allasok/kulso/565886) – Bratislavský kraj, Trnavský kraj, Nitriansky kraj · **71**
 
-## Swiss Re (28)
+## Swiss Re (29)
 
 Haszno Score: **72**/100
 
+- [Quality Assurance Engineering Lead](https://haszno.com/hu/allasok/kulso/818516) – Twin City B, Mlynské nivy, Bratislava · **80**
 - [Senior Cloud Engineer](https://haszno.com/hu/allasok/kulso/594864) – Twin City B, Mlynské nivy, Bratislava · **64**
 - [Senior Digital Risk Advisor for Finance IT Risks (Hybrid)](https://haszno.com/hu/allasok/kulso/594596) – Mlynské nivy 12, Bratislava · **68**
 - [Life &amp; Health Underwriting &amp; Claims Admin Support (1 Year Maternity Cover Contract)](https://haszno.com/hu/allasok/kulso/594569) – Mlynské nivy, Bratislava · **64**
@@ -4413,10 +4436,11 @@ Haszno Score: **78**/100
 - [Frézar horizontkár (M/Ž)](https://haszno.com/hu/allasok/kulso/566307) – Poprad · **79**
 - [Zváranie zváracím robotom - zvárač operátor (M/Ž)](https://haszno.com/hu/allasok/kulso/566306) – Poprad · **79**
 
-## Tatry mountain resorts, a.s. (23)
+## Tatry mountain resorts, a.s. (24)
 
 Haszno Score: **80**/100
 
+- [Barman/ka Lobby bar Hotel Akvamarín - Vodný park Bešeňová](https://haszno.com/hu/allasok/kulso/818511) – Bešeňová · **86**
 - [Čašník/čka - Barman/ka – Hotel SKI JASNÁ](https://haszno.com/hu/allasok/kulso/792636) – Demänovská Dolina · **84**
 - [Chyžná / chyžný – celoročná práca Hotel Pošta Jasná](https://haszno.com/hu/allasok/kulso/787251) – Hotel Pošta \*\*\*\*, Demänovská Dolina · **82**
 - [Čašník / čašníčka pre Grandhotel Starý Smokovec](https://haszno.com/hu/allasok/kulso/772555) – Starý Smokovec, Vysoké Tatry-Starý Smokovec · **86**
@@ -5217,10 +5241,11 @@ Haszno Score: **71**/100
 - [Autolakovník/prípravár (Ž/M) - nové karosárske a lakovnícke centrum Todos Ivanka pri Dunaji](https://haszno.com/hu/allasok/kulso/576328) – Ivanka pri Dunaji · **71**
 - [Rozširujeme tím o pozíciu skladník, predajca náhradných dielov a príslušenstva pre motorové vozidlá (M/Ž)](https://haszno.com/hu/allasok/kulso/566021) – Todos Ivanka - karosárske a lakovnícke centrum, Nádražná, Ivanka pri Dunaji · **71**
 
-## Todos s.r.o. (5)
+## Todos s.r.o. (6)
 
-Haszno Score: **82**/100
+Haszno Score: **83**/100
 
+- [Automechanik/čka - práca v najmodernejšom showroome Toyota &amp; Lexus na Slovensku](https://haszno.com/hu/allasok/kulso/818528) – Todos Lamač - Toyota autorizovaný predaj a servis, Lamačská cesta, Lamač · **84**
 - [Umývač/ka vozidiel – príprava áut Toyota a Lexus](https://haszno.com/hu/allasok/kulso/807378) – Todos s.r.o. - Toyota autorizovaný predaj a servis, Lamačská cesta, Lamač · **86**
 - [Hľadáme Prijímacieho technika pre poistné udalosti M/Ž](https://haszno.com/hu/allasok/kulso/609030) – Lamačská cesta 109a, Lamač · **84**
 - [Recepčná/Pokladníčka servisných služieb (M/Ž)](https://haszno.com/hu/allasok/kulso/585497) – Todos s.r.o. - Toyota, Lamačská cesta, Lamač · **79**
@@ -6737,55 +6762,3 @@ Haszno Score: **77**/100
 Haszno Score: **69**/100
 
 - [Head of Sales](https://haszno.com/hu/allasok/kulso/772503) – Černyševského, Petržalka · **69**
-
-## Vitalo Slovakia s.r.o. (1)
-
-Haszno Score: **79**/100
-
-- [Operátor/Operátorka výroby - Horný Hričov](https://haszno.com/hu/allasok/kulso/609055) – Horný Hričov · **79**
-
-## VitaPlanet, s.r.o. (1)
-
-Haszno Score: **70**/100
-
-- [Asistentka predaja v predajni pekárenských výrobkov](https://haszno.com/hu/allasok/kulso/591804) – Bernolákovo · **70**
-
-## VitaZone s. r. o. (1)
-
-Haszno Score: **60**/100
-
-- [Lekár/lekárka do neurologickej ambulancie](https://haszno.com/hu/allasok/kulso/587816) – Stupava · **60**
-
-## Vítkovické železniční opravny a.s (1)
-
-Haszno Score: **67**/100
-
-- [Opravár koľajových vozidiel pre Slovensko/Maďarsko](https://haszno.com/hu/allasok/kulso/595037) – 1. mája, Nána · **67**
-
-## VIVA TAXI s.r.o. (1)
-
-Haszno Score: **76**/100
-
-- [Vodič/ka taxislužby v Šali](https://haszno.com/hu/allasok/kulso/575054) – Jesenského 680, Šaľa · **76**
-
-## VM PROJEKT, s.r.o. (5)
-
-Haszno Score: **77**/100
-
-- [Projektant junior.](https://haszno.com/hu/allasok/kulso/595334) – Bojnická, Bratislava · **72**
-- [Projektant senior](https://haszno.com/hu/allasok/kulso/595332) – Bojnická, Bratislava · **72**
-- [Projektant senior pre stredné a veľké stavby.](https://haszno.com/hu/allasok/kulso/585519) – Bojnická, Bratislava · **81**
-- [Projektant junior pre stredné a veľké stavby.](https://haszno.com/hu/allasok/kulso/585516) – Bojnická, Bratislava · **81**
-- [Hľadáme projektanta pozemných stavieb do tímu vo Vrábľoch](https://haszno.com/hu/allasok/kulso/585515) – Vráble · **81**
-
-## VM Telecom, s. r. o. (1)
-
-Haszno Score: **68**/100
-
-- [VoIP operátor hľadá skúseného PHP senior vývojára/ku](https://haszno.com/hu/allasok/kulso/553740) – Panenská 8, Bratislava · **68**
-
-## VMD Consulting s.r.o. (1)
-
-Haszno Score: **76**/100
-
-- [Špecialista/špecialistka zákazníckej podpory a administratívy – sezónna posila s možnosťou trvalého zamestnania a zvýšením mzdy po sezóne](https://haszno.com/hu/allasok/kulso/548936) – Letná 49, Spišská Nová Ves · **76**

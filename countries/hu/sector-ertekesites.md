@@ -1,10 +1,10 @@
 # Sales – Értékesítés · Hungary – Magyarország
 
-434 open jobs · 258 companies · Haszno Score 76/100 · 🆕 16 new in 24 h
+434 open jobs · 258 companies · Haszno Score 76/100 · 🆕 12 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
 
 - [értékesítési asszisztens](https://haszno.com/hu/allasok/kulso/817367) – Randstad Hungary – Mórahalom · **80** · 🆕
 - [Account Manager - Hungary](https://haszno.com/hu/allasok/kulso/816675) – iBanFirst – Budapest · **73** · 🆕
@@ -18,10 +18,6 @@
 - [Group Sales Project Manager-Int Sales Collaboration&amp;Bid Management](https://haszno.com/hu/allasok/kulso/813709) – Whc Holding Vagyonkezelo és Tanacsado Korlátolt Felelősségű Társaság – Cvdb · **78** · 🆕
 - [Business Development Representative](https://haszno.com/hu/allasok/kulso/807184) – Árukereső – Budapest Metropolitan Area · **59** · 🆕
 - [Bicske - Értékesítési operációs manager](https://haszno.com/hu/allasok/kulso/806628) – Spar Magyarország Kft. – Bicske · **77** · 🆕
-- [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/803331) – Shell Hungary Kereskedelmi Zrt. – Hungary · **77** · 🆕
-- [Értékesítő](https://haszno.com/hu/allasok/kulso/803333) – Mountex Kft. – Hungary · **70** · 🆕
-- [Hostess / Host belvárosi szórakozóhelyen](https://haszno.com/hu/allasok/kulso/803226) – Con Work Szolgáltató és Kereskedelmi Iskolaszövetkezet – Erzsebet · **83** · 🆕
-- [Termékmenedzser](https://haszno.com/hu/allasok/kulso/803203) – Kv Kereskedelmi Kft. – Hungary · **73** · 🆕
 
 ## Abacus Medicine Group (1)
 
@@ -307,7 +303,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **83**/100
 
-- [Hostess / Host belvárosi szórakozóhelyen](https://haszno.com/hu/allasok/kulso/803226) – Erzsebet · **83** · 🆕
+- [Hostess / Host belvárosi szórakozóhelyen](https://haszno.com/hu/allasok/kulso/803226) – Erzsebet · **83**
 
 ## Concentrix (1)
 
@@ -878,7 +874,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **73**/100
 
-- [Termékmenedzser](https://haszno.com/hu/allasok/kulso/803203) – Hungary · **73** · 🆕
+- [Termékmenedzser](https://haszno.com/hu/allasok/kulso/803203) – Hungary · **73**
 
 ## Le Sorelle Kereskedelmi és Szolgáltató Bt. (1)
 
@@ -1093,7 +1089,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **70**/100
 
-- [Értékesítő](https://haszno.com/hu/allasok/kulso/803333) – Hungary · **70** · 🆕
+- [Értékesítő](https://haszno.com/hu/allasok/kulso/803333) – Hungary · **70**
 
 ## Msci Kft. (2)
 
@@ -1429,12 +1425,12 @@ Haszno Score: **79**/100
 
 ## Shell Hungary Kereskedelmi Zrt. (4)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
-- [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/803331) – Hungary · **77** · 🆕
+- [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/803331) – Hungary · **77**
 - [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/769675) – Dunakeszi · **85**
 - [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/769674) – Mosonmagyaróvár · **85**
-- [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/669392) – Nagykoros · **80**
+- [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/669392) – Nagykoros · **78**
 
 ## Shell Pécs Zsolnay Vilmos utca 4. (2)
 

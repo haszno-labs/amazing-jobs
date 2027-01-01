@@ -1,6 +1,6 @@
 # Bratislava · Slovakia – Szlovákia
 
-2,581 open jobs · 994 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
+2,585 open jobs · 996 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -2826,6 +2826,13 @@ Haszno Score: **72**/100
 
 - [Projektový manažér (M/Ž)](https://haszno.com/hu/allasok/kulso/578344) – Bratislava · **72**
 
+## HEURÉKA EVOLUTION, s.r.o. (2)
+
+Haszno Score: **78**/100
+
+- [TV redaktor/redaktorka, moderátor/moderátorka](https://haszno.com/hu/allasok/kulso/818524) – Bratislava · **78**
+- [Novinár/novinárka, redaktor/redaktorka](https://haszno.com/hu/allasok/kulso/818523) – Bratislava · **78**
+
 ## Hewlett Packard Enterprise (1)
 
 Haszno Score: **77**/100
@@ -5024,6 +5031,12 @@ Haszno Score: **80**/100
 - [Zmeňte svoj deň – pridajte sa k nášmu tímu upratovačov v registrovanom sociálnom podniku](https://haszno.com/hu/allasok/kulso/585649) – Bratislava · **81**
 - [Pracovník/čka v potravinovej výrobe](https://haszno.com/hu/allasok/kulso/575085) – Bratislava · **79**
 
+## PETERKA &amp; PARTNERS advokátska kancelária s.r.o. organizačná zložka (1)
+
+Haszno Score: **79**/100
+
+- [Office &amp; Marketing Assistant / Administratívny asistent/ka](https://haszno.com/hu/allasok/kulso/818512) – Námestie Mateja Korvína, Bratislava · **79**
+
 ## PHARMACENTRUM, spol. s r. o. (1)
 
 Haszno Score: **66**/100
@@ -6477,10 +6490,11 @@ Haszno Score: **74**/100
 
 - [Skúsený kalkulant s potenciálom prevziať vedenie tímu (m/ž)](https://haszno.com/hu/allasok/kulso/578330) – Mokráň Záhon, Bratislava · **74**
 
-## Swiss Re (28)
+## Swiss Re (29)
 
 Haszno Score: **72**/100
 
+- [Quality Assurance Engineering Lead](https://haszno.com/hu/allasok/kulso/818516) – Twin City B, Mlynské nivy, Bratislava · **80**
 - [Senior Cloud Engineer](https://haszno.com/hu/allasok/kulso/594864) – Twin City B, Mlynské nivy, Bratislava · **64**
 - [Senior Digital Risk Advisor for Finance IT Risks (Hybrid)](https://haszno.com/hu/allasok/kulso/594596) – Mlynské nivy 12, Bratislava · **68**
 - [Life &amp; Health Underwriting &amp; Claims Admin Support (1 Year Maternity Cover Contract)](https://haszno.com/hu/allasok/kulso/594569) – Mlynské nivy, Bratislava · **64**

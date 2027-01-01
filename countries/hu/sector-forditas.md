@@ -171,6 +171,6 @@ Haszno Score: **76**/100
 
 ## Welo Global (1)
 
-Haszno Score: **61**/100
+Haszno Score: **56**/100
 
-- [Ads Quality Rater - Hungarian (Hungary)](https://haszno.com/hu/allasok/kulso/572623) – Hungary · remote · **61**
+- [Ads Quality Rater - Hungarian (Hungary)](https://haszno.com/hu/allasok/kulso/572623) – Hungary · remote · **56**

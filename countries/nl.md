@@ -1,15 +1,14 @@
 # Netherlands – Hollandia
 
-184 open jobs · 72 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
+185 open jobs · 72 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Commercial Account Executive, Acquisition \| Remote \| Netherlands](https://haszno.com/hu/allasok/kulso/814482) – Grafana Labs – Netherlands · remote · **80** · 🆕
 - [Medical Monitor (Internal Medicine/Pulmonology)](https://haszno.com/hu/allasok/kulso/808185) – PSI CRO – Netherlands · **80** · 🆕
 - [Account Executive, Net New IP Management](https://haszno.com/hu/allasok/kulso/808332) – Wellspring – Netherlands · **73** · 🆕
-- [Finance Expert (FP&amp;A / Controllership / Accounting Ops)\: AI Evaluation](https://haszno.com/hu/allasok/kulso/802662) – Mindrift – Netherlands · **77** · 🆕
 
 ## ABN AMRO Bank N.V. (1)
 
@@ -72,9 +71,9 @@ Haszno Score: **75**/100
 
 ## Axon (2)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Regional Support Manager, Northern Europe](https://haszno.com/hu/allasok/kulso/500077) – Netherlands · remote · **73**
+- [Regional Support Manager, Northern Europe](https://haszno.com/hu/allasok/kulso/500077) – Netherlands · remote · **68**
 - [Field Deployment Engineer, Northern Europe](https://haszno.com/hu/allasok/kulso/500075) – Netherlands · remote · **73**
 
 ## Beyond (1)
@@ -274,10 +273,11 @@ Haszno Score: **69**/100
 - [AI &amp; Automation Engineer - PLC Banen](https://haszno.com/hu/allasok/kulso/745506) – Eindhoven, North Brabant, Netherlands · **69**
 - [Automation Engineer RPA &amp; AI - PLC Banen](https://haszno.com/hu/allasok/kulso/745505) – Utrecht, Netherlands · **69**
 
-## Joxfy s. r. o. (12)
+## Joxfy s. r. o. (13)
 
-Haszno Score: **67**/100
+Haszno Score: **68**/100
 
+- [Chceš zarobiť takmer 3550€ za mesiac v Amsterdame bez ťažkej roboty? Práca v sklade s kvetmi je jednoduchá, príjemná a skúsenosti nepotrebuješ.](https://haszno.com/hu/allasok/kulso/818510) – Holandsko · **78**
 - [Práca v sklade so značkovým oblečením, kozmetikou a elektronikou! Mzda až do 3 506€ mes. Nástup 11.1.2027 – miesta sa rýchlo míňajú, neváhaj!](https://haszno.com/hu/allasok/kulso/759501) – Netherlands · **70**
 - [Práca v sklade so značkovým oblečením, kozmetikou a elektronikou! Mzda až do 3 506€ mes. Nástup 11.1.2027 – miesta sa rýchlo míňajú, neváhaj!](https://haszno.com/hu/allasok/kulso/759480) – Netherlands · **70**
 - [Jednoduchá výroba a balenie croissantov, škoricových roliek a iného pečiva. Zárobok až 2895€ + nadčasy. Pre páry a aj bez praxe! Stačí ti základná AJ.](https://haszno.com/hu/allasok/kulso/591025) – Netherlands · **56**
@@ -342,7 +342,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **77**/100
 
-- [Finance Expert (FP&amp;A / Controllership / Accounting Ops)\: AI Evaluation](https://haszno.com/hu/allasok/kulso/802662) – Netherlands · **77** · 🆕
+- [Finance Expert (FP&amp;A / Controllership / Accounting Ops)\: AI Evaluation](https://haszno.com/hu/allasok/kulso/802662) – Netherlands · **77**
 
 ## Mobility Care Group BV (1)
 
@@ -377,9 +377,9 @@ Haszno Score: **66**/100
 
 ## Okta (1)
 
-Haszno Score: **69**/100
+Haszno Score: **72**/100
 
-- [Strategic Account Executive Auth0](https://haszno.com/hu/allasok/kulso/790111) – Netherlands · remote · **69**
+- [Strategic Account Executive Auth0](https://haszno.com/hu/allasok/kulso/790111) – Netherlands · remote · **72**
 
 ## OTTO Work Force Slovakia s.r.o. (6)
 
@@ -549,8 +549,8 @@ Haszno Score: **52**/100
 
 ## Zscaler (3)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [Principal AI Security Specialist, BeNeLux &amp; Nordics](https://haszno.com/hu/allasok/kulso/679339) – Netherlands · remote · **81**
 - [Sales Account Executive 2 - Enterprise](https://haszno.com/hu/allasok/kulso/679336) – Netherlands · remote · **85**
-- [Sales Account Executive -Public Sector](https://haszno.com/hu/allasok/kulso/491721) – Netherlands · remote · **75**
+- [Sales Account Executive -Public Sector](https://haszno.com/hu/allasok/kulso/491721) – Netherlands · remote · **70**

@@ -231,15 +231,15 @@ Haszno Score: **79**/100
 
 ## PRO Business Solutions s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **86**/100
 
-- [Vedúci výrobného tímu (m/ž)](https://haszno.com/hu/allasok/kulso/549334) – Trenčiansky kraj · **77**
+- [Vedúci výrobného tímu (m/ž)](https://haszno.com/hu/allasok/kulso/818522) – Trenčiansky kraj · **86**
 
 ## REAL - K, s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **86**/100
 
-- [RealK\_Záskokár - Obsluha na čerpacej stanici (hlavne Svinná, Trenčín, Stará Turá a Veľké Rovné )](https://haszno.com/hu/allasok/kulso/578337) – Trenčiansky kraj · **72**
+- [RealK\_Záskokár - Obsluha na čerpacej stanici (hlavne Svinná, Trenčín, Stará Turá a Veľké Rovné )](https://haszno.com/hu/allasok/kulso/818513) – Trenčiansky kraj · **86**
 
 ## REWA-TECH, s.r.o. (3)
 

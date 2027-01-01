@@ -1,18 +1,16 @@
 # Engineering – Mérnöki munka · Hungary – Magyarország
 
-249 open jobs · 175 companies · Haszno Score 77/100 · 🆕 7 new in 24 h
+250 open jobs · 176 companies · Haszno Score 77/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [Electrical Technician](https://haszno.com/hu/allasok/kulso/812680) – GRUNDFOS – Székesfehérvár · **78** · 🆕
 - [DuraBright lab technician](https://haszno.com/hu/allasok/kulso/812678) – Howmet Aerospace – Székesfehérvár · **80** · 🆕
 - [Szerviztechnikus](https://haszno.com/hu/allasok/kulso/813713) – Trenkwalder – Tiszakecske · **77** · 🆕
 - [Munka- és Tűzvédelmi Koordinátor](https://haszno.com/hu/allasok/kulso/813721) – Dunastyr Zrt. – Százhalombatta · **83** · 🆕
 - [Maintenance Technician (F/M/D)](https://haszno.com/hu/allasok/kulso/810171) – Freudenberg Sealing Technologies Kft. – Kecskemét · **80** · 🆕
-- [Tartószerkezeti vezető tervező](https://haszno.com/hu/allasok/kulso/803306) – Csm Architect Szolgáltató és Tanacsado Kft. – Pécs · **78** · 🆕
-- [Senior Engineering Lead - Identities and Attributes](https://haszno.com/hu/allasok/kulso/803202) – Wise Payments Limited Magyarországi Fióktelepe – Hungary · **77** · 🆕
 
 ## Adecco Kft. (2)
 
@@ -193,7 +191,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **78**/100
 
-- [Tartószerkezeti vezető tervező](https://haszno.com/hu/allasok/kulso/803306) – Pécs · **78** · 🆕
+- [Tartószerkezeti vezető tervező](https://haszno.com/hu/allasok/kulso/803306) – Pécs · **78**
 
 ## Darusin Ipari Gyártó Szerelo és Szolgáltató Kft. (1)
 
@@ -462,6 +460,12 @@ Haszno Score: **80**/100
 Haszno Score: **78**/100
 
 - [EHS mérnök](https://haszno.com/hu/allasok/kulso/781571) – Székesfehérvár · **78**
+
+## Howmet-Köfém Kft. (1)
+
+Haszno Score: **88**/100
+
+- [Automatizálási mérnök](https://haszno.com/hu/allasok/kulso/819919) – Székesfehérvár · **88**
 
 ## Huawei Technologies Hungary Kft. (3)
 
@@ -1110,7 +1114,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **77**/100
 
-- [Senior Engineering Lead - Identities and Attributes](https://haszno.com/hu/allasok/kulso/803202) – Hungary · **77** · 🆕
+- [Senior Engineering Lead - Identities and Attributes](https://haszno.com/hu/allasok/kulso/803202) – Hungary · **77**
 
 ## Wizz Air (2)
 

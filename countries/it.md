@@ -1,6 +1,6 @@
 # Italy – Olaszország
 
-4,450 open jobs · 1,136 companies · Haszno Score 66/100 · 🆕 3 new in 24 h
+4,452 open jobs · 1,137 companies · Haszno Score 66/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -3414,15 +3414,15 @@ Haszno Score: **70**/100
 
 ## Gi Group SpA Filiale di Milano IV Novembre (18)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
 - [Receptionist part time](https://haszno.com/hu/allasok/kulso/776999) – provincia di Milano · **76**
 - [Venditore - Settore Alimentare - Milano Ovest](https://haszno.com/hu/allasok/kulso/617331) – provincia di Monza e della Brianza · **74**
 - [Segretaria Amministrativa](https://haszno.com/hu/allasok/kulso/616186) – provincia di Milano · **74**
 - [Agente di commercio - Horeca- Milano](https://haszno.com/hu/allasok/kulso/613789) – provincia di Milano · **74**
 - [Venditore - Settore Alimentare - Milano Ovest](https://haszno.com/hu/allasok/kulso/613783) – provincia di Milano · **74**
-- [JUNIOR ICT SECURITY SPECIALIST](https://haszno.com/hu/allasok/kulso/612678) – provincia di Roma · **64**
-- [SENIOR ICT SECURITY SPECIALIST](https://haszno.com/hu/allasok/kulso/612676) – provincia di Roma · **64**
+- [JUNIOR ICT SECURITY SPECIALIST](https://haszno.com/hu/allasok/kulso/612678) – provincia di Roma · **59**
+- [SENIOR ICT SECURITY SPECIALIST](https://haszno.com/hu/allasok/kulso/612676) – provincia di Roma · **59**
 - [Specialista gestione dati di consumo](https://haszno.com/hu/allasok/kulso/612673) – provincia di Milano · **74**
 - [Junior Data Analyst – Appartenente alle Categorie Protette](https://haszno.com/hu/allasok/kulso/612271) – provincia di Milano · **74**
 - [BUSINESS CONTROLLER](https://haszno.com/hu/allasok/kulso/612267) – provincia di Milano · **64**
@@ -3437,11 +3437,11 @@ Haszno Score: **68**/100
 
 ## Gi Group SpA Filiale di Milano Ripamonti (7)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
-- [Barbiere – Boutique (Roma)](https://haszno.com/hu/allasok/kulso/618189) – provincia di Roma · **74**
+- [Barbiere – Boutique (Roma)](https://haszno.com/hu/allasok/kulso/618189) – provincia di Roma · **69**
 - [DEMAND PLANNING SPECIALIST](https://haszno.com/hu/allasok/kulso/618187) – provincia di Milano · **64**
-- [CUSTOMER SERVICE SPECIALIST JUNIOR (con Tedesco)](https://haszno.com/hu/allasok/kulso/618186) – provincia di Milano · **74**
+- [CUSTOMER SERVICE SPECIALIST JUNIOR (con Tedesco)](https://haszno.com/hu/allasok/kulso/618186) – provincia di Milano · **69**
 - [ESTETISTA /BEAUTY CONSULTANT](https://haszno.com/hu/allasok/kulso/617167) – provincia di Milano · **64**
 - [Beauty Promoter](https://haszno.com/hu/allasok/kulso/549807) – provincia di Alessandria · **71**
 - [HR PAYROLL SPECIALIST IN STAGE](https://haszno.com/hu/allasok/kulso/546045) – provincia di Milano · **61**
@@ -4257,20 +4257,20 @@ Haszno Score: **66**/100
 
 ## Impiegando.com (12)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [Chef Capo Partita – Resort](https://haszno.com/hu/allasok/kulso/621908) – Firenze (FI) · **72**
-- [Assistente Turistico/a Junior](https://haszno.com/hu/allasok/kulso/621905) – Parma (PR) · **72**
-- [Addetto/a all'Assistenza turistica](https://haszno.com/hu/allasok/kulso/621896) – Cuneo (CN) · **72**
-- [Addetto/a all'Accoglienza Clienti](https://haszno.com/hu/allasok/kulso/618055) – Perugia (PG) · **72**
-- [Back Office Commerciale – Supporto Operativo (Automunito/a)](https://haszno.com/hu/allasok/kulso/618054) – Perugia (PG) · **74**
-- [Addetto/a sviluppo clienti – gestione contatt](https://haszno.com/hu/allasok/kulso/617740) – Perugia (PG) · **74**
-- [Addetto/a al centralino e gestione appuntamenti - Servizi per privati e imprese](https://haszno.com/hu/allasok/kulso/617739) – Perugia (PG) · **74**
-- [Segretario/a Commerciale - Servizi per privati e imprese](https://haszno.com/hu/allasok/kulso/617738) – Perugia (PG) · **74**
-- [Capo Partita di Cucina – Villaggi Vacanze](https://haszno.com/hu/allasok/kulso/557007) – Piacenza (PC) · **67**
-- [Cuoco/a Capo Partita – Strutture Ricettive](https://haszno.com/hu/allasok/kulso/557006) – Novara (NO) · **67**
-- [Assistente Turistico/a per Servizi ed Esperienze in Vacanza](https://haszno.com/hu/allasok/kulso/557005) – La Spezia (SP) · **69**
-- [Addetto/a Assistenza Turistica e Prenotazione Escursioni](https://haszno.com/hu/allasok/kulso/557004) – Pistoia (PT) · **69**
+- [Chef Capo Partita – Resort](https://haszno.com/hu/allasok/kulso/621908) – Firenze (FI) · **67**
+- [Assistente Turistico/a Junior](https://haszno.com/hu/allasok/kulso/621905) – Parma (PR) · **67**
+- [Addetto/a all'Assistenza turistica](https://haszno.com/hu/allasok/kulso/621896) – Cuneo (CN) · **67**
+- [Addetto/a all'Accoglienza Clienti](https://haszno.com/hu/allasok/kulso/618055) – Perugia (PG) · **67**
+- [Back Office Commerciale – Supporto Operativo (Automunito/a)](https://haszno.com/hu/allasok/kulso/618054) – Perugia (PG) · **69**
+- [Addetto/a sviluppo clienti – gestione contatt](https://haszno.com/hu/allasok/kulso/617740) – Perugia (PG) · **69**
+- [Addetto/a al centralino e gestione appuntamenti - Servizi per privati e imprese](https://haszno.com/hu/allasok/kulso/617739) – Perugia (PG) · **69**
+- [Segretario/a Commerciale - Servizi per privati e imprese](https://haszno.com/hu/allasok/kulso/617738) – Perugia (PG) · **69**
+- [Capo Partita di Cucina – Villaggi Vacanze](https://haszno.com/hu/allasok/kulso/557007) – Piacenza (PC) · **62**
+- [Cuoco/a Capo Partita – Strutture Ricettive](https://haszno.com/hu/allasok/kulso/557006) – Novara (NO) · **62**
+- [Assistente Turistico/a per Servizi ed Esperienze in Vacanza](https://haszno.com/hu/allasok/kulso/557005) – La Spezia (SP) · **64**
+- [Addetto/a Assistenza Turistica e Prenotazione Escursioni](https://haszno.com/hu/allasok/kulso/557004) – Pistoia (PT) · **64**
 
 ## In Job spa Filiale di Aprilia (1)
 
@@ -4412,7 +4412,7 @@ Haszno Score: **67**/100
 - [GUARDIA GIURATA - PARMA](https://haszno.com/hu/allasok/kulso/564805) – provincia di Parma · **61**
 - [CARRELLISTA - ADDETTO/A ALLA MOVIMENTAZIONE MERCI - PROV. LECCO - VIGANO'](https://haszno.com/hu/allasok/kulso/554686) – provincia di Lecco · **61**
 - [Meccanico/Manutentore in strada - Verona](https://haszno.com/hu/allasok/kulso/547413) – provincia di Verona · **66**
-- [Manutentore Elettromeccanico](https://haszno.com/hu/allasok/kulso/544516) – Sant'Angelo Le Fratte (PZ) · **71**
+- [Manutentore Elettromeccanico](https://haszno.com/hu/allasok/kulso/544516) – Sant'Angelo Le Fratte (PZ) · **66**
 - [GUARDIA GIURATA - LECCO](https://haszno.com/hu/allasok/kulso/544095) – provincia di Lecco · **64**
 
 ## It's Prodigy (1)
@@ -4468,7 +4468,7 @@ Haszno Score: **74**/100
 - [Social Media Manager &amp; Sales](https://haszno.com/hu/allasok/kulso/543901) – Bariano (BG) · **76**
 - [Magazziniere](https://haszno.com/hu/allasok/kulso/543900) – Cornuda (TV) · **76**
 - [Operaio/a Addetto allo Stampaggio](https://haszno.com/hu/allasok/kulso/543899) – Telgate (BG) · **76**
-- [Operaio (Generico)](https://haszno.com/hu/allasok/kulso/543898) – Cazzago San Martino (BS) · **74**
+- [Operaio (Generico)](https://haszno.com/hu/allasok/kulso/543898) – Cazzago San Martino (BS) · **69**
 - [Addetto alle pulizie](https://haszno.com/hu/allasok/kulso/543241) – Roma (RM) · **74**
 - [Addetto all'avvolgimento motori elettrici](https://haszno.com/hu/allasok/kulso/543240) – Montecchio Maggiore (VI) · **76**
 - [Autista C-CQC](https://haszno.com/hu/allasok/kulso/543239) – Bolzano - Bozen (BZ) · **74**
@@ -5368,11 +5368,11 @@ Haszno Score: **59**/100
 
 ## Manpower NERVIANO Roma (3)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
 - [ADDETTI/E ASSEMBLAGGIO ELETTRONICO](https://haszno.com/hu/allasok/kulso/775682) – provincia di Napoli · **62**
 - [ADDETTO/A POSTAZIONI COMPUTERIZZATE](https://haszno.com/hu/allasok/kulso/617678) – provincia di Milano · **60**
-- [OPERARIA/O DI PRODUZIONE](https://haszno.com/hu/allasok/kulso/554859) – provincia di Napoli · **55**
+- [OPERARIA/O DI PRODUZIONE](https://haszno.com/hu/allasok/kulso/554859) – provincia di Napoli · **50**
 
 ## Manpower NOVARA (HUB) (1)
 
@@ -6800,9 +6800,9 @@ Haszno Score: **57**/100
 
 ## Orienta Filiale di Legnago (1)
 
-Haszno Score: **61**/100
+Haszno Score: **56**/100
 
-- [OPERAIO/A ADDETTO/A ALLA SALDOBRASATURA](https://haszno.com/hu/allasok/kulso/621530) – Legnago (VR) · **61**
+- [OPERAIO/A ADDETTO/A ALLA SALDOBRASATURA](https://haszno.com/hu/allasok/kulso/621530) – Legnago (VR) · **56**
 
 ## Orienta Filiale di Mantova (7)
 
@@ -6843,8 +6843,8 @@ Haszno Score: **63**/100
 
 Haszno Score: **67**/100
 
-- [INFERMIERE / INFERMIERA di reparto](https://haszno.com/hu/allasok/kulso/557016) – Milano (MI) · **69**
-- [INFERMIERE / INFERMIERA STRUMENTISTA di Blocco Operatorio](https://haszno.com/hu/allasok/kulso/557015) – Milano (MI) · **69**
+- [INFERMIERE / INFERMIERA di reparto](https://haszno.com/hu/allasok/kulso/557016) – Milano (MI) · **64**
+- [INFERMIERE / INFERMIERA STRUMENTISTA di Blocco Operatorio](https://haszno.com/hu/allasok/kulso/557015) – Milano (MI) · **64**
 - [EDUCATORE / EDUCATRICE RSD](https://haszno.com/hu/allasok/kulso/557014) – Sospiro (CR) · **57**
 - [MAGAZZINIERE part time](https://haszno.com/hu/allasok/kulso/557013) – Sesto San Giovanni (MI) · **69**
 - [FISIOTERAPISTA](https://haszno.com/hu/allasok/kulso/557012) – Brescia (BS) · **59**

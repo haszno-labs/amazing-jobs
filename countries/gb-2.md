@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,684 open jobs · 1,092 companies · Haszno Score 77/100 · 🆕 33 new in 24 h
+4,684 open jobs · 1,092 companies · Haszno Score 77/100 · 🆕 29 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -477,13 +477,13 @@ Haszno Score: **83**/100
 
 ## Rithum (5)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
 - [Advertising Operations Associate](https://haszno.com/hu/allasok/kulso/790100) – United Kingdom · remote · **80**
 - [Senior Account Executive](https://haszno.com/hu/allasok/kulso/790075) – United Kingdom · remote · **80**
 - [Field Marketing and Events Manager](https://haszno.com/hu/allasok/kulso/751000) – United Kingdom · remote · **78**
-- [Product Manager, Technical](https://haszno.com/hu/allasok/kulso/500083) – United Kingdom · remote · **73**
-- [Senior Strategy and Insights Analyst - B2B SaaS](https://haszno.com/hu/allasok/kulso/491726) – United Kingdom · remote · **68**
+- [Product Manager, Technical](https://haszno.com/hu/allasok/kulso/500083) – United Kingdom · remote · **68**
+- [Senior Strategy and Insights Analyst - B2B SaaS](https://haszno.com/hu/allasok/kulso/491726) – United Kingdom · remote · **63**
 
 ## Ritz Recruitment Ltd (2)
 
@@ -695,7 +695,7 @@ Haszno Score: **77**/100
 
 ## Samsara (18)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
 - [Senior Sales Engineer - Enterprise UK&amp;I](https://haszno.com/hu/allasok/kulso/776550) – United Kingdom · remote · **80**
 - [Senior Sales Engineer - UK](https://haszno.com/hu/allasok/kulso/776549) – United Kingdom · remote · **80**
@@ -708,13 +708,13 @@ Haszno Score: **72**/100
 - [Sr. Software Engineer I, Cloud Security Platform](https://haszno.com/hu/allasok/kulso/657459) – United Kingdom · **70**
 - [Customer Success Account Manager, Digital - German](https://haszno.com/hu/allasok/kulso/657412) – United Kingdom · **70**
 - [Customer Success Account Manager, Mid-Market - German](https://haszno.com/hu/allasok/kulso/657411) – United Kingdom · **70**
-- [Enterprise Core Account Executive, UK](https://haszno.com/hu/allasok/kulso/491725) – United Kingdom · remote · **70**
-- [Installation Manager](https://haszno.com/hu/allasok/kulso/491722) – United Kingdom · remote · **68**
-- [Mid-Market Sales Engineer](https://haszno.com/hu/allasok/kulso/491719) – United Kingdom · remote · **68**
-- [Sales Execution Lead](https://haszno.com/hu/allasok/kulso/491717) – United Kingdom · remote · **70**
-- [Senior Corporate Recruiter (G&amp;A), EMEA](https://haszno.com/hu/allasok/kulso/491716) – United Kingdom · remote · **68**
-- [Senior Security Engineer - Enterprise Security](https://haszno.com/hu/allasok/kulso/491713) – United Kingdom · remote · **68**
-- [Staff Software Engineer, Cloud Platform](https://haszno.com/hu/allasok/kulso/491711) – United Kingdom · remote · **66**
+- [Enterprise Core Account Executive, UK](https://haszno.com/hu/allasok/kulso/491725) – United Kingdom · remote · **65**
+- [Installation Manager](https://haszno.com/hu/allasok/kulso/491722) – United Kingdom · remote · **63**
+- [Mid-Market Sales Engineer](https://haszno.com/hu/allasok/kulso/491719) – United Kingdom · remote · **63**
+- [Sales Execution Lead](https://haszno.com/hu/allasok/kulso/491717) – United Kingdom · remote · **65**
+- [Senior Corporate Recruiter (G&amp;A), EMEA](https://haszno.com/hu/allasok/kulso/491716) – United Kingdom · remote · **63**
+- [Senior Security Engineer - Enterprise Security](https://haszno.com/hu/allasok/kulso/491713) – United Kingdom · remote · **63**
+- [Staff Software Engineer, Cloud Platform](https://haszno.com/hu/allasok/kulso/491711) – United Kingdom · remote · **61**
 
 ## Sanderson (2)
 
@@ -1061,9 +1061,9 @@ Haszno Score: **73**/100
 
 ## StackAdapt (2)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
-- [Senior Solutions Analyst - Performance](https://haszno.com/hu/allasok/kulso/670071) – United Kingdom · remote · **76**
+- [Senior Solutions Analyst - Performance](https://haszno.com/hu/allasok/kulso/670071) – United Kingdom · remote · **74**
 - [Director of Agency Development](https://haszno.com/hu/allasok/kulso/572732) – United Kingdom · remote · **77**
 
 ## Staffline Recruitment Limited (2)
@@ -1262,9 +1262,9 @@ Haszno Score: **83**/100
 
 ## Synthesia (2)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
-- [Director of Cloud Infrastructure](https://haszno.com/hu/allasok/kulso/670073) – United Kingdom · remote · **78**
+- [Director of Cloud Infrastructure](https://haszno.com/hu/allasok/kulso/670073) – United Kingdom · remote · **76**
 - [Engineering Director](https://haszno.com/hu/allasok/kulso/620900) – United Kingdom · remote · **69**
 
 ## Sytner Group (9)
@@ -2424,22 +2424,22 @@ Haszno Score: **71**/100
 
 ## Witherslack Group (14)
 
-Haszno Score: **75**/100
+Haszno Score: **71**/100
 
 - [Maintenance Worker](https://haszno.com/hu/allasok/kulso/651126) – Wolverhampton · **71**
 - [Senior Administrator](https://haszno.com/hu/allasok/kulso/651124) – Bradford · **73**
-- [Senior Children's Residential Support Worker](https://haszno.com/hu/allasok/kulso/633414) – Hartlepool · **76**
-- [Children's Residential Support Worker](https://haszno.com/hu/allasok/kulso/633413) – Hartlepool · **74**
-- [Children's Residential Support Worker](https://haszno.com/hu/allasok/kulso/617075) – Stockton-on-Tees · **74**
-- [Children's Residential Support Worker](https://haszno.com/hu/allasok/kulso/617074) – Houghton Le Spring · **74**
-- [Creative Therapist](https://haszno.com/hu/allasok/kulso/617073) – Nuneaton · **76**
-- [Night Support Worker - Children's Homes](https://haszno.com/hu/allasok/kulso/617072) – Stockton-on-Tees · **74**
-- [Teaching Assistant](https://haszno.com/hu/allasok/kulso/617071) – Wakefield · **76**
-- [Teaching Assistant](https://haszno.com/hu/allasok/kulso/617070) – Stockton-on-Tees · **76**
-- [Assistant Head Teacher](https://haszno.com/hu/allasok/kulso/617069) – Bolton · **76**
-- [Speech &amp; Language Therapist](https://haszno.com/hu/allasok/kulso/606225) – Birmingham · **76**
-- [Assistant Head Teacher](https://haszno.com/hu/allasok/kulso/606224) – Tadworth · **76**
-- [Designated Safeguarding Lead](https://haszno.com/hu/allasok/kulso/555128) – Bristol · **77**
+- [Senior Children's Residential Support Worker](https://haszno.com/hu/allasok/kulso/633414) – Hartlepool · **71**
+- [Children's Residential Support Worker](https://haszno.com/hu/allasok/kulso/633413) – Hartlepool · **69**
+- [Children's Residential Support Worker](https://haszno.com/hu/allasok/kulso/617075) – Stockton-on-Tees · **69**
+- [Children's Residential Support Worker](https://haszno.com/hu/allasok/kulso/617074) – Houghton Le Spring · **69**
+- [Creative Therapist](https://haszno.com/hu/allasok/kulso/617073) – Nuneaton · **71**
+- [Night Support Worker - Children's Homes](https://haszno.com/hu/allasok/kulso/617072) – Stockton-on-Tees · **69**
+- [Teaching Assistant](https://haszno.com/hu/allasok/kulso/617071) – Wakefield · **71**
+- [Teaching Assistant](https://haszno.com/hu/allasok/kulso/617070) – Stockton-on-Tees · **71**
+- [Assistant Head Teacher](https://haszno.com/hu/allasok/kulso/617069) – Bolton · **71**
+- [Speech &amp; Language Therapist](https://haszno.com/hu/allasok/kulso/606225) – Birmingham · **71**
+- [Assistant Head Teacher](https://haszno.com/hu/allasok/kulso/606224) – Tadworth · **71**
+- [Designated Safeguarding Lead](https://haszno.com/hu/allasok/kulso/555128) – Bristol · **72**
 
 ## WM Morrisons (21)
 

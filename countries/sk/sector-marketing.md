@@ -1,6 +1,6 @@
 # Marketing · Slovakia – Szlovákia
 
-885 open jobs · 516 companies · Haszno Score 73/100
+888 open jobs · 518 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1154,6 +1154,12 @@ Haszno Score: **62**/100
 
 - [Vedúca/vedúci tímu technickej podpory a marketingu](https://haszno.com/hu/allasok/kulso/581933) – Bernolákovo · **62**
 
+## HEURÉKA EVOLUTION, s.r.o. (1)
+
+Haszno Score: **78**/100
+
+- [TV redaktor/redaktorka, moderátor/moderátorka](https://haszno.com/hu/allasok/kulso/818524) – Bratislava · **78**
+
 ## HOFT PLAST s. r. o. (1)
 
 Haszno Score: **68**/100
@@ -2272,6 +2278,12 @@ Haszno Score: **64**/100
 - [Hľadáme príjemnú posilu na recepciu v Bratislave - Staré Mesto.](https://haszno.com/hu/allasok/kulso/595305) – Bratislava · **60**
 - [Výrobný operátor na kontrolu kvality - práca v Nitre s možnosťou záloh](https://haszno.com/hu/allasok/kulso/582420) – Lužianky · **67**
 
+## PETERKA &amp; PARTNERS advokátska kancelária s.r.o. organizačná zložka (1)
+
+Haszno Score: **79**/100
+
+- [Office &amp; Marketing Assistant / Administratívny asistent/ka](https://haszno.com/hu/allasok/kulso/818512) – Námestie Mateja Korvína, Bratislava · **79**
+
 ## PETRIO, a.s. (1)
 
 Haszno Score: **76**/100
@@ -3012,10 +3024,11 @@ Haszno Score: **71**/100
 - [Autolakovník/prípravár (Ž/M) - nové karosárske a lakovnícke centrum Todos Ivanka pri Dunaji](https://haszno.com/hu/allasok/kulso/576328) – Ivanka pri Dunaji · **71**
 - [Rozširujeme tím o pozíciu skladník, predajca náhradných dielov a príslušenstva pre motorové vozidlá (M/Ž)](https://haszno.com/hu/allasok/kulso/566021) – Todos Ivanka - karosárske a lakovnícke centrum, Nádražná, Ivanka pri Dunaji · **71**
 
-## Todos s.r.o. (2)
+## Todos s.r.o. (3)
 
 Haszno Score: **84**/100
 
+- [Automechanik/čka - práca v najmodernejšom showroome Toyota &amp; Lexus na Slovensku](https://haszno.com/hu/allasok/kulso/818528) – Todos Lamač - Toyota autorizovaný predaj a servis, Lamačská cesta, Lamač · **84**
 - [Umývač/ka vozidiel – príprava áut Toyota a Lexus](https://haszno.com/hu/allasok/kulso/807378) – Todos s.r.o. - Toyota autorizovaný predaj a servis, Lamačská cesta, Lamač · **86**
 - [Skladník/predajca náhradných dielov a príslušenstva pre motorové vozidlá zn. TOYOTA / FIAT (M/Ž)](https://haszno.com/hu/allasok/kulso/582539) – Lamač · **81**
 

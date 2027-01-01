@@ -179,9 +179,9 @@ Haszno Score: **82**/100
 
 ## Dombovari Szent Lukacs Kórház (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Szülésznő](https://haszno.com/hu/allasok/kulso/669390) – Dombovar · **73**
+- [Szülésznő](https://haszno.com/hu/allasok/kulso/669390) – Dombovar · **71**
 
 ## Dovex Kft. (2)
 
@@ -618,10 +618,10 @@ Haszno Score: **75**/100
 
 ## Vakok Allami Intezete (3)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
 - [Ápoló /gondozó](https://haszno.com/hu/allasok/kulso/769757) – Budapest · **75**
-- [Ápoló /gondozó](https://haszno.com/hu/allasok/kulso/669391) – Budapest · **70**
+- [Ápoló /gondozó](https://haszno.com/hu/allasok/kulso/669391) – Budapest · **68**
 - [Szakápoló /gondozó](https://haszno.com/hu/allasok/kulso/467520) – Budapest · **65**
 
 ## Veeva Systems (1)

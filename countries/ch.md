@@ -1,10 +1,10 @@
 # Switzerland – Svájc
 
-245 open jobs · 37 companies · Haszno Score 73/100 · 🆕 9 new in 24 h
+247 open jobs · 37 companies · Haszno Score 73/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
 - [AI Development Engineer](https://haszno.com/hu/allasok/kulso/805614) – Vertosoft – Fully, Valais, Switzerland · remote · **75** · 🆕
 - [Security Engineer / Consultant](https://haszno.com/hu/allasok/kulso/808279) – baseVISION – Switzerland · **70** · 🆕
@@ -14,7 +14,6 @@
 - [Privatkundenberater/in Retail Sarnen, 80-100%](https://haszno.com/hu/allasok/kulso/805594) – UBS – Elvetia · **76** · 🆕
 - [Stagiaire Pré-HEG](https://haszno.com/hu/allasok/kulso/805597) – Nestlé – Elvetia · **76** · 🆕
 - [Client Advisor, WM APAC Switzerland, China Team in Zurich](https://haszno.com/hu/allasok/kulso/805598) – UBS – Elvetia · **80** · 🆕
-- [Quereinstieg Kundenbegleiter\:in](https://haszno.com/hu/allasok/kulso/805769) – SBB CFF FFS – Elvetia · **76** · 🆕
 
 ## ABB (20)
 
@@ -47,13 +46,15 @@ Haszno Score: **74**/100
 
 - [Senior Software Engineer - C Sharp / dot NET](https://haszno.com/hu/allasok/kulso/556394) – Zurich · **74**
 
-## adesso Schweiz AG (3)
+## adesso Schweiz AG (5)
 
-Haszno Score: **82**/100
+Haszno Score: **84**/100
 
-- [Fullstack Software Engineer (Java &amp; Spring, Angular) (all genders)](https://haszno.com/hu/allasok/kulso/793349) – Basel, Switzerland · **82**
-- [Software Engineer BSI CRM/CX (all genders)](https://haszno.com/hu/allasok/kulso/786533) – Basel, Switzerland · **82**
-- [Software Engineer Java (all genders)](https://haszno.com/hu/allasok/kulso/780584) – Basel, Switzerland · **82**
+- [Software Engineer BSI CRM/CX (all genders)](https://haszno.com/hu/allasok/kulso/819909) – St Gallen, Switzerland · **84**
+- [Fullstack Software Engineer (Java &amp; Spring, Angular) (all genders)](https://haszno.com/hu/allasok/kulso/819908) – Zurich, Switzerland · **84**
+- [Fullstack Software Engineer (Java &amp; Spring, Angular) (all genders)](https://haszno.com/hu/allasok/kulso/793349) – Basel, Switzerland · **84**
+- [Software Engineer BSI CRM/CX (all genders)](https://haszno.com/hu/allasok/kulso/786533) – Basel, Switzerland · **84**
+- [Software Engineer Java (all genders)](https://haszno.com/hu/allasok/kulso/780584) – Basel, Switzerland · **84**
 
 ## ANGEHEUERT (1)
 
@@ -160,7 +161,7 @@ Haszno Score: **74**/100
 - [Planificateur(trice) de production](https://haszno.com/hu/allasok/kulso/805592) – Elvetia · **76** · 🆕
 - [Global Talent Assessment Manager](https://haszno.com/hu/allasok/kulso/805591) – Elvetia · **78** · 🆕
 - [Communication Manager for Strategic Business Units,…](https://haszno.com/hu/allasok/kulso/784949) – Elvetia · **78**
-- [Group Leader Bioinformatics &amp; Data Analytics](https://haszno.com/hu/allasok/kulso/683089) – Elvetia · **76**
+- [Group Leader Bioinformatics &amp; Data Analytics](https://haszno.com/hu/allasok/kulso/683089) – Elvetia · **74**
 - [Coffee Machine Innovation Intern](https://haszno.com/hu/allasok/kulso/670613) – Elvetia · **78**
 - [Corporate Communications Intern](https://haszno.com/hu/allasok/kulso/670612) – Elvetia · **78**
 - [Talent Acquisition Partner - Randstad contract for Nestlé](https://haszno.com/hu/allasok/kulso/618011) – Elvetia · **73**
@@ -188,7 +189,7 @@ Haszno Score: **74**/100
 - [Analytical Chemistry Intern for Food Research](https://haszno.com/hu/allasok/kulso/549086) – Elvetia · **71**
 - [Regulatory and Scientific Affairs Senior Manager](https://haszno.com/hu/allasok/kulso/549085) – Elvetia · **71**
 - [Category Clinical Strategy Manager](https://haszno.com/hu/allasok/kulso/549083) – Elvetia · **75**
-- [Head of Connected Consumer Experience](https://haszno.com/hu/allasok/kulso/545885) – Elvetia · **74**
+- [Head of Connected Consumer Experience](https://haszno.com/hu/allasok/kulso/545885) – Elvetia · **71**
 - [Manufacturing Management Intern](https://haszno.com/hu/allasok/kulso/545285) – Elvetia · **76**
 
 ## Neural Concept (1)
@@ -211,7 +212,7 @@ Haszno Score: **80**/100
 
 ## Roche (68)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Insurance Operations &amp; Clinical Trials Specialist (temp.…](https://haszno.com/hu/allasok/kulso/717445) – Elvetia · **76**
 - [Administrative Business Partner (Temporary for 2 years)](https://haszno.com/hu/allasok/kulso/710117) – Elvetia · **71**
@@ -273,10 +274,10 @@ Haszno Score: **73**/100
 - [(Senior) Associate Scientist (2-Year Temporary Position,…](https://haszno.com/hu/allasok/kulso/549093) – Elvetia · **68**
 - [DNA-Encoded Library Associate / Senior Associate Chemist…](https://haszno.com/hu/allasok/kulso/549092) – Elvetia · **73**
 - [People &amp; Culture Business Partner for Group Functions](https://haszno.com/hu/allasok/kulso/549091) – Elvetia · **71**
-- [Duales Studium Bachelor of Engineering Maschinenbau,…](https://haszno.com/hu/allasok/kulso/546075) – Elvetia · **74**
+- [Duales Studium Bachelor of Engineering Maschinenbau,…](https://haszno.com/hu/allasok/kulso/546075) – Elvetia · **71**
 - [Internship in BGE Sensor Development (Rotkreuz, 6-12 months)](https://haszno.com/hu/allasok/kulso/545298) – Elvetia · **76**
 - [Intern in AAV Production &amp; Characterization (Basel, 9–12…](https://haszno.com/hu/allasok/kulso/545297) – Elvetia · **74**
-- [GMP &amp; Qualification Manager](https://haszno.com/hu/allasok/kulso/545296) – Elvetia · **76**
+- [GMP &amp; Qualification Manager](https://haszno.com/hu/allasok/kulso/545296) – Elvetia · **71**
 - [Praktikum für StudentInnen in Mikrobiologie, Pharmatechnik…](https://haszno.com/hu/allasok/kulso/545292) – Elvetia · **74**
 - [Accelerated Rotational/Trainee Program - Strategy Portfolio…](https://haszno.com/hu/allasok/kulso/545291) – Elvetia · **76**
 - [Internship - Downstream process development for…](https://haszno.com/hu/allasok/kulso/545290) – Elvetia · **74**
@@ -293,7 +294,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **72**/100
 
-- [Quereinstieg Kundenbegleiter\:in](https://haszno.com/hu/allasok/kulso/805769) – Elvetia · **76** · 🆕
+- [Quereinstieg Kundenbegleiter\:in](https://haszno.com/hu/allasok/kulso/805769) – Elvetia · **76**
 - [Projektleiter\:in Ingenieurbau](https://haszno.com/hu/allasok/kulso/784951) – Elvetia · **76**
 - [Mitarbeiter\:in operatives Störungsmanagement (24/7)](https://haszno.com/hu/allasok/kulso/784950) – Elvetia · **76**
 - [Projektleiter\:in Bauherrenvertretung Technische Anlagen](https://haszno.com/hu/allasok/kulso/670615) – Elvetia · **76**
@@ -408,8 +409,8 @@ Haszno Score: **72**/100
 - [Client Advisor Global Window St. Moritz (WM Ostschweiz)](https://haszno.com/hu/allasok/kulso/549101) – Elvetia · **71**
 - [Client Advisor Retail Reinach, 80-100%](https://haszno.com/hu/allasok/kulso/549090) – Elvetia · **71**
 - [Senior Corporate Client Advisor Life Sciences](https://haszno.com/hu/allasok/kulso/549082) – Elvetia · **66**
-- [Relationship Manager](https://haszno.com/hu/allasok/kulso/546079) – Elvetia · **76**
-- [Desk Head Arabian Gulf](https://haszno.com/hu/allasok/kulso/545886) – Elvetia · **78**
+- [Relationship Manager](https://haszno.com/hu/allasok/kulso/546079) – Elvetia · **73**
+- [Desk Head Arabian Gulf](https://haszno.com/hu/allasok/kulso/545886) – Elvetia · **75**
 - [Associate Program - Client Advisor WM France &amp; Belgium](https://haszno.com/hu/allasok/kulso/545294) – Elvetia · **76**
 - [Cash Manager Private Clients - Lausanne (80-100%)](https://haszno.com/hu/allasok/kulso/543793) – Elvetia · **74**
 - [Client Manager Outbound - 40% - 80%](https://haszno.com/hu/allasok/kulso/543578) – Elvetia · **74**

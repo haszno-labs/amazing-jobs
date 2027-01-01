@@ -1,10 +1,10 @@
 # Philippines – Fülöp-szigetek
 
-214 open jobs · 115 companies · Haszno Score 73/100 · 🆕 15 new in 24 h
+214 open jobs · 115 companies · Haszno Score 73/100 · 🆕 14 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
 
 - [Social Media Virtual Assistant](https://haszno.com/hu/allasok/kulso/817653) – Toplent – Philippines · **73** · 🆕
 - [Strike Credentialing Specialist](https://haszno.com/hu/allasok/kulso/817664) – The People Avenue – Philippines · **70** · 🆕
@@ -20,7 +20,6 @@
 - [Level 1 Technical Support Specialist](https://haszno.com/hu/allasok/kulso/802579) – Remote Workmate – Philippines · **75** · 🆕
 - [MSP - Recruiter](https://haszno.com/hu/allasok/kulso/802610) – Axiom Path – Philippines · **70** · 🆕
 - [Customer Success Specialist](https://haszno.com/hu/allasok/kulso/804257) – LevelUp – Philippines · remote · **84** · 🆕
-- [Home Health Scheduling Coordinator](https://haszno.com/hu/allasok/kulso/802653) – Winning Assistants – Philippines · **75** · 🆕
 
 ## 8x8 (1)
 
@@ -249,9 +248,9 @@ Haszno Score: **72**/100
 
 ## Exclusive Movers Removals &amp;\#038; Storage (1)
 
-Haszno Score: **66**/100
+Haszno Score: **61**/100
 
-- [Part-Time Bookkeeper &amp; Job Costing Assistant (UK Removals Company)](https://haszno.com/hu/allasok/kulso/573063) – Philippines · remote · **66**
+- [Part-Time Bookkeeper &amp; Job Costing Assistant (UK Removals Company)](https://haszno.com/hu/allasok/kulso/573063) – Philippines · remote · **61**
 
 ## Expedock (2)
 
@@ -280,13 +279,13 @@ Haszno Score: **75**/100
 
 ## Fresh Prints (5)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Influencer Marketing Coordinator (Jr. Associate)](https://haszno.com/hu/allasok/kulso/783057) – Philippines · **77**
 - [Influencer Marketing Coordinator (Jr. Associate)](https://haszno.com/hu/allasok/kulso/766354) – Philippines · remote · **80**
-- [Product Development Associate (Fashion Designer)](https://haszno.com/hu/allasok/kulso/670311) – Philippines · remote · **75**
-- [Sales Operations &amp; Executive Assistant](https://haszno.com/hu/allasok/kulso/670310) – Philippines · remote · **73**
-- [Technical Fashion Designer](https://haszno.com/hu/allasok/kulso/670309) – Philippines · remote · **75**
+- [Product Development Associate (Fashion Designer)](https://haszno.com/hu/allasok/kulso/670311) – Philippines · remote · **73**
+- [Sales Operations &amp; Executive Assistant](https://haszno.com/hu/allasok/kulso/670310) – Philippines · remote · **71**
+- [Technical Fashion Designer](https://haszno.com/hu/allasok/kulso/670309) – Philippines · remote · **73**
 
 ## Full Scale (1)
 
@@ -326,9 +325,9 @@ Haszno Score: **75**/100
 
 ## Instructure (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Team Lead, Accounts Payable](https://haszno.com/hu/allasok/kulso/537550) – Philippines · remote · **78**
+- [Team Lead, Accounts Payable](https://haszno.com/hu/allasok/kulso/537550) – Philippines · remote · **73**
 
 ## InteLogix (1)
 
@@ -562,9 +561,9 @@ Haszno Score: **72**/100
 
 ## Rundoo (1)
 
-Haszno Score: **42**/100
+Haszno Score: **37**/100
 
-- [Data Lead](https://haszno.com/hu/allasok/kulso/537548) – Philippines · remote · **42**
+- [Data Lead](https://haszno.com/hu/allasok/kulso/537548) – Philippines · remote · **37**
 
 ## Salesforce (1)
 
@@ -787,7 +786,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **73**/100
 
-- [Home Health Scheduling Coordinator](https://haszno.com/hu/allasok/kulso/802653) – Philippines · **75** · 🆕
+- [Home Health Scheduling Coordinator](https://haszno.com/hu/allasok/kulso/802653) – Philippines · **75**
 - [Healthcare Lead Conversion Specialist](https://haszno.com/hu/allasok/kulso/771626) – Philippines · **75**
 - [Dental Billing &amp; Patient Support Specialist](https://haszno.com/hu/allasok/kulso/657431) – Philippines · **68**
 

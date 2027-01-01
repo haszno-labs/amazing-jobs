@@ -1,17 +1,16 @@
 # Colombia – Kolumbia
 
-113 open jobs · 59 companies · Haszno Score 70/100 · 🆕 6 new in 24 h
+113 open jobs · 59 companies · Haszno Score 70/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [Travel customer representative](https://haszno.com/hu/allasok/kulso/817693) – Getaway Travel Agency – Colombia · **77** · 🆕
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/808246) – Mindrift – Colombia · **77** · 🆕
 - [1220 - CRM Architect](https://haszno.com/hu/allasok/kulso/802516) – GoFasti – Colombia · **73** · 🆕
 - [Creative Technologist](https://haszno.com/hu/allasok/kulso/802524) – Superside – Colombia · **80** · 🆕
 - [Asesor de servicio al cliente con estudios técnicos administrativos, trabaja en](https://haszno.com/hu/allasok/kulso/802534) – teleperformance.com – Colombia · **75** · 🆕
-- [Accounting - Analyst II](https://haszno.com/hu/allasok/kulso/802657) – NovoPayment – Colombia · **70** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -223,7 +222,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **70**/100
 
-- [Accounting - Analyst II](https://haszno.com/hu/allasok/kulso/802657) – Colombia · **70** · 🆕
+- [Accounting - Analyst II](https://haszno.com/hu/allasok/kulso/802657) – Colombia · **70**
 
 ## NTT DATA (13)
 

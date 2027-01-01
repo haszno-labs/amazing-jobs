@@ -1,6 +1,6 @@
 # Administration – Adminisztráció · Slovakia – Szlovákia
 
-571 open jobs · 432 companies · Haszno Score 73/100
+572 open jobs · 432 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -707,10 +707,11 @@ Haszno Score: **73**/100
 
 - [Recruiter technical professions (English + PL/HU/RO/ES/CZ/SK)](https://haszno.com/hu/allasok/kulso/582574) – Liptovský Mikuláš · **73**
 
-## Finančné riaditeľstvo SR (1)
+## Finančné riaditeľstvo SR (2)
 
 Haszno Score: **78**/100
 
+- [Odborný referent pre opravné prostriedky, oddelenie daňového konania Nitra](https://haszno.com/hu/allasok/kulso/818527) – Nitra · **78**
 - [Referent/referentka ochrany objektov, Colný úrad Bratislava](https://haszno.com/hu/allasok/kulso/784979) – Bratislava · **78**
 
 ## First Class Management s. r. o. (1)

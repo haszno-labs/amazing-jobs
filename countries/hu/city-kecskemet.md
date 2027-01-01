@@ -1,6 +1,6 @@
 # Kecskemét · Hungary – Magyarország
 
-60 open jobs · 38 companies · Haszno Score 78/100 · 🆕 5 new in 24 h
+60 open jobs · 38 companies · Haszno Score 77/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -84,9 +84,9 @@ Haszno Score: **81**/100
 
 ## FORNETTI GROUP (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Termelési munkatárs](https://haszno.com/hu/allasok/kulso/708708) – Kecskemét · **78**
+- [Termelési munkatárs](https://haszno.com/hu/allasok/kulso/708708) – Kecskemét · **73**
 
 ## Fornetti Kft. (1)
 

@@ -1206,7 +1206,7 @@ Haszno Score: **72**/100
 
 - [Administrátor/ka výrobných systémov](https://haszno.com/hu/allasok/kulso/587943) – Mierová 1, Svit · **72**
 
-## Family Dental Care s. r. o. (2)
+## Family Dental Care s.r.o. (2)
 
 Haszno Score: **62**/100
 
@@ -1472,10 +1472,11 @@ Haszno Score: **73**/100
 - [Obsluha CNC stroja/zoraďovač/ka](https://haszno.com/hu/allasok/kulso/609169) – FINALCAST, s.r.o., Žiar nad Hronom-Horné Opatovce · **78**
 - [Operátor/Operátorka 3D merania](https://haszno.com/hu/allasok/kulso/594993) – FINALCAST, s.r.o., Žiar nad Hronom-Horné Opatovce · **68**
 
-## Finančné riaditeľstvo SR (8)
+## Finančné riaditeľstvo SR (9)
 
 Haszno Score: **76**/100
 
+- [Odborný referent pre opravné prostriedky, oddelenie daňového konania Nitra](https://haszno.com/hu/allasok/kulso/818527) – Nitra · **78**
 - [Správca II / správkyňa II, Daňový úrad Bratislava, úsek správy daní I](https://haszno.com/hu/allasok/kulso/805578) – Bratislava · **78**
 - [Referent/referentka ochrany objektov, Colný úrad Bratislava](https://haszno.com/hu/allasok/kulso/784979) – Bratislava · **78**
 - [Colný kontrolór/kontrolórka Colný úrad Bratislava](https://haszno.com/hu/allasok/kulso/784978) – Bratislava · **76**
@@ -1523,10 +1524,11 @@ Haszno Score: **69**/100
 - [Finančný konzultant / Finančná konzultantka](https://haszno.com/hu/allasok/kulso/575230) – Bratislavský kraj, Banskobystrický kraj, Žilinský kraj · **69**
 - [Finančný konzultant / Finančná konzultantka](https://haszno.com/hu/allasok/kulso/575229) – Trenčiansky kraj, Trnavský kraj, Nitriansky kraj · **69**
 
-## Fio banka, a. s., pobočka zahraničnej banky (2)
+## Fio banka, a. s., pobočka zahraničnej banky (3)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
+- [Bankový poradca/poradkyňa na pobočke Senec](https://haszno.com/hu/allasok/kulso/818517) – Senec · **82**
 - [Bankový poradca/poradkyňa na pobočke Bratislava](https://haszno.com/hu/allasok/kulso/579044) – Bratislava · **72**
 - [Bankový poradca/poradkyňa na pobočke Banská Bystrica](https://haszno.com/hu/allasok/kulso/574619) – Banská Bystrica · **77**
 
@@ -1891,6 +1893,12 @@ Haszno Score: **74**/100
 Haszno Score: **72**/100
 
 - [Asistent/ka predaja šperkov a hodiniek v OC Južanka Trenčín, FRANK s.r.o.](https://haszno.com/hu/allasok/kulso/591710) – OZC Južanka, Generála Svobodu, Trenčín-Sídlisko Juh · **72**
+
+## Franke Slovakia s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Operátor/ka Výroby v Strečne s 12-hodinovými zmenami. Pracujte s nami a užite si atraktívne odmeny](https://haszno.com/hu/allasok/kulso/818519) – Strečno · **79**
 
 ## Frasers Group (3)
 
@@ -3474,6 +3482,13 @@ Haszno Score: **67**/100
 - [Montáž okien a dverí](https://haszno.com/hu/allasok/kulso/576862) – Slovakia · **61**
 - [Vodič/Vodička](https://haszno.com/hu/allasok/kulso/576639) – Prešov · **69**
 - [CNC Operátor/Programátor (m/ž)](https://haszno.com/hu/allasok/kulso/562258) – Jilemnického 8770/3d, Prešov · **71**
+
+## HEURÉKA EVOLUTION, s.r.o. (2)
+
+Haszno Score: **78**/100
+
+- [TV redaktor/redaktorka, moderátor/moderátorka](https://haszno.com/hu/allasok/kulso/818524) – Bratislava · **78**
+- [Novinár/novinárka, redaktor/redaktorka](https://haszno.com/hu/allasok/kulso/818523) – Bratislava · **78**
 
 ## Hewlett Packard Enterprise (1)
 
@@ -7471,11 +7486,12 @@ Haszno Score: **80**/100
 - [Asistent Predaja (m/ž) \| MOHITO \| CITY ARENA \| TPP na polovičný úväzok](https://haszno.com/hu/allasok/kulso/566018) – Trnava · **81**
 - [Asistent predaja (m/ž) \| RESERVED \| Retail Park \| TPP na rôzne úväzky](https://haszno.com/hu/allasok/kulso/554349) – Liptovský Mikuláš · **81**
 
-## Ľubomír Kočiš - výroba nábytku (1)
+## Ľubomír Kočiš - výroba nábytku (2)
 
-Haszno Score: **65**/100
+Haszno Score: **69**/100
 
-- [Obsluha CNC stroja vo výrobe nábytku](https://haszno.com/hu/allasok/kulso/674246) – K cintorínu 13, Bánovce nad Bebravou-Dolné Ozorovce · **65**
+- [Montážnik nábytku / stolár + 10% benefit k platu mesačne - Ľubomír Kočiš](https://haszno.com/hu/allasok/kulso/818514) – K cintorínu 13, Bánovce nad Bebravou-Dolné Ozorovce · **70**
+- [Obsluha CNC stroja vo výrobe nábytku](https://haszno.com/hu/allasok/kulso/674246) – K cintorínu 13, Bánovce nad Bebravou-Dolné Ozorovce · **68**
 
 ## Lucron Group, a. s. (3)
 

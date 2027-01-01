@@ -1,6 +1,6 @@
 # Trnava · Slovakia – Szlovákia
 
-285 open jobs · 155 companies · Haszno Score 74/100
+286 open jobs · 155 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -974,10 +974,11 @@ Haszno Score: **71**/100
 
 - [Predajca v exkluzívnej očnej optike Trnava](https://haszno.com/hu/allasok/kulso/582121) – OC MAX, Ferka Urbánka, Trnava · **71**
 
-## Všeobecná úverová banka, a.s., Intesa Sanpaolo (3)
+## Všeobecná úverová banka, a.s., Intesa Sanpaolo (4)
 
-Haszno Score: **77**/100
+Haszno Score: **78**/100
 
+- [Poradca/Poradkyňa klienta Trnava - Dolné Bašty](https://haszno.com/hu/allasok/kulso/818518) – Trnava · **80**
 - [Osobný bankár/bankárka - MC Trnava](https://haszno.com/hu/allasok/kulso/633554) – Trnava · **80**
 - [Vedúci/Vedúca tímu Trnava - Dolné Bašty](https://haszno.com/hu/allasok/kulso/549862) – Trnava · **77**
 - [Osobný poradca/poradkyňa klienta Trnava - OC Arkadia](https://haszno.com/hu/allasok/kulso/549708) – Trnava · **75**

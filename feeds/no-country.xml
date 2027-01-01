@@ -5,7 +5,15 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/no-country.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2027-01-01T00:11:30.819Z</updated>
+  <updated>2027-01-01T01:11:28.617Z</updated>
+  <entry>
+    <title>SAP AI Transformation - Consultant - SAP BAIP – Deloitte</title>
+    <id>https://haszno.com/hu/allasok/kulso/819910</id>
+    <link href="https://haszno.com/hu/allasok/kulso/819910"/>
+    <published>2027-01-01T00:43:15.462Z</published>
+    <updated>2027-01-01T00:43:15.462Z</updated>
+    <summary>Miami, FL · Haszno Score 78/100</summary>
+  </entry>
   <entry>
     <title>Generative AI &amp; Machine Learning Engineer – Thomson Reuters</title>
     <id>https://haszno.com/hu/allasok/kulso/816690</id>
@@ -397,13 +405,5 @@
     <published>2026-12-31T14:09:13.000Z</published>
     <updated>2026-12-31T14:09:13.000Z</updated>
     <summary>Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Canada, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Curaç · Haszno Score 70/100</summary>
-  </entry>
-  <entry>
-    <title>Staff Data Engineer (Databricks) – Growth Acceleration Partners</title>
-    <id>https://haszno.com/hu/allasok/kulso/812951</id>
-    <link href="https://haszno.com/hu/allasok/kulso/812951"/>
-    <published>2026-12-31T14:05:03.000Z</published>
-    <updated>2026-12-31T14:05:03.000Z</updated>
-    <summary>Colombia, United States · Haszno Score 75/100</summary>
   </entry>
 </feed>

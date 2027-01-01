@@ -47,17 +47,17 @@ Haszno Score: **70**/100
 
 ## Affirm (9)
 
-Haszno Score: **79**/100
+Haszno Score: **81**/100
 
-- [Staff Machine Learning Engineer (Credit International ML)](https://haszno.com/hu/allasok/kulso/790114) – Poland · remote · **78**
-- [Internal Controls Specialist II](https://haszno.com/hu/allasok/kulso/770434) – Poland · remote · **80**
-- [Senior Accountant](https://haszno.com/hu/allasok/kulso/770431) – Poland · remote · **80**
-- [Senior Site Reliability Engineer (SRE &amp; Platform Reliability)](https://haszno.com/hu/allasok/kulso/770427) – Poland · remote · **80**
-- [Senior Software Engineer, Backend (Analytics Engineering EU)](https://haszno.com/hu/allasok/kulso/770426) – Poland · remote · **78**
-- [Senior Software Engineer, Backend (Card Integrations and Payments Experience)](https://haszno.com/hu/allasok/kulso/770425) – Poland · remote · **80**
-- [Senior Software Engineer, Back-end (Fraud)](https://haszno.com/hu/allasok/kulso/770424) – Poland · remote · **76**
-- [Senior Software Engineer, Fullstack (International Accelerator)](https://haszno.com/hu/allasok/kulso/770420) – Poland · remote · **78**
-- [Senior Software Engineer, Fullstack (Repayments UX)](https://haszno.com/hu/allasok/kulso/770419) – Poland · remote · **80**
+- [Staff Machine Learning Engineer (Credit International ML)](https://haszno.com/hu/allasok/kulso/790114) – Poland · remote · **80**
+- [Internal Controls Specialist II](https://haszno.com/hu/allasok/kulso/770434) – Poland · remote · **82**
+- [Senior Accountant](https://haszno.com/hu/allasok/kulso/770431) – Poland · remote · **82**
+- [Senior Site Reliability Engineer (SRE &amp; Platform Reliability)](https://haszno.com/hu/allasok/kulso/770427) – Poland · remote · **82**
+- [Senior Software Engineer, Backend (Analytics Engineering EU)](https://haszno.com/hu/allasok/kulso/770426) – Poland · remote · **80**
+- [Senior Software Engineer, Backend (Card Integrations and Payments Experience)](https://haszno.com/hu/allasok/kulso/770425) – Poland · remote · **82**
+- [Senior Software Engineer, Back-end (Fraud)](https://haszno.com/hu/allasok/kulso/770424) – Poland · remote · **78**
+- [Senior Software Engineer, Fullstack (International Accelerator)](https://haszno.com/hu/allasok/kulso/770420) – Poland · remote · **80**
+- [Senior Software Engineer, Fullstack (Repayments UX)](https://haszno.com/hu/allasok/kulso/770419) – Poland · remote · **82**
 
 ## Akamai Technologies (2)
 
@@ -177,9 +177,9 @@ Haszno Score: **71**/100
 
 ## BOLD (1)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Outreach Marketing Specialist with German (Maternity Leave Cover)](https://haszno.com/hu/allasok/kulso/761801) – Poland · remote · **78**
+- [Outreach Marketing Specialist with German (Maternity Leave Cover)](https://haszno.com/hu/allasok/kulso/761801) – Poland · remote · **80**
 
 ## Booksy (2)
 
@@ -323,9 +323,9 @@ Haszno Score: **76**/100
 
 ## EverAI (1)
 
-Haszno Score: **74**/100
+Haszno Score: **69**/100
 
-- [Mid/Senior Talent Acquisition Specialist (Remote - Poland)](https://haszno.com/hu/allasok/kulso/500081) – Poland · remote · **74**
+- [Mid/Senior Talent Acquisition Specialist (Remote - Poland)](https://haszno.com/hu/allasok/kulso/500081) – Poland · remote · **69**
 
 ## EY (1)
 
@@ -469,10 +469,10 @@ Haszno Score: **76**/100
 
 ## Logz.io (2)
 
-Haszno Score: **66**/100
+Haszno Score: **61**/100
 
-- [Full-Stack Engineer (Mid-Level)\: Product Application Team](https://haszno.com/hu/allasok/kulso/491709) – Poland · remote · **66**
-- [Senior Backend Engineer\: Product Application Team](https://haszno.com/hu/allasok/kulso/491708) – Poland · remote · **66**
+- [Full-Stack Engineer (Mid-Level)\: Product Application Team](https://haszno.com/hu/allasok/kulso/491709) – Poland · remote · **61**
+- [Senior Backend Engineer\: Product Application Team](https://haszno.com/hu/allasok/kulso/491708) – Poland · remote · **61**
 
 ## LPP (113)
 
@@ -875,9 +875,9 @@ Haszno Score: **82**/100
 - [Specjalistka/Specjalista ds. kultury i rozwoju przywództwa](https://haszno.com/hu/allasok/kulso/772343) – Polonia · **86**
 - [Ekspertka/Ekspert ds. bezpieczeństwa rozwiązań IT](https://haszno.com/hu/allasok/kulso/772342) – Polonia · **84**
 - [Analityczka kredytowa/Analityk kredytowy (Departament…](https://haszno.com/hu/allasok/kulso/686451) – Polonia · **86**
-- [Doradczyni / Doradca klientów indywidualnych](https://haszno.com/hu/allasok/kulso/683092) – Polonia · **86**
-- [Doradczyni/Doradca klientów zamożnych](https://haszno.com/hu/allasok/kulso/683081) – Polonia · **86**
-- [Stażystka/Stażysta - analiza informacji i weryfikacja…](https://haszno.com/hu/allasok/kulso/680715) – Polonia · **86**
+- [Doradczyni / Doradca klientów indywidualnych](https://haszno.com/hu/allasok/kulso/683092) – Polonia · **84**
+- [Doradczyni/Doradca klientów zamożnych](https://haszno.com/hu/allasok/kulso/683081) – Polonia · **84**
+- [Stażystka/Stażysta - analiza informacji i weryfikacja…](https://haszno.com/hu/allasok/kulso/680715) – Polonia · **84**
 - [Specjalistka/Specjalista ds. weryfikacji i analiz transakcji](https://haszno.com/hu/allasok/kulso/670666) – Polonia · **84**
 - [Specjalistka/Specjalista ds. oceny nieruchomości](https://haszno.com/hu/allasok/kulso/620192) – Polonia · **79**
 - [Specjalistka/Specjalista ds. sprzedaży produktów skarbowych](https://haszno.com/hu/allasok/kulso/620190) – Polonia · **81**
@@ -987,10 +987,10 @@ Haszno Score: **70**/100
 
 ## Samsara (2)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
 - [Senior Software Engineer- Agentic Platform &amp; Integrations (Full Stack)](https://haszno.com/hu/allasok/kulso/763122) – Poland · **77**
-- [Senior Software Engineer, Agentic Customer Platform (Poland, Remote, B2B)](https://haszno.com/hu/allasok/kulso/491712) – Poland · remote · **68**
+- [Senior Software Engineer, Agentic Customer Platform (Poland, Remote, B2B)](https://haszno.com/hu/allasok/kulso/491712) – Poland · remote · **63**
 
 ## Schaeffler (1)
 

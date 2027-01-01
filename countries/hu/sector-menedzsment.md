@@ -1,10 +1,10 @@
 # Management – Menedzsment · Hungary – Magyarország
 
-570 open jobs · 359 companies · Haszno Score 77/100 · 🆕 16 new in 24 h
+570 open jobs · 359 companies · Haszno Score 77/100 · 🆕 13 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
 
 - [Reward Manager](https://haszno.com/hu/allasok/kulso/816677) – Diageo – Budapest · **80** · 🆕
 - [Manager - Digital Consulting (Life Sciences)](https://haszno.com/hu/allasok/kulso/816676) – Veeva Systems – Hungary · remote · **85** · 🆕
@@ -19,9 +19,6 @@
 - [Univerzális tanácsadó - Karcag](https://haszno.com/hu/allasok/kulso/813662) – Otp Bank Nyrt. – Karcag · **85** · 🆕
 - [Sourcing Manager](https://haszno.com/hu/allasok/kulso/807183) – BookXchange – Hungary · **61** · 🆕
 - [Project Manager (Online)](https://haszno.com/hu/allasok/kulso/813747) – Profession Hu Kft. – Budapest · **83** · 🆕
-- [KYC Operations Team Lead-Consumer](https://haszno.com/hu/allasok/kulso/813666) – Wise Payments Limited Magyarországi Fióktelepe – Hungary · **77** · 🆕
-- [Master Data Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/803201) – Cws International Kereskedelmi és Szolgáltató Kft. – Hungary · **70** · 🆕
-- [Árukiadó - Tehergépkocsi-vezető](https://haszno.com/hu/allasok/kulso/803258) – Timar Vaskereskedelmi Kft. – Érd · **78** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -435,7 +432,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **70**/100
 
-- [Master Data Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/803201) – Hungary · **70** · 🆕
+- [Master Data Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/803201) – Hungary · **70**
 
 ## CS Outsource (1)
 
@@ -1416,7 +1413,7 @@ Haszno Score: **78**/100
 - [Üzemvezető](https://haszno.com/hu/allasok/kulso/806626) – Hajdúszoboszló · **82**
 - [Intézményi elszámolás szakértő](https://haszno.com/hu/allasok/kulso/787065) – Budapest · **82**
 - [Projektmenedzser](https://haszno.com/hu/allasok/kulso/748523) – Budapest Metropolitan Area · **82**
-- [Tolatásvezető](https://haszno.com/hu/allasok/kulso/745759) – Tiszaújváros · **84**
+- [Tolatásvezető](https://haszno.com/hu/allasok/kulso/745759) – Tiszaújváros · **79**
 - [Data Lake Product Owner](https://haszno.com/hu/allasok/kulso/681783) – Budapest · **75**
 - [Digital Product &amp; Omnichannel Intern](https://haszno.com/hu/allasok/kulso/676901) – Budapest · **73**
 - [Irányítási Rendszerek és Folyamatfejlesztési szakértő](https://haszno.com/hu/allasok/kulso/673592) – Budapest · **77**
@@ -2098,7 +2095,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **78**/100
 
-- [Árukiadó - Tehergépkocsi-vezető](https://haszno.com/hu/allasok/kulso/803258) – Érd · **78** · 🆕
+- [Árukiadó - Tehergépkocsi-vezető](https://haszno.com/hu/allasok/kulso/803258) – Érd · **78**
 
 ## Toltestavai Mezogazdasagi Zrt. (1)
 
@@ -2324,7 +2321,7 @@ Haszno Score: **82**/100
 
 Haszno Score: **73**/100
 
-- [KYC Operations Team Lead-Consumer](https://haszno.com/hu/allasok/kulso/813666) – Hungary · **77** · 🆕
+- [KYC Operations Team Lead-Consumer](https://haszno.com/hu/allasok/kulso/813666) – Hungary · **77**
 - [KYC Operations Associate Analyst - Business](https://haszno.com/hu/allasok/kulso/650859) – Hungary · **70**
 - [Head of KYC Operations - EMEA](https://haszno.com/hu/allasok/kulso/650720) – Hungary · **75**
 - [FinCrime Operations Team Lead (AML Investigations)](https://haszno.com/hu/allasok/kulso/650719) – Hungary · **70**

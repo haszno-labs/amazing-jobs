@@ -1,6 +1,6 @@
 # Engineering – Mérnöki munka · Slovakia – Szlovákia
 
-727 open jobs · 379 companies · Haszno Score 73/100
+728 open jobs · 379 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -2214,10 +2214,11 @@ Haszno Score: **71**/100
 
 - [Lead Process Engineer](https://haszno.com/hu/allasok/kulso/782647) – Košice · **71**
 
-## Swiss Re (3)
+## Swiss Re (4)
 
-Haszno Score: **75**/100
+Haszno Score: **76**/100
 
+- [Quality Assurance Engineering Lead](https://haszno.com/hu/allasok/kulso/818516) – Twin City B, Mlynské nivy, Bratislava · **80**
 - [Analytics Engineer](https://haszno.com/hu/allasok/kulso/585178) – Twin City B, Mlynské nivy, Bratislava · **75**
 - [Senior Quality Assurance Engineer](https://haszno.com/hu/allasok/kulso/562263) – Twin City B, Mlynské nivy, Bratislava · **75**
 - [Quality Assurance Engineer](https://haszno.com/hu/allasok/kulso/546379) – Twin City B, Mlynské nivy, Bratislava · **75**

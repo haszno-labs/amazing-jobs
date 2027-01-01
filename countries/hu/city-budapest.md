@@ -1,11 +1,14 @@
 # Budapest · Hungary – Magyarország
 
-1,688 open jobs · 716 companies · Haszno Score 78/100 · 🆕 40 new in 24 h
+1,693 open jobs · 717 companies · Haszno Score 78/100 · 🆕 42 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (40)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (42)
 
+- [IT AI Governance Manager](https://haszno.com/hu/allasok/kulso/819881) – GRAPHISOFT – Budapest · **77** · 🆕
+- [Hatóanyaggyártó](https://haszno.com/hu/allasok/kulso/819880) – Egis Pharmaceuticals PLC – Budapest · **92** · 🆕
+- [Műszaki raktáros (üzemi)](https://haszno.com/hu/allasok/kulso/819878) – Egis Pharmaceuticals PLC – Budapest · **92** · 🆕
 - [Category Buyer (m/f/d)](https://haszno.com/hu/allasok/kulso/817368) – TAKKT Group – Budapest · **82** · 🆕
 - [Senior Accounts Receivables Accountant (m/f/d)](https://haszno.com/hu/allasok/kulso/817366) – TAKKT Group – Budapest · **84** · 🆕
 - [Reward Manager](https://haszno.com/hu/allasok/kulso/816677) – Diageo – Budapest · **80** · 🆕
@@ -43,9 +46,7 @@
 - [Junior HR generalista](https://haszno.com/hu/allasok/kulso/813730) – Swiss Medical Services Kft. – Budapest · **85** · 🆕
 - [Product Marketing Manager](https://haszno.com/hu/allasok/kulso/813770) – Profession Hu Kft. – Budapest · **83** · 🆕
 - [Project Manager (Online)](https://haszno.com/hu/allasok/kulso/813747) – Profession Hu Kft. – Budapest · **83** · 🆕
-- [HR partner](https://haszno.com/hu/allasok/kulso/813733) – Magyar Agrar Elelmiszergazdasagi és Videkfejlesztesi Kamara – Budapest · **78** · 🆕
-- [Czech/Slovak and English speaking Customer Service Student Representative](https://haszno.com/hu/allasok/kulso/813823) – Uni Smart Iskolaszövetkezet – Budapest · **81** · 🆕
-- [Barback diákmunka – Budapest szívében](https://haszno.com/hu/allasok/kulso/803256) – Con Work Szolgáltató és Kereskedelmi Iskolaszövetkezet – Budapest · **83** · 🆕
+- … 2 more, marked 🆕 in the company list (all parts)
 
 ## 4flow (1)
 
@@ -985,7 +986,7 @@ Haszno Score: **83**/100
 
 Haszno Score: **77**/100
 
-- [Barback diákmunka – Budapest szívében](https://haszno.com/hu/allasok/kulso/803256) – Budapest · **83** · 🆕
+- [Barback diákmunka – Budapest szívében](https://haszno.com/hu/allasok/kulso/803256) – Budapest · **83**
 - [Budapest Park – Poharas](https://haszno.com/hu/allasok/kulso/687644) – Budapest · **70**
 
 ## Conductus Kft. (1)
@@ -1441,14 +1442,16 @@ Haszno Score: **83**/100
 - [Hatóanyaggyártó üzemi szenior technológus](https://haszno.com/hu/allasok/kulso/813630) – Budapest · **85** · 🆕
 - [Karbantartási csoportvezető](https://haszno.com/hu/allasok/kulso/475776) – Budapest · **80**
 
-## Egis Pharmaceuticals PLC (7)
+## Egis Pharmaceuticals PLC (9)
 
 Haszno Score: **88**/100
 
+- [Hatóanyaggyártó](https://haszno.com/hu/allasok/kulso/819880) – Budapest · **92** · 🆕
+- [Műszaki raktáros (üzemi)](https://haszno.com/hu/allasok/kulso/819878) – Budapest · **92** · 🆕
 - [Szenior GMP minőségbiztosító](https://haszno.com/hu/allasok/kulso/791043) – Budapest · **90**
 - [Minőségbiztosítási mérnök](https://haszno.com/hu/allasok/kulso/753153) – Budapest · **90**
-- [Szolgáltató üzem energetikai gépkezelő](https://haszno.com/hu/allasok/kulso/745765) – Budapest · **92**
-- [Energetikai rendszerüzemeltető](https://haszno.com/hu/allasok/kulso/745758) – Budapest · **92**
+- [Szolgáltató üzem energetikai gépkezelő](https://haszno.com/hu/allasok/kulso/745765) – Budapest · **87**
+- [Energetikai rendszerüzemeltető](https://haszno.com/hu/allasok/kulso/745758) – Budapest · **87**
 - [Üzletfejlesztési gyakornok](https://haszno.com/hu/allasok/kulso/743661) – Budapest · **85**
 - [Junior törzskönyvező dokumentátor](https://haszno.com/hu/allasok/kulso/696502) – Budapest · **85**
 - [Energetikai rendszerüzemeltető](https://haszno.com/hu/allasok/kulso/659356) – Budapest · **85**
@@ -2020,6 +2023,12 @@ Haszno Score: **70**/100
 
 - [Junior Könyvelő](https://haszno.com/hu/allasok/kulso/663950) – Budapest · **70**
 
+## GRAPHISOFT (1)
+
+Haszno Score: **77**/100
+
+- [IT AI Governance Manager](https://haszno.com/hu/allasok/kulso/819881) – Budapest · **77** · 🆕
+
 ## Grawe Eletbiztosito Zrt. (1)
 
 Haszno Score: **78**/100
@@ -2028,9 +2037,9 @@ Haszno Score: **78**/100
 
 ## Greehill Europe Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [QC Team Lead – Budapest](https://haszno.com/hu/allasok/kulso/669242) – Budapest · **76**
+- [QC Team Lead – Budapest](https://haszno.com/hu/allasok/kulso/669242) – Budapest · **74**
 
 ## Green Support Kft. (1)
 
@@ -2680,7 +2689,7 @@ Haszno Score: **72**/100
 - [felszolgáló](https://haszno.com/hu/allasok/kulso/686373) – Budapest · **75**
 - [humánpolitikai szakreferens](https://haszno.com/hu/allasok/kulso/686372) – Budapest · **75**
 - [pénzügyi főelőadó (követeléskezelési és adózási)](https://haszno.com/hu/allasok/kulso/674156) – Budapest · **75**
-- [segédmunkás (raktári)](https://haszno.com/hu/allasok/kulso/672417) – Budapest · **80**
+- [segédmunkás (raktári)](https://haszno.com/hu/allasok/kulso/672417) – Budapest · **75**
 - [Gazdasági igazgató (gazdasági vezető)](https://haszno.com/hu/allasok/kulso/669423) – Budapest · **68**
 - [Humánpolitikai szakreferens](https://haszno.com/hu/allasok/kulso/669410) – Budapest · **68**
 - [Költségellenőrzési szakértő](https://haszno.com/hu/allasok/kulso/669409) – Budapest · **68**
@@ -4929,10 +4938,12 @@ Haszno Score: **70**/100
 
 - [HR Partner](https://haszno.com/hu/allasok/kulso/307959) – Budapest · **70**
 
-## Újbuda Prizma Közhasznú Nonprofit Kft. (17)
+## Újbuda Prizma Közhasznú Nonprofit Kft. (19)
 
 Haszno Score: **76**/100
 
+- [Karbantartó – lakatos (XXII. ker.)](https://haszno.com/hu/allasok/kulso/819923) – Budapest · **78**
+- [Műszaki karbantartó (XI. ker.)](https://haszno.com/hu/allasok/kulso/819922) – Budapest · **78**
 - [Szociális ápoló és gondozó (XI. ker.)](https://haszno.com/hu/allasok/kulso/817808) – Budapest · **78**
 - [Szociális gondozó-ápoló (X. ker., Lakóotthon)](https://haszno.com/hu/allasok/kulso/817807) – Budapest · **78**
 - [Takarító – megváltozott munkaképességű (Down Alapítvány, XI. ker.)](https://haszno.com/hu/allasok/kulso/816823) – Budapest · **72**
@@ -5036,11 +5047,11 @@ Haszno Score: **83**/100
 
 ## Vakok Allami Intezete (4)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Ápoló /gondozó](https://haszno.com/hu/allasok/kulso/769757) – Budapest · **75**
-- [Ápoló /gondozó](https://haszno.com/hu/allasok/kulso/669391) – Budapest · **70**
-- [Konyhai kisegítő](https://haszno.com/hu/allasok/kulso/669297) – Budapest · **75**
+- [Ápoló /gondozó](https://haszno.com/hu/allasok/kulso/669391) – Budapest · **68**
+- [Konyhai kisegítő](https://haszno.com/hu/allasok/kulso/669297) – Budapest · **73**
 - [Szakápoló /gondozó](https://haszno.com/hu/allasok/kulso/467520) – Budapest · **65**
 
 ## Varosgazda Xviii Kerulet Nonprofit Zrt. (1)

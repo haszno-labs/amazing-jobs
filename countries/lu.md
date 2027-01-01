@@ -1,10 +1,10 @@
 # Luxembourg – Luxemburg
 
-164 open jobs · 18 companies · Haszno Score 75/100 · 🆕 11 new in 24 h
+164 open jobs · 18 companies · Haszno Score 75/100 · 🆕 10 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
 - [FSQ Lead Auditor](https://haszno.com/hu/allasok/kulso/815596) – Ferrero International S.A. – Luxemburg · **78** · 🆕
 - [Chef de projet transformation digitale &amp; Coordination de…](https://haszno.com/hu/allasok/kulso/805586) – Cactus – Luxemburg · **76** · 🆕
@@ -16,7 +16,6 @@
 - [Software Dev Engineer](https://haszno.com/hu/allasok/kulso/805762) – Amazon – Luxemburg · **76** · 🆕
 - [Business Intel Engineer](https://haszno.com/hu/allasok/kulso/805763) – Amazon – Luxemburg · **78** · 🆕
 - [Data Engineer](https://haszno.com/hu/allasok/kulso/805764) – Amazon – Luxemburg · **78** · 🆕
-- [Consumer Shopper Understanding Transversal Insights &amp;…](https://haszno.com/hu/allasok/kulso/805767) – Ferrero International S.A. – Luxemburg · **78** · 🆕
 
 ## Amazon (33)
 
@@ -126,7 +125,7 @@ Haszno Score: **61**/100
 Haszno Score: **74**/100
 
 - [FSQ Lead Auditor](https://haszno.com/hu/allasok/kulso/815596) – Luxemburg · **78** · 🆕
-- [Consumer Shopper Understanding Transversal Insights &amp;…](https://haszno.com/hu/allasok/kulso/805767) – Luxemburg · **78** · 🆕
+- [Consumer Shopper Understanding Transversal Insights &amp;…](https://haszno.com/hu/allasok/kulso/805767) – Luxemburg · **78**
 - [Sales Distributor Management Levante](https://haszno.com/hu/allasok/kulso/763342) – Luxemburg · **78**
 - [Travel Market Junior Brand Manager Biscuits, Nutella &amp; PR…](https://haszno.com/hu/allasok/kulso/680709) – Luxemburg · **78**
 - [INTERNSHIP Area Operating Planning - Control Tower…](https://haszno.com/hu/allasok/kulso/680708) – Luxemburg · **78**
@@ -196,7 +195,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **74**/100
 
-- [Product Manager, Robotics](https://haszno.com/hu/allasok/kulso/683080) – Luxemburg · **76**
+- [Product Manager, Robotics](https://haszno.com/hu/allasok/kulso/683080) – Luxemburg · **74**
 - [Head Of Advanced Robotics](https://haszno.com/hu/allasok/kulso/670695) – Luxemburg · **76**
 - [Senior Robotics &amp; Software Engineer](https://haszno.com/hu/allasok/kulso/552601) – Luxemburg · **71**
 
@@ -230,9 +229,9 @@ Haszno Score: **72**/100
 
 ## SES Satellites (4)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
-- [Senior Manager, IRIS2 Orchestration and Network Management](https://haszno.com/hu/allasok/kulso/683091) – Luxemburg · **74**
+- [Senior Manager, IRIS2 Orchestration and Network Management](https://haszno.com/hu/allasok/kulso/683091) – Luxemburg · **72**
 - [Flight Dynamics Engineer, IRIS2](https://haszno.com/hu/allasok/kulso/670694) – Luxemburg · **76**
 - [VP Finance, New Space Programs](https://haszno.com/hu/allasok/kulso/670664) – Luxemburg · **76**
 - [Senior Specialist, Space Initiatives](https://haszno.com/hu/allasok/kulso/611063) – Luxemburg · **76**

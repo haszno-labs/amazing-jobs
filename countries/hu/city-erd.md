@@ -1,12 +1,8 @@
 # Érd · Hungary – Magyarország
 
-16 open jobs · 11 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+16 open jobs · 11 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Árukiadó - Tehergépkocsi-vezető](https://haszno.com/hu/allasok/kulso/803258) – Timar Vaskereskedelmi Kft. – Érd · **78** · 🆕
 
 ## Erd és Tersege Vizikozmu Kft. (1)
 
@@ -70,7 +66,7 @@ Haszno Score: **83**/100
 
 Haszno Score: **78**/100
 
-- [Árukiadó - Tehergépkocsi-vezető](https://haszno.com/hu/allasok/kulso/803258) – Érd · **78** · 🆕
+- [Árukiadó - Tehergépkocsi-vezető](https://haszno.com/hu/allasok/kulso/803258) – Érd · **78**
 
 ## Vitanika Karbantarto és Szolgáltató Zrt. (2)
 

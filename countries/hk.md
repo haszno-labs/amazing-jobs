@@ -1,6 +1,6 @@
 # Hong Kong SAR China – Hongkong KKT
 
-33 open jobs · 12 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+33 open jobs · 12 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -25,12 +25,12 @@ Haszno Score: **79**/100
 
 ## BJAK (11)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Business Operations Associate](https://haszno.com/hu/allasok/kulso/752396) – Hong Kong · **80**
 - [People Operations Specialist - Regional](https://haszno.com/hu/allasok/kulso/742042) – Hong Kong SAR China · remote · **80**
-- [Product Owner, Technical - AI Investing](https://haszno.com/hu/allasok/kulso/737481) – Hong Kong SAR China · remote · **76**
-- [Product Manager - AI Stockbroking](https://haszno.com/hu/allasok/kulso/737478) – Hong Kong SAR China · remote · **76**
+- [Product Owner, Technical - AI Investing](https://haszno.com/hu/allasok/kulso/737481) – Hong Kong SAR China · remote · **71**
+- [Product Manager - AI Stockbroking](https://haszno.com/hu/allasok/kulso/737478) – Hong Kong SAR China · remote · **71**
 - [Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/737454) – Hong Kong SAR China · remote · **76**
 - [CEO - AI Finance](https://haszno.com/hu/allasok/kulso/737453) – Hong Kong SAR China · remote · **76**
 - [CEO - AI Neobank](https://haszno.com/hu/allasok/kulso/737452) – Hong Kong SAR China · remote · **76**

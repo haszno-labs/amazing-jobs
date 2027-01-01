@@ -35,9 +35,9 @@ Haszno Score: **75**/100
 
 ## adidas (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [Specialist GBS AR Retail &amp; Wholesale](https://haszno.com/hu/allasok/kulso/746855) – Dalian, Hainan, China · **71**
+- [Specialist GBS AR Retail &amp; Wholesale](https://haszno.com/hu/allasok/kulso/746855) – Dalian, Hainan, China · **66**
 
 ## Aghanim (1)
 
@@ -98,7 +98,7 @@ Haszno Score: **75**/100
 - [Strategy &amp; Operations Associate](https://haszno.com/hu/allasok/kulso/762064) – China · remote · **76**
 - [People Operations Associate - Regional](https://haszno.com/hu/allasok/kulso/742041) – China · remote · **80**
 - [People Operations Coordinator](https://haszno.com/hu/allasok/kulso/742040) – China · remote · **80**
-- [Engineering Lead](https://haszno.com/hu/allasok/kulso/737464) – China · remote · **76**
+- [Engineering Lead](https://haszno.com/hu/allasok/kulso/737464) – China · remote · **71**
 - [CEO - AI Investing](https://haszno.com/hu/allasok/kulso/737451) – China · remote · **76**
 - [CEO - AI Stockbroking](https://haszno.com/hu/allasok/kulso/737450) – China · remote · **76**
 - [Business Unit Head - Wealth Management App](https://haszno.com/hu/allasok/kulso/737438) – China · remote · **76**

@@ -1,6 +1,6 @@
 # Senec · Slovakia – Szlovákia
 
-90 open jobs · 63 companies · Haszno Score 74/100
+91 open jobs · 64 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -107,11 +107,17 @@ Haszno Score: **74**/100
 
 - [Product Application Engineer](https://haszno.com/hu/allasok/kulso/574920) – Aurela Stodolu 8, Senec · **74**
 
-## Family Dental Care s. r. o. (1)
+## Family Dental Care s.r.o. (1)
 
 Haszno Score: **62**/100
 
 - [Zubný lekár - Family Dental Care - Senec](https://haszno.com/hu/allasok/kulso/594787) – Senec · **62**
+
+## Fio banka, a. s., pobočka zahraničnej banky (1)
+
+Haszno Score: **82**/100
+
+- [Bankový poradca/poradkyňa na pobočke Senec](https://haszno.com/hu/allasok/kulso/818517) – Senec · **82**
 
 ## GEBRÜDER WEISS, s r.o. (1)
 

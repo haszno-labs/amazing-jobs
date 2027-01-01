@@ -1,11 +1,12 @@
 # Country not given – Ország nincs megadva
 
-1,701 open jobs · 700 companies · Haszno Score 74/100 · 🆕 123 new in 24 h
+1,704 open jobs · 700 companies · Haszno Score 74/100 · 🆕 119 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (123)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (119)
 
+- [SAP AI Transformation - Consultant - SAP BAIP](https://haszno.com/hu/allasok/kulso/819910) – Deloitte – Miami, FL · **78** · 🆕
 - [Generative AI &amp; Machine Learning Engineer](https://haszno.com/hu/allasok/kulso/816690) – Thomson Reuters – McLean, VA · **78** · 🆕
 - [Senior Communications &amp; Event Manager (m/w/d) – International Partnerships](https://haszno.com/hu/allasok/kulso/817403) – UnternehmerTUM gGmbH – München Kreativquartier · **72** · 🆕
 - [TUM Venture Labs\: Director Technology, AI &amp; Security (m/f/d)](https://haszno.com/hu/allasok/kulso/817402) – UnternehmerTUM gGmbH – München Kreativquartier · **76** · 🆕
@@ -45,8 +46,7 @@
 - [Senior Talent Program Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/817449) – isaraerospace – Parsdorf, Bavaria · **80** · 🆕
 - [Senior Software Engineer, Privacy](https://haszno.com/hu/allasok/kulso/817451) – Mozilla · **74** · 🆕
 - [Staff Software Engineer, Tools &amp; Systems](https://haszno.com/hu/allasok/kulso/817450) – Mozilla · **70** · 🆕
-- [Senior Sales Engineer, Public Sector - Germany](https://haszno.com/hu/allasok/kulso/817453) – Zscaler · **68** · 🆕
-- … 83 more, marked 🆕 in the company list (all parts)
+- … 79 more, marked 🆕 in the company list (all parts)
 
 ## 2innovate (1)
 
@@ -146,7 +146,7 @@ Haszno Score: **65**/100
 
 - [Stage Categorie Kip, Vis, Vlees en Vega](https://haszno.com/hu/allasok/kulso/805606) · **68** · 🆕
 - [Senior Business Technology Consultant Supply Chain](https://haszno.com/hu/allasok/kulso/784953) · **68**
-- [Stage Retail Marketing](https://haszno.com/hu/allasok/kulso/683090) · **68**
+- [Stage Retail Marketing](https://haszno.com/hu/allasok/kulso/683090) · **66**
 - [Director Corporate Strategy](https://haszno.com/hu/allasok/kulso/670647) · **68**
 - [Stage Winkelprocessen](https://haszno.com/hu/allasok/kulso/633426) · **66**
 - [Stage Content specialist](https://haszno.com/hu/allasok/kulso/621323) · **63**
@@ -160,7 +160,7 @@ Haszno Score: **65**/100
 - [Stage Commercie Etos](https://haszno.com/hu/allasok/kulso/608981) · **66**
 - [Category Assistent](https://haszno.com/hu/allasok/kulso/549283) · **58**
 - [Stage Inkoop Maaltijdtoevoegingen](https://haszno.com/hu/allasok/kulso/549281) · **63**
-- [Stage Mediarelaties](https://haszno.com/hu/allasok/kulso/545895) · **61**
+- [Stage Mediarelaties](https://haszno.com/hu/allasok/kulso/545895) · **58**
 - [Stage Campus Recruitment](https://haszno.com/hu/allasok/kulso/545466) · **66**
 - [Data Analist Sourcing](https://haszno.com/hu/allasok/kulso/545462) · **66**
 - [Director Sales Retail Media Services](https://haszno.com/hu/allasok/kulso/545460) · **66**
@@ -187,9 +187,9 @@ Haszno Score: **72**/100
 
 ## Akzo Nobel N.V. (3)
 
-Haszno Score: **62**/100
+Haszno Score: **61**/100
 
-- [Maintenance Supervisor](https://haszno.com/hu/allasok/kulso/546077) · **64**
+- [Maintenance Supervisor](https://haszno.com/hu/allasok/kulso/546077) · **61**
 - [Masterdata Specialist](https://haszno.com/hu/allasok/kulso/544740) · **63**
 - [Data Analyst](https://haszno.com/hu/allasok/kulso/543026) · **59**
 
@@ -1101,7 +1101,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **73**/100
 
-- [Email &amp; SMS Marketing Specialist, Executive &amp; Personal Assistant to the Founder](https://haszno.com/hu/allasok/kulso/802674) – Costa Rica · **73** · 🆕
+- [Email &amp; SMS Marketing Specialist, Executive &amp; Personal Assistant to the Founder](https://haszno.com/hu/allasok/kulso/802674) – Costa Rica · **73**
 
 ## Company (2)
 
@@ -1353,10 +1353,13 @@ Haszno Score: **69**/100
 
 - [Product and Solutions Specialist - AI Services Sales - Central &amp; Eastern Europe (CEE)](https://haszno.com/hu/allasok/kulso/711784) – Almaty, Kazakhstan · **69**
 
-## Deloitte (90)
+## Deloitte (93)
 
 Haszno Score: **74**/100
 
+- [SAP AI Transformation - Consultant - SAP BAIP](https://haszno.com/hu/allasok/kulso/819910) – Miami, FL · **78** · 🆕
+- [Applied AI Software Engineer III](https://haszno.com/hu/allasok/kulso/819907) – Greater Indianapolis · **78**
+- [Applied AI Software Engineer III](https://haszno.com/hu/allasok/kulso/819906) – Cincinnati, OH · **78**
 - [Senior Agentic AI Engineer — Healthcare AI](https://haszno.com/hu/allasok/kulso/806634) – Colorado Springs, CO · **78**
 - [Applied AI Software Engineer III](https://haszno.com/hu/allasok/kulso/793351) – Salt Lake City Metropolitan Area · **78**
 - [Applied AI Software Engineer III](https://haszno.com/hu/allasok/kulso/793350) – Tempe, AZ · **78**
@@ -1373,13 +1376,13 @@ Haszno Score: **74**/100
 - [Cyber Manager\: Full Stack](https://haszno.com/hu/allasok/kulso/753159) – El Segundo, CA · **78**
 - [AI Security Manager](https://haszno.com/hu/allasok/kulso/753158) – Honolulu, HI · **78**
 - [Cyber Manager\: Full Stack](https://haszno.com/hu/allasok/kulso/746858) – Denver, CO · **78**
-- [Agentic Delivery Software Engineer III](https://haszno.com/hu/allasok/kulso/746857) – Midland, MI · **76**
-- [Cybersecurity Architecture Manager - AI Identity Lead](https://haszno.com/hu/allasok/kulso/746856) – Honolulu, HI · **74**
-- [AI Security Manager](https://haszno.com/hu/allasok/kulso/746854) – Las Vegas, NV · **76**
-- [Agentic Delivery Software Engineer III](https://haszno.com/hu/allasok/kulso/746852) – Grand Rapids, MI · **78**
-- [Agentic Delivery Software Engineer III](https://haszno.com/hu/allasok/kulso/746851) – Detroit, MI · **78**
-- [Cyber Manager\: Full Stack](https://haszno.com/hu/allasok/kulso/746850) – Gilbert, AZ · **78**
-- [Agentic Delivery Software Engineer III](https://haszno.com/hu/allasok/kulso/746849) – San Diego, CA · **78**
+- [Agentic Delivery Software Engineer III](https://haszno.com/hu/allasok/kulso/746857) – Midland, MI · **71**
+- [Cybersecurity Architecture Manager - AI Identity Lead](https://haszno.com/hu/allasok/kulso/746856) – Honolulu, HI · **69**
+- [AI Security Manager](https://haszno.com/hu/allasok/kulso/746854) – Las Vegas, NV · **71**
+- [Agentic Delivery Software Engineer III](https://haszno.com/hu/allasok/kulso/746852) – Grand Rapids, MI · **73**
+- [Agentic Delivery Software Engineer III](https://haszno.com/hu/allasok/kulso/746851) – Detroit, MI · **73**
+- [Cyber Manager\: Full Stack](https://haszno.com/hu/allasok/kulso/746850) – Gilbert, AZ · **73**
+- [Agentic Delivery Software Engineer III](https://haszno.com/hu/allasok/kulso/746849) – San Diego, CA · **73**
 - [Senior Agentic AI Engineer — Healthcare AI](https://haszno.com/hu/allasok/kulso/743709) – Denver, CO · **78**
 - [Senior Agentic AI Engineer — Healthcare AI](https://haszno.com/hu/allasok/kulso/743123) – Miami, FL · **78**
 - [Senior Agentic AI Engineer — Healthcare AI](https://haszno.com/hu/allasok/kulso/742222) – Greater Sacramento · **78**
@@ -2852,7 +2855,7 @@ Haszno Score: **74**/100
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/808274) – Honduras · **77** · 🆕
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/808234) – Belize · **77** · 🆕
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/808221) – Belize · **77** · 🆕
-- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/802656) – Antigua and Barbuda · **77** · 🆕
+- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/802656) – Antigua and Barbuda · **77**
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/802632) – Costa Rica · **77** · 🆕
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/802584) – Fiji · **77** · 🆕
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/802581) – Kiribati · **77** · 🆕
@@ -3146,7 +3149,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **73**/100
 
-- [(1652) Senior DevOps Engineer](https://haszno.com/hu/allasok/kulso/802639) – Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dom · **73** · 🆕
+- [(1652) Senior DevOps Engineer](https://haszno.com/hu/allasok/kulso/802639) – Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dom · **73**
 - [(1651) Senior QA Engineer](https://haszno.com/hu/allasok/kulso/788466) – Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dom · **73**
 
 ## NOVAPAC Verpackungsmaschinen GmbH (1)
@@ -3159,7 +3162,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **84**/100
 
-- [Werkstudent (m/w/d) Projektentwicklung Photovoltaik](https://haszno.com/hu/allasok/kulso/802301) – Berlijn, Berlijn, Duitsland · **84** · 🆕
+- [Werkstudent (m/w/d) Projektentwicklung Photovoltaik](https://haszno.com/hu/allasok/kulso/802301) – Berlijn, Berlijn, Duitsland · **84**
 
 ## Novartis (1)
 
@@ -3909,7 +3912,7 @@ Haszno Score: **63**/100
 
 Haszno Score: **64**/100
 
-- [Clinical Research Associate Personal Health](https://haszno.com/hu/allasok/kulso/805766) · **70** · 🆕
+- [Clinical Research Associate Personal Health](https://haszno.com/hu/allasok/kulso/805766) · **70**
 - [Global Digital Pathology SSD Leader](https://haszno.com/hu/allasok/kulso/686447) · **68**
 - [Global CT Product Marketing Manager - Premium](https://haszno.com/hu/allasok/kulso/633433) · **66**
 - [HRBP Integrated Supply Chain Personal Health](https://haszno.com/hu/allasok/kulso/620121) · **65**

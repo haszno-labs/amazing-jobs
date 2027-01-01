@@ -1,6 +1,6 @@
 # Italy – Olaszország
 
-4,450 open jobs · 1,136 companies · Haszno Score 66/100 · 🆕 3 new in 24 h
+4,452 open jobs · 1,137 companies · Haszno Score 66/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -134,7 +134,7 @@ Haszno Score: **65**/100
 - [INSTALLATORE MT/BT (TIRAFILI)](https://haszno.com/hu/allasok/kulso/616431) – San Bonifacio (VR) · **64**
 - [GIUNTISTA CAVI ELETTRICI MT/BT](https://haszno.com/hu/allasok/kulso/616428) – San Bonifacio (VR) · **66**
 - [ASSISTENTE TECNICO DI CANTIERE - RETI ELETTRICHE MT/BT](https://haszno.com/hu/allasok/kulso/616427) – San Bonifacio (VR) · **66**
-- [IMPIEGATO/A AMMINISTRATIVO/A JR](https://haszno.com/hu/allasok/kulso/616349) – Colognola ai Colli (VR) · **64**
+- [IMPIEGATO/A AMMINISTRATIVO/A JR](https://haszno.com/hu/allasok/kulso/616349) – Colognola ai Colli (VR) · **59**
 - [BACK OFFICE COMMERCIALE](https://haszno.com/hu/allasok/kulso/616101) – Colognola ai Colli (VR) · **64**
 - [ASSISTENTE TECNICO MT/BT](https://haszno.com/hu/allasok/kulso/613855) – San Bonifacio (VR) · **66**
 - [OPERATORE CNC](https://haszno.com/hu/allasok/kulso/613644) – Zimella (VR) · **66**
@@ -1860,6 +1860,13 @@ Haszno Score: **64**/100
 
 - [Esperto contabilità e reporting](https://haszno.com/hu/allasok/kulso/547822) – provincia di Latina · **64**
 
+## Randstad Unit Gruppo Adeo (2)
+
+Haszno Score: **72**/100
+
+- [Venditori di reparto](https://haszno.com/hu/allasok/kulso/818509) – provincia di Milano · **72**
+- [Addetto alla cassa](https://haszno.com/hu/allasok/kulso/818508) – provincia di Verona · **72**
+
 ## Randstad Unit Olon spa (2)
 
 Haszno Score: **67**/100
@@ -2314,9 +2321,9 @@ Haszno Score: **67**/100
 
 ## Staff S.p.A. Filiale di Reggio Emilia (4)
 
-Haszno Score: **60**/100
+Haszno Score: **59**/100
 
-- [ADDETTO/A ALLE PULIZIE CIVILI SAN GIACOMO MN](https://haszno.com/hu/allasok/kulso/620003) – San Giacomo delle Segnate (MN) · **60**
+- [ADDETTO/A ALLE PULIZIE CIVILI SAN GIACOMO MN](https://haszno.com/hu/allasok/kulso/620003) – San Giacomo delle Segnate (MN) · **55**
 - [ADDETTA/O PULIZIE REGGIO EMILIA](https://haszno.com/hu/allasok/kulso/617591) – Bergamo (BG) · **60**
 - [ADDETTO/A ALLE PULIZIE BORGO TOSSIGNANO (BO)](https://haszno.com/hu/allasok/kulso/611116) – Borgo Tossignano (BO) · **60**
 - [ADDETTA/O PULIZIE REGGIO EMILIA](https://haszno.com/hu/allasok/kulso/611001) – Reggio Emilia (RE) · **60**

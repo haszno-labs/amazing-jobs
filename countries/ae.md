@@ -87,9 +87,9 @@ Haszno Score: **64**/100
 
 ## Databricks (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Sr. Specialist Solutions Architect - Data Engineering &amp; Warehousing UAE](https://haszno.com/hu/allasok/kulso/537546) – United Arab Emirates · remote · **73**
+- [Sr. Specialist Solutions Architect - Data Engineering &amp; Warehousing UAE](https://haszno.com/hu/allasok/kulso/537546) – United Arab Emirates · remote · **68**
 
 ## DataRobot (1)
 

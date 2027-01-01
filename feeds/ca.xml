@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/ca.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2027-01-01T00:11:30.819Z</updated>
+  <updated>2027-01-01T01:11:28.617Z</updated>
   <entry>
     <title>Spécialiste IA et automatisation de processus – EXFO</title>
     <id>https://haszno.com/hu/allasok/kulso/818342</id>
@@ -101,6 +101,14 @@
     <published>2026-12-31T18:42:06.870Z</published>
     <updated>2026-12-31T18:42:06.870Z</updated>
     <summary>Waterloo, Ontario, Canada · Haszno Score 78/100</summary>
+  </entry>
+  <entry>
+    <title>Senior Solution Engineer (Presales)- Atlassian Ecosystem – Appfire</title>
+    <id>https://haszno.com/hu/allasok/kulso/819666</id>
+    <link href="https://haszno.com/hu/allasok/kulso/819666"/>
+    <published>2026-12-31T17:28:00.000Z</published>
+    <updated>2026-12-31T17:28:00.000Z</updated>
+    <summary>remote · Haszno Score 78/100</summary>
   </entry>
   <entry>
     <title>Software Analyst I, Incident Management – Ricoh</title>
@@ -397,13 +405,5 @@
     <published>2026-12-30T03:02:18.000Z</published>
     <updated>2026-12-30T03:02:18.000Z</updated>
     <summary>Canada · Haszno Score 73/100</summary>
-  </entry>
-  <entry>
-    <title>Forward Deployed Marketing Engineer – Improvado</title>
-    <id>https://haszno.com/hu/allasok/kulso/784144</id>
-    <link href="https://haszno.com/hu/allasok/kulso/784144"/>
-    <published>2026-12-30T03:00:22.000Z</published>
-    <updated>2026-12-30T11:11:30.584Z</updated>
-    <summary>Canada · Haszno Score 75/100</summary>
   </entry>
 </feed>

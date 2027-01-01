@@ -1,11 +1,12 @@
 # Manufacturing – Gyártás · Hungary – Magyarország
 
-292 open jobs · 176 companies · Haszno Score 77/100 · 🆕 12 new in 24 h
+293 open jobs · 176 companies · Haszno Score 77/100 · 🆕 9 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
+- [Hatóanyaggyártó](https://haszno.com/hu/allasok/kulso/819880) – Egis Pharmaceuticals PLC – Budapest · **92** · 🆕
 - [Termelésirányító / Műszakvezető](https://haszno.com/hu/allasok/kulso/813710) – Beck And Partners Kft. – Nagytarcsa · **85** · 🆕
 - [Gépkezelő](https://haszno.com/hu/allasok/kulso/813792) – Musashi Hungary Fuzesabony Kft. – Fuzesabony · **78** · 🆕
 - [Élhajlító](https://haszno.com/hu/allasok/kulso/813793) – Autoflex Knott Kft. – Kecskemét · **78** · 🆕
@@ -14,10 +15,6 @@
 - [Gépbeállító](https://haszno.com/hu/allasok/kulso/813798) – Dometic Zrt. – Jászberény · **81** · 🆕
 - [Betanított munkás](https://haszno.com/hu/allasok/kulso/813720) – Hajdu Zrt. – Teglas · **78** · 🆕
 - [QC labor támogató gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/813638) – Mind-Diák Iskolaszövetkezet – Hungary · **77** · 🆕
-- [Poharas munka](https://haszno.com/hu/allasok/kulso/803253) – Con Work Szolgáltató és Kereskedelmi Iskolaszövetkezet – Hungary · **75** · 🆕
-- [Barback diákmunka – Budapest szívében](https://haszno.com/hu/allasok/kulso/803256) – Con Work Szolgáltató és Kereskedelmi Iskolaszövetkezet – Budapest · **83** · 🆕
-- [Műszaki előkészítő](https://haszno.com/hu/allasok/kulso/803307) – Magnaindustrial Építő és Szereloipari Kft. – Sutto · **81** · 🆕
-- [Komissziós diákmunka](https://haszno.com/hu/allasok/kulso/803259) – Con Work Szolgáltató és Kereskedelmi Iskolaszövetkezet – Hungary · **75** · 🆕
 
 ## ABACUS MEDICINE (1)
 
@@ -239,9 +236,9 @@ Haszno Score: **73**/100
 
 Haszno Score: **78**/100
 
-- [Komissziós diákmunka](https://haszno.com/hu/allasok/kulso/803259) – Hungary · **75** · 🆕
-- [Barback diákmunka – Budapest szívében](https://haszno.com/hu/allasok/kulso/803256) – Budapest · **83** · 🆕
-- [Poharas munka](https://haszno.com/hu/allasok/kulso/803253) – Hungary · **75** · 🆕
+- [Komissziós diákmunka](https://haszno.com/hu/allasok/kulso/803259) – Hungary · **75**
+- [Barback diákmunka – Budapest szívében](https://haszno.com/hu/allasok/kulso/803256) – Budapest · **83**
+- [Poharas munka](https://haszno.com/hu/allasok/kulso/803253) – Hungary · **75**
 
 ## Csaszari Pekseg Kft. (1)
 
@@ -310,14 +307,15 @@ Haszno Score: **80**/100
 - [Hatóanyaggyártó üzemi szenior technológus](https://haszno.com/hu/allasok/kulso/813630) – Budapest · **85** · 🆕
 - [Szenior GDP minőségbiztosító (RP)](https://haszno.com/hu/allasok/kulso/459151) – Fót · **75**
 
-## Egis Pharmaceuticals PLC (5)
+## Egis Pharmaceuticals PLC (6)
 
-Haszno Score: **90**/100
+Haszno Score: **89**/100
 
+- [Hatóanyaggyártó](https://haszno.com/hu/allasok/kulso/819880) – Budapest · **92** · 🆕
 - [Szenior GMP minőségbiztosító](https://haszno.com/hu/allasok/kulso/791043) – Budapest · **90**
 - [Minőségbiztosítási mérnök](https://haszno.com/hu/allasok/kulso/753153) – Budapest · **90**
-- [Szolgáltató üzem energetikai gépkezelő](https://haszno.com/hu/allasok/kulso/745765) – Budapest · **92**
-- [Energetikai rendszerüzemeltető](https://haszno.com/hu/allasok/kulso/745758) – Budapest · **92**
+- [Szolgáltató üzem energetikai gépkezelő](https://haszno.com/hu/allasok/kulso/745765) – Budapest · **87**
+- [Energetikai rendszerüzemeltető](https://haszno.com/hu/allasok/kulso/745758) – Budapest · **87**
 - [Energetikai rendszerüzemeltető](https://haszno.com/hu/allasok/kulso/659356) – Budapest · **85**
 
 ## Ela Solutions Ipari Kereskedelmi és Szolgáltató Kft. (1)
@@ -396,10 +394,10 @@ Haszno Score: **73**/100
 
 ## FORNETTI GROUP (2)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
 - [Termelési munkatárs](https://haszno.com/hu/allasok/kulso/708710) – Kiskunfélegyháza · **73**
-- [Termelési munkatárs](https://haszno.com/hu/allasok/kulso/708708) – Kecskemét · **78**
+- [Termelési munkatárs](https://haszno.com/hu/allasok/kulso/708708) – Kecskemét · **73**
 
 ## Fornetti Kft. (1)
 
@@ -439,9 +437,9 @@ Haszno Score: **75**/100
 
 ## Greehill Europe Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [QC Team Lead – Budapest](https://haszno.com/hu/allasok/kulso/669242) – Budapest · **76**
+- [QC Team Lead – Budapest](https://haszno.com/hu/allasok/kulso/669242) – Budapest · **74**
 
 ## Greenfarm Kft. (1)
 
@@ -561,9 +559,9 @@ Haszno Score: **77**/100
 
 ## Komandor Lux Kereskedelmi és Szolgáltató Kft. (2)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
-- [Lapszabász gépkezelő](https://haszno.com/hu/allasok/kulso/669298) – Cegléd · **78**
+- [Lapszabász gépkezelő](https://haszno.com/hu/allasok/kulso/669298) – Cegléd · **76**
 - [Projektelőkészítő, gyártmánytervező](https://haszno.com/hu/allasok/kulso/467495) – Cegléd · **73**
 
 ## Kuka Hungaria Kft. (1)
@@ -624,7 +622,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **81**/100
 
-- [Műszaki előkészítő](https://haszno.com/hu/allasok/kulso/803307) – Sutto · **81** · 🆕
+- [Műszaki előkészítő](https://haszno.com/hu/allasok/kulso/803307) – Sutto · **81**
 
 ## Magnum Icc Hungary Supply Kft. (1)
 

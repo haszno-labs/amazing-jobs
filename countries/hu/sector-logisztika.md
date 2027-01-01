@@ -1,11 +1,12 @@
 # Logistics – Logisztika · Hungary – Magyarország
 
-355 open jobs · 226 companies · Haszno Score 78/100 · 🆕 12 new in 24 h
+357 open jobs · 227 companies · Haszno Score 78/100 · 🆕 12 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
 
+- [Műszaki raktáros (üzemi)](https://haszno.com/hu/allasok/kulso/819878) – Egis Pharmaceuticals PLC – Budapest · **92** · 🆕
 - [Category Buyer (m/f/d)](https://haszno.com/hu/allasok/kulso/817368) – TAKKT Group – Budapest · **82** · 🆕
 - [Leltározó diákmunka](https://haszno.com/hu/allasok/kulso/813670) – Tudatos Diak Iskolaszövetkezet – Hungary · **77** · 🆕
 - [Áruátvevő-árukiadó targoncavezető](https://haszno.com/hu/allasok/kulso/813791) – Adecco Kft. – Tiszaújváros · **85** · 🆕
@@ -17,7 +18,6 @@
 - [Beszerzés és üzemeltetési munkatárs](https://haszno.com/hu/allasok/kulso/813681) – Melon Hr Technology Kft. – Budapest · **85** · 🆕
 - [Flottaoperátor Orosz/Ukrán és Angol Nyelvtudással](https://haszno.com/hu/allasok/kulso/813682) – Nexways Cargo Kft. – Budapest · **78** · 🆕
 - [Eladó - raktáros - Karcag](https://haszno.com/hu/allasok/kulso/810168) – JYSK – Hajdúszoboszló · **82** · 🆕
-- [Gépkocsivezető – közterület-fenntartó](https://haszno.com/hu/allasok/kulso/803255) – Maglod Projekt Ingatlanfejleszto és Hasznosito Kft. – Maglod · **78** · 🆕
 
 ## A.P. Moller - Maersk (2)
 
@@ -163,9 +163,9 @@ Haszno Score: **72**/100
 
 ## Bonafarm Csoport (1)
 
-Haszno Score: **82**/100
+Haszno Score: **77**/100
 
-- [Anyagmozgató](https://haszno.com/hu/allasok/kulso/740924) – Szeged · **82**
+- [Anyagmozgató](https://haszno.com/hu/allasok/kulso/740924) – Szeged · **77**
 
 ## Bosch (14)
 
@@ -362,6 +362,12 @@ Haszno Score: **78**/100
 Haszno Score: **86**/100
 
 - [Ételszállító sofőr](https://haszno.com/hu/allasok/kulso/771837) – Ócsa · **86**
+
+## Egis Pharmaceuticals PLC (1)
+
+Haszno Score: **92**/100
+
+- [Műszaki raktáros (üzemi)](https://haszno.com/hu/allasok/kulso/819878) – Budapest · **92** · 🆕
 
 ## Emerson Automation Fcp Kft. (1)
 
@@ -719,10 +725,10 @@ Haszno Score: **78**/100
 
 ## Közbeszerzési és Ellátási Főigazgatóság (3)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [szállítási (előadó)](https://haszno.com/hu/allasok/kulso/710018) – Budapest · **75**
-- [segédmunkás (raktári)](https://haszno.com/hu/allasok/kulso/672417) – Budapest · **80**
+- [segédmunkás (raktári)](https://haszno.com/hu/allasok/kulso/672417) – Budapest · **75**
 - [Raktári segédmunkás](https://haszno.com/hu/allasok/kulso/669302) – Budapest · **68**
 
 ## Lear Corporation Hungary Kft. Gyor (1)
@@ -775,7 +781,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **78**/100
 
-- [Gépkocsivezető – közterület-fenntartó](https://haszno.com/hu/allasok/kulso/803255) – Maglod · **78** · 🆕
+- [Gépkocsivezető – közterület-fenntartó](https://haszno.com/hu/allasok/kulso/803255) – Maglod · **78**
 
 ## Magyar Posta Zrt. (3)
 
@@ -984,9 +990,9 @@ Haszno Score: **73**/100
 
 ## Norsk Hydro (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [Anyagmozgató](https://haszno.com/hu/allasok/kulso/745764) – Székesfehérvár · **83**
+- [Anyagmozgató](https://haszno.com/hu/allasok/kulso/745764) – Székesfehérvár · **78**
 
 ## Nova Human Resources Kft. (1)
 
@@ -1461,10 +1467,11 @@ Haszno Score: **75**/100
 - [Árufeltöltő nyugdíjas munka Letenye (WHC071532)](https://haszno.com/hu/allasok/kulso/787169) – Letenye · **71**
 - [Raktári kisegítő -cimkéző (WHC071172)](https://haszno.com/hu/allasok/kulso/644100) – Budapest XXI. kerület · **73**
 
-## wherewework Jobs (2)
+## wherewework Jobs (3)
 
-Haszno Score: **76**/100
+Haszno Score: **79**/100
 
+- [Raktáros](https://haszno.com/hu/allasok/kulso/819872) – Zalaegerszeg · **84**
 - [Targoncavezető / McP - kéziszerszám gyár/](https://haszno.com/hu/allasok/kulso/661745) – Miskolc · **75**
 - [Gyártástervező mérnök - teljesítményelektronika előszerelés \| Line planner](https://haszno.com/hu/allasok/kulso/660394) – Hatvan · **77**
 

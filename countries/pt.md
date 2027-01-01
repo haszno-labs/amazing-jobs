@@ -65,9 +65,9 @@ Haszno Score: **75**/100
 
 ## Cloudbeds (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Onboarding Coach](https://haszno.com/hu/allasok/kulso/500087) – Portugal · remote · **69**
+- [Onboarding Coach](https://haszno.com/hu/allasok/kulso/500087) – Portugal · remote · **64**
 
 ## Codit (1)
 

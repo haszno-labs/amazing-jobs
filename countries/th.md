@@ -1,6 +1,6 @@
 # Thailand – Thaiföld
 
-22 open jobs · 15 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+22 open jobs · 15 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -24,9 +24,9 @@ Haszno Score: **80**/100
 
 ## BJAK (5)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
-- [Technical Lead](https://haszno.com/hu/allasok/kulso/737479) – Thailand · remote · **76**
+- [Technical Lead](https://haszno.com/hu/allasok/kulso/737479) – Thailand · remote · **71**
 - [Business Unit Head - AI Payments App](https://haszno.com/hu/allasok/kulso/737435) – Thailand · remote · **76**
 - [Product Manager - AI Neobank App](https://haszno.com/hu/allasok/kulso/688770) – Thailand · remote · **71**
 - [Technical Product Manager](https://haszno.com/hu/allasok/kulso/688768) – Thailand · remote · **71**
@@ -96,9 +96,9 @@ Haszno Score: **73**/100
 
 ## Tilt Collective (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Country Director, Thailand (FTC 2 years)](https://haszno.com/hu/allasok/kulso/666366) – Thailand · **66**
+- [Country Director, Thailand (FTC 2 years)](https://haszno.com/hu/allasok/kulso/666366) – Thailand · **68**
 
 ## Welo Global (2)
 

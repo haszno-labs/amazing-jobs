@@ -1,10 +1,10 @@
 # Brazil – Brazília
 
-331 open jobs · 205 companies · Haszno Score 71/100 · 🆕 35 new in 24 h
+331 open jobs · 205 companies · Haszno Score 71/100 · 🆕 33 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (35)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (33)
 
 - [Arquiteto(a) de Soluções de Software](https://haszno.com/hu/allasok/kulso/817609) – MJV INNOVATION – Brazil · **75** · 🆕
 - [UGC Content Creator](https://haszno.com/hu/allasok/kulso/817622) – Lux Decor Collection – Brazil · **77** · 🆕
@@ -39,8 +39,6 @@
 - [Analista de Atendimento (Retenção)](https://haszno.com/hu/allasok/kulso/802614) – Mercos – Brazil · **70** · 🆕
 - [UI/UX Designer](https://haszno.com/hu/allasok/kulso/802622) – Conetic Group – Brazil · **70** · 🆕
 - [Engenheiro(a) de Soluções Sênior \| Backend &amp; Platform Engineer](https://haszno.com/hu/allasok/kulso/802627) – BRQ – Brazil · **73** · 🆕
-- [Enterprise Account Executive](https://haszno.com/hu/allasok/kulso/804260) – Amplitude – Brazil · remote · **80** · 🆕
-- [DevSecOps Sênior](https://haszno.com/hu/allasok/kulso/802654) – MadeinWeb – Brazil · **73** · 🆕
 
 ## \#VEMPRAIT4US (7)
 
@@ -166,7 +164,7 @@ Haszno Score: **63**/100
 
 Haszno Score: **81**/100
 
-- [Enterprise Account Executive](https://haszno.com/hu/allasok/kulso/804260) – Brazil · remote · **80** · 🆕
+- [Enterprise Account Executive](https://haszno.com/hu/allasok/kulso/804260) – Brazil · remote · **80**
 - [General Manager, LATAM (Sales &amp; Partners)](https://haszno.com/hu/allasok/kulso/751222) – Brazil · remote · **82**
 
 ## Arena Analytics (1)
@@ -177,9 +175,9 @@ Haszno Score: **70**/100
 
 ## Articul8 (1)
 
-Haszno Score: **68**/100
+Haszno Score: **63**/100
 
-- [Infrastructure Engineer (Brazil)](https://haszno.com/hu/allasok/kulso/573061) – Brazil · remote · **68**
+- [Infrastructure Engineer (Brazil)](https://haszno.com/hu/allasok/kulso/573061) – Brazil · remote · **63**
 
 ## ARVORE (1)
 
@@ -462,9 +460,9 @@ Haszno Score: **71**/100
 
 ## Double (1)
 
-Haszno Score: **73**/100
+Haszno Score: **76**/100
 
-- [Engineering Manager (BR based only)](https://haszno.com/hu/allasok/kulso/790316) – Brazil · remote · **73**
+- [Engineering Manager (BR based only)](https://haszno.com/hu/allasok/kulso/790316) – Brazil · remote · **76**
 
 ## e-Core (1)
 
@@ -830,7 +828,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **73**/100
 
-- [DevSecOps Sênior](https://haszno.com/hu/allasok/kulso/802654) – Brazil · **73** · 🆕
+- [DevSecOps Sênior](https://haszno.com/hu/allasok/kulso/802654) – Brazil · **73**
 - [DevSecOps Pleno](https://haszno.com/hu/allasok/kulso/788371) – Brazil · **73**
 - [Pessoa Desenvolvedora FullStack SR \| Foco em Automações](https://haszno.com/hu/allasok/kulso/771682) – Brazil · **73**
 

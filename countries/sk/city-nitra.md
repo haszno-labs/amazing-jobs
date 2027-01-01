@@ -1,6 +1,6 @@
 # Nitra · Slovakia – Szlovákia
 
-375 open jobs · 196 companies · Haszno Score 73/100
+376 open jobs · 197 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -348,6 +348,12 @@ Haszno Score: **82**/100
 - [Operátor/ka výroby bodové zváranie až 1537 Eur + zaujímavé benefity - Pracujte s nami!](https://haszno.com/hu/allasok/kulso/579271) – Nitra · **72**
 - [Nástrojár/Nástrojárka až 2429 Eur + zaujímavé benefity - Pracujte s nami!](https://haszno.com/hu/allasok/kulso/579244) – Dolné hony 8, Nitra · **81**
 - [Zoraďovač/ka lisov / Nastavovač/ka až 1614 Eur + zaujímavé benefity - Pracujte s nami!](https://haszno.com/hu/allasok/kulso/566020) – Nitra · **81**
+
+## Finančné riaditeľstvo SR (1)
+
+Haszno Score: **78**/100
+
+- [Odborný referent pre opravné prostriedky, oddelenie daňového konania Nitra](https://haszno.com/hu/allasok/kulso/818527) – Nitra · **78**
 
 ## FireBrama Technologies, s. r. o. (1)
 

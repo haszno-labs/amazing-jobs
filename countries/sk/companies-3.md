@@ -1688,10 +1688,11 @@ Haszno Score: **77**/100
 - [Telefonista - Call centrum !](https://haszno.com/hu/allasok/kulso/683036) – Krasovského 13, Petržalka · **76**
 - [Prijímame nových ambicióznych obchodníkov na obchodné oddelenie!](https://haszno.com/hu/allasok/kulso/651142) – Krasovského 13, Petržalka · **76**
 
-## MERKURY SHOP s.r.o. (39)
+## MERKURY SHOP s.r.o. (40)
 
 Haszno Score: **80**/100
 
+- [Predajca/Predajkyňa - Merkury Market Nové Zámky](https://haszno.com/hu/allasok/kulso/818520) – Nové Zámky · **84**
 - [Pokladník/Pokladníčka - Merkury Market Humenné](https://haszno.com/hu/allasok/kulso/805707) – Humenné · **86**
 - [Pokladník/Pokladníčka - Merkury Market Spišská Nová Ves](https://haszno.com/hu/allasok/kulso/785095) – Spišská Nová Ves · **86**
 - [Predajca/Predajkyňa - Merkury Market Spišská Nová Ves](https://haszno.com/hu/allasok/kulso/772501) – Spišská Nová Ves · **84**
@@ -3791,10 +3792,11 @@ Haszno Score: **81**/100
 
 - [Specialista péče o zákazníky s maďarštinou (m/ž) - práce z domova v České rep.](https://haszno.com/hu/allasok/kulso/567126) – Slovakia · remote · **81**
 
-## O2 Slovakia, s.r.o. (26)
+## O2 Slovakia, s.r.o. (27)
 
 Haszno Score: **68**/100
 
+- [Navolávač pre O2 Biznis špecialistu /celá SR/](https://haszno.com/hu/allasok/kulso/818521) – Slovakia · remote · **74**
 - [Konzultant/ka predaja O2 (Rimavská Sobota)](https://haszno.com/hu/allasok/kulso/794600) – Banskobystrický kraj · **74**
 - [Konzultant/ka predaja O2 (Košice, OC Aupark)](https://haszno.com/hu/allasok/kulso/794599) – Košický kraj · **74**
 - [Konzultant/ka predaja O2 Prešov (NOVUM)](https://haszno.com/hu/allasok/kulso/791203) – Prešov · **74**
@@ -5079,6 +5081,12 @@ Haszno Score: **70**/100
 
 - [Hľadáme spoľahlivého administratívneho pracovníka do dynamického tímu](https://haszno.com/hu/allasok/kulso/574705) – Nové Zámky · **70**
 
+## PETERKA &amp; PARTNERS advokátska kancelária s.r.o. organizačná zložka (1)
+
+Haszno Score: **79**/100
+
+- [Office &amp; Marketing Assistant / Administratívny asistent/ka](https://haszno.com/hu/allasok/kulso/818512) – Námestie Mateja Korvína, Bratislava · **79**
+
 ## PETOMAR s. r. o. (2)
 
 Haszno Score: **62**/100
@@ -5934,8 +5942,9 @@ Haszno Score: **69**/100
 
 ## PRO Business Solutions s.r.o. (18)
 
-Haszno Score: **81**/100
+Haszno Score: **82**/100
 
+- [Vedúci výrobného tímu (m/ž)](https://haszno.com/hu/allasok/kulso/818522) – Trenčiansky kraj · **86**
 - [Business development manager (new acquisitions in the field of Private Security Service) (m/f)](https://haszno.com/hu/allasok/kulso/787263) – Bratislava region · **88**
 - [Primár interného oddelenia – Bratislava (lekár/lekárka)](https://haszno.com/hu/allasok/kulso/772487) – Bratislava · **86**
 - [Head of Global Enterprise Applications, Data &amp; Analytics (m,f)](https://haszno.com/hu/allasok/kulso/747987) – Remote work · **88**
@@ -5952,7 +5961,6 @@ Haszno Score: **81**/100
 - [Head of Enterprise Applications CEE (IFS) (m/f)](https://haszno.com/hu/allasok/kulso/575219) – Trnavský kraj, Trnava region · **83**
 - [IT Workplace Engineer, SharePoint and AI (m/f)](https://haszno.com/hu/allasok/kulso/557641) – Remote work · **83**
 - [Riaditeľ závodu pre ekonomiku a obchod (m/ž)](https://haszno.com/hu/allasok/kulso/552576) – Košický kraj · **81**
-- [Vedúci výrobného tímu (m/ž)](https://haszno.com/hu/allasok/kulso/549334) – Trenčiansky kraj · **77**
 - [Účtovník/čka](https://haszno.com/hu/allasok/kulso/549129) – Prešovský kraj · **81**
 
 ## Pro Diagnostic Group, a.s. (2)
@@ -6367,6 +6375,12 @@ Haszno Score: **74**/100
 
 - [Účtovník/Účtovníčka](https://haszno.com/hu/allasok/kulso/574613) – Bytčianska 499/130, Považský Chlmec, Žilina · **74**
 
+## PSS Slovakia s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Vedúci/vedúca čerpacej stanice](https://haszno.com/hu/allasok/kulso/818525) – Shell, Štrba · **77**
+
 ## PSS SVIDNÍK, a.s. (1)
 
 Haszno Score: **74**/100
@@ -6397,25 +6411,3 @@ Haszno Score: **67**/100
 Haszno Score: **72**/100
 
 - [Psychológ](https://haszno.com/hu/allasok/kulso/579081) – Hlohovec · **72**
-
-## Ptáček - veľkoobchod, a. s. (10)
-
-Haszno Score: **59**/100
-
-- [Projektový manažér/ka vrátane akvizície – Košice](https://haszno.com/hu/allasok/kulso/594960) – Košice · **52**
-- [Predajca/kyňa nášho inštalatércentra v Trnave](https://haszno.com/hu/allasok/kulso/588494) – Trnava · **57**
-- [Referent/ka nákupu - Bratislava](https://haszno.com/hu/allasok/kulso/588100) – Bratislava · **57**
-- [Poďte s nami predávať moderné kúpeľne - Bory](https://haszno.com/hu/allasok/kulso/588042) – Bratislava · **57**
-- [Obchodno-technický zástupca - Piešťany](https://haszno.com/hu/allasok/kulso/587189) – Piešťany · **57**
-- [Predajca (prac. doba max do 16\:30) - Spišská Nová Ves](https://haszno.com/hu/allasok/kulso/585428) – Spišská Nová Ves · **61**
-- [Vedúci pobočky - Spišská Nová Ves](https://haszno.com/hu/allasok/kulso/585426) – Spišská Nová Ves · **61**
-- [Obchodno-technický zástupca - Poprad](https://haszno.com/hu/allasok/kulso/585423) – Poprad · **61**
-- [Vodič C, jedna zmena, voľné víkendy - Žilina](https://haszno.com/hu/allasok/kulso/579058) – Žilina · **61**
-- [Skladník/logistický pracovník - práca s budúcnosťou v Bratislave](https://haszno.com/hu/allasok/kulso/557636) – Bratislava · **61**
-
-## PUELLAvone s.r.o. (2)
-
-Haszno Score: **75**/100
-
-- [Odborný predajca / Odborná predajkyňa do nášho voňavého sveta PUELLA v Bratislave](https://haszno.com/hu/allasok/kulso/595196) – Eurovea, Pribinova, Ružinov · **70**
-- [Puella Riaditeľ/ka retencie a CRM](https://haszno.com/hu/allasok/kulso/576646) – Rozvojová, Košice · **79**

@@ -2070,6 +2070,12 @@ Haszno Score: **79**/100
 
 - [Plánovač / plánovačka výroby](https://haszno.com/hu/allasok/kulso/633587) – Voderady pri Trnave, Voderady · **79**
 
+## Augmentd s.r.o. (1)
+
+Haszno Score: **81**/100
+
+- [DevOps Engineer for Automotive \| 100% Remote](https://haszno.com/hu/allasok/kulso/818515) – Remote work · **81**
+
 ## AuJob s.r.o., Personálna agentúra (2)
 
 Haszno Score: **79**/100
@@ -3127,10 +3133,11 @@ Haszno Score: **77**/100
 - [Copacking Logistic Coordinator](https://haszno.com/hu/allasok/kulso/566426) – Sereď · **75**
 - [Supply Planner FR](https://haszno.com/hu/allasok/kulso/556488) – Sereď · **79**
 
-## Bidfood Slovakia s. r. o. (7)
+## Bidfood Slovakia s. r. o. (8)
 
 Haszno Score: **73**/100
 
+- [Závozník/Závozníčka - TPP](https://haszno.com/hu/allasok/kulso/818526) – Prešov · **76**
 - [Vodič/ka skupiny "C" - Rozvoz potravín v BB kraji](https://haszno.com/hu/allasok/kulso/609172) – Vígľaš · **76**
 - [Vodič/ka skupiny "C" - Náborový príspevok vo výške 1 000 €](https://haszno.com/hu/allasok/kulso/587796) – Prešov · **69**
 - [Vodič/ka skupiny "C" - Náborový príspevok vo výške 1 000 €](https://haszno.com/hu/allasok/kulso/579431) – Nové Mesto nad Váhom · **73**

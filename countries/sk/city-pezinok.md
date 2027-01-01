@@ -52,7 +52,7 @@ Haszno Score: **68**/100
 
 - [Klientsky pracovník pre Poštovú banku - Pezinok (M/Ž)](https://haszno.com/hu/allasok/kulso/578989) – Pezinok · **68**
 
-## Family Dental Care s. r. o. (1)
+## Family Dental Care s.r.o. (1)
 
 Haszno Score: **61**/100
 

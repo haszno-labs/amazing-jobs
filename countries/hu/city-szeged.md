@@ -28,9 +28,9 @@ Haszno Score: **73**/100
 
 ## Bonafarm Csoport (1)
 
-Haszno Score: **82**/100
+Haszno Score: **77**/100
 
-- [Anyagmozgató](https://haszno.com/hu/allasok/kulso/740924) – Szeged · **82**
+- [Anyagmozgató](https://haszno.com/hu/allasok/kulso/740924) – Szeged · **77**
 
 ## Bonafarm Zrt. (1)
 

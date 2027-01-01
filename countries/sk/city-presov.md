@@ -1,6 +1,6 @@
 # Prešov · Slovakia – Szlovákia
 
-200 open jobs · 115 companies · Haszno Score 73/100
+201 open jobs · 115 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -73,10 +73,11 @@ Haszno Score: **73**/100
 
 - [Farmaceut/Farmaceutka (M/Ž) - Prešov 12 hod. zmeny](https://haszno.com/hu/allasok/kulso/567178) – Prešov · **73**
 
-## Bidfood Slovakia s. r. o. (2)
+## Bidfood Slovakia s. r. o. (3)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
+- [Závozník/Závozníčka - TPP](https://haszno.com/hu/allasok/kulso/818526) – Prešov · **76**
 - [Vodič/ka skupiny "C" - Náborový príspevok vo výške 1 000 €](https://haszno.com/hu/allasok/kulso/587796) – Prešov · **69**
 - [Operátor/ka zákazníckeho centra](https://haszno.com/hu/allasok/kulso/557166) – Prešov · **73**
 

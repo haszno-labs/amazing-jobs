@@ -1,6 +1,6 @@
 # IT · Slovakia – Szlovákia
 
-541 open jobs · 249 companies · Haszno Score 72/100
+542 open jobs · 250 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -126,6 +126,12 @@ Haszno Score: **66**/100
 
 - [Senior Presales Solutions Architect – Data Center Infrastructure](https://haszno.com/hu/allasok/kulso/588018) – Bratislava · **66**
 - [System Administrator](https://haszno.com/hu/allasok/kulso/588017) – Bratislava · **66**
+
+## Augmentd s.r.o. (1)
+
+Haszno Score: **81**/100
+
+- [DevOps Engineer for Automotive \| 100% Remote](https://haszno.com/hu/allasok/kulso/818515) – Remote work · **81**
 
 ## AuJob s.r.o., Personálna agentúra (1)
 

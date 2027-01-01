@@ -550,8 +550,8 @@ Haszno Score: **62**/100
 - [Izmenski vzdrževalec – elektrotehnik m/ž/d](https://haszno.com/hu/allasok/kulso/607620) – Savinjska · **64**
 - [Operater v proizvodnji m/ž/d](https://haszno.com/hu/allasok/kulso/607618) – Jugovzhodna Slovenija · **64**
 - [Delavec v proizvodnji na stroju m/ž/d](https://haszno.com/hu/allasok/kulso/578276) – Osrednjeslovenska · **64**
-- [Nastavljalec m/ž/d](https://haszno.com/hu/allasok/kulso/548138) – Savinjska · **61**
-- [Proizvodni delavec gospodinjskih aparatov m/ž/d](https://haszno.com/hu/allasok/kulso/548137) – Savinjska · **61**
+- [Nastavljalec m/ž/d](https://haszno.com/hu/allasok/kulso/548138) – Savinjska · **56**
+- [Proizvodni delavec gospodinjskih aparatov m/ž/d](https://haszno.com/hu/allasok/kulso/548137) – Savinjska · **56**
 - [Operater v farmacevtski industriji - proizvodnja farmacevtskih učinkovin m/ž/d](https://haszno.com/hu/allasok/kulso/548136) – Osrednjeslovenska · **61**
 - [Sestavljalec v proizvodnji m/ž/d](https://haszno.com/hu/allasok/kulso/548132) – Jugovzhodna Slovenija · **61**
 - [Projektni vodja za energetiko m/ž/d](https://haszno.com/hu/allasok/kulso/547917) – Osrednjeslovenska · **61**
@@ -579,7 +579,7 @@ Haszno Score: **62**/100
 - [Proizvodni delavec m/ž/d](https://haszno.com/hu/allasok/kulso/547197) – Savinjska · **61**
 - [Delavec v proizvodnji m/ž/d](https://haszno.com/hu/allasok/kulso/547196) – Savinjska · **61**
 - [Komisionar v HLADILNICI m/ž/d](https://haszno.com/hu/allasok/kulso/547195) – Savinjska · **61**
-- [Transporter m/ž/d](https://haszno.com/hu/allasok/kulso/546565) – Savinjska · **61**
+- [Transporter m/ž/d](https://haszno.com/hu/allasok/kulso/546565) – Savinjska · **56**
 - [Viličarist m/ž/d](https://haszno.com/hu/allasok/kulso/546564) – Jugovzhodna Slovenija · **61**
 - [Iščeš novo karierno priložnost? m/ž/d](https://haszno.com/hu/allasok/kulso/546563) – Gorenjska · **61**
 - [Sestavljavec elektromotorjev in komponent m/ž/d](https://haszno.com/hu/allasok/kulso/546562) – Gorenjska · **61**

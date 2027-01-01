@@ -1,15 +1,14 @@
 # Japan – Japán
 
-45 open jobs · 31 companies · Haszno Score 76/100 · 🆕 4 new in 24 h
+45 open jobs · 31 companies · Haszno Score 76/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Project Sceptrum - Multilingual AI Coding Evaluation Specialist - Japanese](https://haszno.com/hu/allasok/kulso/814712) – Welo Global – Japan · remote · **81** · 🆕
 - [Solutions Architect (Pre-sales) - Kansai Region](https://haszno.com/hu/allasok/kulso/809992) – Databricks – Japan · remote · **80** · 🆕
 - [アカウントマネージャー（食品・環境分析業界）](https://haszno.com/hu/allasok/kulso/802635) – Agilent Technologies – Japan · **67** · 🆕
-- [Native Japanese Speakers - Remote Freelance Project](https://haszno.com/hu/allasok/kulso/802686) – Deccan AI – Japan · **77** · 🆕
 
 ## Acquia, Inc. (1)
 
@@ -110,7 +109,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **77**/100
 
-- [Native Japanese Speakers - Remote Freelance Project](https://haszno.com/hu/allasok/kulso/802686) – Japan · **77** · 🆕
+- [Native Japanese Speakers - Remote Freelance Project](https://haszno.com/hu/allasok/kulso/802686) – Japan · **77**
 
 ## Freightos (1)
 
@@ -127,11 +126,11 @@ Haszno Score: **73**/100
 
 ## GitLab (3)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
 - [Senior Professional Services Engineer, Japan](https://haszno.com/hu/allasok/kulso/737370) – Japan · remote · **81**
 - [Customer Success Architect, Japan](https://haszno.com/hu/allasok/kulso/602411) – Japan · remote · **74**
-- [Senior Solutions Architect (Japan)](https://haszno.com/hu/allasok/kulso/537544) – Japan · remote · **76**
+- [Senior Solutions Architect (Japan)](https://haszno.com/hu/allasok/kulso/537544) – Japan · remote · **71**
 
 ## Grafana Labs (1)
 

@@ -1,15 +1,14 @@
 # Hospitality – Vendéglátás · Hungary – Magyarország
 
-191 open jobs · 95 companies · Haszno Score 76/100 · 🆕 4 new in 24 h
+191 open jobs · 95 companies · Haszno Score 76/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Éttermi munkatárs hamburgeres gyorsétteremben - Diákmunka](https://haszno.com/hu/allasok/kulso/813787) – Tudatos Diak Iskolaszövetkezet – Hungary · **77** · 🆕
 - [Műszakvezető - Élménypark](https://haszno.com/hu/allasok/kulso/813790) – Elevenpark Kft. – Budapest · **83** · 🆕
 - [Recepciós / Adminisztratív asszisztens](https://haszno.com/hu/allasok/kulso/813650) – Ban Ugyvedi Iroda – Budapest · **78** · 🆕
-- [Konyhai kisegítős diákot keresünk](https://haszno.com/hu/allasok/kulso/803260) – Con Work Szolgáltató és Kereskedelmi Iskolaszövetkezet – Hungary · **75** · 🆕
 
 ## Abacus Medicine Group (1)
 
@@ -77,10 +76,10 @@ Haszno Score: **78**/100
 
 ## Balmaz Sutode Elelmiszeripari Feldolgozo és Kereskedelmi Kft. (2)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Cukrász befejező](https://haszno.com/hu/allasok/kulso/669394) – Balmazujvaros · **78**
-- [Cukrász](https://haszno.com/hu/allasok/kulso/669387) – Balmazujvaros · **78**
+- [Cukrász befejező](https://haszno.com/hu/allasok/kulso/669394) – Balmazujvaros · **76**
+- [Cukrász](https://haszno.com/hu/allasok/kulso/669387) – Balmazujvaros · **76**
 
 ## Ban Ugyvedi Iroda (1)
 
@@ -110,7 +109,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **75**/100
 
-- [Konyhai kisegítős diákot keresünk](https://haszno.com/hu/allasok/kulso/803260) – Hungary · **75** · 🆕
+- [Konyhai kisegítős diákot keresünk](https://haszno.com/hu/allasok/kulso/803260) – Hungary · **75**
 
 ## Csaszari Pekseg Kft. (1)
 
@@ -501,9 +500,9 @@ Haszno Score: **79**/100
 
 ## Pannon Hotel Menedzsment Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Felszolgáló](https://haszno.com/hu/allasok/kulso/669396) – Kospallag · **73**
+- [Felszolgáló](https://haszno.com/hu/allasok/kulso/669396) – Kospallag · **71**
 
 ## Predor Systems Kft. (1)
 
@@ -646,9 +645,9 @@ Haszno Score: **72**/100
 
 ## Vakok Allami Intezete (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Konyhai kisegítő](https://haszno.com/hu/allasok/kulso/669297) – Budapest · **75**
+- [Konyhai kisegítő](https://haszno.com/hu/allasok/kulso/669297) – Budapest · **73**
 
 ## Welstory Hungary Korlátolt Felelősségű Társaság (1)
 

@@ -1,6 +1,6 @@
 # Finance – Pénzügy · Slovakia – Szlovákia
 
-290 open jobs · 131 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+291 open jobs · 131 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -288,10 +288,11 @@ Haszno Score: **62**/100
 
 - [Staň sa súčasťou tímu realitnej kancelárie Finanzpartner ako maklér/ka](https://haszno.com/hu/allasok/kulso/587150) – Trnavský kraj, Nitriansky kraj · **62**
 
-## Fio banka, a. s., pobočka zahraničnej banky (2)
+## Fio banka, a. s., pobočka zahraničnej banky (3)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
+- [Bankový poradca/poradkyňa na pobočke Senec](https://haszno.com/hu/allasok/kulso/818517) – Senec · **82**
 - [Bankový poradca/poradkyňa na pobočke Bratislava](https://haszno.com/hu/allasok/kulso/579044) – Bratislava · **72**
 - [Bankový poradca/poradkyňa na pobočke Banská Bystrica](https://haszno.com/hu/allasok/kulso/574619) – Banská Bystrica · **77**
 

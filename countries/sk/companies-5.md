@@ -6,6 +6,58 @@ All jobs by company – Minden állás cégek szerint · Slovakia – Szlovákia
 
 [1](companies.md) · [2](companies-2.md) · [3](companies-3.md) · [4](companies-4.md) · **5**
 
+## Vitalo Slovakia s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Operátor/Operátorka výroby - Horný Hričov](https://haszno.com/hu/allasok/kulso/609055) – Horný Hričov · **79**
+
+## VitaPlanet, s.r.o. (1)
+
+Haszno Score: **70**/100
+
+- [Asistentka predaja v predajni pekárenských výrobkov](https://haszno.com/hu/allasok/kulso/591804) – Bernolákovo · **70**
+
+## VitaZone s. r. o. (1)
+
+Haszno Score: **60**/100
+
+- [Lekár/lekárka do neurologickej ambulancie](https://haszno.com/hu/allasok/kulso/587816) – Stupava · **60**
+
+## Vítkovické železniční opravny a.s (1)
+
+Haszno Score: **67**/100
+
+- [Opravár koľajových vozidiel pre Slovensko/Maďarsko](https://haszno.com/hu/allasok/kulso/595037) – 1. mája, Nána · **67**
+
+## VIVA TAXI s.r.o. (1)
+
+Haszno Score: **76**/100
+
+- [Vodič/ka taxislužby v Šali](https://haszno.com/hu/allasok/kulso/575054) – Jesenského 680, Šaľa · **76**
+
+## VM PROJEKT, s.r.o. (5)
+
+Haszno Score: **77**/100
+
+- [Projektant junior.](https://haszno.com/hu/allasok/kulso/595334) – Bojnická, Bratislava · **72**
+- [Projektant senior](https://haszno.com/hu/allasok/kulso/595332) – Bojnická, Bratislava · **72**
+- [Projektant senior pre stredné a veľké stavby.](https://haszno.com/hu/allasok/kulso/585519) – Bojnická, Bratislava · **81**
+- [Projektant junior pre stredné a veľké stavby.](https://haszno.com/hu/allasok/kulso/585516) – Bojnická, Bratislava · **81**
+- [Hľadáme projektanta pozemných stavieb do tímu vo Vrábľoch](https://haszno.com/hu/allasok/kulso/585515) – Vráble · **81**
+
+## VM Telecom, s. r. o. (1)
+
+Haszno Score: **68**/100
+
+- [VoIP operátor hľadá skúseného PHP senior vývojára/ku](https://haszno.com/hu/allasok/kulso/553740) – Panenská 8, Bratislava · **68**
+
+## VMD Consulting s.r.o. (1)
+
+Haszno Score: **76**/100
+
+- [Špecialista/špecialistka zákazníckej podpory a administratívy – sezónna posila s možnosťou trvalého zamestnania a zvýšením mzdy po sezóne](https://haszno.com/hu/allasok/kulso/548936) – Letná 49, Spišská Nová Ves · **76**
+
 ## VMSGroup s.r.o. (1)
 
 Haszno Score: **68**/100
@@ -166,10 +218,11 @@ Haszno Score: **70**/100
 - [Vedúci tímu výstavby e-mobility (m/ž)](https://haszno.com/hu/allasok/kulso/554359) – Bratislava · **71**
 - [Vedúci tímu prevádzky e-mobility (m/ž)](https://haszno.com/hu/allasok/kulso/554358) – Bratislava · **71**
 
-## Všeobecná úverová banka, a.s., Intesa Sanpaolo (62)
+## Všeobecná úverová banka, a.s., Intesa Sanpaolo (63)
 
 Haszno Score: **76**/100
 
+- [Poradca/Poradkyňa klienta Trnava - Dolné Bašty](https://haszno.com/hu/allasok/kulso/818518) – Trnava · **80**
 - [Špecialista/Špecialistka informačnej bezpečnosti](https://haszno.com/hu/allasok/kulso/651047) – Bratislava · **82**
 - [Architekt/Architektka informačnej bezpečnosti](https://haszno.com/hu/allasok/kulso/650948) – Bratislava · **82**
 - [Team Leader/Leaderka právneho poradenstva pre Retail](https://haszno.com/hu/allasok/kulso/650945) – Bratislava · **80**
@@ -506,11 +559,11 @@ Haszno Score: **65**/100
 
 ## Welo Global (4)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [English to Slovak UI &amp; Marketing Linguist](https://haszno.com/hu/allasok/kulso/679325) – Slovakia · remote · **83**
 - [English to Slovak UI &amp; Marketing Linguist](https://haszno.com/hu/allasok/kulso/672521) – Slovakia · remote · **83**
-- [Ads Quality Rater - Czech (Slovakia)](https://haszno.com/hu/allasok/kulso/572724) – Slovakia · remote · **61**
+- [Ads Quality Rater - Czech (Slovakia)](https://haszno.com/hu/allasok/kulso/572724) – Slovakia · remote · **56**
 - [Ads Quality Rater - Slovak (Slovakia)](https://haszno.com/hu/allasok/kulso/516710) – Slovakia · remote · **56**
 
 ## WERCHEM, spol. s r.o. (2)

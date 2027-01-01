@@ -1,16 +1,15 @@
 # Venezuela
 
-13 open jobs · 8 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
+13 open jobs · 8 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [Customer Success - Remote/Worldwide](https://haszno.com/hu/allasok/kulso/817738) – Pro Coffee Gear – Venezuela · **75** · 🆕
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/808215) – Mindrift – Venezuela · **77** · 🆕
 - [Email &amp; SMS Marketing Specialist, Executive &amp; Personal Assistant to the Founder](https://haszno.com/hu/allasok/kulso/808305) – Community Sports Partners – Venezuela · **73** · 🆕
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/808324) – Mindrift – Venezuela · **77** · 🆕
-- [Customer Service Representative](https://haszno.com/hu/allasok/kulso/802666) – Zulay Kitchen – Venezuela · **75** · 🆕
 
 ## Adobe (4)
 
@@ -63,4 +62,4 @@ Haszno Score: **75**/100
 
 Haszno Score: **75**/100
 
-- [Customer Service Representative](https://haszno.com/hu/allasok/kulso/802666) – Venezuela · **75** · 🆕
+- [Customer Service Representative](https://haszno.com/hu/allasok/kulso/802666) – Venezuela · **75**

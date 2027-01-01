@@ -1,6 +1,6 @@
 # Nové Zámky · Slovakia – Szlovákia
 
-62 open jobs · 50 companies · Haszno Score 73/100
+63 open jobs · 50 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -171,10 +171,11 @@ Haszno Score: **66**/100
 
 - [Kuriér Slovenskej pošty](https://haszno.com/hu/allasok/kulso/584521) – Námestie republiky 10, Nové Zámky · **66**
 
-## MERKURY SHOP s.r.o. (2)
+## MERKURY SHOP s.r.o. (3)
 
-Haszno Score: **79**/100
+Haszno Score: **81**/100
 
+- [Predajca/Predajkyňa - Merkury Market Nové Zámky](https://haszno.com/hu/allasok/kulso/818520) – Nové Zámky · **84**
 - [Sklad nábytku - Merkury Market Nové Zámky](https://haszno.com/hu/allasok/kulso/579344) – Nové Zámky · **79**
 - [Zástupca/Zástupkyňa vedúceho predajne Merkury Market v Nových Zámkoch](https://haszno.com/hu/allasok/kulso/550030) – Nové Zámky · **79**
 

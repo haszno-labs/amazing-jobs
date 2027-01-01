@@ -352,9 +352,9 @@ Haszno Score: **69**/100
 
 ## Komandor Lux Kereskedelmi és Szolgáltató Kft. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Mintatermi bútor értékesítő és designer](https://haszno.com/hu/allasok/kulso/669354) – Hungary · **75**
+- [Mintatermi bútor értékesítő és designer](https://haszno.com/hu/allasok/kulso/669354) – Hungary · **73**
 
 ## Larkin Lane Films Budapest Kft. (1)
 

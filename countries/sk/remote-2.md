@@ -1,6 +1,6 @@
 # Remote work open from here – Innen is végezhető távmunka · Slovakia – Szlovákia
 
-3,274 open jobs · 1,235 companies · Haszno Score 73/100 · 🆕 29 new in 24 h
+3,273 open jobs · 1,234 companies · Haszno Score 73/100 · 🆕 28 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
@@ -218,9 +218,9 @@ Haszno Score: **64**/100
 
 ## Wayflyer (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [Senior Product Designer](https://haszno.com/hu/allasok/kulso/455433) – remote · **65**
+- [Senior Product Designer](https://haszno.com/hu/allasok/kulso/455433) – remote · **60**
 
 ## Wazo (1)
 
@@ -473,12 +473,6 @@ Haszno Score: **74**/100
 - [Offensive Security Project Manager](https://haszno.com/hu/allasok/kulso/764557) – remote · **80**
 - [Agentforce AI Maestro](https://haszno.com/hu/allasok/kulso/442657) – remote · **63**
 
-## Xentral ERP Software (1)
-
-Haszno Score: **67**/100
-
-- [Werkstudent (m/w/d) Customer Success Ops - Remote](https://haszno.com/hu/allasok/kulso/479978) – remote · **67**
-
 ## XION (2)
 
 Haszno Score: **70**/100
@@ -535,10 +529,10 @@ Haszno Score: **63**/100
 
 ## Yopeso (3)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [SAP Finance Consultant – General Ledger &amp; Process Automation \| Germany](https://haszno.com/hu/allasok/kulso/671172) – remote · **78**
-- [SAP Finance Consultant – General Ledger &amp; Process Automation](https://haszno.com/hu/allasok/kulso/667708) – remote · **78**
+- [SAP Finance Consultant – General Ledger &amp; Process Automation](https://haszno.com/hu/allasok/kulso/667708) – remote · **76**
 - [Senior SAP Finance Consultant](https://haszno.com/hu/allasok/kulso/295371) – remote · **68**
 
 ## Your Personal AI (3)

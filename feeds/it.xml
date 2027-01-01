@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/it.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-31T17:11:29.629Z</updated>
+  <updated>2027-01-01T01:11:28.617Z</updated>
   <entry>
     <title>Record POV videos at home, flexible schedule – Mindrift</title>
     <id>https://haszno.com/hu/allasok/kulso/808179</id>
@@ -29,6 +29,22 @@
     <published>2026-12-31T02:02:42.000Z</published>
     <updated>2026-12-31T02:02:42.000Z</updated>
     <summary>Italy · Haszno Score 70/100</summary>
+  </entry>
+  <entry>
+    <title>Venditori di reparto – Randstad Unit Gruppo Adeo</title>
+    <id>https://haszno.com/hu/allasok/kulso/818509</id>
+    <link href="https://haszno.com/hu/allasok/kulso/818509"/>
+    <published>2026-12-31T00:00:00.000Z</published>
+    <updated>2026-12-31T00:00:00.000Z</updated>
+    <summary>provincia di Milano · Haszno Score 72/100</summary>
+  </entry>
+  <entry>
+    <title>Addetto alla cassa – Randstad Unit Gruppo Adeo</title>
+    <id>https://haszno.com/hu/allasok/kulso/818508</id>
+    <link href="https://haszno.com/hu/allasok/kulso/818508"/>
+    <published>2026-12-31T00:00:00.000Z</published>
+    <updated>2026-12-31T00:00:00.000Z</updated>
+    <summary>provincia di Verona · Haszno Score 72/100</summary>
   </entry>
   <entry>
     <title>OPERAIO/A DI PRODUZIONE – Gi Group SpA Filiale di Gemona del Friuli (UD)</title>
@@ -389,21 +405,5 @@
     <published>2026-12-31T00:00:00.000Z</published>
     <updated>2026-12-31T00:00:00.000Z</updated>
     <summary>provincia di Cuneo · Haszno Score 59/100</summary>
-  </entry>
-  <entry>
-    <title>fresatore programmatore macchine a controllo numerico ELCA e HEIDENHAIN – MisterTemp' Agenzia per il Lavoro HQ</title>
-    <id>https://haszno.com/hu/allasok/kulso/809016</id>
-    <link href="https://haszno.com/hu/allasok/kulso/809016"/>
-    <published>2026-12-31T00:00:00.000Z</published>
-    <updated>2026-12-31T00:00:00.000Z</updated>
-    <summary>Lombardore (TO) · Haszno Score 74/100</summary>
-  </entry>
-  <entry>
-    <title>operatore aeroportuale addetto rifornimento carburante - patente C - Parma – MisterTemp' Agenzia per il Lavoro HQ</title>
-    <id>https://haszno.com/hu/allasok/kulso/809015</id>
-    <link href="https://haszno.com/hu/allasok/kulso/809015"/>
-    <published>2026-12-31T00:00:00.000Z</published>
-    <updated>2026-12-31T00:00:00.000Z</updated>
-    <summary>Parma (PR) · Haszno Score 76/100</summary>
   </entry>
 </feed>

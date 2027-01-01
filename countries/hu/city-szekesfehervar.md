@@ -1,6 +1,6 @@
 # Székesfehérvár · Hungary – Magyarország
 
-84 open jobs · 55 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
+85 open jobs · 55 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -122,10 +122,10 @@ Haszno Score: **76**/100
 
 ## Howmet Aerospace (4)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [DuraBright lab technician](https://haszno.com/hu/allasok/kulso/812678) – Székesfehérvár · **80** · 🆕
-- [Folyamatfelelős](https://haszno.com/hu/allasok/kulso/745762) – Székesfehérvár · **80**
+- [Folyamatfelelős](https://haszno.com/hu/allasok/kulso/745762) – Székesfehérvár · **75**
 - [Gépjárműszerelő](https://haszno.com/hu/allasok/kulso/694406) – Székesfehérvár · **68**
 - [Vízműkezelő](https://haszno.com/hu/allasok/kulso/620215) – Székesfehérvár · **71**
 
@@ -135,10 +135,11 @@ Haszno Score: **78**/100
 
 - [EHS mérnök](https://haszno.com/hu/allasok/kulso/781571) – Székesfehérvár · **78**
 
-## Howmet-Köfém Kft. (3)
+## Howmet-Köfém Kft. (4)
 
-Haszno Score: **86**/100
+Haszno Score: **87**/100
 
+- [Automatizálási mérnök](https://haszno.com/hu/allasok/kulso/819919) – Székesfehérvár · **88**
 - [Analyst, Credit (afternoon shift)](https://haszno.com/hu/allasok/kulso/808910) – Székesfehérvár · **84**
 - [Analyst, Compliance](https://haszno.com/hu/allasok/kulso/806008) – Székesfehérvár · remote · **86**
 - [Manager, Payroll](https://haszno.com/hu/allasok/kulso/806001) – Székesfehérvár · **88**
@@ -239,9 +240,9 @@ Haszno Score: **75**/100
 
 ## Norsk Hydro (4)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
-- [Anyagmozgató](https://haszno.com/hu/allasok/kulso/745764) – Székesfehérvár · **83**
+- [Anyagmozgató](https://haszno.com/hu/allasok/kulso/745764) – Székesfehérvár · **78**
 - [Gyártástervezési vezető](https://haszno.com/hu/allasok/kulso/735192) – Székesfehérvár · **78**
 - [Gépbeállító](https://haszno.com/hu/allasok/kulso/638154) – Székesfehérvár · **78**
 - [Finance Intern (Székesfehérvár, HU, 8000)](https://haszno.com/hu/allasok/kulso/236181) – Székesfehérvár · remote · **72**

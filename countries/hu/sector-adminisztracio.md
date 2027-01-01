@@ -1,10 +1,10 @@
 # Administration – Adminisztráció · Hungary – Magyarország
 
-312 open jobs · 231 companies · Haszno Score 77/100 · 🆕 14 new in 24 h
+312 open jobs · 231 companies · Haszno Score 77/100 · 🆕 13 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
 
 - [Osztályos asszisztens gyakornok](https://haszno.com/hu/allasok/kulso/814937) – Bosch Hungary – Budapest · **77** · 🆕
 - [Adminisztrátor - éjszakai műszak - Diákmunka](https://haszno.com/hu/allasok/kulso/813642) – Tudatos Diak Iskolaszövetkezet – Budapest · **85** · 🆕
@@ -19,7 +19,6 @@
 - [Junior HR generalista](https://haszno.com/hu/allasok/kulso/813730) – Swiss Medical Services Kft. – Budapest · **85** · 🆕
 - [HR vezető](https://haszno.com/hu/allasok/kulso/813732) – Menton Jobs Kft. – Debrecen · **85** · 🆕
 - [HR partner](https://haszno.com/hu/allasok/kulso/813733) – Magyar Agrar Elelmiszergazdasagi és Videkfejlesztesi Kamara – Budapest · **78** · 🆕
-- [Sebészeti asszisztens](https://haszno.com/hu/allasok/kulso/803332) – Belvaros Lipotvaros Egeszsegugyi – Szolgalat · **70** · 🆕
 
 ## Abz Innovation Kft. (1)
 
@@ -156,7 +155,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **70**/100
 
-- [Sebészeti asszisztens](https://haszno.com/hu/allasok/kulso/803332) – Szolgalat · **70** · 🆕
+- [Sebészeti asszisztens](https://haszno.com/hu/allasok/kulso/803332) – Szolgalat · **70**
 
 ## Belváros Lipótváros Egészségügyi Szolgálat (1)
 

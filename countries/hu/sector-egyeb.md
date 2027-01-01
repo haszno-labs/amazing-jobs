@@ -1,6 +1,6 @@
 # Other – Egyéb · Hungary – Magyarország
 
-196 open jobs · 114 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+197 open jobs · 114 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -375,9 +375,9 @@ Haszno Score: **78**/100
 
 ## Howmet Aerospace (2)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Folyamatfelelős](https://haszno.com/hu/allasok/kulso/745762) – Székesfehérvár · **80**
+- [Folyamatfelelős](https://haszno.com/hu/allasok/kulso/745762) – Székesfehérvár · **75**
 - [Vízműkezelő](https://haszno.com/hu/allasok/kulso/620215) – Székesfehérvár · **71**
 
 ## HRS Reinigungsservice GmbH (1)
@@ -534,9 +534,9 @@ Haszno Score: **73**/100
 
 ## Nestlé (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Sorting and Incubation](https://haszno.com/hu/allasok/kulso/745766) – Bük · **80**
+- [Sorting and Incubation](https://haszno.com/hu/allasok/kulso/745766) – Bük · **75**
 
 ## NTU International A/S (1)
 
@@ -738,10 +738,11 @@ Haszno Score: **78**/100
 
 - [Nemzetközi gépjármű kárrendező (angol nyelvtudással)](https://haszno.com/hu/allasok/kulso/671788) – Budapest · **78**
 
-## WHC Diák Iskolaszövetkezet (2)
+## WHC Diák Iskolaszövetkezet (3)
 
-Haszno Score: **90**/100
+Haszno Score: **88**/100
 
+- [Karbantrató gyakornoki diákmunka (WHC024142)](https://haszno.com/hu/allasok/kulso/819921) – Győr · **85**
 - [Kasszás diák - Mosonmagyaróvár (WHC024133)](https://haszno.com/hu/allasok/kulso/814970) – Mosonmagyaróvár · **90**
 - [Alkalmi diákmunkák Győrben és környékén (WHC023184)](https://haszno.com/hu/allasok/kulso/812682) – Győr · **90**
 

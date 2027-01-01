@@ -115,6 +115,12 @@ Haszno Score: **79**/100
 
 - [Farmaceut/farmaceutka - 6 týždňov dovolenky](https://haszno.com/hu/allasok/kulso/546757) – Slovakia · remote · **79**
 
+## Augmentd s.r.o. (1)
+
+Haszno Score: **81**/100
+
+- [DevOps Engineer for Automotive \| 100% Remote](https://haszno.com/hu/allasok/kulso/818515) – Remote work · **81**
+
 ## Avenga Slovakia s.r.o. (1)
 
 Haszno Score: **74**/100
@@ -954,10 +960,11 @@ Haszno Score: **81**/100
 
 - [Specialista péče o zákazníky s maďarštinou (m/ž) - práce z domova v České rep.](https://haszno.com/hu/allasok/kulso/567126) – Slovakia · remote · **81**
 
-## O2 Slovakia, s.r.o. (1)
+## O2 Slovakia, s.r.o. (2)
 
-Haszno Score: **64**/100
+Haszno Score: **69**/100
 
+- [Navolávač pre O2 Biznis špecialistu /celá SR/](https://haszno.com/hu/allasok/kulso/818521) – Slovakia · remote · **74**
 - [O2 Call Centrum – reálny výkon, reálna výplata 1700 €](https://haszno.com/hu/allasok/kulso/576524) – Slovakia · remote · **64**
 
 ## OB Partners s.r.o. (1)
@@ -1517,11 +1524,11 @@ Haszno Score: **66**/100
 
 ## Welo Global (4)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [English to Slovak UI &amp; Marketing Linguist](https://haszno.com/hu/allasok/kulso/679325) – Slovakia · remote · **83**
 - [English to Slovak UI &amp; Marketing Linguist](https://haszno.com/hu/allasok/kulso/672521) – Slovakia · remote · **83**
-- [Ads Quality Rater - Czech (Slovakia)](https://haszno.com/hu/allasok/kulso/572724) – Slovakia · remote · **61**
+- [Ads Quality Rater - Czech (Slovakia)](https://haszno.com/hu/allasok/kulso/572724) – Slovakia · remote · **56**
 - [Ads Quality Rater - Slovak (Slovakia)](https://haszno.com/hu/allasok/kulso/516710) – Slovakia · remote · **56**
 
 ## WHC Slovakia s.r.o. (1)

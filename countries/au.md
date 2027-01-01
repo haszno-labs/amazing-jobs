@@ -1,19 +1,18 @@
 # Australia – Ausztrália
 
-104 open jobs · 61 companies · Haszno Score 73/100 · 🆕 8 new in 24 h
+105 open jobs · 62 companies · Haszno Score 73/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
+- [Technical Support Specialist II (12 month FTC)](https://haszno.com/hu/allasok/kulso/819631) – Smartsheet – Australia · remote · **80** · 🆕
 - [Online Cruise Vacation Consultant](https://haszno.com/hu/allasok/kulso/817688) – HB Travels – Australia · **73** · 🆕
 - [Vacation Planning Specialist](https://haszno.com/hu/allasok/kulso/817737) – Getaway Travel Agency – Australia · **77** · 🆕
 - [Digital Transformation &amp; AI Intern](https://haszno.com/hu/allasok/kulso/817779) – PowerData Group Consulting – Australia · **70** · 🆕
 - [Territory Manager (Port Fairy, Beef)](https://haszno.com/hu/allasok/kulso/804243) – Halter – Australia · remote · **76** · 🆕
 - [Territory Manager (Augathella)](https://haszno.com/hu/allasok/kulso/804244) – Halter – Australia · remote · **76** · 🆕
 - [Project Engineer – Electrical](https://haszno.com/hu/allasok/kulso/802570) – LeoLabs – Australia · **70** · 🆕
-- [Manager, Technical Account Management](https://haszno.com/hu/allasok/kulso/804259) – ClickUp – Australia · remote · **78** · 🆕
-- [Native Australian English Speakers - Remote Freelance Project](https://haszno.com/hu/allasok/kulso/802689) – Deccan AI – Australia · **77** · 🆕
 
 ## ActiveCampaign (1)
 
@@ -69,10 +68,10 @@ Haszno Score: **70**/100
 
 ## BJAK (13)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
-- [Product Engineer - AI Stockbroking](https://haszno.com/hu/allasok/kulso/737480) – Australia · remote · **76**
-- [Product Manager - AI Investing](https://haszno.com/hu/allasok/kulso/737465) – Australia · remote · **76**
+- [Product Engineer - AI Stockbroking](https://haszno.com/hu/allasok/kulso/737480) – Australia · remote · **71**
+- [Product Manager - AI Investing](https://haszno.com/hu/allasok/kulso/737465) – Australia · remote · **71**
 - [Technical Product Manager - AI Finance](https://haszno.com/hu/allasok/kulso/737449) – Australia · remote · **78**
 - [Technical Product Manager - AI Neobank](https://haszno.com/hu/allasok/kulso/737447) – Australia · remote · **78**
 - [Technical Product Manager - AI Investing](https://haszno.com/hu/allasok/kulso/737446) – Australia · remote · **78**
@@ -107,7 +106,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **78**/100
 
-- [Manager, Technical Account Management](https://haszno.com/hu/allasok/kulso/804259) – Australia · remote · **78** · 🆕
+- [Manager, Technical Account Management](https://haszno.com/hu/allasok/kulso/804259) – Australia · remote · **78**
 
 ## Commvault (1)
 
@@ -133,7 +132,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **75**/100
 
-- [Native Australian English Speakers - Remote Freelance Project](https://haszno.com/hu/allasok/kulso/802689) – Australia · **77** · 🆕
+- [Native Australian English Speakers - Remote Freelance Project](https://haszno.com/hu/allasok/kulso/802689) – Australia · **77**
 - [Native Australian English Speakers - Remote Freelance Audio Project](https://haszno.com/hu/allasok/kulso/531875) – Australia · remote · **72**
 
 ## Deloitte (2)
@@ -348,6 +347,12 @@ Haszno Score: **65**/100
 
 - [Project Manager](https://haszno.com/hu/allasok/kulso/602809) – Australia · **65**
 
+## Smartsheet (1)
+
+Haszno Score: **80**/100
+
+- [Technical Support Specialist II (12 month FTC)](https://haszno.com/hu/allasok/kulso/819631) – Australia · remote · **80** · 🆕
+
 ## Spawnpoint Media (1)
 
 Haszno Score: **70**/100
@@ -368,9 +373,9 @@ Haszno Score: **68**/100
 
 ## StackAdapt (2)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
-- [Senior Sales Manager (NSW)](https://haszno.com/hu/allasok/kulso/737482) – Australia · remote · **76**
+- [Senior Sales Manager (NSW)](https://haszno.com/hu/allasok/kulso/737482) – Australia · remote · **71**
 - [Senior Sales Manager](https://haszno.com/hu/allasok/kulso/602410) – Australia · remote · **69**
 
 ## Talentful (2)
@@ -413,9 +418,9 @@ Haszno Score: **79**/100
 
 ## Zone &amp;\#038; Co (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Sales Manager, APAC](https://haszno.com/hu/allasok/kulso/670308) – Australia · remote · **73**
+- [Sales Manager, APAC](https://haszno.com/hu/allasok/kulso/670308) – Australia · remote · **71**
 
 ## Zscaler (2)
 

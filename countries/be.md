@@ -17,7 +17,7 @@
 Haszno Score: **80**/100
 
 - [Heftruckchauffeur-2](https://haszno.com/hu/allasok/kulso/772341) – Belgia · **82**
-- [Global Specialist, Warehouse Management Systems](https://haszno.com/hu/allasok/kulso/683096) – Belgia · **88**
+- [Global Specialist, Warehouse Management Systems](https://haszno.com/hu/allasok/kulso/683096) – Belgia · **86**
 - [Packaging Scheduler](https://haszno.com/hu/allasok/kulso/620185) – Belgia · **81**
 - [First Line Manager Utilities](https://haszno.com/hu/allasok/kulso/617945) – Belgia · **74**
 - [Customer Experience Representative Horeca](https://haszno.com/hu/allasok/kulso/617628) – Belgia · **74**
@@ -132,14 +132,14 @@ Haszno Score: **62**/100
 
 ## Elia Group (17)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Senior Project Engineer / Project Leader](https://haszno.com/hu/allasok/kulso/805760) – Belgia · **80** · 🆕
 - [Technical Product Owner](https://haszno.com/hu/allasok/kulso/729607) – Belgia · **78**
 - [Product Manager - Customer and System Technical Compliance](https://haszno.com/hu/allasok/kulso/723829) – Belgia · **78**
 - [Product Manager Grid Flexibility](https://haszno.com/hu/allasok/kulso/686448) – Belgia · **78**
-- [Demand &amp; Configuration Expert](https://haszno.com/hu/allasok/kulso/683095) – Belgia · **78**
-- [Product Manager Grid Connection Methodology](https://haszno.com/hu/allasok/kulso/683082) – Belgia · **78**
+- [Demand &amp; Configuration Expert](https://haszno.com/hu/allasok/kulso/683095) – Belgia · **76**
+- [Product Manager Grid Connection Methodology](https://haszno.com/hu/allasok/kulso/683082) – Belgia · **76**
 - [Expert GIS / AIS](https://haszno.com/hu/allasok/kulso/618093) – Belgia · **75**
 - [Technician](https://haszno.com/hu/allasok/kulso/617393) – Belgia · **71**
 - [Strategic Buyer Electrical Equipment](https://haszno.com/hu/allasok/kulso/611150) – Belgia · **69**
@@ -290,9 +290,9 @@ Haszno Score: **76**/100
 
 ## Proximus (4)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
-- [Internship - Build the future of HR &amp; talent experience…](https://haszno.com/hu/allasok/kulso/683088) – Belgia · **76**
+- [Internship - Build the future of HR &amp; talent experience…](https://haszno.com/hu/allasok/kulso/683088) – Belgia · **74**
 - [B2B Account Executive - EUI/NATO](https://haszno.com/hu/allasok/kulso/618025) – Belgia · **69**
 - [Sales Advisor Proximus Shop (Aalst)](https://haszno.com/hu/allasok/kulso/618024) – Belgia · **64**
 - [Sales Advisor Proximus Shop (Kuurne)](https://haszno.com/hu/allasok/kulso/617540) – Belgia · **69**
@@ -309,7 +309,7 @@ Haszno Score: **71**/100
 
 - [Data Engineer Senior (H/F)](https://haszno.com/hu/allasok/kulso/686455) – Belgia · remote · **76**
 - [Data Scientist Senior (H/F)](https://haszno.com/hu/allasok/kulso/686450) – Belgia · remote · **74**
-- [Chef de projet informatique (H/F)](https://haszno.com/hu/allasok/kulso/683094) – Belgia · remote · **74**
+- [Chef de projet informatique (H/F)](https://haszno.com/hu/allasok/kulso/683094) – Belgia · remote · **72**
 - [Juriste protection des données (RGPD) Senior (H/F)](https://haszno.com/hu/allasok/kulso/621554) – Belgia · remote · **69**
 - [Juriste protection des données (RGPD) confirmé (H/F)](https://haszno.com/hu/allasok/kulso/621553) – Belgia · remote · **69**
 - [Medior Compliance Officer (m/v/x)](https://haszno.com/hu/allasok/kulso/621552) – Belgia · **71**
@@ -424,8 +424,8 @@ Haszno Score: **73**/100
 - [R&amp;D Project Metallurgist](https://haszno.com/hu/allasok/kulso/608860) – Belgia · **74**
 - [Business Process Expert- Global OE](https://haszno.com/hu/allasok/kulso/555647) – Belgia · **68**
 - [Reliability Engineer](https://haszno.com/hu/allasok/kulso/548701) – Belgia · **71**
-- [Operational Maintenance Manager](https://haszno.com/hu/allasok/kulso/545896) – Belgia · **74**
-- [EHS security coordinator](https://haszno.com/hu/allasok/kulso/545889) – Belgia · **74**
+- [Operational Maintenance Manager](https://haszno.com/hu/allasok/kulso/545896) – Belgia · **71**
+- [EHS security coordinator](https://haszno.com/hu/allasok/kulso/545889) – Belgia · **71**
 - [Mechanisch Ontwerper](https://haszno.com/hu/allasok/kulso/544971) – Belgia · **74**
 - [Beheerder automatisatie](https://haszno.com/hu/allasok/kulso/544970) – Belgia · **74**
 - [Technisch Medewerker Installaties](https://haszno.com/hu/allasok/kulso/544744) – Belgia · **74**

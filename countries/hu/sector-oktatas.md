@@ -51,9 +51,9 @@ Haszno Score: **75**/100
 
 ## Bps Tanulok Egyesulete (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Tanító / Mentor](https://haszno.com/hu/allasok/kulso/669287) – Veszprém · **73**
+- [Tanító / Mentor](https://haszno.com/hu/allasok/kulso/669287) – Veszprém · **71**
 
 ## Brit Magyar Oktatasert Alapítvány (1)
 
@@ -178,12 +178,12 @@ Haszno Score: **83**/100
 
 ## Hamori Waldorf Altalanos Iskola Gimnazium és Alapfoku Muveszeti Iskola (4)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [Osztálytanító](https://haszno.com/hu/allasok/kulso/750198) – Miskolc · **83**
-- [Testnevelés és Bothmer gimnasztika tanár](https://haszno.com/hu/allasok/kulso/669286) – Miskolc · **78**
-- [Tanító](https://haszno.com/hu/allasok/kulso/669285) – Miskolc · **78**
-- [Osztálytanító](https://haszno.com/hu/allasok/kulso/669283) – Miskolc · **78**
+- [Testnevelés és Bothmer gimnasztika tanár](https://haszno.com/hu/allasok/kulso/669286) – Miskolc · **76**
+- [Tanító](https://haszno.com/hu/allasok/kulso/669285) – Miskolc · **76**
+- [Osztálytanító](https://haszno.com/hu/allasok/kulso/669283) – Miskolc · **76**
 
 ## Harmonia Alapfoku Muveszeti Iskola (3)
 
@@ -325,9 +325,9 @@ Haszno Score: **70**/100
 
 ## Szent Marton Waldorf Altalanos Iskola (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Elsős osztálytanító](https://haszno.com/hu/allasok/kulso/669284) – Pilisborosjeno · **73**
+- [Elsős osztálytanító](https://haszno.com/hu/allasok/kulso/669284) – Pilisborosjeno · **71**
 
 ## Tatabanyai Szakkepzesi Centrum (1)
 

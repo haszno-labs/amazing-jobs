@@ -1,6 +1,6 @@
 # Manufacturing – Gyártás · Slovakia – Szlovákia
 
-478 open jobs · 280 companies · Haszno Score 73/100
+479 open jobs · 281 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -478,6 +478,12 @@ Haszno Score: **59**/100
 
 - [Technológ/Technologička - Programátor/Programátorka CNC](https://haszno.com/hu/allasok/kulso/594824) – Budovateľská 67, Prešov · **59**
 
+## Franke Slovakia s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Operátor/ka Výroby v Strečne s 12-hodinovými zmenami. Pracujte s nami a užite si atraktívne odmeny](https://haszno.com/hu/allasok/kulso/818519) – Strečno · **79**
+
 ## FROST a.s. Prešov (1)
 
 Haszno Score: **79**/100
@@ -873,9 +879,9 @@ Haszno Score: **75**/100
 
 ## Ľubomír Kočiš - výroba nábytku (1)
 
-Haszno Score: **65**/100
+Haszno Score: **68**/100
 
-- [Obsluha CNC stroja vo výrobe nábytku](https://haszno.com/hu/allasok/kulso/674246) – K cintorínu 13, Bánovce nad Bebravou-Dolné Ozorovce · **65**
+- [Obsluha CNC stroja vo výrobe nábytku](https://haszno.com/hu/allasok/kulso/674246) – K cintorínu 13, Bánovce nad Bebravou-Dolné Ozorovce · **68**
 
 ## Lugera &amp; Maklér spol.s r.o. (2)
 

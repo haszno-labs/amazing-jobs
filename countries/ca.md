@@ -1,10 +1,10 @@
 # Canada – Kanada
 
-402 open jobs · 241 companies · Haszno Score 72/100 · 🆕 32 new in 24 h
+403 open jobs · 241 companies · Haszno Score 71/100 · 🆕 30 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (32)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (30)
 
 - [Spécialiste IA et automatisation de processus](https://haszno.com/hu/allasok/kulso/818342) – EXFO – Québec, Quebec, Canada · **71** · 🆕
 - [Fullstack Software Engineer](https://haszno.com/hu/allasok/kulso/817614) – Cardata – Canada · **70** · 🆕
@@ -18,6 +18,7 @@
 - [Community Engagement Specialist (British Columbia) - Work from Anywhere in Canad](https://haszno.com/hu/allasok/kulso/817764) – Wood – Canada · **75** · 🆕
 - [Canadian Commercial Manager](https://haszno.com/hu/allasok/kulso/817778) – Sipcam Agro USA – Canada · **70** · 🆕
 - [AI Solutions Engineer](https://haszno.com/hu/allasok/kulso/814947) – Manulife – Waterloo, Ontario, Canada · **78** · 🆕
+- [Senior Solution Engineer (Presales)- Atlassian Ecosystem](https://haszno.com/hu/allasok/kulso/819666) – Appfire – Canada · remote · **78** · 🆕
 - [Software Analyst I, Incident Management](https://haszno.com/hu/allasok/kulso/812944) – Ricoh – Canada · **70** · 🆕
 - [Applied Scientist, Safety AI](https://haszno.com/hu/allasok/kulso/814726) – Samsara – Canada · remote · **78** · 🆕
 - [Account Development Representative - Canada](https://haszno.com/hu/allasok/kulso/814733) – Samsara – Canada · remote · **78** · 🆕
@@ -35,9 +36,6 @@
 - [Sales Manager](https://haszno.com/hu/allasok/kulso/802557) – Cloudbeds – Anguilla, Antigua and Barbuda, Aruba, Bahamas, Barbados, Belize, Bermuda, Bonaire, Sint Eustatius and Saba, Canada, Cayman Islands, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, El Salvador · **77** · 🆕
 - [Sales Channel/Affiliate Manager (Microsoft Dynamics Partner &amp; Alliance Manager)](https://haszno.com/hu/allasok/kulso/802565) – Wolters Kluwer – Anguilla, Antigua and Barbuda, Aruba, Bahamas, Barbados, Belize, Bermuda, Bonaire, Sint Eustatius and Saba, Canada, Cayman Islands, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, El Salvador · **80** · 🆕
 - [Software Engineer / Senior Software Engineer](https://haszno.com/hu/allasok/kulso/804255) – Leadership Connect – Canada · remote · **73** · 🆕
-- [QA Practitioner](https://haszno.com/hu/allasok/kulso/802645) – Centrilogic – Canada · **75** · 🆕
-- [Head of Customer Success (US)](https://haszno.com/hu/allasok/kulso/802663) – TradeBeyond – Anguilla, Antigua and Barbuda, Aruba, Bahamas, Barbados, Belize, Bermuda, Bonaire, Sint Eustatius and Saba, Canada, Cayman Islands, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, El Salvador · **70** · 🆕
-- [Financial Accountant – AI-First Finance Team](https://haszno.com/hu/allasok/kulso/802672) – High 5 Games – Canada · **77** · 🆕
 
 ## 3Y Health (3)
 
@@ -123,10 +121,10 @@ Haszno Score: **72**/100
 
 ## Anthropic (2)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Community Engagement Manager, Data Centres (Canada)](https://haszno.com/hu/allasok/kulso/630858) – Canada · remote · **71**
-- [Transaction Manager, Canada](https://haszno.com/hu/allasok/kulso/630844) – Canada · remote · **73**
+- [Community Engagement Manager, Data Centres (Canada)](https://haszno.com/hu/allasok/kulso/630858) – Canada · remote · **73**
+- [Transaction Manager, Canada](https://haszno.com/hu/allasok/kulso/630844) – Canada · remote · **75**
 
 ## AO Central (23)
 
@@ -162,10 +160,11 @@ Haszno Score: **65**/100
 
 - [Senior Implementation Consultant](https://haszno.com/hu/allasok/kulso/697382) – Canada · **65**
 
-## Appfire (3)
+## Appfire (4)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
+- [Senior Solution Engineer (Presales)- Atlassian Ecosystem](https://haszno.com/hu/allasok/kulso/819666) – Canada · remote · **78** · 🆕
 - [Customer Success Manager](https://haszno.com/hu/allasok/kulso/642856) – Canada · remote · **69**
 - [Lead Sales Enablement Specialist](https://haszno.com/hu/allasok/kulso/642848) – Canada · remote · **71**
 - [Lead Sales Operations Specialist](https://haszno.com/hu/allasok/kulso/642842) – Canada · remote · **73**
@@ -291,7 +290,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **75**/100
 
-- [QA Practitioner](https://haszno.com/hu/allasok/kulso/802645) – Canada · **75** · 🆕
+- [QA Practitioner](https://haszno.com/hu/allasok/kulso/802645) – Canada · **75**
 
 ## Charter (2)
 
@@ -411,9 +410,9 @@ Haszno Score: **75**/100
 
 ## Deloitte (2)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
-- [Consultant or Senior Consultant](https://haszno.com/hu/allasok/kulso/746853) – Toronto, Ontario, Canada · **80**
+- [Consultant or Senior Consultant](https://haszno.com/hu/allasok/kulso/746853) – Toronto, Ontario, Canada · **75**
 - [Senior Consultant / Consultant, SAP AI &amp; BTP Full-Stack Engineer](https://haszno.com/hu/allasok/kulso/662690) – Calgary, Alberta, Canada · **73**
 
 ## Disability Management Institute (2)
@@ -558,11 +557,11 @@ Haszno Score: **70**/100
 
 ## FirstPrinciples (3)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [Account Executive](https://haszno.com/hu/allasok/kulso/790424) – Canada · remote · **81**
 - [Growth Marketing Manager](https://haszno.com/hu/allasok/kulso/790416) – Canada · remote · **81**
-- [Member of Technical Staff, Engineering](https://haszno.com/hu/allasok/kulso/551038) – Canada · remote · **76**
+- [Member of Technical Staff, Engineering](https://haszno.com/hu/allasok/kulso/551038) – Canada · remote · **71**
 
 ## Foci Solutions Inc. (1)
 
@@ -707,7 +706,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **77**/100
 
-- [Financial Accountant – AI-First Finance Team](https://haszno.com/hu/allasok/kulso/802672) – Canada · **77** · 🆕
+- [Financial Accountant – AI-First Finance Team](https://haszno.com/hu/allasok/kulso/802672) – Canada · **77**
 
 ## HighlightTA (2)
 
@@ -1444,7 +1443,7 @@ Haszno Score: **51**/100
 
 Haszno Score: **70**/100
 
-- [Head of Customer Success (US)](https://haszno.com/hu/allasok/kulso/802663) – Anguilla, Antigua and Barbuda, Aruba, Bahamas, Barbados, Belize, Bermuda, Bonaire, Sint Eustatius and Saba, Canada, Cayman Islands, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, El Salvador · **70** · 🆕
+- [Head of Customer Success (US)](https://haszno.com/hu/allasok/kulso/802663) – Anguilla, Antigua and Barbuda, Aruba, Bahamas, Barbados, Belize, Bermuda, Bonaire, Sint Eustatius and Saba, Canada, Cayman Islands, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, El Salvador · **70**
 
 ## Trimble (1)
 
@@ -1487,11 +1486,11 @@ Haszno Score: **70**/100
 
 ## Vantage (3)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
 - [Product Manager, Measurement Experience](https://haszno.com/hu/allasok/kulso/814762) – Canada · remote · **72** · 🆕
 - [Engineering Manager](https://haszno.com/hu/allasok/kulso/737490) – Canada · remote · **75**
-- [Sr People Partner](https://haszno.com/hu/allasok/kulso/737486) – Canada · remote · **78**
+- [Sr People Partner](https://haszno.com/hu/allasok/kulso/737486) – Canada · remote · **73**
 
 ## Varicent (1)
 

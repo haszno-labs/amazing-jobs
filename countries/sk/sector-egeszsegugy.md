@@ -382,7 +382,7 @@ Haszno Score: **71**/100
 
 - [Sestra- Chirurgická klinika, Centrálne operačné sály, Klinika úrazovej chirurgie, Pediatrická klinika, Infekčná klinika](https://haszno.com/hu/allasok/kulso/585722) – Andreja Žarnova, Trnava · **71**
 
-## Family Dental Care s. r. o. (2)
+## Family Dental Care s.r.o. (2)
 
 Haszno Score: **62**/100
 

@@ -5,7 +5,31 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/hu.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-31T23:11:26.973Z</updated>
+  <updated>2027-01-01T01:11:28.617Z</updated>
+  <entry>
+    <title>IT AI Governance Manager – GRAPHISOFT</title>
+    <id>https://haszno.com/hu/allasok/kulso/819881</id>
+    <link href="https://haszno.com/hu/allasok/kulso/819881"/>
+    <published>2027-01-01T00:22:21.940Z</published>
+    <updated>2027-01-01T00:22:21.940Z</updated>
+    <summary>Budapest · Haszno Score 77/100</summary>
+  </entry>
+  <entry>
+    <title>Hatóanyaggyártó – Egis Pharmaceuticals PLC</title>
+    <id>https://haszno.com/hu/allasok/kulso/819880</id>
+    <link href="https://haszno.com/hu/allasok/kulso/819880"/>
+    <published>2027-01-01T00:22:21.933Z</published>
+    <updated>2027-01-01T00:22:21.933Z</updated>
+    <summary>Budapest · Haszno Score 92/100</summary>
+  </entry>
+  <entry>
+    <title>Műszaki raktáros (üzemi) – Egis Pharmaceuticals PLC</title>
+    <id>https://haszno.com/hu/allasok/kulso/819878</id>
+    <link href="https://haszno.com/hu/allasok/kulso/819878"/>
+    <published>2027-01-01T00:22:21.932Z</published>
+    <updated>2027-01-01T00:22:21.932Z</updated>
+    <summary>Budapest · Haszno Score 92/100</summary>
+  </entry>
   <entry>
     <title>Category Buyer (m/f/d) – TAKKT Group</title>
     <id>https://haszno.com/hu/allasok/kulso/817368</id>
@@ -381,29 +405,5 @@
     <published>2026-12-31T14:10:10.000Z</published>
     <updated>2026-12-31T14:10:10.000Z</updated>
     <summary>Budapest · Haszno Score 83/100</summary>
-  </entry>
-  <entry>
-    <title>Hatóanyaggyártó üzemi szenior technológus – Egis Gyogyszergyar Zrt.</title>
-    <id>https://haszno.com/hu/allasok/kulso/813630</id>
-    <link href="https://haszno.com/hu/allasok/kulso/813630"/>
-    <published>2026-12-31T14:10:06.000Z</published>
-    <updated>2026-12-31T14:10:06.000Z</updated>
-    <summary>Budapest · Haszno Score 85/100</summary>
-  </entry>
-  <entry>
-    <title>Recruitment consultant – Manpower Kft.</title>
-    <id>https://haszno.com/hu/allasok/kulso/813725</id>
-    <link href="https://haszno.com/hu/allasok/kulso/813725"/>
-    <published>2026-12-31T14:07:40.000Z</published>
-    <updated>2026-12-31T14:07:40.000Z</updated>
-    <summary>Budapest · Haszno Score 78/100</summary>
-  </entry>
-  <entry>
-    <title>Asszisztens munkatárs – Zoldhaz Építő Mernoki Iroda Kft.</title>
-    <id>https://haszno.com/hu/allasok/kulso/813648</id>
-    <link href="https://haszno.com/hu/allasok/kulso/813648"/>
-    <published>2026-12-31T14:05:58.000Z</published>
-    <updated>2026-12-31T14:05:58.000Z</updated>
-    <summary>Budapest · Haszno Score 78/100</summary>
   </entry>
 </feed>

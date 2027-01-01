@@ -1,17 +1,15 @@
 # South Korea – Dél-Korea
 
-37 open jobs · 22 companies · Haszno Score 74/100 · 🆕 6 new in 24 h
+37 open jobs · 22 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [Sr. Manager, Sales](https://haszno.com/hu/allasok/kulso/817728) – SiTime – South Korea · **73** · 🆕
 - [Project Sceptrum - Multilingual AI Coding Evaluation Specialist - Korean](https://haszno.com/hu/allasok/kulso/814711) – Welo Global – South Korea · remote · **81** · 🆕
 - [Ads Quality Rater - Korean](https://haszno.com/hu/allasok/kulso/809978) – Welo Global – South Korea · remote · **61** · 🆕
 - [Forward Deployed Sales Engineer, Platform (Remote, KOR)](https://haszno.com/hu/allasok/kulso/808311) – Crowdstrike – South Korea · **77** · 🆕
-- [Senior Support Engineer](https://haszno.com/hu/allasok/kulso/804258) – GitLab – South Korea · remote · **81** · 🆕
-- [Native Korean Speakers - Remote Freelance Project](https://haszno.com/hu/allasok/kulso/802685) – Deccan AI – South Korea · **77** · 🆕
 
 ## Aghanim (1)
 
@@ -59,7 +57,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **77**/100
 
-- [Native Korean Speakers - Remote Freelance Project](https://haszno.com/hu/allasok/kulso/802685) – South Korea · **77** · 🆕
+- [Native Korean Speakers - Remote Freelance Project](https://haszno.com/hu/allasok/kulso/802685) – South Korea · **77**
 
 ## Elevenlabs (1)
 
@@ -77,12 +75,12 @@ Haszno Score: **73**/100
 
 Haszno Score: **78**/100
 
-- [Senior Support Engineer](https://haszno.com/hu/allasok/kulso/804258) – South Korea · remote · **81** · 🆕
+- [Senior Support Engineer](https://haszno.com/hu/allasok/kulso/804258) – South Korea · remote · **81**
 - [Senior Solutions Architect](https://haszno.com/hu/allasok/kulso/737369) – South Korea · remote · **83**
 - [Enterprise Account Executive - South Korea](https://haszno.com/hu/allasok/kulso/688787) – South Korea · remote · **78**
 - [Senior Regional Marketing Manager](https://haszno.com/hu/allasok/kulso/688785) – South Korea · remote · **76**
 - [Commercial Account Executive - South Korea](https://haszno.com/hu/allasok/kulso/602414) – South Korea · remote · **76**
-- [Senior Solutions Architect (South Korea)](https://haszno.com/hu/allasok/kulso/537543) – South Korea · remote · **76**
+- [Senior Solutions Architect (South Korea)](https://haszno.com/hu/allasok/kulso/537543) – South Korea · remote · **71**
 
 ## Google (1)
 

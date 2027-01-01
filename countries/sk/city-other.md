@@ -1,6 +1,6 @@
 # Other places – Többi település · Slovakia – Szlovákia
 
-1,717 open jobs
+1,721 open jobs
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -38,9 +38,10 @@
 - [Manipulant/ka na čerpacej stanici REAL-K Baka](https://haszno.com/hu/allasok/kulso/785036) – REAL - K, s.r.o. – Baka · **84**
 - [Hľadáme spoľahlivých pracovníkov / pracovníčky na farme pre náš tím](https://haszno.com/hu/allasok/kulso/591913) – Personálna agentúra WORK s.r.o. – Baka · **77**
 
-## Bánovce nad Bebravou-Dolné Ozorovce (1)
+## Bánovce nad Bebravou-Dolné Ozorovce (2)
 
-- [Obsluha CNC stroja vo výrobe nábytku](https://haszno.com/hu/allasok/kulso/674246) – Ľubomír Kočiš - výroba nábytku – K cintorínu 13, Bánovce nad Bebravou-Dolné Ozorovce · **65**
+- [Montážnik nábytku / stolár + 10% benefit k platu mesačne - Ľubomír Kočiš](https://haszno.com/hu/allasok/kulso/818514) – Ľubomír Kočiš - výroba nábytku – K cintorínu 13, Bánovce nad Bebravou-Dolné Ozorovce · **70**
+- [Obsluha CNC stroja vo výrobe nábytku](https://haszno.com/hu/allasok/kulso/674246) – Ľubomír Kočiš - výroba nábytku – K cintorínu 13, Bánovce nad Bebravou-Dolné Ozorovce · **68**
 
 ## Bánovce nad Bebravou-Horné Ozorovce (5)
 
@@ -99,8 +100,9 @@
 - [Predavač Pokladník M/Ž) Terno - Beňuš (okres Brezno) - skrátený úväzok](https://haszno.com/hu/allasok/kulso/753850) – TERNO real estate s.r.o. – Beňuš · **86**
 - [Predavač Pokladník M/Ž) Terno - Beňuš (okres Brezno) - skrátený úväzok](https://haszno.com/hu/allasok/kulso/585308) – TERNO real estate s.r.o. – Beňuš · **72**
 
-## Bešeňová (3)
+## Bešeňová (4)
 
+- [Barman/ka Lobby bar Hotel Akvamarín - Vodný park Bešeňová](https://haszno.com/hu/allasok/kulso/818511) – Tatry mountain resorts, a.s. – Bešeňová · **86**
 - [Kuchár/kuchárka Hotel Galéria Bešeňová - práca na sezónu](https://haszno.com/hu/allasok/kulso/772315) – Tatry mountain resorts, a.s. – Hotel Galeria Thermal Bešeňová, Bešeňová · **86**
 - [Brigáda pre GASTRO Vodný park Bešeňová](https://haszno.com/hu/allasok/kulso/772033) – Tatry mountain resorts, a.s. – Vodný park Bešeňová, Bešeňová · **84**
 - [Hľadáme brigádnika/brigádničku do nášho tímu](https://haszno.com/hu/allasok/kulso/592056) – PizzaLand, s. r. o. – Bešeňová 82, Bešeňová · **55**
@@ -2727,8 +2729,9 @@
 - [Klinika Eset hledá atestovaného klinického psychologa!](https://haszno.com/hu/allasok/kulso/575022) – ESET, Psychoterapeutická a psychosomatická klinika, s.r.o. – Úvalská, Strašnice · **79**
 - [Klinika Eset hledá lékaře psychiatra!](https://haszno.com/hu/allasok/kulso/576885) – ESET, Psychoterapeutická a psychosomatická klinika, s.r.o. – Úvalská, Strašnice · **79**
 
-## Štrba (3)
+## Štrba (4)
 
+- [Vedúci/vedúca čerpacej stanice](https://haszno.com/hu/allasok/kulso/818525) – PSS Slovakia s.r.o. – Shell, Štrba · **77**
 - [Sestra (na výber\: pracovisko HOSPIC alebo zariadenie pre seniorov) – Tatranská Štrba](https://haszno.com/hu/allasok/kulso/588065) – DOM SENIOROV Tatranská Štrba, n.o. – Horská 76/28, Tatranská Štrba, Štrba · **65**
 - [Čašník/čka](https://haszno.com/hu/allasok/kulso/574762) – Vzdelávacie stredisko MPSVR SR – Rekreačná 42/9, Tatranská Štrba, Štrba · **62**
 - [Opatrovateľ / opatrovateľka v Dome seniorov Tatranská Štrba](https://haszno.com/hu/allasok/kulso/592768) – DOM SENIOROV Tatranská Štrba, n.o. – Horská 76/28, Štrba · **62**
@@ -2737,8 +2740,9 @@
 
 - [Raňajkový kuchár-ka / Kuchár-ka pre studenú kuchyňu](https://haszno.com/hu/allasok/kulso/547315) – TATRA HOTEL SLOVAKIA, a.s. – K Vodopádom 4033/15, Štrba-Štrbské Pleso · **76**
 
-## Strečno (12)
+## Strečno (13)
 
+- [Operátor/ka Výroby v Strečne s 12-hodinovými zmenami. Pracujte s nami a užite si atraktívne odmeny](https://haszno.com/hu/allasok/kulso/818519) – Franke Slovakia s.r.o. – Strečno · **79**
 - [Team Leader/vedúci-vedúca zmeny do skladu - Strečno, Dolný Hričov](https://haszno.com/hu/allasok/kulso/785094) – DSV Road s. r. o. – Strečno · **76**
 - [Elektrikár- údržbár Strečno/TPP/až 1500€3 zmeny !](https://haszno.com/hu/allasok/kulso/567131) – P&amp;P Construction s.r.o. – Strečno · **79**
 - [Operátor oddelenia logistiky (m/ž)](https://haszno.com/hu/allasok/kulso/567030) – DONGHEE Slovakia, s.r.o. – Strečno · **77**

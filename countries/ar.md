@@ -98,11 +98,11 @@ Haszno Score: **68**/100
 
 ## CookUnity (3)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
 - [Senior Full Stack Software Engineer, Chef Marketing](https://haszno.com/hu/allasok/kulso/804240) – Argentina · remote · **82** · 🆕
 - [Senior Designer, Horizons &amp; Creators](https://haszno.com/hu/allasok/kulso/795527) – Argentina · remote · **80**
-- [CRM Specialist – Lifecycle Marketing &amp; Retention](https://haszno.com/hu/allasok/kulso/537547) – Argentina · remote · **77**
+- [CRM Specialist – Lifecycle Marketing &amp; Retention](https://haszno.com/hu/allasok/kulso/537547) – Argentina · remote · **72**
 
 ## elev8.io (2)
 

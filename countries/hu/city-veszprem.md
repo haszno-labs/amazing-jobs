@@ -1,6 +1,6 @@
 # Veszprém · Hungary – Magyarország
 
-43 open jobs · 33 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
+44 open jobs · 33 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -28,9 +28,9 @@ Haszno Score: **70**/100
 
 ## Bps Tanulok Egyesulete (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Tanító / Mentor](https://haszno.com/hu/allasok/kulso/669287) – Veszprém · **73**
+- [Tanító / Mentor](https://haszno.com/hu/allasok/kulso/669287) – Veszprém · **71**
 
 ## Cib Bank Zrt. (1)
 
@@ -210,8 +210,9 @@ Haszno Score: **75**/100
 
 - [HR BUSINESS PARTNER (VESZPRÉM)](https://haszno.com/hu/allasok/kulso/644124) – Veszprém · **75**
 
-## WHC PERSONAL KFT. (1)
+## WHC PERSONAL KFT. (2)
 
-Haszno Score: **88**/100
+Haszno Score: **89**/100
 
+- [Villamos karbantartó műszerész (WHC014082)](https://haszno.com/hu/allasok/kulso/819917) – Veszprém · **90**
 - [Veszprém környéki munkalehetőségek szakirányú végzettséggel (WHC014090)](https://haszno.com/hu/allasok/kulso/818346) – Veszprém · **88**
