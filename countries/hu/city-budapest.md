@@ -641,12 +641,12 @@ Haszno Score: **74**/100
 
 ## Budapest Fovaros Kormanyhivatala (9)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [Műemlékfelügyelő](https://haszno.com/hu/allasok/kulso/750308) – Budapest · **85**
 - [Nemesfémellenőr](https://haszno.com/hu/allasok/kulso/741017) – Budapest · **80**
 - [Közlekedési (útügyi hatósági) szakügyintéző](https://haszno.com/hu/allasok/kulso/589096) – Budapest · **83**
-- [Kormányablak ügyintéző](https://haszno.com/hu/allasok/kulso/539826) – Budapest · **78**
+- [Kormányablak ügyintéző](https://haszno.com/hu/allasok/kulso/539826) – Budapest · **73**
 - [Információszabadsági jogi szakügyintéző](https://haszno.com/hu/allasok/kulso/499334) – Budapest · **80**
 - [Közbeszerzési és beszerzési osztályvezető](https://haszno.com/hu/allasok/kulso/467543) – Budapest · **80**
 - [Piacfelügyeleti ügyintéző](https://haszno.com/hu/allasok/kulso/459063) – Budapest · **75**
@@ -2979,11 +2979,11 @@ Haszno Score: **76**/100
 
 ## MÁV Felépítménykarbantartó és Gépjavító Kft. (3)
 
-Haszno Score: **87**/100
+Haszno Score: **86**/100
 
 - [HÉV forgalomirányító tanuló](https://haszno.com/hu/allasok/kulso/761034) – Budapest · **92**
 - [Forgalmi munkatárs](https://haszno.com/hu/allasok/kulso/659330) – Budapest · **85**
-- [Forgalomirányító munkatárs](https://haszno.com/hu/allasok/kulso/623667) – Budapest · **85**
+- [Forgalomirányító munkatárs](https://haszno.com/hu/allasok/kulso/623667) – Budapest · **80**
 
 ## Mav Palyamukodtetesi Zrt. (6)
 
@@ -4165,14 +4165,14 @@ Haszno Score: **79**/100
 
 ## SAP (15)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Development Expert](https://haszno.com/hu/allasok/kulso/829930) – Budapest · **80**
 - [AI Application Engineering Specialist](https://haszno.com/hu/allasok/kulso/829928) – Budapest · **80**
 - [Machine Learning Engineer - Cloud ERP Core Finance team](https://haszno.com/hu/allasok/kulso/817378) – Budapest · **82**
 - [Development Architect – LLM Proxy &amp; Agent Asset Registry](https://haszno.com/hu/allasok/kulso/810162) – Budapest · **76**
-- [AI Platform Engineer, ML Engineering — Site Reliability](https://haszno.com/hu/allasok/kulso/763855) – Budapest · **78**
-- [AI Platform Engineer Expert, ML Engineering — Development Platform](https://haszno.com/hu/allasok/kulso/763854) – Budapest · **78**
+- [AI Platform Engineer, ML Engineering — Site Reliability](https://haszno.com/hu/allasok/kulso/763855) – Budapest · **73**
+- [AI Platform Engineer Expert, ML Engineering — Development Platform](https://haszno.com/hu/allasok/kulso/763854) – Budapest · **73**
 - [Junior Android &amp; KMP Engineer – AI-Native (f/m/d)](https://haszno.com/hu/allasok/kulso/735378) – Budapest · **71**
 - [Senior AI Platform Engineer, ML Engineering — Development Platform](https://haszno.com/hu/allasok/kulso/713964) – Budapest · **73**
 - [Senior AI/Agentic Engineering Specialist in Quote-to-Cash 2](https://haszno.com/hu/allasok/kulso/675331) – Budapest · **69**

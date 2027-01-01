@@ -1,6 +1,6 @@
 # Other – Egyéb · Slovakia – Szlovákia
 
-4,760 open jobs · 2,206 companies · Haszno Score 72/100 · 🆕 14 new in 24 h
+4,763 open jobs · 2,208 companies · Haszno Score 72/100 · 🆕 17 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -6887,10 +6887,11 @@ Haszno Score: **66**/100
 
 - [Staň sa súčasťou tímu iStores Michalovce](https://haszno.com/hu/allasok/kulso/584529) – iStores - Zemplín Michalovce, Andreja Sládkoviča, Michalovce · **66**
 
-## WHC Slovakia s.r.o. (7)
+## WHC Slovakia s.r.o. (8)
 
-Haszno Score: **77**/100
+Haszno Score: **78**/100
 
+- [Operater/ka u proizvodnji – rad u tri smene ili vikend smena](https://haszno.com/hu/allasok/kulso/834851) – Trnava · **84** · 🆕
 - [Senior účtovník / účtovníčka](https://haszno.com/hu/allasok/kulso/592485) – Dunajská Streda · **72**
 - [Manažér / manažérka analytického laboratória](https://haszno.com/hu/allasok/kulso/592379) – Žarnovica · **70**
 - [Elektromechanik/čka - Údržbár/ka denné zmeny mzda od 1880€ brutto a 13. plat](https://haszno.com/hu/allasok/kulso/585292) – Trnava · **77**

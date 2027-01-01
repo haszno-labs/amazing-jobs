@@ -53,7 +53,7 @@ Haszno Score: **61**/100
 - [Pastnieks](https://haszno.com/hu/allasok/kulso/781781) – Ogre · **66**
 - [Kurjers](https://haszno.com/hu/allasok/kulso/781778) – Lidosta "Rīga" · **66**
 - [Pastnieks](https://haszno.com/hu/allasok/kulso/653447) – Rīga · **64**
-- [Kurjers](https://haszno.com/hu/allasok/kulso/653446) – Valmiera · **64**
+- [Kurjers](https://haszno.com/hu/allasok/kulso/653446) – Valmiera · **59**
 - [Pasta nodaļas priekšnieks](https://haszno.com/hu/allasok/kulso/589857) – Jelgava · **57**
 - [Pastnieks](https://haszno.com/hu/allasok/kulso/589856) – Rīga · **57**
 - [Pastnieks](https://haszno.com/hu/allasok/kulso/589855) – Rīga · **57**
@@ -1070,10 +1070,10 @@ Haszno Score: **64**/100
 
 ## Reģ. Nr. 90000068680 (5)
 
-Haszno Score: **64**/100
+Haszno Score: **63**/100
 
 - [Vispārējās pamatizglītības skolotājs](https://haszno.com/hu/allasok/kulso/781760) – Saulkrasti · **66**
-- [Vispārējās pamatizglītības skolotājs](https://haszno.com/hu/allasok/kulso/635924) – Saulkrasti · **64**
+- [Vispārējās pamatizglītības skolotājs](https://haszno.com/hu/allasok/kulso/635924) – Saulkrasti · **59**
 - [Vispārējās pamatizglītības skolotājs](https://haszno.com/hu/allasok/kulso/635923) – Saulkrasti · **64**
 - [Sociālais pedagogs](https://haszno.com/hu/allasok/kulso/635922) – Saulkrasti · **64**
 - [Galvenais speciālists metodiķis](https://haszno.com/hu/allasok/kulso/589344) – Saulkrasti · **61**

@@ -1,6 +1,6 @@
 # Japan – Japán
 
-54 open jobs · 33 companies · Haszno Score 76/100 · 🆕 12 new in 24 h
+53 open jobs · 32 companies · Haszno Score 76/100 · 🆕 12 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -90,12 +90,6 @@ Haszno Score: **79**/100
 Haszno Score: **68**/100
 
 - [Solution Engineer, Japan (m/f/d)](https://haszno.com/hu/allasok/kulso/747661) – Japan · **68**
-
-## Cohere (1)
-
-Haszno Score: **68**/100
-
-- [Forward Deployed Engineer, Agentic Platform Japan](https://haszno.com/hu/allasok/kulso/593777) – Tokyo, Japan · remote · **68**
 
 ## Colt Technology Services (2)
 

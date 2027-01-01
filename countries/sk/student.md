@@ -1,8 +1,12 @@
 # Student and casual work – Diákmunka, alkalmi munka · Slovakia – Szlovákia
 
-366 open jobs · 224 companies · Haszno Score 71/100
+367 open jobs · 225 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [UGO Fresh Bar - brigáda (dlhodobá spolupráca) – OC Aupark Košice (pracovník rýchleho občerstvenia)](https://haszno.com/hu/allasok/kulso/834858) – Healthy 33 s. r. o. – Aupark Shopping Center, Námestie osloboditeľov, Staré Mesto · **67** · 🆕
 
 ## A. MAMUT, s. r. o. (1)
 
@@ -565,6 +569,12 @@ Haszno Score: **65**/100
 Haszno Score: **72**/100
 
 - [Staňte sa predajcom v Happy Pets Žiar nad Hronom a pomáhajte zvieratám každý deň](https://haszno.com/hu/allasok/kulso/587154) – Andreja Hlinku, Žiar nad Hronom · **72**
+
+## Healthy 33 s. r. o. (1)
+
+Haszno Score: **67**/100
+
+- [UGO Fresh Bar - brigáda (dlhodobá spolupráca) – OC Aupark Košice (pracovník rýchleho občerstvenia)](https://haszno.com/hu/allasok/kulso/834858) – Aupark Shopping Center, Námestie osloboditeľov, Staré Mesto · **67** · 🆕
 
 ## HELLA (1)
 

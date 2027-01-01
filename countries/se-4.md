@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-9,768 open jobs · 2,376 companies · Haszno Score 76/100 · 🆕 240 new in 24 h
+9,770 open jobs · 2,376 companies · Haszno Score 76/100 · 🆕 242 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -726,9 +726,9 @@ Haszno Score: **79**/100
 
 ## Vivbon AB (1)
 
-Haszno Score: **79**/100
+Haszno Score: **74**/100
 
-- [Nanny till Lidingö sökes en gång per vecka](https://haszno.com/hu/allasok/kulso/674258) – Stockholm · **79**
+- [Nanny till Lidingö sökes en gång per vecka](https://haszno.com/hu/allasok/kulso/674258) – Stockholm · **74**
 
 ## Vivida Assistans AB (5)
 
@@ -913,7 +913,7 @@ Haszno Score: **69**/100
 
 ## Wikan Personal AB (40)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [Löneadministratör](https://haszno.com/hu/allasok/kulso/789367) – Östra Göinge · **84**
 - [CFO](https://haszno.com/hu/allasok/kulso/787368) – Bromölla · **84**
@@ -923,15 +923,15 @@ Haszno Score: **80**/100
 - [Montör med erfarenhet av ritningsläsning sökes!](https://haszno.com/hu/allasok/kulso/752611) – Halmstad · **84**
 - [Produktionstekniker](https://haszno.com/hu/allasok/kulso/752544) – Olofström · **84**
 - [Vi söker driven ekonom med löneansvar!](https://haszno.com/hu/allasok/kulso/752528) – Kristianstad · **84**
-- [Truckförare till tillverkande industri](https://haszno.com/hu/allasok/kulso/701894) – Markaryd · **84**
-- [Erfaren truckförare sökes till industriverksamhet](https://haszno.com/hu/allasok/kulso/701868) – Ljungby · **84**
-- [Truckförare med erfarenhet av B1 och B3 sökes!](https://haszno.com/hu/allasok/kulso/701867) – Örkelljunga · **84**
-- [Tekniskt intresserad montör till tillverkande industri](https://haszno.com/hu/allasok/kulso/701866) – Markaryd · **84**
-- [Praktiskt lagd och tekniskt nyfiken? Bli montör!](https://haszno.com/hu/allasok/kulso/701864) – Ljungby · **84**
-- [Händig montör med intresse för teknik och mekanik](https://haszno.com/hu/allasok/kulso/701863) – Örkelljunga · **84**
-- [Erfaren svetsare till tillverkande industri](https://haszno.com/hu/allasok/kulso/701861) – Markaryd · **84**
-- [Vi söker skickliga svetsare till industrin!](https://haszno.com/hu/allasok/kulso/701859) – Ljungby · **84**
-- [Svetsare med känsla för kvalitet och precision](https://haszno.com/hu/allasok/kulso/701858) – Örkelljunga · **84**
+- [Truckförare till tillverkande industri](https://haszno.com/hu/allasok/kulso/701894) – Markaryd · **79**
+- [Erfaren truckförare sökes till industriverksamhet](https://haszno.com/hu/allasok/kulso/701868) – Ljungby · **79**
+- [Truckförare med erfarenhet av B1 och B3 sökes!](https://haszno.com/hu/allasok/kulso/701867) – Örkelljunga · **79**
+- [Tekniskt intresserad montör till tillverkande industri](https://haszno.com/hu/allasok/kulso/701866) – Markaryd · **79**
+- [Praktiskt lagd och tekniskt nyfiken? Bli montör!](https://haszno.com/hu/allasok/kulso/701864) – Ljungby · **79**
+- [Händig montör med intresse för teknik och mekanik](https://haszno.com/hu/allasok/kulso/701863) – Örkelljunga · **79**
+- [Erfaren svetsare till tillverkande industri](https://haszno.com/hu/allasok/kulso/701861) – Markaryd · **79**
+- [Vi söker skickliga svetsare till industrin!](https://haszno.com/hu/allasok/kulso/701859) – Ljungby · **79**
+- [Svetsare med känsla för kvalitet och precision](https://haszno.com/hu/allasok/kulso/701858) – Örkelljunga · **79**
 - [Teknisk maskinoperatör](https://haszno.com/hu/allasok/kulso/697596) – Växjö · **79**
 - [Driven CNC-operatör till tillverkande industri](https://haszno.com/hu/allasok/kulso/697595) – Växjö · **77**
 - [Engagerade operatörer sökes till företag söder om Ljungby](https://haszno.com/hu/allasok/kulso/697592) – Ljungby · **79**
@@ -1239,9 +1239,9 @@ Haszno Score: **74**/100
 
 ## Zeeshan Gohar (1)
 
-Haszno Score: **62**/100
+Haszno Score: **57**/100
 
-- [Taxi driver](https://haszno.com/hu/allasok/kulso/575518) – Göteborg · **62**
+- [Taxi driver](https://haszno.com/hu/allasok/kulso/575518) – Göteborg · **57**
 
 ## Zeppelin Sverige AB (8)
 

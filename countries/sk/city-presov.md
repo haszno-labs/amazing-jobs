@@ -1,8 +1,12 @@
 # Prešov · Slovakia – Szlovákia
 
-196 open jobs · 113 companies · Haszno Score 73/100
+197 open jobs · 113 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Operátor/Operátorka CNC strojov – stabilná práca do kmeňa, zaškolenie](https://haszno.com/hu/allasok/kulso/834852) – Talent Solutions, s.r.o. – Prešov · **86** · 🆕
 
 ## 365DentalCare s. r. o. (1)
 
@@ -652,10 +656,11 @@ Haszno Score: **62**/100
 
 - [Zdravotnícky laborant/zdravotnícka laborantka](https://haszno.com/hu/allasok/kulso/594944) – Prešov · **62**
 
-## Talent Solutions, s.r.o. (5)
+## Talent Solutions, s.r.o. (6)
 
-Haszno Score: **77**/100
+Haszno Score: **78**/100
 
+- [Operátor/Operátorka CNC strojov – stabilná práca do kmeňa, zaškolenie](https://haszno.com/hu/allasok/kulso/834852) – Prešov · **86** · 🆕
 - [Nástup priamo do kmeňa! Operátor/operátorka výroby, priemerný plat 1 650 €](https://haszno.com/hu/allasok/kulso/633297) – Prešov · **82**
 - [Výrobný pracovník/výrobná pracovníčka na 3 zmeny](https://haszno.com/hu/allasok/kulso/608472) – Prešov · **82**
 - [Operátor/operátorka výroby s priemernou mzdou 1650 € nástup priamo do kmeňa](https://haszno.com/hu/allasok/kulso/594955) – Prešov · **70**

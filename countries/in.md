@@ -1,10 +1,10 @@
 # India
 
-338 open jobs · 229 companies · Haszno Score 72/100 · 🆕 19 new in 24 h
+337 open jobs · 228 companies · Haszno Score 72/100 · 🆕 18 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (19)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
 
 - [Software Engineer - Senior (Automation &amp; AI)](https://haszno.com/hu/allasok/kulso/830992) – Cummins India – Pune Division, Maharashtra, India · **73** · 🆕
 - [Sr Network Architect](https://haszno.com/hu/allasok/kulso/831756) – Harris – India · **77** · 🆕
@@ -24,7 +24,6 @@
 - [Systems Engineer (Remote - Contractor)](https://haszno.com/hu/allasok/kulso/822688) – Masabi Jobs – India · **70** · 🆕
 - [SDE3 - Quality (Enterprise Products)](https://haszno.com/hu/allasok/kulso/822717) – Sun King – India · **73** · 🆕
 - [Sr. AI &amp; Automation Developer](https://haszno.com/hu/allasok/kulso/818341) – GRUNDFOS – Chennai, Tamil Nadu, India · **78** · 🆕
-- [Senior Systems Engineer](https://haszno.com/hu/allasok/kulso/817621) – dell – India · **77** · 🆕
 
 ## A10 Networks (2)
 
@@ -222,12 +221,6 @@ Haszno Score: **77**/100
 
 - [Senior GSI Partner Manager - India](https://haszno.com/hu/allasok/kulso/777870) – India · **77**
 
-## ChargePoint (1)
-
-Haszno Score: **63**/100
-
-- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/623054) – India · remote · **63**
-
 ## Chitkara University (1)
 
 Haszno Score: **71**/100
@@ -405,7 +398,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **76**/100
 
-- [Senior Systems Engineer](https://haszno.com/hu/allasok/kulso/817621) – India · **77** · 🆕
+- [Senior Systems Engineer](https://haszno.com/hu/allasok/kulso/817621) – India · **77**
 - [Principal Engineer, Service Delivery](https://haszno.com/hu/allasok/kulso/622388) – India · **75**
 
 ## Deloitte (2)
@@ -442,10 +435,10 @@ Haszno Score: **73**/100
 
 ## Ecolab (2)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
 - [Sr. AI Engineer](https://haszno.com/hu/allasok/kulso/708182) – Bengaluru East, Karnataka, India · **71**
-- [AI Engineer](https://haszno.com/hu/allasok/kulso/623722) – Bengaluru East, Karnataka, India · **75**
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/623722) – Bengaluru East, Karnataka, India · **70**
 
 ## Eicore (1)
 

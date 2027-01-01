@@ -1,10 +1,10 @@
 # Bratislava · Slovakia – Szlovákia
 
-2,557 open jobs · 993 companies · Haszno Score 72/100 · 🆕 14 new in 24 h
+2,560 open jobs · 993 companies · Haszno Score 73/100 · 🆕 17 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
 
 - [ELT Consultant](https://haszno.com/hu/allasok/kulso/830973) – Macmillan Education – Bratislava · remote · **73** · 🆕
 - [Manager, Service Solutions Marketing](https://haszno.com/hu/allasok/kulso/830971) – Johnson Controls – Bratislava · **83** · 🆕
@@ -14,6 +14,9 @@
 - [Marketing Manager - Combustible Products Portfolio](https://haszno.com/hu/allasok/kulso/830966) – Philip Morris International – Bratislava · **80** · 🆕
 - [Marketing Specialist - Combustible Products Portfolio](https://haszno.com/hu/allasok/kulso/830965) – Philip Morris International – Bratislava · **80** · 🆕
 - [IT Operations Engineer](https://haszno.com/hu/allasok/kulso/821789) – Playson – Bratislava · remote · **82** · 🆕
+- [Fleet Services Specialist s nemeckým jazykom](https://haszno.com/hu/allasok/kulso/834856) – Talent Solutions, s.r.o. – Bratislava · **86** · 🆕
+- [Accounts Receivable Analyst with German](https://haszno.com/hu/allasok/kulso/834855) – Talent Solutions, s.r.o. – Bratislava · **88** · 🆕
+- [Financial Analyst - AR Analyst with Fr](https://haszno.com/hu/allasok/kulso/834854) – Talent Solutions, s.r.o. – Bratislava · **88** · 🆕
 - [SAP ABAP Developer – S/4HANA Transformation &amp; Custom Code Strategy](https://haszno.com/hu/allasok/kulso/832684) – Talent Solutions, s.r.o. – Bratislava · **88** · 🆕
 - [Expert pre verejné obstarávanie (m/ž)](https://haszno.com/hu/allasok/kulso/829910) – Západoslovenská energetika, a.s. – Bratislava · **84** · 🆕
 - [Nákupca (m/ž)](https://haszno.com/hu/allasok/kulso/826886) – Lidl Slovenská republika, s.r.o. – Bratislava · **74** · 🆕
@@ -6553,10 +6556,13 @@ Haszno Score: **64**/100
 
 - [Senior Platform Engineer – SAP BTP &amp; AI Solutions](https://haszno.com/hu/allasok/kulso/587986) – Svätoplukova, Bratislava · **64**
 
-## Talent Solutions, s.r.o. (23)
+## Talent Solutions, s.r.o. (26)
 
 Haszno Score: **82**/100
 
+- [Fleet Services Specialist s nemeckým jazykom](https://haszno.com/hu/allasok/kulso/834856) – Bratislava · **86** · 🆕
+- [Accounts Receivable Analyst with German](https://haszno.com/hu/allasok/kulso/834855) – Bratislava · **88** · 🆕
+- [Financial Analyst - AR Analyst with Fr](https://haszno.com/hu/allasok/kulso/834854) – Bratislava · **88** · 🆕
 - [SAP ABAP Developer – S/4HANA Transformation &amp; Custom Code Strategy](https://haszno.com/hu/allasok/kulso/832684) – Bratislava · **88** · 🆕
 - [Obsluha elektrického vozíka vo výrobe \| Mzda od 1 200€ + bonusy + ubytovanie zdarma](https://haszno.com/hu/allasok/kulso/641143) – Bratislava · **84**
 - [Architektúra a stavebné projektovanie v Revite \| Medzinárodné projekty, odmena až 3 000 €](https://haszno.com/hu/allasok/kulso/641142) – Bratislava · **84**

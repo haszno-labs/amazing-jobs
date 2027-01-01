@@ -1,16 +1,10 @@
 # International, several countries or worldwide – Nemzetközi, több országban vagy világszerte
 
-5,007 open jobs · 1,589 companies · Haszno Score 73/100 · 🆕 70 new in 24 h
+5,006 open jobs · 1,588 companies · Haszno Score 73/100 · 🆕 70 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](international.md) · **2**
-
-## Mythic (1)
-
-Haszno Score: **73**/100
-
-- [Compiler Engineer - Machine Learning Compiler](https://haszno.com/hu/allasok/kulso/751263) – Canada, United States · remote · **73**
 
 ## Mythwright (1)
 
@@ -780,14 +774,14 @@ Haszno Score: **77**/100
 
 ## Paddle (7)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
 - [Director of Risk Operations](https://haszno.com/hu/allasok/kulso/799684) – remote · **80**
-- [Director of Data Science](https://haszno.com/hu/allasok/kulso/683782) – Ireland, Portugal, United Kingdom · remote · **80**
-- [Senior Product Manager (Seller Risk)](https://haszno.com/hu/allasok/kulso/683780) – Ireland, United Kingdom · remote · **80**
-- [Engineering Manager (Seller Risk)](https://haszno.com/hu/allasok/kulso/683779) – Ireland, Portugal, United Kingdom · remote · **78**
-- [Staff Data Scientist](https://haszno.com/hu/allasok/kulso/683778) – Ireland, Portugal, United Kingdom · remote · **80**
-- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/683777) – Ireland, Portugal, United Kingdom · remote · **80**
+- [Director of Data Science](https://haszno.com/hu/allasok/kulso/683782) – Ireland, Portugal, United Kingdom · remote · **78**
+- [Senior Product Manager (Seller Risk)](https://haszno.com/hu/allasok/kulso/683780) – Ireland, United Kingdom · remote · **78**
+- [Engineering Manager (Seller Risk)](https://haszno.com/hu/allasok/kulso/683779) – Ireland, Portugal, United Kingdom · remote · **76**
+- [Staff Data Scientist](https://haszno.com/hu/allasok/kulso/683778) – Ireland, Portugal, United Kingdom · remote · **78**
+- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/683777) – Ireland, Portugal, United Kingdom · remote · **78**
 - [Software Engineer (Go)](https://haszno.com/hu/allasok/kulso/572733) – Ireland, Portugal, United Kingdom · remote · **73**
 
 ## Paintgun (1)
@@ -1788,18 +1782,18 @@ Haszno Score: **74**/100
 
 ## Respond.io (10)
 
-Haszno Score: **79**/100
+Haszno Score: **76**/100
 
-- [Customer Onboarding Specialist - EMEA](https://haszno.com/hu/allasok/kulso/830328) – remote · **83**
-- [Account Executive (EU - German speaker)](https://haszno.com/hu/allasok/kulso/632247) – remote · **81**
-- [Account Manager (EU - German speaker)](https://haszno.com/hu/allasok/kulso/632206) – remote · **79**
-- [Business Development Representative (EU - German speaker)](https://haszno.com/hu/allasok/kulso/632157) – remote · **78**
-- [Customer Onboarding Specialist (EMEA - German speaker)](https://haszno.com/hu/allasok/kulso/625030) – remote · **81**
-- [Customer Onboarding Specialist (EU - Spanish/Italian speaker)](https://haszno.com/hu/allasok/kulso/611608) – remote · **81**
-- [Account Executive (EU)](https://haszno.com/hu/allasok/kulso/444223) – remote · **78**
-- [Account Manager (German Speaker)](https://haszno.com/hu/allasok/kulso/406645) – remote · **76**
-- [Sales Development Representative (EU)](https://haszno.com/hu/allasok/kulso/368746) – remote · **75**
-- [Account Manager (EU)](https://haszno.com/hu/allasok/kulso/368738) – remote · **76**
+- [Customer Onboarding Specialist - EMEA](https://haszno.com/hu/allasok/kulso/830328) – remote · **80**
+- [Account Executive (EU - German speaker)](https://haszno.com/hu/allasok/kulso/632247) – remote · **78**
+- [Account Manager (EU - German speaker)](https://haszno.com/hu/allasok/kulso/632206) – remote · **76**
+- [Business Development Representative (EU - German speaker)](https://haszno.com/hu/allasok/kulso/632157) – remote · **75**
+- [Customer Onboarding Specialist (EMEA - German speaker)](https://haszno.com/hu/allasok/kulso/625030) – remote · **78**
+- [Customer Onboarding Specialist (EU - Spanish/Italian speaker)](https://haszno.com/hu/allasok/kulso/611608) – remote · **78**
+- [Account Executive (EU)](https://haszno.com/hu/allasok/kulso/444223) – remote · **75**
+- [Account Manager (German Speaker)](https://haszno.com/hu/allasok/kulso/406645) – remote · **73**
+- [Sales Development Representative (EU)](https://haszno.com/hu/allasok/kulso/368746) – remote · **72**
+- [Account Manager (EU)](https://haszno.com/hu/allasok/kulso/368738) – remote · **73**
 
 ## RevenueBase Inc (2)
 
@@ -2138,9 +2132,9 @@ Haszno Score: **68**/100
 
 ## Samsara (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Account Executive, Mid-Market - DACH](https://haszno.com/hu/allasok/kulso/683775) – Germany, United Kingdom · remote · **80**
+- [Account Executive, Mid-Market - DACH](https://haszno.com/hu/allasok/kulso/683775) – Germany, United Kingdom · remote · **78**
 
 ## Sanas.ai (1)
 
@@ -2758,12 +2752,12 @@ Haszno Score: **73**/100
 
 ## SpeedlineHub (4)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
-- [Head of Affiliate (2)](https://haszno.com/hu/allasok/kulso/487036) – remote · **82**
-- [Head of Affiliate](https://haszno.com/hu/allasok/kulso/483596) – remote · **82**
-- [Senior Affiliate Manager](https://haszno.com/hu/allasok/kulso/469056) – remote · **82**
-- [Project Manager (Middle)](https://haszno.com/hu/allasok/kulso/168924) – remote · **76**
+- [Head of Affiliate (2)](https://haszno.com/hu/allasok/kulso/487036) – remote · **80**
+- [Head of Affiliate](https://haszno.com/hu/allasok/kulso/483596) – remote · **80**
+- [Senior Affiliate Manager](https://haszno.com/hu/allasok/kulso/469056) – remote · **80**
+- [Project Manager (Middle)](https://haszno.com/hu/allasok/kulso/168924) – remote · **74**
 
 ## Sporty Group (9)
 
@@ -4323,9 +4317,9 @@ Haszno Score: **69**/100
 
 ## Vendasta (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [VP of Sales, EU](https://haszno.com/hu/allasok/kulso/609641) – remote · **76**
+- [VP of Sales, EU](https://haszno.com/hu/allasok/kulso/609641) – remote · **73**
 
 ## VendueTech (3)
 
@@ -4503,9 +4497,9 @@ Haszno Score: **71**/100
 
 ## Virtuagym (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Business Development Representative (German speaking)](https://haszno.com/hu/allasok/kulso/680182) – remote · **73**
+- [Business Development Representative (German speaking)](https://haszno.com/hu/allasok/kulso/680182) – remote · **75**
 
 ## Virtuozzo (2)
 

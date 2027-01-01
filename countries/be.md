@@ -443,9 +443,9 @@ Haszno Score: **74**/100
 
 ## Veeam Software (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Senior Systems Engineer Belgium &amp; Luxembourg](https://haszno.com/hu/allasok/kulso/683781) – Belgium · remote · **80**
+- [Senior Systems Engineer Belgium &amp; Luxembourg](https://haszno.com/hu/allasok/kulso/683781) – Belgium · remote · **78**
 
 ## Veolia (1)
 

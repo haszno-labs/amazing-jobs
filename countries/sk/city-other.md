@@ -1,6 +1,6 @@
 # Other places – Többi település · Slovakia – Szlovákia
 
-1,729 open jobs
+1,730 open jobs
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -2068,8 +2068,9 @@
 - [Ekonomický pracovník/čka - oddelenie kontrolingu](https://haszno.com/hu/allasok/kulso/585452) – MBM-GROUP, a.s. – Oravská Jasenica · **79**
 - [Stavebný technik / inžinierska činnosť - asistent ( m/ž)](https://haszno.com/hu/allasok/kulso/590396) – MBM-GROUP, a.s. – Oravská Jasenica · **75**
 
-## Oravská Lesná (2)
+## Oravská Lesná (3)
 
+- [Zapisovač/ka lekcií v lyžiarskej škole (booker)](https://haszno.com/hu/allasok/kulso/834857) – 4K Sport s. r. o. – Orava Snow, Dancer, Oravská Lesná · **71** · 🆕
 - [Líder / Líderka výroby](https://haszno.com/hu/allasok/kulso/553744) – CRT ELECTRONIC s.r.o. – Oravská Lesná · **79**
 - [Administratívny pracovník / Administratívna pracovníčka vo výrobe](https://haszno.com/hu/allasok/kulso/557374) – CRT ELECTRONIC s.r.o. – Oravská Lesná · **79**
 

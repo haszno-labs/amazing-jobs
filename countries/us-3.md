@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-10,893 open jobs · 7,781 companies · Haszno Score 71/100 · 🆕 407 new in 24 h
+10,893 open jobs · 7,781 companies · Haszno Score 71/100 · 🆕 392 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -3562,13 +3562,13 @@ Haszno Score: **83**/100
 
 ## MaintainX (5)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Senior Project and Program Manager, Marketing Brand Creative](https://haszno.com/hu/allasok/kulso/652052) – United States · remote · **71**
 - [Principal Applied AI Engineer](https://haszno.com/hu/allasok/kulso/623727) – Austin, TX · **73**
 - [Inside Sales Representative - Enterprise](https://haszno.com/hu/allasok/kulso/602394) – United States · remote · **75**
 - [Mid-Market Account Executive](https://haszno.com/hu/allasok/kulso/602393) – United States · remote · **75**
-- [Principal Applied AI Engineer](https://haszno.com/hu/allasok/kulso/594836) – San Francisco, CA · **73**
+- [Principal Applied AI Engineer](https://haszno.com/hu/allasok/kulso/594836) – San Francisco, CA · **68**
 
 ## Majestic Steakhouse, LLC (1)
 
@@ -5658,7 +5658,7 @@ Haszno Score: **67**/100
 
 Haszno Score: **70**/100
 
-- [Sales Development Representative, Legal Solutions](https://haszno.com/hu/allasok/kulso/817603) – United States · **70** · 🆕
+- [Sales Development Representative, Legal Solutions](https://haszno.com/hu/allasok/kulso/817603) – United States · **70**
 
 ## MJ Cleaning Com., LLC (1)
 
@@ -5820,7 +5820,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **78**/100
 
-- [Sr. Engineer, LLM](https://haszno.com/hu/allasok/kulso/816152) – Austin, TX · **78** · 🆕
+- [Sr. Engineer, LLM](https://haszno.com/hu/allasok/kulso/816152) – Austin, TX · **78**
 
 ## Molina Healthcare (2)
 
@@ -8411,7 +8411,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **70**/100
 
-- [Ambient Air Business Development Manager](https://haszno.com/hu/allasok/kulso/817619) – United States · **70** · 🆕
+- [Ambient Air Business Development Manager](https://haszno.com/hu/allasok/kulso/817619) – United States · **70**
 
 ## Onward Rides (1)
 
@@ -11640,7 +11640,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **72**/100
 
-- [Manager, Partner Program](https://haszno.com/hu/allasok/kulso/817606) – United States · **75** · 🆕
+- [Manager, Partner Program](https://haszno.com/hu/allasok/kulso/817606) – United States · **75**
 - [Foreclosure Timeline Associate II](https://haszno.com/hu/allasok/kulso/657547) – United States · **68**
 
 ## Quicksilver Contracting Company (1)

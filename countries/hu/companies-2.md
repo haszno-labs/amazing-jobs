@@ -299,8 +299,8 @@ Haszno Score: **82**/100
 - [Univerzális tanácsadó-Vásárosnamény](https://haszno.com/hu/allasok/kulso/619618) – Vasarosnameny · **81**
 - [Vállalkozói ügyfélkapcsolati tanácsadó - Törökszentmiklós](https://haszno.com/hu/allasok/kulso/585213) – Törökszentmiklós · **81**
 - [Ügyfélforgalmi munkatárs - 1173 Budapest Ferihegyi út 93.](https://haszno.com/hu/allasok/kulso/585212) – Budapest · **81**
-- [Univerzális tanácsadó - Hajdúnánás](https://haszno.com/hu/allasok/kulso/575301) – Hajdúnánás · **81**
-- [Zalaegerszegi Contact Center ügyfélszolgálati tanácsadó](https://haszno.com/hu/allasok/kulso/575299) – Zalaegerszeg · **83**
+- [Univerzális tanácsadó - Hajdúnánás](https://haszno.com/hu/allasok/kulso/575301) – Hajdúnánás · **76**
+- [Zalaegerszegi Contact Center ügyfélszolgálati tanácsadó](https://haszno.com/hu/allasok/kulso/575299) – Zalaegerszeg · **78**
 - [Contact Center értékesítési és ügyfélszolgálati tanácsadó](https://haszno.com/hu/allasok/kulso/575290) – Budapest · **83**
 - [Vállalkozói ügyfélkapcsolati tanácsadó - Törökszentmiklós](https://haszno.com/hu/allasok/kulso/490932) – Torokszentmiklos · **83**
 - [Univerzális tanácsadó Pécs-Újmecsekaljai Fiók](https://haszno.com/hu/allasok/kulso/234106) – Pécs · **74**
@@ -1573,14 +1573,14 @@ Haszno Score: **75**/100
 
 ## SAP (15)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Development Expert](https://haszno.com/hu/allasok/kulso/829930) – Budapest · **80**
 - [AI Application Engineering Specialist](https://haszno.com/hu/allasok/kulso/829928) – Budapest · **80**
 - [Machine Learning Engineer - Cloud ERP Core Finance team](https://haszno.com/hu/allasok/kulso/817378) – Budapest · **82**
 - [Development Architect – LLM Proxy &amp; Agent Asset Registry](https://haszno.com/hu/allasok/kulso/810162) – Budapest · **76**
-- [AI Platform Engineer, ML Engineering — Site Reliability](https://haszno.com/hu/allasok/kulso/763855) – Budapest · **78**
-- [AI Platform Engineer Expert, ML Engineering — Development Platform](https://haszno.com/hu/allasok/kulso/763854) – Budapest · **78**
+- [AI Platform Engineer, ML Engineering — Site Reliability](https://haszno.com/hu/allasok/kulso/763855) – Budapest · **73**
+- [AI Platform Engineer Expert, ML Engineering — Development Platform](https://haszno.com/hu/allasok/kulso/763854) – Budapest · **73**
 - [Junior Android &amp; KMP Engineer – AI-Native (f/m/d)](https://haszno.com/hu/allasok/kulso/735378) – Budapest · **71**
 - [Senior AI Platform Engineer, ML Engineering — Development Platform](https://haszno.com/hu/allasok/kulso/713964) – Budapest · **73**
 - [Senior AI/Agentic Engineering Specialist in Quote-to-Cash 2](https://haszno.com/hu/allasok/kulso/675331) – Budapest · **69**
@@ -1653,13 +1653,13 @@ Haszno Score: **75**/100
 
 ## Schaeffler (8)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Szerszámkarbantartó](https://haszno.com/hu/allasok/kulso/820436) – Szombathely · **82** · 🆕
 - [Gépkezelő](https://haszno.com/hu/allasok/kulso/740930) – Szombathely · **77**
 - [Gépkezelő - E-mobility forgácsolás](https://haszno.com/hu/allasok/kulso/713970) – Szombathely · **77**
 - [Folyamattechnikus](https://haszno.com/hu/allasok/kulso/708711) – Debrecen · **79**
-- [PMT Intern](https://haszno.com/hu/allasok/kulso/698105) – Debrecen · **80**
+- [PMT Intern](https://haszno.com/hu/allasok/kulso/698105) – Debrecen · **75**
 - [Villamos karbantartó - Karbantartás területen](https://haszno.com/hu/allasok/kulso/696504) – Debrecen · **75**
 - [Business Controlling Professional](https://haszno.com/hu/allasok/kulso/654666) – Debrecen · **75**
 - [Anyagmozgató (belső logisztika)](https://haszno.com/hu/allasok/kulso/654663) – Szombathely · **77**

@@ -1,11 +1,12 @@
 # Country not given – Ország nincs megadva
 
-1,631 open jobs · 657 companies · Haszno Score 74/100 · 🆕 68 new in 24 h
+1,631 open jobs · 656 companies · Haszno Score 74/100 · 🆕 68 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (68)
 
+- [Project Lead Data- en Control Centers (IPM)](https://haszno.com/hu/allasok/kulso/834865) – TenneT · **68** · 🆕
 - [Senior Intelligent Automation Engineer-ServiceNow](https://haszno.com/hu/allasok/kulso/830994) – General Mills – Mumbai Metropolitan Region · **71** · 🆕
 - [Health Lab Test Results - Freelance Document Data Contributor](https://haszno.com/hu/allasok/kulso/831792) – Mindrift – Brazil, Canada, Germany, Indonesia, Ireland, Israel, Norway, Poland, Portugal, Spain, Switzerland, Turkey, United Arab Emirates, United Kingdom · **57** · 🆕
 - [Head of Sales B2B (m/w/d) – Mitglied der Geschäftsleitung](https://haszno.com/hu/allasok/kulso/831794) – Kruut GmbH – Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy Se · **78** · 🆕
@@ -45,7 +46,6 @@
 - [Security Proces Officer](https://haszno.com/hu/allasok/kulso/826982) – Royal KPN N.V. · **68** · 🆕
 - [Medewerker Klantbehoud &amp; Service](https://haszno.com/hu/allasok/kulso/826984) – Royal KPN N.V. · **70** · 🆕
 - [Customer Service Remote](https://haszno.com/hu/allasok/kulso/822628) – American Income Life Insurance Company – Canada, United States · **73** · 🆕
-- [Senior Conversion Copywriter, Growth](https://haszno.com/hu/allasok/kulso/822641) – Jerry – Canada, United States · **75** · 🆕
 - … 28 more, marked 🆕 in the company list (all parts)
 
 ## 2innovate (1)
@@ -107,9 +107,9 @@ Haszno Score: **76**/100
 
 ## Acunor (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Generative AI Engineer](https://haszno.com/hu/allasok/kulso/594835) – Dallas, TX · **70**
+- [Generative AI Engineer](https://haszno.com/hu/allasok/kulso/594835) – Dallas, TX · **65**
 
 ## Agfa (1)
 
@@ -227,14 +227,14 @@ Haszno Score: **70**/100
 
 ## Alpaca (21)
 
-Haszno Score: **83**/100
+Haszno Score: **82**/100
 
 - [People Programs Specialist](https://haszno.com/hu/allasok/kulso/820520) – Remote - EMEA · **96**
 - [Product Manager, Global Stocks Product Manager, Global Stocks (APAC)](https://haszno.com/hu/allasok/kulso/666405) – American Samoa, Australia, Bangladesh, Bhutan, British Indian Ocean Territory, Brunei Darussalam, Cambodia, China, Christmas Island, Cocos (Keeling) Islands, Fiji, French Polynesia, Guam, Hong Kong, I · **73**
 - [Account Executive - APAC](https://haszno.com/hu/allasok/kulso/652691) – Afghanistan, Armenia, Azerbaijan, Bahrain, Bangladesh, Bhutan, Brunei Darussalam, Cambodia, China, Georgia, Hong Kong, India, Indonesia, Iran, Iraq, Israel, Japan, Jordan, Kazakhstan, Kuwait, Kyrgyzst · **73**
 - [Account Executive - UK/Europe](https://haszno.com/hu/allasok/kulso/648635) – Remote - EMEA · **92**
 - [Third-Party Cyber Risk Specialist](https://haszno.com/hu/allasok/kulso/627621) – Remote - EMEA · **83**
-- [Senior Software Engineer (Onchain Architect) - Multimodal Clearing](https://haszno.com/hu/allasok/kulso/627620) – Remote - Europe or Remote America · **87**
+- [Senior Software Engineer (Onchain Architect) - Multimodal Clearing](https://haszno.com/hu/allasok/kulso/627620) – Remote - Europe or Remote America · **83**
 - [Senior Software Engineer - Financial Crimes](https://haszno.com/hu/allasok/kulso/627619) – Remote - Americas, Europe · **80**
 - [Senior Software Engineer – Developer Platform](https://haszno.com/hu/allasok/kulso/627618) – Remote - Europe, Americas · **79**
 - [Senior Software Engineer – Agent Experiences](https://haszno.com/hu/allasok/kulso/627617) – Remote - Americas, Europe · **75**
@@ -887,9 +887,9 @@ Haszno Score: **78**/100
 
 ## Cercina Studio (1)
 
-Haszno Score: **64**/100
+Haszno Score: **59**/100
 
-- [AI Engineer confirmé(e) (2 ans et +) – Agents IA et LLM](https://haszno.com/hu/allasok/kulso/623726) – Tunis, Tunisia · **64**
+- [AI Engineer confirmé(e) (2 ans et +) – Agents IA et LLM](https://haszno.com/hu/allasok/kulso/623726) – Tunis, Tunisia · **59**
 
 ## Cerence (2)
 
@@ -2179,12 +2179,6 @@ Haszno Score: **79**/100
 - [Produktmanager (m/w/d) Hardware](https://haszno.com/hu/allasok/kulso/637831) – Lahnau · **81**
 - [Product Owner (m/w/d) Hardware](https://haszno.com/hu/allasok/kulso/637830) – Lahnau · **77**
 
-## Janus Henderson Investors (1)
-
-Haszno Score: **66**/100
-
-- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/552213) – Denver, CO · **66**
-
 ## Jerry (2)
 
 Haszno Score: **72**/100
@@ -2204,7 +2198,7 @@ Haszno Score: **65**/100
 Haszno Score: **72**/100
 
 - [V101- Legal Executive Assistant](https://haszno.com/hu/allasok/kulso/827326) – Brazil, South Africa, United States · **77** · 🆕
-- [V105- Bilingual Pre-Litigation Legal Assistant](https://haszno.com/hu/allasok/kulso/817618) – Argentina, Colombia, El Salvador, Honduras, Mexico, Peru, United States · **77** · 🆕
+- [V105- Bilingual Pre-Litigation Legal Assistant](https://haszno.com/hu/allasok/kulso/817618) – Argentina, Colombia, El Salvador, Honduras, Mexico, Peru, United States · **77**
 - [V105 - Immigration Legal Assistant](https://haszno.com/hu/allasok/kulso/812956) – Argentina, Chile, Colombia, El Salvador, Honduras, Mexico, Peru, United States · **77**
 - [V101 - Legal Executive Assistant](https://haszno.com/hu/allasok/kulso/680051) – Brazil, South Africa, United States · **70**
 - [V105 - Legal Client Services Assistant](https://haszno.com/hu/allasok/kulso/662059) – Argentina, Chile, Colombia, El Salvador, Honduras, Mexico, Peru, United States · **70**
@@ -4240,9 +4234,9 @@ Haszno Score: **60**/100
 
 ## Tata Consultancy Services (4)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
-- [Gen AI Engineer](https://haszno.com/hu/allasok/kulso/763889) – Plano, TX · **76**
+- [Gen AI Engineer](https://haszno.com/hu/allasok/kulso/763889) – Plano, TX · **71**
 - [Engineer](https://haszno.com/hu/allasok/kulso/745504) – Pittsburgh, PA · **69**
 - [GenAI Engineer](https://haszno.com/hu/allasok/kulso/743704) – Newark, DE · **73**
 - [AI Engineer/Forward engineer](https://haszno.com/hu/allasok/kulso/686992) – Phoenix, AZ · **69**
@@ -4284,10 +4278,11 @@ Haszno Score: **73**/100
 
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/635315) – Greater Chennai Area · **73**
 
-## TenneT (57)
+## TenneT (58)
 
 Haszno Score: **62**/100
 
+- [Project Lead Data- en Control Centers (IPM)](https://haszno.com/hu/allasok/kulso/834865) · **68** · 🆕
 - [Account Manager](https://haszno.com/hu/allasok/kulso/815598) · **68**
 - [Site Manager](https://haszno.com/hu/allasok/kulso/763347) · **68**
 - [Adviseur aankoopbeleid woningen](https://haszno.com/hu/allasok/kulso/763346) · **68**
@@ -4445,15 +4440,15 @@ Haszno Score: **82**/100
 
 ## Tipico (7)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Filialleiter - gerne Quereinsteiger (m/w/d)](https://haszno.com/hu/allasok/kulso/757500) – Brandenburg · **78**
 - [Stellvertretende Filialleitung - gerne Quereinsteiger (m/w/d)](https://haszno.com/hu/allasok/kulso/757466) – Halle (Saale) · **78**
 - [Stellvertretende Filialleitung - gerne Quereinsteiger (m/w/d)](https://haszno.com/hu/allasok/kulso/757465) – Osnabrück · **78**
 - [Filialleiter - gerne Quereinsteiger (m/w/d)](https://haszno.com/hu/allasok/kulso/757464) – Halle (Saale) · **78**
-- [Stellvertretende Filialleitung - gerne Quereinsteiger (m/w/d)](https://haszno.com/hu/allasok/kulso/684205) – Halle (Saale) · **73**
-- [Stellvertretende Filialleitung - gerne Quereinsteiger (m/w/d)](https://haszno.com/hu/allasok/kulso/684204) – Osnabrück · **73**
-- [Filialleiter - gerne Quereinsteiger (m/w/d)](https://haszno.com/hu/allasok/kulso/684203) – Halle (Saale) · **73**
+- [Stellvertretende Filialleitung - gerne Quereinsteiger (m/w/d)](https://haszno.com/hu/allasok/kulso/684205) – Halle (Saale) · **71**
+- [Stellvertretende Filialleitung - gerne Quereinsteiger (m/w/d)](https://haszno.com/hu/allasok/kulso/684204) – Osnabrück · **71**
+- [Filialleiter - gerne Quereinsteiger (m/w/d)](https://haszno.com/hu/allasok/kulso/684203) – Halle (Saale) · **71**
 
 ## Toolbx (1)
 
@@ -4514,9 +4509,9 @@ Haszno Score: **65**/100
 
 ## TubeScience (1)
 
-Haszno Score: **91**/100
+Haszno Score: **88**/100
 
-- [Digital Ad Quality Analyst (AI-Assisted QC) \| Philippines based, Remote](https://haszno.com/hu/allasok/kulso/595353) – International Remote · **91**
+- [Digital Ad Quality Analyst (AI-Assisted QC) \| Philippines based, Remote](https://haszno.com/hu/allasok/kulso/595353) – International Remote · **88**
 
 ## Turing (1)
 
@@ -4643,9 +4638,9 @@ Haszno Score: **83**/100
 
 ## Venture Global LNG (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Principal, AI Engineer](https://haszno.com/hu/allasok/kulso/755384) – Arlington, VA · **73**
+- [Principal, AI Engineer](https://haszno.com/hu/allasok/kulso/755384) – Arlington, VA · **68**
 
 ## Veolia (2)
 

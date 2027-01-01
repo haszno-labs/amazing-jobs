@@ -6,6 +6,12 @@ All jobs by company – Minden állás cégek szerint · Slovakia – Szlovákia
 
 [1](companies.md) · **2** · [3](companies-3.md) · [4](companies-4.md) · [5](companies-5.md)
 
+## EL PATRON, s. r. o. (1)
+
+Haszno Score: **71**/100
+
+- [Kaderník/Kaderníčka](https://haszno.com/hu/allasok/kulso/758093) – Žilina · **71**
+
 ## EL-STRA s.r.o. (1)
 
 Haszno Score: **74**/100
@@ -3138,6 +3144,12 @@ Haszno Score: **80**/100
 Haszno Score: **79**/100
 
 - [Fyzioterapeut](https://haszno.com/hu/allasok/kulso/543298) – Pezinok · **79**
+
+## Healthy 33 s. r. o. (1)
+
+Haszno Score: **67**/100
+
+- [UGO Fresh Bar - brigáda (dlhodobá spolupráca) – OC Aupark Košice (pracovník rýchleho občerstvenia)](https://haszno.com/hu/allasok/kulso/834858) – Aupark Shopping Center, Námestie osloboditeľov, Staré Mesto · **67** · 🆕
 
 ## HECHT SK, spol. s r.o. (4)
 

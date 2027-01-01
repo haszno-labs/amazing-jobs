@@ -1,16 +1,15 @@
 # Indonesia – Indonézia
 
-21 open jobs · 13 companies · Haszno Score 74/100 · 🆕 5 new in 24 h
+21 open jobs · 13 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [Product Engineer - AI Finance](https://haszno.com/hu/allasok/kulso/822526) – Bjak – Indonesia · **80** · 🆕
 - [Product Manager - AI Investing](https://haszno.com/hu/allasok/kulso/822573) – Bjak – Indonesia · **80** · 🆕
 - [Lead Software Engineer](https://haszno.com/hu/allasok/kulso/822635) – Bjak – Indonesia · **80** · 🆕
 - [Product Manager - AI Finance](https://haszno.com/hu/allasok/kulso/822681) – Bjak – Indonesia · **80** · 🆕
-- [Head of Tiktok - Ecommerce](https://haszno.com/hu/allasok/kulso/817616) – Lux Decor Collection – Indonesia · **77** · 🆕
 
 ## AccorHotel (1)
 
@@ -51,7 +50,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **77**/100
 
-- [Head of Tiktok - Ecommerce](https://haszno.com/hu/allasok/kulso/817616) – Indonesia · **77** · 🆕
+- [Head of Tiktok - Ecommerce](https://haszno.com/hu/allasok/kulso/817616) – Indonesia · **77**
 
 ## Maker Lab (1)
 

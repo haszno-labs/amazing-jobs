@@ -1,8 +1,13 @@
 # Logistics – Logisztika · Slovakia – Szlovákia
 
-150 open jobs · 109 companies · Haszno Score 75/100
+152 open jobs · 109 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+
+- [Fleet Services Specialist s nemeckým jazykom](https://haszno.com/hu/allasok/kulso/834856) – Talent Solutions, s.r.o. – Bratislava · **86** · 🆕
+- [Warehouse Worker / Forklift Operator with a valid forklift licence – salary 1685€ Brutto](https://haszno.com/hu/allasok/kulso/834850) – WHC Slovakia s.r.o. – Trnava · **88** · 🆕
 
 ## 108 REAL ESTATE Slovakia s. r. o. (2)
 
@@ -567,10 +572,11 @@ Haszno Score: **55**/100
 
 - [Vodič kamionu s návesom posuvna podlaha, jazdime len SK](https://haszno.com/hu/allasok/kulso/592827) – Banskobystrický kraj · **55**
 
-## Talent Solutions, s.r.o. (1)
+## Talent Solutions, s.r.o. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **84**/100
 
+- [Fleet Services Specialist s nemeckým jazykom](https://haszno.com/hu/allasok/kulso/834856) – Bratislava · **86** · 🆕
 - [Fleet Services Specialist s nemeckým jazykom](https://haszno.com/hu/allasok/kulso/579389) – Bratislava · **81**
 
 ## TB transport s.r.o. (1)
@@ -663,10 +669,11 @@ Haszno Score: **68**/100
 
 - [Interim Purchasing &amp; Logistics Lead](https://haszno.com/hu/allasok/kulso/658716) – Banska Bystrica · **68**
 
-## WHC Slovakia s.r.o. (1)
+## WHC Slovakia s.r.o. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **85**/100
 
+- [Warehouse Worker / Forklift Operator with a valid forklift licence – salary 1685€ Brutto](https://haszno.com/hu/allasok/kulso/834850) – Trnava · **88** · 🆕
 - [Asset manager -industriálne a logistické nehnuteľnosti](https://haszno.com/hu/allasok/kulso/566293) – Bratislava · **81**
 
 ## WINFER spol. s r.o. (1)

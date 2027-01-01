@@ -266,9 +266,9 @@ Haszno Score: **70**/100
 
 ## Distro (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Sales-Driven Personal Assistant (Freelance)](https://haszno.com/hu/allasok/kulso/683776) – Poland · remote · **80**
+- [Sales-Driven Personal Assistant (Freelance)](https://haszno.com/hu/allasok/kulso/683776) – Poland · remote · **78**
 
 ## Docplanner (5)
 

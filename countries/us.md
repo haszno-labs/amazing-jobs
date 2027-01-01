@@ -1,12 +1,12 @@
 # United States – Egyesült Államok
 
-10,893 open jobs · 7,781 companies · Haszno Score 71/100 · 🆕 407 new in 24 h
+10,893 open jobs · 7,781 companies · Haszno Score 71/100 · 🆕 392 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **#–D** · [D–K](us-2.md) · [K–R](us-3.md) · [R–Z](us-4.md) · [Z](us-5.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (407)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (392)
 
 - [Senior SEO Specialist](https://haszno.com/hu/allasok/kulso/831746) – DecisionPoint Corporation – United States · **75** · 🆕
 - [Patient Champion - Student Applicants!](https://haszno.com/hu/allasok/kulso/831748) – Grapefruit Health – United States · **70** · 🆕
@@ -48,7 +48,7 @@
 - [Electrical Sr. Designer](https://haszno.com/hu/allasok/kulso/831779) – Leidos – United States · **77** · 🆕
 - [Sr. Manager, Global Presource Sourcing](https://haszno.com/hu/allasok/kulso/831780) – Cardinal Health – United States · **77** · 🆕
 - [Technical SEO Specialist](https://haszno.com/hu/allasok/kulso/831783) – DecisionPoint Corporation – United States · **75** · 🆕
-- … 367 more, marked 🆕 in the company list (all parts)
+- … 352 more, marked 🆕 in the company list (all parts)
 
 ## 1M LLC (1)
 
@@ -1199,7 +1199,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **77**/100
 
-- [Construction Administrator Project Coordinator, Data Centers, Remote (U.S.)](https://haszno.com/hu/allasok/kulso/817617) – United States · **77** · 🆕
+- [Construction Administrator Project Coordinator, Data Centers, Remote (U.S.)](https://haszno.com/hu/allasok/kulso/817617) – United States · **77**
 - [Sr. Transmission Engineer - U.S Remote](https://haszno.com/hu/allasok/kulso/784228) – United States · **77**
 - [Information Management Manager - Data Centers - Remote (U.S.)](https://haszno.com/hu/allasok/kulso/771737) – United States · **77**
 - [Digital Infrastructure Project Manager](https://haszno.com/hu/allasok/kulso/771646) – United States · **77**
@@ -10750,7 +10750,7 @@ Haszno Score: **72**/100
 Haszno Score: **73**/100
 
 - [Cyber Claims Specialist](https://haszno.com/hu/allasok/kulso/827449) – United States · **73** · 🆕
-- [Concierge Specialist](https://haszno.com/hu/allasok/kulso/817600) – United States · **73** · 🆕
+- [Concierge Specialist](https://haszno.com/hu/allasok/kulso/817600) – United States · **73**
 
 ## Cowley Ranch Livestock Partnership Ltd. (1)
 
@@ -10936,9 +10936,9 @@ Haszno Score: **74**/100
 
 ## Crexi (1)
 
-Haszno Score: **68**/100
+Haszno Score: **63**/100
 
-- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/579192) – Los Angeles, CA · remote · **68**
+- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/579192) – Los Angeles, CA · remote · **63**
 
 ## CRGP (1)
 

@@ -1707,9 +1707,9 @@ Haszno Score: **76**/100
 
 ## Boseg Trade Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **66**/100
 
-- [Kereskedelmi munkatárs](https://haszno.com/hu/allasok/kulso/254376) – Miskolc · **70**
+- [Kereskedelmi munkatárs](https://haszno.com/hu/allasok/kulso/254376) – Miskolc · **66**
 
 ## Boss Hungaria Kft. (1)
 
@@ -1811,12 +1811,12 @@ Haszno Score: **74**/100
 
 ## Budapest Fovaros Kormanyhivatala (9)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [Műemlékfelügyelő](https://haszno.com/hu/allasok/kulso/750308) – Budapest · **85**
 - [Nemesfémellenőr](https://haszno.com/hu/allasok/kulso/741017) – Budapest · **80**
 - [Közlekedési (útügyi hatósági) szakügyintéző](https://haszno.com/hu/allasok/kulso/589096) – Budapest · **83**
-- [Kormányablak ügyintéző](https://haszno.com/hu/allasok/kulso/539826) – Budapest · **78**
+- [Kormányablak ügyintéző](https://haszno.com/hu/allasok/kulso/539826) – Budapest · **73**
 - [Információszabadsági jogi szakügyintéző](https://haszno.com/hu/allasok/kulso/499334) – Budapest · **80**
 - [Közbeszerzési és beszerzési osztályvezető](https://haszno.com/hu/allasok/kulso/467543) – Budapest · **80**
 - [Piacfelügyeleti ügyintéző](https://haszno.com/hu/allasok/kulso/459063) – Budapest · **75**
@@ -3573,10 +3573,10 @@ Haszno Score: **87**/100
 
 ## Egri Tankerületi Központ (2)
 
-Haszno Score: **74**/100
+Haszno Score: **71**/100
 
 - [2 fő gyógypedagógus](https://haszno.com/hu/allasok/kulso/748546) – Eger · **72**
-- [karbantartó](https://haszno.com/hu/allasok/kulso/623737) – Eger · **75**
+- [karbantartó](https://haszno.com/hu/allasok/kulso/623737) – Eger · **70**
 
 ## Ekisz Kft. (1)
 
@@ -5101,13 +5101,13 @@ Haszno Score: **80**/100
 
 ## Győri Tankerületi Központ (5)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [gazdasági ügyintéző](https://haszno.com/hu/allasok/kulso/671714) – Győr · **77**
 - [tanító - magyar műveltségterülettel](https://haszno.com/hu/allasok/kulso/641177) – Győr · **67**
 - [Karbantartó - gondnok](https://haszno.com/hu/allasok/kulso/635859) – Sopron · **77**
 - [iskolapszichológus](https://haszno.com/hu/allasok/kulso/579447) – Győr · **77**
-- [Karbantartó - gondnok](https://haszno.com/hu/allasok/kulso/539294) – Csorna · **77**
+- [Karbantartó - gondnok](https://haszno.com/hu/allasok/kulso/539294) – Csorna · **72**
 
 ## Győrladaméri Kismanó Bölcsőde (1)
 
@@ -7769,7 +7769,7 @@ Haszno Score: **89**/100
 - [Pályamunkás](https://haszno.com/hu/allasok/kulso/761045) – Debrecen · **92**
 - [HÉV forgalomirányító tanuló](https://haszno.com/hu/allasok/kulso/761034) – Budapest · **92**
 - [Forgalmi munkatárs](https://haszno.com/hu/allasok/kulso/659330) – Budapest · **85**
-- [Forgalomirányító munkatárs](https://haszno.com/hu/allasok/kulso/623667) – Budapest · **85**
+- [Forgalomirányító munkatárs](https://haszno.com/hu/allasok/kulso/623667) – Budapest · **80**
 
 ## Mav Palyamukodtetesi Zrt. (28)
 

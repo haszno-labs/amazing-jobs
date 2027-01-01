@@ -489,7 +489,7 @@
 
 ## Csorna (1)
 
-- [Karbantartó - gondnok](https://haszno.com/hu/allasok/kulso/539294) – Győri Tankerületi Központ – Csorna · **77**
+- [Karbantartó - gondnok](https://haszno.com/hu/allasok/kulso/539294) – Győri Tankerületi Központ – Csorna · **72**
 
 ## Csömör (4)
 
@@ -891,7 +891,7 @@
 ## Hajdúnánás (2)
 
 - [Területi képviselő (Hajdúnánás)](https://haszno.com/hu/allasok/kulso/823262) – IKR Agrár Kft. – Hajdunanas · **78**
-- [Univerzális tanácsadó - Hajdúnánás](https://haszno.com/hu/allasok/kulso/575301) – Otp Bank Nyrt. – Hajdúnánás · **81**
+- [Univerzális tanácsadó - Hajdúnánás](https://haszno.com/hu/allasok/kulso/575301) – Otp Bank Nyrt. – Hajdúnánás · **76**
 
 ## Hajdusamson (2)
 

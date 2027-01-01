@@ -465,13 +465,13 @@ Haszno Score: **70**/100
 
 ## MÁV Felépítménykarbantartó és Gépjavító Kft. (5)
 
-Haszno Score: **89**/100
+Haszno Score: **88**/100
 
 - [Működéstámogató](https://haszno.com/hu/allasok/kulso/827503) – Fót · **92**
 - [Pályamunkás](https://haszno.com/hu/allasok/kulso/761045) – Debrecen · **92**
 - [HÉV forgalomirányító tanuló](https://haszno.com/hu/allasok/kulso/761034) – Budapest · **92**
 - [Forgalmi munkatárs](https://haszno.com/hu/allasok/kulso/659330) – Budapest · **85**
-- [Forgalomirányító munkatárs](https://haszno.com/hu/allasok/kulso/623667) – Budapest · **85**
+- [Forgalomirányító munkatárs](https://haszno.com/hu/allasok/kulso/623667) – Budapest · **80**
 
 ## Mav Palyamukodtetesi Zrt. (4)
 
@@ -644,9 +644,9 @@ Haszno Score: **80**/100
 
 ## Schaeffler (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [PMT Intern](https://haszno.com/hu/allasok/kulso/698105) – Debrecen · **80**
+- [PMT Intern](https://haszno.com/hu/allasok/kulso/698105) – Debrecen · **75**
 
 ## Schmitt + Meissner GmbH (2)
 

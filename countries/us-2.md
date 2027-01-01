@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-10,893 open jobs · 7,781 companies · Haszno Score 71/100 · 🆕 407 new in 24 h
+10,893 open jobs · 7,781 companies · Haszno Score 71/100 · 🆕 392 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -2467,7 +2467,7 @@ Haszno Score: **75**/100
 - [Customer Service Associate Specialist](https://haszno.com/hu/allasok/kulso/831884) – United States · **77** · 🆕
 - [Senior Utilization Review Denials RN](https://haszno.com/hu/allasok/kulso/827441) – United States · **77** · 🆕
 - [Manager, Client Coding Integration](https://haszno.com/hu/allasok/kulso/827387) – United States · **77** · 🆕
-- [Senior Executive Assistant](https://haszno.com/hu/allasok/kulso/817608) – United States · **77** · 🆕
+- [Senior Executive Assistant](https://haszno.com/hu/allasok/kulso/817608) – United States · **77**
 - [Lead Program Manager, HR Compliance](https://haszno.com/hu/allasok/kulso/813062) – United States · **77**
 - [Utilization Review RN](https://haszno.com/hu/allasok/kulso/707436) – United States · **72**
 - [VP, Strategy](https://haszno.com/hu/allasok/kulso/671095) – United States · **70**
@@ -3033,10 +3033,10 @@ Haszno Score: **75**/100
 
 ## Evlo AI (5)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [LLM / GenAI Engineer](https://haszno.com/hu/allasok/kulso/810177) – Boston, MA · **80**
-- [LLM / GenAI Engineer](https://haszno.com/hu/allasok/kulso/763887) – Austin, TX · **80**
+- [LLM / GenAI Engineer](https://haszno.com/hu/allasok/kulso/763887) – Austin, TX · **75**
 - [LLM / GenAI Engineer](https://haszno.com/hu/allasok/kulso/687509) – Chicago, IL · **75**
 - [Machine Learning Engineer](https://haszno.com/hu/allasok/kulso/682464) – Boston, MA · **73**
 - [LLM / GenAI Engineer](https://haszno.com/hu/allasok/kulso/623724) – Boston, MA · **75**
@@ -5433,7 +5433,7 @@ Haszno Score: **78**/100
 - [Training Accreditation and Governance Specialist](https://haszno.com/hu/allasok/kulso/827444) – United States · **80** · 🆕
 - [Sr Services Manager - Field Svc &amp; Technical Advising](https://haszno.com/hu/allasok/kulso/827438) – United States · **80** · 🆕
 - [GSI Portfolio Quality Leader](https://haszno.com/hu/allasok/kulso/827376) – United States · **80** · 🆕
-- [Field Engineering Intern 2027-2](https://haszno.com/hu/allasok/kulso/817607) – United States · **80** · 🆕
+- [Field Engineering Intern 2027-2](https://haszno.com/hu/allasok/kulso/817607) – United States · **80**
 - [Global Enterprise Marketing Manager](https://haszno.com/hu/allasok/kulso/813105) – United States · **80**
 - [Lead Application Engineer](https://haszno.com/hu/allasok/kulso/813104) – United States · **80**
 - [Senior Application Engineer](https://haszno.com/hu/allasok/kulso/813103) – United States · **80**

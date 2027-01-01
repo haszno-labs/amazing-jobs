@@ -1,10 +1,10 @@
 # Canada – Kanada
 
-395 open jobs · 236 companies · Haszno Score 72/100 · 🆕 27 new in 24 h
+393 open jobs · 236 companies · Haszno Score 72/100 · 🆕 26 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (27)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (26)
 
 - [Applied Scientist II - Advertiser Optimization](https://haszno.com/hu/allasok/kulso/833539) – Instacart – Canada · remote · **80** · 🆕
 - [GRC Analyst](https://haszno.com/hu/allasok/kulso/831775) – Kaltura – Canada · **70** · 🆕
@@ -32,7 +32,6 @@
 - [ERP Implementation Consultant, SAP Business One (Bilingual)](https://haszno.com/hu/allasok/kulso/822674) – Vision33 – Canada · **70** · 🆕
 - [Software Engineering Manager, Insurance (Hands-On) - Canada](https://haszno.com/hu/allasok/kulso/824316) – NerdWallet – Canada · remote · **76** · 🆕
 - [Spécialiste IA et automatisation de processus](https://haszno.com/hu/allasok/kulso/818342) – EXFO – Québec, Quebec, Canada · **71** · 🆕
-- [Fullstack Software Engineer](https://haszno.com/hu/allasok/kulso/817614) – Cardata – Canada · **70** · 🆕
 
 ## 3Y Health (3)
 
@@ -278,7 +277,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **70**/100
 
-- [Fullstack Software Engineer](https://haszno.com/hu/allasok/kulso/817614) – Canada · **70** · 🆕
+- [Fullstack Software Engineer](https://haszno.com/hu/allasok/kulso/817614) – Canada · **70**
 
 ## CBI Home Health (1)
 
@@ -1039,13 +1038,12 @@ Haszno Score: **69**/100
 
 - [L3 Technical Support Engineer - Enterprise Networking &amp; AV Solution](https://haszno.com/hu/allasok/kulso/630765) – Canada · remote · **69**
 
-## Newfold Digital (3)
+## Newfold Digital (2)
 
-Haszno Score: **74**/100
+Haszno Score: **79**/100
 
 - [Lead AI Back-End Engineer](https://haszno.com/hu/allasok/kulso/827400) – Canada · **77** · 🆕
 - [Senior Software Engineer - AI](https://haszno.com/hu/allasok/kulso/789103) – Greater Toronto Area, Canada · **80**
-- [Senior Software Engineer - AI](https://haszno.com/hu/allasok/kulso/552205) – Québec, Quebec, Canada · **65**
 
 ## Newfoundland Capital Corporation Limited (1)
 
@@ -1279,9 +1277,9 @@ Haszno Score: **73**/100
 
 ## Softchoice (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Sr. AI Engineer](https://haszno.com/hu/allasok/kulso/763894) – Greater Toronto Area, Canada · **73**
+- [Sr. AI Engineer](https://haszno.com/hu/allasok/kulso/763894) – Greater Toronto Area, Canada · **68**
 
 ## Sonatype (1)
 
@@ -1379,7 +1377,7 @@ Haszno Score: **69**/100
 - [Account Executive](https://haszno.com/hu/allasok/kulso/742050) – Canada · remote · **69**
 - [Customer Success Manager](https://haszno.com/hu/allasok/kulso/742043) – Canada · remote · **69**
 
-## Thomson Reuters (7)
+## Thomson Reuters (6)
 
 Haszno Score: **74**/100
 
@@ -1388,7 +1386,6 @@ Haszno Score: **74**/100
 - [Software Engineer](https://haszno.com/hu/allasok/kulso/663830) – Toronto, Ontario, Canada · **73**
 - [Staff Software Engineer - AI](https://haszno.com/hu/allasok/kulso/663826) – Toronto, Ontario, Canada · **73**
 - [Senior Software Engineer AI](https://haszno.com/hu/allasok/kulso/662698) – Toronto, Ontario, Canada · **75**
-- [Lead Software Engineer – Applied AI- (FDE)](https://haszno.com/hu/allasok/kulso/623047) – Toronto, Ontario, Canada · **72**
 - [Staff Software Engineer - AI I](https://haszno.com/hu/allasok/kulso/610167) – Toronto, Ontario, Canada · **73**
 
 ## Thrive (1)

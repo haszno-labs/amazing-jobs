@@ -1,11 +1,13 @@
 # Portugal – Portugália
 
-77 open jobs · 48 companies · Haszno Score 74/100 · 🆕 12 new in 24 h
+79 open jobs · 48 companies · Haszno Score 74/100 · 🆕 14 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
 
+- [Digital Operations Center Engineer](https://haszno.com/hu/allasok/kulso/834859) – EDP S.A. – Portugalia · **76** · 🆕
+- [Networks Planning &amp; Projects Electrician (Santa Maria da…](https://haszno.com/hu/allasok/kulso/834860) – EDP S.A. – Portugalia · **76** · 🆕
 - [Deal Desk Specialist](https://haszno.com/hu/allasok/kulso/831765) – Bitsight – Portugal · **75** · 🆕
 - [Senior Java Backend Engineer \| Remote](https://haszno.com/hu/allasok/kulso/831777) – Grupo Data – Portugal · **70** · 🆕
 - [Payroll Portugal, Senior Associate (with SAP)](https://haszno.com/hu/allasok/kulso/831807) – Strada – Portugal · **80** · 🆕
@@ -127,10 +129,12 @@ Haszno Score: **68**/100
 
 - [Automation AI Engineer Expert](https://haszno.com/hu/allasok/kulso/653391) – Lisbon, Portugal · **68**
 
-## EDP S.A. (6)
+## EDP S.A. (8)
 
-Haszno Score: **73**/100
+Haszno Score: **74**/100
 
+- [Networks Planning &amp; Projects Electrician (Santa Maria da…](https://haszno.com/hu/allasok/kulso/834860) – Portugalia · **76** · 🆕
+- [Digital Operations Center Engineer](https://haszno.com/hu/allasok/kulso/834859) – Portugalia · **76** · 🆕
 - [Product &amp; Portfolio Development Analyst](https://haszno.com/hu/allasok/kulso/680707) – Portugalia · **76**
 - [Product &amp; Portfolio Development Senior Specialist](https://haszno.com/hu/allasok/kulso/680705) – Portugalia · **74**
 - [Electrical Distribution Network Engineer](https://haszno.com/hu/allasok/kulso/645450) – Portugalia · **69**
@@ -303,9 +307,9 @@ Haszno Score: **77**/100
 
 ## TAP Air Portugal (4)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
-- [TAP - FLIGHT OPERATIONS TRAINING COMPLIANCE &amp; QUALITY…](https://haszno.com/hu/allasok/kulso/723827) – Portugalia · **66**
+- [TAP - FLIGHT OPERATIONS TRAINING COMPLIANCE &amp; QUALITY…](https://haszno.com/hu/allasok/kulso/723827) – Portugalia · **61**
 - [TAP - Técnico de Manutenção de Aeronaves - Faro](https://haszno.com/hu/allasok/kulso/608856) – Portugalia · **74**
 - [TAP - Técnico de Manutenção Simuladores - LISBOA](https://haszno.com/hu/allasok/kulso/557330) – Portugalia · **71**
 - [TAP - Técnico de Manutenção Simuladores - TIRES](https://haszno.com/hu/allasok/kulso/557325) – Portugalia · **69**

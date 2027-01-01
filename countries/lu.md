@@ -1,11 +1,15 @@
 # Luxembourg – Luxemburg
 
-164 open jobs · 17 companies · Haszno Score 75/100 · 🆕 6 new in 24 h
+168 open jobs · 17 companies · Haszno Score 75/100 · 🆕 10 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
+- [INTERNSHIP Finance\: Analysis &amp; Planning (Starting from…](https://haszno.com/hu/allasok/kulso/834861) – Ferrero International S.A. – Luxemburg · **78** · 🆕
+- [INTERNSHIP Project Coordination &amp; Supplier Risk Management…](https://haszno.com/hu/allasok/kulso/834862) – Ferrero International S.A. – Luxemburg · **78** · 🆕
+- [Transfer Pricing Specialist](https://haszno.com/hu/allasok/kulso/834863) – Ferrero International S.A. – Luxemburg · **78** · 🆕
+- [Region Africa &amp; Levante Controller (12 months fixed-term…](https://haszno.com/hu/allasok/kulso/834864) – Ferrero International S.A. – Luxemburg · **78** · 🆕
 - [Audit &amp; Investment Fund Manager](https://haszno.com/hu/allasok/kulso/820582) – Talent Quanta – Luxemburg · **78** · 🆕
 - [Media Relations Specialist](https://haszno.com/hu/allasok/kulso/820583) – Ferrero International S.A. – Luxemburg · **78** · 🆕
 - [Lead Senior Backend Software Engineer](https://haszno.com/hu/allasok/kulso/820584) – Talent Quanta – Luxemburg · **78** · 🆕
@@ -108,10 +112,14 @@ Haszno Score: **78**/100
 - [Senior Account Executive](https://haszno.com/hu/allasok/kulso/662725) – Luxemburg · **78**
 - [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/662724) – Luxemburg · **78**
 
-## Ferrero International S.A. (35)
+## Ferrero International S.A. (39)
 
 Haszno Score: **75**/100
 
+- [Region Africa &amp; Levante Controller (12 months fixed-term…](https://haszno.com/hu/allasok/kulso/834864) – Luxemburg · **78** · 🆕
+- [Transfer Pricing Specialist](https://haszno.com/hu/allasok/kulso/834863) – Luxemburg · **78** · 🆕
+- [INTERNSHIP Project Coordination &amp; Supplier Risk Management…](https://haszno.com/hu/allasok/kulso/834862) – Luxemburg · **78** · 🆕
+- [INTERNSHIP Finance\: Analysis &amp; Planning (Starting from…](https://haszno.com/hu/allasok/kulso/834861) – Luxemburg · **78** · 🆕
 - [Group Customs](https://haszno.com/hu/allasok/kulso/820594) – Luxemburg · **78** · 🆕
 - [Media Relations Specialist](https://haszno.com/hu/allasok/kulso/820583) – Luxemburg · **78** · 🆕
 - [FSQ Lead Auditor](https://haszno.com/hu/allasok/kulso/815596) – Luxemburg · **78**

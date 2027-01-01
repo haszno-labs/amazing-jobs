@@ -1815,9 +1815,9 @@ Haszno Score: **68**/100
 
 ## Chubb (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/594838) – London, England, UK · **73**
+- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/594838) – London, England, UK · **68**
 
 ## Churchill Howard Limited (1)
 
@@ -2741,9 +2741,9 @@ Haszno Score: **74**/100
 
 ## Elevenlabs (3)
 
-Haszno Score: **89**/100
+Haszno Score: **88**/100
 
-- [Site Reliability Engineer](https://haszno.com/hu/allasok/kulso/518876) – United Kingdom · remote · **86**
+- [Site Reliability Engineer](https://haszno.com/hu/allasok/kulso/518876) – United Kingdom · remote · **83**
 - [Safety Engineer (Backend Leaning)](https://haszno.com/hu/allasok/kulso/518875) – United Kingdom · remote · **90**
 - [Data Engineer](https://haszno.com/hu/allasok/kulso/518866) – United Kingdom · remote · **90**
 
@@ -5710,10 +5710,10 @@ Haszno Score: **69**/100
 
 ## Mode 3 Executive Search Ltd (2)
 
-Haszno Score: **84**/100
+Haszno Score: **81**/100
 
-- [Marketing Manager - Freight Forwarding](https://haszno.com/hu/allasok/kulso/549303) – Chadwell Heath · **84**
-- [Marketing Manager - Freight Forwarding](https://haszno.com/hu/allasok/kulso/549302) – Manchester · **84**
+- [Marketing Manager - Freight Forwarding](https://haszno.com/hu/allasok/kulso/549303) – Chadwell Heath · **81**
+- [Marketing Manager - Freight Forwarding](https://haszno.com/hu/allasok/kulso/549302) – Manchester · **81**
 
 ## Modern Executive Solutions (1)
 
@@ -7025,9 +7025,9 @@ Haszno Score: **77**/100
 
 ## Protective Life (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [JR and SR AI Developer](https://haszno.com/hu/allasok/kulso/694920) – Greater Birmingham, Alabama Area · **78**
+- [JR and SR AI Developer](https://haszno.com/hu/allasok/kulso/694920) – Greater Birmingham, Alabama Area · **73**
 
 ## Provit Recruitment (2)
 

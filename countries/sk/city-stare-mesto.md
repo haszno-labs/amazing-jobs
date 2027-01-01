@@ -1,8 +1,12 @@
 # Staré Mesto · Slovakia – Szlovákia
 
-36 open jobs · 31 companies · Haszno Score 72/100
+37 open jobs · 32 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [UGO Fresh Bar - brigáda (dlhodobá spolupráca) – OC Aupark Košice (pracovník rýchleho občerstvenia)](https://haszno.com/hu/allasok/kulso/834858) – Healthy 33 s. r. o. – Aupark Shopping Center, Námestie osloboditeľov, Staré Mesto · **67** · 🆕
 
 ## Advokátska kancelária Kucek &amp; Partners, s.r.o. (1)
 
@@ -93,6 +97,12 @@ Haszno Score: **84**/100
 Haszno Score: **70**/100
 
 - [Seniorný interiérový architekt / Seniorná interiérová architektka](https://haszno.com/hu/allasok/kulso/591904) – Čulenova 5, Staré Mesto · **70**
+
+## Healthy 33 s. r. o. (1)
+
+Haszno Score: **67**/100
+
+- [UGO Fresh Bar - brigáda (dlhodobá spolupráca) – OC Aupark Košice (pracovník rýchleho občerstvenia)](https://haszno.com/hu/allasok/kulso/834858) – Aupark Shopping Center, Námestie osloboditeľov, Staré Mesto · **67** · 🆕
 
 ## Hodinářství Bechyně s.r.o., organizačná zložka (2)
 

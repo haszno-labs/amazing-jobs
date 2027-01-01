@@ -1,11 +1,15 @@
 # Trnava · Slovakia – Szlovákia
 
-280 open jobs · 151 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+284 open jobs · 151 companies · Haszno Score 74/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [Operater/ka u proizvodnji – rad u tri smene ili vikend smena](https://haszno.com/hu/allasok/kulso/834851) – WHC Slovakia s.r.o. – Trnava · **84** · 🆕
+- [Warehouse Worker / Forklift Operator with a valid forklift licence – salary 1685€ Brutto](https://haszno.com/hu/allasok/kulso/834850) – WHC Slovakia s.r.o. – Trnava · **88** · 🆕
+- [Operator/Operator Wanita Produksi – Bekerja dalam Tiga Shift](https://haszno.com/hu/allasok/kulso/834849) – WHC Slovakia s.r.o. – Trnava · **86** · 🆕
+- [Operator sa Produksyon – Trabaho sa Tatlong Shift](https://haszno.com/hu/allasok/kulso/834848) – WHC Slovakia s.r.o. – Trnava · **86** · 🆕
 - [Majster presnosti! Hľadáme parťáka na CNC. Pridaj sa k našej výrobe v ZF](https://haszno.com/hu/allasok/kulso/826890) – ZF – Strojárenská 2, Trnava · **78** · 🆕
 
 ## 1.day s.r.o. (2)
@@ -966,10 +970,14 @@ Haszno Score: **68**/100
 
 - [Vodič nákladného vozidla](https://haszno.com/hu/allasok/kulso/588373) – Trnava · **68**
 
-## WHC Slovakia s.r.o. (8)
+## WHC Slovakia s.r.o. (12)
 
-Haszno Score: **79**/100
+Haszno Score: **81**/100
 
+- [Operater/ka u proizvodnji – rad u tri smene ili vikend smena](https://haszno.com/hu/allasok/kulso/834851) – Trnava · **84** · 🆕
+- [Warehouse Worker / Forklift Operator with a valid forklift licence – salary 1685€ Brutto](https://haszno.com/hu/allasok/kulso/834850) – Trnava · **88** · 🆕
+- [Operator/Operator Wanita Produksi – Bekerja dalam Tiga Shift](https://haszno.com/hu/allasok/kulso/834849) – Trnava · **86** · 🆕
+- [Operator sa Produksyon – Trabaho sa Tatlong Shift](https://haszno.com/hu/allasok/kulso/834848) – Trnava · **86** · 🆕
 - [Stabilná práca vo výrobe 1 735 € /900 € nástupný bonus Nástup priamo do kmeňa](https://haszno.com/hu/allasok/kulso/588279) – Trnava · **72**
 - [Elektromechanik/čka - Údržbár/ka denné zmeny mzda od 1880€ brutto a 13. plat](https://haszno.com/hu/allasok/kulso/585292) – Trnava · **77**
 - [Špecialista/ka operatívy](https://haszno.com/hu/allasok/kulso/584525) – Trnava · **81**

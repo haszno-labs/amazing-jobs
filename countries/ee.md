@@ -1,11 +1,12 @@
 # Estonia – Észtország
 
-1,033 open jobs · 343 companies · Haszno Score 58/100 · 🆕 3 new in 24 h
+1,034 open jobs · 343 companies · Haszno Score 58/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Piiriüleste teenuste nõunik](https://haszno.com/hu/allasok/kulso/834847) – Majandus- ja Kommunikatsiooniministeerium – Tallinn · **64** · 🆕
 - [Sotsiaalpedagoog](https://haszno.com/hu/allasok/kulso/828114) – Saue Vallavalitsuse allasutus – Saue vald · **66** · 🆕
 - [Eesti keele ja kirjanduse õpetaja](https://haszno.com/hu/allasok/kulso/828113) – Saue Vallavalitsuse allasutus – Saue vald · **66** · 🆕
 - [Füüsikaõpetaja](https://haszno.com/hu/allasok/kulso/828112) – Saue Vallavalitsuse allasutus – Saue vald · **66** · 🆕
@@ -1206,11 +1207,12 @@ Haszno Score: **63**/100
 - [Hangar Cleaner (Facility department)](https://haszno.com/hu/allasok/kulso/591982) – Estonia · **59**
 - [Hangar Cleaner (Base Maintenance department)](https://haszno.com/hu/allasok/kulso/591981) – Estonia · **59**
 
-## Majandus- ja Kommunikatsiooniministeerium (1)
+## Majandus- ja Kommunikatsiooniministeerium (2)
 
-Haszno Score: **48**/100
+Haszno Score: **58**/100
 
-- [Laevaõnnetuste uurija](https://haszno.com/hu/allasok/kulso/592366) – Estonia · **48**
+- [Piiriüleste teenuste nõunik](https://haszno.com/hu/allasok/kulso/834847) – Tallinn · **64** · 🆕
+- [Laevaõnnetuste uurija](https://haszno.com/hu/allasok/kulso/592366) – Estonia · **51**
 
 ## Maksu- ja Tolliamet (2)
 

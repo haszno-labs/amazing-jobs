@@ -1,8 +1,13 @@
 # Finance – Pénzügy · Slovakia – Szlovákia
 
-284 open jobs · 129 companies · Haszno Score 74/100
+286 open jobs · 129 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+
+- [Accounts Receivable Analyst with German](https://haszno.com/hu/allasok/kulso/834855) – Talent Solutions, s.r.o. – Bratislava · **88** · 🆕
+- [Financial Analyst - AR Analyst with Fr](https://haszno.com/hu/allasok/kulso/834854) – Talent Solutions, s.r.o. – Bratislava · **88** · 🆕
 
 ## Adient Slovakia s.r.o. (1)
 
@@ -791,10 +796,12 @@ Haszno Score: **72**/100
 
 - [Delegated Underwriting Authority Associate](https://haszno.com/hu/allasok/kulso/595101) – Bottova, Bratislava · **72**
 
-## Talent Solutions, s.r.o. (5)
+## Talent Solutions, s.r.o. (7)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
+- [Accounts Receivable Analyst with German](https://haszno.com/hu/allasok/kulso/834855) – Bratislava · **88** · 🆕
+- [Financial Analyst - AR Analyst with Fr](https://haszno.com/hu/allasok/kulso/834854) – Bratislava · **88** · 🆕
 - [Hovoríš po nemecky? Rozvíjaj svoju kariéru vo financiách! \| Accounts Receivable Analyst](https://haszno.com/hu/allasok/kulso/641141) – Bratislava · **84**
 - [Junior Payroll Specialist \| Vstúpte do sveta miezd aj bez praxe (60 % úväzok)](https://haszno.com/hu/allasok/kulso/640564) – Bratislava · **84**
 - [Linux Infrastructure Lead – Product Owner (Banking)](https://haszno.com/hu/allasok/kulso/592101) – District Nitra · **78**

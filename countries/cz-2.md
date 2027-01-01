@@ -1,6 +1,6 @@
 # Czechia – Csehország
 
-7,798 open jobs · 4,614 companies · Haszno Score 67/100 · 🆕 15 new in 24 h
+7,798 open jobs · 4,614 companies · Haszno Score 67/100 · 🆕 14 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -3945,10 +3945,10 @@ Haszno Score: **62**/100
 
 ## Lesní mateřská škola sv. Františka (2)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [Pedagog/chůva](https://haszno.com/hu/allasok/kulso/561173) – Pardubice · **65**
-- [Provozní pracovník/pracovnice](https://haszno.com/hu/allasok/kulso/561166) – Pardubice · **65**
+- [Pedagog/chůva](https://haszno.com/hu/allasok/kulso/561173) – Pardubice · **60**
+- [Provozní pracovník/pracovnice](https://haszno.com/hu/allasok/kulso/561166) – Pardubice · **60**
 
 ## Lesní mateřská škola Sýkorka, školská právnická osoba (1)
 
@@ -3982,9 +3982,9 @@ Haszno Score: **63**/100
 
 ## LEVEL AGENCY s.r.o. (1)
 
-Haszno Score: **64**/100
+Haszno Score: **59**/100
 
-- [Obsluha práškovací a zinkovací linky](https://haszno.com/hu/allasok/kulso/560936) – Třemošnice · **64**
+- [Obsluha práškovací a zinkovací linky](https://haszno.com/hu/allasok/kulso/560936) – Třemošnice · **59**
 
 ## LEVI, spol. s.r.o. (1)
 
@@ -4336,10 +4336,10 @@ Haszno Score: **67**/100
 
 ## LONDON AUTOMOTIVE, s.r.o. (3)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
 - [Manipulační dělnici ve výrobě (m+ž)](https://haszno.com/hu/allasok/kulso/563639) – Hlavenec · **66**
-- [Manipulační dělníci ve výrobě (m+ž)](https://haszno.com/hu/allasok/kulso/559630) – Hlavenec · **67**
+- [Manipulační dělníci ve výrobě (m+ž)](https://haszno.com/hu/allasok/kulso/559630) – Hlavenec · **62**
 - [Obsluha šicích strojů (m+ž)](https://haszno.com/hu/allasok/kulso/559569) – Hlavenec · **70**
 
 ## LONG QUAN, s.r.o. (1)
@@ -5578,10 +5578,10 @@ Haszno Score: **46**/100
 
 ## Mateřská škola Janovice nad Úhlavou, okres Klatovy, příspěvková organizace (2)
 
-Haszno Score: **53**/100
+Haszno Score: **50**/100
 
 - [ASISTENT PEDAGOGA](https://haszno.com/hu/allasok/kulso/783248) – Janovice nad Úhlavou · **57**
-- [ASISTENT PEDAGOGA](https://haszno.com/hu/allasok/kulso/562115) – Janovice nad Úhlavou · **48**
+- [ASISTENT PEDAGOGA](https://haszno.com/hu/allasok/kulso/562115) – Janovice nad Úhlavou · **43**
 
 ## Mateřská škola Kaštánek, Rantířov, příspěvková organizace (1)
 
@@ -5597,9 +5597,9 @@ Haszno Score: **55**/100
 
 ## Mateřská škola Libiš (1)
 
-Haszno Score: **59**/100
+Haszno Score: **54**/100
 
-- [školník/školnice](https://haszno.com/hu/allasok/kulso/558750) – Libiš · **59**
+- [školník/školnice](https://haszno.com/hu/allasok/kulso/558750) – Libiš · **54**
 
 ## Mateřská škola Lipůvka,příspěvková organizace (1)
 
@@ -8425,9 +8425,9 @@ Haszno Score: **57**/100
 
 ## Oblastní charita Pardubice (4)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Pracovník/pracovnice v sociálních službách na DPP - Pobytové odlehčovací služby Červánky Pardubice](https://haszno.com/hu/allasok/kulso/561921) – Pardubice · **67**
+- [Pracovník/pracovnice v sociálních službách na DPP - Pobytové odlehčovací služby Červánky Pardubice](https://haszno.com/hu/allasok/kulso/561921) – Pardubice · **62**
 - [Všeobecná sestra - Domácí zdravotní péče Holice](https://haszno.com/hu/allasok/kulso/560850) – Holice · **67**
 - [Pracovník v sociálních službách - Pečovatelská služba Pardubice](https://haszno.com/hu/allasok/kulso/559685) – Pardubice · **67**
 - [vedoucí lékař/ka - Domácí hospic Andělů strážných, Holice](https://haszno.com/hu/allasok/kulso/559483) – Holice · **69**
@@ -9900,9 +9900,9 @@ Haszno Score: **72**/100
 
 ## Pocket city s.r.o. (1)
 
-Haszno Score: **64**/100
+Haszno Score: **59**/100
 
-- [kuchař- pomocný kuchař](https://haszno.com/hu/allasok/kulso/559012) – Kutná Hora · **64**
+- [kuchař- pomocný kuchař](https://haszno.com/hu/allasok/kulso/559012) – Kutná Hora · **59**
 
 ## PODA (1)
 
@@ -10095,9 +10095,9 @@ Haszno Score: **63**/100
 
 ## Porsche Engineering Services, s.r.o. (2)
 
-Haszno Score: **72**/100
+Haszno Score: **69**/100
 
-- [Team Leader //13302 – Řídící pracovníci v oblasti informačních technologií a činností //](https://haszno.com/hu/allasok/kulso/561181) – Praha · **73**
+- [Team Leader //13302 – Řídící pracovníci v oblasti informačních technologií a činností //](https://haszno.com/hu/allasok/kulso/561181) – Praha · **68**
 - [Safety Engineer](https://haszno.com/hu/allasok/kulso/561180) – Praha · **70**
 
 ## Portimo, o.p.s. (1)
@@ -10194,11 +10194,11 @@ Haszno Score: **67**/100
 
 ## Pracujme work s.r.o. (3)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
 - [Montážní dělníci elektrických a energetických zařízení](https://haszno.com/hu/allasok/kulso/615021) – Plzeň · **70**
 - [Montážní dělníci elektrických a energetických zařízení](https://haszno.com/hu/allasok/kulso/561590) – Plzeň · **67**
-- [Operátor/ka - obsluha B](https://haszno.com/hu/allasok/kulso/559384) – Rakovník · **67**
+- [Operátor/ka - obsluha B](https://haszno.com/hu/allasok/kulso/559384) – Rakovník · **62**
 
 ## Prádelna čistírna URAN s.r.o. (1)
 

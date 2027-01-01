@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-10,893 open jobs · 7,781 companies · Haszno Score 71/100 · 🆕 407 new in 24 h
+10,893 open jobs · 7,781 companies · Haszno Score 71/100 · 🆕 392 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -2979,7 +2979,7 @@ Haszno Score: **82**/100
 
 Haszno Score: **70**/100
 
-- [Commercial Manager – Performance Marketing (Remote / PST)](https://haszno.com/hu/allasok/kulso/817615) – United States · **70** · 🆕
+- [Commercial Manager – Performance Marketing (Remote / PST)](https://haszno.com/hu/allasok/kulso/817615) – United States · **70**
 
 ## Scranton Equity Exchange (1)
 
@@ -3401,7 +3401,7 @@ Haszno Score: **67**/100
 
 Haszno Score: **70**/100
 
-- [VP, Banking Solutions](https://haszno.com/hu/allasok/kulso/817602) – United States · **73** · 🆕
+- [VP, Banking Solutions](https://haszno.com/hu/allasok/kulso/817602) – United States · **73**
 - [VP, Brand Acceptance](https://haszno.com/hu/allasok/kulso/675601) – United States · **66**
 
 ## Shearon Environmental Design Co., Inc. (1)
@@ -6185,7 +6185,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **75**/100
 
-- [Data Engineer](https://haszno.com/hu/allasok/kulso/817601) – United States · **75** · 🆕
+- [Data Engineer](https://haszno.com/hu/allasok/kulso/817601) – United States · **75**
 
 ## Swl Farms Inc. (1)
 
@@ -7161,7 +7161,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **70**/100
 
-- [Digital Marketing &amp; Project Manager](https://haszno.com/hu/allasok/kulso/817612) – United States · **70** · 🆕
+- [Digital Marketing &amp; Project Manager](https://haszno.com/hu/allasok/kulso/817612) – United States · **70**
 
 ## The Cotton Farm (1)
 
@@ -8353,7 +8353,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **70**/100
 
-- [Emerging Products Sales Executive](https://haszno.com/hu/allasok/kulso/817604) – United States · **73** · 🆕
+- [Emerging Products Sales Executive](https://haszno.com/hu/allasok/kulso/817604) – United States · **73**
 - [Sales Development Representative](https://haszno.com/hu/allasok/kulso/680108) – United States · **66**
 
 ## Track A Land and Cattle Company (1)
@@ -10146,7 +10146,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **73**/100
 
-- [Sales Director - Phoenix](https://haszno.com/hu/allasok/kulso/817620) – United States · **73** · 🆕
+- [Sales Director - Phoenix](https://haszno.com/hu/allasok/kulso/817620) – United States · **73**
 - [Sales Director - Indianapolis](https://haszno.com/hu/allasok/kulso/812968) – United States · **73**
 
 ## VIATechnik Inc. (8)
@@ -10456,7 +10456,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **60**/100
 
-- [SENIOR ATLASSIAN PLATFORM ENGINEER/SME](https://haszno.com/hu/allasok/kulso/817613) – United States · **60** · 🆕
+- [SENIOR ATLASSIAN PLATFORM ENGINEER/SME](https://haszno.com/hu/allasok/kulso/817613) – United States · **60**
 
 ## VSP Vision (1)
 

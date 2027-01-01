@@ -1,6 +1,6 @@
 # International, several countries or worldwide – Nemzetközi, több országban vagy világszerte
 
-5,007 open jobs · 1,589 companies · Haszno Score 73/100 · 🆕 70 new in 24 h
+5,006 open jobs · 1,588 companies · Haszno Score 73/100 · 🆕 70 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -727,12 +727,6 @@ Haszno Score: **69**/100
 Haszno Score: **72**/100
 
 - [Senior Pre-Sales Solutions Engineer](https://haszno.com/hu/allasok/kulso/2119) – remote · **72**
-
-## Analogue Insight (1)
-
-Haszno Score: **70**/100
-
-- [Chief Technology Officer (High-Speed Analog)](https://haszno.com/hu/allasok/kulso/2292) – remote · **70**
 
 ## Animalz (2)
 
@@ -2106,9 +2100,9 @@ Haszno Score: **72**/100
 
 ## Cisco (1)
 
-Haszno Score: **71**/100
+Haszno Score: **76**/100
 
-- [Technical Architect, Value Platforms - Splunk](https://haszno.com/hu/allasok/kulso/531871) – remote · **71**
+- [Technical Architect, Value Platforms - Splunk](https://haszno.com/hu/allasok/kulso/531871) – remote · **76**
 
 ## Cision (2)
 
@@ -2485,9 +2479,9 @@ Haszno Score: **73**/100
 
 ## Corvex (1)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Network Automation Engineer, GPU Cloud Infrastructure](https://haszno.com/hu/allasok/kulso/680177) – remote · **70**
+- [Network Automation Engineer, GPU Cloud Infrastructure](https://haszno.com/hu/allasok/kulso/680177) – remote · **72**
 
 ## Coverflex (2)
 
@@ -3565,9 +3559,9 @@ Haszno Score: **77**/100
 
 ## enmit (1)
 
-Haszno Score: **76**/100
+Haszno Score: **72**/100
 
-- [Senior Python Engineer – AI Agents for B2B Sales](https://haszno.com/hu/allasok/kulso/763562) – remote · **76**
+- [Senior Python Engineer – AI Agents for B2B Sales](https://haszno.com/hu/allasok/kulso/763562) – remote · **72**
 
 ## Enode (5)
 
@@ -4326,7 +4320,7 @@ Haszno Score: **76**/100
 - [Global Curriculum Designer, Digital Learning Solutions (12-month Fixed-term/Remo](https://haszno.com/hu/allasok/kulso/656025) – remote · **78**
 - [Global Marketing Operations Specialist (1-year Fixed-term/Remote)](https://haszno.com/hu/allasok/kulso/525766) – remote · **78**
 - [Global HR Services Lead (12 months Fixed-Term/Remote)](https://haszno.com/hu/allasok/kulso/511948) – remote · **75**
-- [Global Recruitment Specialist (6 months Fixed-Term/Remote)](https://haszno.com/hu/allasok/kulso/511947) – remote · **78**
+- [Global Recruitment Specialist (6 months Fixed-Term/Remote)](https://haszno.com/hu/allasok/kulso/511947) – remote · **75**
 - [Global Digital Marketing Manager (Full-time/Remote)](https://haszno.com/hu/allasok/kulso/505002) – remote · **70**
 
 ## GenScript (1)
@@ -7701,3 +7695,9 @@ Haszno Score: **69**/100
 Haszno Score: **77**/100
 
 - [Regional Account Director - EMEA (m/f/d)](https://haszno.com/hu/allasok/kulso/824831) – remote · **77**
+
+## Mythic (1)
+
+Haszno Score: **73**/100
+
+- [Compiler Engineer - Machine Learning Compiler](https://haszno.com/hu/allasok/kulso/751263) – Canada, United States · remote · **73**

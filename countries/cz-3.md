@@ -1,6 +1,6 @@
 # Czechia – Csehország
 
-7,798 open jobs · 4,614 companies · Haszno Score 67/100 · 🆕 15 new in 24 h
+7,798 open jobs · 4,614 companies · Haszno Score 67/100 · 🆕 14 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -4490,9 +4490,9 @@ Haszno Score: **67**/100
 
 ## SVS Construct s.r.o. (1)
 
-Haszno Score: **56**/100
+Haszno Score: **51**/100
 
-- [pomocný dělník](https://haszno.com/hu/allasok/kulso/559000) – Czechia · **56**
+- [pomocný dělník](https://haszno.com/hu/allasok/kulso/559000) – Czechia · **51**
 
 ## SWBC - úklid, a.s. (1)
 
@@ -9184,9 +9184,9 @@ Haszno Score: **64**/100
 
 ## Železářství Fiala s.r.o. (1)
 
-Haszno Score: **63**/100
+Haszno Score: **58**/100
 
-- [Prodavač / prodavačka domácích potřeb](https://haszno.com/hu/allasok/kulso/564935) – Znojmo · **63**
+- [Prodavač / prodavačka domácích potřeb](https://haszno.com/hu/allasok/kulso/564935) – Znojmo · **58**
 
 ## ZELTWANGER AMT s.r.o. (2)
 

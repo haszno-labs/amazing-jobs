@@ -1,8 +1,12 @@
 # Piešťany · Slovakia – Szlovákia
 
-99 open jobs · 45 companies · Haszno Score 72/100
+100 open jobs · 45 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Inžinier kvality – mechanika / strojárska výroba](https://haszno.com/hu/allasok/kulso/834853) – Talent Solutions, s.r.o. – Piešťany · **86** · 🆕
 
 ## A R A V E R a. s. (4)
 
@@ -285,10 +289,11 @@ Haszno Score: **80**/100
 - [Zvárač / Zváračka MAG + TIG](https://haszno.com/hu/allasok/kulso/574816) – Stakotra Manufacturing, s.r.o., Vrbovská cesta, Piešťany · **81**
 - [Programátor/Programátorka, Obsluha zváracieho robota](https://haszno.com/hu/allasok/kulso/574812) – Stakotra Manufacturing, s.r.o., Vrbovská cesta, Piešťany · **81**
 
-## Talent Solutions, s.r.o. (2)
+## Talent Solutions, s.r.o. (3)
 
-Haszno Score: **76**/100
+Haszno Score: **79**/100
 
+- [Inžinier kvality – mechanika / strojárska výroba](https://haszno.com/hu/allasok/kulso/834853) – Piešťany · **86** · 🆕
 - [Inžinier/inžinierka kvality pre elektroniku a vývoj – od nápadu až po finálny produkt](https://haszno.com/hu/allasok/kulso/594921) – Piešťany · **72**
 - [Inžinier kvality – mechanika / strojárska výroba](https://haszno.com/hu/allasok/kulso/582122) – Piešťany · **79**
 

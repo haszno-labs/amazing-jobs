@@ -249,9 +249,9 @@ Haszno Score: **70**/100
 
 ## Paddle (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Senior Account Executive, APAC](https://haszno.com/hu/allasok/kulso/684003) – Singapore · remote · **75**
+- [Senior Account Executive, APAC](https://haszno.com/hu/allasok/kulso/684003) – Singapore · remote · **73**
 
 ## PayPal (1)
 

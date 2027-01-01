@@ -1,18 +1,12 @@
 # Remote work open from here – Innen is végezhető távmunka · Hungary – Magyarország
 
-3,475 open jobs · 1,265 companies · Haszno Score 73/100 · 🆕 49 new in 24 h
+3,474 open jobs · 1,264 companies · Haszno Score 73/100 · 🆕 49 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
-
-## The Platform Group AG (1)
-
-Haszno Score: **76**/100
-
-- [Senior SEA Manager(in)](https://haszno.com/hu/allasok/kulso/403578) – remote · **76**
 
 ## The Really Great Teacher Company (3)
 
@@ -585,9 +579,9 @@ Haszno Score: **69**/100
 
 ## Vendasta (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [VP of Sales, EU](https://haszno.com/hu/allasok/kulso/609641) – remote · **76**
+- [VP of Sales, EU](https://haszno.com/hu/allasok/kulso/609641) – remote · **73**
 
 ## VendueTech (3)
 
@@ -738,9 +732,9 @@ Haszno Score: **71**/100
 
 ## Virtuagym (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Business Development Representative (German speaking)](https://haszno.com/hu/allasok/kulso/680182) – remote · **73**
+- [Business Development Representative (German speaking)](https://haszno.com/hu/allasok/kulso/680182) – remote · **75**
 
 ## Virtuozzo (2)
 

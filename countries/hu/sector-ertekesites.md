@@ -262,9 +262,9 @@ Haszno Score: **92**/100
 
 ## Boseg Trade Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **66**/100
 
-- [Kereskedelmi munkatárs](https://haszno.com/hu/allasok/kulso/254376) – Miskolc · **70**
+- [Kereskedelmi munkatárs](https://haszno.com/hu/allasok/kulso/254376) – Miskolc · **66**
 
 ## Bravosincord Kft. (1)
 

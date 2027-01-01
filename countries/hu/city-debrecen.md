@@ -453,10 +453,10 @@ Haszno Score: **78**/100
 
 ## Schaeffler (4)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Folyamattechnikus](https://haszno.com/hu/allasok/kulso/708711) – Debrecen · **79**
-- [PMT Intern](https://haszno.com/hu/allasok/kulso/698105) – Debrecen · **80**
+- [PMT Intern](https://haszno.com/hu/allasok/kulso/698105) – Debrecen · **75**
 - [Villamos karbantartó - Karbantartás területen](https://haszno.com/hu/allasok/kulso/696504) – Debrecen · **75**
 - [Business Controlling Professional](https://haszno.com/hu/allasok/kulso/654666) – Debrecen · **75**
 

@@ -17,10 +17,10 @@ Haszno Score: **81**/100
 
 ## Egri Tankerületi Központ (2)
 
-Haszno Score: **74**/100
+Haszno Score: **71**/100
 
 - [2 fő gyógypedagógus](https://haszno.com/hu/allasok/kulso/748546) – Eger · **72**
-- [karbantartó](https://haszno.com/hu/allasok/kulso/623737) – Eger · **75**
+- [karbantartó](https://haszno.com/hu/allasok/kulso/623737) – Eger · **70**
 
 ## Emerson Automation Fcp Kft. (1)
 

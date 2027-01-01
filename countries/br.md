@@ -1,10 +1,10 @@
 # Brazil – Brazília
 
-319 open jobs · 199 companies · Haszno Score 71/100 · 🆕 8 new in 24 h
+319 open jobs · 199 companies · Haszno Score 71/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [Professor de espanhol - Online](https://haszno.com/hu/allasok/kulso/831747) – Grupo TD consulting – Brazil · **70** · 🆕
 - [Director of DFIR](https://haszno.com/hu/allasok/kulso/831834) – Latino Legends – Brazil · **73** · 🆕
@@ -12,8 +12,6 @@
 - [Promo Writer](https://haszno.com/hu/allasok/kulso/831878) – PocketFM – Brazil · **70** · 🆕
 - [Pessoa Analista de Atendimento a Titulares (LGPD)](https://haszno.com/hu/allasok/kulso/831918) – BigDataCorp – Brazil · **70** · 🆕
 - [Senior Backend Software Engineer \| CX Tech](https://haszno.com/hu/allasok/kulso/824297) – Wellhub – Brazil · remote · **78** · 🆕
-- [Arquiteto(a) de Soluções de Software](https://haszno.com/hu/allasok/kulso/817609) – MJV INNOVATION – Brazil · **77** · 🆕
-- [UGC Content Creator](https://haszno.com/hu/allasok/kulso/817622) – Lux Decor Collection – Brazil · **77** · 🆕
 
 ## \#VEMPRAIT4US (7)
 
@@ -410,9 +408,9 @@ Haszno Score: **60**/100
 
 ## Distro (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [IMMEDIATE HIRE-Ivalua Consultant](https://haszno.com/hu/allasok/kulso/684002) – Brazil · remote · **71**
+- [IMMEDIATE HIRE-Ivalua Consultant](https://haszno.com/hu/allasok/kulso/684002) – Brazil · remote · **69**
 
 ## Docusign (1)
 
@@ -748,7 +746,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **77**/100
 
-- [UGC Content Creator](https://haszno.com/hu/allasok/kulso/817622) – Brazil · **77** · 🆕
+- [UGC Content Creator](https://haszno.com/hu/allasok/kulso/817622) – Brazil · **77**
 - [Amazon Graphic Designer/Sr. Graphic Designer](https://haszno.com/hu/allasok/kulso/808225) – Brazil · **77**
 
 ## Luxury Presence (1)
@@ -828,7 +826,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **76**/100
 
-- [Arquiteto(a) de Soluções de Software](https://haszno.com/hu/allasok/kulso/817609) – Brazil · **77** · 🆕
+- [Arquiteto(a) de Soluções de Software](https://haszno.com/hu/allasok/kulso/817609) – Brazil · **77**
 - [Líder Técnico Mobile (Angular/Ionic)](https://haszno.com/hu/allasok/kulso/802585) – Brazil · **77**
 - [Arquiteto(a) de Soluções / Release Manager](https://haszno.com/hu/allasok/kulso/793710) – Brazil · **77**
 - [Desenvolvedor(a) Mobile (Ionic/Angular)](https://haszno.com/hu/allasok/kulso/793700) – Brazil · **77**

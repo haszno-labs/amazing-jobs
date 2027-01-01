@@ -1,11 +1,13 @@
 # Manufacturing – Gyártás · Slovakia – Szlovákia
 
-479 open jobs · 279 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+481 open jobs · 280 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [Operator/Operator Wanita Produksi – Bekerja dalam Tiga Shift](https://haszno.com/hu/allasok/kulso/834849) – WHC Slovakia s.r.o. – Trnava · **86** · 🆕
+- [Operator sa Produksyon – Trabaho sa Tatlong Shift](https://haszno.com/hu/allasok/kulso/834848) – WHC Slovakia s.r.o. – Trnava · **86** · 🆕
 - [Operátor výroby na zváracej linke -S NÁSTUPNÝM BONUSOM 5OO €](https://haszno.com/hu/allasok/kulso/826893) – ZF – ZF Slovakia Šahy, Šahy · **76** · 🆕
 - [Operátor logistiky - S NÁSTUPNÝM BONUSOM 5OO € (m./ž.)](https://haszno.com/hu/allasok/kulso/826892) – ZF – Levice-Géňa · **76** · 🆕
 - [Majster presnosti! Hľadáme parťáka na CNC. Pridaj sa k našej výrobe v ZF](https://haszno.com/hu/allasok/kulso/826890) – ZF – Strojárenská 2, Trnava · **78** · 🆕
@@ -1818,6 +1820,13 @@ Haszno Score: **76**/100
 Haszno Score: **65**/100
 
 - [CNC operátor/operátorka (zaučíme)](https://haszno.com/hu/allasok/kulso/592651) – Obec Pruské, Pruské · **65**
+
+## WHC Slovakia s.r.o. (2)
+
+Haszno Score: **86**/100
+
+- [Operator/Operator Wanita Produksi – Bekerja dalam Tiga Shift](https://haszno.com/hu/allasok/kulso/834849) – Trnava · **86** · 🆕
+- [Operator sa Produksyon – Trabaho sa Tatlong Shift](https://haszno.com/hu/allasok/kulso/834848) – Trnava · **86** · 🆕
 
 ## Wia Slovakia s. r. o. (1)
 

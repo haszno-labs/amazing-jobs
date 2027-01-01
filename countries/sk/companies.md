@@ -94,6 +94,12 @@ Haszno Score: **57**/100
 
 - [Advokát/Advokátka pre advokátsku kanceláriu 4JUSTICE](https://haszno.com/hu/allasok/kulso/594239) – Lazaretská 23, Bratislava · **57**
 
+## 4K Sport s. r. o. (1)
+
+Haszno Score: **71**/100
+
+- [Zapisovač/ka lekcií v lyžiarskej škole (booker)](https://haszno.com/hu/allasok/kulso/834857) – Orava Snow, Dancer, Oravská Lesná · **71** · 🆕
+
 ## 21 Consult Group s.r.o. (1)
 
 Haszno Score: **76**/100
@@ -7273,9 +7279,3 @@ Haszno Score: **73**/100
 
 - [IT administrátor/ka (siete, servery, M365, automatizácia s AI)](https://haszno.com/hu/allasok/kulso/592652) – Nitra · **68**
 - [E-shop administrátor/ka](https://haszno.com/hu/allasok/kulso/575151) – Priemyselná 11, Nitra · **77**
-
-## EL PATRON, s. r. o. (1)
-
-Haszno Score: **71**/100
-
-- [Kaderník/Kaderníčka](https://haszno.com/hu/allasok/kulso/758093) – Žilina · **71**
