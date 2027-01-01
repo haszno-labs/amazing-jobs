@@ -1,13 +1,12 @@
 # Eger · Hungary – Magyarország
 
-18 open jobs · 13 companies · Haszno Score 79/100 · 🆕 2 new in 24 h
+18 open jobs · 13 companies · Haszno Score 79/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [kiemelt privát banki tanácsadó - Eger](https://haszno.com/hu/allasok/kulso/813656) – K H Bank Zrt. – Eger · **85** · 🆕
-- [Eger árufeltöltő diákmunka (WHC024098)](https://haszno.com/hu/allasok/kulso/814971) – WHC Diák Iskolaszövetkezet – Eger · **90** · 🆕
 
 ## Decathlon (2)
 
@@ -90,4 +89,4 @@ Haszno Score: **78**/100
 
 Haszno Score: **90**/100
 
-- [Eger árufeltöltő diákmunka (WHC024098)](https://haszno.com/hu/allasok/kulso/814971) – Eger · **90** · 🆕
+- [Eger árufeltöltő diákmunka (WHC024098)](https://haszno.com/hu/allasok/kulso/814971) – Eger · **90**

@@ -124,12 +124,12 @@ Haszno Score: **66**/100
 
 ## Dunaújvárosi Tankerületi Központ (4)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [tanító](https://haszno.com/hu/allasok/kulso/754816) – Sárkeresztúr · **78**
-- [Német nyelv-bármely szakos tanár](https://haszno.com/hu/allasok/kulso/716694) – Sárkeresztúr · **78**
-- [Matematika szakos tanár](https://haszno.com/hu/allasok/kulso/716693) – Sárkeresztúr · **78**
-- [Magyar nyelv és irodalom szakos tanár](https://haszno.com/hu/allasok/kulso/716692) – Sárkeresztúr · **78**
+- [Német nyelv-bármely szakos tanár](https://haszno.com/hu/allasok/kulso/716694) – Sárkeresztúr · **76**
+- [Matematika szakos tanár](https://haszno.com/hu/allasok/kulso/716693) – Sárkeresztúr · **76**
+- [Magyar nyelv és irodalom szakos tanár](https://haszno.com/hu/allasok/kulso/716692) – Sárkeresztúr · **76**
 
 ## Egri Tankerületi Központ (1)
 
@@ -139,9 +139,9 @@ Haszno Score: **72**/100
 
 ## Érdi Tankerületi Központ (3)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [gyógypedagógus](https://haszno.com/hu/allasok/kulso/716737) – Érd · **68**
+- [gyógypedagógus](https://haszno.com/hu/allasok/kulso/716737) – Érd · **63**
 - [gyógypedagógus](https://haszno.com/hu/allasok/kulso/710042) – Érd · **63**
 - [utazó gyógypedagógus](https://haszno.com/hu/allasok/kulso/710041) – Érd · **63**
 
@@ -213,9 +213,9 @@ Haszno Score: **75**/100
 
 ## Kecskeméti Tankerületi Központ (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [gyógypedagógus](https://haszno.com/hu/allasok/kulso/676918) – Kecskemét · **75**
+- [gyógypedagógus](https://haszno.com/hu/allasok/kulso/676918) – Kecskemét · **70**
 
 ## KESZTHELYI ÉLETFA ÓVODA ÉS BÖLCSŐDE (1)
 
@@ -337,10 +337,10 @@ Haszno Score: **73**/100
 
 ## Tatabányai Tankerületi Központ (2)
 
-Haszno Score: **68**/100
+Haszno Score: **63**/100
 
-- [gyógypedagógus](https://haszno.com/hu/allasok/kulso/745562) – Esztergom · **68**
-- [gyógypedagógus](https://haszno.com/hu/allasok/kulso/710021) – Tata · **68**
+- [gyógypedagógus](https://haszno.com/hu/allasok/kulso/745562) – Esztergom · **63**
+- [gyógypedagógus](https://haszno.com/hu/allasok/kulso/710021) – Tata · **63**
 
 ## Third-Party Job Posts (1)
 

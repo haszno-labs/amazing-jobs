@@ -36,10 +36,10 @@ Haszno Score: **65**/100
 
 ## Člen koncernu AGROFERT (4)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Výskumný pracovník / výskumná pracovníčka v oblasti organickej chémie/technológie alebo anorganickej chémie/technológie](https://haszno.com/hu/allasok/kulso/592400) – Šaľa · **69**
-- [Laborant / laborantka](https://haszno.com/hu/allasok/kulso/587116) – Šaľa · **73**
+- [Výskumný pracovník / výskumná pracovníčka v oblasti organickej chémie/technológie alebo anorganickej chémie/technológie](https://haszno.com/hu/allasok/kulso/592400) – Šaľa · **64**
+- [Laborant / laborantka](https://haszno.com/hu/allasok/kulso/587116) – Šaľa · **69**
 - [Pridajte sa k nášmu tímu ako všeobecný lekár/lekárka s výhodou podnikového nájomného bytu, Centrum zdravotnej starostlivosti pri Duslo, a.s.](https://haszno.com/hu/allasok/kulso/582006) – Šaľa · **69**
 - [Hľadá sa SAP konzultant / konzultantka Duslo, a.s.](https://haszno.com/hu/allasok/kulso/581979) – DUSLO, Šaľa, Močenok · **69**
 
@@ -57,9 +57,9 @@ Haszno Score: **69**/100
 
 ## JY, s. r. o. (1)
 
-Haszno Score: **67**/100
+Haszno Score: **64**/100
 
-- [Vedúci prevádzky servisného centra ESL](https://haszno.com/hu/allasok/kulso/547705) – Šaľa · **67**
+- [Vedúci prevádzky servisného centra ESL](https://haszno.com/hu/allasok/kulso/547705) – Šaľa · **64**
 
 ## JYSK s.r.o. (1)
 

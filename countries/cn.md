@@ -35,9 +35,9 @@ Haszno Score: **75**/100
 
 ## adidas (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Specialist GBS AR Retail &amp; Wholesale](https://haszno.com/hu/allasok/kulso/746855) – Dalian, Hainan, China · **73**
+- [Specialist GBS AR Retail &amp; Wholesale](https://haszno.com/hu/allasok/kulso/746855) – Dalian, Hainan, China · **71**
 
 ## Aghanim (1)
 
@@ -163,9 +163,9 @@ Haszno Score: **58**/100
 
 ## Coherent Corp. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Program Manager Shanghai Office](https://haszno.com/hu/allasok/kulso/740943) – Shanghai, China · **76**
+- [Program Manager Shanghai Office](https://haszno.com/hu/allasok/kulso/740943) – Shanghai, China · **74**
 
 ## ContactLink Solutions (1)
 
@@ -353,9 +353,9 @@ Haszno Score: **67**/100
 
 ## 成都创信信息技术有限公司 (2)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
-- [Machine Learning AI 工程师](https://haszno.com/hu/allasok/kulso/694241) – Qingdao, Shandong, China · **65**
+- [Machine Learning AI 工程师](https://haszno.com/hu/allasok/kulso/694241) – Qingdao, Shandong, China · **63**
 - [投标协调员](https://haszno.com/hu/allasok/kulso/685112) – Qingdao, Shandong, China · **73**
 
 ## 泰康养老保险股份有限公司 (1)

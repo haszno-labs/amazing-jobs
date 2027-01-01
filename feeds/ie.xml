@@ -5,7 +5,15 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/ie.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-31T23:11:26.973Z</updated>
+  <updated>2027-01-01T00:11:30.819Z</updated>
+  <entry>
+    <title>Integration &amp; HyperAutomation Engineer – The Clorox Company</title>
+    <id>https://haszno.com/hu/allasok/kulso/818339</id>
+    <link href="https://haszno.com/hu/allasok/kulso/818339"/>
+    <published>2026-12-31T23:43:42.179Z</published>
+    <updated>2026-12-31T23:43:42.179Z</updated>
+    <summary>Dublin, County Dublin, Ireland · Haszno Score 72/100</summary>
+  </entry>
   <entry>
     <title>Incident Response Engagement Manager – Arctic Wolf</title>
     <id>https://haszno.com/hu/allasok/kulso/812942</id>
@@ -91,8 +99,8 @@
     <id>https://haszno.com/hu/allasok/kulso/739734</id>
     <link href="https://haszno.com/hu/allasok/kulso/739734"/>
     <published>2026-12-26T00:00:00.000Z</published>
-    <updated>2026-12-28T12:12:14.460Z</updated>
-    <summary>Dublin, County Dublin, Ireland · Haszno Score 69/100</summary>
+    <updated>2027-01-01T00:11:30.819Z</updated>
+    <summary>Dublin, County Dublin, Ireland · Haszno Score 72/100</summary>
   </entry>
   <entry>
     <title>Enterprise Account Executive – Blackline Systems Inc</title>
@@ -139,16 +147,16 @@
     <id>https://haszno.com/hu/allasok/kulso/745502</id>
     <link href="https://haszno.com/hu/allasok/kulso/745502"/>
     <published>2026-12-25T00:00:00.000Z</published>
-    <updated>2026-12-31T13:11:31.301Z</updated>
-    <summary>Greater Dublin · remote · Haszno Score 76/100</summary>
+    <updated>2027-01-01T00:11:30.819Z</updated>
+    <summary>Greater Dublin · remote · Haszno Score 69/100</summary>
   </entry>
   <entry>
     <title>Senior Machine Learning Engineer – Workday</title>
     <id>https://haszno.com/hu/allasok/kulso/744903</id>
     <link href="https://haszno.com/hu/allasok/kulso/744903"/>
     <published>2026-12-25T00:00:00.000Z</published>
-    <updated>2026-12-31T23:11:26.973Z</updated>
-    <summary>Dublin, County Dublin, Ireland · remote · Haszno Score 68/100</summary>
+    <updated>2027-01-01T00:11:30.819Z</updated>
+    <summary>Dublin, County Dublin, Ireland · remote · Haszno Score 66/100</summary>
   </entry>
   <entry>
     <title>Financial Crime Compliance Analyst – Trolley</title>
@@ -397,13 +405,5 @@
     <published>2026-12-19T00:00:00.000Z</published>
     <updated>2026-12-29T13:11:35.613Z</updated>
     <summary>Cork, County Cork, Ireland · Haszno Score 67/100</summary>
-  </entry>
-  <entry>
-    <title>International Accounting Manager – Fivetran</title>
-    <id>https://haszno.com/hu/allasok/kulso/604039</id>
-    <link href="https://haszno.com/hu/allasok/kulso/604039"/>
-    <published>2026-12-18T11:12:50.000Z</published>
-    <updated>2026-12-25T12:11:30.174Z</updated>
-    <summary>Remote, Ireland, EMEA · remote · Haszno Score 91/100</summary>
   </entry>
 </feed>

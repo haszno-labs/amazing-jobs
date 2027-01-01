@@ -1,6 +1,6 @@
 # Partizánske · Slovakia – Szlovákia
 
-15 open jobs · 10 companies · Haszno Score 73/100
+15 open jobs · 10 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -30,9 +30,9 @@ Haszno Score: **80**/100
 
 ## Lekárne Dr.Max (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Farmaceut/ka - Partizánske](https://haszno.com/hu/allasok/kulso/552259) – Partizánske · **76**
+- [Farmaceut/ka - Partizánske](https://haszno.com/hu/allasok/kulso/552259) – Partizánske · **73**
 
 ## Manuvia, a. s. (1)
 

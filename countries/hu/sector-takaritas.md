@@ -1,18 +1,8 @@
 # Cleaning – Takarítás · Hungary – Magyarország
 
-56 open jobs · 38 companies · Haszno Score 79/100 · 🆕 7 new in 24 h
+56 open jobs · 38 companies · Haszno Score 79/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
-
-- [Üzemi takarító - NYUGDÍJAS (WHC071237)](https://haszno.com/hu/allasok/kulso/816818) – WHC Senior – Szombathely · **80** · 🆕
-- [Nyugdíjas udvar takarító (WHC071499)](https://haszno.com/hu/allasok/kulso/816817) – WHC Senior – Csömör · **80** · 🆕
-- [Nyugdíjas takarító Budapesten (WHC071497)](https://haszno.com/hu/allasok/kulso/816816) – WHC Senior – Budapest · **82** · 🆕
-- [Portás diákmunka (WHC022387)](https://haszno.com/hu/allasok/kulso/814961) – WHC Diák Iskolaszövetkezet – Győr · **88** · 🆕
-- [Udvaros munkatárs – Baja (WHC071509)](https://haszno.com/hu/allasok/kulso/814957) – WHC Senior – Baja · **82** · 🆕
-- [Portás - Nyugdíjas/Kismama munkalehetőség (WHC071337)](https://haszno.com/hu/allasok/kulso/814953) – WHC Senior – Győr · **80** · 🆕
-- [Kecskemét Személy és Vagyonőr](https://haszno.com/hu/allasok/kulso/811494) – Terminál Log KFT – Kecskemét · **83** · 🆕
 
 ## Accor (1)
 
@@ -204,7 +194,7 @@ Haszno Score: **89**/100
 
 Haszno Score: **83**/100
 
-- [Kecskemét Személy és Vagyonőr](https://haszno.com/hu/allasok/kulso/811494) – Kecskemét · **83** · 🆕
+- [Kecskemét Személy és Vagyonőr](https://haszno.com/hu/allasok/kulso/811494) – Kecskemét · **83**
 
 ## The St Regis Budapest Hotel (2)
 
@@ -242,7 +232,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **88**/100
 
-- [Portás diákmunka (WHC022387)](https://haszno.com/hu/allasok/kulso/814961) – Győr · **88** · 🆕
+- [Portás diákmunka (WHC022387)](https://haszno.com/hu/allasok/kulso/814961) – Győr · **88**
 
 ## WHC PERSONAL KFT. (1)
 
@@ -254,8 +244,8 @@ Haszno Score: **83**/100
 
 Haszno Score: **81**/100
 
-- [Üzemi takarító - NYUGDÍJAS (WHC071237)](https://haszno.com/hu/allasok/kulso/816818) – Szombathely · **80** · 🆕
-- [Nyugdíjas udvar takarító (WHC071499)](https://haszno.com/hu/allasok/kulso/816817) – Csömör · **80** · 🆕
-- [Nyugdíjas takarító Budapesten (WHC071497)](https://haszno.com/hu/allasok/kulso/816816) – Budapest · **82** · 🆕
-- [Udvaros munkatárs – Baja (WHC071509)](https://haszno.com/hu/allasok/kulso/814957) – Baja · **82** · 🆕
-- [Portás - Nyugdíjas/Kismama munkalehetőség (WHC071337)](https://haszno.com/hu/allasok/kulso/814953) – Győr · **80** · 🆕
+- [Üzemi takarító - NYUGDÍJAS (WHC071237)](https://haszno.com/hu/allasok/kulso/816818) – Szombathely · **80**
+- [Nyugdíjas udvar takarító (WHC071499)](https://haszno.com/hu/allasok/kulso/816817) – Csömör · **80**
+- [Nyugdíjas takarító Budapesten (WHC071497)](https://haszno.com/hu/allasok/kulso/816816) – Budapest · **82**
+- [Udvaros munkatárs – Baja (WHC071509)](https://haszno.com/hu/allasok/kulso/814957) – Baja · **82**
+- [Portás - Nyugdíjas/Kismama munkalehetőség (WHC071337)](https://haszno.com/hu/allasok/kulso/814953) – Győr · **80**

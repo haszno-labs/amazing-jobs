@@ -32,11 +32,11 @@ Haszno Score: **76**/100
 
 ## Semikron Danfoss, s.r.o. (18)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
 - [Senior aplikačný/á inžinier/ka vývoja produktov](https://haszno.com/hu/allasok/kulso/805580) – Šteruská 3, Vrbové · **84**
 - [Aplikačný/á inžinier/ka vývoja produktov](https://haszno.com/hu/allasok/kulso/595065) – Šteruská 3, Vrbové · **70**
-- [Inšpektor/Inšpektorka kvality](https://haszno.com/hu/allasok/kulso/587946) – Vrbové · **81**
+- [Inšpektor/Inšpektorka kvality](https://haszno.com/hu/allasok/kulso/587946) – Vrbové · **77**
 - [Mechanik/ Mechanička strojnej dielne](https://haszno.com/hu/allasok/kulso/585758) – Vrbové · **81**
 - [Operátor/Operátorka výroby MDL](https://haszno.com/hu/allasok/kulso/585755) – Šteruská 3, Vrbové · **81**
 - [Majster/ Majsterka výroby](https://haszno.com/hu/allasok/kulso/585744) – Šteruská 3, Vrbové · **81**

@@ -1,6 +1,6 @@
 # Jaslovské Bohunice · Slovakia – Szlovákia
 
-22 open jobs · 4 companies · Haszno Score 79/100
+22 open jobs · 4 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -37,8 +37,8 @@ Haszno Score: **79**/100
 - [Senior inžinier životného cyklu vybraných zariadení (m/ž)](https://haszno.com/hu/allasok/kulso/554766) – Jaslovské Bohunice · **79**
 - [Špecialista konfigurácie (m/ž)](https://haszno.com/hu/allasok/kulso/554505) – Jaslovské Bohunice · **79**
 - [Vedúci administratívy ľudských zdrojov (m/ž)](https://haszno.com/hu/allasok/kulso/554064) – Jaslovské Bohunice · **79**
-- [Architekt kybernetickej bezpečnosti pre ICS (m/ž) \| JE Bohunice](https://haszno.com/hu/allasok/kulso/548412) – Jaslovské Bohunice · **84**
-- [Špecialista pre bezpečnostné predpisy (m/ž)](https://haszno.com/hu/allasok/kulso/547897) – Jaslovské Bohunice · **82**
+- [Architekt kybernetickej bezpečnosti pre ICS (m/ž) \| JE Bohunice](https://haszno.com/hu/allasok/kulso/548412) – Jaslovské Bohunice · **81**
+- [Špecialista pre bezpečnostné predpisy (m/ž)](https://haszno.com/hu/allasok/kulso/547897) – Jaslovské Bohunice · **79**
 
 ## Special Service International SK s.r.o. (1)
 

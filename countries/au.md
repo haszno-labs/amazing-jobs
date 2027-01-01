@@ -138,10 +138,10 @@ Haszno Score: **75**/100
 
 ## Deloitte (2)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Senior Engineer \| AI Assurance \| Multiple Locations](https://haszno.com/hu/allasok/kulso/806639) – Brisbane, Queensland, Australia · **80**
-- [Senior GCP AI/ML Engineer \| AI&amp;Data \| Brisbane/Canberra/Sydney/Melbourne](https://haszno.com/hu/allasok/kulso/698123) – Brisbane, Queensland, Australia · **71**
+- [Senior GCP AI/ML Engineer \| AI&amp;Data \| Brisbane/Canberra/Sydney/Melbourne](https://haszno.com/hu/allasok/kulso/698123) – Brisbane, Queensland, Australia · **69**
 
 ## Dragos (1)
 
@@ -338,9 +338,9 @@ Haszno Score: **83**/100
 
 ## Scyne Advisory (1)
 
-Haszno Score: **66**/100
+Haszno Score: **64**/100
 
-- [AI Product Developer - Senior Associate / Manager](https://haszno.com/hu/allasok/kulso/736473) – Melbourne, Victoria, Australia · **66**
+- [AI Product Developer - Senior Associate / Manager](https://haszno.com/hu/allasok/kulso/736473) – Melbourne, Victoria, Australia · **64**
 
 ## Shura (1)
 

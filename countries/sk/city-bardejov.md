@@ -1,6 +1,6 @@
 # Bardejov · Slovakia – Szlovákia
 
-31 open jobs · 26 companies · Haszno Score 72/100
+31 open jobs · 26 companies · Haszno Score 71/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -12,9 +12,9 @@ Haszno Score: **81**/100
 
 ## Arbeit Group (1)
 
-Haszno Score: **66**/100
+Haszno Score: **62**/100
 
-- [Manažér obchodu \| Projektleiter](https://haszno.com/hu/allasok/kulso/587111) – Na Hradbách 5, Bardejov · **66**
+- [Manažér obchodu \| Projektleiter](https://haszno.com/hu/allasok/kulso/587111) – Na Hradbách 5, Bardejov · **62**
 
 ## BILLA s.r.o. (1)
 
@@ -88,9 +88,9 @@ Haszno Score: **77**/100
 
 ## Newport Group, a.s. (1)
 
-Haszno Score: **84**/100
+Haszno Score: **81**/100
 
-- [Suplujúci Lektor pre kurz Operátor výroby - Bardejov](https://haszno.com/hu/allasok/kulso/546541) – Bardejov · **84**
+- [Suplujúci Lektor pre kurz Operátor výroby - Bardejov](https://haszno.com/hu/allasok/kulso/546541) – Bardejov · **81**
 
 ## Pho Company, s. r. o. (1)
 
@@ -100,9 +100,9 @@ Haszno Score: **60**/100
 
 ## Prima banka Slovensko, a.s. (1)
 
-Haszno Score: **84**/100
+Haszno Score: **81**/100
 
-- [Osobný bankár - Bardejov (M/Ž)](https://haszno.com/hu/allasok/kulso/552397) – Bardejov · **84**
+- [Osobný bankár - Bardejov (M/Ž)](https://haszno.com/hu/allasok/kulso/552397) – Bardejov · **81**
 
 ## PS9-HVAR, s.r.o. (1)
 
@@ -112,9 +112,9 @@ Haszno Score: **72**/100
 
 ## RC SLOVAK BAU s. r. o. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **62**/100
 
-- [SUZI STUDIO kaderníčka Bardejov](https://haszno.com/hu/allasok/kulso/587773) – Dlhý rad, Bardejov · **66**
+- [SUZI STUDIO kaderníčka Bardejov](https://haszno.com/hu/allasok/kulso/587773) – Dlhý rad, Bardejov · **62**
 
 ## Richard Matušovský (1)
 

@@ -48,9 +48,9 @@ Haszno Score: **64**/100
 
 ## Kerex s.r.o. (2)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Prípravár výroby](https://haszno.com/hu/allasok/kulso/587942) – Stavbárov, Michalovce · **77**
+- [Prípravár výroby](https://haszno.com/hu/allasok/kulso/587942) – Stavbárov, Michalovce · **73**
 - [Zvárač CO2](https://haszno.com/hu/allasok/kulso/574852) – Michalovce · **75**
 
 ## KUBA-JODA s.r.o. (1)
@@ -159,9 +159,9 @@ Haszno Score: **81**/100
 
 ## VAVD s.r.o. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Hľadáme pomocného kuchára/kuchárku do stabilnej firmy](https://haszno.com/hu/allasok/kulso/592052) – Agátová 48, Michalovce · **70**
+- [Hľadáme pomocného kuchára/kuchárku do stabilnej firmy](https://haszno.com/hu/allasok/kulso/592052) – Agátová 48, Michalovce · **65**
 
 ## Veselá veda Slovensko o.z. (1)
 
@@ -171,10 +171,10 @@ Haszno Score: **73**/100
 
 ## Všeobecná úverová banka, a.s., Intesa Sanpaolo (2)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
 - [Osobný poradca/poradkyňa klienta Michalovce](https://haszno.com/hu/allasok/kulso/566465) – Michalovce · **77**
-- [Poradca/Poradkyňa klienta Michalovce](https://haszno.com/hu/allasok/kulso/549142) – Michalovce · **78**
+- [Poradca/Poradkyňa klienta Michalovce](https://haszno.com/hu/allasok/kulso/549142) – Michalovce · **75**
 
 ## WESTech, spol. s r.o. (1)
 

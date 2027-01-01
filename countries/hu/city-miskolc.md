@@ -1,17 +1,15 @@
 # Miskolc · Hungary – Magyarország
 
-82 open jobs · 31 companies · Haszno Score 81/100 · 🆕 6 new in 24 h
+82 open jobs · 31 companies · Haszno Score 81/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [HR gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/813723) – Mind-Diák Iskolaszövetkezet – Miskolc · **85** · 🆕
 - [HR gyakornok toborzási területen - diákmunka](https://haszno.com/hu/allasok/kulso/813724) – Mind-Diák Iskolaszövetkezet – Miskolc · **85** · 🆕
 - [Beszerzési gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/813679) – Mind-Diák Iskolaszövetkezet – Miskolc · **85** · 🆕
 - [Telefonos ügyfélszolgálat munkatárs](https://haszno.com/hu/allasok/kulso/813818) – Optesz Opus Zrt. – Miskolc · **85** · 🆕
-- [Áruházi munkatárs (WHC013687)](https://haszno.com/hu/allasok/kulso/814951) – WHC PERSONAL KFT. – Miskolc · **86** · 🆕
-- [Kirendeltség vezető](https://haszno.com/hu/allasok/kulso/811493) – Bardi Auto – Miskolc · **82** · 🆕
 
 ## Avalon Park Kft. (1)
 
@@ -23,7 +21,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **82**/100
 
-- [Kirendeltség vezető](https://haszno.com/hu/allasok/kulso/811493) – Miskolc · **82** · 🆕
+- [Kirendeltség vezető](https://haszno.com/hu/allasok/kulso/811493) – Miskolc · **82**
 
 ## Bart Lux Kereskedelmi Kft. (1)
 
@@ -184,9 +182,9 @@ Haszno Score: **80**/100
 
 ## Miskolc Megyei Jogú Város Polgármesteri Hivatala (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [Városépítészeti ügyintéző](https://haszno.com/hu/allasok/kulso/686370) – Miskolc · **81**
+- [Városépítészeti ügyintéző](https://haszno.com/hu/allasok/kulso/686370) – Miskolc · **76**
 
 ## MŰISZ Iskolaszövetkezet (1)
 
@@ -236,7 +234,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **86**/100
 
-- [Áruházi munkatárs (WHC013687)](https://haszno.com/hu/allasok/kulso/814951) – Miskolc · **86** · 🆕
+- [Áruházi munkatárs (WHC013687)](https://haszno.com/hu/allasok/kulso/814951) – Miskolc · **86**
 
 ## wherewework Jobs (7)
 

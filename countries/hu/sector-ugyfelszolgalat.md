@@ -132,9 +132,9 @@ Haszno Score: **80**/100
 - [100% Home office - Chat agent (m/w/d) telekommunikáció területén német nyelvtudással](https://haszno.com/hu/allasok/kulso/814930) – Pécs · **84**
 - [100% Home office - Chat agent (m/w/d) telekommunikáció területén német nyelvtudással](https://haszno.com/hu/allasok/kulso/778929) – Pécs · **84**
 - [100% Homeoffice - Chat Agent (m/w/d) im Mobilfunk-Support - Deutsch](https://haszno.com/hu/allasok/kulso/777572) – Pécs · remote · **80**
-- [Kundenberater (m/w/d) Pécs - DEUTSCH](https://haszno.com/hu/allasok/kulso/754766) – Pécs · **80**
+- [Kundenberater (m/w/d) Pécs - DEUTSCH](https://haszno.com/hu/allasok/kulso/754766) – Pécs · **78**
 - [100% Home office - Német nyelvű ügyfélszolgálati és értékesítési munkatárs (m/w/d)](https://haszno.com/hu/allasok/kulso/754765) – Hungary · **76**
-- [Német nyelvű ügyfélszolgálati munkatárs (m/w/d) - PÉCS](https://haszno.com/hu/allasok/kulso/734132) – Pécs · **79**
+- [Német nyelvű ügyfélszolgálati munkatárs (m/w/d) - PÉCS](https://haszno.com/hu/allasok/kulso/734132) – Pécs · **77**
 - [Ügyféltanácsadó (m/w/d) app support területén német nyelvtudással - hibrid](https://haszno.com/hu/allasok/kulso/593759) – Pécs · **77**
 - [1st Level Helpdesk munkatárs (német) - E-Health szoftver](https://haszno.com/hu/allasok/kulso/593753) – Pécs · **77**
 
@@ -384,15 +384,15 @@ Haszno Score: **65**/100
 
 ## Mind-Diák Iskolaszövetkezet (7)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [Ügyfélszolgálati gyakornok](https://haszno.com/hu/allasok/kulso/804968) – Budapest XXII. · **82**
 - [Ügyfélszolgálati gyakornok – Budapest XXII.](https://haszno.com/hu/allasok/kulso/709965) – Budapest XXII. kerület · **88**
 - [Telefonos operátor román nyelvtudással – Országos](https://haszno.com/hu/allasok/kulso/709964) – Országos · **83**
 - [Ügyfélszolgálati gyakornok német nyelvtudással](https://haszno.com/hu/allasok/kulso/605824) – Budapest XI. · **82**
-- [Telefonos operátor román nyelvtudással](https://haszno.com/hu/allasok/kulso/565002) – Országos · **75**
+- [Telefonos operátor román nyelvtudással](https://haszno.com/hu/allasok/kulso/565002) – Országos · **72**
 - [Telefonos operátor román nyelvtudással](https://haszno.com/hu/allasok/kulso/564014) – Országos · **72**
-- [Piackutatási és ügyfélélmény gyakornok](https://haszno.com/hu/allasok/kulso/559938) – Budapest V. · **75**
+- [Piackutatási és ügyfélélmény gyakornok](https://haszno.com/hu/allasok/kulso/559938) – Budapest V. · **72**
 
 ## MOL Group (1)
 

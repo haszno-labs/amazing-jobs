@@ -22,9 +22,9 @@ Haszno Score: **81**/100
 
 ## CHETRA SK, s.r.o. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **72**/100
 
-- [Pracovník / pracovníčka pre príjem poistných udalostí](https://haszno.com/hu/allasok/kulso/585661) – Mierová 95/94, Humenné · **76**
+- [Pracovník / pracovníčka pre príjem poistných udalostí](https://haszno.com/hu/allasok/kulso/585661) – Mierová 95/94, Humenné · **72**
 
 ## ČSOB Finančná skupina (1)
 
@@ -102,9 +102,9 @@ Haszno Score: **72**/100
 
 ## Prima banka Slovensko, a.s. (1)
 
-Haszno Score: **84**/100
+Haszno Score: **81**/100
 
-- [Osobný bankár - Humenné (M/Ž)](https://haszno.com/hu/allasok/kulso/550042) – Humenné · **84**
+- [Osobný bankár - Humenné (M/Ž)](https://haszno.com/hu/allasok/kulso/550042) – Humenné · **81**
 
 ## Reinter s.r.o. (1)
 

@@ -10,9 +10,9 @@
 
 ## DataCrunch (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Software Engineering Manager](https://haszno.com/hu/allasok/kulso/685111) – Gulshan, Dhaka, Bangladesh · **68**
+- [Software Engineering Manager](https://haszno.com/hu/allasok/kulso/685111) – Gulshan, Dhaka, Bangladesh · **66**
 
 ## Keeal (1)
 

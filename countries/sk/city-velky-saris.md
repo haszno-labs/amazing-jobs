@@ -21,9 +21,9 @@ Haszno Score: **63**/100
 
 ## Mestský úrad Veľký Šariš (1)
 
-Haszno Score: **69**/100
+Haszno Score: **66**/100
 
-- [Vedúci/Vedúca oddelenia výstavby, životného prostredia a dopravy](https://haszno.com/hu/allasok/kulso/548584) – Mestský úrad Veľký Šariš, Námestie svätého Jakuba, Veľký Šariš · **69**
+- [Vedúci/Vedúca oddelenia výstavby, životného prostredia a dopravy](https://haszno.com/hu/allasok/kulso/548584) – Mestský úrad Veľký Šariš, Námestie svätého Jakuba, Veľký Šariš · **66**
 
 ## Občianske združenie Barlička (2)
 

@@ -1,6 +1,6 @@
 # Szeged · Hungary – Magyarország
 
-47 open jobs · 39 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
+46 open jobs · 39 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -142,12 +142,11 @@ Haszno Score: **73**/100
 
 - [Logisztikai adminisztrátor (SZEGED)](https://haszno.com/hu/allasok/kulso/629894) – Szeged · **73**
 
-## Mind-Diák Iskolaszövetkezet (3)
+## Mind-Diák Iskolaszövetkezet (2)
 
 Haszno Score: **78**/100
 
 - [Gyártási és összeszerelési diák munkatárs - diákmunka](https://haszno.com/hu/allasok/kulso/660611) – Szeged · **78**
-- [Pártfogó toborzó](https://haszno.com/hu/allasok/kulso/564983) – Szeged · **79**
 - [Gyártási és összeszerelési diák munkatárs](https://haszno.com/hu/allasok/kulso/562066) – Szeged · **77**
 
 ## Molekularis Ujjlenyomat Kutato Központ Nonprofit Kft. (1)

@@ -33,10 +33,10 @@ Haszno Score: **75**/100
 
 ## AMEOS (2)
 
-Haszno Score: **72**/100
+Haszno Score: **69**/100
 
-- [Psychiater](https://haszno.com/hu/allasok/kulso/552404) – Sommersbergseestraße, Bad Aussee, Rakúsko · **72**
-- [Lekár v špecializačnej príprave na psychiatriu a psychoterapiu](https://haszno.com/hu/allasok/kulso/550091) – Sommersbergseestraße 395, Bad Aussee, Rakúsko · **72**
+- [Psychiater](https://haszno.com/hu/allasok/kulso/552404) – Sommersbergseestraße, Bad Aussee, Rakúsko · **69**
+- [Lekár v špecializačnej príprave na psychiatriu a psychoterapiu](https://haszno.com/hu/allasok/kulso/550091) – Sommersbergseestraße 395, Bad Aussee, Rakúsko · **69**
 
 ## Andritz Group (15)
 
@@ -102,9 +102,9 @@ Haszno Score: **78**/100
 
 ## ENGEL Österreich - Wir sind ENGEL (1)
 
-Haszno Score: **66**/100
+Haszno Score: **64**/100
 
-- [Software Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/677986) – Rankweil, Vorarlberg, Austria · **66**
+- [Software Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/677986) – Rankweil, Vorarlberg, Austria · **64**
 
 ## Erste Group (36)
 
@@ -232,15 +232,15 @@ Haszno Score: **63**/100
 
 ## LAPINTRANS, s.r.o. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Vodič/ Vodička MKD](https://haszno.com/hu/allasok/kulso/592215) – Banskobystrický kraj, Rakúsko · **70**
+- [Vodič/ Vodička MKD](https://haszno.com/hu/allasok/kulso/592215) – Banskobystrický kraj, Rakúsko · **65**
 
 ## Lepšia Práca (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Sadrokartonista - Montáž sadrokartónových konštrukcií a priečok (Mgr. Anna Pekarčíková HIC INTERNATIONAL)](https://haszno.com/hu/allasok/kulso/591020) – Rakúsko · **69**
+- [Sadrokartonista - Montáž sadrokartónových konštrukcií a priečok (Mgr. Anna Pekarčíková HIC INTERNATIONAL)](https://haszno.com/hu/allasok/kulso/591020) – Rakúsko · **64**
 
 ## Lindström, s.r.o. (1)
 
@@ -436,8 +436,8 @@ Haszno Score: **74**/100
 - [Mitarbeiter Verkauf Feinkost (m/w/d) 10-30 Std./Wo -…](https://haszno.com/hu/allasok/kulso/683120) – Austria · **76**
 - [Lehrling Einzelhandel mit Schwerpunkt Lebensmittel (m/w/d)…](https://haszno.com/hu/allasok/kulso/683119) – Austria · **74**
 - [Verkäufer Allrounder (m/w/d) 10-30 Std./Wo - Neueröffnung…](https://haszno.com/hu/allasok/kulso/683118) – Austria · **74**
-- [Abteilungsleitung Feinkost (m/w/d) 38,5 Std./Wo -…](https://haszno.com/hu/allasok/kulso/683115) – Austria · **76**
-- [Abteilungsleitung Obst &amp; Gemüse (m/w/d) 38,5 Std./Wo -…](https://haszno.com/hu/allasok/kulso/683114) – Austria · **76**
+- [Abteilungsleitung Feinkost (m/w/d) 38,5 Std./Wo -…](https://haszno.com/hu/allasok/kulso/683115) – Austria · **74**
+- [Abteilungsleitung Obst &amp; Gemüse (m/w/d) 38,5 Std./Wo -…](https://haszno.com/hu/allasok/kulso/683114) – Austria · **74**
 - [Lehrling Einzelhandel mit Schwerpunkt Lebensmittel (m/w/d)…](https://haszno.com/hu/allasok/kulso/683059) – Austria · **78**
 - [Stv. Filialleitung (m/w/d) 38,5 Std./Wo - Neueröffnung…](https://haszno.com/hu/allasok/kulso/663958) – Austria · **74**
 - [Lehrling Einzelhandel Schwerpunkt Lebensmittel (m/w/d) -…](https://haszno.com/hu/allasok/kulso/663957) – Austria · **74**
@@ -548,8 +548,8 @@ Haszno Score: **74**/100
 - [Koch (m/w/d), 40 Std./Woche, IM48G](https://haszno.com/hu/allasok/kulso/546465) – Austria · **73**
 - [Berufspraktikant Employer Branding (m/w/d)](https://haszno.com/hu/allasok/kulso/546464) – Austria · **71**
 - [Mitarbeiter Lager (m/w/d), Geringfügig Samstag, IM33](https://haszno.com/hu/allasok/kulso/546463) – Austria · **73**
-- [Mitarbeiter Kantine TANN Teilzeit (m/w/d)](https://haszno.com/hu/allasok/kulso/546083) – Austria · **74**
-- [Mitarbeiter Kassa (m/w/d) 20 Std./Wo](https://haszno.com/hu/allasok/kulso/546082) – Austria · **76**
+- [Mitarbeiter Kantine TANN Teilzeit (m/w/d)](https://haszno.com/hu/allasok/kulso/546083) – Austria · **71**
+- [Mitarbeiter Kassa (m/w/d) 20 Std./Wo](https://haszno.com/hu/allasok/kulso/546082) – Austria · **73**
 
 ## Sport &amp; Mode-Treff GmbH (1)
 
@@ -602,9 +602,9 @@ Haszno Score: **70**/100
 
 ## Vienna Insurance Group AG (1)
 
-Haszno Score: **67**/100
+Haszno Score: **64**/100
 
-- [Actuarial Modelling Specialist (all genders) - Life &amp; Health](https://haszno.com/hu/allasok/kulso/547317) – Austria · **67**
+- [Actuarial Modelling Specialist (all genders) - Life &amp; Health](https://haszno.com/hu/allasok/kulso/547317) – Austria · **64**
 
 ## Voestalpine (19)
 

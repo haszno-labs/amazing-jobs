@@ -1,6 +1,6 @@
 # Kežmarok · Slovakia – Szlovákia
 
-20 open jobs · 10 companies · Haszno Score 75/100
+20 open jobs · 10 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -25,9 +25,9 @@ Haszno Score: **84**/100
 
 ## BUILDING ROOFS s. r. o. (1)
 
-Haszno Score: **64**/100
+Haszno Score: **59**/100
 
-- [Pomocný pracovník pri realizácii striech](https://haszno.com/hu/allasok/kulso/592554) – Kežmarok · **64**
+- [Pomocný pracovník pri realizácii striech](https://haszno.com/hu/allasok/kulso/592554) – Kežmarok · **59**
 
 ## Hengstler, s.r.o. (4)
 
@@ -40,15 +40,15 @@ Haszno Score: **77**/100
 
 ## INDEX NOSLUŠ s.r.o. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **77**/100
 
-- [Ovládaš vysokozdvižný vozík lepšie než svoje auto? Poď jazdiť do Popradu!](https://haszno.com/hu/allasok/kulso/548250) – Kežmarok · **80**
+- [Ovládaš vysokozdvižný vozík lepšie než svoje auto? Poď jazdiť do Popradu!](https://haszno.com/hu/allasok/kulso/548250) – Kežmarok · **77**
 
 ## KARLOFF s. r. o. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **66**/100
 
-- [Upratovačka / upratovač](https://haszno.com/hu/allasok/kulso/546739) – Pradiareň, Kežmarok · **69**
+- [Upratovačka / upratovač](https://haszno.com/hu/allasok/kulso/546739) – Pradiareň, Kežmarok · **66**
 
 ## Lepšia Práca (1)
 

@@ -16,9 +16,9 @@ Haszno Score: **71**/100
 
 ## Érdi Tankerületi Központ (3)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [gyógypedagógus](https://haszno.com/hu/allasok/kulso/716737) – Érd · **68**
+- [gyógypedagógus](https://haszno.com/hu/allasok/kulso/716737) – Érd · **63**
 - [gyógypedagógus](https://haszno.com/hu/allasok/kulso/710042) – Érd · **63**
 - [utazó gyógypedagógus](https://haszno.com/hu/allasok/kulso/710041) – Érd · **63**
 

@@ -1,13 +1,14 @@
 # United Kingdom – Egyesült Királyság
 
-4,684 open jobs · 1,091 companies · Haszno Score 77/100 · 🆕 32 new in 24 h
+4,684 open jobs · 1,092 companies · Haszno Score 77/100 · 🆕 33 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **#–R** · [R–Z](gb-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (32)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (33)
 
+- [AI &amp; Automation Engineer](https://haszno.com/hu/allasok/kulso/818340) – Ekco – London, England, UK · **71** · 🆕
 - [Customer Success Consultant, UK](https://haszno.com/hu/allasok/kulso/817670) – Zinier – United Kingdom · **75** · 🆕
 - [Solution Architect, UK](https://haszno.com/hu/allasok/kulso/817669) – Zinier – United Kingdom · **75** · 🆕
 - [Presales Solution Consultant, UK](https://haszno.com/hu/allasok/kulso/817667) – Zinier – United Kingdom · **75** · 🆕
@@ -820,9 +821,9 @@ Haszno Score: **69**/100
 
 ## ASOS.com (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Senior AI / LLM Engineer](https://haszno.com/hu/allasok/kulso/686349) – London, England, UK · **73**
+- [Senior AI / LLM Engineer](https://haszno.com/hu/allasok/kulso/686349) – London, England, UK · **71**
 
 ## Aspire People Limited (10)
 
@@ -2692,6 +2693,12 @@ Haszno Score: **76**/100
 - [Systematic Trader - Commodities / FX - Man Group plc](https://haszno.com/hu/allasok/kulso/607755) – London · **74**
 - [Financial Crime Project Manager - Name Screening - M&amp;G](https://haszno.com/hu/allasok/kulso/607754) – London · **80**
 
+## Ekco (1)
+
+Haszno Score: **71**/100
+
+- [AI &amp; Automation Engineer](https://haszno.com/hu/allasok/kulso/818340) – London, England, UK · **71** · 🆕
+
 ## Elbrus Partners Limited (1)
 
 Haszno Score: **79**/100
@@ -2918,9 +2925,9 @@ Haszno Score: **83**/100
 
 ## Esko (5)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
-- [Technical Expert - Agentic Systems](https://haszno.com/hu/allasok/kulso/755380) – Bristol, England, UK · remote · **80**
+- [Technical Expert - Agentic Systems](https://haszno.com/hu/allasok/kulso/755380) – Bristol, England, UK · remote · **78**
 - [Senior Software Engineer – Agentic AI &amp; Python](https://haszno.com/hu/allasok/kulso/686342) – London, England, UK · remote · **71**
 - [Senior Software Engineer – Agentic AI &amp; Python](https://haszno.com/hu/allasok/kulso/686341) – Cannock Wood, England, UK · remote · **71**
 - [Senior Software Engineer – Agentic AI &amp; Python](https://haszno.com/hu/allasok/kulso/663832) – Bristol, England, UK · remote · **71**
@@ -4688,10 +4695,10 @@ Haszno Score: **73**/100
 
 ## JPMorganChase (2)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Sr. Lead Software Engineer - Python, AWS, AI](https://haszno.com/hu/allasok/kulso/738515) – Glasgow, Scotland, UK · **80**
-- [AIML Python Developer - Software Engineer III](https://haszno.com/hu/allasok/kulso/728438) – Glasgow, Scotland, UK · **75**
+- [AIML Python Developer - Software Engineer III](https://haszno.com/hu/allasok/kulso/728438) – Glasgow, Scotland, UK · **73**
 
 ## Jubilee Hospitality (2)
 
@@ -5003,9 +5010,9 @@ Haszno Score: **77**/100
 
 ## Lenovo (1)
 
-Haszno Score: **76**/100
+Haszno Score: **69**/100
 
-- [Forward Deployed Engineer](https://haszno.com/hu/allasok/kulso/745501) – Farnborough, England, UK · **76**
+- [Forward Deployed Engineer](https://haszno.com/hu/allasok/kulso/745501) – Farnborough, England, UK · **69**
 
 ## Leonardo SpA (5)
 
@@ -6398,11 +6405,10 @@ Haszno Score: **69**/100
 
 - [Occupational Therapist](https://haszno.com/hu/allasok/kulso/545587) – Princes Risborough · **69**
 
-## Outsource UK (2)
+## Outsource UK (1)
 
-Haszno Score: **79**/100
+Haszno Score: **80**/100
 
-- [V07025 Structures Engineer](https://haszno.com/hu/allasok/kulso/651008) – Prestwick · **78**
 - [Lead EC&amp;I Engineer](https://haszno.com/hu/allasok/kulso/617494) – Bristol · **80**
 
 ## Owen Thomas \| B Corp™ (1)
@@ -6734,9 +6740,9 @@ Haszno Score: **72**/100
 
 ## Pigment (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Senior GenAI Engineer - AI Backbone Community (UK)](https://haszno.com/hu/allasok/kulso/686348) – London, England, UK · remote · **76**
+- [Senior GenAI Engineer - AI Backbone Community (UK)](https://haszno.com/hu/allasok/kulso/686348) – London, England, UK · remote · **74**
 
 ## Pineapple Careers (1)
 

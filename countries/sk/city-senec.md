@@ -1,14 +1,8 @@
 # Senec · Slovakia – Szlovákia
 
-90 open jobs · 63 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
+90 open jobs · 63 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
-
-- [Vedúci/a zmeny NAY Senec (Centrálny sklad)](https://haszno.com/hu/allasok/kulso/807357) – NAY a.s. – Senec · **86** · 🆕
-- [Skladník/čka NAY Senec (Centrálny sklad)](https://haszno.com/hu/allasok/kulso/807356) – NAY a.s. – Senec · **86** · 🆕
-- [Skladník/čka - Vodič/čka NAY Senec (Centrálny sklad)](https://haszno.com/hu/allasok/kulso/807354) – NAY a.s. – Senec · **86** · 🆕
 
 ## ADHEX TECHNOLOGIES SLOVAKIA s. r. o. (1)
 
@@ -18,10 +12,10 @@ Haszno Score: **71**/100
 
 ## Alžbetin Dom, o.z. (2)
 
-Haszno Score: **66**/100
+Haszno Score: **64**/100
 
 - [Kuchár v zariadení pre seniorov](https://haszno.com/hu/allasok/kulso/595351) – Slnečné jazerá - juh, Senec · **62**
-- [Opatrovateľ v zariadení pre seniorov](https://haszno.com/hu/allasok/kulso/587891) – Slnečné jazerá - juh, Senec · **69**
+- [Opatrovateľ v zariadení pre seniorov](https://haszno.com/hu/allasok/kulso/587891) – Slnečné jazerá - juh, Senec · **65**
 
 ## Arthur WELTER SK s. r. o. (1)
 
@@ -31,17 +25,17 @@ Haszno Score: **66**/100
 
 ## BENU / PHOENIX (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Farmaceut / Farmaceutka - Senec](https://haszno.com/hu/allasok/kulso/548414) – Senec · **76**
+- [Farmaceut / Farmaceutka - Senec](https://haszno.com/hu/allasok/kulso/548414) – Senec · **73**
 
 ## Carcoustics Slovakia Senec, s.r.o. (3)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Personalista](https://haszno.com/hu/allasok/kulso/591901) – Diaľničná cesta, Senec · **70**
 - [Údržbár - elektromechanik](https://haszno.com/hu/allasok/kulso/591816) – Senec · **73**
-- [Kvality inžinier](https://haszno.com/hu/allasok/kulso/574757) – Diaľničná, Senec · **79**
+- [Kvality inžinier](https://haszno.com/hu/allasok/kulso/574757) – Diaľničná, Senec · **75**
 
 ## CENTRUM PHARMACIA I. s.r.o. (1)
 
@@ -57,9 +51,9 @@ Haszno Score: **79**/100
 
 ## Detská ambulancia MEDKO s. r. o. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **62**/100
 
-- [Sestra v pediatrickej ambulancii](https://haszno.com/hu/allasok/kulso/582531) – Námestie 1. mája 6, Senec · **66**
+- [Sestra v pediatrickej ambulancii](https://haszno.com/hu/allasok/kulso/582531) – Námestie 1. mája 6, Senec · **62**
 
 ## DEVICE s.r.o. (2)
 
@@ -70,10 +64,10 @@ Haszno Score: **73**/100
 
 ## DHL Group (2)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Junior Back office analyst/ka](https://haszno.com/hu/allasok/kulso/608460) – Senec · **76**
-- [Disponent/Disponentka - Freight Forwarder](https://haszno.com/hu/allasok/kulso/549726) – Senec · **76**
+- [Disponent/Disponentka - Freight Forwarder](https://haszno.com/hu/allasok/kulso/549726) – Senec · **73**
 
 ## DHL Supply Chain (1)
 
@@ -95,17 +89,17 @@ Haszno Score: **71**/100
 
 ## DSV Road s. r. o. (3)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Freight Forwarder/Disponent/ka, Senec](https://haszno.com/hu/allasok/kulso/785092) – Senec · **78**
 - [Skladník/skladníčka - Senec, logistický park](https://haszno.com/hu/allasok/kulso/591909) – Senec · **69**
-- [Administratívny pracovník/pracovníčka v logistike](https://haszno.com/hu/allasok/kulso/585822) – Senec · **73**
+- [Administratívny pracovník/pracovníčka v logistike](https://haszno.com/hu/allasok/kulso/585822) – Senec · **69**
 
 ## DUOS očná ambulancia - MUDr. Stanislava Bírócziová s.r.o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Očný lekár / oftalmológ – DUOS očná ambulancia](https://haszno.com/hu/allasok/kulso/555876) – Senec · **75**
+- [Očný lekár / oftalmológ – DUOS očná ambulancia](https://haszno.com/hu/allasok/kulso/555876) – Senec · **70**
 
 ## ELETECHNIK s.r.o. (1)
 
@@ -263,17 +257,17 @@ Haszno Score: **78**/100
 
 ## Nagel Slovensko s.r.o. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **77**/100
 
-- [Staňte sa Shift Leaderom/kou\: Využite svoju vodcovskú silu a ovplyvnite náš úspech!](https://haszno.com/hu/allasok/kulso/587883) – Senec · **81**
+- [Staňte sa Shift Leaderom/kou\: Využite svoju vodcovskú silu a ovplyvnite náš úspech!](https://haszno.com/hu/allasok/kulso/587883) – Senec · **77**
 
 ## NAY a.s. (4)
 
 Haszno Score: **85**/100
 
-- [Vedúci/a zmeny NAY Senec (Centrálny sklad)](https://haszno.com/hu/allasok/kulso/807357) – Senec · **86** · 🆕
-- [Skladník/čka NAY Senec (Centrálny sklad)](https://haszno.com/hu/allasok/kulso/807356) – Senec · **86** · 🆕
-- [Skladník/čka - Vodič/čka NAY Senec (Centrálny sklad)](https://haszno.com/hu/allasok/kulso/807354) – Senec · **86** · 🆕
+- [Vedúci/a zmeny NAY Senec (Centrálny sklad)](https://haszno.com/hu/allasok/kulso/807357) – Senec · **86**
+- [Skladník/čka NAY Senec (Centrálny sklad)](https://haszno.com/hu/allasok/kulso/807356) – Senec · **86**
+- [Skladník/čka - Vodič/čka NAY Senec (Centrálny sklad)](https://haszno.com/hu/allasok/kulso/807354) – Senec · **86**
 - [Koordinátor/ka expedície NAY Senec (Centrálny sklad)](https://haszno.com/hu/allasok/kulso/582308) – Senec · **81**
 
 ## SCANIA SLOVAKIA s.r.o. (3)
@@ -313,9 +307,9 @@ Haszno Score: **76**/100
 
 ## STOMAPET, s.r.o. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **72**/100
 
-- [Zubný asistent / zdravotná sestra v zubnej klinike DentaSen v Senci](https://haszno.com/hu/allasok/kulso/587927) – Vajanského 1156/6, Senec · **76**
+- [Zubný asistent / zdravotná sestra v zubnej klinike DentaSen v Senci](https://haszno.com/hu/allasok/kulso/587927) – Vajanského 1156/6, Senec · **72**
 
 ## Stomatológia BL s. r. o. (1)
 
@@ -405,9 +399,9 @@ Haszno Score: **78**/100
 
 ## Yusen Logistics (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Head of Operations, Land Transport, CZ&amp;SK](https://haszno.com/hu/allasok/kulso/812096) – Senec · **80**
+- [Head of Operations, Land Transport, CZ&amp;SK](https://haszno.com/hu/allasok/kulso/812096) – Senec · **75**
 
 ## Základná škola, Kysucká 14, Senec (1)
 

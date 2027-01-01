@@ -1,10 +1,10 @@
 # Manufacturing – Gyártás · Hungary – Magyarország
 
-292 open jobs · 176 companies · Haszno Score 77/100 · 🆕 15 new in 24 h
+292 open jobs · 176 companies · Haszno Score 77/100 · 🆕 12 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
 
 - [Termelésirányító / Műszakvezető](https://haszno.com/hu/allasok/kulso/813710) – Beck And Partners Kft. – Nagytarcsa · **85** · 🆕
 - [Gépkezelő](https://haszno.com/hu/allasok/kulso/813792) – Musashi Hungary Fuzesabony Kft. – Fuzesabony · **78** · 🆕
@@ -18,9 +18,6 @@
 - [Barback diákmunka – Budapest szívében](https://haszno.com/hu/allasok/kulso/803256) – Con Work Szolgáltató és Kereskedelmi Iskolaszövetkezet – Budapest · **83** · 🆕
 - [Műszaki előkészítő](https://haszno.com/hu/allasok/kulso/803307) – Magnaindustrial Építő és Szereloipari Kft. – Sutto · **81** · 🆕
 - [Komissziós diákmunka](https://haszno.com/hu/allasok/kulso/803259) – Con Work Szolgáltató és Kereskedelmi Iskolaszövetkezet – Hungary · **75** · 🆕
-- [Minőségellenőr (WHC01484)](https://haszno.com/hu/allasok/kulso/814972) – WHC PERSONAL KFT. – Zalaegerszeg · **88** · 🆕
-- [operátor (WHC014048)](https://haszno.com/hu/allasok/kulso/813825) – WHC PERSONAL KFT. – Vecsés · **90** · 🆕
-- [Senior Operátor (WHC013846)](https://haszno.com/hu/allasok/kulso/813824) – WHC PERSONAL KFT. – Vecsés · **88** · 🆕
 
 ## ABACUS MEDICINE (1)
 
@@ -412,9 +409,9 @@ Haszno Score: **76**/100
 
 ## FrieslandCampina (1)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [Gépkezelő](https://haszno.com/hu/allasok/kulso/567061) – Mátészalka · **75**
+- [Gépkezelő](https://haszno.com/hu/allasok/kulso/567061) – Mátészalka · **72**
 
 ## Fuyao Glass Eastern Europe Kft. (1)
 
@@ -701,7 +698,7 @@ Haszno Score: **84**/100
 
 ## Mind-Diák Iskolaszövetkezet (15)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
 - [QC labor támogató gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/813638) – Hungary · **77** · 🆕
 - [Vizes ballon címkézés](https://haszno.com/hu/allasok/kulso/789200) – Budapest IX. · **77**
@@ -714,7 +711,7 @@ Haszno Score: **81**/100
 - [Összeszerelő](https://haszno.com/hu/allasok/kulso/577478) – Budapest X. · **80**
 - [QC labor támogató gyakornok](https://haszno.com/hu/allasok/kulso/565141) – Budapest X. · **75**
 - [Termeléstámogató mérnök gyakornok](https://haszno.com/hu/allasok/kulso/564990) – Veresegyház · **73**
-- [Shroud termeléstámogató mérnök gyakornok](https://haszno.com/hu/allasok/kulso/564981) – Veresegyház · **77**
+- [Shroud termeléstámogató mérnök gyakornok](https://haszno.com/hu/allasok/kulso/564981) – Veresegyház · **73**
 - [Gyártásfejlesztő mérnök gyakornok](https://haszno.com/hu/allasok/kulso/564013) – Budapest XXII. · **81**
 - [Gyártási és összeszerelési diák munkatárs](https://haszno.com/hu/allasok/kulso/562066) – Szeged · **77**
 - [QC labor támogató gyakornok](https://haszno.com/hu/allasok/kulso/559949) – Budapest X. · **75**
@@ -773,9 +770,9 @@ Haszno Score: **79**/100
 
 ## Norsk Hydro (2)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
-- [Gyártástervezési vezető](https://haszno.com/hu/allasok/kulso/735192) – Székesfehérvár · **80**
+- [Gyártástervezési vezető](https://haszno.com/hu/allasok/kulso/735192) – Székesfehérvár · **78**
 - [Gépbeállító](https://haszno.com/hu/allasok/kulso/638154) – Székesfehérvár · **78**
 
 ## Omterra (3)
@@ -1156,10 +1153,10 @@ Haszno Score: **83**/100
 Haszno Score: **85**/100
 
 - [Gépkezelő (WHC01300)](https://haszno.com/hu/allasok/kulso/815035) – Zalaegerszeg · **83**
-- [Minőségellenőr (WHC01484)](https://haszno.com/hu/allasok/kulso/814972) – Zalaegerszeg · **88** · 🆕
+- [Minőségellenőr (WHC01484)](https://haszno.com/hu/allasok/kulso/814972) – Zalaegerszeg · **88**
 - [Összeszerelő operátor (WHC01131)](https://haszno.com/hu/allasok/kulso/813829) – Mór · **83**
-- [operátor (WHC014048)](https://haszno.com/hu/allasok/kulso/813825) – Vecsés · **90** · 🆕
-- [Senior Operátor (WHC013846)](https://haszno.com/hu/allasok/kulso/813824) – Vecsés · **88** · 🆕
+- [operátor (WHC014048)](https://haszno.com/hu/allasok/kulso/813825) – Vecsés · **90**
+- [Senior Operátor (WHC013846)](https://haszno.com/hu/allasok/kulso/813824) – Vecsés · **88**
 - [Összeszerelő operátor (WHC01605)](https://haszno.com/hu/allasok/kulso/811588) – Mór · **83**
 - [Termelési operátor (WHC014029)](https://haszno.com/hu/allasok/kulso/811585) – Mór · **83**
 

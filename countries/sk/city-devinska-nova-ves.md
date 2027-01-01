@@ -12,10 +12,10 @@ Haszno Score: **74**/100
 
 ## AVE SK odpadové hospodárstvo s.r.o. (2)
 
-Haszno Score: **77**/100
+Haszno Score: **73**/100
 
-- [Administratívny pracovník prevádzky m/ž](https://haszno.com/hu/allasok/kulso/585858) – Jána Jonáša, Devínska Nová Ves · **77**
-- [Majster prevádzky](https://haszno.com/hu/allasok/kulso/585857) – Jána Jonáša, Devínska Nová Ves · **77**
+- [Administratívny pracovník prevádzky m/ž](https://haszno.com/hu/allasok/kulso/585858) – Jána Jonáša, Devínska Nová Ves · **73**
+- [Majster prevádzky](https://haszno.com/hu/allasok/kulso/585857) – Jána Jonáša, Devínska Nová Ves · **73**
 
 ## Decathlon SK s. r. o. (1)
 

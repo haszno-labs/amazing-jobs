@@ -18,11 +18,11 @@ Haszno Score: **79**/100
 
 ## AVA-STAV s.r.o. (3)
 
-Haszno Score: **76**/100
+Haszno Score: **72**/100
 
-- [Projektový manažér/projektová mažérka v stavebníctve](https://haszno.com/hu/allasok/kulso/587769) – Puškinova 700/90, Galanta · **77**
-- [Marketingový pracovník/ marketingová pracovníčka](https://haszno.com/hu/allasok/kulso/587230) – Galanta · **75**
-- [Zástupca/ zástupkyňa obchodného riaditeľa](https://haszno.com/hu/allasok/kulso/587194) – Galanta · **77**
+- [Projektový manažér/projektová mažérka v stavebníctve](https://haszno.com/hu/allasok/kulso/587769) – Puškinova 700/90, Galanta · **73**
+- [Marketingový pracovník/ marketingová pracovníčka](https://haszno.com/hu/allasok/kulso/587230) – Galanta · **71**
+- [Zástupca/ zástupkyňa obchodného riaditeľa](https://haszno.com/hu/allasok/kulso/587194) – Galanta · **73**
 
 ## AXIS-DENT, s.r.o. (1)
 
@@ -64,9 +64,9 @@ Haszno Score: **73**/100
 
 ## DAISY-ELEKTRO, spol. s r.o. (1)
 
-Haszno Score: **64**/100
+Haszno Score: **59**/100
 
-- [Vodič/vodička nákladného vozidla a obsluha HR](https://haszno.com/hu/allasok/kulso/592204) – Galanta · **64**
+- [Vodič/vodička nákladného vozidla a obsluha HR](https://haszno.com/hu/allasok/kulso/592204) – Galanta · **59**
 
 ## Danucem Slovensko a.s. (2)
 
@@ -169,9 +169,9 @@ Haszno Score: **62**/100
 
 ## Prvá stavebná sporiteľňa a.s. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [Odborný konzultant/odborná konzultantka pre Galantu](https://haszno.com/hu/allasok/kulso/581868) – Galanta · **81**
+- [Odborný konzultant/odborná konzultantka pre Galantu](https://haszno.com/hu/allasok/kulso/581868) – Galanta · **76**
 
 ## REMAX Centrum (1)
 

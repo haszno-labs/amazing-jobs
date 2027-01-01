@@ -1,12 +1,8 @@
 # AI – MI · Slovakia – Szlovákia
 
-63 open jobs · 41 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+63 open jobs · 41 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Computer Vision Software Developer (3D Vision &amp; AI)](https://haszno.com/hu/allasok/kulso/812133) – Zebra Technologies Slovakia s.r.o. – Bratislava · **74** · 🆕
 
 ## ableneo Slovensko s.r.o. (1)
 
@@ -96,11 +92,11 @@ Haszno Score: **73**/100
 
 ## ESET, spol. s r.o. (3)
 
-Haszno Score: **61**/100
+Haszno Score: **60**/100
 
 - [AI Researcher for AI Stack Security (m/f/n)](https://haszno.com/hu/allasok/kulso/591803) – Bratislava · **57**
 - [Machine Learning Researcher/Engineer (m/f/n)](https://haszno.com/hu/allasok/kulso/557625) – Bratislava · **61**
-- [Senior AI/ML Researcher (m/f/n)](https://haszno.com/hu/allasok/kulso/546361) – Bratislava · **64**
+- [Senior AI/ML Researcher (m/f/n)](https://haszno.com/hu/allasok/kulso/546361) – Bratislava · **61**
 
 ## Fores Technology Group (1)
 
@@ -154,10 +150,10 @@ Haszno Score: **83**/100
 
 ## Orange Slovensko, a.s. (2)
 
-Haszno Score: **72**/100
+Haszno Score: **69**/100
 
-- [Senior AI Engineer (ž/m)](https://haszno.com/hu/allasok/kulso/549537) – Bratislava · **72**
-- [AI Architect (ž/m)](https://haszno.com/hu/allasok/kulso/545795) – Bratislava · **72**
+- [Senior AI Engineer (ž/m)](https://haszno.com/hu/allasok/kulso/549537) – Bratislava · **69**
+- [AI Architect (ž/m)](https://haszno.com/hu/allasok/kulso/545795) – Bratislava · **69**
 
 ## Predajno-servisná sieť a importér Škoda Auto (1)
 
@@ -246,11 +242,11 @@ Haszno Score: **74**/100
 
 ## UNIQA Group Services (3)
 
-Haszno Score: **67**/100
+Haszno Score: **66**/100
 
 - [Lead Developer - Agentic AI Platform](https://haszno.com/hu/allasok/kulso/789095) – Nitra Region · **84**
 - [AI Integration Engineer - Agentic AI Platform](https://haszno.com/hu/allasok/kulso/592620) – Remote work · **57**
-- [Lead Developer - Agentic AI Platform](https://haszno.com/hu/allasok/kulso/587945) – Remote work · **61**
+- [Lead Developer - Agentic AI Platform](https://haszno.com/hu/allasok/kulso/587945) – Remote work · **57**
 
 ## VSE (1)
 
@@ -268,7 +264,7 @@ Haszno Score: **79**/100
 
 Haszno Score: **74**/100
 
-- [Computer Vision Software Developer (3D Vision &amp; AI)](https://haszno.com/hu/allasok/kulso/812133) – Bratislava · **74** · 🆕
+- [Computer Vision Software Developer (3D Vision &amp; AI)](https://haszno.com/hu/allasok/kulso/812133) – Bratislava · **74**
 
 ## Zurich Insurance Company Ltd, organizačná zložka (1)
 

@@ -1,13 +1,12 @@
 # Healthcare – Egészségügy · Hungary – Magyarország
 
-169 open jobs · 98 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
+169 open jobs · 98 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Dializáló nővér/ápoló (Budapest)](https://haszno.com/hu/allasok/kulso/813687) – Diaverum Hungary Kft. – Budapest · **82** · 🆕
-- [Ápoló/gondozó (WHC014223)](https://haszno.com/hu/allasok/kulso/817800) – WHC PERSONAL KFT. – Jobaháza · **88** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -113,9 +112,9 @@ Haszno Score: **80**/100
 
 ## Budapesti Módszertani Szociális Központ és Intézményei (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [segítő(2)](https://haszno.com/hu/allasok/kulso/671720) – Budapest · **80**
+- [segítő(2)](https://haszno.com/hu/allasok/kulso/671720) – Budapest · **75**
 
 ## Budapesti Peterfy Sandor Utcai Kórház Rendelointezet (2)
 
@@ -132,9 +131,9 @@ Haszno Score: **78**/100
 
 ## Ceva Santé Animale (3)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [GID Laboráns](https://haszno.com/hu/allasok/kulso/716751) – Budapest · **71**
+- [GID Laboráns](https://haszno.com/hu/allasok/kulso/716751) – Budapest · **66**
 - [GID Laboráns](https://haszno.com/hu/allasok/kulso/676920) – Budapest · **71**
 - [GID Laboráns](https://haszno.com/hu/allasok/kulso/676280) – Budapest · **71**
 
@@ -660,7 +659,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **88**/100
 
-- [Ápoló/gondozó (WHC014223)](https://haszno.com/hu/allasok/kulso/817800) – Jobaháza · **88** · 🆕
+- [Ápoló/gondozó (WHC014223)](https://haszno.com/hu/allasok/kulso/817800) – Jobaháza · **88**
 
 ## Xellia Gyogyszervegyeszeti Kft. (1)
 

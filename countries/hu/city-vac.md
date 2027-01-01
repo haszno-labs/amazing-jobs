@@ -1,16 +1,16 @@
 # Vác · Hungary – Magyarország
 
-18 open jobs · 8 companies · Haszno Score 72/100
+18 open jobs · 8 companies · Haszno Score 71/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## Action Gérontologique (3)
 
-Haszno Score: **62**/100
+Haszno Score: **59**/100
 
 - [Agent de soins de jour - EHPAD la Cormetière (H/F)](https://haszno.com/hu/allasok/kulso/785172) – Vác · **70**
-- [Aide-soignant / ASG pour EHPAD Le Val d'Evre 28/35 (H/F)](https://haszno.com/hu/allasok/kulso/710057) – Vác · **58**
-- [Agent de soins de jour CDD - EHPAD le Val d'Evre (H/F)](https://haszno.com/hu/allasok/kulso/671804) – Vác · **58**
+- [Aide-soignant / ASG pour EHPAD Le Val d'Evre 28/35 (H/F)](https://haszno.com/hu/allasok/kulso/710057) – Vác · **53**
+- [Agent de soins de jour CDD - EHPAD le Val d'Evre (H/F)](https://haszno.com/hu/allasok/kulso/671804) – Vác · **53**
 
 ## Bernath Kalman Reformatus Gimnazium (4)
 
@@ -29,12 +29,12 @@ Haszno Score: **65**/100
 
 ## education (4)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
 - [Directeurs/trices de séjour de vacances - été 2027 (H/F)](https://haszno.com/hu/allasok/kulso/771853) – Vác · **70**
 - [Animateurs/trices de séjour de vacances - été 2027 (H/F)](https://haszno.com/hu/allasok/kulso/771850) – Vác · **72**
 - [Agent d'animation et d'entretien 15,4/35 (H/F)](https://haszno.com/hu/allasok/kulso/771824) – Vác · **62**
-- [Adjoint au chef d'équipe restauration entretien scolaire 31,5/35 - CDD (H/F)](https://haszno.com/hu/allasok/kulso/686371) – Vác · **70**
+- [Adjoint au chef d'équipe restauration entretien scolaire 31,5/35 - CDD (H/F)](https://haszno.com/hu/allasok/kulso/686371) – Vác · **65**
 
 ## Maslen Kft. (1)
 
@@ -50,9 +50,9 @@ Haszno Score: **69**/100
 
 ## Ressources Numériques (1)
 
-Haszno Score: **58**/100
+Haszno Score: **53**/100
 
-- [Chef du service télécommunication, systèmes et réseaux (H/F)](https://haszno.com/hu/allasok/kulso/710055) – Vác · **58**
+- [Chef du service télécommunication, systèmes et réseaux (H/F)](https://haszno.com/hu/allasok/kulso/710055) – Vác · **53**
 
 ## Zollner Kft. (3)
 

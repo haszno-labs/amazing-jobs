@@ -1,6 +1,6 @@
 # Kechnec · Slovakia – Szlovákia
 
-47 open jobs · 16 companies · Haszno Score 73/100
+47 open jobs · 16 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -54,7 +54,7 @@ Haszno Score: **81**/100
 
 - [Začni nový rok s top benefitmi! Operátor/ka výroby v Kechneci – nástup od januára!](https://haszno.com/hu/allasok/kulso/752466) – Kechnec · **84**
 - [Naštartuj kariéru pri moderných strojoch\: Junior mechanik/čka v Kechneci.](https://haszno.com/hu/allasok/kulso/694342) – Kechnec · **84**
-- [Skladník / VZV-čkár\: 4 dni robíš, 4 dni máš voľno! Nástup priamo pod kmeň (m,ž).](https://haszno.com/hu/allasok/kulso/673028) – Kechnec · **84**
+- [Skladník / VZV-čkár\: 4 dni robíš, 4 dni máš voľno! Nástup priamo pod kmeň (m,ž).](https://haszno.com/hu/allasok/kulso/673028) – Kechnec · **82**
 - [Bavia ťa stroje a automatizácia? Naštartuj kariéru ako Junior mechanik/čka! Nástup priamo pod kmeň.](https://haszno.com/hu/allasok/kulso/576668) – Kechnec · **76**
 - [Uži si Vianoce v pokoji. Nová práca na teba počká v januári! Operátor/ka výroby v Kechneci s top benefitmi!](https://haszno.com/hu/allasok/kulso/566299) – Kechnec · **79**
 
@@ -85,14 +85,14 @@ Haszno Score: **69**/100
 - [Inžinier/ka systému kvality](https://haszno.com/hu/allasok/kulso/564295) – Kechnec · **73**
 - [Technik/technička laboratória - tester, analyzér pre PCBA dosky - Analyzér elektronických produktov](https://haszno.com/hu/allasok/kulso/564280) – Kechnec · **69**
 - [Inžinier/ka procesnej kvality](https://haszno.com/hu/allasok/kulso/556478) – Kechnec · **71**
-- [Senior inžinier/ka automatizácie](https://haszno.com/hu/allasok/kulso/549711) – Kechnec · **76**
-- [Brigáda pre študenta/ku - HR oddelenie](https://haszno.com/hu/allasok/kulso/547316) – Kechnec · **76**
+- [Senior inžinier/ka automatizácie](https://haszno.com/hu/allasok/kulso/549711) – Kechnec · **73**
+- [Brigáda pre študenta/ku - HR oddelenie](https://haszno.com/hu/allasok/kulso/547316) – Kechnec · **73**
 
 ## ManpowerGroup Slovensko s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [CNC frézar / CNC frézarka \| Veľkorozmerné obrábanie (s ubytovaním zdarma)](https://haszno.com/hu/allasok/kulso/591023) – Kechnec · **77**
+- [CNC frézar / CNC frézarka \| Veľkorozmerné obrábanie (s ubytovaním zdarma)](https://haszno.com/hu/allasok/kulso/591023) – Kechnec · **72**
 
 ## Manuvia, a. s. (4)
 
@@ -105,10 +105,10 @@ Haszno Score: **71**/100
 
 ## Marelli Kechnec Slovakia s.r.o. (2)
 
-Haszno Score: **72**/100
+Haszno Score: **69**/100
 
 - [Analytik laboratória na oddelení kvality v Automotive závode (m/ž)](https://haszno.com/hu/allasok/kulso/594533) – Priemyselný park Kechnec, Kechnec · **68**
-- [Opravár / Opravárka dosiek plošných spojov (PCB dosiek) vo výrobe (m/ž)](https://haszno.com/hu/allasok/kulso/592388) – Magneti Marelli Slovakia, Kechnec · **75**
+- [Opravár / Opravárka dosiek plošných spojov (PCB dosiek) vo výrobe (m/ž)](https://haszno.com/hu/allasok/kulso/592388) – Magneti Marelli Slovakia, Kechnec · **70**
 
 ## MAXIN’S Group, s.r.o. – Lídri v oblasti HR riešení na Slovensku (2)
 
@@ -119,9 +119,9 @@ Haszno Score: **79**/100
 
 ## MC POWER, s.r.o. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Vodič/ka vysokozdvižného vozíka \| Práca na TPP \| Mzda až 8,67€hod.](https://haszno.com/hu/allasok/kulso/588271) – Kechnec · **70**
+- [Vodič/ka vysokozdvižného vozíka \| Práca na TPP \| Mzda až 8,67€hod.](https://haszno.com/hu/allasok/kulso/588271) – Kechnec · **65**
 
 ## Talent Solutions, s.r.o. (3)
 

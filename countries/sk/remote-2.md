@@ -1,6 +1,6 @@
 # Remote work open from here – Innen is végezhető távmunka · Slovakia – Szlovákia
 
-3,271 open jobs · 1,234 companies · Haszno Score 73/100 · 🆕 28 new in 24 h
+3,274 open jobs · 1,235 companies · Haszno Score 73/100 · 🆕 29 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
@@ -104,13 +104,14 @@ Haszno Score: **76**/100
 
 Haszno Score: **74**/100
 
-- [Senior Implementation Project Manager](https://haszno.com/hu/allasok/kulso/800741) – remote · **74** · 🆕
+- [Senior Implementation Project Manager](https://haszno.com/hu/allasok/kulso/800741) – remote · **74**
 - [Business Development Representative – (Native English-speaking)](https://haszno.com/hu/allasok/kulso/478077) – remote · **73**
 
-## Vira Games (2)
+## Vira Games (3)
 
-Haszno Score: **73**/100
+Haszno Score: **74**/100
 
+- [3D Environment Artist (Middle/Middle+)](https://haszno.com/hu/allasok/kulso/817824) – remote · **77** · 🆕
 - [Middle Legal Counsel](https://haszno.com/hu/allasok/kulso/791803) – remote · **77**
 - [3D Artist](https://haszno.com/hu/allasok/kulso/86636) – remote · **68**
 

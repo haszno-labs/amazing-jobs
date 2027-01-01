@@ -1,12 +1,8 @@
 # Komárno · Slovakia – Szlovákia
 
-44 open jobs · 32 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+44 open jobs · 32 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Asistent/ka predaja GATE Komárno](https://haszno.com/hu/allasok/kulso/808998) – GATE, a.s. – Komárno, Ul. Á. Jedlika 5566/5C, Komárno · **77** · 🆕
 
 ## Action Slovakia s.r.o. (1)
 
@@ -60,17 +56,17 @@ Haszno Score: **70**/100
 
 ## Duna Electronics, s.r.o. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
-- [Key Account Manager / Junior Key Account Manager](https://haszno.com/hu/allasok/kulso/587976) – Komárno · **81**
+- [Key Account Manager / Junior Key Account Manager](https://haszno.com/hu/allasok/kulso/587976) – Komárno · **77**
 - [Logistics Coordinator / Freight Forwarding Specialist](https://haszno.com/hu/allasok/kulso/582042) – Komárno · **81**
 
 ## EC Pharmacies s. r. o. (3)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Farmaceut/farmaceutka do novej lekárne v Komárne(nástupný bonus\: 3000 EUR)](https://haszno.com/hu/allasok/kulso/772319) – Komárno · **78**
-- [Farmaceut/farmaceutka v Komárne do novej lekárne (nástupný bonus\: 3000 EUR)](https://haszno.com/hu/allasok/kulso/592057) – Komárno · **69**
+- [Farmaceut/farmaceutka v Komárne do novej lekárne (nástupný bonus\: 3000 EUR)](https://haszno.com/hu/allasok/kulso/592057) – Komárno · **64**
 - [Farmaceutický laborant/laborantka do novej lekárne v Komárne](https://haszno.com/hu/allasok/kulso/554936) – Komárno · **73**
 
 ## FEAG Slovakia s.r.o. (1)
@@ -83,7 +79,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **77**/100
 
-- [Asistent/ka predaja GATE Komárno](https://haszno.com/hu/allasok/kulso/808998) – Komárno, Ul. Á. Jedlika 5566/5C, Komárno · **77** · 🆕
+- [Asistent/ka predaja GATE Komárno](https://haszno.com/hu/allasok/kulso/808998) – Komárno, Ul. Á. Jedlika 5566/5C, Komárno · **77**
 
 ## Herbal Life s.r.o. (1)
 
@@ -152,9 +148,9 @@ Haszno Score: **70**/100
 
 ## Silcotec Europe (SK) s. r. o. (2)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Skúsený/á operátor/ka pre zodpovednú prácu v stabilnej spoločnosti](https://haszno.com/hu/allasok/kulso/587217) – Družstevná 14, Komárno · **71**
+- [Skúsený/á operátor/ka pre zodpovednú prácu v stabilnej spoločnosti](https://haszno.com/hu/allasok/kulso/587217) – Družstevná 14, Komárno · **67**
 - [Customer Account Specialist (Správa zákazníckych objednávok)](https://haszno.com/hu/allasok/kulso/579052) – Družstevná 14, Komárno · **71**
 
 ## SPIRIT s.r.o. (1)
@@ -184,9 +180,9 @@ Haszno Score: **81**/100
 
 ## TEDi Betriebs s.r.o. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **77**/100
 
-- [Vedúca / Vedúci maloobchodnej predajne TEDi - Komárno (OC Klokan)](https://haszno.com/hu/allasok/kulso/587806) – Komárno · **81**
+- [Vedúca / Vedúci maloobchodnej predajne TEDi - Komárno (OC Klokan)](https://haszno.com/hu/allasok/kulso/587806) – Komárno · **77**
 
 ## TERNO real estate s.r.o. (1)
 
@@ -208,6 +204,6 @@ Haszno Score: **74**/100
 
 ## Západoslovenská energetika, a.s. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Samostatný elektrotechnik prevádzky VN, NN (m/ž) – Komárno](https://haszno.com/hu/allasok/kulso/588270) – Komárno · **75**
+- [Samostatný elektrotechnik prevádzky VN, NN (m/ž) – Komárno](https://haszno.com/hu/allasok/kulso/588270) – Komárno · **70**

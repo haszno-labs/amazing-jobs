@@ -1,6 +1,6 @@
 # Veľký Meder · Slovakia – Szlovákia
 
-28 open jobs · 15 companies · Haszno Score 74/100
+28 open jobs · 15 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -24,11 +24,11 @@ Haszno Score: **70**/100
 
 ## DUNEA, a.s. (3)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [Upratovač / Upratovačka – pomoc v kuchyni (m/ž)](https://haszno.com/hu/allasok/kulso/576467) – Veľký Meder · **77**
 - [Upratovač – pomocné práce v kuchyni (m/ž)](https://haszno.com/hu/allasok/kulso/575233) – Veľký Meder · **77**
-- [Laborant / Laborantka (M/Ž)](https://haszno.com/hu/allasok/kulso/547509) – Veľký Meder · **82**
+- [Laborant / Laborantka (M/Ž)](https://haszno.com/hu/allasok/kulso/547509) – Veľký Meder · **79**
 
 ## Edscha Velky Meder, s.r.o. (4)
 
@@ -74,7 +74,7 @@ Haszno Score: **74**/100
 - [Technik údržby / Technička údržby](https://haszno.com/hu/allasok/kulso/582527) – Okočská, Veľký Meder · **73**
 - [Vedúci/a údržby nástrojov](https://haszno.com/hu/allasok/kulso/576764) – Okočská 72, Veľký Meder · **71**
 - [Nástrojár/ka lisovne](https://haszno.com/hu/allasok/kulso/574967) – Okočská 72, Veľký Meder · **73**
-- [Upratovač/ka](https://haszno.com/hu/allasok/kulso/552406) – Veľký Meder · **74**
+- [Upratovač/ka](https://haszno.com/hu/allasok/kulso/552406) – Veľký Meder · **71**
 
 ## NonStop Consulting Ltd (1)
 
@@ -96,13 +96,13 @@ Haszno Score: **74**/100
 
 ## SUPER ZOO (1)
 
-Haszno Score: **70**/100
+Haszno Score: **67**/100
 
-- [Predajca ( m/ž) v špecializovanej predajni Super zoo - Veľký Meder](https://haszno.com/hu/allasok/kulso/544618) – Veľký Meder · **70**
+- [Predajca ( m/ž) v špecializovanej predajni Super zoo - Veľký Meder](https://haszno.com/hu/allasok/kulso/544618) – Veľký Meder · **67**
 
 ## Webasto Convertibles Slovakia s.r.o. (2)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [SCM Specialist Coordination F/M](https://haszno.com/hu/allasok/kulso/587970) – Táborská 66, Veľký Meder · **81**
+- [SCM Specialist Coordination F/M](https://haszno.com/hu/allasok/kulso/587970) – Táborská 66, Veľký Meder · **77**
 - [Manufacturing Engineer F/M](https://haszno.com/hu/allasok/kulso/579360) – Táborská 66, Veľký Meder · **85**

@@ -1,14 +1,14 @@
 # Sládkovičovo · Slovakia – Szlovákia
 
-16 open jobs · 8 companies · Haszno Score 75/100
+16 open jobs · 8 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## ABAmet, s.r.o. (2)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Administratívna pracovníčka/pracovník v skladových priestoroch](https://haszno.com/hu/allasok/kulso/587753) – Cukrovarská, Sládkovičovo · **77**
+- [Administratívna pracovníčka/pracovník v skladových priestoroch](https://haszno.com/hu/allasok/kulso/587753) – Cukrovarská, Sládkovičovo · **73**
 - [Skladník-skladníčka / vodič-vodička VZV – moderný poloautomatizovaný sklad](https://haszno.com/hu/allasok/kulso/554500) – Veľkoúľanská cesta, Sládkovičovo · **77**
 
 ## ASCENDENS s. r. o. (1)
@@ -19,11 +19,11 @@ Haszno Score: **59**/100
 
 ## Bekaert (3)
 
-Haszno Score: **74**/100
+Haszno Score: **71**/100
 
 - [Priemyselný/á inžinier/inžinierka](https://haszno.com/hu/allasok/kulso/633393) – Sládkovičovo · **76**
-- [Pridaj sa k nám ako výrobný/á operátor/ka. Okrem atraktívnej mzdy ti vieme ponúknuť aj stabilné zamestnanie v priateľskom kolektíve.](https://haszno.com/hu/allasok/kulso/576377) – Sládkovičovo · **69**
-- [Špecialista/Špecialistka opráv a konštrukcií](https://haszno.com/hu/allasok/kulso/547702) – Sládkovičovo · **76**
+- [Pridaj sa k nám ako výrobný/á operátor/ka. Okrem atraktívnej mzdy ti vieme ponúknuť aj stabilné zamestnanie v priateľskom kolektíve.](https://haszno.com/hu/allasok/kulso/576377) – Sládkovičovo · **64**
+- [Špecialista/Špecialistka opráv a konštrukcií](https://haszno.com/hu/allasok/kulso/547702) – Sládkovičovo · **73**
 
 ## INDEX NOSLUŠ s.r.o. (1)
 
@@ -33,11 +33,11 @@ Haszno Score: **82**/100
 
 ## Pierre Baguette s.r.o (3)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Obsluha elektrického ťahača / Vodič - ka VZV – Práca len v sobotu](https://haszno.com/hu/allasok/kulso/592771) – Sládkovičovo · **72**
 - [Vedúci / vedúca prevádzky baliacich strojov](https://haszno.com/hu/allasok/kulso/556827) – Sládkovičovo · **81**
-- [Pracovník vlastnej ochrany](https://haszno.com/hu/allasok/kulso/548240) – Sládkovičovo · **82**
+- [Pracovník vlastnej ochrany](https://haszno.com/hu/allasok/kulso/548240) – Sládkovičovo · **79**
 
 ## POLYTEC Composites Slovakia s.r.o. (4)
 
@@ -56,6 +56,6 @@ Haszno Score: **67**/100
 
 ## SLOVMEDIA SK s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **76**/100
 
-- [Chcete zarábať až 1600 EUR? Pridajte sa k nám ako operátor výroby v Sládkovičove s ubytovaním a dopravou zdarma!](https://haszno.com/hu/allasok/kulso/546367) – Sládkovičovo · **79**
+- [Chcete zarábať až 1600 EUR? Pridajte sa k nám ako operátor výroby v Sládkovičove s ubytovaním a dopravou zdarma!](https://haszno.com/hu/allasok/kulso/546367) – Sládkovičovo · **76**

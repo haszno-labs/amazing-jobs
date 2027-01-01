@@ -1,12 +1,8 @@
 # Martin · Slovakia – Szlovákia
 
-80 open jobs · 63 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
+80 open jobs · 63 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Hľadáme vodičov VZV do skladu \| Manipulácia s tovarom\| Nástup ihneď](https://haszno.com/hu/allasok/kulso/812149) – PROPLUSCO spol. s r. o. – Martin · **76** · 🆕
 
 ## Atrade24 s. r. o. (1)
 
@@ -34,16 +30,16 @@ Haszno Score: **69**/100
 
 ## Biely zub, s.r.o. (1)
 
-Haszno Score: **67**/100
+Haszno Score: **65**/100
 
-- [Zubár / zubárka na špičkovej zubnej klinike BIELY ZUB v centre Martina](https://haszno.com/hu/allasok/kulso/683029) – Martin · **67**
+- [Zubár / zubárka na špičkovej zubnej klinike BIELY ZUB v centre Martina](https://haszno.com/hu/allasok/kulso/683029) – Martin · **65**
 
 ## BILLA s.r.o. (5)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [Obchodný pracovník (ž/m) - Martin, Pltníky (OC TULIP)](https://haszno.com/hu/allasok/kulso/794602) – Martin · **84**
-- [Obchodný pracovník (ž/m) - Martin, Jilemnického](https://haszno.com/hu/allasok/kulso/587794) – Martin · **79**
+- [Obchodný pracovník (ž/m) - Martin, Jilemnického](https://haszno.com/hu/allasok/kulso/587794) – Martin · **75**
 - [Špecialista oddelenia (ž/m) - Martin](https://haszno.com/hu/allasok/kulso/585119) – Martin · **79**
 - [Obchodný pracovník (ž/m) - Martin, M.R. Štefánika](https://haszno.com/hu/allasok/kulso/575178) – Martin · **79**
 - [Koordinátor administratívy a procesov (ž/m) - Martin](https://haszno.com/hu/allasok/kulso/575120) – Martin · **79**
@@ -192,9 +188,9 @@ Haszno Score: **82**/100
 
 ## Lugera &amp; Maklér spol.s r.o. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Strategický nákupca/Strategická nákupkyňa](https://haszno.com/hu/allasok/kulso/541448) – Martin · **76**
+- [Strategický nákupca/Strategická nákupkyňa](https://haszno.com/hu/allasok/kulso/541448) – Martin · **73**
 
 ## M-TEC, s.r.o. (1)
 
@@ -204,9 +200,9 @@ Haszno Score: **75**/100
 
 ## MAN Components s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **75**/100
 
-- [Koncepčný/á plánovač/ka vstupnej logistiky](https://haszno.com/hu/allasok/kulso/585859) – Martin · **79**
+- [Koncepčný/á plánovač/ka vstupnej logistiky](https://haszno.com/hu/allasok/kulso/585859) – Martin · **75**
 
 ## Mesto Martin (2)
 
@@ -268,7 +264,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **75**/100
 
-- [Hľadáme vodičov VZV do skladu \| Manipulácia s tovarom\| Nástup ihneď](https://haszno.com/hu/allasok/kulso/812149) – Martin · **76** · 🆕
+- [Hľadáme vodičov VZV do skladu \| Manipulácia s tovarom\| Nástup ihneď](https://haszno.com/hu/allasok/kulso/812149) – Martin · **76**
 - [Hľadáme posily na triedenie odpadu vo výrobnej firme \| Martin](https://haszno.com/hu/allasok/kulso/753857) – Martin · **78**
 - [Manipulačný pracovník vo výrobe \| Jednoduchá práca na 2 zmeny](https://haszno.com/hu/allasok/kulso/633279) – Martin · **76**
 - [Nočná brigáda v Martine \| Vykladanie tovaru \| 18. a 22.12.2026](https://haszno.com/hu/allasok/kulso/567223) – Martin · **71**
@@ -305,15 +301,15 @@ Haszno Score: **68**/100
 
 ## TSM SLOVAKIA s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
-- [Technický špecialista/špecialistka pre predaj náhradných dielov a servis vozidiel.](https://haszno.com/hu/allasok/kulso/683034) – Francúzskych partizánov 5666, Záturčie, Martin · **79**
+- [Technický špecialista/špecialistka pre predaj náhradných dielov a servis vozidiel.](https://haszno.com/hu/allasok/kulso/683034) – Francúzskych partizánov 5666, Záturčie, Martin · **77**
 
 ## Turčianske kultúrne stredisko v Martine (1)
 
-Haszno Score: **71**/100
+Haszno Score: **68**/100
 
-- [Ekonóm/ekonómka](https://haszno.com/hu/allasok/kulso/547687) – Divadelná 656/3, Martin · **71**
+- [Ekonóm/ekonómka](https://haszno.com/hu/allasok/kulso/547687) – Divadelná 656/3, Martin · **68**
 
 ## U Jakuba group s. r. o. (1)
 
@@ -366,16 +362,16 @@ Haszno Score: **69**/100
 
 ## Všeobecná úverová banka, a.s., Intesa Sanpaolo (2)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Poradca/Poradkyňa klienta Martin - OC Tulip](https://haszno.com/hu/allasok/kulso/633560) – Martin · **78**
-- [Poradca/Poradkyňa klienta Martin](https://haszno.com/hu/allasok/kulso/549874) – Martin · **78**
+- [Poradca/Poradkyňa klienta Martin](https://haszno.com/hu/allasok/kulso/549874) – Martin · **75**
 
 ## WASABI MT s. r. o. (1)
 
-Haszno Score: **62**/100
+Haszno Score: **57**/100
 
-- ["Kuchár/ka"](https://haszno.com/hu/allasok/kulso/592486) – WASABI Sushi Bar, M. R. Štefánika, Martin · **62**
+- ["Kuchár/ka"](https://haszno.com/hu/allasok/kulso/592486) – WASABI Sushi Bar, M. R. Štefánika, Martin · **57**
 
 ## White Dent s.r.o. (1)
 
@@ -385,9 +381,9 @@ Haszno Score: **75**/100
 
 ## Wia Slovakia s. r. o. (3)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Špecialista/Špecialistka PLC](https://haszno.com/hu/allasok/kulso/592205) – Martin · **67**
+- [Špecialista/Špecialistka PLC](https://haszno.com/hu/allasok/kulso/592205) – Martin · **62**
 - [Údržbár / údržbárka budov - zameranie elektro a technické zariadenia](https://haszno.com/hu/allasok/kulso/585142) – Martin · **71**
 - [Operátor skladu a internej logistiky](https://haszno.com/hu/allasok/kulso/567261) – Martin · **71**
 

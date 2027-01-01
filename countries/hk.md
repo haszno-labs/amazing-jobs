@@ -74,7 +74,7 @@ Haszno Score: **65**/100
 Haszno Score: **77**/100
 
 - [Head of Communications and PR, APAC](https://haszno.com/hu/allasok/kulso/773657) – Hong Kong, Hong Kong SAR · **79**
-- [Principal / Staff Engineer - Compliance](https://haszno.com/hu/allasok/kulso/753714) – Hong Kong, Hong Kong SAR · **81**
+- [Principal / Staff Engineer - Compliance](https://haszno.com/hu/allasok/kulso/753714) – Hong Kong, Hong Kong SAR · **79**
 - [Principal/Senior Software Engineer, Mobile, CEX](https://haszno.com/hu/allasok/kulso/747799) – Hong Kong, Hong Kong SAR · **81**
 - [Product Manager / Director, Structured Products](https://haszno.com/hu/allasok/kulso/747798) – Hong Kong, Hong Kong SAR · **79**
 - [Administration Expert, Global Strategic &amp; Digitalization COE](https://haszno.com/hu/allasok/kulso/715332) – Hong Kong, Hong Kong SAR · **83**

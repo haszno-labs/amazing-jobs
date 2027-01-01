@@ -111,15 +111,15 @@ Haszno Score: **82**/100
 
 ## Elite HR Consultancy (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Generative AI Engineer](https://haszno.com/hu/allasok/kulso/752429) – Abu Dhabi Emirate, United Arab Emirates · **73**
+- [Generative AI Engineer](https://haszno.com/hu/allasok/kulso/752429) – Abu Dhabi Emirate, United Arab Emirates · **71**
 
 ## Emirates Airlines (1)
 
-Haszno Score: **56**/100
+Haszno Score: **52**/100
 
-- [Emirates Cabin Crew](https://haszno.com/hu/allasok/kulso/587219) – United Arab Emirates · **56**
+- [Emirates Cabin Crew](https://haszno.com/hu/allasok/kulso/587219) – United Arab Emirates · **52**
 
 ## ExtraHop (1)
 

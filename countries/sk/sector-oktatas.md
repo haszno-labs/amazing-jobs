@@ -18,13 +18,13 @@ Haszno Score: **74**/100
 
 ## British International School Bratislava (5)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [English Language and Literature Teacher (August 2027)](https://haszno.com/hu/allasok/kulso/581843) – Pekníkova 6, Dúbravka · **70**
 - [PE Teacher August 2027 (70% part-time post)](https://haszno.com/hu/allasok/kulso/579403) – Pekníkova 6, Dúbravka · **75**
 - [Mathematics Teacher August 2027 (IBDP Experience Required)](https://haszno.com/hu/allasok/kulso/576701) – Pekníkova 6, Dúbravka · **77**
-- [Physics / General Science Teacher August 2027 (IBDP Physics Experience Preferred)](https://haszno.com/hu/allasok/kulso/548416) – Pekníkova 6, Dúbravka · **80**
-- [Spanish Teacher August 2027](https://haszno.com/hu/allasok/kulso/548415) – Pekníkova 6, Dúbravka · **78**
+- [Physics / General Science Teacher August 2027 (IBDP Physics Experience Preferred)](https://haszno.com/hu/allasok/kulso/548416) – Pekníkova 6, Dúbravka · **77**
+- [Spanish Teacher August 2027](https://haszno.com/hu/allasok/kulso/548415) – Pekníkova 6, Dúbravka · **75**
 
 ## Centrum pre deti a rodiny Lučenec (1)
 
@@ -118,22 +118,22 @@ Haszno Score: **66**/100
 
 ## Súkromná základná škola s materskou školou Marie Montessori (1)
 
-Haszno Score: **69**/100
+Haszno Score: **66**/100
 
-- [Špeciálny pedagóg/špeciálna pedagogička v ZŠ](https://haszno.com/hu/allasok/kulso/547125) – Borinská 23, Lamač · **69**
+- [Špeciálny pedagóg/špeciálna pedagogička v ZŠ](https://haszno.com/hu/allasok/kulso/547125) – Borinská 23, Lamač · **66**
 
 ## TESCO STORES SR, a.s. (2)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
-- [Trainer](https://haszno.com/hu/allasok/kulso/748561) – Bratislava · remote · **80**
+- [Trainer](https://haszno.com/hu/allasok/kulso/748561) – Bratislava · remote · **78**
 - [Trainer](https://haszno.com/hu/allasok/kulso/557163) – Bratislava · **69**
 
 ## The British International School Bratislava (1)
 
-Haszno Score: **64**/100
+Haszno Score: **62**/100
 
-- [Share Your Profile With The British International School Bratislava! 2026-2027](https://haszno.com/hu/allasok/kulso/677429) – Bratislava · **64**
+- [Share Your Profile With The British International School Bratislava! 2026-2027](https://haszno.com/hu/allasok/kulso/677429) – Bratislava · **62**
 
 ## Vaillant Industrial Slovakia s.r.o. (1)
 

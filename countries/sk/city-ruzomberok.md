@@ -49,9 +49,9 @@ Haszno Score: **61**/100
 
 ## DEKRA kvalifikácia a poradenstvo s.r.o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Asistent predaja (Ružomberok)](https://haszno.com/hu/allasok/kulso/592017) – Ružomberok · **75**
+- [Asistent predaja (Ružomberok)](https://haszno.com/hu/allasok/kulso/592017) – Ružomberok · **70**
 
 ## Dental group, s.r.o. (1)
 
@@ -167,9 +167,9 @@ Haszno Score: **76**/100
 
 ## NPAworldwide (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [C005639 - CIS Technician, GIU Baseline Stabilisation SLOVAKIA (contract) - 14 Jan](https://haszno.com/hu/allasok/kulso/707180) – Ružomberok · remote · **68**
+- [C005639 - CIS Technician, GIU Baseline Stabilisation SLOVAKIA (contract) - 14 Jan](https://haszno.com/hu/allasok/kulso/707180) – Ružomberok · remote · **66**
 
 ## OMEGA Lekáreň (1)
 
@@ -203,9 +203,9 @@ Haszno Score: **64**/100
 
 ## RK Ademma s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Asistent/Asistentka](https://haszno.com/hu/allasok/kulso/592211) – Ružomberok · **72**
+- [Asistent/Asistentka](https://haszno.com/hu/allasok/kulso/592211) – Ružomberok · **67**
 
 ## RK SPIRIT, s.r.o. (1)
 

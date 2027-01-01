@@ -1,14 +1,13 @@
 # Debrecen · Hungary – Magyarország
 
-110 open jobs · 75 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
+110 open jobs · 75 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Legal &amp; compliance manager](https://haszno.com/hu/allasok/kulso/813751) – Beck And Partners Kft. – Debrecen · **85** · 🆕
 - [HR vezető](https://haszno.com/hu/allasok/kulso/813732) – Menton Jobs Kft. – Debrecen · **85** · 🆕
-- [Technical Service Provisioner Intern (m/f/d)](https://haszno.com/hu/allasok/kulso/811495) – T-Mobile – Debrecen · **67** · 🆕
 
 ## Adecco Kft. (3)
 
@@ -305,10 +304,10 @@ Haszno Score: **77**/100
 
 ## McCone Properties (2)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
 - [Real Estate Agent – Relocate to Dubai](https://haszno.com/hu/allasok/kulso/816114) – Debrecen · **72**
-- [Real Estate Consultant – Relocation to Dubai](https://haszno.com/hu/allasok/kulso/688917) – Debrecen · **67**
+- [Real Estate Consultant – Relocation to Dubai](https://haszno.com/hu/allasok/kulso/688917) – Debrecen · **65**
 
 ## Medicare Zrt. (1)
 
@@ -459,7 +458,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **67**/100
 
-- [Technical Service Provisioner Intern (m/f/d)](https://haszno.com/hu/allasok/kulso/811495) – Debrecen · **67** · 🆕
+- [Technical Service Provisioner Intern (m/f/d)](https://haszno.com/hu/allasok/kulso/811495) – Debrecen · **67**
 
 ## Tranzit Ker Zrt. (2)
 

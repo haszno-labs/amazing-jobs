@@ -1,6 +1,6 @@
 # Construction – Építőipar · Slovakia – Szlovákia
 
-114 open jobs · 90 companies · Haszno Score 74/100
+114 open jobs · 90 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -37,9 +37,9 @@ Haszno Score: **68**/100
 
 ## ANDRITZ Slovakia s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Servisný technik/technička](https://haszno.com/hu/allasok/kulso/592276) – Trenčiansky kraj · **77**
+- [Servisný technik/technička](https://haszno.com/hu/allasok/kulso/592276) – Trenčiansky kraj · **72**
 
 ## ANJA AGROTECHNIK, s. r. o. (1)
 
@@ -55,9 +55,9 @@ Haszno Score: **79**/100
 
 ## ANTES GM, spol. s r.o. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **66**/100
 
-- [Servisný technik/ servisná technička protipožiarnych, bezpečnostných a komunikačných systémov z Trenčianskeho kraja](https://haszno.com/hu/allasok/kulso/548099) – Trenčiansky kraj · **69**
+- [Servisný technik/ servisná technička protipožiarnych, bezpečnostných a komunikačných systémov z Trenčianskeho kraja](https://haszno.com/hu/allasok/kulso/548099) – Trenčiansky kraj · **66**
 
 ## ANTIK Telecom s.r.o. (1)
 
@@ -139,18 +139,18 @@ Haszno Score: **74**/100
 
 ## Clamason Slovakia, s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **75**/100
 
-- [Elektroúdržbár/Elektroúdržbárka](https://haszno.com/hu/allasok/kulso/587928) – Rastislavova 12, Mlynárce, Nitra · **79**
+- [Elektroúdržbár/Elektroúdržbárka](https://haszno.com/hu/allasok/kulso/587928) – Rastislavova 12, Mlynárce, Nitra · **75**
 
 ## Danucem Slovensko a.s. (4)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
 - [Strojník/-čka betonárne](https://haszno.com/hu/allasok/kulso/590458) – Martin · **77**
 - [Vodič/-ka domiešavača - betón pumpy/čerpadla](https://haszno.com/hu/allasok/kulso/581766) – Košický kraj · **81**
 - [Strojník/-čka betonárne](https://haszno.com/hu/allasok/kulso/575265) – Lietavská Lúčka · **81**
-- [Elektrikár (m/ž) pre naše betonárske prevádzky, Košice](https://haszno.com/hu/allasok/kulso/547886) – Košice · **84**
+- [Elektrikár (m/ž) pre naše betonárske prevádzky, Košice](https://haszno.com/hu/allasok/kulso/547886) – Košice · **81**
 
 ## Devoteam (1)
 
@@ -211,10 +211,10 @@ Haszno Score: **74**/100
 
 ## GOLEM TECH,s.r.o. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **77**/100
 
-- [Servisný technik / elektrikár - internetové a telekomunikačné siete - ZnH okolie, BBkraj](https://haszno.com/hu/allasok/kulso/587837) – Banskobystrický kraj · **81**
-- [Servisný technik / elektrikár - internetové a telekomunikačné siete - Čadca a okolie, Žilinský kraj](https://haszno.com/hu/allasok/kulso/585826) – Žilinský kraj · **81**
+- [Servisný technik / elektrikár - internetové a telekomunikačné siete - ZnH okolie, BBkraj](https://haszno.com/hu/allasok/kulso/587837) – Banskobystrický kraj · **77**
+- [Servisný technik / elektrikár - internetové a telekomunikačné siete - Čadca a okolie, Žilinský kraj](https://haszno.com/hu/allasok/kulso/585826) – Žilinský kraj · **77**
 
 ## HaboLNG s. r. o. (1)
 
@@ -268,9 +268,9 @@ Haszno Score: **72**/100
 
 ## KONE (1)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [Servisný Technik](https://haszno.com/hu/allasok/kulso/698635) – Bratislava · **74**
+- [Servisný Technik](https://haszno.com/hu/allasok/kulso/698635) – Bratislava · **72**
 
 ## KRAJSPOL SK, s.r.o. (1)
 
@@ -306,9 +306,9 @@ Haszno Score: **76**/100
 
 ## Magic Print s.r.o. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **72**/100
 
-- [Servisný technik/technička tlačiarní a kopírok](https://haszno.com/hu/allasok/kulso/579254) – Bratislavský kraj · **76**
+- [Servisný technik/technička tlačiarní a kopírok](https://haszno.com/hu/allasok/kulso/579254) – Bratislavský kraj · **72**
 
 ## ManpowerGroup Slovensko s.r.o. (2)
 
@@ -351,9 +351,9 @@ Haszno Score: **81**/100
 
 ## NEW VELO s. r. o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **69**/100
 
-- [Servisný technik bicyklov vo Velocity](https://haszno.com/hu/allasok/kulso/545985) – Medveďovej 1A, Petržalka · **72**
+- [Servisný technik bicyklov vo Velocity](https://haszno.com/hu/allasok/kulso/545985) – Medveďovej 1A, Petržalka · **69**
 
 ## NEW YORKER Slovakia, s.r.o. (1)
 
@@ -369,9 +369,9 @@ Haszno Score: **79**/100
 
 ## Orange Slovensko, a.s. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **69**/100
 
-- [AI Business Architect (m/ž)](https://haszno.com/hu/allasok/kulso/545797) – Bratislava · **72**
+- [AI Business Architect (m/ž)](https://haszno.com/hu/allasok/kulso/545797) – Bratislava · **69**
 
 ## Persona Grata HR s.r.o. (1)
 
@@ -393,15 +393,15 @@ Haszno Score: **81**/100
 
 ## PREFA invest, a.s. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **73**/100
 
-- [Betonár/ka, operátor/ka výroby predpätých stropov](https://haszno.com/hu/allasok/kulso/587145) – PREFA invest, a.s., Podhradská cesta, Sučany-Sučany - juh · **77**
+- [Betonár/ka, operátor/ka výroby predpätých stropov](https://haszno.com/hu/allasok/kulso/587145) – PREFA invest, a.s., Podhradská cesta, Sučany-Sučany - juh · **73**
 
 ## R4U s.r.o. (1)
 
-Haszno Score: **64**/100
+Haszno Score: **59**/100
 
-- [Servisný technik / technička priemyselného chladenia](https://haszno.com/hu/allasok/kulso/592148) – Slovakia · **64**
+- [Servisný technik / technička priemyselného chladenia](https://haszno.com/hu/allasok/kulso/592148) – Slovakia · **59**
 
 ## RAVEN a. s. (1)
 
@@ -431,17 +431,17 @@ Haszno Score: **71**/100
 
 ## ROTOX s.r.o. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **72**/100
 
-- [Servisný technik / -čka](https://haszno.com/hu/allasok/kulso/549877) – Trnavský kraj · **76**
+- [Servisný technik / -čka](https://haszno.com/hu/allasok/kulso/549877) – Trnavský kraj · **72**
 
 ## Scheidt &amp; Bachmann Slovensko s.r.o. (3)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
 - [MuleSoft Architect](https://haszno.com/hu/allasok/kulso/591656) – Košice · **65**
-- [MuleSoft Architect](https://haszno.com/hu/allasok/kulso/549725) – Žilina · **72**
-- [MuleSoft Architect](https://haszno.com/hu/allasok/kulso/549724) – Bratislava · **72**
+- [MuleSoft Architect](https://haszno.com/hu/allasok/kulso/549725) – Žilina · **69**
+- [MuleSoft Architect](https://haszno.com/hu/allasok/kulso/549724) – Bratislava · **69**
 
 ## Semikron Danfoss, s.r.o. (1)
 
@@ -493,10 +493,10 @@ Haszno Score: **67**/100
 
 ## Stores inSPORTline SK, s. r. o. (3)
 
-Haszno Score: **67**/100
+Haszno Score: **65**/100
 
 - [Servisný technik, elektrotechnik inSPORTline Košice](https://haszno.com/hu/allasok/kulso/609199) – Košický kraj · **62**
-- [Servisný technik, elektrotechnik inSPORTline Bratislava](https://haszno.com/hu/allasok/kulso/592399) – Bratislavský kraj · **67**
+- [Servisný technik, elektrotechnik inSPORTline Bratislava](https://haszno.com/hu/allasok/kulso/592399) – Bratislavský kraj · **62**
 - [Servisný technik, elektrotechnik inSPORTline Bratislava](https://haszno.com/hu/allasok/kulso/556699) – Bratislavský kraj · **71**
 
 ## STRABAG (1)
@@ -513,9 +513,9 @@ Haszno Score: **71**/100
 
 ## THG Elektro s. r. o. (1)
 
-Haszno Score: **59**/100
+Haszno Score: **54**/100
 
-- [Betonár](https://haszno.com/hu/allasok/kulso/592564) – Slovakia · **59**
+- [Betonár](https://haszno.com/hu/allasok/kulso/592564) – Slovakia · **54**
 
 ## TM Sport s.r.o. (1)
 
@@ -549,18 +549,18 @@ Haszno Score: **72**/100
 
 ## VEDOS, s.r.o. (4)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
 - [Vedúci/ca betonárne Košice](https://haszno.com/hu/allasok/kulso/772393) – Košice · **86**
-- [Strojník/čka - dispečer/ka betonárky v Prešove](https://haszno.com/hu/allasok/kulso/587176) – Prešovský kraj · **81**
+- [Strojník/čka - dispečer/ka betonárky v Prešove](https://haszno.com/hu/allasok/kulso/587176) – Prešovský kraj · **77**
 - [Strojník - dispečer betonárky v Košiciach](https://haszno.com/hu/allasok/kulso/553891) – Košický kraj · **81**
 - [Vodič/Vodička - strojník/strojníčka betón pumpa 47-56](https://haszno.com/hu/allasok/kulso/553889) – Prešovský kraj, Košický kraj · **81**
 
 ## Volvo Car Slovakia s. r. o. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Nástrojár/Servisný technik/technička - naštartujte svoju kariéru v novom závode](https://haszno.com/hu/allasok/kulso/552396) – Volvo Car Košice, Valaliky · **76**
+- [Nástrojár/Servisný technik/technička - naštartujte svoju kariéru v novom závode](https://haszno.com/hu/allasok/kulso/552396) – Volvo Car Košice, Valaliky · **73**
 
 ## ZAPA beton a.s. (1)
 

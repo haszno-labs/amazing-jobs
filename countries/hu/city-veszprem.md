@@ -1,6 +1,6 @@
 # Veszprém · Hungary – Magyarország
 
-42 open jobs · 32 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
+43 open jobs · 33 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -132,10 +132,10 @@ Haszno Score: **85**/100
 
 ## OPSWAT (3)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [DevOps Engineer](https://haszno.com/hu/allasok/kulso/757453) – Veszprém · **80**
-- [AI Native Senior Software Engineer in Test](https://haszno.com/hu/allasok/kulso/749100) – Veszprém · **76**
+- [AI Native Senior Software Engineer in Test](https://haszno.com/hu/allasok/kulso/749100) – Veszprém · **74**
 - [AI Native Senior Software Engineer in Test](https://haszno.com/hu/allasok/kulso/599772) – Veszprém, Veszprém, Hungary · **84**
 
 ## Orszagos Verellato Szolgalat (1)
@@ -176,13 +176,13 @@ Haszno Score: **85**/100
 
 ## Valeo (6)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Project Buyer](https://haszno.com/hu/allasok/kulso/735381) – Veszprém · **75**
 - [Projekt logisztikus (Supply Chain PTM)](https://haszno.com/hu/allasok/kulso/706653) – Veszprém · **75**
 - [Projekt logisztikus (Supply Chain PTM)](https://haszno.com/hu/allasok/kulso/706652) – Veszprém · **75**
-- [Tesztmérnök](https://haszno.com/hu/allasok/kulso/706648) – Veszprém · **77**
-- [Project Launch Manager](https://haszno.com/hu/allasok/kulso/702950) – Veszprém · **75**
+- [Tesztmérnök](https://haszno.com/hu/allasok/kulso/706648) – Veszprém · **75**
+- [Project Launch Manager](https://haszno.com/hu/allasok/kulso/702950) – Veszprém · **73**
 - [VIE Finance Controller](https://haszno.com/hu/allasok/kulso/635304) – Veszprém · **71**
 
 ## Valeo Auto Electric Magyarország Kft. (2)
@@ -209,3 +209,9 @@ Haszno Score: **78**/100
 Haszno Score: **75**/100
 
 - [HR BUSINESS PARTNER (VESZPRÉM)](https://haszno.com/hu/allasok/kulso/644124) – Veszprém · **75**
+
+## WHC PERSONAL KFT. (1)
+
+Haszno Score: **88**/100
+
+- [Veszprém környéki munkalehetőségek szakirányú végzettséggel (WHC014090)](https://haszno.com/hu/allasok/kulso/818346) – Veszprém · **88**

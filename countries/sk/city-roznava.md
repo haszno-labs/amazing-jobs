@@ -1,6 +1,6 @@
 # Rožňava · Slovakia – Szlovákia
 
-26 open jobs · 21 companies · Haszno Score 73/100
+26 open jobs · 21 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -56,9 +56,9 @@ Haszno Score: **73**/100
 
 ## JYSK s.r.o. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **77**/100
 
-- [Asistent/ka predaja v predajni JYSK Rožňava so zodpovednosťou za sklad 1280 EUR brutto + bonusy ( plný 37,5 hod. úväzok/ skrátený úväzok)](https://haszno.com/hu/allasok/kulso/585672) – Rožňava · **81**
+- [Asistent/ka predaja v predajni JYSK Rožňava so zodpovednosťou za sklad 1280 EUR brutto + bonusy ( plný 37,5 hod. úväzok/ skrátený úväzok)](https://haszno.com/hu/allasok/kulso/585672) – Rožňava · **77**
 
 ## KOOPERATIVA poisťovňa, a.s. Vienna Insurance Group (1)
 
@@ -93,17 +93,17 @@ Haszno Score: **80**/100
 
 ## MAYSER Slovakia s. r. o. (3)
 
-Haszno Score: **67**/100
+Haszno Score: **65**/100
 
-- [Supply Chain Manager (Výrobný závod)](https://haszno.com/hu/allasok/kulso/592238) – Rožňava · **65**
+- [Supply Chain Manager (Výrobný závod)](https://haszno.com/hu/allasok/kulso/592238) – Rožňava · **60**
 - [Operátor vo výrobe formovaných dielov](https://haszno.com/hu/allasok/kulso/588311) – Rožňava · **65**
 - [Vedúci zmeny vo výrobe lisovaných dielov](https://haszno.com/hu/allasok/kulso/582486) – Rožňava · **71**
 
 ## Prima banka Slovensko, a.s. (1)
 
-Haszno Score: **84**/100
+Haszno Score: **81**/100
 
-- [Osobný bankár - Rožňava (M/Ž)](https://haszno.com/hu/allasok/kulso/549873) – Rožňava · **84**
+- [Osobný bankár - Rožňava (M/Ž)](https://haszno.com/hu/allasok/kulso/549873) – Rožňava · **81**
 
 ## Regionálny úrad verejného zdravotníctva so sídlom v Rožňave (1)
 
@@ -119,9 +119,9 @@ Haszno Score: **69**/100
 
 ## Záložňa Breva (1)
 
-Haszno Score: **74**/100
+Haszno Score: **71**/100
 
-- [Predavač/ Predavačka/ Odborný pracovník záložne v Rožňave, nástupný plat v čistom 1.430 €](https://haszno.com/hu/allasok/kulso/548083) – Rožňava · **74**
+- [Predavač/ Predavačka/ Odborný pracovník záložne v Rožňave, nástupný plat v čistom 1.430 €](https://haszno.com/hu/allasok/kulso/548083) – Rožňava · **71**
 
 ## Zariadenie pre seniorov FOR REGION, n.o. (1)
 

@@ -1,12 +1,8 @@
 # Pezinok · Slovakia – Szlovákia
 
-52 open jobs · 37 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+52 open jobs · 37 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Poradca Raiffeisen banky (M/Ž) pre Pezinok](https://haszno.com/hu/allasok/kulso/805393) – Tatra banka, a.s. – Pezinok · **84** · 🆕
 
 ## ALEGO - Záhrady a závlahy, s.r.o. (1)
 
@@ -124,9 +120,9 @@ Haszno Score: **59**/100
 
 ## ManpowerGroup Slovensko s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **73**/100
 
-- [Brigáda v Pezinku pre manuálne zručných \| Možnosť dlhodobej spolupráce na TPP](https://haszno.com/hu/allasok/kulso/587184) – Pezinok · **77**
+- [Brigáda v Pezinku pre manuálne zručných \| Možnosť dlhodobej spolupráce na TPP](https://haszno.com/hu/allasok/kulso/587184) – Pezinok · **73**
 
 ## Mimi a Monty, o.z. (1)
 
@@ -148,10 +144,10 @@ Haszno Score: **70**/100
 
 ## Pernoud Mold CE, s.r.o. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
 - [CNC Frézar/frézarka](https://haszno.com/hu/allasok/kulso/585496) – Pezinok · **79**
-- [Výrobno-technický manažér / Technical &amp; Production Manager (m/ž)](https://haszno.com/hu/allasok/kulso/546736) – Viničianska Cesta, Pezinok · **82**
+- [Výrobno-technický manažér / Technical &amp; Production Manager (m/ž)](https://haszno.com/hu/allasok/kulso/546736) – Viničianska Cesta, Pezinok · **79**
 
 ## Persona Grata HR s.r.o. (1)
 
@@ -221,7 +217,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **81**/100
 
-- [Poradca Raiffeisen banky (M/Ž) pre Pezinok](https://haszno.com/hu/allasok/kulso/805393) – Pezinok · **84** · 🆕
+- [Poradca Raiffeisen banky (M/Ž) pre Pezinok](https://haszno.com/hu/allasok/kulso/805393) – Pezinok · **84**
 - [Staňte sa osobným bankárom (M/Ž) pre bonitných klientov v Pezinku](https://haszno.com/hu/allasok/kulso/579193) – Pezinok · **81**
 - [Promotér/ka pre Raiffeisen banku v Pezinku](https://haszno.com/hu/allasok/kulso/564302) – Pezinok · **77**
 
@@ -235,9 +231,9 @@ Haszno Score: **78**/100
 
 ## TESCO STORES SR, a.s. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **65**/100
 
-- [Pracovník /čka príjmu tovaru pre Tesco Pezinok](https://haszno.com/hu/allasok/kulso/585670) – Pezinok · **69**
+- [Pracovník /čka príjmu tovaru pre Tesco Pezinok](https://haszno.com/hu/allasok/kulso/585670) – Pezinok · **65**
 
 ## Všeobecná úverová banka, a.s., Intesa Sanpaolo (1)
 

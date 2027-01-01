@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/co.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2026-12-31T23:11:26.973Z</updated>
+  <updated>2027-01-01T00:11:30.819Z</updated>
   <entry>
     <title>Travel customer representative – Getaway Travel Agency</title>
     <id>https://haszno.com/hu/allasok/kulso/817693</id>
@@ -85,6 +85,14 @@
     <published>2026-12-30T08:54:07.000Z</published>
     <updated>2026-12-30T08:54:07.000Z</updated>
     <summary>Colombia · Haszno Score 75/100</summary>
+  </entry>
+  <entry>
+    <title>AI Lead - AI Agents &amp; Automation – Tradeview Markets</title>
+    <id>https://haszno.com/hu/allasok/kulso/818335</id>
+    <link href="https://haszno.com/hu/allasok/kulso/818335"/>
+    <published>2026-12-30T00:00:00.000Z</published>
+    <updated>2026-12-30T00:00:00.000Z</updated>
+    <summary>Bogotá, Capital District, Colombia · remote · Haszno Score 75/100</summary>
   </entry>
   <entry>
     <title>Data Engineer, AI &amp; Cloud – Keyrus</title>
@@ -397,13 +405,5 @@
     <published>2026-12-27T05:39:06.000Z</published>
     <updated>2026-12-31T20:11:26.857Z</updated>
     <summary>Colombia · Haszno Score 70/100</summary>
-  </entry>
-  <entry>
-    <title>Product Coach (Part Time) – Applaudo</title>
-    <id>https://haszno.com/hu/allasok/kulso/738457</id>
-    <link href="https://haszno.com/hu/allasok/kulso/738457"/>
-    <published>2026-12-27T05:36:19.000Z</published>
-    <updated>2026-12-31T20:11:26.857Z</updated>
-    <summary>Colombia · Haszno Score 72/100</summary>
   </entry>
 </feed>

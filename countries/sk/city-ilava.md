@@ -49,9 +49,9 @@ Haszno Score: **73**/100
 
 ## KlotinkFit s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **68**/100
 
-- [Kfit hľadá posilu do tímu!](https://haszno.com/hu/allasok/kulso/587775) – Hurbanova 985, Ilava · **72**
+- [Kfit hľadá posilu do tímu!](https://haszno.com/hu/allasok/kulso/587775) – Hurbanova 985, Ilava · **68**
 
 ## medipsyche s. r. o. (1)
 

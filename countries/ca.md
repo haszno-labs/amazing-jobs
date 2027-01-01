@@ -1,11 +1,12 @@
 # Canada – Kanada
 
-401 open jobs · 240 companies · Haszno Score 72/100 · 🆕 31 new in 24 h
+402 open jobs · 241 companies · Haszno Score 72/100 · 🆕 32 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (31)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (32)
 
+- [Spécialiste IA et automatisation de processus](https://haszno.com/hu/allasok/kulso/818342) – EXFO – Québec, Quebec, Canada · **71** · 🆕
 - [Fullstack Software Engineer](https://haszno.com/hu/allasok/kulso/817614) – Cardata – Canada · **70** · 🆕
 - [Senior Incident Response Engagement Manager](https://haszno.com/hu/allasok/kulso/817625) – Arctic Wolf – Canada · **75** · 🆕
 - [Senior Site Reliability Engineer](https://haszno.com/hu/allasok/kulso/817744) – Gradle – Anguilla, Antigua and Barbuda, Aruba, Bahamas, Barbados, Belize, Bermuda, Bonaire, Sint Eustatius and Saba, Canada, Cayman Islands, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, El Salvador · **70** · 🆕
@@ -351,10 +352,10 @@ Haszno Score: **65**/100
 
 ## Cogeco Connexion (2)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Manager, Privacy](https://haszno.com/hu/allasok/kulso/735210) – Montreal, Quebec, Canada · **78**
-- [Chapter Lead, Business Support Systems](https://haszno.com/hu/allasok/kulso/703493) – Burlington, Ontario, Canada · **67**
+- [Chapter Lead, Business Support Systems](https://haszno.com/hu/allasok/kulso/703493) – Burlington, Ontario, Canada · **65**
 
 ## Commvault (1)
 
@@ -520,15 +521,21 @@ Haszno Score: **65**/100
 
 ## EvenUp (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Machine Learning Engineer](https://haszno.com/hu/allasok/kulso/676914) – Toronto, Ontario, Canada · **75**
+- [Machine Learning Engineer](https://haszno.com/hu/allasok/kulso/676914) – Toronto, Ontario, Canada · **73**
 
 ## Everest Solutions and Images Ltd. (1)
 
 Haszno Score: **73**/100
 
 - [Sales Account Executive (5-Month Term) - Winnipeg, MB](https://haszno.com/hu/allasok/kulso/697376) – Canada · **73**
+
+## EXFO (1)
+
+Haszno Score: **71**/100
+
+- [Spécialiste IA et automatisation de processus](https://haszno.com/hu/allasok/kulso/818342) – Québec, Quebec, Canada · **71** · 🆕
 
 ## EY (1)
 
@@ -1059,10 +1066,10 @@ Haszno Score: **69**/100
 
 ## Newfold Digital (2)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
 - [Senior Software Engineer - AI](https://haszno.com/hu/allasok/kulso/789103) – Greater Toronto Area, Canada · **78**
-- [Senior Software Engineer - AI](https://haszno.com/hu/allasok/kulso/552205) – Québec, Quebec, Canada · **71**
+- [Senior Software Engineer - AI](https://haszno.com/hu/allasok/kulso/552205) – Québec, Quebec, Canada · **68**
 
 ## Newfoundland Capital Corporation Limited (1)
 
@@ -1114,9 +1121,9 @@ Haszno Score: **73**/100
 
 ## OpenText (1)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [Lead AI Developer (AI-Powered Applications)](https://haszno.com/hu/allasok/kulso/749080) – Waterloo, Ontario, Canada · **74**
+- [Lead AI Developer (AI-Powered Applications)](https://haszno.com/hu/allasok/kulso/749080) – Waterloo, Ontario, Canada · **72**
 
 ## OurRitual (1)
 
@@ -1593,11 +1600,11 @@ Haszno Score: **65**/100
 
 ## WSP in Canada (3)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [AI Developer (LLM &amp; Agentic Systems)](https://haszno.com/hu/allasok/kulso/728437) – Toronto, Ontario, Canada · remote · **69**
-- [AI Developer (LLM &amp; Agentic Systems)](https://haszno.com/hu/allasok/kulso/681264) – Vancouver, British Columbia, Canada · remote · **74**
-- [AI Developer (LLM &amp; Agentic Systems)](https://haszno.com/hu/allasok/kulso/681263) – Calgary, Alberta, Canada · remote · **74**
+- [AI Developer (LLM &amp; Agentic Systems)](https://haszno.com/hu/allasok/kulso/728437) – Toronto, Ontario, Canada · remote · **67**
+- [AI Developer (LLM &amp; Agentic Systems)](https://haszno.com/hu/allasok/kulso/681264) – Vancouver, British Columbia, Canada · remote · **72**
+- [AI Developer (LLM &amp; Agentic Systems)](https://haszno.com/hu/allasok/kulso/681263) – Calgary, Alberta, Canada · remote · **72**
 
 ## Yaqeen Institute (1)
 

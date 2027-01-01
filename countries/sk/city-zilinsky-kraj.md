@@ -1,13 +1,8 @@
 # Žilinský kraj · Slovakia – Szlovákia
 
-68 open jobs · 50 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
+68 open jobs · 50 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
-
-- [Stavebný majster/ka B. Bystrica / Žilina](https://haszno.com/hu/allasok/kulso/810924) – NOVOTNY.IS s. r. o. – Banskobystrický kraj, Žilinský kraj · **71** · 🆕
-- [Obchodný manažér pre Martin a okolie - ČSOB Leasing (M/Ž)](https://haszno.com/hu/allasok/kulso/805396) – ČSOB Finančná skupina – Žilinský kraj · **76** · 🆕
 
 ## 21 Consult Group s.r.o. (1)
 
@@ -30,9 +25,9 @@ Haszno Score: **78**/100
 
 ## Autorro Operations s. r. o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **52**/100
 
-- [Obchodný partner (SZČO) – predaj vozidiel \| Priemerná mesačná odmena 3 000 eur \| AUTORRO Čadca](https://haszno.com/hu/allasok/kulso/592496) – Žilinský kraj · **57**
+- [Obchodný partner (SZČO) – predaj vozidiel \| Priemerná mesačná odmena 3 000 eur \| AUTORRO Čadca](https://haszno.com/hu/allasok/kulso/592496) – Žilinský kraj · **52**
 
 ## Auxilium - ADOS s.r.o. (1)
 
@@ -69,7 +64,7 @@ Haszno Score: **82**/100
 
 Haszno Score: **73**/100
 
-- [Obchodný manažér pre Martin a okolie - ČSOB Leasing (M/Ž)](https://haszno.com/hu/allasok/kulso/805396) – Žilinský kraj · **76** · 🆕
+- [Obchodný manažér pre Martin a okolie - ČSOB Leasing (M/Ž)](https://haszno.com/hu/allasok/kulso/805396) – Žilinský kraj · **76**
 - [Vzťahový manažér pre Poštovú banku - región sever (M/Ž)](https://haszno.com/hu/allasok/kulso/585164) – Žilinský kraj · **71**
 - [Obchodný manažér pre región Orava - ČSOB Leasing (M/Ž)](https://haszno.com/hu/allasok/kulso/576773) – Žilinský kraj · **71**
 
@@ -112,9 +107,9 @@ Haszno Score: **61**/100
 
 ## GOLEM TECH,s.r.o. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **77**/100
 
-- [Servisný technik / elektrikár - internetové a telekomunikačné siete - Čadca a okolie, Žilinský kraj](https://haszno.com/hu/allasok/kulso/585826) – Žilinský kraj · **81**
+- [Servisný technik / elektrikár - internetové a telekomunikačné siete - Čadca a okolie, Žilinský kraj](https://haszno.com/hu/allasok/kulso/585826) – Žilinský kraj · **77**
 
 ## Greg Hamm, s. r. o. (1)
 
@@ -173,10 +168,10 @@ Haszno Score: **68**/100
 
 ## ManpowerGroup Slovensko s.r.o. (2)
 
-Haszno Score: **82**/100
+Haszno Score: **79**/100
 
-- [Obchodná zástupca/kyňa](https://haszno.com/hu/allasok/kulso/546557) – Žilinský kraj · **77**
-- [Máte technické myslenie a obchodného ducha? Staňte sa Manažérom/Manžérkou MTZ](https://haszno.com/hu/allasok/kulso/546370) – Žilinský kraj · **86**
+- [Obchodná zástupca/kyňa](https://haszno.com/hu/allasok/kulso/546557) – Žilinský kraj · **74**
+- [Máte technické myslenie a obchodného ducha? Staňte sa Manažérom/Manžérkou MTZ](https://haszno.com/hu/allasok/kulso/546370) – Žilinský kraj · **83**
 
 ## Manuvia, a. s. (1)
 
@@ -206,14 +201,14 @@ Haszno Score: **68**/100
 
 Haszno Score: **71**/100
 
-- [Stavebný majster/ka B. Bystrica / Žilina](https://haszno.com/hu/allasok/kulso/810924) – Banskobystrický kraj, Žilinský kraj · **71** · 🆕
+- [Stavebný majster/ka B. Bystrica / Žilina](https://haszno.com/hu/allasok/kulso/810924) – Banskobystrický kraj, Žilinský kraj · **71**
 
 ## Persona Grata HR s.r.o. (2)
 
-Haszno Score: **82**/100
+Haszno Score: **79**/100
 
 - [Operátor/ka call centra - Žilina](https://haszno.com/hu/allasok/kulso/747983) – Žilinský kraj · **86**
-- [Operátor/ka call centra - Žilina](https://haszno.com/hu/allasok/kulso/592165) – Žilinský kraj · **77**
+- [Operátor/ka call centra - Žilina](https://haszno.com/hu/allasok/kulso/592165) – Žilinský kraj · **72**
 
 ## PETROSTAV SK s.r.o. (2)
 
@@ -273,10 +268,10 @@ Haszno Score: **77**/100
 
 ## TIM SK s.r.o. (2)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Vodič/ka CE - Žilina, Kysucké Nové Mesto](https://haszno.com/hu/allasok/kulso/549716) – Žilinský kraj · **78**
-- [Strojník/čka - Žilina, Kysucké Nové Mesto](https://haszno.com/hu/allasok/kulso/549547) – Žilinský kraj · **78**
+- [Vodič/ka CE - Žilina, Kysucké Nové Mesto](https://haszno.com/hu/allasok/kulso/549716) – Žilinský kraj · **75**
+- [Strojník/čka - Žilina, Kysucké Nové Mesto](https://haszno.com/hu/allasok/kulso/549547) – Žilinský kraj · **75**
 
 ## Trenkwalder, a. s. (1)
 
@@ -298,9 +293,9 @@ Haszno Score: **82**/100
 
 ## VÁHOSTAV, a.s. (2)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Stavbyvedúci - predpínanie (inejktáže monolitických a prefabrikátovaných mostov)](https://haszno.com/hu/allasok/kulso/592449) – Žilinský kraj · **75**
+- [Stavbyvedúci - predpínanie (inejktáže monolitických a prefabrikátovaných mostov)](https://haszno.com/hu/allasok/kulso/592449) – Žilinský kraj · **70**
 - [Stavbyvedúci - vodohospodárske a líniové stavby](https://haszno.com/hu/allasok/kulso/574709) – Žilinský kraj · **79**
 
 ## Vereš Roman - ROVER (1)

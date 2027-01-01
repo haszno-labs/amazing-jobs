@@ -1,12 +1,8 @@
 # Maďarsko · Hungary – Magyarország
 
-15 open jobs · 12 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
+15 open jobs · 12 companies · Haszno Score 76/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Vodič/vodička kamiónu](https://haszno.com/hu/allasok/kulso/812154) – NCD s.r.o. – Maďarsko · **77** · 🆕
 
 ## BABY DIREKT s.r.o. (2)
 
@@ -23,9 +19,9 @@ Haszno Score: **65**/100
 
 ## DUNEA, a.s. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **75**/100
 
-- [Asistent/ka vedenia a koordinátor/ka manažmentu](https://haszno.com/hu/allasok/kulso/587880) – Maďarsko · **79**
+- [Asistent/ka vedenia a koordinátor/ka manažmentu](https://haszno.com/hu/allasok/kulso/587880) – Maďarsko · **75**
 
 ## GEWE-TEC SK s.r.o. (1)
 
@@ -49,7 +45,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **77**/100
 
-- [Vodič/vodička kamiónu](https://haszno.com/hu/allasok/kulso/812154) – Maďarsko · **77** · 🆕
+- [Vodič/vodička kamiónu](https://haszno.com/hu/allasok/kulso/812154) – Maďarsko · **77**
 
 ## Pokorny industries s.r.o. (2)
 

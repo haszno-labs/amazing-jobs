@@ -1,12 +1,8 @@
 # Komárom · Hungary – Magyarország
 
-20 open jobs · 9 companies · Haszno Score 80/100 · 🆕 1 new in 24 h
+20 open jobs · 9 companies · Haszno Score 80/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Mechnanikus karbantartó (WHC014178)](https://haszno.com/hu/allasok/kulso/814973) – WHC PERSONAL KFT. – Komárom · **88** · 🆕
 
 ## Civil Zrt. (1)
 
@@ -71,4 +67,4 @@ Haszno Score: **76**/100
 
 Haszno Score: **88**/100
 
-- [Mechnanikus karbantartó (WHC014178)](https://haszno.com/hu/allasok/kulso/814973) – Komárom · **88** · 🆕
+- [Mechnanikus karbantartó (WHC014178)](https://haszno.com/hu/allasok/kulso/814973) – Komárom · **88**

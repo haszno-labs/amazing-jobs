@@ -1,13 +1,8 @@
 # Hlohovec · Slovakia – Szlovákia
 
-43 open jobs · 24 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
+43 open jobs · 24 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
-
-- [Upratovač v predajni (m/ž), Hlohovec](https://haszno.com/hu/allasok/kulso/808999) – Lidl Slovenská republika, s.r.o. – Hlohovec · **74** · 🆕
-- [Prevádzkový elektrikár/ka Junior/Senior – Hlohovec m/ž](https://haszno.com/hu/allasok/kulso/806080) – Manuvia, a. s. – Hlohovec · **78** · 🆕
 
 ## 1.day s.r.o. (1)
 
@@ -60,14 +55,14 @@ Haszno Score: **68**/100
 
 ## GPV Austria Cable GmbH, organizačná zložka Slovensko (6)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
 - [Inžinier / Inžinierka výrobných zariadení](https://haszno.com/hu/allasok/kulso/609132) – Priemyselná 1187/1A, Šulekovo, Hlohovec · **84**
 - [Junior účtovník / účtovníčka](https://haszno.com/hu/allasok/kulso/609129) – Priemyselná, Šulekovo, Hlohovec · **84**
 - [Pracovník/Pracovníčka v sklade](https://haszno.com/hu/allasok/kulso/609128) – Priemyselná, Šulekovo, Hlohovec · **84**
 - [Senior účtovník / účtovníčka](https://haszno.com/hu/allasok/kulso/609127) – Priemyselná, Šulekovo, Hlohovec · **84**
 - [Výrobný operátor/operátorka na obsluhu strihacích strojov](https://haszno.com/hu/allasok/kulso/592638) – Priemyselná, Šulekovo, Hlohovec · **72**
-- [Plánovač/Plánovačka vo výrobnej spoločnosti](https://haszno.com/hu/allasok/kulso/592151) – Priemyselná 1187/1A, Šulekovo, Hlohovec · **77**
+- [Plánovač/Plánovačka vo výrobnej spoločnosti](https://haszno.com/hu/allasok/kulso/592151) – Priemyselná 1187/1A, Šulekovo, Hlohovec · **72**
 
 ## INDEX NOSLUŠ s.r.o. (1)
 
@@ -91,7 +86,7 @@ Haszno Score: **64**/100
 
 Haszno Score: **74**/100
 
-- [Upratovač v predajni (m/ž), Hlohovec](https://haszno.com/hu/allasok/kulso/808999) – Hlohovec · **74** · 🆕
+- [Upratovač v predajni (m/ž), Hlohovec](https://haszno.com/hu/allasok/kulso/808999) – Hlohovec · **74**
 
 ## Lugera &amp; Maklér spol.s r.o. (1)
 
@@ -103,7 +98,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **75**/100
 
-- [Prevádzkový elektrikár/ka Junior/Senior – Hlohovec m/ž](https://haszno.com/hu/allasok/kulso/806080) – Hlohovec · **78** · 🆕
+- [Prevádzkový elektrikár/ka Junior/Senior – Hlohovec m/ž](https://haszno.com/hu/allasok/kulso/806080) – Hlohovec · **78**
 - [Nastavovač vstrekolisov s platom až 2000€ + príplatky (m/ž)](https://haszno.com/hu/allasok/kulso/640570) – Hlohovec · **76**
 - [Operátor/ka výroby v strojárskej výrobe! Len teraz nástupný bonus 1000€!](https://haszno.com/hu/allasok/kulso/582364) – Hlohovec · **71**
 
@@ -117,7 +112,7 @@ Haszno Score: **69**/100
 
 ## OPmobility (7)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Technik/Technička údržby na lisovni](https://haszno.com/hu/allasok/kulso/593872) – Priemyselná 1, Šulekovo, Hlohovec · **76**
 - [Technik/technička automatizovaných skladových systémov na víkendovej zmene](https://haszno.com/hu/allasok/kulso/574558) – Priemyselná 1, Šulekovo, Hlohovec · **76**
@@ -125,7 +120,7 @@ Haszno Score: **75**/100
 - [Inžinier/ka vývoja vstrekovacích foriem a nástrojov (m/ž)](https://haszno.com/hu/allasok/kulso/557758) – Hlohovec · **71**
 - [Production Operator (m/f)](https://haszno.com/hu/allasok/kulso/556024) – Hlohovec · **75**
 - [Оператор производства (м/ж)](https://haszno.com/hu/allasok/kulso/555721) – Hlohovec · **75**
-- [Technik/Technička automatizovanej lakovacej linky](https://haszno.com/hu/allasok/kulso/545992) – Hlohovec · **76**
+- [Technik/Technička automatizovanej lakovacej linky](https://haszno.com/hu/allasok/kulso/545992) – Hlohovec · **73**
 
 ## Panonia Winery, s.r.o. (1)
 

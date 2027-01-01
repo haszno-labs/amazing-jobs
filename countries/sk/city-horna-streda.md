@@ -53,9 +53,9 @@ Haszno Score: **76**/100
 
 ## Segula Slovensko s.r.o. (1)
 
-Haszno Score: **84**/100
+Haszno Score: **81**/100
 
-- [Senior Logistics Project Engineer – Warehouse Design &amp; Automation](https://haszno.com/hu/allasok/kulso/544821) – Horná Streda · **84**
+- [Senior Logistics Project Engineer – Warehouse Design &amp; Automation](https://haszno.com/hu/allasok/kulso/544821) – Horná Streda · **81**
 
 ## VACUUMSCHMELZE, s.r.o. (2)
 

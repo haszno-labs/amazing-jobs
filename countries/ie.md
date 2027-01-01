@@ -1,11 +1,12 @@
 # Ireland – Írország
 
-50 open jobs · 39 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
+51 open jobs · 39 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Integration &amp; HyperAutomation Engineer](https://haszno.com/hu/allasok/kulso/818339) – The Clorox Company – Dublin, County Dublin, Ireland · **72** · 🆕
 - [Incident Response Engagement Manager](https://haszno.com/hu/allasok/kulso/812942) – Arctic Wolf – Ireland · **75** · 🆕
 - [Community &amp; Content Manager](https://haszno.com/hu/allasok/kulso/812975) – Freebird Club – Ireland · **70** · 🆕
 - [Customer Success Manager](https://haszno.com/hu/allasok/kulso/804022) – Smartling – Ireland · remote · **78** · 🆕
@@ -76,9 +77,9 @@ Haszno Score: **75**/100
 
 ## Crowdstrike (1)
 
-Haszno Score: **76**/100
+Haszno Score: **69**/100
 
-- [Sr. Automation Engineer (Remote)](https://haszno.com/hu/allasok/kulso/745502) – Greater Dublin · remote · **76**
+- [Sr. Automation Engineer (Remote)](https://haszno.com/hu/allasok/kulso/745502) – Greater Dublin · remote · **69**
 
 ## Dr.Shane Cadden (2)
 
@@ -200,11 +201,12 @@ Haszno Score: **70**/100
 
 - [Software Engineer, AI Data - Cork, Ireland](https://haszno.com/hu/allasok/kulso/598533) – Ireland · **70**
 
-## The Clorox Company (1)
+## The Clorox Company (2)
 
-Haszno Score: **69**/100
+Haszno Score: **72**/100
 
-- [Agent Platform Engineer](https://haszno.com/hu/allasok/kulso/739734) – Dublin, County Dublin, Ireland · **69**
+- [Integration &amp; HyperAutomation Engineer](https://haszno.com/hu/allasok/kulso/818339) – Dublin, County Dublin, Ireland · **72** · 🆕
+- [Agent Platform Engineer](https://haszno.com/hu/allasok/kulso/739734) – Dublin, County Dublin, Ireland · **72**
 
 ## The Portfolio Group (1)
 
@@ -239,9 +241,9 @@ Haszno Score: **77**/100
 
 ## Workday (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Senior Machine Learning Engineer](https://haszno.com/hu/allasok/kulso/744903) – Dublin, County Dublin, Ireland · remote · **68**
+- [Senior Machine Learning Engineer](https://haszno.com/hu/allasok/kulso/744903) – Dublin, County Dublin, Ireland · remote · **66**
 
 ## Wrike (1)
 

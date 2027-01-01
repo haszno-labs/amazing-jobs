@@ -1,6 +1,6 @@
 # Budaörs · Hungary – Magyarország
 
-50 open jobs · 32 companies · Haszno Score 80/100
+49 open jobs · 32 companies · Haszno Score 80/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -136,13 +136,12 @@ Haszno Score: **75**/100
 
 - [Digitális értékesítési munkatárs](https://haszno.com/hu/allasok/kulso/644133) – Budaörs · **75**
 
-## Mind-Diák Iskolaszövetkezet (3)
+## Mind-Diák Iskolaszövetkezet (2)
 
-Haszno Score: **81**/100
+Haszno Score: **83**/100
 
 - [Online magazin szerkesztő gyakornok – Budaörs](https://haszno.com/hu/allasok/kulso/709966) – Budaörs · **88**
 - [Bútorbolti értékesítő](https://haszno.com/hu/allasok/kulso/632458) – Budaörs · **78**
-- [Online magazin szerkesztő gyakornok](https://haszno.com/hu/allasok/kulso/564023) – Budaörs · **77**
 
 ## MŰISZ Iskolaszövetkezet (1)
 

@@ -1,15 +1,8 @@
 # Szombathely · Hungary – Magyarország
 
-31 open jobs · 22 companies · Haszno Score 79/100 · 🆕 4 new in 24 h
+31 open jobs · 22 companies · Haszno Score 79/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
-
-- [Üzemi takarító - NYUGDÍJAS (WHC071237)](https://haszno.com/hu/allasok/kulso/816818) – WHC Senior – Szombathely · **80** · 🆕
-- [Pénztáros, árufeltöltő (WHC021432)](https://haszno.com/hu/allasok/kulso/814964) – WHC Diák Iskolaszövetkezet – Szombathely · **90** · 🆕
-- [Nyudíjas pénztáros (WHC071201)](https://haszno.com/hu/allasok/kulso/814960) – WHC Senior – Szombathely · **82** · 🆕
-- [Diákmunka több városban – Bónuszokkal és kedvezményekkel](https://haszno.com/hu/allasok/kulso/808876) – Prodiák Iskolaszövetkezet – Szombathely · **90** · 🆕
 
 ## Aladdin Medical Kft. (1)
 
@@ -84,7 +77,7 @@ Haszno Score: **88**/100
 
 Haszno Score: **88**/100
 
-- [Diákmunka több városban – Bónuszokkal és kedvezményekkel](https://haszno.com/hu/allasok/kulso/808876) – Szombathely · **90** · 🆕
+- [Diákmunka több városban – Bónuszokkal és kedvezményekkel](https://haszno.com/hu/allasok/kulso/808876) – Szombathely · **90**
 - [Promóter diákmunka](https://haszno.com/hu/allasok/kulso/785148) – Szombathely · **90**
 - [Legyél a munka királya! Dolgozz a Burger King® csapatánál Szombathelyen!](https://haszno.com/hu/allasok/kulso/674235) – Szombathely · **85**
 
@@ -137,14 +130,14 @@ Haszno Score: **75**/100
 
 Haszno Score: **90**/100
 
-- [Pénztáros, árufeltöltő (WHC021432)](https://haszno.com/hu/allasok/kulso/814964) – Szombathely · **90** · 🆕
+- [Pénztáros, árufeltöltő (WHC021432)](https://haszno.com/hu/allasok/kulso/814964) – Szombathely · **90**
 
 ## WHC Senior (2)
 
 Haszno Score: **81**/100
 
-- [Üzemi takarító - NYUGDÍJAS (WHC071237)](https://haszno.com/hu/allasok/kulso/816818) – Szombathely · **80** · 🆕
-- [Nyudíjas pénztáros (WHC071201)](https://haszno.com/hu/allasok/kulso/814960) – Szombathely · **82** · 🆕
+- [Üzemi takarító - NYUGDÍJAS (WHC071237)](https://haszno.com/hu/allasok/kulso/816818) – Szombathely · **80**
+- [Nyudíjas pénztáros (WHC071201)](https://haszno.com/hu/allasok/kulso/814960) – Szombathely · **82**
 
 ## X Metal Sheet Kft. (1)
 

@@ -1,13 +1,8 @@
 # Vecsés · Hungary – Magyarország
 
-29 open jobs · 19 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
+29 open jobs · 19 companies · Haszno Score 77/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
-
-- [operátor (WHC014048)](https://haszno.com/hu/allasok/kulso/813825) – WHC PERSONAL KFT. – Vecsés · **90** · 🆕
-- [Senior Operátor (WHC013846)](https://haszno.com/hu/allasok/kulso/813824) – WHC PERSONAL KFT. – Vecsés · **88** · 🆕
 
 ## Airmax Cargo Budapest Zrt. (1)
 
@@ -124,8 +119,8 @@ Haszno Score: **82**/100
 
 Haszno Score: **89**/100
 
-- [operátor (WHC014048)](https://haszno.com/hu/allasok/kulso/813825) – Vecsés · **90** · 🆕
-- [Senior Operátor (WHC013846)](https://haszno.com/hu/allasok/kulso/813824) – Vecsés · **88** · 🆕
+- [operátor (WHC014048)](https://haszno.com/hu/allasok/kulso/813825) – Vecsés · **90**
+- [Senior Operátor (WHC013846)](https://haszno.com/hu/allasok/kulso/813824) – Vecsés · **88**
 
 ## wherewework Jobs (1)
 

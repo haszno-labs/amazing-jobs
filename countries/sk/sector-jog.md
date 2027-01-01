@@ -24,9 +24,9 @@ Haszno Score: **61**/100
 
 ## ANDRITZ Slovakia s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Commercial Contract Manager](https://haszno.com/hu/allasok/kulso/585689) – Spišská Nová Ves · **77**
+- [Commercial Contract Manager](https://haszno.com/hu/allasok/kulso/585689) – Spišská Nová Ves · **72**
 
 ## ARVAL COMPETENCE CENTER (1)
 

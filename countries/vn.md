@@ -1,6 +1,6 @@
 # Vietnam – Vietnám
 
-18 open jobs · 13 companies · Haszno Score 75/100
+18 open jobs · 13 companies · Haszno Score 74/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -24,9 +24,9 @@ Haszno Score: **78**/100
 
 ## BIOCODEX (2)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
-- [Modern Trade, Key Account Manager, All Genders](https://haszno.com/hu/allasok/kulso/753715) – Ho Chi Minh City, Vietnam · **82**
+- [Modern Trade, Key Account Manager, All Genders](https://haszno.com/hu/allasok/kulso/753715) – Ho Chi Minh City, Vietnam · **80**
 - [ETC, Key Account Executive, All Genders](https://haszno.com/hu/allasok/kulso/715330) – Ho Chi Minh City, Vietnam · **75**
 
 ## BJAK (5)
@@ -47,9 +47,9 @@ Haszno Score: **68**/100
 
 ## Crossian (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Associate Decision Scientist (Data Science) - Meta Performance](https://haszno.com/hu/allasok/kulso/715326) – Ho Chi Minh City, Vietnam · **73**
+- [Associate Decision Scientist (Data Science) - Meta Performance](https://haszno.com/hu/allasok/kulso/715326) – Ho Chi Minh City, Vietnam · **71**
 
 ## DXC Technology (1)
 

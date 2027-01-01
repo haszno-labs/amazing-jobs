@@ -398,9 +398,9 @@ Haszno Score: **66**/100
 
 ## Dr Oetker Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [IT Professional Consulting SAP EWM](https://haszno.com/hu/allasok/kulso/717677) – Budapest · remote · **70**
+- [IT Professional Consulting SAP EWM](https://haszno.com/hu/allasok/kulso/717677) – Budapest · remote · **68**
 
 ## Dreher Sorgyarak Zrt. (1)
 
@@ -566,9 +566,9 @@ Haszno Score: **88**/100
 
 ## Fortrea (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Statistical Programming Opportunities \| Programmer II, Senior &amp; Principal Levels](https://haszno.com/hu/allasok/kulso/740926) – Hungary · **72**
+- [Statistical Programming Opportunities \| Programmer II, Senior &amp; Principal Levels](https://haszno.com/hu/allasok/kulso/740926) – Hungary · **70**
 
 ## Forum Plussz Kft. (1)
 
@@ -733,10 +733,10 @@ Haszno Score: **72**/100
 
 ## KOSTAL Group (3)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
 - [SAP SD Specialist](https://haszno.com/hu/allasok/kulso/773090) – Budapest · remote · **83**
-- [Senior IT PLM Master Data Specialist](https://haszno.com/hu/allasok/kulso/717670) – Budapest · remote · **85**
+- [Senior IT PLM Master Data Specialist](https://haszno.com/hu/allasok/kulso/717670) – Budapest · remote · **83**
 - [Senior Solution Architect - E-Mobility (m/f/d)](https://haszno.com/hu/allasok/kulso/411927) – Hungary · remote · **78**
 
 ## KPMG Global Services Hungary (1)
@@ -935,17 +935,17 @@ Haszno Score: **75**/100
 
 ## MŰISZ Iskolaszövetkezet (3)
 
-Haszno Score: **88**/100
+Haszno Score: **87**/100
 
-- [Frontend Developer Trainee (Angular / TypeScript)](https://haszno.com/hu/allasok/kulso/707620) – Budapest XI. kerület · **90**
+- [Frontend Developer Trainee (Angular / TypeScript)](https://haszno.com/hu/allasok/kulso/707620) – Budapest XI. kerület · **87**
 - [Junior IT Support munkatárs (L1) – Domain migrációs projekt (Miskolc)](https://haszno.com/hu/allasok/kulso/707616) – Miskolc · **86**
 - [Test Engineer Trainee for Industrial Automation (532363)](https://haszno.com/hu/allasok/kulso/471666) – Budapest XI. kerület · **87**
 
 ## MVM (1)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
-- [Adatbázis menedzsment szakértő](https://haszno.com/hu/allasok/kulso/676903) – Budapest · **79**
+- [Adatbázis menedzsment szakértő](https://haszno.com/hu/allasok/kulso/676903) – Budapest · **77**
 
 ## Mylife Diabetes Care AG (1)
 
@@ -981,9 +981,9 @@ Haszno Score: **75**/100
 
 ## Norsk Hydro (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Developer, SAP Fiori Development](https://haszno.com/hu/allasok/kulso/675327) – Budapest · **80**
+- [Developer, SAP Fiori Development](https://haszno.com/hu/allasok/kulso/675327) – Budapest · **78**
 
 ## Nufarm Hungaria Kft. (1)
 
@@ -1413,9 +1413,9 @@ Haszno Score: **85**/100
 
 ## Valeo (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Tesztmérnök](https://haszno.com/hu/allasok/kulso/706648) – Veszprém · **77**
+- [Tesztmérnök](https://haszno.com/hu/allasok/kulso/706648) – Veszprém · **75**
 
 ## Veeva Systems (4)
 
@@ -1486,10 +1486,10 @@ Haszno Score: **80**/100
 
 ## x1F (2)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Senior Data Engineer Managed Services (m/f/d) Data Platform Operations – German speaking](https://haszno.com/hu/allasok/kulso/696506) – Budapest · remote · **78**
-- [Business Architect SAP Business Technology Platform (BTP) (m/f/d)](https://haszno.com/hu/allasok/kulso/693671) – Budapest · remote · **73**
+- [Business Architect SAP Business Technology Platform (BTP) (m/f/d)](https://haszno.com/hu/allasok/kulso/693671) – Budapest · remote · **71**
 
 ## Yettel Hungary (1)
 

@@ -27,9 +27,9 @@ Haszno Score: **74**/100
 
 ## AUTO-ŠENY s.r.o. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Automechanik/automechanička](https://haszno.com/hu/allasok/kulso/579304) – Priemyselná 5353, Malacky · **70**
+- [Automechanik/automechanička](https://haszno.com/hu/allasok/kulso/579304) – Priemyselná 5353, Malacky · **65**
 
 ## AVA Trade, s. r. o. (1)
 
@@ -45,9 +45,9 @@ Haszno Score: **75**/100
 
 ## CASINO RESPECT s.r.o. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **77**/100
 
-- [Krupiér / Krupiérka / Barman/Barmanka v kasíne Malacky](https://haszno.com/hu/allasok/kulso/549861) – Casino Respect Malacky, Pezinská 11, Malacky · **80**
+- [Krupiér / Krupiérka / Barman/Barmanka v kasíne Malacky](https://haszno.com/hu/allasok/kulso/549861) – Casino Respect Malacky, Pezinská 11, Malacky · **77**
 
 ## ČSOB Finančná skupina (1)
 
@@ -221,16 +221,16 @@ Haszno Score: **71**/100
 
 ## PROPLUSCO spol. s r. o. (2)
 
-Haszno Score: **74**/100
+Haszno Score: **71**/100
 
 - [Jednodňová brigáda v Malackách \| 11. 1. 2027 \| Skenovanie štítkov na oblečení](https://haszno.com/hu/allasok/kulso/778094) – Malacky · **74**
-- [Vodič/ka VZV/retraku v Malackách s platom aj 1600 EUR s nástupom ihneď a možnosťou dopravy.](https://haszno.com/hu/allasok/kulso/582284) – Malacky · **73**
+- [Vodič/ka VZV/retraku v Malackách s platom aj 1600 EUR s nástupom ihneď a možnosťou dopravy.](https://haszno.com/hu/allasok/kulso/582284) – Malacky · **68**
 
 ## Prvá stavebná sporiteľňa a.s. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [Odborný konzultant/odborná konzultantka Malacky](https://haszno.com/hu/allasok/kulso/581864) – Malacky · **81**
+- [Odborný konzultant/odborná konzultantka Malacky](https://haszno.com/hu/allasok/kulso/581864) – Malacky · **76**
 
 ## Šalátovo Hormi s. r. o. (1)
 
@@ -284,6 +284,6 @@ Haszno Score: **81**/100
 
 ## Všeobecná úverová banka, a.s., Intesa Sanpaolo (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Poradca/Poradkyňa klienta Malacky](https://haszno.com/hu/allasok/kulso/549707) – Malacky · **78**
+- [Poradca/Poradkyňa klienta Malacky](https://haszno.com/hu/allasok/kulso/549707) – Malacky · **75**

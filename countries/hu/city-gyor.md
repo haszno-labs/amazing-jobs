@@ -1,16 +1,8 @@
 # Győr · Hungary – Magyarország
 
-69 open jobs · 50 companies · Haszno Score 77/100 · 🆕 5 new in 24 h
+69 open jobs · 50 companies · Haszno Score 77/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
-
-- [Mosó- vasalónő - nyugdíjas/kismama munka (WHC071272)](https://haszno.com/hu/allasok/kulso/814975) – WHC Senior – Győr · **80** · 🆕
-- [Portás diákmunka (WHC022387)](https://haszno.com/hu/allasok/kulso/814961) – WHC Diák Iskolaszövetkezet – Győr · **88** · 🆕
-- [Szobaasszony - Nyugdíjas munka Győr (WHC071518)](https://haszno.com/hu/allasok/kulso/814956) – WHC Senior – Győr · **82** · 🆕
-- [Portás - Nyugdíjas/Kismama munkalehetőség (WHC071337)](https://haszno.com/hu/allasok/kulso/814953) – WHC Senior – Győr · **80** · 🆕
-- [Alkalmi diákmunkák Győrben és környékén (WHC023184)](https://haszno.com/hu/allasok/kulso/812682) – WHC Diák Iskolaszövetkezet – Győr · **90** · 🆕
 
 ## Arrabona Burger Kft. (1)
 
@@ -101,10 +93,10 @@ Haszno Score: **75**/100
 
 ## EUTALENTS (2)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Senior Hairdressers for Denmark – Premium Salon Chain](https://haszno.com/hu/allasok/kulso/782091) – Győr · **78**
-- [Tapasztalt fodrászok Dániába – prémium szalonlánc](https://haszno.com/hu/allasok/kulso/738161) – Győr · **73**
+- [Tapasztalt fodrászok Dániába – prémium szalonlánc](https://haszno.com/hu/allasok/kulso/738161) – Győr · **71**
 
 ## Flexwork Hungary Kft. (1)
 
@@ -146,9 +138,9 @@ Haszno Score: **78**/100
 
 ## Győr-Moson-Sopron Megyei Katasztrófavédelmi Igazgatóság (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [szóvivő](https://haszno.com/hu/allasok/kulso/674155) – Győr · **73**
+- [szóvivő](https://haszno.com/hu/allasok/kulso/674155) – Győr · **68**
 
 ## Győr-Moson-Sopron Megyei Kormányhivatal (1)
 
@@ -158,9 +150,9 @@ Haszno Score: **78**/100
 
 ## Győri Tankerületi Központ (3)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
-- [gazdasági ügyintéző](https://haszno.com/hu/allasok/kulso/671714) – Győr · **82**
+- [gazdasági ügyintéző](https://haszno.com/hu/allasok/kulso/671714) – Győr · **77**
 - [tanító - magyar műveltségterülettel](https://haszno.com/hu/allasok/kulso/641177) – Győr · **67**
 - [iskolapszichológus](https://haszno.com/hu/allasok/kulso/579447) – Győr · **77**
 
@@ -319,14 +311,14 @@ Haszno Score: **81**/100
 
 Haszno Score: **87**/100
 
-- [Portás diákmunka (WHC022387)](https://haszno.com/hu/allasok/kulso/814961) – Győr · **88** · 🆕
+- [Portás diákmunka (WHC022387)](https://haszno.com/hu/allasok/kulso/814961) – Győr · **88**
 - [Pakoló diákmunka Győrben! (WHC02140)](https://haszno.com/hu/allasok/kulso/812685) – Győr · **83**
-- [Alkalmi diákmunkák Győrben és környékén (WHC023184)](https://haszno.com/hu/allasok/kulso/812682) – Győr · **90** · 🆕
+- [Alkalmi diákmunkák Győrben és környékén (WHC023184)](https://haszno.com/hu/allasok/kulso/812682) – Győr · **90**
 
 ## WHC Senior (3)
 
 Haszno Score: **81**/100
 
-- [Mosó- vasalónő - nyugdíjas/kismama munka (WHC071272)](https://haszno.com/hu/allasok/kulso/814975) – Győr · **80** · 🆕
-- [Szobaasszony - Nyugdíjas munka Győr (WHC071518)](https://haszno.com/hu/allasok/kulso/814956) – Győr · **82** · 🆕
-- [Portás - Nyugdíjas/Kismama munkalehetőség (WHC071337)](https://haszno.com/hu/allasok/kulso/814953) – Győr · **80** · 🆕
+- [Mosó- vasalónő - nyugdíjas/kismama munka (WHC071272)](https://haszno.com/hu/allasok/kulso/814975) – Győr · **80**
+- [Szobaasszony - Nyugdíjas munka Győr (WHC071518)](https://haszno.com/hu/allasok/kulso/814956) – Győr · **82**
+- [Portás - Nyugdíjas/Kismama munkalehetőség (WHC071337)](https://haszno.com/hu/allasok/kulso/814953) – Győr · **80**

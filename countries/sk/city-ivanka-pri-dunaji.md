@@ -1,6 +1,6 @@
 # Ivanka pri Dunaji · Slovakia – Szlovákia
 
-19 open jobs · 12 companies · Haszno Score 67/100
+19 open jobs · 12 companies · Haszno Score 66/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -36,9 +36,9 @@ Haszno Score: **57**/100
 
 ## Obec Ivanka pri Dunaji (1)
 
-Haszno Score: **66**/100
+Haszno Score: **62**/100
 
-- [Referent/ka životného prostredia a odpadového hospodárstva](https://haszno.com/hu/allasok/kulso/587791) – Moyzesova 57, Ivanka pri Dunaji · **66**
+- [Referent/ka životného prostredia a odpadového hospodárstva](https://haszno.com/hu/allasok/kulso/587791) – Moyzesova 57, Ivanka pri Dunaji · **62**
 
 ## Orange Slovensko, a.s. (1)
 

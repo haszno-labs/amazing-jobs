@@ -52,9 +52,9 @@ Haszno Score: **79**/100
 
 ## ELMONT - ZH, spol. s r.o. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **64**/100
 
-- [Účtovník / Ekonóm](https://haszno.com/hu/allasok/kulso/587175) – Žiar nad Hronom · **68**
+- [Účtovník / Ekonóm](https://haszno.com/hu/allasok/kulso/587175) – Žiar nad Hronom · **64**
 
 ## Fagor Ederlan Slovensko, a.s. (3)
 
@@ -72,9 +72,9 @@ Haszno Score: **81**/100
 
 ## Happy Pets s.r.o. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **72**/100
 
-- [Staňte sa predajcom v Happy Pets Žiar nad Hronom a pomáhajte zvieratám každý deň](https://haszno.com/hu/allasok/kulso/587154) – Andreja Hlinku, Žiar nad Hronom · **76**
+- [Staňte sa predajcom v Happy Pets Žiar nad Hronom a pomáhajte zvieratám každý deň](https://haszno.com/hu/allasok/kulso/587154) – Andreja Hlinku, Žiar nad Hronom · **72**
 
 ## Hydro Extrusion Slovakia a.s. (1)
 
@@ -90,9 +90,9 @@ Haszno Score: **73**/100
 
 ## Lekárne Dr.Max (2)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Farmaceutický/á laborant/ka - Žiar nad Hronom](https://haszno.com/hu/allasok/kulso/587977) – Žiar nad Hronom · **73**
+- [Farmaceutický/á laborant/ka - Žiar nad Hronom](https://haszno.com/hu/allasok/kulso/587977) – Žiar nad Hronom · **69**
 - [Farmaceut/ka - Žiar nad Hronom](https://haszno.com/hu/allasok/kulso/584486) – Žiar nad Hronom · **73**
 
 ## PHARMACOPOLA s.r.o. (1)

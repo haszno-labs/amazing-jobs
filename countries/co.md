@@ -1,6 +1,6 @@
 # Colombia – Kolumbia
 
-112 open jobs · 58 companies · Haszno Score 70/100 · 🆕 6 new in 24 h
+113 open jobs · 59 companies · Haszno Score 70/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -390,6 +390,12 @@ Haszno Score: **67**/100
 
 - [Medical Management Team Lead](https://haszno.com/hu/allasok/kulso/671107) – Colombia · **68**
 - [Medical Management Coordinator](https://haszno.com/hu/allasok/kulso/662122) – Colombia · **66**
+
+## Tradeview Markets (1)
+
+Haszno Score: **75**/100
+
+- [AI Lead - AI Agents &amp; Automation](https://haszno.com/hu/allasok/kulso/818335) – Bogotá, Capital District, Colombia · remote · **75**
 
 ## TripleTen (1)
 

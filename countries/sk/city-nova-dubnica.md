@@ -26,9 +26,9 @@ Haszno Score: **79**/100
 
 ## EVPÚ a.s. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **75**/100
 
-- [Tímlíder/ka výrobných kooperácií](https://haszno.com/hu/allasok/kulso/587125) – Nová Dubnica · **79**
+- [Tímlíder/ka výrobných kooperácií](https://haszno.com/hu/allasok/kulso/587125) – Nová Dubnica · **75**
 
 ## Exact Forestall s.r.o. (1)
 
@@ -85,6 +85,6 @@ Haszno Score: **76**/100
 
 ## Zariadenie sociálnych služieb TRI DUBY, zariadenie pre seniorov (1)
 
-Haszno Score: **66**/100
+Haszno Score: **62**/100
 
-- [Sestry / Praktické sestry/Opatrovatelia](https://haszno.com/hu/allasok/kulso/587900) – Trenčianska 728/49, Nová Dubnica · **66**
+- [Sestry / Praktické sestry/Opatrovatelia](https://haszno.com/hu/allasok/kulso/587900) – Trenčianska 728/49, Nová Dubnica · **62**

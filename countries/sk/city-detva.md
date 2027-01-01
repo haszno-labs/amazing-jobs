@@ -43,9 +43,9 @@ Haszno Score: **78**/100
 
 ## Kaufland Slovenská republika v.o.s. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Brigádnik - študent (m/ž) - obchodný dom v Detve](https://haszno.com/hu/allasok/kulso/545226) – Detva · **69**
+- [Brigádnik - študent (m/ž) - obchodný dom v Detve](https://haszno.com/hu/allasok/kulso/545226) – Detva · **64**
 
 ## Lalík TRANS, s.r.o. (1)
 

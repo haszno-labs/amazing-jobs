@@ -710,9 +710,9 @@ Haszno Score: **70**/100
 
 ## Zurich Insurance (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [AI Engineer](https://haszno.com/hu/allasok/kulso/751466) – Mexico City, Mexico · **78**
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/751466) – Mexico City, Mexico · **76**
 
 ## Zscaler (1)
 

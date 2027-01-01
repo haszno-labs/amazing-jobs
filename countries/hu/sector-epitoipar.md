@@ -1,10 +1,10 @@
 # Construction – Építőipar · Hungary – Magyarország
 
-292 open jobs · 203 companies · Haszno Score 76/100 · 🆕 8 new in 24 h
+293 open jobs · 203 companies · Haszno Score 77/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
 - [Épületgépész mérnök](https://haszno.com/hu/allasok/kulso/813631) – Leadec Kft. – Kecskemét · **81** · 🆕
 - [Villamosmérnök](https://haszno.com/hu/allasok/kulso/813632) – Leadec Kft. – Kecskemét · **81** · 🆕
@@ -13,7 +13,6 @@
 - [Villamos Távvezetéki Tervezőmérnök](https://haszno.com/hu/allasok/kulso/807927) – MVM – Budapest · **84** · 🆕
 - [Építésvezető](https://haszno.com/hu/allasok/kulso/803305) – Magnaindustrial Építő és Szereloipari Kft. – Sutto · **81** · 🆕
 - [Építőipari szakmunkás és segédmunkás](https://haszno.com/hu/allasok/kulso/803257) – Magnaindustrial Építő és Szereloipari Kft. – Sutto · **81** · 🆕
-- [Mechnanikus karbantartó (WHC014178)](https://haszno.com/hu/allasok/kulso/814973) – WHC PERSONAL KFT. – Komárom · **88** · 🆕
 
 ## AFRY (1)
 
@@ -529,9 +528,9 @@ Haszno Score: **70**/100
 
 ## Howmet Aerospace (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Gépjárműszerelő](https://haszno.com/hu/allasok/kulso/694406) – Székesfehérvár · **70**
+- [Gépjárműszerelő](https://haszno.com/hu/allasok/kulso/694406) – Székesfehérvár · **68**
 
 ## Humán Centrum Kft. (2)
 
@@ -620,9 +619,9 @@ Haszno Score: **73**/100
 
 ## Kronospan (2)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
-- [Karbantartó lakatos / Fitter](https://haszno.com/hu/allasok/kulso/710592) – Mohács · **82**
+- [Karbantartó lakatos / Fitter](https://haszno.com/hu/allasok/kulso/710592) – Mohács · **80**
 - [Villanyszerelő/ Electrician](https://haszno.com/hu/allasok/kulso/540334) – Mohács · **73**
 
 ## Kuka Hungaria Kft. (4)
@@ -752,7 +751,7 @@ Haszno Score: **69**/100
 - [Real Estate Agent – Relocate to Dubai](https://haszno.com/hu/allasok/kulso/816114) – Debrecen · **72**
 - [Real Estate Consultant – Relocation to Dubai](https://haszno.com/hu/allasok/kulso/816113) – Budapest · **72**
 - [Real Estate Agent – Relocate to Dubai](https://haszno.com/hu/allasok/kulso/688918) – Budapest · **65**
-- [Real Estate Consultant – Relocation to Dubai](https://haszno.com/hu/allasok/kulso/688917) – Debrecen · **67**
+- [Real Estate Consultant – Relocation to Dubai](https://haszno.com/hu/allasok/kulso/688917) – Debrecen · **65**
 
 ## Mediso Kft. (1)
 
@@ -814,10 +813,10 @@ Haszno Score: **75**/100
 
 ## MOL Group (4)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [Karbantartás tervező mérnök (forgógépes terület)](https://haszno.com/hu/allasok/kulso/748516) – Tiszaújváros · **80**
-- [Tartószerkezet tervező, statikus tervező](https://haszno.com/hu/allasok/kulso/682447) – Budapest · **84**
+- [Tartószerkezet tervező, statikus tervező](https://haszno.com/hu/allasok/kulso/682447) – Budapest · **82**
 - [Szenior Gépész Tervező](https://haszno.com/hu/allasok/kulso/681784) – Százhalombatta · **77**
 - [Lánctalpas darukezelő és / vagy Lánctalpas földmunkagép kezelő](https://haszno.com/hu/allasok/kulso/659362) – Siófok · **77**
 
@@ -865,9 +864,9 @@ Haszno Score: **76**/100
 
 ## Nemzeti Adó- és Vámhivatal Gazdasági Ellátó Igazgatósága (1)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [ellátási és üzemeltetési munkatárs (karbantartó)](https://haszno.com/hu/allasok/kulso/686993) – Budapest · **83**
+- [ellátási és üzemeltetési munkatárs (karbantartó)](https://haszno.com/hu/allasok/kulso/686993) – Budapest · **81**
 
 ## Nordic Systems Kft. (1)
 
@@ -1306,11 +1305,12 @@ Haszno Score: **65**/100
 
 - [Karosszérialakatos](https://haszno.com/hu/allasok/kulso/740984) – Hungary · **65**
 
-## WHC PERSONAL KFT. (2)
+## WHC PERSONAL KFT. (3)
 
-Haszno Score: **86**/100
+Haszno Score: **87**/100
 
-- [Mechnanikus karbantartó (WHC014178)](https://haszno.com/hu/allasok/kulso/814973) – Komárom · **88** · 🆕
+- [Hegesztő / Lakatos (WHC012281)](https://haszno.com/hu/allasok/kulso/818345) – Püspökladány · **90**
+- [Mechnanikus karbantartó (WHC014178)](https://haszno.com/hu/allasok/kulso/814973) – Komárom · **88**
 - [Villanyszerelő! (WHC014250)](https://haszno.com/hu/allasok/kulso/812113) – Szeged · **83**
 
 ## wherewework Jobs (4)

@@ -1,17 +1,12 @@
 # Other – Egyéb · Hungary – Magyarország
 
-195 open jobs · 114 companies · Haszno Score 75/100 · 🆕 6 new in 24 h
+196 open jobs · 114 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Esemény-és programszervező](https://haszno.com/hu/allasok/kulso/816116) – Magyar Logisztikai Egyesület – Budapest · **81** · 🆕
-- [Mosó- vasalónő - nyugdíjas/kismama munka (WHC071272)](https://haszno.com/hu/allasok/kulso/814975) – WHC Senior – Győr · **80** · 🆕
-- [Kasszás diák - Mosonmagyaróvár (WHC024133)](https://haszno.com/hu/allasok/kulso/814970) – WHC Diák Iskolaszövetkezet – Mosonmagyaróvár · **90** · 🆕
-- [Munkalehetőségek - Székesfehérvár és környéke (WHC014197)](https://haszno.com/hu/allasok/kulso/813826) – WHC PERSONAL KFT. – Székesfehérvár · **90** · 🆕
-- [Alkalmi diákmunkák Győrben és környékén (WHC023184)](https://haszno.com/hu/allasok/kulso/812682) – WHC Diák Iskolaszövetkezet – Győr · **90** · 🆕
-- [Diákmunka több városban – Bónuszokkal és kedvezményekkel](https://haszno.com/hu/allasok/kulso/808876) – Prodiák Iskolaszövetkezet – Szombathely · **90** · 🆕
 
 ## ABACUS MEDICINE (1)
 
@@ -33,11 +28,11 @@ Haszno Score: **72**/100
 
 ## Action Gérontologique (3)
 
-Haszno Score: **62**/100
+Haszno Score: **59**/100
 
 - [Agent de soins de jour - EHPAD la Cormetière (H/F)](https://haszno.com/hu/allasok/kulso/785172) – Vác · **70**
-- [Aide-soignant / ASG pour EHPAD Le Val d'Evre 28/35 (H/F)](https://haszno.com/hu/allasok/kulso/710057) – Vác · **58**
-- [Agent de soins de jour CDD - EHPAD le Val d'Evre (H/F)](https://haszno.com/hu/allasok/kulso/671804) – Vác · **58**
+- [Aide-soignant / ASG pour EHPAD Le Val d'Evre 28/35 (H/F)](https://haszno.com/hu/allasok/kulso/710057) – Vác · **53**
+- [Agent de soins de jour CDD - EHPAD le Val d'Evre (H/F)](https://haszno.com/hu/allasok/kulso/671804) – Vác · **53**
 
 ## Adecco Kft. (1)
 
@@ -138,9 +133,9 @@ Haszno Score: **73**/100
 
 ## Budapest Főváros XIV. Kerület Zuglói Polgármesteri Hivatal (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [aljegyző](https://haszno.com/hu/allasok/kulso/710006) – Budapest · **83**
+- [aljegyző](https://haszno.com/hu/allasok/kulso/710006) – Budapest · **78**
 
 ## Budapest Gyógyfürdői és Hévizei Zrt. (1)
 
@@ -187,9 +182,9 @@ Haszno Score: **70**/100
 
 ## CS Outsource (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Guest Relations Specialist](https://haszno.com/hu/allasok/kulso/734129) – Hungary · remote · **75**
+- [Guest Relations Specialist](https://haszno.com/hu/allasok/kulso/734129) – Hungary · remote · **73**
 
 ## Darwin Recruitment (1)
 
@@ -246,7 +241,7 @@ Haszno Score: **69**/100
 - [ÉJJELI BAGOLY VAGY? TÉGED VÁR A KASZINÓ!](https://haszno.com/hu/allasok/kulso/639210) – Budapest · **65**
 - [CSATLAKOZZ A GINGER &amp; PARIS CSAPATÁHOZ, AKÁR AZONNALI KEZDÉSSEL!](https://haszno.com/hu/allasok/kulso/639153) – Budapest · **69**
 - [H&amp;M MŰSZAKOK ADVENT ELŐTT - KARÁCSONY ELŐTTI KIFIZETÉSSEL!](https://haszno.com/hu/allasok/kulso/639152) – Budapest · **71**
-- [Dolgozz ez Euronics üzletében kasszásként Kazincbarcikán!](https://haszno.com/hu/allasok/kulso/639149) – Borsod-Abaúj-Zemplén · **69**
+- [Dolgozz ez Euronics üzletében kasszásként Kazincbarcikán!](https://haszno.com/hu/allasok/kulso/639149) – Borsod-Abaúj-Zemplén · **65**
 - [FOGADJ A JÓ HANGULATRA, LÉGY TERMINÁLKEZELŐ AZ ÜGETŐSZILVESZTEREN!](https://haszno.com/hu/allasok/kulso/639148) – Budapest · **69**
 - [KASSZÁZZ KIEMELT ÓRABÉREN A LIDL-BEN](https://haszno.com/hu/allasok/kulso/639147) – Budapest · **69**
 - [Világmárka épül a KÖKI-ben – Légy az MR.DIY csapat tagja!](https://haszno.com/hu/allasok/kulso/639146) – Budapest · **69**
@@ -356,9 +351,9 @@ Haszno Score: **73**/100
 
 ## Győr-Moson-Sopron Megyei Katasztrófavédelmi Igazgatóság (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [szóvivő](https://haszno.com/hu/allasok/kulso/674155) – Győr · **73**
+- [szóvivő](https://haszno.com/hu/allasok/kulso/674155) – Győr · **68**
 
 ## Győri Tankerületi Központ (1)
 
@@ -380,9 +375,9 @@ Haszno Score: **78**/100
 
 ## Howmet Aerospace (2)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
-- [Folyamatfelelős](https://haszno.com/hu/allasok/kulso/745762) – Székesfehérvár · **82**
+- [Folyamatfelelős](https://haszno.com/hu/allasok/kulso/745762) – Székesfehérvár · **80**
 - [Vízműkezelő](https://haszno.com/hu/allasok/kulso/620215) – Székesfehérvár · **71**
 
 ## HRS Reinigungsservice GmbH (1)
@@ -483,15 +478,15 @@ Haszno Score: **78**/100
 
 ## Mercedes-Benz Group (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Beszállítófejlesztő – Felfutásmenedzsment](https://haszno.com/hu/allasok/kulso/687709) – Kecskemét · **78**
+- [Beszállítófejlesztő – Felfutásmenedzsment](https://haszno.com/hu/allasok/kulso/687709) – Kecskemét · **76**
 
 ## Mercedes-Benz Manufacturing Hungary Kft. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
-- [Beszállítófejlesztő – Felfutásmenedzsment](https://haszno.com/hu/allasok/kulso/710594) – Greater Kecskemet Area · **79**
+- [Beszállítófejlesztő – Felfutásmenedzsment](https://haszno.com/hu/allasok/kulso/710594) – Greater Kecskemet Area · **77**
 
 ## Mind-Diák Iskolaszövetkezet (6)
 
@@ -501,14 +496,14 @@ Haszno Score: **81**/100
 - [Admisztrációs gyakornok](https://haszno.com/hu/allasok/kulso/638762) – Budapest XIII. · **82**
 - [Operatív gyakornok](https://haszno.com/hu/allasok/kulso/562063) – Nyolcésfél kiállítótér · **81**
 - [QA gyakornok - Termékellenőrzés](https://haszno.com/hu/allasok/kulso/559951) – Veresegyház · **75**
-- [Kutatási labor gyakornok](https://haszno.com/hu/allasok/kulso/559946) – Budapest IV. · **82**
+- [Kutatási labor gyakornok](https://haszno.com/hu/allasok/kulso/559946) – Budapest IV. · **79**
 - [Operatív gyakornok](https://haszno.com/hu/allasok/kulso/405082) – Budapest · **85**
 
 ## MOL Group (3)
 
 Haszno Score: **74**/100
 
-- [Polimer szegmens menedzsment üzlettámogatási gyakornok](https://haszno.com/hu/allasok/kulso/708141) – Budapest · **75**
+- [Polimer szegmens menedzsment üzlettámogatási gyakornok](https://haszno.com/hu/allasok/kulso/708141) – Budapest · **73**
 - [Group Job Architecture &amp; Design Expert](https://haszno.com/hu/allasok/kulso/681787) – Budapest · **75**
 - [Kockázatkezelési gyakornok](https://haszno.com/hu/allasok/kulso/640590) – Budapest · **73**
 
@@ -585,7 +580,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **90**/100
 
-- [Diákmunka több városban – Bónuszokkal és kedvezményekkel](https://haszno.com/hu/allasok/kulso/808876) – Szombathely · **90** · 🆕
+- [Diákmunka több városban – Bónuszokkal és kedvezményekkel](https://haszno.com/hu/allasok/kulso/808876) – Szombathely · **90**
 
 ## Puppetworks Budapest Produkcios Kft. (2)
 
@@ -634,10 +629,10 @@ Haszno Score: **80**/100
 
 ## Schmitt + Meissner GmbH (2)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Ausbildung zum Werkzeugmechaniker (m/w/d) (Start\: 2027)](https://haszno.com/hu/allasok/kulso/713968) – Dömös · **73**
-- [Ausbildung zum Kunststoff- und Kautschuktechnologen (m/w/d) (Start\: 2027)](https://haszno.com/hu/allasok/kulso/672935) – Dömös · **75**
+- [Ausbildung zum Kunststoff- und Kautschuktechnologen (m/w/d) (Start\: 2027)](https://haszno.com/hu/allasok/kulso/672935) – Dömös · **73**
 
 ## SCHOTT (1)
 
@@ -672,9 +667,9 @@ Haszno Score: **70**/100
 
 ## Syneos Health Commercial Solutions (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Hospital Specialist - Endocrinology and Metabolic Health - Hungary](https://haszno.com/hu/allasok/kulso/740927) – Budapest · remote · **70**
+- [Hospital Specialist - Endocrinology and Metabolic Health - Hungary](https://haszno.com/hu/allasok/kulso/740927) – Budapest · remote · **68**
 
 ## Syngenta (1)
 
@@ -702,9 +697,9 @@ Haszno Score: **73**/100
 
 ## Teva Pharmaceuticals (1)
 
-Haszno Score: **70**/100
+Haszno Score: **67**/100
 
-- [Patikalátogató (Hajdú-Bihar, Szabolcs-Szatmár-Bereg, Borsod-Abaúj-Zemplén megye)](https://haszno.com/hu/allasok/kulso/614877) – HB · **70**
+- [Patikalátogató (Hajdú-Bihar, Szabolcs-Szatmár-Bereg, Borsod-Abaúj-Zemplén megye)](https://haszno.com/hu/allasok/kulso/614877) – HB · **67**
 
 ## Thermo Fisher Scientific (1)
 
@@ -747,15 +742,16 @@ Haszno Score: **78**/100
 
 Haszno Score: **90**/100
 
-- [Kasszás diák - Mosonmagyaróvár (WHC024133)](https://haszno.com/hu/allasok/kulso/814970) – Mosonmagyaróvár · **90** · 🆕
-- [Alkalmi diákmunkák Győrben és környékén (WHC023184)](https://haszno.com/hu/allasok/kulso/812682) – Győr · **90** · 🆕
+- [Kasszás diák - Mosonmagyaróvár (WHC024133)](https://haszno.com/hu/allasok/kulso/814970) – Mosonmagyaróvár · **90**
+- [Alkalmi diákmunkák Győrben és környékén (WHC023184)](https://haszno.com/hu/allasok/kulso/812682) – Győr · **90**
 
-## WHC PERSONAL KFT. (4)
+## WHC PERSONAL KFT. (5)
 
 Haszno Score: **86**/100
 
+- [Veszprém környéki munkalehetőségek szakirányú végzettséggel (WHC014090)](https://haszno.com/hu/allasok/kulso/818346) – Veszprém · **88**
 - [Címkéző (WHC014230)](https://haszno.com/hu/allasok/kulso/815037) – Szeged · **83**
-- [Munkalehetőségek - Székesfehérvár és környéke (WHC014197)](https://haszno.com/hu/allasok/kulso/813826) – Székesfehérvár · **90** · 🆕
+- [Munkalehetőségek - Székesfehérvár és környéke (WHC014197)](https://haszno.com/hu/allasok/kulso/813826) – Székesfehérvár · **90**
 - [Töltő-kötő (WHC013983)](https://haszno.com/hu/allasok/kulso/811587) – Szeged · **83**
 - [Készletgazda (WHC014142)](https://haszno.com/hu/allasok/kulso/811583) – Gyál · **88**
 
@@ -763,7 +759,7 @@ Haszno Score: **86**/100
 
 Haszno Score: **80**/100
 
-- [Mosó- vasalónő - nyugdíjas/kismama munka (WHC071272)](https://haszno.com/hu/allasok/kulso/814975) – Győr · **80** · 🆕
+- [Mosó- vasalónő - nyugdíjas/kismama munka (WHC071272)](https://haszno.com/hu/allasok/kulso/814975) – Győr · **80**
 
 ## wherewework Jobs (2)
 

@@ -114,9 +114,9 @@ Haszno Score: **71**/100
 
 ## DECRAN-SK s. r. o. (1)
 
-Haszno Score: **62**/100
+Haszno Score: **57**/100
 
-- [Montážnik/Montážnica - Montér/Montérka Belgicko Mzda od 5000 € 5500 €](https://haszno.com/hu/allasok/kulso/592528) – Belgicko · **62**
+- [Montážnik/Montážnica - Montér/Montérka Belgicko Mzda od 5000 € 5500 €](https://haszno.com/hu/allasok/kulso/592528) – Belgicko · **57**
 
 ## eCarsTrade (1)
 

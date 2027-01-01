@@ -1,10 +1,10 @@
 # Sales – Értékesítés · Hungary – Magyarország
 
-434 open jobs · 258 companies · Haszno Score 76/100 · 🆕 21 new in 24 h
+434 open jobs · 258 companies · Haszno Score 76/100 · 🆕 16 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (21)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
 
 - [értékesítési asszisztens](https://haszno.com/hu/allasok/kulso/817367) – Randstad Hungary – Mórahalom · **80** · 🆕
 - [Account Manager - Hungary](https://haszno.com/hu/allasok/kulso/816675) – iBanFirst – Budapest · **73** · 🆕
@@ -22,11 +22,6 @@
 - [Értékesítő](https://haszno.com/hu/allasok/kulso/803333) – Mountex Kft. – Hungary · **70** · 🆕
 - [Hostess / Host belvárosi szórakozóhelyen](https://haszno.com/hu/allasok/kulso/803226) – Con Work Szolgáltató és Kereskedelmi Iskolaszövetkezet – Erzsebet · **83** · 🆕
 - [Termékmenedzser](https://haszno.com/hu/allasok/kulso/803203) – Kv Kereskedelmi Kft. – Hungary · **73** · 🆕
-- [Nyudíjas pénztáros (WHC071201)](https://haszno.com/hu/allasok/kulso/814960) – WHC Senior – Szombathely · **82** · 🆕
-- [2. Üzletvezető-helyettes- Baja Szegedi út 64. (8 órás munkarend)](https://haszno.com/hu/allasok/kulso/814955) – Lidl – Baja · **84** · 🆕
-- [Bolti dolgozó-Baja Szegedi út 64. (6,7 órás munkarend)](https://haszno.com/hu/allasok/kulso/814954) – Lidl – Baja · **84** · 🆕
-- [Áruházi munkatárs (WHC013687)](https://haszno.com/hu/allasok/kulso/814951) – WHC PERSONAL KFT. – Miskolc · **86** · 🆕
-- [Ecommerce Optimization &amp; Content Specialist](https://haszno.com/hu/allasok/kulso/811496) – Tenengroup Ltd. – Hungary · **73** · 🆕
 
 ## Abacus Medicine Group (1)
 
@@ -253,9 +248,9 @@ Haszno Score: **68**/100
 
 ## BYD EUROPE (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Head of Sales Hungary](https://haszno.com/hu/allasok/kulso/709385) – Budapest · **73**
+- [Head of Sales Hungary](https://haszno.com/hu/allasok/kulso/709385) – Budapest · **71**
 
 ## Canonical (2)
 
@@ -441,9 +436,9 @@ Haszno Score: **70**/100
 
 ## DXC Technology (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Senior SAP Sales &amp; Distribution (SD) Consultant](https://haszno.com/hu/allasok/kulso/735193) – Budapest · **77**
+- [Senior SAP Sales &amp; Distribution (SD) Consultant](https://haszno.com/hu/allasok/kulso/735193) – Budapest · **75**
 
 ## Ebury (4)
 
@@ -893,9 +888,9 @@ Haszno Score: **68**/100
 
 ## Levi Strauss &amp; Co. (1)
 
-Haszno Score: **64**/100
+Haszno Score: **62**/100
 
-- [Sales Stylist](https://haszno.com/hu/allasok/kulso/744238) – Polgár · **64**
+- [Sales Stylist](https://haszno.com/hu/allasok/kulso/744238) – Polgár · **62**
 
 ## Libri (1)
 
@@ -907,8 +902,8 @@ Haszno Score: **70**/100
 
 Haszno Score: **80**/100
 
-- [2. Üzletvezető-helyettes- Baja Szegedi út 64. (8 órás munkarend)](https://haszno.com/hu/allasok/kulso/814955) – Baja · **84** · 🆕
-- [Bolti dolgozó-Baja Szegedi út 64. (6,7 órás munkarend)](https://haszno.com/hu/allasok/kulso/814954) – Baja · **84** · 🆕
+- [2. Üzletvezető-helyettes- Baja Szegedi út 64. (8 órás munkarend)](https://haszno.com/hu/allasok/kulso/814955) – Baja · **84**
+- [Bolti dolgozó-Baja Szegedi út 64. (6,7 órás munkarend)](https://haszno.com/hu/allasok/kulso/814954) – Baja · **84**
 - [Bolti dolgozó - Gödöllő, Ottó Ferenc utca 2-4. (8,6,4, órás munkaidő)](https://haszno.com/hu/allasok/kulso/796278) – Gödöllő · **84**
 - [Bolti dolgozó- Veresegyház, Szadai út 7 (8,6 órás munkaidő)](https://haszno.com/hu/allasok/kulso/796277) – Veresegyház · **84**
 - [Bolti dolgozó-Érd, Diósdi u. (5,6,7 órás munkarend)](https://haszno.com/hu/allasok/kulso/796273) – Érd · **84**
@@ -1066,8 +1061,8 @@ Haszno Score: **77**/100
 - [Pénztáros](https://haszno.com/hu/allasok/kulso/562047) – Miskolc · **79**
 - [Áruházi kisegítés halaspultban](https://haszno.com/hu/allasok/kulso/562046) – Miskolc · **72**
 - [Sales Excellence Intern - Italian Speaker](https://haszno.com/hu/allasok/kulso/559959) – Budapest XIII. · **79**
-- [Értékesítési gyakornok](https://haszno.com/hu/allasok/kulso/559944) – Budapest XII. · **78**
-- [Sales Operations Logistics Specialist Intern](https://haszno.com/hu/allasok/kulso/559943) – Budapest XIII. · **80**
+- [Értékesítési gyakornok](https://haszno.com/hu/allasok/kulso/559944) – Budapest XII. · **75**
+- [Sales Operations Logistics Specialist Intern](https://haszno.com/hu/allasok/kulso/559943) – Budapest XIII. · **77**
 
 ## Mobilredfox Kft. (1)
 
@@ -1312,9 +1307,9 @@ Haszno Score: **69**/100
 
 ## Procter &amp; Gamble (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Future Key Account Manager Program](https://haszno.com/hu/allasok/kulso/743666) – Budapest · **72**
+- [Future Key Account Manager Program](https://haszno.com/hu/allasok/kulso/743666) – Budapest · **70**
 
 ## Prodiák Iskolaszövetkezet (2)
 
@@ -1554,7 +1549,7 @@ Haszno Score: **61**/100
 
 Haszno Score: **73**/100
 
-- [Ecommerce Optimization &amp; Content Specialist](https://haszno.com/hu/allasok/kulso/811496) – Hungary · **73** · 🆕
+- [Ecommerce Optimization &amp; Content Specialist](https://haszno.com/hu/allasok/kulso/811496) – Hungary · **73**
 
 ## Teya (6)
 
@@ -1591,9 +1586,9 @@ Haszno Score: **73**/100
 
 ## Tungsten Automation (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Inside Sales Representative](https://haszno.com/hu/allasok/kulso/757452) – Budapest · **75**
+- [Inside Sales Representative](https://haszno.com/hu/allasok/kulso/757452) – Budapest · **73**
 
 ## Újbuda Prizma Közhasznú Nonprofit Kft. (1)
 
@@ -1701,13 +1696,13 @@ Haszno Score: **78**/100
 
 Haszno Score: **86**/100
 
-- [Áruházi munkatárs (WHC013687)](https://haszno.com/hu/allasok/kulso/814951) – Miskolc · **86** · 🆕
+- [Áruházi munkatárs (WHC013687)](https://haszno.com/hu/allasok/kulso/814951) – Miskolc · **86**
 
 ## WHC Senior (1)
 
 Haszno Score: **82**/100
 
-- [Nyudíjas pénztáros (WHC071201)](https://haszno.com/hu/allasok/kulso/814960) – Szombathely · **82** · 🆕
+- [Nyudíjas pénztáros (WHC071201)](https://haszno.com/hu/allasok/kulso/814960) – Szombathely · **82**
 
 ## wherewework Jobs (1)
 

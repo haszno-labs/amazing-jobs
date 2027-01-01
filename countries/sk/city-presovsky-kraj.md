@@ -45,9 +45,9 @@ Haszno Score: **69**/100
 
 ## Eco-Pack Logistics s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **76**/100
 
-- [Vodič vnútroštátnej dopravy C+E](https://haszno.com/hu/allasok/kulso/546737) – Prešovský kraj · **79**
+- [Vodič vnútroštátnej dopravy C+E](https://haszno.com/hu/allasok/kulso/546737) – Prešovský kraj · **76**
 
 ## Energetická Agentúra Smart Regiónu PSK (1)
 
@@ -83,11 +83,11 @@ Haszno Score: **76**/100
 
 ## ManpowerGroup Slovensko s.r.o. (4)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Industrial &amp; Tech Supervisor](https://haszno.com/hu/allasok/kulso/594916) – Prešovský kraj · **72**
 - [Farmaceut/ka Po-Pi](https://haszno.com/hu/allasok/kulso/587859) – Bratislavský kraj, Žilinský kraj, Prešovský kraj · **72**
-- [Technik kvality](https://haszno.com/hu/allasok/kulso/587162) – Prešovský kraj · **77**
+- [Technik kvality](https://haszno.com/hu/allasok/kulso/587162) – Prešovský kraj · **73**
 - [Konštruktér/ka](https://haszno.com/hu/allasok/kulso/585490) – Prešovský kraj · **81**
 
 ## Manuvia, a. s. (3)
@@ -112,10 +112,10 @@ Haszno Score: **76**/100
 
 ## Persona Grata HR s.r.o. (2)
 
-Haszno Score: **82**/100
+Haszno Score: **79**/100
 
 - [Operátor/ka call centra - Snina](https://haszno.com/hu/allasok/kulso/747985) – Prešovský kraj · **86**
-- [Operátor/ka call centra - Snina](https://haszno.com/hu/allasok/kulso/592164) – Prešovský kraj · **77**
+- [Operátor/ka call centra - Snina](https://haszno.com/hu/allasok/kulso/592164) – Prešovský kraj · **72**
 
 ## Pharmonia s.r.o. (2)
 
@@ -132,9 +132,9 @@ Haszno Score: **81**/100
 
 ## SLOVAK PROPERTY GROUP a.s. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Hlavný/á stavbyvedúci/a](https://haszno.com/hu/allasok/kulso/592571) – Banskobystrický kraj, Žilinský kraj, Prešovský kraj · **77**
+- [Hlavný/á stavbyvedúci/a](https://haszno.com/hu/allasok/kulso/592571) – Banskobystrický kraj, Žilinský kraj, Prešovský kraj · **72**
 
 ## Sociálna poisťovňa, ústredie (1)
 
@@ -162,6 +162,6 @@ Haszno Score: **73**/100
 
 ## VEDOS, s.r.o. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **77**/100
 
-- [Strojník/čka - dispečer/ka betonárky v Prešove](https://haszno.com/hu/allasok/kulso/587176) – Prešovský kraj · **81**
+- [Strojník/čka - dispečer/ka betonárky v Prešove](https://haszno.com/hu/allasok/kulso/587176) – Prešovský kraj · **77**

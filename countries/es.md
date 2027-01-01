@@ -68,9 +68,9 @@ Haszno Score: **65**/100
 
 ## Alvarez &amp; Marsal (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [AI Forward-Deployed Engineer](https://haszno.com/hu/allasok/kulso/752430) – Madrid, Community of Madrid, Spain · **76**
+- [AI Forward-Deployed Engineer](https://haszno.com/hu/allasok/kulso/752430) – Madrid, Community of Madrid, Spain · **74**
 
 ## Arsys (1)
 
@@ -718,9 +718,9 @@ Haszno Score: **69**/100
 
 ## TomTom (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [AI Engineer](https://haszno.com/hu/allasok/kulso/681797) – Madrid, Community of Madrid, Spain · **75**
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/681797) – Madrid, Community of Madrid, Spain · **73**
 
 ## TransPerfect (1)
 

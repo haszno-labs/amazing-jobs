@@ -1,12 +1,8 @@
 # Veresegyház · Hungary – Magyarország
 
-20 open jobs · 10 companies · Haszno Score 80/100 · 🆕 1 new in 24 h
+20 open jobs · 10 companies · Haszno Score 79/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Raktáros (WHC01740)](https://haszno.com/hu/allasok/kulso/814966) – WHC PERSONAL KFT. – Veresegyház · **90** · 🆕
 
 ## GE Vernova (1)
 
@@ -48,7 +44,7 @@ Haszno Score: **79**/100
 - [Termeléstámogató mérnök gyakornok – Veresegyház](https://haszno.com/hu/allasok/kulso/709962) – Veresegyház · **88**
 - [Shroud termeléstámogató mérnök gyakornok (Veresegyház)](https://haszno.com/hu/allasok/kulso/707623) – Veresegyház · **88**
 - [Termeléstámogató mérnök gyakornok](https://haszno.com/hu/allasok/kulso/564990) – Veresegyház · **73**
-- [Shroud termeléstámogató mérnök gyakornok](https://haszno.com/hu/allasok/kulso/564981) – Veresegyház · **77**
+- [Shroud termeléstámogató mérnök gyakornok](https://haszno.com/hu/allasok/kulso/564981) – Veresegyház · **73**
 - [Környezetvédelmi gyakornok](https://haszno.com/hu/allasok/kulso/559953) – Veresegyház · **75**
 - [QA gyakornok - Termékellenőrzés](https://haszno.com/hu/allasok/kulso/559951) – Veresegyház · **75**
 - [Junior Manufacturing Engineer](https://haszno.com/hu/allasok/kulso/559947) – Veresegyház · **79**
@@ -76,4 +72,4 @@ Haszno Score: **88**/100
 
 Haszno Score: **90**/100
 
-- [Raktáros (WHC01740)](https://haszno.com/hu/allasok/kulso/814966) – Veresegyház · **90** · 🆕
+- [Raktáros (WHC01740)](https://haszno.com/hu/allasok/kulso/814966) – Veresegyház · **90**

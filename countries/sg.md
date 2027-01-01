@@ -88,10 +88,10 @@ Haszno Score: **58**/100
 
 ## Cloudera (2)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Forward Deployed AI Engineer, Singapore](https://haszno.com/hu/allasok/kulso/812691) – Singapore · remote · **76**
-- [Staff ML Inference Engineer](https://haszno.com/hu/allasok/kulso/677987) – Singapore · remote · **71**
+- [Staff ML Inference Engineer](https://haszno.com/hu/allasok/kulso/677987) – Singapore · remote · **69**
 
 ## Codex Solutions (1)
 
@@ -156,11 +156,11 @@ Haszno Score: **79**/100
 
 ## GovTech Singapore (3)
 
-Haszno Score: **63**/100
+Haszno Score: **62**/100
 
 - [Software Engineer (Applied AI), MOE IHL AI Capability Enablement Team](https://haszno.com/hu/allasok/kulso/812692) – Singapore · **66** · 🆕
 - [Staff / Senior / Software Engineer, Ministry of Education](https://haszno.com/hu/allasok/kulso/677993) – Singapore · **59**
-- [Senior/ Software Engineer, AI Programme](https://haszno.com/hu/allasok/kulso/677988) – Singapore · **63**
+- [Senior/ Software Engineer, AI Programme](https://haszno.com/hu/allasok/kulso/677988) – Singapore · **61**
 
 ## Hire Digital (1)
 

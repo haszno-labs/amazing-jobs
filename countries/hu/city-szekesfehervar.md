@@ -1,14 +1,13 @@
 # Székesfehérvár · Hungary – Magyarország
 
-84 open jobs · 55 companies · Haszno Score 78/100 · 🆕 3 new in 24 h
+84 open jobs · 55 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Electrical Technician](https://haszno.com/hu/allasok/kulso/812680) – GRUNDFOS – Székesfehérvár · **78** · 🆕
 - [DuraBright lab technician](https://haszno.com/hu/allasok/kulso/812678) – Howmet Aerospace – Székesfehérvár · **80** · 🆕
-- [Munkalehetőségek - Székesfehérvár és környéke (WHC014197)](https://haszno.com/hu/allasok/kulso/813826) – WHC PERSONAL KFT. – Székesfehérvár · **90** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -74,9 +73,9 @@ Haszno Score: **81**/100
 
 ## EUTALENTS (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Tapasztalt fodrászok Dániába – prémium szalonlánc](https://haszno.com/hu/allasok/kulso/738160) – Székesfehérvár · **73**
+- [Tapasztalt fodrászok Dániába – prémium szalonlánc](https://haszno.com/hu/allasok/kulso/738160) – Székesfehérvár · **71**
 
 ## Fejer Megyei Katasztrofavedelmi Igazgatosag (1)
 
@@ -123,11 +122,11 @@ Haszno Score: **76**/100
 
 ## Howmet Aerospace (4)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [DuraBright lab technician](https://haszno.com/hu/allasok/kulso/812678) – Székesfehérvár · **80** · 🆕
-- [Folyamatfelelős](https://haszno.com/hu/allasok/kulso/745762) – Székesfehérvár · **82**
-- [Gépjárműszerelő](https://haszno.com/hu/allasok/kulso/694406) – Székesfehérvár · **70**
+- [Folyamatfelelős](https://haszno.com/hu/allasok/kulso/745762) – Székesfehérvár · **80**
+- [Gépjárműszerelő](https://haszno.com/hu/allasok/kulso/694406) – Székesfehérvár · **68**
 - [Vízműkezelő](https://haszno.com/hu/allasok/kulso/620215) – Székesfehérvár · **71**
 
 ## Howmet Kofem Kft. Kerektermekgyar (1)
@@ -190,9 +189,9 @@ Haszno Score: **78**/100
 
 ## Kyndryl (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [HR Services Specialist with French or Spanish](https://haszno.com/hu/allasok/kulso/710051) – Székesfehérvár · **71**
+- [HR Services Specialist with French or Spanish](https://haszno.com/hu/allasok/kulso/710051) – Székesfehérvár · **66**
 
 ## Lidl (1)
 
@@ -240,10 +239,10 @@ Haszno Score: **75**/100
 
 ## Norsk Hydro (4)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
-- [Anyagmozgató](https://haszno.com/hu/allasok/kulso/745764) – Székesfehérvár · **85**
-- [Gyártástervezési vezető](https://haszno.com/hu/allasok/kulso/735192) – Székesfehérvár · **80**
+- [Anyagmozgató](https://haszno.com/hu/allasok/kulso/745764) – Székesfehérvár · **83**
+- [Gyártástervezési vezető](https://haszno.com/hu/allasok/kulso/735192) – Székesfehérvár · **78**
 - [Gépbeállító](https://haszno.com/hu/allasok/kulso/638154) – Székesfehérvár · **78**
 - [Finance Intern (Székesfehérvár, HU, 8000)](https://haszno.com/hu/allasok/kulso/236181) – Székesfehérvár · remote · **72**
 
@@ -360,7 +359,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **90**/100
 
-- [Munkalehetőségek - Székesfehérvár és környéke (WHC014197)](https://haszno.com/hu/allasok/kulso/813826) – Székesfehérvár · **90** · 🆕
+- [Munkalehetőségek - Székesfehérvár és környéke (WHC014197)](https://haszno.com/hu/allasok/kulso/813826) – Székesfehérvár · **90**
 
 ## Wk Hu Kft. (2)
 

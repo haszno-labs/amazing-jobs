@@ -1,6 +1,6 @@
 # Brezno · Slovakia – Szlovákia
 
-15 open jobs · 11 companies · Haszno Score 74/100
+15 open jobs · 11 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -43,10 +43,10 @@ Haszno Score: **74**/100
 
 ## Poľnohospodárske družstvo "Ďumbier" (2)
 
-Haszno Score: **74**/100
+Haszno Score: **71**/100
 
-- [Výrobno technický riaditeľ/-ľka malej regionálnej mliekarne](https://haszno.com/hu/allasok/kulso/547901) – Brezno · **74**
-- [Výrobno technický riaditeľ/-ľka malej regionálnej mliekarne](https://haszno.com/hu/allasok/kulso/547290) – Brezno · **74**
+- [Výrobno technický riaditeľ/-ľka malej regionálnej mliekarne](https://haszno.com/hu/allasok/kulso/547901) – Brezno · **71**
+- [Výrobno technický riaditeľ/-ľka malej regionálnej mliekarne](https://haszno.com/hu/allasok/kulso/547290) – Brezno · **71**
 
 ## Prima banka Slovensko, a.s. (1)
 

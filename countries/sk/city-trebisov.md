@@ -39,9 +39,9 @@ Haszno Score: **70**/100
 
 ## EKOPLAST RA s.r.o. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Anketár](https://haszno.com/hu/allasok/kulso/592345) – Trebišov · **73**
+- [Anketár](https://haszno.com/hu/allasok/kulso/592345) – Trebišov · **68**
 
 ## Grafton Slovakia s.r.o. (1)
 
@@ -51,9 +51,9 @@ Haszno Score: **70**/100
 
 ## LEXSTAR, s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Obchodník / Špeditér - Trebišov, Michalovce](https://haszno.com/hu/allasok/kulso/592582) – Trebišov · **72**
+- [Obchodník / Špeditér - Trebišov, Michalovce](https://haszno.com/hu/allasok/kulso/592582) – Trebišov · **67**
 
 ## M.G.M. Logistik GmbH (2)
 

@@ -1,13 +1,8 @@
 # Nové Zámky · Slovakia – Szlovákia
 
-62 open jobs · 50 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+62 open jobs · 50 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
-
-- [Senior HSSEQ Specialist - Bumblebee Operations](https://haszno.com/hu/allasok/kulso/809010) – KOPPERT, s.r.o. – Nové Zámky · **82** · 🆕
-- [Operátor výroby](https://haszno.com/hu/allasok/kulso/809005) – KOPPERT, s.r.o. – Komárňanská cesta 13, Dolná kapsa, Nové Zámky · **82** · 🆕
 
 ## A&amp;V design, s.r.o. (1)
 
@@ -66,9 +61,9 @@ Haszno Score: **82**/100
 
 ## Compo Látky SK s. r. o. (1)
 
-Haszno Score: **62**/100
+Haszno Score: **57**/100
 
-- [Obchodno-administratívna pracovník](https://haszno.com/hu/allasok/kulso/592228) – Nové Zámky · **62**
+- [Obchodno-administratívna pracovník](https://haszno.com/hu/allasok/kulso/592228) – Nové Zámky · **57**
 
 ## DAMI - TZB, spol. s r.o. (1)
 
@@ -128,16 +123,16 @@ Haszno Score: **79**/100
 
 ## Kabelschlepp-Systemtechnik, spol. s r.o. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **67**/100
 
-- [Práca pre CNC operátora- vysekávací lis](https://haszno.com/hu/allasok/kulso/582074) – Nové Zámky · **71**
+- [Práca pre CNC operátora- vysekávací lis](https://haszno.com/hu/allasok/kulso/582074) – Nové Zámky · **67**
 
 ## KOPPERT, s.r.o. (2)
 
 Haszno Score: **82**/100
 
-- [Senior HSSEQ Specialist - Bumblebee Operations](https://haszno.com/hu/allasok/kulso/809010) – Nové Zámky · **82** · 🆕
-- [Operátor výroby](https://haszno.com/hu/allasok/kulso/809005) – Komárňanská cesta 13, Dolná kapsa, Nové Zámky · **82** · 🆕
+- [Senior HSSEQ Specialist - Bumblebee Operations](https://haszno.com/hu/allasok/kulso/809010) – Nové Zámky · **82**
+- [Operátor výroby](https://haszno.com/hu/allasok/kulso/809005) – Komárňanská cesta 13, Dolná kapsa, Nové Zámky · **82**
 
 ## Lekárne Dr.Max (1)
 
@@ -178,23 +173,23 @@ Haszno Score: **66**/100
 
 ## MERKURY SHOP s.r.o. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
 - [Sklad nábytku - Merkury Market Nové Zámky](https://haszno.com/hu/allasok/kulso/579344) – Nové Zámky · **79**
-- [Zástupca/Zástupkyňa vedúceho predajne Merkury Market v Nových Zámkoch](https://haszno.com/hu/allasok/kulso/550030) – Nové Zámky · **82**
+- [Zástupca/Zástupkyňa vedúceho predajne Merkury Market v Nových Zámkoch](https://haszno.com/hu/allasok/kulso/550030) – Nové Zámky · **79**
 
 ## Mgr. Katarína Muchová (1)
 
-Haszno Score: **64**/100
+Haszno Score: **59**/100
 
-- [Administratívny/a pracovník/a](https://haszno.com/hu/allasok/kulso/592397) – Svätoplukova 7, Nové Zámky · **64**
+- [Administratívny/a pracovník/a](https://haszno.com/hu/allasok/kulso/592397) – Svätoplukova 7, Nové Zámky · **59**
 
 ## Motory International, s.r.o. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
 - [Inžinier/ka oddelenia navíjania motorov](https://haszno.com/hu/allasok/kulso/565778) – Nové Zámky · **77**
-- [Fakturant/ka, Asistent/ka](https://haszno.com/hu/allasok/kulso/546738) – Nové Zámky · **80**
+- [Fakturant/ka, Asistent/ka](https://haszno.com/hu/allasok/kulso/546738) – Nové Zámky · **77**
 
 ## Národná transfúzna služba SR (1)
 
@@ -210,15 +205,15 @@ Haszno Score: **70**/100
 
 ## NEW YORKER Slovakia, s.r.o. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **77**/100
 
-- [Asistent/ka predaja - NEW YORKER - Nové Zámky (Stop.shop)](https://haszno.com/hu/allasok/kulso/549729) – Nové Zámky · **80**
+- [Asistent/ka predaja - NEW YORKER - Nové Zámky (Stop.shop)](https://haszno.com/hu/allasok/kulso/549729) – Nové Zámky · **77**
 
 ## NEWMAN Group, s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Vedúci/a zmeny (Team Leader) – automotive výroba, Nové Zámky](https://haszno.com/hu/allasok/kulso/592109) – Nové Zámky · **72**
+- [Vedúci/a zmeny (Team Leader) – automotive výroba, Nové Zámky](https://haszno.com/hu/allasok/kulso/592109) – Nové Zámky · **67**
 
 ## OSRAM, a.s. (2)
 

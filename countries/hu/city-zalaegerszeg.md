@@ -1,13 +1,12 @@
 # Zalaegerszeg · Hungary – Magyarország
 
-32 open jobs · 18 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
+32 open jobs · 18 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [On-Site support TeamLead (Hungary Romania)](https://haszno.com/hu/allasok/kulso/807185) – wherewework Jobs – Zalaegerszeg · **80** · 🆕
-- [Minőségellenőr (WHC01484)](https://haszno.com/hu/allasok/kulso/814972) – WHC PERSONAL KFT. – Zalaegerszeg · **88** · 🆕
 
 ## Anton Paar (1)
 
@@ -116,7 +115,7 @@ Haszno Score: **74**/100
 Haszno Score: **86**/100
 
 - [Gépkezelő (WHC01300)](https://haszno.com/hu/allasok/kulso/815035) – Zalaegerszeg · **83**
-- [Minőségellenőr (WHC01484)](https://haszno.com/hu/allasok/kulso/814972) – Zalaegerszeg · **88** · 🆕
+- [Minőségellenőr (WHC01484)](https://haszno.com/hu/allasok/kulso/814972) – Zalaegerszeg · **88**
 
 ## WHC Senior (1)
 

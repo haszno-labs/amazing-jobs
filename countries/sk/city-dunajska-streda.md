@@ -1,12 +1,8 @@
 # Dunajská Streda · Slovakia – Szlovákia
 
-92 open jobs · 50 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+92 open jobs · 50 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Vedúci predajne (ž/m) Trainee - Dunajská Streda](https://haszno.com/hu/allasok/kulso/812146) – BILLA s.r.o. – Dunajská Streda · **84** · 🆕
 
 ## AMBROPEK, spol. s r.o. (1)
 
@@ -37,7 +33,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **79**/100
 
-- [Vedúci predajne (ž/m) Trainee - Dunajská Streda](https://haszno.com/hu/allasok/kulso/812146) – Dunajská Streda · **84** · 🆕
+- [Vedúci predajne (ž/m) Trainee - Dunajská Streda](https://haszno.com/hu/allasok/kulso/812146) – Dunajská Streda · **84**
 - [Špecialista oddelenia (ž/m) - Dunajská Streda](https://haszno.com/hu/allasok/kulso/640584) – Dunajská Streda · **82**
 - [Brigádnik (ž/m) - Dunajská Streda](https://haszno.com/hu/allasok/kulso/595207) – Dunajská Streda · **70**
 
@@ -77,15 +73,15 @@ Haszno Score: **67**/100
 
 ## DUNEA, a.s. (7)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
 - [Vážnik - expedient (m/ž)](https://haszno.com/hu/allasok/kulso/594694) – Dunajská Streda · **72**
 - [Kontrolór kvality potravín (m/ž)](https://haszno.com/hu/allasok/kulso/594626) – Dunajská Streda · **72**
-- [Skladník (m/ž)](https://haszno.com/hu/allasok/kulso/592113) – Dunajská Streda · **75**
+- [Skladník (m/ž)](https://haszno.com/hu/allasok/kulso/592113) – Dunajská Streda · **70**
 - [Skladník / Skladníčka výroby (m/ž)](https://haszno.com/hu/allasok/kulso/588421) – Dunajská Streda · **75**
 - [Farmár (m/ž)](https://haszno.com/hu/allasok/kulso/576884) – Dunajská Streda · **79**
-- [ERP špecialista/ka](https://haszno.com/hu/allasok/kulso/548097) – Dunajská Streda · **84**
-- [Špecialista/ka IT podpory (1. a 2. level)](https://haszno.com/hu/allasok/kulso/548088) – Dunajská Streda · **82**
+- [ERP špecialista/ka](https://haszno.com/hu/allasok/kulso/548097) – Dunajská Streda · **81**
+- [Špecialista/ka IT podpory (1. a 2. level)](https://haszno.com/hu/allasok/kulso/548088) – Dunajská Streda · **79**
 
 ## DUOS Clinic - MUDr. Lucia Achsová s. r. o. (2)
 
@@ -96,9 +92,9 @@ Haszno Score: **71**/100
 
 ## Eco 3 Energy spol. s r. o. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **64**/100
 
-- [Hľadáme montážneho a servisného technika pre VZT a klimatizácie](https://haszno.com/hu/allasok/kulso/587166) – Dunajská Streda · **68**
+- [Hľadáme montážneho a servisného technika pre VZT a klimatizácie](https://haszno.com/hu/allasok/kulso/587166) – Dunajská Streda · **64**
 
 ## EUROPROJEKTDS-PLUS s.r.o. (1)
 
@@ -108,9 +104,9 @@ Haszno Score: **76**/100
 
 ## Grafton Slovakia s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **75**/100
 
-- [Marketingový manažér](https://haszno.com/hu/allasok/kulso/587174) – Dunajská Streda · **79**
+- [Marketingový manažér](https://haszno.com/hu/allasok/kulso/587174) – Dunajská Streda · **75**
 
 ## GROPO Slovakia, s. r. o. (1)
 
@@ -254,10 +250,10 @@ Haszno Score: **67**/100
 
 ## RECARO Aircraft Seating (2)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Quality Inspector (f/m/d)](https://haszno.com/hu/allasok/kulso/547692) – Dunajská Streda · **78**
-- [Quality Inspector (f/m/d)](https://haszno.com/hu/allasok/kulso/547287) – Dunajská Streda · **78**
+- [Quality Inspector (f/m/d)](https://haszno.com/hu/allasok/kulso/547692) – Dunajská Streda · **75**
+- [Quality Inspector (f/m/d)](https://haszno.com/hu/allasok/kulso/547287) – Dunajská Streda · **75**
 
 ## RUPPENTHAL, spol. s r.o. (1)
 
@@ -289,10 +285,10 @@ Haszno Score: **72**/100
 
 ## Spojená škola, Gyulu Szabóa 21, Dunajská Streda (2)
 
-Haszno Score: **72**/100
+Haszno Score: **69**/100
 
-- [Učiteľ/ka elektrotechnických odborných predmetov](https://haszno.com/hu/allasok/kulso/547114) – Gyulu Szabóa 21, Dunajská Streda · **72**
-- [Učiteľ/ka strojárskych odborných predmetov](https://haszno.com/hu/allasok/kulso/546929) – Gyulu Szabóa 21, Dunajská Streda · **72**
+- [Učiteľ/ka elektrotechnických odborných predmetov](https://haszno.com/hu/allasok/kulso/547114) – Gyulu Szabóa 21, Dunajská Streda · **69**
+- [Učiteľ/ka strojárskych odborných predmetov](https://haszno.com/hu/allasok/kulso/546929) – Gyulu Szabóa 21, Dunajská Streda · **69**
 
 ## Stavebniny DEK s.r.o. (4)
 

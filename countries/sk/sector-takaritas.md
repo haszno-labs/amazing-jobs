@@ -1,12 +1,8 @@
 # Cleaning – Takarítás · Slovakia – Szlovákia
 
-26 open jobs · 18 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
+26 open jobs · 18 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Facility Manager – správa a prevádzka rezidenčných nehnuteľností m/ž](https://haszno.com/hu/allasok/kulso/812136) – Manuvia, a. s. – Bratislavský kraj · **76** · 🆕
 
 ## ALPHA Slovakia s. r. o. (1)
 
@@ -64,9 +60,9 @@ Haszno Score: **77**/100
 
 ## KFTS s.r.o. (1)
 
-Haszno Score: **82**/100
+Haszno Score: **79**/100
 
-- [Inšpektor / inšpektorka kvality](https://haszno.com/hu/allasok/kulso/545980) – Fučíkova, Rajec · **82**
+- [Inšpektor / inšpektorka kvality](https://haszno.com/hu/allasok/kulso/545980) – Fučíkova, Rajec · **79**
 
 ## ManpowerGroup Slovensko s.r.o. (2)
 
@@ -79,7 +75,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **76**/100
 
-- [Facility Manager – správa a prevádzka rezidenčných nehnuteľností m/ž](https://haszno.com/hu/allasok/kulso/812136) – Bratislavský kraj · **76** · 🆕
+- [Facility Manager – správa a prevádzka rezidenčných nehnuteľností m/ž](https://haszno.com/hu/allasok/kulso/812136) – Bratislavský kraj · **76**
 
 ## PERSONALITY, s.r.o. (1)
 
@@ -89,9 +85,9 @@ Haszno Score: **84**/100
 
 ## Semikron Danfoss, s.r.o. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **77**/100
 
-- [Inšpektor/Inšpektorka kvality](https://haszno.com/hu/allasok/kulso/587946) – Vrbové · **81**
+- [Inšpektor/Inšpektorka kvality](https://haszno.com/hu/allasok/kulso/587946) – Vrbové · **77**
 
 ## SLOVCLEAN a.s. (1)
 
@@ -118,8 +114,8 @@ Haszno Score: **82**/100
 
 ## TECHNICKÁ INŠPEKCIA (3)
 
-Haszno Score: **71**/100
+Haszno Score: **68**/100
 
-- [Inšpektor/inšpektorka elektrických zariadení - pracovisko Košice](https://haszno.com/hu/allasok/kulso/592284) – Prešovský kraj, Košický kraj · **67**
+- [Inšpektor/inšpektorka elektrických zariadení - pracovisko Košice](https://haszno.com/hu/allasok/kulso/592284) – Prešovský kraj, Košický kraj · **62**
 - [Inšpektor/inšpektorka zdvíhacích zariadení - pracovisko Košice](https://haszno.com/hu/allasok/kulso/585190) – Prešovský kraj, Košický kraj · **71**
-- [Inšpektor/inšpektorka pre stavebne činnosti a dokumentáciu - pracovisko Bratislava](https://haszno.com/hu/allasok/kulso/547889) – Bratislavský kraj, Nitriansky kraj · **74**
+- [Inšpektor/inšpektorka pre stavebne činnosti a dokumentáciu - pracovisko Bratislava](https://haszno.com/hu/allasok/kulso/547889) – Bratislavský kraj, Nitriansky kraj · **71**

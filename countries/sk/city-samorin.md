@@ -1,6 +1,6 @@
 # Šamorín · Slovakia – Szlovákia
 
-26 open jobs · 17 companies · Haszno Score 73/100
+26 open jobs · 17 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -61,9 +61,9 @@ Haszno Score: **79**/100
 
 ## EAS EUROPE, s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **70**/100
 
-- [Údržbár strojov a zariadení / elektrikár](https://haszno.com/hu/allasok/kulso/574756) – Ulica Vicenzy, Šamorín · **74**
+- [Údržbár strojov a zariadení / elektrikár](https://haszno.com/hu/allasok/kulso/574756) – Ulica Vicenzy, Šamorín · **70**
 
 ## HOFT PLAST s. r. o. (1)
 
@@ -79,9 +79,9 @@ Haszno Score: **66**/100
 
 ## Kaufland Slovenská republika v.o.s. (1)
 
-Haszno Score: **64**/100
+Haszno Score: **60**/100
 
-- [Brigádnik - študent (m/ž) - obchodný dom v Šamoríne (Mliečno)](https://haszno.com/hu/allasok/kulso/545393) – Šamorín · **64**
+- [Brigádnik - študent (m/ž) - obchodný dom v Šamoríne (Mliečno)](https://haszno.com/hu/allasok/kulso/545393) – Šamorín · **60**
 
 ## Lekárne Dr.Max (1)
 
@@ -97,9 +97,9 @@ Haszno Score: **65**/100
 
 ## Prisma Engineering s.r.o. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **72**/100
 
-- [Operátor výroby – kovovýroba / montáž \| 1 600 € nadčasy navyše](https://haszno.com/hu/allasok/kulso/585668) – Šamorín · **76**
+- [Operátor výroby – kovovýroba / montáž \| 1 600 € nadčasy navyše](https://haszno.com/hu/allasok/kulso/585668) – Šamorín · **72**
 
 ## SPIRIT s.r.o. (2)
 

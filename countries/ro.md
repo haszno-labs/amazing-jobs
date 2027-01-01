@@ -1707,9 +1707,9 @@ Haszno Score: **78**/100
 
 ## Eviden (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [AI Developer](https://haszno.com/hu/allasok/kulso/676293) – Braşov, Romania · **73**
+- [AI Developer](https://haszno.com/hu/allasok/kulso/676293) – Braşov, Romania · **71**
 
 ## EVNOA TECH S.R.L. (1)
 

@@ -562,10 +562,10 @@ Haszno Score: **73**/100
 
 ## FullStack (2)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Forward Deployed Engineer (TypeScript + AI) - Remote - Latin America](https://haszno.com/hu/allasok/kulso/743116) – Manaus, Amazonas, Brazil · remote · **78**
-- [Forward Deployed Engineer (TypeScript + AI) - Remote - Latin America](https://haszno.com/hu/allasok/kulso/680692) – Belo Horizonte, Minas Gerais, Brazil · remote · **73**
+- [Forward Deployed Engineer (TypeScript + AI) - Remote - Latin America](https://haszno.com/hu/allasok/kulso/680692) – Belo Horizonte, Minas Gerais, Brazil · remote · **71**
 
 ## GAUSSFLEET S.A. (1)
 

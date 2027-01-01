@@ -1,6 +1,6 @@
 # Marketing · Hungary – Magyarország
 
-162 open jobs · 109 companies · Haszno Score 77/100 · 🆕 7 new in 24 h
+161 open jobs · 109 companies · Haszno Score 77/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -136,7 +136,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **86**/100
 
-- [Social Content Creative](https://haszno.com/hu/allasok/kulso/747376) – Budapest · **80**
+- [Social Content Creative](https://haszno.com/hu/allasok/kulso/747376) – Budapest · **78**
 - [Art Director (Brand Creative)](https://haszno.com/hu/allasok/kulso/743669) – Budapest · **77**
 - [Senior PPC (Paid Search) Consultant](https://haszno.com/hu/allasok/kulso/688962) – Budapest · **88**
 - [Senior Paid Social Consultant](https://haszno.com/hu/allasok/kulso/657112) – Budapest · **73**
@@ -197,12 +197,12 @@ Haszno Score: **72**/100
 
 ## EUTALENTS (4)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Tapasztalt fodrászok Dániába – prémium szalonlánc](https://haszno.com/hu/allasok/kulso/738161) – Győr · **73**
-- [Tapasztalt fodrászok Dániába – prémium szalonlánc](https://haszno.com/hu/allasok/kulso/738160) – Székesfehérvár · **73**
+- [Tapasztalt fodrászok Dániába – prémium szalonlánc](https://haszno.com/hu/allasok/kulso/738161) – Győr · **71**
+- [Tapasztalt fodrászok Dániába – prémium szalonlánc](https://haszno.com/hu/allasok/kulso/738160) – Székesfehérvár · **71**
 - [Tapasztalt fodrászok Dániába – prémium szalonlánc](https://haszno.com/hu/allasok/kulso/696503) – Debrecen · **71**
-- [Tapasztalt fodrászok Dániába – prémium szalonlánc](https://haszno.com/hu/allasok/kulso/694397) – Pécs · **73**
+- [Tapasztalt fodrászok Dániába – prémium szalonlánc](https://haszno.com/hu/allasok/kulso/694397) – Pécs · **71**
 
 ## Fivess Kft. (1)
 
@@ -425,13 +425,12 @@ Haszno Score: **77**/100
 - [Marketing- és kampánykoordinátor](https://haszno.com/hu/allasok/kulso/650835) – Kecskemét · **76**
 - [Marketingvezető](https://haszno.com/hu/allasok/kulso/375371) – Kecskemét · **78**
 
-## Mind-Diák Iskolaszövetkezet (4)
+## Mind-Diák Iskolaszövetkezet (3)
 
-Haszno Score: **80**/100
+Haszno Score: **81**/100
 
 - [Marketing gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/813693) – Hungary · **77** · 🆕
 - [Online magazin szerkesztő gyakornok – Budaörs](https://haszno.com/hu/allasok/kulso/709966) – Budaörs · **88**
-- [Online magazin szerkesztő gyakornok](https://haszno.com/hu/allasok/kulso/564023) – Budaörs · **77**
 - [Marketing gyakornok](https://haszno.com/hu/allasok/kulso/559952) – Budapest XI. · **79**
 
 ## MOBILFOX (1)
@@ -601,9 +600,9 @@ Haszno Score: **77**/100
 
 ## Ruby Labs (1)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
-- [Senior AI Creative Producer](https://haszno.com/hu/allasok/kulso/716695) – Hungary · remote · **82**
+- [Senior AI Creative Producer](https://haszno.com/hu/allasok/kulso/716695) – Hungary · remote · **80**
 
 ## Saic Motor Central And Eastern Europe Kft. (1)
 

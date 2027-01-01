@@ -1,10 +1,10 @@
 # Germany – Németország
 
-2,456 open jobs · 916 companies · Haszno Score 75/100 · 🆕 214 new in 24 h
+2,455 open jobs · 915 companies · Haszno Score 75/100 · 🆕 213 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (214)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (213)
 
 - [Senior Business Development Manager – Public Sector](https://haszno.com/hu/allasok/kulso/817391) – Constellrgmbh – Berlin; Freiburg · **73** · 🆕
 - [Senior Systems Integration Engineer (All Genders)](https://haszno.com/hu/allasok/kulso/817392) – Skdse – Munich, Bavaria · **78** · 🆕
@@ -46,7 +46,7 @@
 - [Senior Supply Chain Planner (All Genders)](https://haszno.com/hu/allasok/kulso/817434) – Ahead Gmbh – Hamburg Office · **83** · 🆕
 - [Quality Engineer – Software Testing &amp; Abnahme (w/m/d)](https://haszno.com/hu/allasok/kulso/817433) – Timetoact Group – Köln, Remote · **69** · 🆕
 - [Platform Engineer – Open Source Cloud Infrastructure (m/f/d)](https://haszno.com/hu/allasok/kulso/817432) – Omniit – Germany · **73** · 🆕
-- … 174 more, marked 🆕 in the company list (all parts)
+- … 173 more, marked 🆕 in the company list (all parts)
 
 ## 1KOMMA5˚ (5)
 
@@ -214,11 +214,11 @@ Haszno Score: **79**/100
 
 ## Agentúra PRO-STAFF s.r.o. (3)
 
-Haszno Score: **80**/100
+Haszno Score: **77**/100
 
-- [Kuchár – Chef de Partie / Demichef de Partie \| 3 175 – 3 450 € brutto - strava a ubytovanie zabezpečené, bez poplatkov](https://haszno.com/hu/allasok/kulso/587216) – Nemecko · **79**
+- [Kuchár – Chef de Partie / Demichef de Partie \| 3 175 – 3 450 € brutto - strava a ubytovanie zabezpečené, bez poplatkov](https://haszno.com/hu/allasok/kulso/587216) – Nemecko · **75**
 - [Personál v zábavnom parku v Nemecku - bez poplatkov agentúre - strava a ubytovanie zabezpečené - vhodné aj pre páry a študentov](https://haszno.com/hu/allasok/kulso/576692) – Nemecko · **81**
-- [Kuchár – Chef de Partie / Demichef de Partie \| 3 175 – 3 450 € brutto - strava a ubytovanie zabezpečené, bez poplatkov](https://haszno.com/hu/allasok/kulso/548409) – Nemecko · **79**
+- [Kuchár – Chef de Partie / Demichef de Partie \| 3 175 – 3 450 € brutto - strava a ubytovanie zabezpečené, bez poplatkov](https://haszno.com/hu/allasok/kulso/548409) – Nemecko · **75**
 
 ## Agicap (3)
 
@@ -445,10 +445,10 @@ Haszno Score: **74**/100
 
 ## AM Fenix s. r. o. (2)
 
-Haszno Score: **74**/100
+Haszno Score: **71**/100
 
-- [Hľadáme Elektrikárov do Nemecka na SZČO I Dlhodobá spolupráca I Ubytovanie hradené I 23 - 27 € hod. Netto.](https://haszno.com/hu/allasok/kulso/550018) – Nemecko · **74**
-- [Hľadáme Elektrikárov do Nemecka na SZČO I Dlhodobá spolupráca I Ubytovanie hradené I 23 - 27 € hod. Netto.](https://haszno.com/hu/allasok/kulso/547300) – Nemecko · **74**
+- [Hľadáme Elektrikárov do Nemecka na SZČO I Dlhodobá spolupráca I Ubytovanie hradené I 23 - 27 € hod. Netto.](https://haszno.com/hu/allasok/kulso/550018) – Nemecko · **71**
+- [Hľadáme Elektrikárov do Nemecka na SZČO I Dlhodobá spolupráca I Ubytovanie hradené I 23 - 27 € hod. Netto.](https://haszno.com/hu/allasok/kulso/547300) – Nemecko · **71**
 
 ## Amber (3)
 
@@ -472,10 +472,10 @@ Haszno Score: **66**/100
 
 ## Amperecloud GmbH (2)
 
-Haszno Score: **79**/100
+Haszno Score: **82**/100
 
 - [Praktikant\*in Brand &amp; Product Marketing (m/w/d)](https://haszno.com/hu/allasok/kulso/807981) – Berlin , Berlin, Germany · **82** · 🆕
-- [Praktikant\*in Brand &amp; Product Marketing (m/w/d)](https://haszno.com/hu/allasok/kulso/602577) – Berlin , Berlin, Germany · **75**
+- [Praktikant\*in Brand &amp; Product Marketing (m/w/d)](https://haszno.com/hu/allasok/kulso/697043) – Berlin , Berlin, Germany · **82**
 
 ## Amplitude (2)
 
@@ -502,14 +502,13 @@ Haszno Score: **76**/100
 - [Customer Success Internship](https://haszno.com/hu/allasok/kulso/666149) – Berlin · **71**
 - [Sales Development Representative, DACH](https://haszno.com/hu/allasok/kulso/630976) – Berlin · **69**
 
-## ANGEHEUERT GmbH (12)
+## ANGEHEUERT GmbH (11)
 
 Haszno Score: **82**/100
 
 - [Forward Deployed AI Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/802308) – Homeoffice, Remote · **86** · 🆕
 - [🎯 Senior New Business Manager (m\|w\|d)⚡SaaS &amp; IoT](https://haszno.com/hu/allasok/kulso/802307) – Homeoffice, Remote · **88** · 🆕
 - [🎯 Senior New Business Manager (m\|w\|d)⚡SaaS &amp; IoT \| 100 % Remote Deutschland](https://haszno.com/hu/allasok/kulso/802306) – Homeoffice, Remote · **88** · 🆕
-- [🎯 Senior New Business Manager (m\|w\|d)⚡SaaS &amp; IoT \| 100 % Remote Deutschland](https://haszno.com/hu/allasok/kulso/802304) – Homeoffice, Remote · **88** · 🆕
 - [Senior Enterprise Customer Success Manager (m/w/d) in München 🧩 B2B + IoT](https://haszno.com/hu/allasok/kulso/802303) – München, Bayern, Deutschland · **88** · 🆕
 - [Senior Partner Manager (m/w/d) SaaS. IoT. Tech.](https://haszno.com/hu/allasok/kulso/802302) – München, Bayern, Deutschland · **88** · 🆕
 - [🎯 Senior New Business Manager (m\|w\|d)⚡SaaS &amp; IoT \| 100 % Remote Deutschland](https://haszno.com/hu/allasok/kulso/763008) – Germany · **73**
@@ -698,10 +697,10 @@ Haszno Score: **74**/100
 
 ## Awork Logistik GmbH (2)
 
-Haszno Score: **79**/100
+Haszno Score: **75**/100
 
-- [Nemecko – Sklad s oblečením \| 1 700 – 2 500 € v čistom\| ubytovanie 100 € bez nemčiny \| slovenský kolektív](https://haszno.com/hu/allasok/kulso/581930) – Peine, Nemecko · **79**
-- [Nemecko – Sklad s oblečením \| 1 700 – 2 500 € v čistom\| ubytovanie 100 € bez nemčiny \| slovenský kolektív](https://haszno.com/hu/allasok/kulso/548019) – Peine, Nemecko · **79**
+- [Nemecko – Sklad s oblečením \| 1 700 – 2 500 € v čistom\| ubytovanie 100 € bez nemčiny \| slovenský kolektív](https://haszno.com/hu/allasok/kulso/581930) – Peine, Nemecko · **75**
+- [Nemecko – Sklad s oblečením \| 1 700 – 2 500 € v čistom\| ubytovanie 100 € bez nemčiny \| slovenský kolektív](https://haszno.com/hu/allasok/kulso/548019) – Peine, Nemecko · **75**
 
 ## Axle Careers (1)
 
@@ -1931,12 +1930,6 @@ Haszno Score: **72**/100
 
 - [Verkaufsberater\:in im Aussendienst – Krantechnik &amp; Materialumschlag](https://haszno.com/hu/allasok/kulso/582624) – Berlin, Remote · **72**
 
-## Easttalents - Robert Geisthardt (1)
-
-Haszno Score: **49**/100
-
-- [🚚 РАБОТА ЗА ШОФЬОРИ-КУРИЕРИ НА AMAZON – ГЕРМАНИЯ 🇩🇪](https://haszno.com/hu/allasok/kulso/546486) – Germany · **49**
-
 ## Ecovacs Europe Gmbh (2)
 
 Haszno Score: **85**/100
@@ -2091,10 +2084,10 @@ Haszno Score: **78**/100
 
 ## EndyMax EU, s. r. o. (3)
 
-Haszno Score: **67**/100
+Haszno Score: **65**/100
 
 - [Vodič LKW (C + CE) na TPP \| Nemecko – denné trasy – ubytovanie hradené](https://haszno.com/hu/allasok/kulso/594268) – Nemecko · **62**
-- [Vodič VZV \| Nemecko \| od 3900€ brutto \| hradené ubytko](https://haszno.com/hu/allasok/kulso/587949) – Nemecko · **69**
+- [Vodič VZV \| Nemecko \| od 3900€ brutto \| hradené ubytko](https://haszno.com/hu/allasok/kulso/587949) – Nemecko · **65**
 - [Nemecko \| Práca pre mužov, ženy, páry na TPP](https://haszno.com/hu/allasok/kulso/567227) – Nemecko · **69**
 
 ## Energy Exemplar (1)
@@ -2291,12 +2284,12 @@ Haszno Score: **68**/100
 
 ## F&amp;H Tools s.r.o. (4)
 
-Haszno Score: **81**/100
+Haszno Score: **78**/100
 
-- [Kontrolór kvality/kontrolórka kvality](https://haszno.com/hu/allasok/kulso/552407) – Bavaria, Nemecko · **80**
-- [Operátor/operátorka CNC strojov](https://haszno.com/hu/allasok/kulso/552239) – Bavaria, Nemecko · **80**
-- [Zamestnanec/zamestnankyňa na montáži](https://haszno.com/hu/allasok/kulso/550096) – Nemecko · **80**
-- [CNC-odborník/CNC-odborníčka (frézovanie / sústruženie / brúsenie)](https://haszno.com/hu/allasok/kulso/550034) – Bavaria, Nemecko · **82**
+- [Kontrolór kvality/kontrolórka kvality](https://haszno.com/hu/allasok/kulso/552407) – Bavaria, Nemecko · **77**
+- [Operátor/operátorka CNC strojov](https://haszno.com/hu/allasok/kulso/552239) – Bavaria, Nemecko · **77**
+- [Zamestnanec/zamestnankyňa na montáži](https://haszno.com/hu/allasok/kulso/550096) – Nemecko · **77**
+- [CNC-odborník/CNC-odborníčka (frézovanie / sústruženie / brúsenie)](https://haszno.com/hu/allasok/kulso/550034) – Bavaria, Nemecko · **79**
 
 ## Fastned (1)
 
@@ -2573,9 +2566,9 @@ Haszno Score: **69**/100
 
 ## Gama Monteure s. r. o. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **62**/100
 
-- [Hľadáme skúseného PLC programátora pre stabilnú firmu - Nemecko](https://haszno.com/hu/allasok/kulso/587802) – Coesfeld, Nemecko · **66**
+- [Hľadáme skúseného PLC programátora pre stabilnú firmu - Nemecko](https://haszno.com/hu/allasok/kulso/587802) – Coesfeld, Nemecko · **62**
 
 ## GastroAgency s.r.o. (4)
 
@@ -2999,9 +2992,9 @@ Haszno Score: **84**/100
 
 ## HYPERA GmbH (1)
 
-Haszno Score: **79**/100
+Haszno Score: **76**/100
 
-- [Nemecko - skladník/skladníčka](https://haszno.com/hu/allasok/kulso/548238) – Nemecko · **79**
+- [Nemecko - skladník/skladníčka](https://haszno.com/hu/allasok/kulso/548238) – Nemecko · **76**
 
 ## Hypersonica (6)
 
@@ -3730,9 +3723,9 @@ Haszno Score: **79**/100
 
 ## LUTO Group SK, s.r.o. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **77**/100
 
-- [HR koordinátor Nemecko - (Hamburg, Brémy, Hanover) - muž/žena](https://haszno.com/hu/allasok/kulso/587222) – Nemecko · **81**
+- [HR koordinátor Nemecko - (Hamburg, Brémy, Hanover) - muž/žena](https://haszno.com/hu/allasok/kulso/587222) – Nemecko · **77**
 
 ## Luxera Energy GmbH (1)
 
@@ -3929,9 +3922,9 @@ Haszno Score: **79**/100
 
 ## Medialink Communications Consult s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
-- [CNC nástrojár / operátor EDM / CNC sústružník / CNC frézař (m/ž/iné) – Bavorsko, Nemecko](https://haszno.com/hu/allasok/kulso/550041) – Redwitz a.d. Rodach, Nemecko · **77**
+- [CNC nástrojár / operátor EDM / CNC sústružník / CNC frézař (m/ž/iné) – Bavorsko, Nemecko](https://haszno.com/hu/allasok/kulso/550041) – Redwitz a.d. Rodach, Nemecko · **74**
 
 ## Medienberatung Blome (1)
 
@@ -4823,11 +4816,11 @@ Haszno Score: **64**/100
 
 ## PL Services Slovakia, s. r. o. (3)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [PLC Software Engineer do Nemecka - výroba prototypov výrobných liniek.](https://haszno.com/hu/allasok/kulso/608729) – Nemecko · **76**
 - [Elektrikár - zapájanie &amp; testovanie výrobných liniek do Nemecka](https://haszno.com/hu/allasok/kulso/585431) – Nemecko · **73**
-- [PLC Inžinier na projekty do Nemecka. Dlhodobá spolupráca!](https://haszno.com/hu/allasok/kulso/547332) – Nemecko · **76**
+- [PLC Inžinier na projekty do Nemecka. Dlhodobá spolupráca!](https://haszno.com/hu/allasok/kulso/547332) – Nemecko · **73**
 
 ## PlanD\: Die Software für Gebäudedienstleister (1)
 
@@ -4924,10 +4917,10 @@ Haszno Score: **77**/100
 
 ## PPA CONTROLL, a.s. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **77**/100
 
-- [Vedúci elektromontér do Nemecka s priemerným platom až 2910 EUR + nástupný bonus až 1500 EUR (m/ž)](https://haszno.com/hu/allasok/kulso/591586) – Nemecko · **77**
-- [Vedúci realizácie/Site manager do Nemecka. Priemerná mzda až 3610 EUR a nástupný bonus 3000 EUR (m/ž)](https://haszno.com/hu/allasok/kulso/549536) – Nemecko · **84**
+- [Vedúci elektromontér do Nemecka s priemerným platom až 2910 EUR + nástupný bonus až 1500 EUR (m/ž)](https://haszno.com/hu/allasok/kulso/591586) – Nemecko · **72**
+- [Vedúci realizácie/Site manager do Nemecka. Priemerná mzda až 3610 EUR a nástupný bonus 3000 EUR (m/ž)](https://haszno.com/hu/allasok/kulso/549536) – Nemecko · **81**
 
 ## praxipal (1)
 
@@ -4955,9 +4948,9 @@ Haszno Score: **74**/100
 
 ## Primus Personaldienstleistungen GmbH (1)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
-- [Recruiter/Administrator- Nemecko](https://haszno.com/hu/allasok/kulso/547518) – Steinhagen, Nemecko · **77**
+- [Recruiter/Administrator- Nemecko](https://haszno.com/hu/allasok/kulso/547518) – Steinhagen, Nemecko · **74**
 
 ## Prior Labs (3)
 
@@ -4975,10 +4968,10 @@ Haszno Score: **68**/100
 
 ## Pro Edukka s.r.o. (2)
 
-Haszno Score: **82**/100
+Haszno Score: **79**/100
 
-- [Priemyselný mechanik (Einrichter) – Nastavovač, Nemecko](https://haszno.com/hu/allasok/kulso/546927) – Großheringen, Nemecko · **82**
-- [Elektronik/elektronička údržby (Elektroniker/in Instandhaltung), Kirkel, Nemecko](https://haszno.com/hu/allasok/kulso/546925) – Kirkel, Nemecko · **82**
+- [Priemyselný mechanik (Einrichter) – Nastavovač, Nemecko](https://haszno.com/hu/allasok/kulso/546927) – Großheringen, Nemecko · **79**
+- [Elektronik/elektronička údržby (Elektroniker/in Instandhaltung), Kirkel, Nemecko](https://haszno.com/hu/allasok/kulso/546925) – Kirkel, Nemecko · **79**
 
 ## Probatix Health GmbH (5)
 
@@ -5386,11 +5379,12 @@ Haszno Score: **82**/100
 - [Chief of Staff to CMO (m/w/d)](https://haszno.com/hu/allasok/kulso/812729) – Berlin, Berlin, Deutschland · **82** · 🆕
 - [(Senior) Performance Marketing - Media Buying/ Paid Social Manager (m/w/d)](https://haszno.com/hu/allasok/kulso/812728) – Berlin, Berlin, Deutschland · **82** · 🆕
 
-## Rotzinger Group (1)
+## Rotzinger Group (2)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
 - [Senior Buchhalter (m/w/x)](https://haszno.com/hu/allasok/kulso/802310) – Waiblingen, Baden-Württemberg, Deutschland · **74** · 🆕
+- [Senior Buchhalter (m/w/x)](https://haszno.com/hu/allasok/kulso/697059) – Waiblingen, Baden-Württemberg, Deutschland · **69**
 
 ## Rubrik (1)
 
@@ -6048,10 +6042,10 @@ Haszno Score: **73**/100
 
 ## Stars Industries s. r. o. (2)
 
-Haszno Score: **70**/100
+Haszno Score: **67**/100
 
-- [Hľadáme elektrikárov a elektrikárske partie – Nemecko](https://haszno.com/hu/allasok/kulso/547108) – Nemecko · **70**
-- [Hľadáme elektrikárov a elektrikárske partie – Nemecko](https://haszno.com/hu/allasok/kulso/545986) – Nemecko · **70**
+- [Hľadáme elektrikárov a elektrikárske partie – Nemecko](https://haszno.com/hu/allasok/kulso/547108) – Nemecko · **67**
+- [Hľadáme elektrikárov a elektrikárske partie – Nemecko](https://haszno.com/hu/allasok/kulso/545986) – Nemecko · **67**
 
 ## Start To Finish Consulting GmbH (2)
 
@@ -6615,12 +6609,12 @@ Haszno Score: **71**/100
 
 ## Velden s. r. o. (6)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Montáž tepelných čerpadiel - Nemecko 7000 - 9000 € na osobu za turnus](https://haszno.com/hu/allasok/kulso/710058) – Nemecko · **78**
 - [Montáž tepelných čerpadiel - Nemecko 7000 - 9000 € na osobu za turnus](https://haszno.com/hu/allasok/kulso/708862) – Nemecko · **78**
-- [CNC – horizontálne vyvrtávačky a posteľové frézky \| 35 €/hod. \| 5 500 – 6 000 €/mes.](https://haszno.com/hu/allasok/kulso/683021) – Schwandorf, Nemecko · **74**
-- [CNC – horizontálne vyvrtávačky a posteľové frézky \| 35 €/hod. \| 5 500 – 6 000 €/mes.](https://haszno.com/hu/allasok/kulso/681911) – Schwandorf, Nemecko · **74**
+- [CNC – horizontálne vyvrtávačky a posteľové frézky \| 35 €/hod. \| 5 500 – 6 000 €/mes.](https://haszno.com/hu/allasok/kulso/683021) – Schwandorf, Nemecko · **72**
+- [CNC – horizontálne vyvrtávačky a posteľové frézky \| 35 €/hod. \| 5 500 – 6 000 €/mes.](https://haszno.com/hu/allasok/kulso/681911) – Schwandorf, Nemecko · **72**
 - [CNC – frézovanie, sústruženie 5-6000 EUR mes.](https://haszno.com/hu/allasok/kulso/579359) – Zwickau, Nemecko · **69**
 - [CNC – frézovanie, sústruženie 5-6000 EUR mes.](https://haszno.com/hu/allasok/kulso/548010) – Zwickau, Nemecko · **69**
 
@@ -6696,7 +6690,7 @@ Haszno Score: **74**/100
 
 ## virtual7 GmbH (25)
 
-Haszno Score: **83**/100
+Haszno Score: **82**/100
 
 - [Senior Cloud Software Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/807949) – Homeoffice, Remote · **84** · 🆕
 - [Cloud Platform Engineer - Betrieb (m/w/d)](https://haszno.com/hu/allasok/kulso/807948) – Homeoffice, Remote · **86** · 🆕
@@ -6715,14 +6709,14 @@ Haszno Score: **83**/100
 - [(Senior) Oracle Data Warehouse / BI-Developer (m/w/d)](https://haszno.com/hu/allasok/kulso/747409) – Karlsruhe, Baden-Württemberg, Deutschland · **84**
 - [(Senior) Java Fullstack Developer (m/w/d)](https://haszno.com/hu/allasok/kulso/747408) – Hamburg, Hamburg, Deutschland · **84**
 - [Senior Java Fullstack Developer (m/w/d)](https://haszno.com/hu/allasok/kulso/747407) – Hamburg, Hamburg, Deutschland · **84**
-- [Senior Cloud Software Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/731953) – Homeoffice, Remote · **84**
-- [Senior Network Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/731950) – Homeoffice, Remote · **84**
 - [Senior GCA Infrastructure Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/643166) – Homeoffice, Remote · **79**
 - [Senior DevSecOps Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/643165) – Nürnberg, Mittelfranken, Bayern, Deutschland · **77**
 - [Data Analytics Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/643164) – Homeoffice, Remote · **77**
 - [(Senior) Oracle Data Warehouse / BI-Developer (m/w/d)](https://haszno.com/hu/allasok/kulso/643163) – Karlsruhe, Baden-Württemberg, Deutschland · **77**
 - [(Senior) Java Fullstack Developer (m/w/d)](https://haszno.com/hu/allasok/kulso/643162) – Hamburg, Hamburg, Deutschland · **77**
+- [Senior Cloud Software Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/626668) – Homeoffice, Remote · **77**
 - [Cloud Platform Engineer - Betrieb (m/w/d)](https://haszno.com/hu/allasok/kulso/626667) – Homeoffice, Remote · **79**
+- [Senior Network Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/626666) – Homeoffice, Remote · **77**
 
 ## virtualimmo (1)
 

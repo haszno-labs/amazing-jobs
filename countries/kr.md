@@ -104,9 +104,9 @@ Haszno Score: **62**/100
 
 ## Hyundai Motor Company (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [NPU Deep Learning Compiler Engineer](https://haszno.com/hu/allasok/kulso/677985) – Seongnam, Gyeonggi, South Korea · **72**
+- [NPU Deep Learning Compiler Engineer](https://haszno.com/hu/allasok/kulso/677985) – Seongnam, Gyeonggi, South Korea · **70**
 
 ## ICEYE (1)
 
