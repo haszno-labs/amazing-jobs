@@ -1,6 +1,6 @@
 # Belgium
 
-250 open jobs · 40 companies · Haszno Score 73/100 · 🆕 9 new in 24 h
+249 open jobs · 39 companies · Haszno Score 73/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -126,12 +126,6 @@ Haszno Score: **57**/100
 Haszno Score: **73**/100
 
 - [Key Account Manager - Northern Africa](https://haszno.com/hu/allasok/kulso/707546) – Belgium · **73**
-
-## ELAN Languages (1)
-
-Haszno Score: **62**/100
-
-- [Traducteurs Spécialisés dans la Traduction Institutionnelle](https://haszno.com/hu/allasok/kulso/469036) – Belgium · **62**
 
 ## Elia Group (16)
 
@@ -461,7 +455,7 @@ Haszno Score: **72**/100
 
 ## Welo Global (2)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Artemis AI Data Rater - French (Belgium)](https://haszno.com/hu/allasok/kulso/763086) – Belgium, Morocco · **80**
+- [Artemis AI Data Rater - French (Belgium)](https://haszno.com/hu/allasok/kulso/763086) – Belgium, Morocco · **75**
 - [Ads Quality Rater - Dutch (Belgium)](https://haszno.com/hu/allasok/kulso/572750) – Belgium · remote · **56**

@@ -1,6 +1,6 @@
 # Armenia – Örményország
 
-8 open jobs · 5 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
+8 open jobs · 5 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -31,9 +31,9 @@ Haszno Score: **65**/100
 
 ## NineTwoThree AI Studio (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Senior Full Stack JS Engineer](https://haszno.com/hu/allasok/kulso/763099) – Armenia · **70**
+- [Senior Full Stack JS Engineer](https://haszno.com/hu/allasok/kulso/763099) – Armenia · **65**
 
 ## Touch Support (1)
 

@@ -164,9 +164,9 @@ Haszno Score: **78**/100
 
 ## Mercedes-Benz Group (2)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [Beszállítófejlesztő – Felfutásmenedzsment](https://haszno.com/hu/allasok/kulso/687709) – Kecskemét · **76**
+- [Beszállítófejlesztő – Felfutásmenedzsment](https://haszno.com/hu/allasok/kulso/687709) – Kecskemét · **71**
 - [Diszpozíció és termeléstervezés az Akkumulátorüzemben](https://haszno.com/hu/allasok/kulso/663279) – Kecskemét · **73**
 
 ## Mercedes-Benz Manufacturing Hungary Kft. (1)

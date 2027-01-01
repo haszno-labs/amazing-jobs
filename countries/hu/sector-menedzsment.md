@@ -451,9 +451,9 @@ Haszno Score: **67**/100
 
 ## Csongrád-Csanád Megyei Kormányhivatal (1)
 
-Haszno Score: **86**/100
+Haszno Score: **81**/100
 
-- [osztályvezető](https://haszno.com/hu/allasok/kulso/716622) – Makó · **86**
+- [osztályvezető](https://haszno.com/hu/allasok/kulso/716622) – Makó · **81**
 
 ## DATAPAO (2)
 
@@ -637,9 +637,9 @@ Haszno Score: **79**/100
 
 ## Erste Group Bank (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [Head of Policy](https://haszno.com/hu/allasok/kulso/761055) – Budapest · **81**
+- [Head of Policy](https://haszno.com/hu/allasok/kulso/761055) – Budapest · **76**
 
 ## ESAB Corporation (1)
 
@@ -1137,9 +1137,9 @@ Haszno Score: **78**/100
 
 ## KÖRÖM KÖZSÉG ÖNKORMÁNYZATA (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [Óvoda igazgató](https://haszno.com/hu/allasok/kulso/754807) – Köröm · **83**
+- [Óvoda igazgató](https://haszno.com/hu/allasok/kulso/754807) – Köröm · **78**
 
 ## Közbeszerzési és Ellátási Főigazgatóság (4)
 
@@ -1658,9 +1658,9 @@ Haszno Score: **75**/100
 
 ## Paramount (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Senior Analyst, Master Data Governance Group](https://haszno.com/hu/allasok/kulso/710050) – Budapest · remote · **70**
+- [Senior Analyst, Master Data Governance Group](https://haszno.com/hu/allasok/kulso/710050) – Budapest · remote · **65**
 
 ## Pedrano Hazepito Kft. (1)
 
@@ -1739,12 +1739,12 @@ Haszno Score: **78**/100
 
 ## Processhunt Kft. (4)
 
-Haszno Score: **86**/100
+Haszno Score: **85**/100
 
 - [Head of PMO](https://haszno.com/hu/allasok/kulso/780133) – Pest · **86**
 - [Head of PMO](https://haszno.com/hu/allasok/kulso/777037) – Budapest · **88**
 - [CRM Menedzser](https://haszno.com/hu/allasok/kulso/703489) – Pest · **81**
-- [CRM Menedzser](https://haszno.com/hu/allasok/kulso/698129) – Budapest · **88**
+- [CRM Menedzser](https://haszno.com/hu/allasok/kulso/698129) – Budapest · **83**
 
 ## Prodiák Iskolaszövetkezet (1)
 

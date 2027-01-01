@@ -236,10 +236,10 @@ Haszno Score: **81**/100
 
 ## Csongrád-Csanád Megyei Kormányhivatal (2)
 
-Haszno Score: **88**/100
+Haszno Score: **86**/100
 
 - [földhivatali (ingatlan-nyilvántartási) feladatok ellátására.](https://haszno.com/hu/allasok/kulso/758032) – Szeged · **88**
-- [földhivatali (ingatlan-nyilvántartási) feladatok ellátására](https://haszno.com/hu/allasok/kulso/754801) – Szeged · **88**
+- [földhivatali (ingatlan-nyilvántartási) feladatok ellátására](https://haszno.com/hu/allasok/kulso/754801) – Szeged · **83**
 
 ## Csömör Nagyközség Önkormányzata (1)
 
@@ -748,10 +748,10 @@ Haszno Score: **81**/100
 
 ## MÁV Felépítménykarbantartó és Gépjavító Kft. (2)
 
-Haszno Score: **92**/100
+Haszno Score: **90**/100
 
 - [Biztosítóberendezési lakatos](https://haszno.com/hu/allasok/kulso/771848) – Szolnok · **92**
-- [Szervizmester](https://haszno.com/hu/allasok/kulso/761060) – Monor · **92**
+- [Szervizmester](https://haszno.com/hu/allasok/kulso/761060) – Monor · **87**
 
 ## Mav Palyamukodtetesi Zrt. (14)
 
@@ -901,9 +901,9 @@ Haszno Score: **79**/100
 
 ## Nemzeti Adó- és Vámhivatal Gazdasági Ellátó Igazgatósága (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [ellátási és üzemeltetési munkatárs (karbantartó)](https://haszno.com/hu/allasok/kulso/686993) – Budapest · **81**
+- [ellátási és üzemeltetési munkatárs (karbantartó)](https://haszno.com/hu/allasok/kulso/686993) – Budapest · **76**
 
 ## Nordic Systems Kft. (1)
 

@@ -1,6 +1,6 @@
 # Spain – Spanyolország
 
-241 open jobs · 113 companies · Haszno Score 73/100 · 🆕 12 new in 24 h
+240 open jobs · 113 companies · Haszno Score 73/100 · 🆕 12 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -172,12 +172,11 @@ Haszno Score: **64**/100
 
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/670533) – Madrid, Community of Madrid, Spain · **64**
 
-## Description Ciklum (2)
+## Description Ciklum (1)
 
-Haszno Score: **74**/100
+Haszno Score: **77**/100
 
 - [Full Stack Engineer](https://haszno.com/hu/allasok/kulso/783028) – Spain · **77**
-- [Senior Full Stack Engineer](https://haszno.com/hu/allasok/kulso/622391) – Spain · **70**
 
 ## Dexcom (1)
 
@@ -435,9 +434,9 @@ Haszno Score: **64**/100
 
 ## Omilia (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Solution Consultant, Iberia](https://haszno.com/hu/allasok/kulso/763087) – Spain · **78**
+- [Solution Consultant, Iberia](https://haszno.com/hu/allasok/kulso/763087) – Spain · **73**
 
 ## Open Assessment Technologies (1)
 
@@ -478,20 +477,20 @@ Haszno Score: **70**/100
 
 ## Precision Medicine Group (2)
 
-Haszno Score: **84**/100
+Haszno Score: **83**/100
 
 - [Regulatory and Start Up Specialist (Portuguese speaker)](https://haszno.com/hu/allasok/kulso/790079) – Spain · remote · **83**
-- [Clinical Research Associate II](https://haszno.com/hu/allasok/kulso/683783) – Spain · remote · **85**
+- [Clinical Research Associate II](https://haszno.com/hu/allasok/kulso/683783) – Spain · remote · **83**
 
 ## Product Hackers (5)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Growth Specialist - CRM &amp; Marketing Automation 👩🏻 💻 \[España\]](https://haszno.com/hu/allasok/kulso/763051) – Spain · **75**
-- [GEO Specialist \[España\]](https://haszno.com/hu/allasok/kulso/763050) – Spain · **75**
-- [AI &amp; Growth Specialist \[España\]](https://haszno.com/hu/allasok/kulso/763013) – Spain · **75**
-- [Growth Strategist](https://haszno.com/hu/allasok/kulso/763012) – Spain · **75**
-- [Growth Manager](https://haszno.com/hu/allasok/kulso/763010) – Spain · **75**
+- [Growth Specialist - CRM &amp; Marketing Automation 👩🏻 💻 \[España\]](https://haszno.com/hu/allasok/kulso/763051) – Spain · **70**
+- [GEO Specialist \[España\]](https://haszno.com/hu/allasok/kulso/763050) – Spain · **70**
+- [AI &amp; Growth Specialist \[España\]](https://haszno.com/hu/allasok/kulso/763013) – Spain · **70**
+- [Growth Strategist](https://haszno.com/hu/allasok/kulso/763012) – Spain · **70**
+- [Growth Manager](https://haszno.com/hu/allasok/kulso/763010) – Spain · **70**
 
 ## Productive Playhouse (2)
 
@@ -574,9 +573,9 @@ Haszno Score: **72**/100
 
 ## SDG Group (1)
 
-Haszno Score: **67**/100
+Haszno Score: **62**/100
 
-- [Data Architect](https://haszno.com/hu/allasok/kulso/334226) – Spain · **67**
+- [Data Architect](https://haszno.com/hu/allasok/kulso/334226) – Spain · **62**
 
 ## Sierra (1)
 

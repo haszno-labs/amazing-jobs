@@ -4689,7 +4689,7 @@ Haszno Score: **79**/100
 
 Haszno Score: **59**/100
 
-- [Revenue Operations Analyst](https://haszno.com/hu/allasok/kulso/762803) – Bratislava · **84**
+- [Revenue Operations Analyst](https://haszno.com/hu/allasok/kulso/762803) – Bratislava · **79**
 - [Business Continuity Manager](https://haszno.com/hu/allasok/kulso/593888) – Bratislava · **52**
 - [Data and AI Cloud Architect](https://haszno.com/hu/allasok/kulso/592709) – Bratislava · **52**
 - [Identity Security Architect](https://haszno.com/hu/allasok/kulso/592706) – Bratislava · **52**
@@ -4892,9 +4892,9 @@ Haszno Score: **76**/100
 
 ## Concentrix (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Poradca zákazníckej podpory s maďarčinou a slovenčinou alebo angličtinou](https://haszno.com/hu/allasok/kulso/762801) – Slovakia · **70**
+- [Poradca zákazníckej podpory s maďarčinou a slovenčinou alebo angličtinou](https://haszno.com/hu/allasok/kulso/762801) – Slovakia · **65**
 
 ## CONCEPT CLINIC (1)
 

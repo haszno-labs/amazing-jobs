@@ -1,13 +1,12 @@
 # Greece – Görögország
 
-28 open jobs · 18 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+28 open jobs · 18 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Information Technology Project Manager](https://haszno.com/hu/allasok/kulso/827363) – Pro4ia – Greece · **70** · 🆕
-- [Generative AI Analyst \| Greek (Greece)](https://haszno.com/hu/allasok/kulso/817727) – Welo Global – Greece · **80** · 🆕
 
 ## Accenture Greece (1)
 
@@ -119,7 +118,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **80**/100
 
-- [Generative AI Analyst \| Greek (Greece)](https://haszno.com/hu/allasok/kulso/817727) – Greece · **80** · 🆕
+- [Generative AI Analyst \| Greek (Greece)](https://haszno.com/hu/allasok/kulso/817727) – Greece · **80**
 
 ## Μητροπολιτικό Κολλέγιο (1)
 

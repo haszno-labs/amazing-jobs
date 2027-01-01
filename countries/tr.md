@@ -72,9 +72,9 @@ Haszno Score: **69**/100
 
 ## Manay CPA Inc. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Jr. Executive Assistant](https://haszno.com/hu/allasok/kulso/763102) – Turkey · **78**
+- [Jr. Executive Assistant](https://haszno.com/hu/allasok/kulso/763102) – Turkey · **73**
 
 ## Mindrift (3)
 
@@ -108,9 +108,9 @@ Haszno Score: **83**/100
 
 ## SOTI (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Manager, Sales](https://haszno.com/hu/allasok/kulso/757689) – Turkey · **73**
+- [Manager, Sales](https://haszno.com/hu/allasok/kulso/757689) – Turkey · **68**
 
 ## Viatris (2)
 

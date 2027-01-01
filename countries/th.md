@@ -1,10 +1,10 @@
 # Thailand – Thaiföld
 
-32 open jobs · 15 companies · Haszno Score 75/100 · 🆕 13 new in 24 h
+32 open jobs · 15 companies · Haszno Score 74/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
 - [Security Project Engineer - Data Centres](https://haszno.com/hu/allasok/kulso/831845) – JLL – Thailand · **77** · 🆕
 - [Lead Engineer (Thailand)](https://haszno.com/hu/allasok/kulso/828998) – Bjak – Thailand · remote · **76** · 🆕
@@ -17,8 +17,6 @@
 - [CEO Office - AI Neobank App](https://haszno.com/hu/allasok/kulso/829038) – Bjak – Thailand · remote · **78** · 🆕
 - [Chief of Staff](https://haszno.com/hu/allasok/kulso/829041) – Bjak – Thailand · remote · **76** · 🆕
 - [Product Lead - AI Investing](https://haszno.com/hu/allasok/kulso/822711) – Bjak – Thailand · **80** · 🆕
-- [Generative AI Analyst \| Thai (Thailand)](https://haszno.com/hu/allasok/kulso/817715) – Welo Global – Thailand · **80** · 🆕
-- [Quality Engineer II](https://haszno.com/hu/allasok/kulso/817740) – SiTime – Thailand · **75** · 🆕
 
 ## AIA Thailand (1)
 
@@ -74,9 +72,9 @@ Haszno Score: **80**/100
 
 ## GSG Impact (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Asia Manager](https://haszno.com/hu/allasok/kulso/763134) – Thailand · **70**
+- [Asia Manager](https://haszno.com/hu/allasok/kulso/763134) – Thailand · **65**
 
 ## JLL (1)
 
@@ -98,15 +96,15 @@ Haszno Score: **65**/100
 
 ## Seagate Technology, LLC (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Order Management Analyst II (Remote Night Shift) (TH)](https://haszno.com/hu/allasok/kulso/763097) – Thailand · **78**
+- [Order Management Analyst II (Remote Night Shift) (TH)](https://haszno.com/hu/allasok/kulso/763097) – Thailand · **73**
 
 ## SiTime (1)
 
 Haszno Score: **75**/100
 
-- [Quality Engineer II](https://haszno.com/hu/allasok/kulso/817740) – Thailand · **75** · 🆕
+- [Quality Engineer II](https://haszno.com/hu/allasok/kulso/817740) – Thailand · **75**
 
 ## Strada Inc. (1)
 
@@ -124,5 +122,5 @@ Haszno Score: **68**/100
 
 Haszno Score: **72**/100
 
-- [Generative AI Analyst \| Thai (Thailand)](https://haszno.com/hu/allasok/kulso/817715) – Thailand · **80** · 🆕
+- [Generative AI Analyst \| Thai (Thailand)](https://haszno.com/hu/allasok/kulso/817715) – Thailand · **80**
 - [Ads Quality Rater - Thai (Thailand)](https://haszno.com/hu/allasok/kulso/809976) – Thailand · remote · **63**

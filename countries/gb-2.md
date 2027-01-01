@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,656 open jobs · 1,090 companies · Haszno Score 77/100 · 🆕 53 new in 24 h
+4,652 open jobs · 1,087 companies · Haszno Score 77/100 · 🆕 42 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -592,7 +592,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **70**/100
 
-- [Onboarding Manager](https://haszno.com/hu/allasok/kulso/817735) – United Kingdom · **70** · 🆕
+- [Onboarding Manager](https://haszno.com/hu/allasok/kulso/817735) – United Kingdom · **70**
 
 ## Roundhouse Recruitment Ltd (3)
 
@@ -1031,12 +1031,6 @@ Haszno Score: **72**/100
 Haszno Score: **70**/100
 
 - [Partnerships Manager](https://haszno.com/hu/allasok/kulso/565204) – London · **70**
-
-## Sport Alliance GmbH (1)
-
-Haszno Score: **73**/100
-
-- [Senior Backend Software Engineer – PayPal Integration (m/f/d)](https://haszno.com/hu/allasok/kulso/622373) – United Kingdom · **73**
 
 ## SRG (3)
 
@@ -2305,7 +2299,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **74**/100
 
-- [Hydrus - Session Director - English (British) - V2](https://haszno.com/hu/allasok/kulso/817721) – United Kingdom · **80** · 🆕
+- [Hydrus - Session Director - English (British) - V2](https://haszno.com/hu/allasok/kulso/817721) – United Kingdom · **80**
 - [MSR Project - English (United Kingdom) Culture Expert (V2)](https://haszno.com/hu/allasok/kulso/508435) – United Kingdom · remote · **71**
 - [MSR Project - English (United Kingdom) Quality Control](https://haszno.com/hu/allasok/kulso/508434) – United Kingdom · remote · **71**
 
@@ -2644,11 +2638,11 @@ Haszno Score: **70**/100
 
 Haszno Score: **75**/100
 
-- [Channel Sales, UK](https://haszno.com/hu/allasok/kulso/817678) – United Kingdom · **75** · 🆕
-- [Client Partner, Professional Services, UK](https://haszno.com/hu/allasok/kulso/817677) – United Kingdom · **75** · 🆕
-- [Customer Success Consultant, UK](https://haszno.com/hu/allasok/kulso/817670) – United Kingdom · **75** · 🆕
-- [Solution Architect, UK](https://haszno.com/hu/allasok/kulso/817669) – United Kingdom · **75** · 🆕
-- [Presales Solution Consultant, UK](https://haszno.com/hu/allasok/kulso/817667) – United Kingdom · **75** · 🆕
+- [Channel Sales, UK](https://haszno.com/hu/allasok/kulso/817678) – United Kingdom · **75**
+- [Client Partner, Professional Services, UK](https://haszno.com/hu/allasok/kulso/817677) – United Kingdom · **75**
+- [Customer Success Consultant, UK](https://haszno.com/hu/allasok/kulso/817670) – United Kingdom · **75**
+- [Solution Architect, UK](https://haszno.com/hu/allasok/kulso/817669) – United Kingdom · **75**
+- [Presales Solution Consultant, UK](https://haszno.com/hu/allasok/kulso/817667) – United Kingdom · **75**
 
 ## Zipline (1)
 

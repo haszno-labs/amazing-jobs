@@ -1,10 +1,10 @@
 # Mexico – Mexikó
 
-167 open jobs · 101 companies · Haszno Score 73/100 · 🆕 15 new in 24 h
+160 open jobs · 100 companies · Haszno Score 73/100 · 🆕 13 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
 
 - [Senior Applied AI Engineer (Python &amp; AI Agents) - México Only](https://haszno.com/hu/allasok/kulso/831840) – DaCodes – Mexico · **75** · 🆕
 - [Exchange Security Customer Engineer (Bilingual English)](https://haszno.com/hu/allasok/kulso/831851) – Concentrix – Costa Rica, Mexico, Nicaragua · **77** · 🆕
@@ -19,8 +19,6 @@
 - [Backend Product Software Engineer](https://haszno.com/hu/allasok/kulso/824298) – Dropbox – Mexico · remote · **80** · 🆕
 - [Account Executive, Commercial - Mexico](https://haszno.com/hu/allasok/kulso/817605) – Samsara – Mexico · **77** · 🆕
 - [Sr. Sales Operations Analyst](https://haszno.com/hu/allasok/kulso/817611) – Samsara – Mexico · **77** · 🆕
-- [CX Enterprise Sales Account Manager \| Mexico (Virtual, MX)](https://haszno.com/hu/allasok/kulso/817646) – Avaya – Mexico · **73** · 🆕
-- [Full-Stack Developer](https://haszno.com/hu/allasok/kulso/817689) – Toplent – Mexico · **73** · 🆕
 
 ## Acceleration Partners (1)
 
@@ -73,7 +71,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **73**/100
 
-- [CX Enterprise Sales Account Manager \| Mexico (Virtual, MX)](https://haszno.com/hu/allasok/kulso/817646) – Mexico · **73** · 🆕
+- [CX Enterprise Sales Account Manager \| Mexico (Virtual, MX)](https://haszno.com/hu/allasok/kulso/817646) – Mexico · **73**
 
 ## Baufest (1)
 
@@ -81,12 +79,11 @@ Haszno Score: **70**/100
 
 - [FullStack Tech Lead (Python + JavaScript/TypeScript)](https://haszno.com/hu/allasok/kulso/305242) – Mexico · **70**
 
-## Berlitz (2)
+## Berlitz (1)
 
 Haszno Score: **70**/100
 
 - [Remote French Instructor (Government](https://haszno.com/hu/allasok/kulso/626831) – Mexico · **70**
-- [Remote Mandarin Instructor (Government](https://haszno.com/hu/allasok/kulso/622493) – Mexico · **70**
 
 ## Bizmoni Corp. (1)
 
@@ -175,12 +172,11 @@ Haszno Score: **65**/100
 
 - [Aplicador de estudios estudios San Mateo Tlaltenango](https://haszno.com/hu/allasok/kulso/707549) – Mexico · **65**
 
-## DaCodes (2)
+## DaCodes (1)
 
-Haszno Score: **72**/100
+Haszno Score: **75**/100
 
 - [Senior Applied AI Engineer (Python &amp; AI Agents) - México Only](https://haszno.com/hu/allasok/kulso/831840) – Mexico · **75** · 🆕
-- [SR Full Stack Engineer \| PHP/Laravel &amp; Vue.js \| English Required \| MEXICO only](https://haszno.com/hu/allasok/kulso/622413) – Mexico · **68**
 
 ## Dandy (2)
 
@@ -218,12 +214,11 @@ Haszno Score: **79**/100
 - [Senior Security Engineer, Offensive Security](https://haszno.com/hu/allasok/kulso/756635) – Mexico · remote · **80**
 - [Security Engineer, Offensive Security](https://haszno.com/hu/allasok/kulso/737375) – Mexico · remote · **75**
 
-## DYOPATH (2)
+## DYOPATH (1)
 
-Haszno Score: **72**/100
+Haszno Score: **75**/100
 
 - [Cybersecurity Analyst (Mexico)](https://haszno.com/hu/allasok/kulso/827401) – Mexico · **75** · 🆕
-- [Service Desk Level 1 Analyst](https://haszno.com/hu/allasok/kulso/622424) – Mexico · **68**
 
 ## Elekta (1)
 
@@ -529,15 +524,6 @@ Haszno Score: **73**/100
 - [Senior Java Software Engineer](https://haszno.com/hu/allasok/kulso/771736) – Mexico · **73**
 - [Full Stack Software Developer](https://haszno.com/hu/allasok/kulso/767384) – Mexico · **73**
 
-## Softtek (4)
-
-Haszno Score: **70**/100
-
-- [Software Engineer FullStack Springbt Pr](https://haszno.com/hu/allasok/kulso/622500) – Mexico · **70**
-- [Software Engineer Web Microsoft Sr](https://haszno.com/hu/allasok/kulso/622481) – Mexico · **70**
-- [Project Manager App Development Sr](https://haszno.com/hu/allasok/kulso/622478) – Mexico · **70**
-- [Software Engineer FullStack Azure Sr](https://haszno.com/hu/allasok/kulso/622474) – Mexico · **70**
-
 ## SOL SER SISTEM (1)
 
 Haszno Score: **63**/100
@@ -552,10 +538,10 @@ Haszno Score: **73**/100
 
 ## SupportYourApp (2)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [(Spanish and English) Account Manager (Mexico, remote)](https://haszno.com/hu/allasok/kulso/569297) – Mexico · **75**
-- [(Spanish and English) Account Manager (United States, remote)](https://haszno.com/hu/allasok/kulso/551574) – Mexico · **75**
+- [(Spanish and English) Account Manager (Mexico, remote)](https://haszno.com/hu/allasok/kulso/569297) – Mexico · **70**
+- [(Spanish and English) Account Manager (United States, remote)](https://haszno.com/hu/allasok/kulso/551574) – Mexico · **70**
 
 ## Sweat Pants Agency (1)
 
@@ -580,7 +566,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **73**/100
 
-- [Full-Stack Developer](https://haszno.com/hu/allasok/kulso/817689) – Mexico · **73** · 🆕
+- [Full-Stack Developer](https://haszno.com/hu/allasok/kulso/817689) – Mexico · **73**
 
 ## Trend Micro (1)
 

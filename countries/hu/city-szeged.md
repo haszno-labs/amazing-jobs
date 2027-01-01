@@ -70,10 +70,10 @@ Haszno Score: **83**/100
 
 ## Csongrád-Csanád Megyei Kormányhivatal (3)
 
-Haszno Score: **88**/100
+Haszno Score: **86**/100
 
 - [földhivatali (ingatlan-nyilvántartási) feladatok ellátására.](https://haszno.com/hu/allasok/kulso/758032) – Szeged · **88**
-- [földhivatali (ingatlan-nyilvántartási) feladatok ellátására](https://haszno.com/hu/allasok/kulso/754801) – Szeged · **88**
+- [földhivatali (ingatlan-nyilvántartási) feladatok ellátására](https://haszno.com/hu/allasok/kulso/754801) – Szeged · **83**
 - [laboratóriumi betanított dolgozói feladatok ellátására](https://haszno.com/hu/allasok/kulso/754798) – Szeged · **88**
 
 ## DEKRA (1)

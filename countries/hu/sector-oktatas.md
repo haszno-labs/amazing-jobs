@@ -213,9 +213,9 @@ Haszno Score: **68**/100
 
 ## KŐBÁNYAI EGYESÍTETT ÓVODA (1)
 
-Haszno Score: **85**/100
+Haszno Score: **80**/100
 
-- [óvodapedagógus](https://haszno.com/hu/allasok/kulso/754808) – Budapest · **85**
+- [óvodapedagógus](https://haszno.com/hu/allasok/kulso/754808) – Budapest · **80**
 
 ## Laura Vicuna Romai Katolikus Ovoda (1)
 
@@ -292,11 +292,11 @@ Haszno Score: **73**/100
 
 ## Szent II. János Pál Katolikus Általános Iskola (4)
 
-Haszno Score: **83**/100
+Haszno Score: **79**/100
 
-- [Kémia-fizika szakos tanár](https://haszno.com/hu/allasok/kulso/761056) – Köröm · **78**
-- [Matematika szakos tanár](https://haszno.com/hu/allasok/kulso/758021) – Köröm · **78**
-- [Tanító](https://haszno.com/hu/allasok/kulso/758017) – Köröm · **88**
+- [Kémia-fizika szakos tanár](https://haszno.com/hu/allasok/kulso/761056) – Köröm · **73**
+- [Matematika szakos tanár](https://haszno.com/hu/allasok/kulso/758021) – Köröm · **73**
+- [Tanító](https://haszno.com/hu/allasok/kulso/758017) – Köröm · **83**
 - [Digitális kultúra - bármely szakos tanár](https://haszno.com/hu/allasok/kulso/758012) – Köröm · **88**
 
 ## Szent Istvan Gorogkatolikus Gyermekvedelmi Központ (1)

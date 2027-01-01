@@ -1,10 +1,10 @@
 # South Korea – Dél-Korea
 
-40 open jobs · 21 companies · Haszno Score 74/100 · 🆕 7 new in 24 h
+40 open jobs · 21 companies · Haszno Score 74/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [Lead Engineer (South Korea)](https://haszno.com/hu/allasok/kulso/833599) – Bjak – South Korea · remote · **76** · 🆕
 - [Product Manager - AI Investing](https://haszno.com/hu/allasok/kulso/822532) – Bjak – South Korea · **80** · 🆕
@@ -12,7 +12,6 @@
 - [Technical Product Lead - AI Finance](https://haszno.com/hu/allasok/kulso/822608) – Bjak – South Korea · **80** · 🆕
 - [Product Owner, Technical - AI Neobank](https://haszno.com/hu/allasok/kulso/822614) – Bjak – South Korea · **80** · 🆕
 - [Technical Product Lead - AI Investing](https://haszno.com/hu/allasok/kulso/822655) – Bjak – South Korea · **80** · 🆕
-- [Sr. Manager, Sales](https://haszno.com/hu/allasok/kulso/817728) – SiTime – South Korea · **75** · 🆕
 
 ## Aghanim (1)
 
@@ -142,7 +141,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **75**/100
 
-- [Sr. Manager, Sales](https://haszno.com/hu/allasok/kulso/817728) – South Korea · **75** · 🆕
+- [Sr. Manager, Sales](https://haszno.com/hu/allasok/kulso/817728) – South Korea · **75**
 
 ## Toss (2)
 

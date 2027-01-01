@@ -1,6 +1,6 @@
 # Denmark – Dánia
 
-10 open jobs · 9 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
+10 open jobs · 9 companies · Haszno Score 70/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -10,9 +10,9 @@
 
 ## be one solutions (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Business Development Manager (Nordic)](https://haszno.com/hu/allasok/kulso/763140) – Denmark · **70**
+- [Business Development Manager (Nordic)](https://haszno.com/hu/allasok/kulso/763140) – Denmark · **65**
 
 ## Cogstate (1)
 

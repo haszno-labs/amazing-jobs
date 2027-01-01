@@ -1,15 +1,14 @@
 # United Arab Emirates – Egyesült Arab Emírségek
 
-36 open jobs · 32 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
+36 open jobs · 32 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Business Development Manager](https://haszno.com/hu/allasok/kulso/831758) – Colab – United Arab Emirates · **70** · 🆕
 - [ADIA Lab Quantitative Graduate Internship](https://haszno.com/hu/allasok/kulso/831796) – Abu Dhabi Investment Authority – United Arab Emirates · **70** · 🆕
 - [Executive Assistant](https://haszno.com/hu/allasok/kulso/827432) – Bybit – United Arab Emirates · **80** · 🆕
-- [AVP - CRM &amp; Cognitive Technology](https://haszno.com/hu/allasok/kulso/817760) – Talents Tide – United Arab Emirates · **70** · 🆕
 
 ## Abu Dhabi Investment Authority (1)
 
@@ -43,10 +42,10 @@ Haszno Score: **71**/100
 
 ## BRD Holding (2)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
 - [Head of Retention](https://haszno.com/hu/allasok/kulso/793683) – United Arab Emirates · **73**
-- [Data Engineer](https://haszno.com/hu/allasok/kulso/763083) – United Arab Emirates · **73**
+- [Data Engineer](https://haszno.com/hu/allasok/kulso/763083) – United Arab Emirates · **68**
 
 ## Bybit (1)
 
@@ -86,9 +85,9 @@ Haszno Score: **68**/100
 
 ## Corpay (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Account Coordinator - UAE](https://haszno.com/hu/allasok/kulso/763041) – United Arab Emirates · **77**
+- [Account Coordinator - UAE](https://haszno.com/hu/allasok/kulso/763041) – United Arab Emirates · **72**
 
 ## CPX (4)
 
@@ -179,15 +178,15 @@ Haszno Score: **83**/100
 
 ## myAlfred (1)
 
-Haszno Score: **68**/100
+Haszno Score: **63**/100
 
-- [AI Transformation Specialist](https://haszno.com/hu/allasok/kulso/623053) – Dubai, United Arab Emirates · **68**
+- [AI Transformation Specialist](https://haszno.com/hu/allasok/kulso/623053) – Dubai, United Arab Emirates · **63**
 
 ## Talents Tide (1)
 
 Haszno Score: **70**/100
 
-- [AVP - CRM &amp; Cognitive Technology](https://haszno.com/hu/allasok/kulso/817760) – United Arab Emirates · **70** · 🆕
+- [AVP - CRM &amp; Cognitive Technology](https://haszno.com/hu/allasok/kulso/817760) – United Arab Emirates · **70**
 
 ## techcarrot (1)
 

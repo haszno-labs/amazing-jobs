@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-9,768 open jobs · 2,376 companies · Haszno Score 76/100 · 🆕 242 new in 24 h
+9,768 open jobs · 2,376 companies · Haszno Score 76/100 · 🆕 241 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -842,7 +842,7 @@ Haszno Score: **79**/100
 
 Haszno Score: **77**/100
 
-- [Generative AI Analyst \| Swedish (Sweden)](https://haszno.com/hu/allasok/kulso/817716) – Sweden · **80** · 🆕
+- [Generative AI Analyst \| Swedish (Sweden)](https://haszno.com/hu/allasok/kulso/817716) – Sweden · **80**
 - [Alpheratz Project - Swedish (Sweden) Translation Quality Rater](https://haszno.com/hu/allasok/kulso/602138) – Sweden · remote · **74**
 - [English to Swedish Multimedia Content Reviewer (Apps &amp; Games SME)](https://haszno.com/hu/allasok/kulso/591138) – Sweden · remote · **78**
 

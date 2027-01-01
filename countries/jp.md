@@ -1,6 +1,6 @@
 # Japan – Japán
 
-54 open jobs · 33 companies · Haszno Score 77/100 · 🆕 12 new in 24 h
+54 open jobs · 33 companies · Haszno Score 76/100 · 🆕 12 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -93,9 +93,9 @@ Haszno Score: **68**/100
 
 ## Cohere (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Forward Deployed Engineer, Agentic Platform Japan](https://haszno.com/hu/allasok/kulso/593777) – Tokyo, Japan · remote · **73**
+- [Forward Deployed Engineer, Agentic Platform Japan](https://haszno.com/hu/allasok/kulso/593777) – Tokyo, Japan · remote · **68**
 
 ## Colt Technology Services (2)
 
@@ -168,14 +168,14 @@ Haszno Score: **87**/100
 
 ## Keywords Studios Plc (6)
 
-Haszno Score: **85**/100
+Haszno Score: **82**/100
 
 - [Software Engineer](https://haszno.com/hu/allasok/kulso/771725) – Japan · **85**
 - [Technical Artist](https://haszno.com/hu/allasok/kulso/767326) – Japan · **85**
-- [3D キャラクターアーティスト](https://haszno.com/hu/allasok/kulso/763101) – Japan · **85**
-- [Game Server Developer](https://haszno.com/hu/allasok/kulso/763057) – Japan · **85**
-- [テクニカルアーティスト](https://haszno.com/hu/allasok/kulso/757695) – Japan · **85**
-- [エフェクトアーティスト (VFX)](https://haszno.com/hu/allasok/kulso/757682) – Japan · **85**
+- [3D キャラクターアーティスト](https://haszno.com/hu/allasok/kulso/763101) – Japan · **80**
+- [Game Server Developer](https://haszno.com/hu/allasok/kulso/763057) – Japan · **80**
+- [テクニカルアーティスト](https://haszno.com/hu/allasok/kulso/757695) – Japan · **80**
+- [エフェクトアーティスト (VFX)](https://haszno.com/hu/allasok/kulso/757682) – Japan · **80**
 
 ## Nebius (1)
 
@@ -191,9 +191,9 @@ Haszno Score: **70**/100
 
 ## Rakuten (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [Senior AI Agent Engineer - AI Agent Development Section, Business Support Development Department (BSD)](https://haszno.com/hu/allasok/kulso/694921) – Tokyo, Japan · **71**
+- [Senior AI Agent Engineer - AI Agent Development Section, Business Support Development Department (BSD)](https://haszno.com/hu/allasok/kulso/694921) – Tokyo, Japan · **66**
 
 ## StackAdapt (1)
 

@@ -66,9 +66,9 @@ Haszno Score: **84**/100
 
 ## ANGEHEUERT (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Sales Development Representative (m/w/d) 🔥 Dein Karrieresprungbrett im B2B SaaS](https://haszno.com/hu/allasok/kulso/763003) – Switzerland · **73**
+- [Sales Development Representative (m/w/d) 🔥 Dein Karrieresprungbrett im B2B SaaS](https://haszno.com/hu/allasok/kulso/763003) – Switzerland · **68**
 
 ## autocentrum gmbh (3)
 
@@ -150,9 +150,9 @@ Haszno Score: **76**/100
 
 ## Genferberg Group (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Vertriebspartner – Investor Relations &amp; Private Markets (m/w/d)](https://haszno.com/hu/allasok/kulso/763129) – Switzerland · **70**
+- [Vertriebspartner – Investor Relations &amp; Private Markets (m/w/d)](https://haszno.com/hu/allasok/kulso/763129) – Switzerland · **65**
 
 ## H1 (1)
 

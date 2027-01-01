@@ -1,10 +1,10 @@
 # Germany – Németország
 
-2,317 open jobs · 842 companies · Haszno Score 75/100 · 🆕 134 new in 24 h
+2,285 open jobs · 826 companies · Haszno Score 75/100 · 🆕 132 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (134)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (132)
 
 - [Enterprise Account Executive](https://haszno.com/hu/allasok/kulso/831535) – Avepoint – Munich · **78** · 🆕
 - [Senior Mid-Market Account Executive](https://haszno.com/hu/allasok/kulso/831534) – Avepoint – Munich · **76** · 🆕
@@ -46,7 +46,7 @@
 - [Senior Frontend Engineer](https://haszno.com/hu/allasok/kulso/827081) – Almedia – Berlin · **78** · 🆕
 - [Quant Finance Expert (Germany)](https://haszno.com/hu/allasok/kulso/827469) – Anyone AI – Germany · **80** · 🆕
 - [Full-Stack Developer (Germany)](https://haszno.com/hu/allasok/kulso/827467) – Anyone AI – Germany · **80** · 🆕
-- … 94 more, marked 🆕 in the company list (all parts)
+- … 92 more, marked 🆕 in the company list (all parts)
 
 ## 0G (1)
 
@@ -54,24 +54,23 @@ Haszno Score: **75**/100
 
 - [Product Manager, Agent Platform](https://haszno.com/hu/allasok/kulso/827069) – Remote, Remote · **75** · 🆕
 
-## 1KOMMA5˚ (4)
+## 1KOMMA5˚ (3)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
 - [Teamlead Technische Planung PV (m/w/d) - 1KOMMA5° Handwerk - Berlin / Hamburg /](https://haszno.com/hu/allasok/kulso/637993) – Germany · **68**
 - [Product Manager – International Energy Retail (m/f/d)](https://haszno.com/hu/allasok/kulso/637801) – Hamburg · **71**
 - [Financial Services Specialist (m/w/d)](https://haszno.com/hu/allasok/kulso/622157) – Berlin, Remote · **69**
-- [Praktikant\:in (m/w/d) AI &amp; Automation – Operations](https://haszno.com/hu/allasok/kulso/609293) – Berlin · **71**
 
 ## 23DATA GmbH (5)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [Cloud AI &amp; Data Engineer – Databricks m/w/d - remote - deutschlandweit](https://haszno.com/hu/allasok/kulso/763155) – Germany · **83**
-- [Senior Consultant / Software Engineer Java m/w/d - remote - deutschlandweit](https://haszno.com/hu/allasok/kulso/763152) – Germany · **83**
-- [Junior ETL-Developer / Business Analyst m/w/d - Remote - deutschlandweit](https://haszno.com/hu/allasok/kulso/763150) – Germany · **83**
-- [Data &amp; AI Consultant all Levels - Financial Services m/w/d - remote - deutschlan](https://haszno.com/hu/allasok/kulso/757669) – Germany · **83**
-- [Cloud AI &amp; Data Engineer – Snowflake m/w/d - remote - deutschlandweit](https://haszno.com/hu/allasok/kulso/757668) – Germany · **83**
+- [Cloud AI &amp; Data Engineer – Databricks m/w/d - remote - deutschlandweit](https://haszno.com/hu/allasok/kulso/763155) – Germany · **78**
+- [Senior Consultant / Software Engineer Java m/w/d - remote - deutschlandweit](https://haszno.com/hu/allasok/kulso/763152) – Germany · **78**
+- [Junior ETL-Developer / Business Analyst m/w/d - Remote - deutschlandweit](https://haszno.com/hu/allasok/kulso/763150) – Germany · **78**
+- [Data &amp; AI Consultant all Levels - Financial Services m/w/d - remote - deutschlan](https://haszno.com/hu/allasok/kulso/757669) – Germany · **78**
+- [Cloud AI &amp; Data Engineer – Snowflake m/w/d - remote - deutschlandweit](https://haszno.com/hu/allasok/kulso/757668) – Germany · **78**
 
 ## 60 seconds to napoli Holding GmbH (1)
 
@@ -81,9 +80,9 @@ Haszno Score: **72**/100
 
 ## 360Dialog Gmbh (2)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
-- [Senior Account Executive \| Remote](https://haszno.com/hu/allasok/kulso/763104) – Germany · **75**
+- [Senior Account Executive \| Remote](https://haszno.com/hu/allasok/kulso/763104) – Germany · **70**
 - [Senior Account Executive \| Remote](https://haszno.com/hu/allasok/kulso/622244) – Germany, Remote · **78**
 
 ## 360Learning (1)
@@ -300,7 +299,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **73**/100
 
-- [Sicherheitsingenieur / Fachkraft für Arbeitssicherheit…](https://haszno.com/hu/allasok/kulso/815597) – Germania · **76** · 🆕
+- [Sicherheitsingenieur / Fachkraft für Arbeitssicherheit…](https://haszno.com/hu/allasok/kulso/815597) – Germania · **76**
 - [Werkstudent im Bereich Haftpflichtversicherung (m/w/d)](https://haszno.com/hu/allasok/kulso/796387) – Germania · **76**
 - [Werkstudent Kundenservice &amp; Altersvorsorge (m/w/d)](https://haszno.com/hu/allasok/kulso/783392) – Germania · **76**
 - [Working student - Allianz Consulting - Project Management…](https://haszno.com/hu/allasok/kulso/772329) – Germania · **78**
@@ -426,12 +425,6 @@ Haszno Score: **67**/100
 
 - [Computer Radar Software Engineer for Drone Systems (m/w/d)](https://haszno.com/hu/allasok/kulso/657222) – Karlsruhe, Baden-Württemberg, München, Bavaria · **67**
 
-## Alteos GmbH (1)
-
-Haszno Score: **74**/100
-
-- [Senior Marketing Manager - Campaigns, Communications &amp; AI (m/w/d)](https://haszno.com/hu/allasok/kulso/609310) – Berlin · **74**
-
 ## AM Fenix s. r. o. (2)
 
 Haszno Score: **71**/100
@@ -486,16 +479,16 @@ Haszno Score: **76**/100
 
 ## ANGEHEUERT GmbH (9)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
 - [Forward Deployed AI Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/802308) – Homeoffice, Remote · **86**
 - [🎯 Senior New Business Manager (m\|w\|d)⚡SaaS &amp; IoT](https://haszno.com/hu/allasok/kulso/802307) – Homeoffice, Remote · **88**
 - [🎯 Senior New Business Manager (m\|w\|d)⚡SaaS &amp; IoT \| 100 % Remote Deutschland](https://haszno.com/hu/allasok/kulso/802306) – Homeoffice, Remote · **88**
 - [Senior Enterprise Customer Success Manager (m/w/d) in München 🧩 B2B + IoT](https://haszno.com/hu/allasok/kulso/802303) – München, Bayern, Deutschland · **88**
 - [Senior Partner Manager (m/w/d) SaaS. IoT. Tech.](https://haszno.com/hu/allasok/kulso/802302) – München, Bayern, Deutschland · **88**
-- [🎯 Senior New Business Manager (m\|w\|d)⚡SaaS &amp; IoT \| 100 % Remote Deutschland](https://haszno.com/hu/allasok/kulso/763008) – Germany · **73**
-- [Key Account + Sales Management (m/w/d) Smart City](https://haszno.com/hu/allasok/kulso/763007) – Germany · **73**
-- [⚡Senior Account Executive (m\|w\|d)⚡SaaS + Embedded Software](https://haszno.com/hu/allasok/kulso/763004) – Germany · **73**
+- [🎯 Senior New Business Manager (m\|w\|d)⚡SaaS &amp; IoT \| 100 % Remote Deutschland](https://haszno.com/hu/allasok/kulso/763008) – Germany · **68**
+- [Key Account + Sales Management (m/w/d) Smart City](https://haszno.com/hu/allasok/kulso/763007) – Germany · **68**
+- [⚡Senior Account Executive (m\|w\|d)⚡SaaS + Embedded Software](https://haszno.com/hu/allasok/kulso/763004) – Germany · **68**
 - [Senior Accounting (m/w/d) Umzug nach Innsbruck ⛰️](https://haszno.com/hu/allasok/kulso/630987) – Homeoffice, Remote · **81**
 
 ## ANGEHEUERT GmbH Personalberatung (4)
@@ -574,12 +567,6 @@ Haszno Score: **72**/100
 
 - [Produktentwickler (m/w/d) – Lebensmittel / Convenience](https://haszno.com/hu/allasok/kulso/812714) – Nürnberg, Bayern, Deutschland · **72**
 
-## Arctic Wolf (1)
-
-Haszno Score: **68**/100
-
-- [Incident Response Forensics Analyst (all genders)](https://haszno.com/hu/allasok/kulso/622430) – Germany · **68**
-
 ## Aroundhome (1)
 
 Haszno Score: **70**/100
@@ -619,12 +606,6 @@ Haszno Score: **70**/100
 - [Senior Research Engineer, Performance](https://haszno.com/hu/allasok/kulso/622210) – Germany · **71**
 - [Senior Research Engineer, Evaluations](https://haszno.com/hu/allasok/kulso/622209) – Germany · **69**
 - [Senior Research Engineer, On-Device](https://haszno.com/hu/allasok/kulso/622208) – Berlin, Germany · **69**
-
-## Asteralabs (1)
-
-Haszno Score: **70**/100
-
-- [Tech Lead Photonics Layout Engineer](https://haszno.com/hu/allasok/kulso/609316) – Aachen, North Rhine-Westphalia · **70**
 
 ## Astronomer (1)
 
@@ -799,12 +780,6 @@ Haszno Score: **75**/100
 
 - [Selbstständige\:r Reiseberater\:in](https://haszno.com/hu/allasok/kulso/784131) – Germany · **75**
 - [Selbstständige\:r Reiseberater\:in Asien, Malediven und Mauritius](https://haszno.com/hu/allasok/kulso/784125) – Germany · **75**
-
-## Biotech Nutrition Germany GmbH (1)
-
-Haszno Score: **76**/100
-
-- [Junior Gebietsleiter (m/w/d) im Raum Berlin/Hamburg](https://haszno.com/hu/allasok/kulso/609286) – Berlin · **76**
 
 ## Birdsview GmbH (1)
 
@@ -1098,7 +1073,7 @@ Haszno Score: **81**/100
 
 ## cbs Corporate Business Solutions GmbH (65)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
 - [(Senior) SAP SmartRecruiters Consultant (m/w/d)](https://haszno.com/hu/allasok/kulso/742810) – Heidelberg, Baden-Württemberg, Deutschland · **81**
 - [(Senior) AI Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/742809) – Bautzen, Sachsen, Deutschland · **79**
@@ -1142,27 +1117,27 @@ Haszno Score: **81**/100
 - [Senior Learning Consultant – Strategie, Transformation &amp; Change (m/w/d)](https://haszno.com/hu/allasok/kulso/742771) – Heidelberg, Baden-Württemberg, Deutschland · **79**
 - [Salesforce CRM (Senior) Consultant (m/w/d)](https://haszno.com/hu/allasok/kulso/742770) – Heidelberg, Baden-Württemberg, Deutschland · **79**
 - [(Senior) ABAP Entwickler (m/w/d)](https://haszno.com/hu/allasok/kulso/742769) – Heidelberg, Baden-Württemberg, Deutschland · **81**
-- [SAP Technical Consultant / Solution Architect (m/w/d)](https://haszno.com/hu/allasok/kulso/742768) – Heidelberg, Baden-Württemberg, Deutschland · **86**
-- [Digital Architect Cloud (m/w/d)](https://haszno.com/hu/allasok/kulso/742767) – Heidelberg, Baden-Württemberg, Deutschland · **84**
-- [Senior Consultant / Architect SAP Business Technology Platform (SAP BTP) (m/w/d)](https://haszno.com/hu/allasok/kulso/742766) – Heidelberg, Baden-Württemberg, Deutschland · **86**
-- [Senior Consultant SAP Cloud und Process Integration (m/w/d)](https://haszno.com/hu/allasok/kulso/742765) – Heidelberg, Baden-Württemberg, Deutschland · **84**
-- [(Senior) Solution Architect (m/w/d) SAP Datasphere/ SAP Business Data Cloud](https://haszno.com/hu/allasok/kulso/742764) – Heidelberg, Baden-Württemberg, Deutschland · **84**
-- [(Senior) Manager – SAP S/4HANA Controlling (SAP CO) (m/w/d)](https://haszno.com/hu/allasok/kulso/742763) – Heidelberg, Baden-Württemberg, Deutschland · **84**
-- [(Senior) Consultant SAP S/4HANA Public Cloud Finance (w/m/d)](https://haszno.com/hu/allasok/kulso/742762) – Heidelberg, Baden-Württemberg, Deutschland · **84**
-- [(Senior) Consultant (m/w/d) SAP Treasury &amp; Risk Management](https://haszno.com/hu/allasok/kulso/742761) – Heidelberg, Baden-Württemberg, Deutschland · **84**
-- [(Senior) Consultant Change Management (m/w/d)](https://haszno.com/hu/allasok/kulso/742760) – Heidelberg, Baden-Württemberg, Deutschland · **84**
-- [Manager (m/w/d) Data &amp; Analytics Consulting](https://haszno.com/hu/allasok/kulso/742759) – Heidelberg, Baden-Württemberg, Deutschland · **84**
-- [Senior Consultant SAP Basis Technology (m/w/d)](https://haszno.com/hu/allasok/kulso/742758) – Heidelberg, Baden-Württemberg, Deutschland · **84**
-- [Entwickler SAP Global Trade Services (GTS) (m/w/d)](https://haszno.com/hu/allasok/kulso/742757) – Heidelberg, Baden-Württemberg, Deutschland · **86**
-- [(Senior) Solution Architect SAP MDM (m/w/d)](https://haszno.com/hu/allasok/kulso/742756) – Heidelberg, Baden-Württemberg, Deutschland · **84**
-- [(Senior) Consultant SAP Authorizations / Berechtigungen (m/w/d) in Voll- oder Teilzeit](https://haszno.com/hu/allasok/kulso/742755) – Freiburg im Breisgau, Baden-Württemberg, Deutschland · **86**
-- [Senior Consultant SAP Analytics Cloud/ SAP Business Data Cloud (m/w/d) SAP BDC](https://haszno.com/hu/allasok/kulso/742754) – Heidelberg, Baden-Württemberg, Deutschland · **82**
-- [(Senior Consultant) SAP GTS (m/w/d)](https://haszno.com/hu/allasok/kulso/742753) – Heidelberg, Baden-Württemberg, Deutschland · **82**
-- [Senior Consultant SAP Data Transformation &amp; Migration (m/w/d)](https://haszno.com/hu/allasok/kulso/742752) – Heidelberg, Baden-Württemberg, Deutschland · **82**
-- [(Senior) Manager SAP FI/CO (m/w/d) – S/4HANA Finance](https://haszno.com/hu/allasok/kulso/742751) – Heidelberg, Baden-Württemberg, Deutschland · **82**
-- [Senior Consultant SAP FI/CO Application Management (m/w/d)](https://haszno.com/hu/allasok/kulso/742750) – Heidelberg, Baden-Württemberg, Deutschland · **84**
-- [Senior Consultant SAP FI/CO (m/w/d) S/4HANA Finance](https://haszno.com/hu/allasok/kulso/742749) – Homeoffice, Remote · **84**
-- [Senior Consultant SAP SD (m/w/d) S/4HANA Sales](https://haszno.com/hu/allasok/kulso/742748) – Homeoffice, Remote · **84**
+- [SAP Technical Consultant / Solution Architect (m/w/d)](https://haszno.com/hu/allasok/kulso/742768) – Heidelberg, Baden-Württemberg, Deutschland · **81**
+- [Digital Architect Cloud (m/w/d)](https://haszno.com/hu/allasok/kulso/742767) – Heidelberg, Baden-Württemberg, Deutschland · **79**
+- [Senior Consultant / Architect SAP Business Technology Platform (SAP BTP) (m/w/d)](https://haszno.com/hu/allasok/kulso/742766) – Heidelberg, Baden-Württemberg, Deutschland · **81**
+- [Senior Consultant SAP Cloud und Process Integration (m/w/d)](https://haszno.com/hu/allasok/kulso/742765) – Heidelberg, Baden-Württemberg, Deutschland · **79**
+- [(Senior) Solution Architect (m/w/d) SAP Datasphere/ SAP Business Data Cloud](https://haszno.com/hu/allasok/kulso/742764) – Heidelberg, Baden-Württemberg, Deutschland · **79**
+- [(Senior) Manager – SAP S/4HANA Controlling (SAP CO) (m/w/d)](https://haszno.com/hu/allasok/kulso/742763) – Heidelberg, Baden-Württemberg, Deutschland · **79**
+- [(Senior) Consultant SAP S/4HANA Public Cloud Finance (w/m/d)](https://haszno.com/hu/allasok/kulso/742762) – Heidelberg, Baden-Württemberg, Deutschland · **79**
+- [(Senior) Consultant (m/w/d) SAP Treasury &amp; Risk Management](https://haszno.com/hu/allasok/kulso/742761) – Heidelberg, Baden-Württemberg, Deutschland · **79**
+- [(Senior) Consultant Change Management (m/w/d)](https://haszno.com/hu/allasok/kulso/742760) – Heidelberg, Baden-Württemberg, Deutschland · **79**
+- [Manager (m/w/d) Data &amp; Analytics Consulting](https://haszno.com/hu/allasok/kulso/742759) – Heidelberg, Baden-Württemberg, Deutschland · **79**
+- [Senior Consultant SAP Basis Technology (m/w/d)](https://haszno.com/hu/allasok/kulso/742758) – Heidelberg, Baden-Württemberg, Deutschland · **79**
+- [Entwickler SAP Global Trade Services (GTS) (m/w/d)](https://haszno.com/hu/allasok/kulso/742757) – Heidelberg, Baden-Württemberg, Deutschland · **81**
+- [(Senior) Solution Architect SAP MDM (m/w/d)](https://haszno.com/hu/allasok/kulso/742756) – Heidelberg, Baden-Württemberg, Deutschland · **79**
+- [(Senior) Consultant SAP Authorizations / Berechtigungen (m/w/d) in Voll- oder Teilzeit](https://haszno.com/hu/allasok/kulso/742755) – Freiburg im Breisgau, Baden-Württemberg, Deutschland · **81**
+- [Senior Consultant SAP Analytics Cloud/ SAP Business Data Cloud (m/w/d) SAP BDC](https://haszno.com/hu/allasok/kulso/742754) – Heidelberg, Baden-Württemberg, Deutschland · **77**
+- [(Senior Consultant) SAP GTS (m/w/d)](https://haszno.com/hu/allasok/kulso/742753) – Heidelberg, Baden-Württemberg, Deutschland · **77**
+- [Senior Consultant SAP Data Transformation &amp; Migration (m/w/d)](https://haszno.com/hu/allasok/kulso/742752) – Heidelberg, Baden-Württemberg, Deutschland · **77**
+- [(Senior) Manager SAP FI/CO (m/w/d) – S/4HANA Finance](https://haszno.com/hu/allasok/kulso/742751) – Heidelberg, Baden-Württemberg, Deutschland · **77**
+- [Senior Consultant SAP FI/CO Application Management (m/w/d)](https://haszno.com/hu/allasok/kulso/742750) – Heidelberg, Baden-Württemberg, Deutschland · **79**
+- [Senior Consultant SAP FI/CO (m/w/d) S/4HANA Finance](https://haszno.com/hu/allasok/kulso/742749) – Homeoffice, Remote · **79**
+- [Senior Consultant SAP SD (m/w/d) S/4HANA Sales](https://haszno.com/hu/allasok/kulso/742748) – Homeoffice, Remote · **79**
 - [Manager/ Architect SAP Business Intelligence (m/w/d) im Application Management Support](https://haszno.com/hu/allasok/kulso/675367) – Raunheim, Hessen, Deutschland · **79**
 - [(Senior) Business Consultant (m/w/d) Management Accounting &amp; Global Steering](https://haszno.com/hu/allasok/kulso/675366) – Heidelberg, Baden-Württemberg, Deutschland · **77**
 
@@ -1235,10 +1210,10 @@ Haszno Score: **72**/100
 
 ## Chrono24 (2)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
 - [Senior Operations Controller (f/m/d)](https://haszno.com/hu/allasok/kulso/817438) – Karlsruhe · **76** · 🆕
-- [Legal Counsel (m/w/d) - Remote/befristet](https://haszno.com/hu/allasok/kulso/763070) – Germany · **73**
+- [Legal Counsel (m/w/d) - Remote/befristet](https://haszno.com/hu/allasok/kulso/763070) – Germany · **68**
 
 ## Chropynska Slovakia a. s. (1)
 
@@ -1290,9 +1265,9 @@ Haszno Score: **70**/100
 
 ## Cisco (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [High Touch Engineer](https://haszno.com/hu/allasok/kulso/763048) – Germany · **77**
+- [High Touch Engineer](https://haszno.com/hu/allasok/kulso/763048) – Germany · **72**
 
 ## Clarius Group (1)
 
@@ -1352,14 +1327,10 @@ Haszno Score: **72**/100
 - [Senior Software Engineer, North Foundation](https://haszno.com/hu/allasok/kulso/675364) – Berlin · **71**
 - [Senior Field Marketing Manager, EMEA &amp; UK](https://haszno.com/hu/allasok/kulso/675363) – Germany · **73**
 
-## Collaboration Betters The World GmbH (19)
+## Collaboration Betters The World GmbH (15)
 
 Haszno Score: **79**/100
 
-- [AI-Native Product Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/609292) – Berlin · **79**
-- [AI-Native Product Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/609290) – Munich · **79**
-- [Java Fullstack Developer – Camunda (m/w/d)](https://haszno.com/hu/allasok/kulso/609289) – Frankfurt am Main · **79**
-- [Java Fullstack Developer – Camunda (m/w/d)](https://haszno.com/hu/allasok/kulso/609285) – Munich · **79**
 - [Senior DevOps Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/609278) – Munich · **81**
 - [Senior DevOps Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/609276) – Berlin · **81**
 - [Java Developer (m/w/d)](https://haszno.com/hu/allasok/kulso/609275) – Berlin · **79**
@@ -1400,12 +1371,6 @@ Haszno Score: **80**/100
 
 - [Fonds-Daten Analyst / Investor Reporting](https://haszno.com/hu/allasok/kulso/782712) – Frankfurt am Main · **82**
 - [Senior Investor Reporting Fund Industry](https://haszno.com/hu/allasok/kulso/731930) – Munich · **77**
-
-## CONLAB GmbH (1)
-
-Haszno Score: **73**/100
-
-- [Selbstständige Unternehmensberater (m/w/d)](https://haszno.com/hu/allasok/kulso/622379) – Germany · **73**
 
 ## ConMendo GmbH (2)
 
@@ -1482,12 +1447,11 @@ Haszno Score: **75**/100
 
 - [Senior Development Manager](https://haszno.com/hu/allasok/kulso/783867) – Frankfurt · **75**
 
-## CUJU (2)
+## CUJU (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
 - [Marketing Planning &amp; Operations Manager (m/w/d)](https://haszno.com/hu/allasok/kulso/788225) – Hamburg · **74**
-- [Head of Finance/ Senior Manager Finance &amp; Special Projects (m/w/d)](https://haszno.com/hu/allasok/kulso/609312) – Munich · **69**
 
 ## Culligan (1)
 
@@ -1495,12 +1459,11 @@ Haszno Score: **65**/100
 
 - [Senior Key Account Sales Tender Manager (m/w/d) Bundesweit](https://haszno.com/hu/allasok/kulso/637974) – Germany · **65**
 
-## CUREosity GmbH (2)
+## CUREosity GmbH (1)
 
 Haszno Score: **76**/100
 
 - [Lead - Sales Development Representative (m/w/d) - 100% remote innerhalb Deutschl](https://haszno.com/hu/allasok/kulso/631262) – Germany · **76**
-- [Sales Development Representative (m/w/d) \| B2B Vertrieb - 100% remote innerhalb](https://haszno.com/hu/allasok/kulso/622452) – Germany · **76**
 
 ## CURRENTA GRUPPE (3)
 
@@ -1875,12 +1838,6 @@ Haszno Score: **80**/100
 - [Management Consultant - Manager/Senior Manager - Berlin](https://haszno.com/hu/allasok/kulso/783866) – Berlin · **80**
 - [Management Consultant - Manager/Senior Manager - Frankfurt](https://haszno.com/hu/allasok/kulso/783865) – Frankfurt · **80**
 - [Management Consultant - Manager/Senior Manager - Munich](https://haszno.com/hu/allasok/kulso/783864) – Munich · **80**
-
-## Effizienzpioniere GmbH (1)
-
-Haszno Score: **72**/100
-
-- [Teamleitung Operations (m/w/d) im Energie-Scale-up](https://haszno.com/hu/allasok/kulso/609308) – Stuttgart · **72**
 
 ## ehotel AG (2)
 
@@ -2464,12 +2421,6 @@ Haszno Score: **75**/100
 - [Referent Produkt- und Marktentwicklung (m/w/d)](https://haszno.com/hu/allasok/kulso/643105) – Frankfurt am Main · **75**
 - [Head of Produkt- und Marktentwicklung Bestandsgeschäft (m/w/d)](https://haszno.com/hu/allasok/kulso/637827) – Frankfurt am Main · **75**
 
-## Germany1 (1)
-
-Haszno Score: **62**/100
-
-- [Principal Consultant - Endur Technical](https://haszno.com/hu/allasok/kulso/609317) – Germany · **62**
-
 ## GETHR (1)
 
 Haszno Score: **66**/100
@@ -2731,9 +2682,9 @@ Haszno Score: **82**/100
 
 ## HERO Software (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Account Executive (m/d/w)](https://haszno.com/hu/allasok/kulso/763067) – Germany · **70**
+- [Account Executive (m/d/w)](https://haszno.com/hu/allasok/kulso/763067) – Germany · **65**
 
 ## hey contact heroes GmbH (4)
 
@@ -2849,9 +2800,9 @@ Haszno Score: **76**/100
 
 ## HyPlus Technology GmbH (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [(Senior) DevOps Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/763009) – Germany · **81**
+- [(Senior) DevOps Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/763009) – Germany · **76**
 
 ## Hypofriend GmbH (4)
 
@@ -3460,12 +3411,6 @@ Haszno Score: **67**/100
 - [Senior SEA Manager – Paid Search (w/m/d)](https://haszno.com/hu/allasok/kulso/657224) – Berlin · **67**
 - [Senior SEO &amp; GEO Manager (w/m/d)](https://haszno.com/hu/allasok/kulso/657223) – Berlin · **67**
 
-## Little Dot Studios Deutschland (1)
-
-Haszno Score: **64**/100
-
-- [Marketing Manager (m/w/d) – Teilzeit (30 Std./Woche)](https://haszno.com/hu/allasok/kulso/609295) – Munich · **64**
-
 ## logistik-consultants.de \| Baykolog GmbH (1)
 
 Haszno Score: **79**/100
@@ -3780,12 +3725,6 @@ Haszno Score: **81**/100
 - [Lead Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/782674) – Augsburg · **82**
 - [Werkstudent\:in Marketing (m/w/d)](https://haszno.com/hu/allasok/kulso/782673) – Augsburg · **80**
 
-## Miss Germany Studios GmbH &amp; Co. KG (1)
-
-Haszno Score: **72**/100
-
-- [Junior Content Creation (all genders)](https://haszno.com/hu/allasok/kulso/609287) – Düsseldorf · **72**
-
 ## Mistral.ai (1)
 
 Haszno Score: **66**/100
@@ -3803,12 +3742,6 @@ Haszno Score: **64**/100
 Haszno Score: **73**/100
 
 - [Sales Development Representative](https://haszno.com/hu/allasok/kulso/657388) – Germany · **73**
-
-## Moby Digg GmbH (1)
-
-Haszno Score: **76**/100
-
-- [Senior Projektmanager\*in (f/m/d)](https://haszno.com/hu/allasok/kulso/609283) – Munich · **76**
 
 ## mod-Personaldienstleistungen GmbH &amp; Co. KG (4)
 
@@ -4146,12 +4079,6 @@ Haszno Score: **73**/100
 
 - [Steuerfachwirt / Steuerfachangestellte (m/w/d) für KI und Automatisierung](https://haszno.com/hu/allasok/kulso/782707) – Hamburg · **73**
 
-## NFON (1)
-
-Haszno Score: **73**/100
-
-- [Vice President Marketing (all genders)](https://haszno.com/hu/allasok/kulso/609309) – Munich · **73**
-
 ## Nhas City Chicken (1993) (2)
 
 Haszno Score: **67**/100
@@ -4167,9 +4094,9 @@ Haszno Score: **77**/100
 
 ## NinjaOne (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Support Engineer Level 3 - MDM](https://haszno.com/hu/allasok/kulso/763028) – Germany · **73**
+- [Support Engineer Level 3 - MDM](https://haszno.com/hu/allasok/kulso/763028) – Germany · **68**
 
 ## NOA Health (1)
 
@@ -4323,17 +4250,17 @@ Haszno Score: **80**/100
 
 ## Ostrom (2)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [C&amp;I Sales Lead (Commercial &amp; Industrial Energy)](https://haszno.com/hu/allasok/kulso/742746) – Berlin / Remote · **76**
-- [(Junior) Growth Associate](https://haszno.com/hu/allasok/kulso/742745) – Berlin / Remote · **76**
+- [C&amp;I Sales Lead (Commercial &amp; Industrial Energy)](https://haszno.com/hu/allasok/kulso/742746) – Berlin / Remote · **71**
+- [(Junior) Growth Associate](https://haszno.com/hu/allasok/kulso/742745) – Berlin / Remote · **71**
 
 ## OXG Glasfaser GmbH (3)
 
-Haszno Score: **86**/100
+Haszno Score: **84**/100
 
 - [Senior Cloud Solution Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/777945) – Germany · **88**
-- [Cloud Solution Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/763011) – Germany · **88**
+- [Cloud Solution Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/763011) – Germany · **83**
 - [Projektmanager Process Enablement (m/w/d)](https://haszno.com/hu/allasok/kulso/680066) – Germany · **81**
 
 ## P&amp;P Construction s.r.o. (6)
@@ -4377,12 +4304,6 @@ Haszno Score: **75**/100
 
 - [Senior Director, Channel Sales DACH](https://haszno.com/hu/allasok/kulso/747683) – Germany · **75**
 - [Regional Sales Manager, Engaged](https://haszno.com/hu/allasok/kulso/738327) – Germany · **75**
-
-## Papke Consulting GmbH (1)
-
-Haszno Score: **72**/100
-
-- [Growth Marketing Manager (m/w/d)](https://haszno.com/hu/allasok/kulso/609313) – Münster · **72**
 
 ## Parloa (6)
 
@@ -4437,9 +4358,9 @@ Haszno Score: **74**/100
 
 ## Pennylane (4)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
-- [Account Executive – Steuerkanzleien (m/w/d) \| B2B SaaS Fintech, Berlin](https://haszno.com/hu/allasok/kulso/742744) – Berlin Office · **78**
+- [Account Executive – Steuerkanzleien (m/w/d) \| B2B SaaS Fintech, Berlin](https://haszno.com/hu/allasok/kulso/742744) – Berlin Office · **73**
 - [Account Executive – Steuerkanzleien (m/w/d) \| Remote, Deutschland](https://haszno.com/hu/allasok/kulso/742743) – Germany (remote) · **78**
 - [Account Executive – Steuerkanzleien (m/w/d) \| Field Sales NRW, Düsseldorf](https://haszno.com/hu/allasok/kulso/742742) – Düsseldorf · **78**
 - [Account Executive – Steuerkanzleien (m/w/d) \| Field Sales Bayern, München](https://haszno.com/hu/allasok/kulso/742741) – München · **78**
@@ -4679,12 +4600,11 @@ Haszno Score: **77**/100
 
 - [Werkstudent (m/w/d) Customer Success &amp; Growth](https://haszno.com/hu/allasok/kulso/757459) – Kiel · **77**
 
-## qinX (2)
+## qinX (1)
 
 Haszno Score: **68**/100
 
 - [AI Solution Lead (m/w/d)](https://haszno.com/hu/allasok/kulso/626844) – Germany · **68**
-- [Lösungsarchitekt (m/w/d)](https://haszno.com/hu/allasok/kulso/622494) – Germany · **68**
 
 ## Qonto (5)
 
@@ -4708,7 +4628,7 @@ Haszno Score: **74**/100
 
 - [Enterprise Account Executive, DACH](https://haszno.com/hu/allasok/kulso/674876) – Germany · remote · **74**
 
-## Quantum-Systems GmbH (20)
+## Quantum-Systems GmbH (19)
 
 Haszno Score: **83**/100
 
@@ -4731,7 +4651,6 @@ Haszno Score: **83**/100
 - [Data &amp; Process Expert – Operational Excellence (m/w/d)](https://haszno.com/hu/allasok/kulso/630981) – Gilching, Bayern, Germany · **70**
 - [Working Student Content &amp; Media Production (m/f/d)](https://haszno.com/hu/allasok/kulso/630980) – Gilching, Bayern, Germany · **75**
 - [Senior FP&amp;A Controller (m/f/d)](https://haszno.com/hu/allasok/kulso/630979) – Gilching, Bayern, Germany · **83**
-- [Training Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/551552) – Germany · **73**
 
 ## Quibiq (1)
 
@@ -5048,9 +4967,9 @@ Haszno Score: **70**/100
 
 ## Sanity (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Senior Solution Architect (German speaking)](https://haszno.com/hu/allasok/kulso/742747) – Remote in Germany · **78**
+- [Senior Solution Architect (German speaking)](https://haszno.com/hu/allasok/kulso/742747) – Remote in Germany · **73**
 
 ## Santana Consulting GmbH (1)
 
@@ -5117,16 +5036,13 @@ Haszno Score: **70**/100
 - [Tech Lead](https://haszno.com/hu/allasok/kulso/738185) – Remote - Munich · **69**
 - [Customer Success Team Lead (German-speaking)](https://haszno.com/hu/allasok/kulso/679818) – Remote - Germany · **71**
 
-## Sectionheroes (6)
+## Sectionheroes (3)
 
 Haszno Score: **72**/100
 
 - [UX/UI Designer (m/w/d) – E-Commerce &amp; CRO](https://haszno.com/hu/allasok/kulso/697424) – Germany · **72**
 - [Mediengestalter (m/w/d) – Webdesign &amp; E-Commerce](https://haszno.com/hu/allasok/kulso/697418) – Germany · **72**
 - [E-Commerce Manager (m/w/d) – Schwerpunkt Design &amp; CRO](https://haszno.com/hu/allasok/kulso/697411) – Germany · **72**
-- [E-Commerce Manager (m/w/d) – Schwerpunkt Design &amp; CRO](https://haszno.com/hu/allasok/kulso/609305) – Berlin, Remote · **71**
-- [Mediengestalter (m/w/d) – Webdesign &amp; E-Commerce](https://haszno.com/hu/allasok/kulso/609304) – Berlin, Remote · **71**
-- [UX/UI Designer (m/w/d) – E-Commerce &amp; CRO](https://haszno.com/hu/allasok/kulso/609303) – Berlin, Remote · **71**
 
 ## secupay AG (1)
 
@@ -5182,12 +5098,6 @@ Haszno Score: **76**/100
 Haszno Score: **77**/100
 
 - [Director - TikTok Shop (Social Commerce) DACH (m/f/d)](https://haszno.com/hu/allasok/kulso/771384) – Frankfurt am Main · **77**
-
-## Sharpist GmbH (1)
-
-Haszno Score: **78**/100
-
-- [Senior HR Generalist - fixed term 15 months (f/m/x)](https://haszno.com/hu/allasok/kulso/609300) – Berlin · **78**
 
 ## Shiftmove (1)
 
@@ -5248,7 +5158,7 @@ Haszno Score: **81**/100
 - [Sales Manager (m/w/d) 100 % Remote](https://haszno.com/hu/allasok/kulso/793570) – Germany · **85**
 - [Remote Sales Manager B2B (m/w/d) \| 100% Homeoffice](https://haszno.com/hu/allasok/kulso/793565) – Germany · **85**
 - [100% Homeoffice - Tele Sales Manager\*in (m/w/d)](https://haszno.com/hu/allasok/kulso/793564) – Germany · **85**
-- [Tele Sales Manager B2B (m/w/d) \| 100 % Remote](https://haszno.com/hu/allasok/kulso/763117) – Germany · **85**
+- [Tele Sales Manager B2B (m/w/d) \| 100 % Remote](https://haszno.com/hu/allasok/kulso/763117) – Germany · **80**
 - [Sales Consultant (m/w/d) 100 % Remote](https://haszno.com/hu/allasok/kulso/738427) – Germany · **80**
 - [Sales Manager (m/w/d) 100 % Remote](https://haszno.com/hu/allasok/kulso/680150) – Germany · **78**
 - [100% Homeoffice - Tele Sales Manager\*in (m/w/d)](https://haszno.com/hu/allasok/kulso/680148) – Germany · **78**
@@ -5266,7 +5176,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **75**/100
 
-- [Account Manager](https://haszno.com/hu/allasok/kulso/817736) – Germany · **75** · 🆕
+- [Account Manager](https://haszno.com/hu/allasok/kulso/817736) – Germany · **75**
 
 ## SK Consult Hannover GmbH (1)
 
@@ -5292,7 +5202,7 @@ Haszno Score: **71**/100
 
 - [Microsoft Copilot Studio und AI Solutions Consultant (m/w/d)](https://haszno.com/hu/allasok/kulso/767145) – Hamburg · **71**
 
-## Skdse (14)
+## Skdse (13)
 
 Haszno Score: **75**/100
 
@@ -5309,7 +5219,6 @@ Haszno Score: **75**/100
 - [Senior Flight Dynamics Engineer (All Genders)](https://haszno.com/hu/allasok/kulso/657219) – Munich, Bavaria · **71**
 - [Senior Radar Signal Processing Engineer (All Genders)](https://haszno.com/hu/allasok/kulso/657218) – Berlin; Munich, Bavaria · **69**
 - [Software Flight Test Engineer (All Genders)](https://haszno.com/hu/allasok/kulso/657217) – Berlin · **69**
-- [Project Management (PMO) Intern / Working Student (All Genders)](https://haszno.com/hu/allasok/kulso/609320) – Munich, Bavaria · **75**
 
 ## Skillbourg (2)
 
@@ -5513,7 +5422,7 @@ Haszno Score: **70**/100
 - [Senior Enterprise Learning Specialist (w/m/d)](https://haszno.com/hu/allasok/kulso/626652) – Berlin · **69**
 - [Senior Freelancer Manager (w/m/d)](https://haszno.com/hu/allasok/kulso/626651) – Berlin · **69**
 
-## STACKIT (59)
+## STACKIT (58)
 
 Haszno Score: **72**/100
 
@@ -5526,11 +5435,11 @@ Haszno Score: **72**/100
 - [Junior Einkäufer Beschaffung international - Automation &amp;…](https://haszno.com/hu/allasok/kulso/763328) – Germania · **76**
 - [Junior Einkäufer Beschaffung international -…](https://haszno.com/hu/allasok/kulso/763327) – Germania · **76**
 - [Sicherheitsmitarbeiter für Objektschutz (m/w/d)](https://haszno.com/hu/allasok/kulso/763326) – Germania · **76**
-- [Werkstudent Event Support Backoffice (m/w/d)](https://haszno.com/hu/allasok/kulso/710110) – Germania · **74**
-- [Werkstudent Event Service &amp; Support (m/w/d)](https://haszno.com/hu/allasok/kulso/708877) – Germania · **74**
-- [Werkstudent HR Systems &amp; People Operations (m/w/d)](https://haszno.com/hu/allasok/kulso/708876) – Germania · **74**
-- [Werkstudent - Digitalisierung, Prozesse &amp; Global Services…](https://haszno.com/hu/allasok/kulso/708875) – Germania · **74**
-- [Werkstudent Bau am Bildungscampus Heilbronn (m/w/d)](https://haszno.com/hu/allasok/kulso/708874) – Germania · **74**
+- [Werkstudent Event Support Backoffice (m/w/d)](https://haszno.com/hu/allasok/kulso/710110) – Germania · **71**
+- [Werkstudent Event Service &amp; Support (m/w/d)](https://haszno.com/hu/allasok/kulso/708877) – Germania · **71**
+- [Werkstudent HR Systems &amp; People Operations (m/w/d)](https://haszno.com/hu/allasok/kulso/708876) – Germania · **71**
+- [Werkstudent - Digitalisierung, Prozesse &amp; Global Services…](https://haszno.com/hu/allasok/kulso/708875) – Germania · **71**
+- [Werkstudent Bau am Bildungscampus Heilbronn (m/w/d)](https://haszno.com/hu/allasok/kulso/708874) – Germania · **71**
 - [Visitor Experience &amp; Tour Manager (m/w/d) - Fokus KI &amp;…](https://haszno.com/hu/allasok/kulso/686456) – Germania · **76**
 - [Experte für Gebäudeautomation (m/w/d)](https://haszno.com/hu/allasok/kulso/645447) – Germania · **74**
 - [Schadenmanager / Claims Manager Regress (m/w/d)](https://haszno.com/hu/allasok/kulso/645444) – Germania · **74**
@@ -5546,7 +5455,6 @@ Haszno Score: **72**/100
 - [Senior Professional M&amp;A / Market Intelligence (m/w/d)](https://haszno.com/hu/allasok/kulso/623139) – Germania · **74**
 - [Sicherheitsmitarbeiter Notruf- und Serviceleitstelle (m/w/d)](https://haszno.com/hu/allasok/kulso/623137) – Germania · **74**
 - [Werkstudent Risikomanagement (m/w/d)](https://haszno.com/hu/allasok/kulso/623136) – Germania · **74**
-- [Junior Einkäufer Beschaffung International - Logistik- &amp;…](https://haszno.com/hu/allasok/kulso/621984) – Germania · **61**
 - [Mitarbeiter Beschaffung international - IT (m/w/d)](https://haszno.com/hu/allasok/kulso/621983) – Germania · **66**
 - [Strategischer Einkäufer Beschaffung International -…](https://haszno.com/hu/allasok/kulso/621982) – Germania · **71**
 - [HR Systems &amp; Process Specialist - Fokus ServiceNow (m/w/d)](https://haszno.com/hu/allasok/kulso/619000) – Germania · **71**
@@ -5671,13 +5579,6 @@ Haszno Score: **71**/100
 Haszno Score: **64**/100
 
 - [Visiting Founders Associate - Marketing (m/w/d)](https://haszno.com/hu/allasok/kulso/622240) – Berlin · **64**
-
-## Superchat (2)
-
-Haszno Score: **68**/100
-
-- [(Senior) Account Executive SMB \| DACH Market (m/w/d)](https://haszno.com/hu/allasok/kulso/609315) – Berlin, Berlin · **67**
-- [Senior Talent Acquisition Partner (m/w/d)](https://haszno.com/hu/allasok/kulso/609314) – Berlin, Berlin · **69**
 
 ## Superhuman (2)
 
@@ -6113,12 +6014,6 @@ Haszno Score: **68**/100
 - [Founders Associate (w/m/d)](https://haszno.com/hu/allasok/kulso/637789) – Munich · **67**
 - [Senior Security Engineer (w/m/d)](https://haszno.com/hu/allasok/kulso/637786) – Berlin · **69**
 
-## Vamo (1)
-
-Haszno Score: **65**/100
-
-- [Junior Pre-Sales Manager (m/w/d) \| Dein Karrierestart in der Wärmewende](https://haszno.com/hu/allasok/kulso/622434) – Germany · **65**
-
 ## VanSprint (1)
 
 Haszno Score: **71**/100
@@ -6314,13 +6209,6 @@ Haszno Score: **70**/100
 Haszno Score: **66**/100
 
 - [IT-Spezialist/in als Werkstudent/in – Transformationsprojekt Buchhaltung (w/m/d)](https://haszno.com/hu/allasok/kulso/622224) – Cologne · **66**
-
-## WEBUILDAI GmbH (2)
-
-Haszno Score: **79**/100
-
-- [Projektmanager\:in &amp; Business Analyst (w/d/m)](https://haszno.com/hu/allasok/kulso/609282) – Cologne · **79**
-- [Service Designer\:in (w/d/m)](https://haszno.com/hu/allasok/kulso/609281) – Cologne · **79**
 
 ## Weekday 1 (2)
 

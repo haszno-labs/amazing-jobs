@@ -1,12 +1,8 @@
 # Cyprus – Ciprus
 
-12 open jobs · 8 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
+11 open jobs · 7 companies · Haszno Score 77/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Lead PHP Engineer](https://haszno.com/hu/allasok/kulso/817659) – SIGL\:IO – Cyprus · **70** · 🆕
 
 ## Agentúra PRO-STAFF s.r.o. (1)
 
@@ -25,12 +21,6 @@ Haszno Score: **70**/100
 Haszno Score: **66**/100
 
 - [Senior Weapon Concept Artist](https://haszno.com/hu/allasok/kulso/591157) – Cyprus · remote · **66**
-
-## Mayflower (1)
-
-Haszno Score: **65**/100
-
-- [Moderation Specialist](https://haszno.com/hu/allasok/kulso/622486) – Cyprus · **65**
 
 ## Ruby Labs (1)
 
@@ -52,7 +42,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **70**/100
 
-- [Lead PHP Engineer](https://haszno.com/hu/allasok/kulso/817659) – Cyprus · **70** · 🆕
+- [Lead PHP Engineer](https://haszno.com/hu/allasok/kulso/817659) – Cyprus · **70**
 
 ## T.F.Z Zensation Spa and Wellness Ltd (1)
 

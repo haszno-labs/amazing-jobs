@@ -1,15 +1,14 @@
 # Colombia – Kolumbia
 
-99 open jobs · 53 companies · Haszno Score 70/100 · 🆕 4 new in 24 h
+98 open jobs · 52 companies · Haszno Score 70/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Senior Product Manager (Part-Time)](https://haszno.com/hu/allasok/kulso/822579) – Applaudo – Colombia · **77** · 🆕
 - [Community Manager](https://haszno.com/hu/allasok/kulso/822652) – Hook + Ladder Digital – Colombia · **70** · 🆕
 - [Country Manager, North LATAM, Central America, Caribbean](https://haszno.com/hu/allasok/kulso/822697) – Check Point Software – Colombia · **77** · 🆕
-- [Travel customer representative](https://haszno.com/hu/allasok/kulso/817693) – Getaway Travel Agency – Colombia · **77** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -19,9 +18,9 @@ Haszno Score: **81**/100
 
 ## Abbott (2)
 
-Haszno Score: **69**/100
+Haszno Score: **66**/100
 
-- [ESPECIALISTA DE SOPORTE CLINICO](https://haszno.com/hu/allasok/kulso/763108) – Colombia · **67**
+- [ESPECIALISTA DE SOPORTE CLINICO](https://haszno.com/hu/allasok/kulso/763108) – Colombia · **62**
 - [Strategic Account Manager](https://haszno.com/hu/allasok/kulso/675679) – Colombia · **70**
 
 ## Applaudo (3)
@@ -113,7 +112,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **77**/100
 
-- [Travel customer representative](https://haszno.com/hu/allasok/kulso/817693) – Colombia · **77** · 🆕
+- [Travel customer representative](https://haszno.com/hu/allasok/kulso/817693) – Colombia · **77**
 
 ## GoFasti (1)
 
@@ -268,12 +267,6 @@ Haszno Score: **71**/100
 Haszno Score: **65**/100
 
 - [Healthcare Compliance Onboarding Specialist](https://haszno.com/hu/allasok/kulso/684401) – Colombia · **65**
-
-## Softtek (1)
-
-Haszno Score: **70**/100
-
-- [Automated Tester Pr](https://haszno.com/hu/allasok/kulso/622485) – Colombia · **70**
 
 ## Stefanini (1)
 

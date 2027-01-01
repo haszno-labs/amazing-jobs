@@ -1,14 +1,13 @@
 # Egypt – Egyiptom
 
-29 open jobs · 21 companies · Haszno Score 71/100 · 🆕 3 new in 24 h
+29 open jobs · 21 companies · Haszno Score 70/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Senior Data Engineer - 3-months Contract](https://haszno.com/hu/allasok/kulso/831842) – COGNNA – Egypt · **73** · 🆕
 - [Staff AI Engineer](https://haszno.com/hu/allasok/kulso/821796) – COGNNA – Egypt · **54** · 🆕
-- [Spanish Business Development Executive (US market)](https://haszno.com/hu/allasok/kulso/817645) – Future Group – Egypt · **78** · 🆕
 
 ## Abbott (1)
 
@@ -67,7 +66,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **78**/100
 
-- [Spanish Business Development Executive (US market)](https://haszno.com/hu/allasok/kulso/817645) – Egypt · **78** · 🆕
+- [Spanish Business Development Executive (US market)](https://haszno.com/hu/allasok/kulso/817645) – Egypt · **78**
 
 ## GamaLearn (1)
 
@@ -83,9 +82,9 @@ Haszno Score: **77**/100
 
 ## Lamdax (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Marketing Specialist](https://haszno.com/hu/allasok/kulso/763016) – Egypt · **70**
+- [Marketing Specialist](https://haszno.com/hu/allasok/kulso/763016) – Egypt · **65**
 
 ## Mozn (1)
 

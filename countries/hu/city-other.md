@@ -93,8 +93,8 @@
 - [2. Üzletvezető-helyettes- Baja Szegedi út 64. (8 órás munkarend)](https://haszno.com/hu/allasok/kulso/814955) – Lidl – Baja · **84**
 - [Bolti dolgozó-Baja Szegedi út 64. (6,7 órás munkarend)](https://haszno.com/hu/allasok/kulso/814954) – Lidl – Baja · **84**
 - [Bankfióki gyakornok](https://haszno.com/hu/allasok/kulso/787144) – Prodiák Iskolaszövetkezet – Baja · **92**
-- [gazdasági ügyintéző](https://haszno.com/hu/allasok/kulso/686356) – Bajai Szakképzési Centrum – Baja · **74**
-- [munkaügyi ügyintéző](https://haszno.com/hu/allasok/kulso/686354) – Bajai Szakképzési Centrum – Baja · **76**
+- [gazdasági ügyintéző](https://haszno.com/hu/allasok/kulso/686356) – Bajai Szakképzési Centrum – Baja · **69**
+- [munkaügyi ügyintéző](https://haszno.com/hu/allasok/kulso/686354) – Bajai Szakképzési Centrum – Baja · **71**
 - [Területi fiókegység vezető - Baja](https://haszno.com/hu/allasok/kulso/475722) – Mbh Bank Nyrt. – Baja · **80**
 - [HR generalista](https://haszno.com/hu/allasok/kulso/400878) – Sugo Food Kft. – Baja · **70**
 - [Termékmenedzser](https://haszno.com/hu/allasok/kulso/324387) – Biokopri Kft. – Baja · **75**
@@ -922,7 +922,7 @@
 
 ## Herceghalom (1)
 
-- [Autóbuszvezető (tanfolyamos)](https://haszno.com/hu/allasok/kulso/761061) – MÁV Felépítménykarbantartó és Gépjavító Kft. – Herceghalom · **90**
+- [Autóbuszvezető (tanfolyamos)](https://haszno.com/hu/allasok/kulso/761061) – MÁV Felépítménykarbantartó és Gépjavító Kft. – Herceghalom · **85**
 
 ## Heréd (1)
 
@@ -1168,7 +1168,7 @@
 - [Gyorséttermi mosogató diákmunka a KFC-ben - Kisvárda](https://haszno.com/hu/allasok/kulso/832621) – Mads Marton Aron Iskolaszövetkezet – Kisvarda · **85** · 🆕
 - [Raktározás, értékesítés – Kisvárda](https://haszno.com/hu/allasok/kulso/803289) – Szilvasi Trader Kft. – Kisvarda · **78**
 - [Alkatrészellenőr](https://haszno.com/hu/allasok/kulso/781692) – Aero Space Power Kft. – Kisvarda · **83**
-- [jegyző](https://haszno.com/hu/allasok/kulso/754815) – Kisvárdai Polgármesteri Hivatal – Kisvárda · **85**
+- [jegyző](https://haszno.com/hu/allasok/kulso/754815) – Kisvárdai Polgármesteri Hivatal – Kisvárda · **80**
 - [vágóhídi hatósági állatorvos](https://haszno.com/hu/allasok/kulso/723666) – Szabolcs-Szatmár-Bereg Megyei Kormányhivatal – Kisvárda · **80**
 - [Műszakvezető](https://haszno.com/hu/allasok/kulso/641875) – Aero Space Power Kft. – Kisvarda · **76**
 - [Főigazgató](https://haszno.com/hu/allasok/kulso/650842) – Kisvardai Szakkepzesi Centrum – Kisvarda · **73**
@@ -1204,11 +1204,11 @@
 
 ## Köröm (5)
 
-- [Kémia-fizika szakos tanár](https://haszno.com/hu/allasok/kulso/761056) – Szent II. János Pál Katolikus Általános Iskola – Köröm · **78**
-- [Matematika szakos tanár](https://haszno.com/hu/allasok/kulso/758021) – Szent II. János Pál Katolikus Általános Iskola – Köröm · **78**
-- [Tanító](https://haszno.com/hu/allasok/kulso/758017) – Szent II. János Pál Katolikus Általános Iskola – Köröm · **88**
+- [Kémia-fizika szakos tanár](https://haszno.com/hu/allasok/kulso/761056) – Szent II. János Pál Katolikus Általános Iskola – Köröm · **73**
+- [Matematika szakos tanár](https://haszno.com/hu/allasok/kulso/758021) – Szent II. János Pál Katolikus Általános Iskola – Köröm · **73**
+- [Tanító](https://haszno.com/hu/allasok/kulso/758017) – Szent II. János Pál Katolikus Általános Iskola – Köröm · **83**
 - [Digitális kultúra - bármely szakos tanár](https://haszno.com/hu/allasok/kulso/758012) – Szent II. János Pál Katolikus Általános Iskola – Köröm · **88**
-- [Óvoda igazgató](https://haszno.com/hu/allasok/kulso/754807) – KÖRÖM KÖZSÉG ÖNKORMÁNYZATA – Köröm · **83**
+- [Óvoda igazgató](https://haszno.com/hu/allasok/kulso/754807) – KÖRÖM KÖZSÉG ÖNKORMÁNYZATA – Köröm · **78**
 
 ## Körösladány (1)
 
@@ -1276,7 +1276,7 @@
 - [Főkönyvelő és pénzügyi vezető](https://haszno.com/hu/allasok/kulso/769811) – Galla és Társa Kereskedohaz Zrt. – Makó · **78**
 - [Szerelő](https://haszno.com/hu/allasok/kulso/750294) – Hydromax Hungaria Korlátolt Felelősségű Társaság – Makó · **73**
 - [Telefonos értékesítő](https://haszno.com/hu/allasok/kulso/754787) – Galla és Társa Kereskedohaz Zrt. – Makó · **85**
-- [osztályvezető](https://haszno.com/hu/allasok/kulso/716622) – Csongrád-Csanád Megyei Kormányhivatal – Makó · **86**
+- [osztályvezető](https://haszno.com/hu/allasok/kulso/716622) – Csongrád-Csanád Megyei Kormányhivatal – Makó · **81**
 - [Raktáros](https://haszno.com/hu/allasok/kulso/702959) – Givaudan – Makó · **82**
 - [Turisztikai referens és Marketing manager](https://haszno.com/hu/allasok/kulso/383976) – Makoi Szolgáltató Nonprofit Zrt. – Makó · **75**
 
@@ -1366,7 +1366,7 @@
 ## Monor (4)
 
 - [Konyhai kisegítő](https://haszno.com/hu/allasok/kulso/832583) – Lirego Kft. – Monor · **78** · 🆕
-- [Szervizmester](https://haszno.com/hu/allasok/kulso/761060) – MÁV Felépítménykarbantartó és Gépjavító Kft. – Monor · **92**
+- [Szervizmester](https://haszno.com/hu/allasok/kulso/761060) – MÁV Felépítménykarbantartó és Gépjavító Kft. – Monor · **87**
 - [Postai ügyfélszolgálati ügyintéző/Kiosztó-leszámoló-rovatoló](https://haszno.com/hu/allasok/kulso/650874) – Magyar Posta Zrt. – Monor · **78**
 - [közterület-felügyelő](https://haszno.com/hu/allasok/kulso/659303) – Monori Polgármesteri Hivatal – Monor · **80**
 
@@ -1813,7 +1813,7 @@
 
 ## Szákszend (1)
 
-- [rendszergazda](https://haszno.com/hu/allasok/kulso/754817) – Tatabányai Tankerületi Központ – Szákszend · **70**
+- [rendszergazda](https://haszno.com/hu/allasok/kulso/754817) – Tatabányai Tankerületi Központ – Szákszend · **65**
 
 ## Szany (1)
 
@@ -1964,7 +1964,7 @@
 
 - [Árufeltöltő és áruösszekészítő diákmunka Tatán (WHC022570)](https://haszno.com/hu/allasok/kulso/821247) – WHC Diák Iskolaszövetkezet – Tata · **90**
 - [Fejlesztőmérnök](https://haszno.com/hu/allasok/kulso/703590) – Ifk Ampron Kft. – Tata · **78**
-- [pedagógiai asszisztens](https://haszno.com/hu/allasok/kulso/686355) – Tatabányai Tankerületi Központ – Tata · **78**
+- [pedagógiai asszisztens](https://haszno.com/hu/allasok/kulso/686355) – Tatabányai Tankerületi Központ – Tata · **73**
 - [gyógypedagógus](https://haszno.com/hu/allasok/kulso/710021) – Tatabányai Tankerületi Központ – Tata · **63**
 - [CNC gépkezelő](https://haszno.com/hu/allasok/kulso/629754) – Fogaskerekgyar Kft. – Tata · **73**
 - [Raktáros](https://haszno.com/hu/allasok/kulso/475862) – Ifk Ampron Kft. – Tata · **73**

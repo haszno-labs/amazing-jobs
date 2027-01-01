@@ -2711,9 +2711,9 @@ Haszno Score: **53**/100
 
 ## Concentrix (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Poradca zákazníckej podpory s maďarčinou a slovenčinou alebo angličtinou](https://haszno.com/hu/allasok/kulso/762801) – Slovakia · **70**
+- [Poradca zákazníckej podpory s maďarčinou a slovenčinou alebo angličtinou](https://haszno.com/hu/allasok/kulso/762801) – Slovakia · **65**
 
 ## CONFED SLOVAKIA s.r.o. (1)
 

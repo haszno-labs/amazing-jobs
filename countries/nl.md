@@ -1,6 +1,6 @@
 # Netherlands – Hollandia
 
-184 open jobs · 70 companies · Haszno Score 73/100 · 🆕 7 new in 24 h
+182 open jobs · 68 companies · Haszno Score 73/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -69,9 +69,9 @@ Haszno Score: **74**/100
 
 ## Autodesk (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Sr. Account Executive, Expansion (Netherlands) \[Supplemental\]](https://haszno.com/hu/allasok/kulso/763154) – Netherlands · **75**
+- [Sr. Account Executive, Expansion (Netherlands) \[Supplemental\]](https://haszno.com/hu/allasok/kulso/763154) – Netherlands · **70**
 
 ## Beyond (1)
 
@@ -422,12 +422,6 @@ Haszno Score: **71**/100
 
 - [Community Manager, Dutch Speaking (Contract)](https://haszno.com/hu/allasok/kulso/533177) – Netherlands · remote · **71**
 
-## ReliaQuest (1)
-
-Haszno Score: **68**/100
-
-- [Account Executive - Benelux](https://haszno.com/hu/allasok/kulso/622511) – Netherlands · **68**
-
 ## Sagius Uitzenders BV (3)
 
 Haszno Score: **70**/100
@@ -511,12 +505,6 @@ Haszno Score: **73**/100
 Haszno Score: **73**/100
 
 - [Sr. Sales Systems Engineer](https://haszno.com/hu/allasok/kulso/524890) – Netherlands · remote · **73**
-
-## VluchtelingenWerk \| Vrijwilligers (1)
-
-Haszno Score: **65**/100
-
-- [Begeleider gezinshereniging en verblijfsdocumenten Noordwijk](https://haszno.com/hu/allasok/kulso/622427) – Netherlands · **65**
 
 ## VM Recruitment s.r.o. (6)
 

@@ -1,19 +1,16 @@
 # Argentina – Argentína
 
-72 open jobs · 51 companies · Haszno Score 72/100 · 🆕 8 new in 24 h
+69 open jobs · 51 companies · Haszno Score 72/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/833577) – BigID – Argentina · remote · **76** · 🆕
 - [Sr CRA - Sponsor dedicated - Argentina Home Based](https://haszno.com/hu/allasok/kulso/827379) – Syneos Health India Private Limited – Argentina · **88** · 🆕
 - [(Fluent English) Technical Support Consultant (VPN &amp; Networking)](https://haszno.com/hu/allasok/kulso/827415) – SupportYourApp – Argentina · **77** · 🆕
 - [Physics Expert - AI Trainer (Argentina)](https://haszno.com/hu/allasok/kulso/827468) – Anyone AI – Argentina · **60** · 🆕
 - [AI-First UX/UI Graphic Designer (100% remote)](https://haszno.com/hu/allasok/kulso/827466) – Anyone AI – Argentina · **80** · 🆕
-- [Back End Developer](https://haszno.com/hu/allasok/kulso/817690) – Toplent – Argentina · **73** · 🆕
-- [Assistant Video Editor](https://haszno.com/hu/allasok/kulso/817684) – HIGHSCALE – Argentina · **73** · 🆕
-- [Remote Travel Specialist](https://haszno.com/hu/allasok/kulso/817695) – Hello Sunshine Travels – Argentina · **73** · 🆕
 
 ## AgileEngine (1)
 
@@ -60,9 +57,9 @@ Haszno Score: **70**/100
 
 ## Cashea (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Ingeniero de Automatización e IA — Legal Tech](https://haszno.com/hu/allasok/kulso/763031) – Argentina · **70**
+- [Ingeniero de Automatización e IA — Legal Tech](https://haszno.com/hu/allasok/kulso/763031) – Argentina · **65**
 
 ## Caylent (1)
 
@@ -147,13 +144,13 @@ Haszno Score: **71**/100
 
 Haszno Score: **73**/100
 
-- [Remote Travel Specialist](https://haszno.com/hu/allasok/kulso/817695) – Argentina · **73** · 🆕
+- [Remote Travel Specialist](https://haszno.com/hu/allasok/kulso/817695) – Argentina · **73**
 
 ## HIGHSCALE (1)
 
 Haszno Score: **73**/100
 
-- [Assistant Video Editor](https://haszno.com/hu/allasok/kulso/817684) – Argentina · **73** · 🆕
+- [Assistant Video Editor](https://haszno.com/hu/allasok/kulso/817684) – Argentina · **73**
 
 ## Improvado (2)
 
@@ -225,15 +222,12 @@ Haszno Score: **75**/100
 
 - [Senior Software Engineer (Argentina)](https://haszno.com/hu/allasok/kulso/767318) – Argentina · **75**
 
-## Softtek (5)
+## Softtek (2)
 
-Haszno Score: **71**/100
+Haszno Score: **74**/100
 
 - [Desarrollador Full Stack Mobile + Azure SR](https://haszno.com/hu/allasok/kulso/782936) – Argentina · **77**
 - [Desarrollador Java/Quarkus Junior](https://haszno.com/hu/allasok/kulso/666349) – Argentina · **70**
-- [Analista Funcional SR](https://haszno.com/hu/allasok/kulso/622484) – Argentina · **70**
-- [Desarrollador Frontend React SR](https://haszno.com/hu/allasok/kulso/622479) – Argentina · **70**
-- [Desarrollador Backend .NET SR](https://haszno.com/hu/allasok/kulso/622476) – Argentina · **70**
 
 ## Sovos (1)
 
@@ -297,7 +291,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **73**/100
 
-- [Back End Developer](https://haszno.com/hu/allasok/kulso/817690) – Argentina · **73** · 🆕
+- [Back End Developer](https://haszno.com/hu/allasok/kulso/817690) – Argentina · **73**
 
 ## Tort Experts (1)
 

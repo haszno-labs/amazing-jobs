@@ -1,31 +1,12 @@
 # Remote work open from here – Innen is végezhető távmunka · Hungary – Magyarország
 
-3,477 open jobs · 1,266 companies · Haszno Score 73/100 · 🆕 62 new in 24 h
+3,475 open jobs · 1,265 companies · Haszno Score 73/100 · 🆕 49 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
-
-## The Global Talent Co. (2)
-
-Haszno Score: **71**/100
-
-- [German-Speaking Telesales Agent](https://haszno.com/hu/allasok/kulso/454871) – Hungary, Romania, Türkiye · remote · **73**
-- [German-Speaking Customer Service Agent](https://haszno.com/hu/allasok/kulso/399305) – remote · **68**
-
-## The Guestbook (1)
-
-Haszno Score: **71**/100
-
-- [Regional Development Manager, EMEA (Consultant)](https://haszno.com/hu/allasok/kulso/111701) – remote · **71**
-
-## The OE Agency (1)
-
-Haszno Score: **77**/100
-
-- [Marketing &amp; Operations Manager](https://haszno.com/hu/allasok/kulso/785572) – remote · **77**
 
 ## The Platform Group AG (1)
 
@@ -489,8 +470,8 @@ Haszno Score: **73**/100
 
 Haszno Score: **78**/100
 
-- [Agentic Software Developer](https://haszno.com/hu/allasok/kulso/830330) – remote · **79** · 🆕
-- [Tech Lead, Agentic Development](https://haszno.com/hu/allasok/kulso/830324) – remote · **79** · 🆕
+- [Agentic Software Developer](https://haszno.com/hu/allasok/kulso/830330) – remote · **79**
+- [Tech Lead, Agentic Development](https://haszno.com/hu/allasok/kulso/830324) – remote · **79**
 - [Junior System Administrator](https://haszno.com/hu/allasok/kulso/656024) – remote · **81**
 - [Business Development Director (Europe) - Exeevo Lifesciences CRM](https://haszno.com/hu/allasok/kulso/19756) – remote · **72**
 
@@ -1024,15 +1005,15 @@ Haszno Score: **74**/100
 
 ## Woloyem (1)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [International Operations Manager](https://haszno.com/hu/allasok/kulso/518783) – remote · **75**
+- [International Operations Manager](https://haszno.com/hu/allasok/kulso/518783) – remote · **72**
 
 ## Wolters Kluwer (3)
 
 Haszno Score: **78**/100
 
-- [Senior Full Stack Engineer, AI Platform &amp; Agents](https://haszno.com/hu/allasok/kulso/702362) – remote · **85**
+- [Senior Full Stack Engineer, AI Platform &amp; Agents](https://haszno.com/hu/allasok/kulso/702362) – remote · **83**
 - [Principal Full Stack Engineer, AI Platform &amp; Agents](https://haszno.com/hu/allasok/kulso/292314) – remote · **78**
 - [Customer Success Manager - EMEA (Brightflag)](https://haszno.com/hu/allasok/kulso/47) – remote · **72**
 
@@ -1050,9 +1031,9 @@ Haszno Score: **67**/100
 
 ## Workpay (1)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [Senior Business Development Executive EMEA EOR](https://haszno.com/hu/allasok/kulso/516275) – remote · **75**
+- [Senior Business Development Executive EMEA EOR](https://haszno.com/hu/allasok/kulso/516275) – remote · **72**
 
 ## Workster Jobs (5)
 
@@ -1126,10 +1107,10 @@ Haszno Score: **74**/100
 
 ## XION (2)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Head of Design](https://haszno.com/hu/allasok/kulso/680604) – remote · **70**
-- [Project Manager - Marketing](https://haszno.com/hu/allasok/kulso/680603) – remote · **70**
+- [Head of Design](https://haszno.com/hu/allasok/kulso/680604) – remote · **72**
+- [Project Manager - Marketing](https://haszno.com/hu/allasok/kulso/680603) – remote · **72**
 
 ## Xperteez Technology (4)
 

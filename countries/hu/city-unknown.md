@@ -1273,7 +1273,7 @@ Haszno Score: **75**/100
 
 - [Senior Payroll Specialist](https://haszno.com/hu/allasok/kulso/3308) – Hungary · remote · **73**
 - [Junior Payroll Specialist](https://haszno.com/hu/allasok/kulso/3300) – Hungary · remote · **73**
-- [Product Support Engineer](https://haszno.com/hu/allasok/kulso/2293) – Hungary · remote · **76**
+- [Product Support Engineer](https://haszno.com/hu/allasok/kulso/2293) – Hungary · remote · **73**
 - [Platform Engineer - Commercial Services Tools](https://haszno.com/hu/allasok/kulso/2291) – Hungary · remote · **76**
 - [Senior Software Engineer - SRE](https://haszno.com/hu/allasok/kulso/2271) – Hungary · remote · **76**
 - [Senior Migration Consultant - Clinical Data Programming](https://haszno.com/hu/allasok/kulso/2270) – Hungary · remote · **76**
@@ -1300,7 +1300,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **82**/100
 
-- [SAP ePPDS Consultant](https://haszno.com/hu/allasok/kulso/830327) – Hungary · remote · **86** · 🆕
+- [SAP ePPDS Consultant](https://haszno.com/hu/allasok/kulso/830327) – Hungary · remote · **86**
 - [SAP BW Consultant](https://haszno.com/hu/allasok/kulso/305344) – Hungary · remote · **81**
 - [Senior SAC Analytics Frontend Developer](https://haszno.com/hu/allasok/kulso/305325) – Hungary · remote · **81**
 - [Senior SAP Datasphere Data Architect](https://haszno.com/hu/allasok/kulso/297853) – Hungary · remote · **81**
@@ -2068,9 +2068,9 @@ Haszno Score: **83**/100
 
 ## Telemedi (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [General Practitioner for telemedicine - Hungary](https://haszno.com/hu/allasok/kulso/698270) – Hungary · remote · **77**
+- [General Practitioner for telemedicine - Hungary](https://haszno.com/hu/allasok/kulso/698270) – Hungary · remote · **75**
 
 ## Temu (1)
 

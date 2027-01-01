@@ -6,18 +6,6 @@ All jobs by company – Minden állás cégek szerint · Hungary – Magyarorsz�
 
 [#–N](companies.md) · **N–Z**
 
-## Novotransz Kft. (1)
-
-Haszno Score: **73**/100
-
-- [Raktáros](https://haszno.com/hu/allasok/kulso/669301) – Vecsés · **73**
-
-## NTU International A/S (1)
-
-Haszno Score: **69**/100
-
-- [Employment and Labour Market Experts – Senior and Junior](https://haszno.com/hu/allasok/kulso/672369) – Budapest · **69**
-
 ## Nufarm Hungaria Kft. (1)
 
 Haszno Score: **68**/100
@@ -443,9 +431,9 @@ Haszno Score: **81**/100
 
 ## Paramount (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Senior Analyst, Master Data Governance Group](https://haszno.com/hu/allasok/kulso/710050) – Budapest · remote · **70**
+- [Senior Analyst, Master Data Governance Group](https://haszno.com/hu/allasok/kulso/710050) – Budapest · remote · **65**
 
 ## Pata Jozsef Gepipari Kft. (2)
 
@@ -908,7 +896,7 @@ Haszno Score: **87**/100
 - [Karbantartási csoportvezető](https://haszno.com/hu/allasok/kulso/739197) – Pest · **88**
 - [Karbantartási csoportvezető](https://haszno.com/hu/allasok/kulso/709976) – Budapest · **90**
 - [CRM Menedzser](https://haszno.com/hu/allasok/kulso/703489) – Pest · **81**
-- [CRM Menedzser](https://haszno.com/hu/allasok/kulso/698129) – Budapest · **88**
+- [CRM Menedzser](https://haszno.com/hu/allasok/kulso/698129) – Budapest · **83**
 - [Kontroller](https://haszno.com/hu/allasok/kulso/698106) – Budapest · **86**
 
 ## Procter &amp; Gamble (1)
@@ -2528,11 +2516,11 @@ Haszno Score: **73**/100
 
 ## Szent II. János Pál Katolikus Általános Iskola (4)
 
-Haszno Score: **83**/100
+Haszno Score: **79**/100
 
-- [Kémia-fizika szakos tanár](https://haszno.com/hu/allasok/kulso/761056) – Köröm · **78**
-- [Matematika szakos tanár](https://haszno.com/hu/allasok/kulso/758021) – Köröm · **78**
-- [Tanító](https://haszno.com/hu/allasok/kulso/758017) – Köröm · **88**
+- [Kémia-fizika szakos tanár](https://haszno.com/hu/allasok/kulso/761056) – Köröm · **73**
+- [Matematika szakos tanár](https://haszno.com/hu/allasok/kulso/758021) – Köröm · **73**
+- [Tanító](https://haszno.com/hu/allasok/kulso/758017) – Köröm · **83**
 - [Digitális kultúra - bármely szakos tanár](https://haszno.com/hu/allasok/kulso/758012) – Köröm · **88**
 
 ## Szent Istvan Gorogkatolikus Gyermekvedelmi Központ (1)
@@ -2729,12 +2717,12 @@ Haszno Score: **71**/100
 
 ## Tatabányai Tankerületi Központ (4)
 
-Haszno Score: **69**/100
+Haszno Score: **66**/100
 
-- [rendszergazda](https://haszno.com/hu/allasok/kulso/754817) – Szákszend · **70**
+- [rendszergazda](https://haszno.com/hu/allasok/kulso/754817) – Szákszend · **65**
 - [gyógypedagógus](https://haszno.com/hu/allasok/kulso/745562) – Esztergom · **63**
 - [gyógypedagógus](https://haszno.com/hu/allasok/kulso/710021) – Tata · **63**
-- [pedagógiai asszisztens](https://haszno.com/hu/allasok/kulso/686355) – Tata · **78**
+- [pedagógiai asszisztens](https://haszno.com/hu/allasok/kulso/686355) – Tata · **73**
 
 ## Tattooed Budapest (1)
 
@@ -2821,9 +2809,9 @@ Haszno Score: **64**/100
 
 ## Telemedi (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [General Practitioner for telemedicine - Hungary](https://haszno.com/hu/allasok/kulso/698270) – Hungary · remote · **77**
+- [General Practitioner for telemedicine - Hungary](https://haszno.com/hu/allasok/kulso/698270) – Hungary · remote · **75**
 
 ## Temu (1)
 

@@ -1,10 +1,10 @@
 # IT · Hungary – Magyarország
 
-371 open jobs · 228 companies · Haszno Score 77/100 · 🆕 13 new in 24 h
+371 open jobs · 228 companies · Haszno Score 77/100 · 🆕 12 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
 
 - [Solution Architect](https://haszno.com/hu/allasok/kulso/829788) – MOL Group – Budapest · **82** · 🆕
 - [Staff Engineer Unit Process Development / Engineering (f/m/div)](https://haszno.com/hu/allasok/kulso/827057) – Infineon Technologies – Cegléd · **75** · 🆕
@@ -18,7 +18,6 @@
 - [iREMS Manual Tester](https://haszno.com/hu/allasok/kulso/823249) – Irems Hungary Kft. – Hungary · **70** · 🆕
 - [IT AI Governance Manager](https://haszno.com/hu/allasok/kulso/819881) – GRAPHISOFT – Budapest · **77** · 🆕
 - [Staff Software Engineer, Metering and Billing](https://haszno.com/hu/allasok/kulso/821278) – Kong – Hungary · remote · **80** · 🆕
-- [SAP ePPDS Consultant](https://haszno.com/hu/allasok/kulso/830327) – Lupus Consulting Zrt. – Hungary · remote · **86** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -806,9 +805,9 @@ Haszno Score: **73**/100
 
 ## Lifelancer (2)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
-- [Product Support Engineer](https://haszno.com/hu/allasok/kulso/2293) – Hungary · remote · **76**
+- [Product Support Engineer](https://haszno.com/hu/allasok/kulso/2293) – Hungary · remote · **73**
 - [Senior Software Engineer - SRE](https://haszno.com/hu/allasok/kulso/2271) – Hungary · remote · **76**
 
 ## Lisi Automotive Hungary Kft. (1)
@@ -833,7 +832,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **82**/100
 
-- [SAP ePPDS Consultant](https://haszno.com/hu/allasok/kulso/830327) – Hungary · remote · **86** · 🆕
+- [SAP ePPDS Consultant](https://haszno.com/hu/allasok/kulso/830327) – Hungary · remote · **86**
 - [SAP BW Consultant](https://haszno.com/hu/allasok/kulso/305344) – Hungary · remote · **81**
 - [Senior SAC Analytics Frontend Developer](https://haszno.com/hu/allasok/kulso/305325) – Hungary · remote · **81**
 - [Senior SAP Datasphere Data Architect](https://haszno.com/hu/allasok/kulso/297853) – Hungary · remote · **81**
@@ -920,9 +919,9 @@ Haszno Score: **71**/100
 
 ## Mkb Bank Nyrt (1)
 
-Haszno Score: **90**/100
+Haszno Score: **85**/100
 
-- [IT stratégiai beszerző](https://haszno.com/hu/allasok/kulso/761063) – Budapest XIII. kerület · **90**
+- [IT stratégiai beszerző](https://haszno.com/hu/allasok/kulso/761063) – Budapest XIII. kerület · **85**
 
 ## MOL Group (4)
 
@@ -1306,9 +1305,9 @@ Haszno Score: **72**/100
 
 ## Tatabányai Tankerületi Központ (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [rendszergazda](https://haszno.com/hu/allasok/kulso/754817) – Szákszend · **70**
+- [rendszergazda](https://haszno.com/hu/allasok/kulso/754817) – Szákszend · **65**
 
 ## Tech People Hungary Kft. (2)
 

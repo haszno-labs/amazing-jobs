@@ -1,12 +1,8 @@
 # Israel – Izrael
 
-13 open jobs · 12 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
+13 open jobs · 12 companies · Haszno Score 71/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Senior Full Stack Software Engineer - Payments](https://haszno.com/hu/allasok/kulso/817685) – Houzz – Israel · **75** · 🆕
 
 ## Challenge Group (1)
 
@@ -36,7 +32,7 @@ Haszno Score: **66**/100
 
 Haszno Score: **75**/100
 
-- [Senior Full Stack Software Engineer - Payments](https://haszno.com/hu/allasok/kulso/817685) – Israel · **75** · 🆕
+- [Senior Full Stack Software Engineer - Payments](https://haszno.com/hu/allasok/kulso/817685) – Israel · **75**
 
 ## LightForce (1)
 

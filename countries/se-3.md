@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-9,768 open jobs · 2,376 companies · Haszno Score 76/100 · 🆕 242 new in 24 h
+9,768 open jobs · 2,376 companies · Haszno Score 76/100 · 🆕 241 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -3283,11 +3283,11 @@ Haszno Score: **77**/100
 
 ## Spendrups Bryggeriaktiebolag (3)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Sommarjobb Produktion &amp; Logistik Hällefors](https://haszno.com/hu/allasok/kulso/640371) – Hällefors · **72**
 - [Säsongsmedarbetare till vår produktion](https://haszno.com/hu/allasok/kulso/593815) – Ludvika · **72**
-- [Spendrups söker säsongsmedarbetare till kundorderplock!](https://haszno.com/hu/allasok/kulso/541201) – Ludvika · **72**
+- [Spendrups söker säsongsmedarbetare till kundorderplock!](https://haszno.com/hu/allasok/kulso/541201) – Ludvika · **69**
 
 ## Splendor Plant Aktiebolag (2)
 

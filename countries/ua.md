@@ -1,6 +1,6 @@
 # Ukraine – Ukrajna
 
-21 open jobs · 16 companies · Haszno Score 73/100
+19 open jobs · 14 companies · Haszno Score 73/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -21,12 +21,6 @@ Haszno Score: **70**/100
 Haszno Score: **73**/100
 
 - [HR Administrator \| Head Office](https://haszno.com/hu/allasok/kulso/631255) – Ukraine · **73**
-
-## BrainStack (1)
-
-Haszno Score: **65**/100
-
-- [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/622463) – Ukraine · **65**
 
 ## Description Ciklum (2)
 
@@ -98,9 +92,3 @@ Haszno Score: **73**/100
 
 - [Automation Anywhere Engineer – Tieto Tech Consulting (m/f/d)](https://haszno.com/hu/allasok/kulso/671706) – Lviv, Ukraine · **73**
 - [Automation Anywhere Engineer – Tieto Tech Consulting (m/f/d)](https://haszno.com/hu/allasok/kulso/659235) – Kyiv, Kyiv City, Ukraine · **73**
-
-## Valtech (1)
-
-Haszno Score: **68**/100
-
-- [Marketing Automation Specialist](https://haszno.com/hu/allasok/kulso/622508) – Ukraine · **68**

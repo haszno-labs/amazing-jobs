@@ -1340,9 +1340,9 @@ Haszno Score: **68**/100
 
 ## TESCO STORES SR, a.s. (2)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
-- [Operátor/ka call centra - brigáda pre VŠ študentov](https://haszno.com/hu/allasok/kulso/762805) – Bratislava · **76**
+- [Operátor/ka call centra - brigáda pre VŠ študentov](https://haszno.com/hu/allasok/kulso/762805) – Bratislava · **71**
 - [Brigádnik/Čka na oddelenie TESCO Mobile pre Tesco Zlaté Piesky - vhodné pre študentov VŠ](https://haszno.com/hu/allasok/kulso/576495) – Bratislava · **69**
 
 ## Textile House for EURO TRADE, s.r.o. (3)

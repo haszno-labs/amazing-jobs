@@ -1,12 +1,12 @@
 # United Kingdom – Egyesült Királyság
 
-4,656 open jobs · 1,090 companies · Haszno Score 77/100 · 🆕 53 new in 24 h
+4,652 open jobs · 1,087 companies · Haszno Score 77/100 · 🆕 42 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **#–R** · [R–Z](gb-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (53)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (42)
 
 - [Mid-Market Sales Engineer](https://haszno.com/hu/allasok/kulso/831752) – Samsara – United Kingdom · **77** · 🆕
 - [Incident Response Expert](https://haszno.com/hu/allasok/kulso/831776) – Sygnia Consulting Ltd. – United Kingdom · **81** · 🆕
@@ -48,7 +48,7 @@
 - [Evening Sales Advisor](https://haszno.com/hu/allasok/kulso/822678) – Sysco – United Kingdom · **70** · 🆕
 - [Applied AI Engineer](https://haszno.com/hu/allasok/kulso/822690) – Bjak – United Kingdom · **80** · 🆕
 - [Market Operations Manager (UK)](https://haszno.com/hu/allasok/kulso/822692) – Game Lounge – United Kingdom · **70** · 🆕
-- … 13 more, marked 🆕 in the company list (all parts)
+- … 2 more, marked 🆕 in the company list (all parts)
 
 ## 1Password (1)
 
@@ -1809,9 +1809,9 @@ Haszno Score: **74**/100
 
 ## Chrono24 (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Senior / Principal Product Manager (m/f/d) - US Marketplace Experience](https://haszno.com/hu/allasok/kulso/763092) – United Kingdom · **73**
+- [Senior / Principal Product Manager (m/f/d) - US Marketplace Experience](https://haszno.com/hu/allasok/kulso/763092) – United Kingdom · **68**
 
 ## Chubb (1)
 
@@ -2116,7 +2116,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **75**/100
 
-- [Korean Interpreter Remote Opportunity](https://haszno.com/hu/allasok/kulso/817749) – United Kingdom · **75** · 🆕
+- [Korean Interpreter Remote Opportunity](https://haszno.com/hu/allasok/kulso/817749) – United Kingdom · **75**
 
 ## Contract Personnel Limited (6)
 
@@ -2321,7 +2321,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **77**/100
 
-- [Account Executive - UK&amp;I (Majors)](https://haszno.com/hu/allasok/kulso/817751) – United Kingdom · **77** · 🆕
+- [Account Executive - UK&amp;I (Majors)](https://haszno.com/hu/allasok/kulso/817751) – United Kingdom · **77**
 
 ## Cygnet (8)
 
@@ -3138,7 +3138,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **70**/100
 
-- [Senior Account Executive](https://haszno.com/hu/allasok/kulso/817712) – United Kingdom · **70** · 🆕
+- [Senior Account Executive](https://haszno.com/hu/allasok/kulso/817712) – United Kingdom · **70**
 
 ## First Achieve Ltd (1)
 
@@ -3217,12 +3217,6 @@ Haszno Score: **76**/100
 Haszno Score: **84**/100
 
 - [UKI Enterprise Sales AE](https://haszno.com/hu/allasok/kulso/604040) – Remote, United Kingdom, EMEA · **84**
-
-## Flex (1)
-
-Haszno Score: **73**/100
-
-- [PMS Site Works Manager](https://haszno.com/hu/allasok/kulso/622372) – United Kingdom · **73**
 
 ## Flosum (1)
 
@@ -3961,7 +3955,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **73**/100
 
-- [Vacation Specialist](https://haszno.com/hu/allasok/kulso/817687) – United Kingdom · **73** · 🆕
+- [Vacation Specialist](https://haszno.com/hu/allasok/kulso/817687) – United Kingdom · **73**
 
 ## HCL (3)
 
@@ -4648,12 +4642,6 @@ Haszno Score: **70**/100
 
 - [Temporary Roles](https://haszno.com/hu/allasok/kulso/784770) – Southend-on-Sea · **70**
 
-## JLL (1)
-
-Haszno Score: **70**/100
-
-- [PFI Technical Services Manager](https://haszno.com/hu/allasok/kulso/622380) – United Kingdom · **70**
-
 ## Jobshop UK Limited (2)
 
 Haszno Score: **79**/100
@@ -4669,9 +4657,9 @@ Haszno Score: **73**/100
 
 ## JPMorganChase (2)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
-- [Sr. Lead Software Engineer - Python, AWS, AI](https://haszno.com/hu/allasok/kulso/738515) – Glasgow, Scotland, UK · **80**
+- [Sr. Lead Software Engineer - Python, AWS, AI](https://haszno.com/hu/allasok/kulso/738515) – Glasgow, Scotland, UK · **75**
 - [AIML Python Developer - Software Engineer III](https://haszno.com/hu/allasok/kulso/728438) – Glasgow, Scotland, UK · **73**
 
 ## Jubilee Hospitality (2)
@@ -6381,9 +6369,9 @@ Haszno Score: **82**/100
 
 ## Orca Security (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Business Development Representative](https://haszno.com/hu/allasok/kulso/757671) – United Kingdom · **70**
+- [Business Development Representative](https://haszno.com/hu/allasok/kulso/757671) – United Kingdom · **65**
 
 ## Orka Financial (1)
 
@@ -7075,12 +7063,11 @@ Haszno Score: **79**/100
 
 - [Area Sales Manager - Luxury Retail](https://haszno.com/hu/allasok/kulso/618981) – Alderley Edge · **79**
 
-## PSI CRO (2)
+## PSI CRO (1)
 
 Haszno Score: **73**/100
 
 - [Full stack .NET Developer (Data Management solutions)](https://haszno.com/hu/allasok/kulso/638108) – United Kingdom · **73**
-- [Clinical Lead Project Manager](https://haszno.com/hu/allasok/kulso/622414) – United Kingdom · **73**
 
 ## Purchasing Professionals Ltd (1)
 
@@ -7349,9 +7336,9 @@ Haszno Score: **68**/100
 
 ## RC Fornax PLC (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Mechanical Engineer (Land)](https://haszno.com/hu/allasok/kulso/757659) – United Kingdom · **78**
+- [Mechanical Engineer (Land)](https://haszno.com/hu/allasok/kulso/757659) – United Kingdom · **73**
 
 ## Reach plc (1)
 

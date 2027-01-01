@@ -844,10 +844,10 @@ Haszno Score: **80**/100
 
 ## MÁV Felépítménykarbantartó és Gépjavító Kft. (2)
 
-Haszno Score: **91**/100
+Haszno Score: **89**/100
 
 - [Mozdonyvezető-gyakornok](https://haszno.com/hu/allasok/kulso/827504) – Zalaegerszeg · **92**
-- [Autóbuszvezető (tanfolyamos)](https://haszno.com/hu/allasok/kulso/761061) – Herceghalom · **90**
+- [Autóbuszvezető (tanfolyamos)](https://haszno.com/hu/allasok/kulso/761061) – Herceghalom · **85**
 
 ## Mav Palyamukodtetesi Zrt. (2)
 

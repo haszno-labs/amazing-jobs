@@ -1,10 +1,10 @@
 # Brazil – Brazília
 
-323 open jobs · 202 companies · Haszno Score 71/100 · 🆕 9 new in 24 h
+319 open jobs · 199 companies · Haszno Score 71/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
 - [Professor de espanhol - Online](https://haszno.com/hu/allasok/kulso/831747) – Grupo TD consulting – Brazil · **70** · 🆕
 - [Director of DFIR](https://haszno.com/hu/allasok/kulso/831834) – Latino Legends – Brazil · **73** · 🆕
@@ -14,7 +14,6 @@
 - [Senior Backend Software Engineer \| CX Tech](https://haszno.com/hu/allasok/kulso/824297) – Wellhub – Brazil · remote · **78** · 🆕
 - [Arquiteto(a) de Soluções de Software](https://haszno.com/hu/allasok/kulso/817609) – MJV INNOVATION – Brazil · **77** · 🆕
 - [UGC Content Creator](https://haszno.com/hu/allasok/kulso/817622) – Lux Decor Collection – Brazil · **77** · 🆕
-- [Remote Travel Specialist](https://haszno.com/hu/allasok/kulso/817697) – Hello Sunshine Travels – Brazil · **73** · 🆕
 
 ## \#VEMPRAIT4US (7)
 
@@ -50,9 +49,9 @@ Haszno Score: **73**/100
 
 ## 360dialog (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Internal AI Automation Specialist (Claude) \| Remote](https://haszno.com/hu/allasok/kulso/763105) – Brazil · **75**
+- [Internal AI Automation Specialist (Claude) \| Remote](https://haszno.com/hu/allasok/kulso/763105) – Brazil · **70**
 
 ## Addvisor (3)
 
@@ -208,12 +207,6 @@ Haszno Score: **70**/100
 
 - [Security Engineer](https://haszno.com/hu/allasok/kulso/831852) – Brazil · **70** · 🆕
 
-## Berlitz (1)
-
-Haszno Score: **70**/100
-
-- [Remote French Instructor (Government](https://haszno.com/hu/allasok/kulso/622393) – Brazil · **70**
-
 ## BigDataCorp (1)
 
 Haszno Score: **70**/100
@@ -253,9 +246,9 @@ Haszno Score: **76**/100
 
 ## Capgemini Technology Services (2)
 
-Haszno Score: **70**/100
+Haszno Score: **67**/100
 
-- [FBS Senior Copilot Studio Developer](https://haszno.com/hu/allasok/kulso/763034) – Brazil · **73**
+- [FBS Senior Copilot Studio Developer](https://haszno.com/hu/allasok/kulso/763034) – Brazil · **68**
 - [FBS - Learning &amp; Development Delivery Lead](https://haszno.com/hu/allasok/kulso/675747) – Brazil · **66**
 
 ## CASA Gestão Legal (1)
@@ -445,14 +438,13 @@ Haszno Score: **70**/100
 
 - [Consultor Senior SAP ABAP/BTP](https://haszno.com/hu/allasok/kulso/771604) – Brazil · **70**
 
-## Emiteai Solucoes em Tecnologia Ltda (4)
+## Emiteai Solucoes em Tecnologia Ltda (3)
 
 Haszno Score: **68**/100
 
 - [SDR Especialista – Auditoria de Fretes](https://haszno.com/hu/allasok/kulso/662108) – Brazil · **68**
 - [Especialista em Cloud e Plataforma (SRE/DevOps Engineer Sênior)](https://haszno.com/hu/allasok/kulso/626899) – Brazil · **68**
 - [Coordenador de Desenvolvimento de Software (Engineering Manager](https://haszno.com/hu/allasok/kulso/626890) – Brazil · **68**
-- [Executivo de Expansão (Farmer)](https://haszno.com/hu/allasok/kulso/622338) – Brazil · **68**
 
 ## Entelgy Brasil (1)
 
@@ -471,12 +463,6 @@ Haszno Score: **63**/100
 Haszno Score: **70**/100
 
 - [Technical Consultant PL/SR - SD](https://haszno.com/hu/allasok/kulso/802537) – Brazil · **70**
-
-## EVT (1)
-
-Haszno Score: **65**/100
-
-- [Business Analyst - Integrações (71954)](https://haszno.com/hu/allasok/kulso/622459) – Brazil · **65**
 
 ## Exadel (3)
 
@@ -523,9 +509,9 @@ Haszno Score: **73**/100
 
 ## FullStack (2)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [Forward Deployed Engineer (TypeScript + AI) - Remote - Latin America](https://haszno.com/hu/allasok/kulso/743116) – Manaus, Amazonas, Brazil · remote · **78**
+- [Forward Deployed Engineer (TypeScript + AI) - Remote - Latin America](https://haszno.com/hu/allasok/kulso/743116) – Manaus, Amazonas, Brazil · remote · **73**
 - [Forward Deployed Engineer (TypeScript + AI) - Remote - Latin America](https://haszno.com/hu/allasok/kulso/680692) – Belo Horizonte, Minas Gerais, Brazil · remote · **71**
 
 ## GAUSSFLEET S.A. (1)
@@ -623,7 +609,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **73**/100
 
-- [Remote Travel Specialist](https://haszno.com/hu/allasok/kulso/817697) – Brazil · **73** · 🆕
+- [Remote Travel Specialist](https://haszno.com/hu/allasok/kulso/817697) – Brazil · **73**
 
 ## Helppi (1)
 
@@ -964,9 +950,9 @@ Haszno Score: **63**/100
 
 ## PLANETUN TECNOLOGIA DA INFORMACAO (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Vistoriador de Prévia - Acompanhada](https://haszno.com/hu/allasok/kulso/757676) – Brazil · **70**
+- [Vistoriador de Prévia - Acompanhada](https://haszno.com/hu/allasok/kulso/757676) – Brazil · **65**
 
 ## PocketFM (1)
 
@@ -1037,12 +1023,6 @@ Haszno Score: **65**/100
 Haszno Score: **66**/100
 
 - [Especialista de MLOps (Automação e Inteligência de Dados)](https://haszno.com/hu/allasok/kulso/640333) – São Paulo, Brazil · **66**
-
-## Samsung Electronics (1)
-
-Haszno Score: **65**/100
-
-- [Sales Manager (B2C)](https://haszno.com/hu/allasok/kulso/622436) – Brazil · **65**
 
 ## SAP (1)
 

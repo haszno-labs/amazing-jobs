@@ -1,6 +1,6 @@
 # Portugal – Portugália
 
-78 open jobs · 48 companies · Haszno Score 74/100 · 🆕 12 new in 24 h
+77 open jobs · 48 companies · Haszno Score 74/100 · 🆕 12 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -129,10 +129,10 @@ Haszno Score: **68**/100
 
 ## EDP S.A. (6)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
-- [Product &amp; Portfolio Development Analyst](https://haszno.com/hu/allasok/kulso/680707) – Portugalia · **78**
-- [Product &amp; Portfolio Development Senior Specialist](https://haszno.com/hu/allasok/kulso/680705) – Portugalia · **76**
+- [Product &amp; Portfolio Development Analyst](https://haszno.com/hu/allasok/kulso/680707) – Portugalia · **76**
+- [Product &amp; Portfolio Development Senior Specialist](https://haszno.com/hu/allasok/kulso/680705) – Portugalia · **74**
 - [Electrical Distribution Network Engineer](https://haszno.com/hu/allasok/kulso/645450) – Portugalia · **69**
 - [Networks Operations &amp; Maintenance Electrician (Portimão)](https://haszno.com/hu/allasok/kulso/612335) – Portugalia · **74**
 - [Procurement GBS Analyst](https://haszno.com/hu/allasok/kulso/552418) – Portugalia · **78**
@@ -162,13 +162,12 @@ Haszno Score: **70**/100
 
 - [Full-Time Cold Email Lead\: AI-Personalized B2B Outbound (Portugal)](https://haszno.com/hu/allasok/kulso/662012) – Portugal · **70**
 
-## Fusion Consulting (3)
+## Fusion Consulting (2)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
 - [IT Project Manager – OT Security in Pharma (m/f/d)](https://haszno.com/hu/allasok/kulso/771770) – Portugal · **77**
 - [Senior MES SME Consultant - German Speaking](https://haszno.com/hu/allasok/kulso/638113) – Portugal · **70**
-- [Senior SAP Supply Chain Project Manager in Pharma](https://haszno.com/hu/allasok/kulso/622440) – Portugal · **70**
 
 ## Fyld (1)
 
@@ -236,9 +235,9 @@ Haszno Score: **72**/100
 
 ## Moniepoint (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/757697) – Portugal · **75**
+- [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/757697) – Portugal · **70**
 
 ## NOS (2)
 
@@ -333,6 +332,6 @@ Haszno Score: **82**/100
 
 ## Unit4 (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Application Support Consultant (North America Work Hours)](https://haszno.com/hu/allasok/kulso/763114) – Portugal · **73**
+- [Application Support Consultant (North America Work Hours)](https://haszno.com/hu/allasok/kulso/763114) – Portugal · **68**

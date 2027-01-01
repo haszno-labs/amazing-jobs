@@ -1,13 +1,8 @@
 # New Zealand – Új-Zéland
 
-20 open jobs · 11 companies · Haszno Score 71/100 · 🆕 2 new in 24 h
+19 open jobs · 10 companies · Haszno Score 71/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
-
-- [Remote Travel Services Specialist](https://haszno.com/hu/allasok/kulso/817691) – Getaway Travel Agency – New Zealand · **77** · 🆕
-- [Experienced Clinical Research Associate (Home-Based)](https://haszno.com/hu/allasok/kulso/817746) – medpace – New Zealand · **70** · 🆕
 
 ## Bring On Monday (1)
 
@@ -34,7 +29,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **77**/100
 
-- [Remote Travel Services Specialist](https://haszno.com/hu/allasok/kulso/817691) – New Zealand · **77** · 🆕
+- [Remote Travel Services Specialist](https://haszno.com/hu/allasok/kulso/817691) – New Zealand · **77**
 
 ## Halter (7)
 
@@ -54,17 +49,11 @@ Haszno Score: **71**/100
 
 - [Software Engineer](https://haszno.com/hu/allasok/kulso/665890) – New Zealand · remote · **71**
 
-## Livestock Improvement Corporation (LIC) (1)
-
-Haszno Score: **65**/100
-
-- [Programme Delivery Lead \| 2 year fixed-term](https://haszno.com/hu/allasok/kulso/622333) – New Zealand · **65**
-
 ## medpace (1)
 
 Haszno Score: **70**/100
 
-- [Experienced Clinical Research Associate (Home-Based)](https://haszno.com/hu/allasok/kulso/817746) – New Zealand · **70** · 🆕
+- [Experienced Clinical Research Associate (Home-Based)](https://haszno.com/hu/allasok/kulso/817746) – New Zealand · **70**
 
 ## Stroke Aotearoa (1)
 

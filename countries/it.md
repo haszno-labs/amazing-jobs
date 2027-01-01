@@ -1,6 +1,6 @@
 # Italy – Olaszország
 
-4,467 open jobs · 1,134 companies · Haszno Score 66/100 · 🆕 38 new in 24 h
+4,464 open jobs · 1,131 companies · Haszno Score 66/100 · 🆕 38 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1871,12 +1871,6 @@ Haszno Score: **61**/100
 
 - [ADDETTI AL CONFEZIONAMENTO](https://haszno.com/hu/allasok/kulso/805500) – provincia di Brescia · **61**
 
-## B&amp;A Consulting (1)
-
-Haszno Score: **65**/100
-
-- [Java Developer – Backend &amp; Full Stack](https://haszno.com/hu/allasok/kulso/622446) – Italy · **65**
-
 ## Belka (1)
 
 Haszno Score: **70**/100
@@ -2966,12 +2960,6 @@ Haszno Score: **71**/100
 Haszno Score: **66**/100
 
 - [ADDETTO/A ALLA PRODUZIONE turni diurni](https://haszno.com/hu/allasok/kulso/549985) – Monticello Conte Otto (VI) · **66**
-
-## Evonik Industries AG (1)
-
-Haszno Score: **76**/100
-
-- [Senior Business Manager](https://haszno.com/hu/allasok/kulso/622477) – Italy · **76**
 
 ## Evosolution Srl – Unipersonale Filiale di Mantova (2)
 
@@ -4726,12 +4714,6 @@ Haszno Score: **59**/100
 Haszno Score: **57**/100
 
 - [ADDETTI/ADDETTE ALL'IMBOTTIGLIAMENTO](https://haszno.com/hu/allasok/kulso/614108) – provincia di Modena · **57**
-
-## La Rosée (1)
-
-Haszno Score: **65**/100
-
-- [Specialista Marketing e Comunicazione - Italia / Chargé(e) de Marketing &amp; Commun](https://haszno.com/hu/allasok/kulso/622441) – Italy · **65**
 
 ## La Soluzione spa (2)
 

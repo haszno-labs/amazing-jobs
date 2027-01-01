@@ -1,6 +1,6 @@
 # Other – Egyéb · Hungary – Magyarország
 
-211 open jobs · 118 companies · Haszno Score 76/100 · 🆕 8 new in 24 h
+211 open jobs · 118 companies · Haszno Score 75/100 · 🆕 8 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -499,9 +499,9 @@ Haszno Score: **78**/100
 
 ## Mercedes-Benz Group (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Beszállítófejlesztő – Felfutásmenedzsment](https://haszno.com/hu/allasok/kulso/687709) – Kecskemét · **76**
+- [Beszállítófejlesztő – Felfutásmenedzsment](https://haszno.com/hu/allasok/kulso/687709) – Kecskemét · **71**
 
 ## Mercedes-Benz Manufacturing Hungary Kft. (1)
 

@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-9,768 open jobs · 2,376 companies · Haszno Score 76/100 · 🆕 242 new in 24 h
+9,768 open jobs · 2,376 companies · Haszno Score 76/100 · 🆕 241 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -4402,9 +4402,9 @@ Haszno Score: **79**/100
 
 ## Mister cars biltvätt AB (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Bilvårdare](https://haszno.com/hu/allasok/kulso/680701) – Helsingborg · **68**
+- [Bilvårdare](https://haszno.com/hu/allasok/kulso/680701) – Helsingborg · **66**
 
 ## Mister York AB (2)
 
@@ -6450,10 +6450,10 @@ Haszno Score: **77**/100
 
 ## Paradiskompaniet AB (2)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
 - [Frukostpersonal till gastrobaren Nomad, Luleå](https://haszno.com/hu/allasok/kulso/541208) – Luleå · **77**
-- [Restaurangbiträde till Nomad Gastrobar](https://haszno.com/hu/allasok/kulso/541205) – Luleå · **78**
+- [Restaurangbiträde till Nomad Gastrobar](https://haszno.com/hu/allasok/kulso/541205) – Luleå · **75**
 
 ## Paragera AB (2)
 

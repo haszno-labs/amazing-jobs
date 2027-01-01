@@ -1,6 +1,6 @@
 # Budapest · Hungary – Magyarország
 
-1,679 open jobs · 698 companies · Haszno Score 78/100 · 🆕 44 new in 24 h
+1,677 open jobs · 697 companies · Haszno Score 78/100 · 🆕 44 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1511,9 +1511,9 @@ Haszno Score: **73**/100
 
 ## Erste Group Bank (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [Head of Policy](https://haszno.com/hu/allasok/kulso/761055) – Budapest · **81**
+- [Head of Policy](https://haszno.com/hu/allasok/kulso/761055) – Budapest · **76**
 
 ## Erste Magyarország (1)
 
@@ -1842,17 +1842,10 @@ Haszno Score: **80**/100
 
 - [Pénzügyi és Számviteli koordinátor](https://haszno.com/hu/allasok/kulso/654659) – Budapest · **80**
 
-## Fővárosi Önkormányzat Pesti Úti Idősek Otthona (1)
+## Fővárosi Önkormányzat Vázsonyi Vilmos Idősek Otthona (1)
 
-Haszno Score: **73**/100
+Haszno Score: **83**/100
 
-- [Osztályvezető ápoló / főnővér](https://haszno.com/hu/allasok/kulso/622148) – Budapest · **73**
-
-## Fővárosi Önkormányzat Vázsonyi Vilmos Idősek Otthona (2)
-
-Haszno Score: **81**/100
-
-- [Osztályvezető ápoló](https://haszno.com/hu/allasok/kulso/622147) – Budapest · **78**
 - [Szakápoló](https://haszno.com/hu/allasok/kulso/622146) – Budapest · **83**
 
 ## Fressnapf Deutschland (3)
@@ -2364,10 +2357,10 @@ Haszno Score: **74**/100
 
 ## IQVIA (3)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
 - [Clinical Trial Manager - Iqvia Biotech - Immuno-oncology](https://haszno.com/hu/allasok/kulso/710046) – Budapest · remote · **69**
-- [Global Study Leadership - Clinical Lead - Inmunology &amp; Internal Medicine](https://haszno.com/hu/allasok/kulso/710035) – Budapest · remote · **76**
+- [Global Study Leadership - Clinical Lead - Inmunology &amp; Internal Medicine](https://haszno.com/hu/allasok/kulso/710035) – Budapest · remote · **71**
 - [Quality Manager](https://haszno.com/hu/allasok/kulso/710034) – Budapest · remote · **74**
 
 ## Iron Mountain Magyarország Kft. (1)
@@ -2608,9 +2601,9 @@ Haszno Score: **78**/100
 
 ## KŐBÁNYAI EGYESÍTETT ÓVODA (1)
 
-Haszno Score: **85**/100
+Haszno Score: **80**/100
 
-- [óvodapedagógus](https://haszno.com/hu/allasok/kulso/754808) – Budapest · **85**
+- [óvodapedagógus](https://haszno.com/hu/allasok/kulso/754808) – Budapest · **80**
 
 ## Közbeszerzési és Ellátási Főigazgatóság (20)
 
@@ -3166,9 +3159,9 @@ Haszno Score: **79**/100
 
 ## Mkb Bank Nyrt (2)
 
-Haszno Score: **86**/100
+Haszno Score: **83**/100
 
-- [IT stratégiai beszerző](https://haszno.com/hu/allasok/kulso/761063) – Budapest XIII. kerület · **90**
+- [IT stratégiai beszerző](https://haszno.com/hu/allasok/kulso/761063) – Budapest XIII. kerület · **85**
 - [Bankfióki gyakornok - 7. kerület](https://haszno.com/hu/allasok/kulso/645361) – Budapest · **81**
 
 ## Mkk Zrt. (1)
@@ -3436,9 +3429,9 @@ Haszno Score: **81**/100
 
 ## Nemzeti Adó- és Vámhivatal Gazdasági Ellátó Igazgatósága (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [ellátási és üzemeltetési munkatárs (karbantartó)](https://haszno.com/hu/allasok/kulso/686993) – Budapest · **81**
+- [ellátási és üzemeltetési munkatárs (karbantartó)](https://haszno.com/hu/allasok/kulso/686993) – Budapest · **76**
 
 ## Nemzeti Elelmiszerlanc Biztonsagi Hivatal (8)
 
@@ -3709,9 +3702,9 @@ Haszno Score: **79**/100
 
 ## Paramount (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Senior Analyst, Master Data Governance Group](https://haszno.com/hu/allasok/kulso/710050) – Budapest · remote · **70**
+- [Senior Analyst, Master Data Governance Group](https://haszno.com/hu/allasok/kulso/710050) – Budapest · remote · **65**
 
 ## Pedrano Hazepito Kft. (1)
 
@@ -3864,7 +3857,7 @@ Haszno Score: **88**/100
 - [Senior IT transzformációs szakértő](https://haszno.com/hu/allasok/kulso/777038) – Budapest · **90**
 - [Head of PMO](https://haszno.com/hu/allasok/kulso/777037) – Budapest · **88**
 - [Karbantartási csoportvezető](https://haszno.com/hu/allasok/kulso/709976) – Budapest · **90**
-- [CRM Menedzser](https://haszno.com/hu/allasok/kulso/698129) – Budapest · **88**
+- [CRM Menedzser](https://haszno.com/hu/allasok/kulso/698129) – Budapest · **83**
 - [Kontroller](https://haszno.com/hu/allasok/kulso/698106) – Budapest · **86**
 
 ## Procter &amp; Gamble (1)

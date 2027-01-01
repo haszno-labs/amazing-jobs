@@ -1,6 +1,6 @@
 # South Africa – Dél-afrikai Köztársaság
 
-40 open jobs · 23 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
+39 open jobs · 22 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -38,9 +38,9 @@ Haszno Score: **75**/100
 
 ## Bateman Collective (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Operations Specialist / AI Automation Specialist / AI Data Engineer](https://haszno.com/hu/allasok/kulso/763032) – South Africa · **70**
+- [Operations Specialist / AI Automation Specialist / AI Data Engineer](https://haszno.com/hu/allasok/kulso/763032) – South Africa · **65**
 
 ## Brandtech+ (1)
 
@@ -85,17 +85,11 @@ Haszno Score: **80**/100
 - [Remote PPC Manager](https://haszno.com/hu/allasok/kulso/798444) – South Africa · **80**
 - [Account Executive - Digital Marketing &amp; Agency Sales](https://haszno.com/hu/allasok/kulso/798443) – South Africa · **80**
 
-## INFUSE (1)
-
-Haszno Score: **70**/100
-
-- [B2B Content Writer (Remote, Contract)](https://haszno.com/hu/allasok/kulso/622525) – South Africa · **70**
-
 ## ISTA Personnel Solutions (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Team Lead - Purchasing \| US Healthcare \| EST Hours \| Remote](https://haszno.com/hu/allasok/kulso/763005) – South Africa · **70**
+- [Team Lead - Purchasing \| US Healthcare \| EST Hours \| Remote](https://haszno.com/hu/allasok/kulso/763005) – South Africa · **65**
 
 ## Job Mobz (1)
 
@@ -139,7 +133,7 @@ Haszno Score: **74**/100
 - [Data Entry Specialist](https://haszno.com/hu/allasok/kulso/798376) – South Africa · **75**
 - [Pharmacy Technician](https://haszno.com/hu/allasok/kulso/793645) – South Africa · **75**
 - [Medical Scheduler](https://haszno.com/hu/allasok/kulso/788568) – South Africa · **75**
-- [Quality Assurance Specialist](https://haszno.com/hu/allasok/kulso/763043) – South Africa · **75**
+- [Quality Assurance Specialist](https://haszno.com/hu/allasok/kulso/763043) – South Africa · **70**
 - [Junior Recruiter](https://haszno.com/hu/allasok/kulso/697257) – South Africa · **70**
 
 ## SupportYourApp (1)
@@ -162,7 +156,7 @@ Haszno Score: **77**/100
 
 ## World Fuel Services (2)
 
-Haszno Score: **71**/100
+Haszno Score: **68**/100
 
-- [Rewards Program Administrator](https://haszno.com/hu/allasok/kulso/763038) – South Africa · **73**
+- [Rewards Program Administrator](https://haszno.com/hu/allasok/kulso/763038) – South Africa · **68**
 - [Billing Coordinator \| Financial Operations](https://haszno.com/hu/allasok/kulso/707431) – South Africa · **68**

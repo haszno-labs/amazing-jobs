@@ -217,9 +217,9 @@ Haszno Score: **61**/100
 
 ## Microsoft (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/743118) – Singapore · **72**
+- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/743118) – Singapore · **67**
 
 ## Neat (1)
 

@@ -1,18 +1,15 @@
 # France – Franciaország
 
-754 open jobs · 79 companies · Haszno Score 75/100 · 🆕 7 new in 24 h
+752 open jobs · 77 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [Field Product Specialist, Connectivity Expert](https://haszno.com/hu/allasok/kulso/822603) – Advanced Instruments, LLC – France · **81** · 🆕
 - [Leader technique Service Now (F/H)](https://haszno.com/hu/allasok/kulso/820597) – Orange S.A. France – Franta · **76** · 🆕
 - [STAGE - STUDIO COORDINATION ASSISTANT (F/H/X) – JANUARY 2027](https://haszno.com/hu/allasok/kulso/820640) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **86** · 🆕
 - [Senior Software Engineer, Windows/Enterprise](https://haszno.com/hu/allasok/kulso/824058) – Mozilla – France · remote · **82** · 🆕
-- [Remote Travel Specialist](https://haszno.com/hu/allasok/kulso/817682) – Hello Sunshine Travels – France · **73** · 🆕
-- [Travel customer representative](https://haszno.com/hu/allasok/kulso/817739) – Getaway Travel Agency – France · **77** · 🆕
-- [Senior Solution Architect, Automotive Connectivity](https://haszno.com/hu/allasok/kulso/817767) – Aeris Communications Inc – France · **78** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -50,7 +47,7 @@ Haszno Score: **87**/100
 
 Haszno Score: **78**/100
 
-- [Senior Solution Architect, Automotive Connectivity](https://haszno.com/hu/allasok/kulso/817767) – France · **78** · 🆕
+- [Senior Solution Architect, Automotive Connectivity](https://haszno.com/hu/allasok/kulso/817767) – France · **78**
 
 ## AI Design Render (30)
 
@@ -248,13 +245,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **77**/100
 
-- [Travel customer representative](https://haszno.com/hu/allasok/kulso/817739) – France · **77** · 🆕
-
-## Golden Hire (1)
-
-Haszno Score: **65**/100
-
-- [Directeur Marketing Opérationnel - Freelance H/F](https://haszno.com/hu/allasok/kulso/622347) – France · **65**
+- [Travel customer representative](https://haszno.com/hu/allasok/kulso/817739) – France · **77**
 
 ## Grafana Labs (2)
 
@@ -285,7 +276,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **73**/100
 
-- [Remote Travel Specialist](https://haszno.com/hu/allasok/kulso/817682) – France · **73** · 🆕
+- [Remote Travel Specialist](https://haszno.com/hu/allasok/kulso/817682) – France · **73**
 
 ## Hubency (1)
 
@@ -1124,23 +1115,17 @@ Haszno Score: **77**/100
 
 - [English Teacher for Children – Remote](https://haszno.com/hu/allasok/kulso/771713) – France · **77**
 
-## Waat (1)
-
-Haszno Score: **65**/100
-
-- [Chargé d'affaires F/H - Toulouse](https://haszno.com/hu/allasok/kulso/622492) – France · **65**
-
 ## Walter Learning (7)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Chirurgien-Dentiste Formateur (Dermatologie buccale)](https://haszno.com/hu/allasok/kulso/763082) – France · **75**
-- [Jury d'examen - Intelligence Artificielle Générative](https://haszno.com/hu/allasok/kulso/763075) – France · **75**
-- [Formateur - Bilan de Soins Infirmiers (BSI)](https://haszno.com/hu/allasok/kulso/763074) – France · **75**
-- [Formateur - Masseur-kinésithérapeute - Épaule](https://haszno.com/hu/allasok/kulso/763073) – France · **75**
-- [Formateur - Podologue - Bilan Diagnostic du Coureur](https://haszno.com/hu/allasok/kulso/763072) – France · **75**
-- [Formateur - ACACED](https://haszno.com/hu/allasok/kulso/763071) – France · **75**
-- [Infirmier libéral - Formateur](https://haszno.com/hu/allasok/kulso/763069) – France · **75**
+- [Chirurgien-Dentiste Formateur (Dermatologie buccale)](https://haszno.com/hu/allasok/kulso/763082) – France · **70**
+- [Jury d'examen - Intelligence Artificielle Générative](https://haszno.com/hu/allasok/kulso/763075) – France · **70**
+- [Formateur - Bilan de Soins Infirmiers (BSI)](https://haszno.com/hu/allasok/kulso/763074) – France · **70**
+- [Formateur - Masseur-kinésithérapeute - Épaule](https://haszno.com/hu/allasok/kulso/763073) – France · **70**
+- [Formateur - Podologue - Bilan Diagnostic du Coureur](https://haszno.com/hu/allasok/kulso/763072) – France · **70**
+- [Formateur - ACACED](https://haszno.com/hu/allasok/kulso/763071) – France · **70**
+- [Infirmier libéral - Formateur](https://haszno.com/hu/allasok/kulso/763069) – France · **70**
 
 ## Welo Global (4)
 

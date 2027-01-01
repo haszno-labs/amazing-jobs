@@ -1,20 +1,12 @@
 # Remote work open from here – Innen is végezhető távmunka · Slovakia – Szlovákia
 
-3,264 open jobs · 1,232 companies · Haszno Score 73/100 · 🆕 55 new in 24 h
+3,262 open jobs · 1,231 companies · Haszno Score 73/100 · 🆕 43 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
-
-## VendueTech (3)
-
-Haszno Score: **75**/100
-
-- [Lead Data Analyst - Remote, Europe, Part Time](https://haszno.com/hu/allasok/kulso/802159) – remote · **79**
-- [Founding Head of Sales - Remote, Europe](https://haszno.com/hu/allasok/kulso/334895) – remote · **76**
-- [Growth Marketer - Europe, Part Time](https://haszno.com/hu/allasok/kulso/170535) – remote · **70**
 
 ## Verbio (2)
 
@@ -400,15 +392,15 @@ Haszno Score: **74**/100
 
 ## Woloyem (1)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [International Operations Manager](https://haszno.com/hu/allasok/kulso/518783) – remote · **75**
+- [International Operations Manager](https://haszno.com/hu/allasok/kulso/518783) – remote · **72**
 
 ## Wolters Kluwer (3)
 
 Haszno Score: **78**/100
 
-- [Senior Full Stack Engineer, AI Platform &amp; Agents](https://haszno.com/hu/allasok/kulso/702362) – remote · **85**
+- [Senior Full Stack Engineer, AI Platform &amp; Agents](https://haszno.com/hu/allasok/kulso/702362) – remote · **83**
 - [Principal Full Stack Engineer, AI Platform &amp; Agents](https://haszno.com/hu/allasok/kulso/292314) – remote · **78**
 - [Customer Success Manager - EMEA (Brightflag)](https://haszno.com/hu/allasok/kulso/47) – remote · **72**
 
@@ -426,9 +418,9 @@ Haszno Score: **67**/100
 
 ## Workpay (1)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [Senior Business Development Executive EMEA EOR](https://haszno.com/hu/allasok/kulso/516275) – remote · **75**
+- [Senior Business Development Executive EMEA EOR](https://haszno.com/hu/allasok/kulso/516275) – remote · **72**
 
 ## Workster Jobs (5)
 
@@ -501,10 +493,10 @@ Haszno Score: **74**/100
 
 ## XION (2)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Head of Design](https://haszno.com/hu/allasok/kulso/680604) – remote · **70**
-- [Project Manager - Marketing](https://haszno.com/hu/allasok/kulso/680603) – remote · **70**
+- [Head of Design](https://haszno.com/hu/allasok/kulso/680604) – remote · **72**
+- [Project Manager - Marketing](https://haszno.com/hu/allasok/kulso/680603) – remote · **72**
 
 ## Xperteez Technology (4)
 

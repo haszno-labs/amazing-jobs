@@ -292,9 +292,9 @@ Haszno Score: **76**/100
 
 ## Clarios (1)
 
-Haszno Score: **84**/100
+Haszno Score: **79**/100
 
-- [Revenue Operations Analyst](https://haszno.com/hu/allasok/kulso/762803) – Bratislava · **84**
+- [Revenue Operations Analyst](https://haszno.com/hu/allasok/kulso/762803) – Bratislava · **79**
 
 ## Člen koncernu AGROFERT (1)
 

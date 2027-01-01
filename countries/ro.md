@@ -1,6 +1,6 @@
 # Romania – Románia
 
-1,907 open jobs · 558 companies · Haszno Score 73/100 · 🆕 19 new in 24 h
+1,905 open jobs · 556 companies · Haszno Score 73/100 · 🆕 19 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1209,9 +1209,9 @@ Haszno Score: **66**/100
 
 ## DELONGHI ROMANIA SRL (1)
 
-Haszno Score: **81**/100
+Haszno Score: **78**/100
 
-- [Junior HR - Talents Academy Programme \| Jucu, Cluj](https://haszno.com/hu/allasok/kulso/612855) – Cluj-Napoca · **81**
+- [Junior HR - Talents Academy Programme \| Jucu, Cluj](https://haszno.com/hu/allasok/kulso/612855) – Cluj-Napoca · **78**
 
 ## DENIS SRL (1)
 
@@ -2164,10 +2164,10 @@ Haszno Score: **72**/100
 
 ## HyPlus Technology GmbH (2)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [Data Analyst](https://haszno.com/hu/allasok/kulso/763006) – Romania · **81**
-- [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/763002) – Romania · **81**
+- [Data Analyst](https://haszno.com/hu/allasok/kulso/763006) – Romania · **76**
+- [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/763002) – Romania · **76**
 
 ## IAR SA (1)
 
@@ -2551,12 +2551,6 @@ Haszno Score: **79**/100
 Haszno Score: **67**/100
 
 - [Traducator autorizat limba engleza in Cluj-Napoca (la fata locului)](https://haszno.com/hu/allasok/kulso/608701) – Cluj-Napoca · **67**
-
-## LIZY (1)
-
-Haszno Score: **65**/100
-
-- [🌎 Senior Full Stack Developer](https://haszno.com/hu/allasok/kulso/622490) – Romania · **65**
 
 ## LOEDIGE MACHINE SRL (1)
 
@@ -3389,12 +3383,6 @@ Haszno Score: **74**/100
 Haszno Score: **68**/100
 
 - [Intelligent Automation Developer](https://haszno.com/hu/allasok/kulso/739727) – Bucharest, Romania · **68**
-
-## Pythian (1)
-
-Haszno Score: **65**/100
-
-- [Senior SQL Server Database Consultant](https://haszno.com/hu/allasok/kulso/622410) – Romania · **65**
 
 ## Qfort (1)
 

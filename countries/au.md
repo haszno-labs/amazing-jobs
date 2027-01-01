@@ -1,10 +1,10 @@
 # Australia – Ausztrália
 
-110 open jobs · 59 companies · Haszno Score 73/100 · 🆕 16 new in 24 h
+110 open jobs · 59 companies · Haszno Score 73/100 · 🆕 12 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
 
 - [Executive Assistant](https://haszno.com/hu/allasok/kulso/828986) – Ping Identity – Australia · remote · **76** · 🆕
 - [Staff Software Engineer](https://haszno.com/hu/allasok/kulso/822543) – Bjak – Australia · **80** · 🆕
@@ -18,10 +18,6 @@
 - [Technical Product Manager - AI Finance](https://haszno.com/hu/allasok/kulso/822658) – Bjak – Australia · **80** · 🆕
 - [Product Lead - AI Finance](https://haszno.com/hu/allasok/kulso/822705) – Bjak – Australia · **80** · 🆕
 - [Product Owner, Technical - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822709) – Bjak – Australia · **80** · 🆕
-- [Technical Support Specialist II (12 month FTC)](https://haszno.com/hu/allasok/kulso/819631) – Smartsheet – Australia · remote · **80** · 🆕
-- [Online Cruise Vacation Consultant](https://haszno.com/hu/allasok/kulso/817688) – HB Travels – Australia · **73** · 🆕
-- [Vacation Planning Specialist](https://haszno.com/hu/allasok/kulso/817737) – Getaway Travel Agency – Australia · **77** · 🆕
-- [Digital Transformation &amp; AI Intern](https://haszno.com/hu/allasok/kulso/817779) – PowerData Group Consulting – Australia · **70** · 🆕
 
 ## ActiveCampaign (1)
 
@@ -181,7 +177,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **77**/100
 
-- [Vacation Planning Specialist](https://haszno.com/hu/allasok/kulso/817737) – Australia · **77** · 🆕
+- [Vacation Planning Specialist](https://haszno.com/hu/allasok/kulso/817737) – Australia · **77**
 
 ## GitLab (2)
 
@@ -225,7 +221,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **73**/100
 
-- [Online Cruise Vacation Consultant](https://haszno.com/hu/allasok/kulso/817688) – Australia · **73** · 🆕
+- [Online Cruise Vacation Consultant](https://haszno.com/hu/allasok/kulso/817688) – Australia · **73**
 
 ## Humanforce (1)
 
@@ -268,9 +264,9 @@ Haszno Score: **75**/100
 
 ## Language Trainers (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [ID 1149786 Language teacher - Online Estonian](https://haszno.com/hu/allasok/kulso/763055) – Australia · **75**
+- [ID 1149786 Language teacher - Online Estonian](https://haszno.com/hu/allasok/kulso/763055) – Australia · **70**
 
 ## LeoLabs (1)
 
@@ -338,7 +334,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **70**/100
 
-- [Digital Transformation &amp; AI Intern](https://haszno.com/hu/allasok/kulso/817779) – Australia · **70** · 🆕
+- [Digital Transformation &amp; AI Intern](https://haszno.com/hu/allasok/kulso/817779) – Australia · **70**
 
 ## Precision Medicine Group (1)
 
@@ -356,7 +352,7 @@ Haszno Score: **64**/100
 
 Haszno Score: **80**/100
 
-- [Technical Support Specialist II (12 month FTC)](https://haszno.com/hu/allasok/kulso/819631) – Australia · remote · **80** · 🆕
+- [Technical Support Specialist II (12 month FTC)](https://haszno.com/hu/allasok/kulso/819631) – Australia · remote · **80**
 
 ## Spawnpoint Media (1)
 

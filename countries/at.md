@@ -1,10 +1,10 @@
 # Austria – Ausztria
 
-375 open jobs · 52 companies · Haszno Score 75/100 · 🆕 21 new in 24 h
+375 open jobs · 52 companies · Haszno Score 75/100 · 🆕 20 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (21)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (20)
 
 - [Product Owner, Technical - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822531) – Bjak – Austria · **80** · 🆕
 - [Technical Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822542) – Bjak – Austria · **80** · 🆕
@@ -26,7 +26,6 @@
 - [Spieltagsmitarbeiter/in Bullstore](https://haszno.com/hu/allasok/kulso/820651) – Red Bull GmbH – Austria · **84** · 🆕
 - [Ponuka práce pre hotelový personál ako chyžná/chyžný/čašník/čašníčka/kuchár/pomocník s nemčinou](https://haszno.com/hu/allasok/kulso/829914) – Ing. Petra Hugecová – Rakúsko · **65** · 🆕
 - [Mitarbeiter Verkauf Lebensmittel/Getränkeabteilung (m/w/d)…](https://haszno.com/hu/allasok/kulso/818683) – SPAR Österreich – Austria · **76** · 🆕
-- [International Key Account Manager - Catering](https://haszno.com/hu/allasok/kulso/818692) – Red Bull GmbH – Austria · **86** · 🆕
 
 ## A1 Telekom Austria (11)
 
@@ -53,9 +52,9 @@ Haszno Score: **69**/100
 
 ## Andritz Group (14)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
-- [Ferialpraktikum ANDRITZ AG Raaba (m/f/d)](https://haszno.com/hu/allasok/kulso/680706) – Austria · **76**
+- [Ferialpraktikum ANDRITZ AG Raaba (m/f/d)](https://haszno.com/hu/allasok/kulso/680706) – Austria · **74**
 - [Installation Project Coordinator Sales (m/w/d)](https://haszno.com/hu/allasok/kulso/619019) – Austria · **71**
 - [Schichtleiter\:in Stabfertigung (m/w/d)](https://haszno.com/hu/allasok/kulso/617701) – Austria · **71**
 - [Aktivteilkonstrukteur Generator (m/w/d)](https://haszno.com/hu/allasok/kulso/614126) – Austria · **66**
@@ -385,7 +384,7 @@ Haszno Score: **83**/100
 
 - [Spieltagsmitarbeiter/in Bullstore](https://haszno.com/hu/allasok/kulso/820651) – Austria · **84** · 🆕
 - [Internship International Q-Commerce](https://haszno.com/hu/allasok/kulso/820596) – Austria · **86** · 🆕
-- [International Key Account Manager - Catering](https://haszno.com/hu/allasok/kulso/818692) – Austria · **86** · 🆕
+- [International Key Account Manager - Catering](https://haszno.com/hu/allasok/kulso/818692) – Austria · **86**
 - [IT Service Owner – Enterprise Email &amp; Messaging Services](https://haszno.com/hu/allasok/kulso/796394) – Austria · **84**
 - [Replenishment Planning Specialist](https://haszno.com/hu/allasok/kulso/796393) – Austria · **88**
 - [YouTube Content Producer \@redbull](https://haszno.com/hu/allasok/kulso/796392) – Austria · **86**

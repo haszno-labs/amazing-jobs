@@ -1658,9 +1658,9 @@ Haszno Score: **70**/100
 
 ## TESCO STORES SR, a.s. (2)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
-- [Operátor/ka call centra - brigáda pre VŠ študentov](https://haszno.com/hu/allasok/kulso/762805) – Bratislava · **76**
+- [Operátor/ka call centra - brigáda pre VŠ študentov](https://haszno.com/hu/allasok/kulso/762805) – Bratislava · **71**
 - [Pekár/ka pre Tesco Malacky (Ref. č.\: 4025)](https://haszno.com/hu/allasok/kulso/557515) – Malacky · **69**
 
 ## TESEC, s.r.o. (1)

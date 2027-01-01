@@ -1,6 +1,6 @@
 # Indonesia – Indonézia
 
-22 open jobs · 14 companies · Haszno Score 74/100 · 🆕 5 new in 24 h
+21 open jobs · 13 companies · Haszno Score 74/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -82,12 +82,6 @@ Haszno Score: **63**/100
 Haszno Score: **68**/100
 
 - [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/626990) – Indonesia · **68**
-
-## Tether Operations Limited (1)
-
-Haszno Score: **81**/100
-
-- [Expansion Manager Indonesia](https://haszno.com/hu/allasok/kulso/622439) – Indonesia · **81**
 
 ## Write Edge (2)
 

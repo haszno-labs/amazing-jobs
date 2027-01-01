@@ -98,10 +98,10 @@ Haszno Score: **66**/100
 
 ## Bajai Szakképzési Centrum (2)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [gazdasági ügyintéző](https://haszno.com/hu/allasok/kulso/686356) – Baja · **74**
-- [munkaügyi ügyintéző](https://haszno.com/hu/allasok/kulso/686354) – Baja · **76**
+- [gazdasági ügyintéző](https://haszno.com/hu/allasok/kulso/686356) – Baja · **69**
+- [munkaügyi ügyintéző](https://haszno.com/hu/allasok/kulso/686354) – Baja · **71**
 
 ## Bakony Ipari Keramia Kft. (1)
 
@@ -695,9 +695,9 @@ Haszno Score: **73**/100
 
 ## Kisvárdai Polgármesteri Hivatal (1)
 
-Haszno Score: **85**/100
+Haszno Score: **80**/100
 
-- [jegyző](https://haszno.com/hu/allasok/kulso/754815) – Kisvárda · **85**
+- [jegyző](https://haszno.com/hu/allasok/kulso/754815) – Kisvárda · **80**
 
 ## Kozbeszerzesi Hatosag (1)
 
@@ -1272,9 +1272,9 @@ Haszno Score: **72**/100
 
 ## Tatabányai Tankerületi Központ (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [pedagógiai asszisztens](https://haszno.com/hu/allasok/kulso/686355) – Tata · **78**
+- [pedagógiai asszisztens](https://haszno.com/hu/allasok/kulso/686355) – Tata · **73**
 
 ## team.blue (1)
 

@@ -1,10 +1,10 @@
 # China – Kína
 
-111 open jobs · 58 companies · Haszno Score 72/100 · 🆕 17 new in 24 h
+109 open jobs · 58 companies · Haszno Score 72/100 · 🆕 16 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
 
 - [Content Manager](https://haszno.com/hu/allasok/kulso/831833) – VT Markets – China · **70** · 🆕
 - [Senior MSL (Home Office, CN)](https://haszno.com/hu/allasok/kulso/827318) – Grifols – China · **73** · 🆕
@@ -22,7 +22,6 @@
 - [Chief of Staff - AI Neobank App](https://haszno.com/hu/allasok/kulso/829040) – Bjak – China · remote · **76** · 🆕
 - [Founder's Office](https://haszno.com/hu/allasok/kulso/829042) – Bjak – China · remote · **78** · 🆕
 - [Strategy &amp; Operations Lead](https://haszno.com/hu/allasok/kulso/829043) – Bjak – China · remote · **76** · 🆕
-- [Experienced Hmong Interpreter](https://haszno.com/hu/allasok/kulso/817694) – AsiaLocalize – China · **77** · 🆕
 
 ## ABB (1)
 
@@ -30,13 +29,12 @@ Haszno Score: **72**/100
 
 - [Sales Specialist](https://haszno.com/hu/allasok/kulso/747605) – China · **72**
 
-## Abbott (3)
+## Abbott (2)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
 - [Sr. Technical Service Specialist](https://haszno.com/hu/allasok/kulso/793673) – China · **77**
 - [District Manager - Pharmacy](https://haszno.com/hu/allasok/kulso/631345) – China · **70**
-- [Medical Representative](https://haszno.com/hu/allasok/kulso/622386) – China · **70**
 
 ## AbbVie (4)
 
@@ -59,12 +57,11 @@ Haszno Score: **71**/100
 
 - [Customer Success Producer (China)](https://haszno.com/hu/allasok/kulso/688784) – China · remote · **71**
 
-## Agilent Technologies (2)
+## Agilent Technologies (1)
 
-Haszno Score: **74**/100
+Haszno Score: **77**/100
 
 - [服务品销售工程师](https://haszno.com/hu/allasok/kulso/802519) – China · **77**
-- [Informatics service engineer](https://haszno.com/hu/allasok/kulso/622394) – China · **70**
 
 ## Airbnb (2)
 
@@ -75,9 +72,9 @@ Haszno Score: **69**/100
 
 ## Amgen (3)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Biopharmaceutical Rep-Prolia-Ningbo](https://haszno.com/hu/allasok/kulso/763142) – China · **77**
+- [Biopharmaceutical Rep-Prolia-Ningbo](https://haszno.com/hu/allasok/kulso/763142) – China · **72**
 - [Biopharmaceutical Rep-Combo-Yingkou](https://haszno.com/hu/allasok/kulso/738439) – China · **72**
 - [Regional Marketing Mgr](https://haszno.com/hu/allasok/kulso/638100) – China · **70**
 
@@ -85,7 +82,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **77**/100
 
-- [Experienced Hmong Interpreter](https://haszno.com/hu/allasok/kulso/817694) – China · **77** · 🆕
+- [Experienced Hmong Interpreter](https://haszno.com/hu/allasok/kulso/817694) – China · **77**
 
 ## Averna (1)
 
@@ -143,9 +140,9 @@ Haszno Score: **75**/100
 
 ## Bosch Group (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [JMP-Cost Control Business Partner (ME)](https://haszno.com/hu/allasok/kulso/757675) – China · **75**
+- [JMP-Cost Control Business Partner (ME)](https://haszno.com/hu/allasok/kulso/757675) – China · **70**
 
 ## Bracco (1)
 
