@@ -1002,9 +1002,9 @@ Haszno Score: **56**/100
 
 ## BlueGrid D.O.O. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Python Engineer – Data &amp; ML Pipelines](https://haszno.com/hu/allasok/kulso/697347) – Serbia · **65**
+- [Python Engineer – Data &amp; ML Pipelines](https://haszno.com/hu/allasok/kulso/697347) – Serbia · **63**
 
 ## Bluewash express d.o.o. (2)
 

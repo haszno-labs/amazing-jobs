@@ -1,10 +1,10 @@
 # Logistics – Logisztika · Hungary – Magyarország
 
-377 open jobs · 237 companies · Haszno Score 78/100 · 🆕 20 new in 24 h
+377 open jobs · 237 companies · Haszno Score 78/100 · 🆕 18 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (20)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
 
 - [Autóbuszvezető](https://haszno.com/hu/allasok/kulso/841203) – Cser Roland Szallitasi Kereskedelmi és Szolgáltató Kft. – Hungary · **70** · 🆕
 - [Targoncavezető](https://haszno.com/hu/allasok/kulso/844969) – Humán Centrum Kft. – Miskolc · **82** · 🆕
@@ -24,8 +24,6 @@
 - [Targoncavezető, raktáros](https://haszno.com/hu/allasok/kulso/832496) – Alba Zochling Kft. – Székesfehérvár · **78** · 🆕
 - [Szállítási munkatárs](https://haszno.com/hu/allasok/kulso/832561) – Tatabanya Eromu Kft. – Tatabánya · **81** · 🆕
 - [Tengeri fuvarszervező](https://haszno.com/hu/allasok/kulso/841215) – Dsv Air Sea Hungary Kft. – Budapest · **78** · 🆕
-- [Raktáros – ADR gépjárművezető](https://haszno.com/hu/allasok/kulso/832562) – Beck And Partners Kft. – Oroszlány · **85** · 🆕
-- [Raktári anyagmozgató-targoncás](https://haszno.com/hu/allasok/kulso/832669) – Flextronics International Kft. – Zalaegerszeg · **85** · 🆕
 
 ## A.P. Moller - Maersk (2)
 
@@ -174,7 +172,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **85**/100
 
-- [Raktáros – ADR gépjárművezető](https://haszno.com/hu/allasok/kulso/832562) – Oroszlány · **85** · 🆕
+- [Raktáros – ADR gépjárművezető](https://haszno.com/hu/allasok/kulso/832562) – Oroszlány · **85**
 
 ## Biofilter Zrt. (1)
 
@@ -485,7 +483,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **85**/100
 
-- [Raktári anyagmozgató-targoncás](https://haszno.com/hu/allasok/kulso/832669) – Zalaegerszeg · **85** · 🆕
+- [Raktári anyagmozgató-targoncás](https://haszno.com/hu/allasok/kulso/832669) – Zalaegerszeg · **85**
 
 ## Flexwork Hungary Kft. (1)
 
@@ -1084,9 +1082,9 @@ Haszno Score: **80**/100
 
 ## Orszagos Verellato Szolgalat (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Gépkocsivezető](https://haszno.com/hu/allasok/kulso/703681) – Veszprém · **65**
+- [Gépkocsivezető](https://haszno.com/hu/allasok/kulso/703681) – Veszprém · **63**
 
 ## Pack.com (1)
 
@@ -1145,12 +1143,12 @@ Haszno Score: **70**/100
 
 ## POSTAAUTÓ DUNA ZRT. (6)
 
-Haszno Score: **87**/100
+Haszno Score: **86**/100
 
 - [Csomagkézbesítő futár](https://haszno.com/hu/allasok/kulso/811497) – Miskolc · **88**
 - [Csomagkézbesítő futár](https://haszno.com/hu/allasok/kulso/808877) – Szeged · **88**
 - [Csomagkézbesítő futár](https://haszno.com/hu/allasok/kulso/805981) – Salgótarján · **88**
-- [Csomagkézbesítő futár](https://haszno.com/hu/allasok/kulso/775546) – Szombathely · **88**
+- [Csomagkézbesítő futár](https://haszno.com/hu/allasok/kulso/775546) – Szombathely · **83**
 - [Csomagkézbesítő futár](https://haszno.com/hu/allasok/kulso/754783) – Zalaegerszeg · **88**
 - [Csomagkézbesítő futár](https://haszno.com/hu/allasok/kulso/659259) – Esztergom · **81**
 

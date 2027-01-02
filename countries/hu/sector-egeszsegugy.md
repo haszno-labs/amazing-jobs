@@ -1,17 +1,16 @@
 # Healthcare – Egészségügy · Hungary – Magyarország
 
-175 open jobs · 100 companies · Haszno Score 76/100 · 🆕 6 new in 24 h
+175 open jobs · 100 companies · Haszno Score 76/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [Radiográfus](https://haszno.com/hu/allasok/kulso/841216) – Nagyatadi Kórház – Nagyatad · **81** · 🆕
 - [Bőrgyógyász szakorvos](https://haszno.com/hu/allasok/kulso/841217) – Ferencvarosi Egeszsegugyi Szolgalat – Budapest · **73** · 🆕
 - [Rehabilitációs orvosszakértő](https://haszno.com/hu/allasok/kulso/841218) – Budapest Fovaros Kormanyhivatala – Budapest · **85** · 🆕
 - [Gyógyszertári szakasszisztens](https://haszno.com/hu/allasok/kulso/841221) – Szent Lorinc Patika Bt. – Budapest · **78** · 🆕
 - [Safety Evaluation and Risk Management Physician (LV)](https://haszno.com/hu/allasok/kulso/841223) – Tech People Hungary Kft. – Budapest · **85** · 🆕
-- [Diplomás ápoló](https://haszno.com/hu/allasok/kulso/841226) – Magyar Maltai Szeretetszolgalat Egyesulet Kmr – Budapest · **78** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -343,7 +342,7 @@ Haszno Score: **85**/100
 
 Haszno Score: **78**/100
 
-- [Diplomás ápoló](https://haszno.com/hu/allasok/kulso/841226) – Budapest · **78** · 🆕
+- [Diplomás ápoló](https://haszno.com/hu/allasok/kulso/841226) – Budapest · **78**
 
 ## Márta Mária Otthon (1)
 
@@ -532,7 +531,7 @@ Haszno Score: **75**/100
 - [Üzemi analitikai laboráns](https://haszno.com/hu/allasok/kulso/678570) – Dorog · **86**
 - [Gyógyszercsomagoló, gépkezelő](https://haszno.com/hu/allasok/kulso/671775) – Budapest · **70**
 - [Szenior üzemi analitikai laboráns](https://haszno.com/hu/allasok/kulso/375297) – Dorog · **78**
-- [Orvoslátogató (Tolna megye, bajai, kalocsai, dunaújvárosi kistérség)](https://haszno.com/hu/allasok/kulso/218888) – Tolna · **66**
+- [Orvoslátogató (Tolna megye, bajai, kalocsai, dunaújvárosi kistérség)](https://haszno.com/hu/allasok/kulso/218888) – Hungary · **66**
 
 ## Sarvari Szent Laszlo Kórház (1)
 

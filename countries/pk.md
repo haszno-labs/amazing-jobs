@@ -38,11 +38,11 @@ Haszno Score: **65**/100
 
 ## B2B Realty (3)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Maintenance Coordinator Intern](https://haszno.com/hu/allasok/kulso/697341) – Pakistan · **68**
-- [Customer Success Representative](https://haszno.com/hu/allasok/kulso/697340) – Pakistan · **68**
-- [CSR Intern](https://haszno.com/hu/allasok/kulso/697330) – Pakistan · **68**
+- [Maintenance Coordinator Intern](https://haszno.com/hu/allasok/kulso/697341) – Pakistan · **66**
+- [Customer Success Representative](https://haszno.com/hu/allasok/kulso/697340) – Pakistan · **66**
+- [CSR Intern](https://haszno.com/hu/allasok/kulso/697330) – Pakistan · **66**
 
 ## Clustox (1)
 
@@ -145,6 +145,6 @@ Haszno Score: **76**/100
 
 ## VIDIZMO (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Account Manager (Night Shift)](https://haszno.com/hu/allasok/kulso/697425) – Pakistan · **65**
+- [Account Manager (Night Shift)](https://haszno.com/hu/allasok/kulso/697425) – Pakistan · **63**

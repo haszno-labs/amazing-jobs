@@ -1,16 +1,15 @@
 # Szombathely · Hungary – Magyarország
 
-40 open jobs · 23 companies · Haszno Score 80/100 · 🆕 5 new in 24 h
+40 open jobs · 23 companies · Haszno Score 80/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [Fólia gépkezelő](https://haszno.com/hu/allasok/kulso/832637) – Faerch Hungary Kft. – Szombathely · **85** · 🆕
 - [Villanyszerelő](https://haszno.com/hu/allasok/kulso/832638) – Faerch Hungary Kft. – Szombathely · **85** · 🆕
 - [Karbantartó gépbeállító](https://haszno.com/hu/allasok/kulso/832641) – Faerch Hungary Kft. – Szombathely · **85** · 🆕
 - [Operátor](https://haszno.com/hu/allasok/kulso/832642) – Faerch Hungary Kft. – Szombathely · **85** · 🆕
-- [Értékesítési szaktanácsadó - Szombathely](https://haszno.com/hu/allasok/kulso/832644) – Hora Hungary Kft. – Szombathely · **81** · 🆕
 
 ## Aladdin Medical Kft. (1)
 
@@ -59,7 +58,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **81**/100
 
-- [Értékesítési szaktanácsadó - Szombathely](https://haszno.com/hu/allasok/kulso/832644) – Szombathely · **81** · 🆕
+- [Értékesítési szaktanácsadó - Szombathely](https://haszno.com/hu/allasok/kulso/832644) – Szombathely · **81**
 
 ## Isi Automotive Hungary Kft. (1)
 
@@ -87,9 +86,9 @@ Haszno Score: **81**/100
 
 ## POSTAAUTÓ DUNA ZRT. (1)
 
-Haszno Score: **88**/100
+Haszno Score: **83**/100
 
-- [Csomagkézbesítő futár](https://haszno.com/hu/allasok/kulso/775546) – Szombathely · **88**
+- [Csomagkézbesítő futár](https://haszno.com/hu/allasok/kulso/775546) – Szombathely · **83**
 
 ## Prodiák Iskolaszövetkezet (3)
 

@@ -1,16 +1,10 @@
 # Sweden – Svédország
 
-8,548 open jobs · 2,188 companies · Haszno Score 76/100 · 🆕 108 new in 24 h
+8,547 open jobs · 2,187 companies · Haszno Score 76/100 · 🆕 106 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [#–I](se.md) · **I–R** · [R–Z](se-3.md)
-
-## Infinity IT Consulting AB (1)
-
-Haszno Score: **72**/100
-
-- [Nätverkstekniker med Cisco- och Fortinet-kompetens](https://haszno.com/hu/allasok/kulso/634700) – Ludvika · **72**
 
 ## Infranord AB (5)
 

@@ -1,10 +1,10 @@
 # Poland – Lengyelország
 
-674 open jobs · 105 companies · Haszno Score 74/100 · 🆕 26 new in 24 h
+674 open jobs · 105 companies · Haszno Score 74/100 · 🆕 25 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (26)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (25)
 
 - [Senior Site Contracts Specialist](https://haszno.com/hu/allasok/kulso/845770) – Syneos Health India Private Limited – Poland · **88** · 🆕
 - [Senior Program Manager](https://haszno.com/hu/allasok/kulso/840482) – HSP Group – Poland · **80** · 🆕
@@ -31,7 +31,6 @@
 - [Field Application Engineer IP&amp;E](https://haszno.com/hu/allasok/kulso/836423) – Arrow Electronics, Inc. – Poland · **88** · 🆕
 - [Lead Business Analyst – Freelance](https://haszno.com/hu/allasok/kulso/837597) – Lingaro – Poland · remote · **84** · 🆕
 - [AI Developer](https://haszno.com/hu/allasok/kulso/829800) – Atos – Wrocław, Dolnośląskie, Poland · **80** · 🆕
-- [Senior Sales Manager](https://haszno.com/hu/allasok/kulso/831865) – Ocado Group – Poland · **70** · 🆕
 
 ## 360dialog (3)
 
@@ -777,7 +776,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **70**/100
 
-- [Senior Sales Manager](https://haszno.com/hu/allasok/kulso/831865) – Poland · **70** · 🆕
+- [Senior Sales Manager](https://haszno.com/hu/allasok/kulso/831865) – Poland · **70**
 
 ## Okendo (1)
 

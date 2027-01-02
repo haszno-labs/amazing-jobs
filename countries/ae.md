@@ -108,9 +108,9 @@ Haszno Score: **66**/100
 
 ## DataRobot (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [Principal AI Engineer](https://haszno.com/hu/allasok/kulso/593772) – Dubai, United Arab Emirates · **71**
+- [Principal AI Engineer](https://haszno.com/hu/allasok/kulso/593772) – Dubai, United Arab Emirates · **66**
 
 ## dell (1)
 

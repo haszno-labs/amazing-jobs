@@ -1,14 +1,13 @@
 # Tatabánya · Hungary – Magyarország
 
-29 open jobs · 27 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
+29 open jobs · 27 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [RFP helyszíni ellenőrzési referens (Tatabánya)](https://haszno.com/hu/allasok/kulso/832558) – Magyar Allamkincstar – Tatabánya · **85** · 🆕
 - [Szállítási munkatárs](https://haszno.com/hu/allasok/kulso/832561) – Tatabanya Eromu Kft. – Tatabánya · **81** · 🆕
-- [Értékesítési szaktanácsadó - Tatabánya](https://haszno.com/hu/allasok/kulso/832564) – Hora Hungary Kft. – Tatabánya · **81** · 🆕
 
 ## Bardi Auto (1)
 
@@ -44,7 +43,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **81**/100
 
-- [Értékesítési szaktanácsadó - Tatabánya](https://haszno.com/hu/allasok/kulso/832564) – Tatabánya · **81** · 🆕
+- [Értékesítési szaktanácsadó - Tatabánya](https://haszno.com/hu/allasok/kulso/832564) – Tatabánya · **81**
 
 ## Ignacz Busz Kereskedelmi Fuvarozo és Szolgáltató Kft. (1)
 

@@ -1,12 +1,8 @@
 # Denmark – Dánia
 
-8 open jobs · 8 companies · Haszno Score 69/100 · 🆕 1 new in 24 h
+8 open jobs · 8 companies · Haszno Score 69/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Consulting Clinician - MADRS Clinical Rater (Danish Fluency)](https://haszno.com/hu/allasok/kulso/831898) – Cogstate – Denmark · **77** · 🆕
 
 ## be one solutions (1)
 
@@ -18,7 +14,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **77**/100
 
-- [Consulting Clinician - MADRS Clinical Rater (Danish Fluency)](https://haszno.com/hu/allasok/kulso/831898) – Denmark · **77** · 🆕
+- [Consulting Clinician - MADRS Clinical Rater (Danish Fluency)](https://haszno.com/hu/allasok/kulso/831898) – Denmark · **77**
 
 ## Databricks (1)
 

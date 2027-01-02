@@ -347,10 +347,10 @@ Haszno Score: **64**/100
 
 ## Danfoss (2)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
 - [Senior Professional, OT &amp; IoT](https://haszno.com/hu/allasok/kulso/792445) – Považská Bystrica · **80**
-- [Service Specialist - Programmer](https://haszno.com/hu/allasok/kulso/635850) – Vrbové · **75**
+- [Service Specialist - Programmer](https://haszno.com/hu/allasok/kulso/635850) – Vrbové · **70**
 
 ## Datacomp s.r.o. (1)
 

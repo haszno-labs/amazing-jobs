@@ -83,9 +83,9 @@ Haszno Score: **77**/100
 
 ## Chainguard (1)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
-- [Enterprise Account Executive - Benelux](https://haszno.com/hu/allasok/kulso/524901) – Netherlands · remote · **73**
+- [Enterprise Account Executive - Benelux](https://haszno.com/hu/allasok/kulso/524901) – Netherlands · remote · **70**
 
 ## commercetools (1)
 
@@ -456,9 +456,9 @@ Haszno Score: **59**/100
 
 ## Time to Hire (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Freelance E-Commerce Operations &amp; AI Manager - 25-30h/week](https://haszno.com/hu/allasok/kulso/697420) – Netherlands · **65**
+- [Freelance E-Commerce Operations &amp; AI Manager - 25-30h/week](https://haszno.com/hu/allasok/kulso/697420) – Netherlands · **63**
 
 ## Umbrellia s. r. o. (1)
 

@@ -1,10 +1,10 @@
 # Mexico – Mexikó
 
-166 open jobs · 103 companies · Haszno Score 73/100 · 🆕 15 new in 24 h
+166 open jobs · 103 companies · Haszno Score 73/100 · 🆕 14 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
 
 - [Senior Meta Media Buyer and Creative Strategist](https://haszno.com/hu/allasok/kulso/845735) – Sweat Pants Agency – Mexico · **75** · 🆕
 - [Senior ML / AI Engineer (USD 5K/month)](https://haszno.com/hu/allasok/kulso/845832) – NOUS Latam – Mexico · **70** · 🆕
@@ -20,7 +20,6 @@
 - [Senior Applied AI Engineer (Python &amp; AI Agents) - México Only](https://haszno.com/hu/allasok/kulso/831840) – DaCodes – Mexico · **73** · 🆕
 - [Exchange Security Customer Engineer (Bilingual English)](https://haszno.com/hu/allasok/kulso/831851) – Concentrix – Costa Rica, Mexico, Nicaragua · **77** · 🆕
 - [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/831853) – Infios – Mexico · **75** · 🆕
-- [Consultor Senior de Ventas Educativas](https://haszno.com/hu/allasok/kulso/831915) – TripleTen – Mexico · **75** · 🆕
 
 ## Acceleration Partners (1)
 
@@ -613,7 +612,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **75**/100
 
-- [Consultor Senior de Ventas Educativas](https://haszno.com/hu/allasok/kulso/831915) – Mexico · **75** · 🆕
+- [Consultor Senior de Ventas Educativas](https://haszno.com/hu/allasok/kulso/831915) – Mexico · **75**
 
 ## Truelogic (5)
 

@@ -153,9 +153,9 @@ Haszno Score: **68**/100
 
 ## Adient (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Plant Assistant](https://haszno.com/hu/allasok/kulso/635851) – Bratislava · **70**
+- [Plant Assistant](https://haszno.com/hu/allasok/kulso/635851) – Bratislava · **65**
 
 ## Adient Slovakia s.r.o. (1)
 
@@ -547,9 +547,9 @@ Haszno Score: **70**/100
 
 ## Atlas Copco Group (2)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
-- [Field Service Engineer SAS SK](https://haszno.com/hu/allasok/kulso/694936) – Bratislava · remote · **75**
+- [Field Service Engineer SAS SK](https://haszno.com/hu/allasok/kulso/694936) – Bratislava · remote · **73**
 - [Inside Sales](https://haszno.com/hu/allasok/kulso/658717) – Bratislava · remote · **71**
 
 ## Atlas Copco s. r. o. (1)
@@ -5392,12 +5392,12 @@ Haszno Score: **71**/100
 
 ## PwC Slovakia (4)
 
-Haszno Score: **80**/100
+Haszno Score: **77**/100
 
 - [Senior Corporate Income TAX Consultant (CIT, M&amp;A) (m/f)](https://haszno.com/hu/allasok/kulso/782649) – Bratislava · **80**
 - [AR - Credit and Collection Support (m/f)](https://haszno.com/hu/allasok/kulso/778953) – Bratislava · **84**
-- [Process Consultant – Technology Consulting (German Projects) (m/f)](https://haszno.com/hu/allasok/kulso/635842) – Bratislava · **77**
-- [Junior Accountant with German (m/f)](https://haszno.com/hu/allasok/kulso/593734) – Bratislava · **77**
+- [Process Consultant – Technology Consulting (German Projects) (m/f)](https://haszno.com/hu/allasok/kulso/635842) – Bratislava · **72**
+- [Junior Accountant with German (m/f)](https://haszno.com/hu/allasok/kulso/593734) – Bratislava · **72**
 
 ## Qualysoft Digital - Erika Brestenská - Fervora (1)
 
@@ -5750,12 +5750,12 @@ Haszno Score: **65**/100
 
 ## Siemens (5)
 
-Haszno Score: **76**/100
+Haszno Score: **72**/100
 
-- [Servisný technik (ž/m)](https://haszno.com/hu/allasok/kulso/775526) – Bratislava · **76**
-- [Technický špecialista/tka – elektro](https://haszno.com/hu/allasok/kulso/775524) – Bratislava · **78**
-- [Technický špecialista/tka - mechanik/čka](https://haszno.com/hu/allasok/kulso/752010) – Bratislava · **76**
-- [Pomocný pracovník v servise lokomotív (ž/m)](https://haszno.com/hu/allasok/kulso/752007) – Bratislava · **76**
+- [Servisný technik (ž/m)](https://haszno.com/hu/allasok/kulso/775526) – Bratislava · **71**
+- [Technický špecialista/tka – elektro](https://haszno.com/hu/allasok/kulso/775524) – Bratislava · **73**
+- [Technický špecialista/tka - mechanik/čka](https://haszno.com/hu/allasok/kulso/752010) – Bratislava · **71**
+- [Pomocný pracovník v servise lokomotív (ž/m)](https://haszno.com/hu/allasok/kulso/752007) – Bratislava · **71**
 - [Servisný technik/technička a programátor/ka PLC systémov v oblasti HVAC aplikácií](https://haszno.com/hu/allasok/kulso/655961) – Bratislava · **73**
 
 ## Siemens Healthcare s. r. o. (2)

@@ -215,10 +215,10 @@ Haszno Score: **73**/100
 
 ## Nebius (2)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [Service Desk Technician Tier 1](https://haszno.com/hu/allasok/kulso/737477) – Singapore · remote · **80**
-- [Senior Customer AI Engineer - Token Factory](https://haszno.com/hu/allasok/kulso/706478) – Singapore · remote · **80**
+- [Senior Customer AI Engineer - Token Factory](https://haszno.com/hu/allasok/kulso/706478) – Singapore · remote · **78**
 
 ## Newbridge (1)
 

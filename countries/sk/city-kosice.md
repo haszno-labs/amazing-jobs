@@ -758,9 +758,9 @@ Haszno Score: **69**/100
 
 ## Hitachi Energy (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Junior Electrical Designer for HV Stations (thorough training under the supervision of an experienced colleague)](https://haszno.com/hu/allasok/kulso/694935) – Košice · **75**
+- [Junior Electrical Designer for HV Stations (thorough training under the supervision of an experienced colleague)](https://haszno.com/hu/allasok/kulso/694935) – Košice · **73**
 
 ## Hitachi Energy Slovakia, s.r.o. (3)
 

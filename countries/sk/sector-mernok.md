@@ -157,9 +157,9 @@ Haszno Score: **67**/100
 
 ## Atlas Copco Group (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Field Service Engineer SAS SK](https://haszno.com/hu/allasok/kulso/694936) – Bratislava · remote · **75**
+- [Field Service Engineer SAS SK](https://haszno.com/hu/allasok/kulso/694936) – Bratislava · remote · **73**
 
 ## Atlas Copco s. r. o. (1)
 
@@ -936,9 +936,9 @@ Haszno Score: **75**/100
 
 ## Hitachi Energy (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Junior Electrical Designer for HV Stations (thorough training under the supervision of an experienced colleague)](https://haszno.com/hu/allasok/kulso/694935) – Košice · **75**
+- [Junior Electrical Designer for HV Stations (thorough training under the supervision of an experienced colleague)](https://haszno.com/hu/allasok/kulso/694935) – Košice · **73**
 
 ## Hitachi Energy Slovakia, s.r.o. (1)
 
@@ -1978,9 +1978,9 @@ Haszno Score: **79**/100
 
 ## Siemens (2)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Hardvérový Inžinier (ž/m) - Retrofit](https://haszno.com/hu/allasok/kulso/775525) – Žilina · **78**
+- [Hardvérový Inžinier (ž/m) - Retrofit](https://haszno.com/hu/allasok/kulso/775525) – Žilina · **73**
 - [Servisný technik/technička a programátor/ka PLC systémov v oblasti HVAC aplikácií](https://haszno.com/hu/allasok/kulso/655961) – Bratislava · **73**
 
 ## Siemens Healthcare s. r. o. (1)

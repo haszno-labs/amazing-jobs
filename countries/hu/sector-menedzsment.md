@@ -888,9 +888,9 @@ Haszno Score: **83**/100
 
 ## Hilti Hungaria Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **69**/100
 
-- [Global Outperformer Program - Business Track](https://haszno.com/hu/allasok/kulso/261298) – Budapest · **73**
+- [Global Outperformer Program - Business Track](https://haszno.com/hu/allasok/kulso/261298) – Budapest · **69**
 
 ## Hireload (1)
 
@@ -981,9 +981,9 @@ Haszno Score: **72**/100
 
 ## INFUSE (8)
 
-Haszno Score: **37**/100
+Haszno Score: **36**/100
 
-- [Middle Project Manager (Remote, Contract)](https://haszno.com/hu/allasok/kulso/771855) – Budapest · **40**
+- [Middle Project Manager (Remote, Contract)](https://haszno.com/hu/allasok/kulso/771855) – Budapest · **35**
 - [Middle Project Manager (Remote, Contract)](https://haszno.com/hu/allasok/kulso/768144) – Hungary · **50**
 - [Senior Project Manager (Remote, Contract)](https://haszno.com/hu/allasok/kulso/628160) – Hungary · **31**
 - [Senior Project Manager (Remote, Contract)](https://haszno.com/hu/allasok/kulso/628159) – Hungary · **31**
@@ -1007,9 +1007,9 @@ Haszno Score: **86**/100
 
 ## IQVIA (1)
 
-Haszno Score: **74**/100
+Haszno Score: **69**/100
 
-- [Quality Manager](https://haszno.com/hu/allasok/kulso/710034) – Budapest · remote · **74**
+- [Quality Manager](https://haszno.com/hu/allasok/kulso/710034) – Budapest · remote · **69**
 
 ## Isopartner Kft. (1)
 
@@ -1922,9 +1922,9 @@ Haszno Score: **73**/100
 
 ## SCHOTT (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Global Category Manager (m/f/d)\*](https://haszno.com/hu/allasok/kulso/761046) – Lukácsháza · **78**
+- [Global Category Manager (m/f/d)\*](https://haszno.com/hu/allasok/kulso/761046) – Lukácsháza · **73**
 
 ## Schott Hungary Kft. (1)
 

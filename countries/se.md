@@ -1,12 +1,12 @@
 # Sweden – Svédország
 
-8,548 open jobs · 2,188 companies · Haszno Score 76/100 · 🆕 108 new in 24 h
+8,547 open jobs · 2,187 companies · Haszno Score 76/100 · 🆕 106 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **#–I** · [I–R](se-2.md) · [R–Z](se-3.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (108)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (106)
 
 - [Dekaltillverkare.](https://haszno.com/hu/allasok/kulso/844981) – Dekaltrim AB – Ydre · **77** · 🆕
 - [Jobba Som B2B-säljare](https://haszno.com/hu/allasok/kulso/844980) – Getdet AB – Stockholm · **80** · 🆕
@@ -48,7 +48,7 @@
 - [Undersköterska till hemtjänst Brämhult](https://haszno.com/hu/allasok/kulso/843678) – Borås kommun – Borås · **76** · 🆕
 - [Undersköterska sökes till Hemtjänst Tätort i Mölnlycke](https://haszno.com/hu/allasok/kulso/843679) – Härryda kommun – Härryda · **76** · 🆕
 - [Byggledare inom VA](https://haszno.com/hu/allasok/kulso/843680) – Luleå MiljöResurs Aktiebolag – Luleå · **69** · 🆕
-- … 68 more, marked 🆕 in the company list (all parts)
+- … 66 more, marked 🆕 in the company list (all parts)
 
 ## 2Complete AB (3)
 
@@ -936,14 +936,14 @@ Haszno Score: **73**/100
 
 ## Aleva Sverige AB (6)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
 - [Jobba i ett assistansliknande uppdrag inom hemtjänsten - 75 %](https://haszno.com/hu/allasok/kulso/775788) – Umeå · **82**
-- [Gör skillnad i sommar i hemstädet på Aleva omsorg!](https://haszno.com/hu/allasok/kulso/695477) – Umeå · **82**
-- [Ett sommarjobb att minnas - Holmsund](https://haszno.com/hu/allasok/kulso/695476) – Umeå · **82**
-- [Ett sommarjobb att minnas - Nordmaling](https://haszno.com/hu/allasok/kulso/695473) – Nordmaling · **82**
-- [Ett sommarjobb att minnas - Backen](https://haszno.com/hu/allasok/kulso/695472) – Umeå · **82**
-- [Ett sommarjobb att minnas - Umeå](https://haszno.com/hu/allasok/kulso/695471) – Umeå · **82**
+- [Gör skillnad i sommar i hemstädet på Aleva omsorg!](https://haszno.com/hu/allasok/kulso/695477) – Umeå · **80**
+- [Ett sommarjobb att minnas - Holmsund](https://haszno.com/hu/allasok/kulso/695476) – Umeå · **80**
+- [Ett sommarjobb att minnas - Nordmaling](https://haszno.com/hu/allasok/kulso/695473) – Nordmaling · **80**
+- [Ett sommarjobb att minnas - Backen](https://haszno.com/hu/allasok/kulso/695472) – Umeå · **80**
+- [Ett sommarjobb att minnas - Umeå](https://haszno.com/hu/allasok/kulso/695471) – Umeå · **80**
 
 ## Alex Vet AB (1)
 
@@ -5795,7 +5795,7 @@ Haszno Score: **77**/100
 - [Jobba Som B2B-säljare](https://haszno.com/hu/allasok/kulso/697591) – Stockholm · **75**
 - [Tjäna 35 000 SEK/M](https://haszno.com/hu/allasok/kulso/697587) – Stockholm · **75**
 - [Jobba Som Innesäljare](https://haszno.com/hu/allasok/kulso/697584) – Stockholm · **75**
-- [Jobba Som Kundrådgivare](https://haszno.com/hu/allasok/kulso/695475) – Malmö · **75**
+- [Jobba Som Kundrådgivare](https://haszno.com/hu/allasok/kulso/695475) – Malmö · **73**
 - [Tjäna 35 000 SEK/M](https://haszno.com/hu/allasok/kulso/676383) – Stockholm · **73**
 - [Jobba Som Innesäljare](https://haszno.com/hu/allasok/kulso/676381) – Stockholm · **73**
 - [Tjäna 30 000 SEK/M](https://haszno.com/hu/allasok/kulso/673051) – Malmö · **73**
@@ -6852,12 +6852,6 @@ Haszno Score: **73**/100
 
 - [Bergarbetare](https://haszno.com/hu/allasok/kulso/783377) – Örnsköldsvik · **73**
 
-## HiQ (1)
-
-Haszno Score: **59**/100
-
-- [Från smarta agenter till samhällsnytta](https://haszno.com/hu/allasok/kulso/635309) – Stockholm, Stockholm County, Sweden · **59**
-
 ## Hirely AB (2)
 
 Haszno Score: **80**/100
@@ -7470,3 +7464,9 @@ Haszno Score: **79**/100
 Haszno Score: **77**/100
 
 - [Holmen Board and Paper - Produktionschef](https://haszno.com/hu/allasok/kulso/781820) – Hudiksvall · **77**
+
+## Infinity IT Consulting AB (1)
+
+Haszno Score: **72**/100
+
+- [Nätverkstekniker med Cisco- och Fortinet-kompetens](https://haszno.com/hu/allasok/kulso/634700) – Ludvika · **72**

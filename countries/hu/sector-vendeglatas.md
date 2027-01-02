@@ -1,10 +1,10 @@
 # Hospitality – Vendéglátás · Hungary – Magyarország
 
-213 open jobs · 97 companies · Haszno Score 77/100 · 🆕 12 new in 24 h
+213 open jobs · 97 companies · Haszno Score 77/100 · 🆕 11 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
 - [Reggelizető szakács](https://haszno.com/hu/allasok/kulso/841368) – Hotel Garam Kft. – Budapest · **78** · 🆕
 - [Vendéglátásból ingatlanba – ingatlantanácsadó a XVIII. kerületben](https://haszno.com/hu/allasok/kulso/845933) – JKMB Kft – Budapest XVIII. kerület · **86** · 🆕
@@ -17,7 +17,6 @@
 - [Éttermi munkatárs - Savoya Park](https://haszno.com/hu/allasok/kulso/841377) – Kfc – Budapest · **77** · 🆕
 - [Éttermi munkatárs - Corvin Pláza](https://haszno.com/hu/allasok/kulso/841379) – Kfc – Budapest · **77** · 🆕
 - [Éttermi kisegítő - Szilveszter éjszakára](https://haszno.com/hu/allasok/kulso/832599) – Munka Mindenkinek Szocialis Szövetkezet – Zalakaros · **78** · 🆕
-- [Szakács](https://haszno.com/hu/allasok/kulso/832670) – Kapernaum Szeretetotthon – Gyenesdias · **70** · 🆕
 
 ## Abacus Medicine Group (1)
 
@@ -291,7 +290,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **70**/100
 
-- [Szakács](https://haszno.com/hu/allasok/kulso/832670) – Gyenesdias · **70** · 🆕
+- [Szakács](https://haszno.com/hu/allasok/kulso/832670) – Gyenesdias · **70**
 
 ## Kenese Marina Port Zrt. (1)
 

@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-11,022 open jobs · 7,818 companies · Haszno Score 71/100 · 🆕 547 new in 24 h
+11,021 open jobs · 7,818 companies · Haszno Score 71/100 · 🆕 512 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -424,7 +424,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **70**/100
 
-- [Business Development Executive](https://haszno.com/hu/allasok/kulso/831889) – United States · **70** · 🆕
+- [Business Development Executive](https://haszno.com/hu/allasok/kulso/831889) – United States · **70**
 
 ## Red Gum Planting Co No 2 (1)
 
@@ -826,11 +826,11 @@ Haszno Score: **65**/100
 
 ## Revu Healthcare (RH) LLC (3)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Audit QA &amp; Project Coordinator (1099 Contract, Part-Time)](https://haszno.com/hu/allasok/kulso/697354) – United States · **76**
-- [Inpatient Coding Associate (Flexible)](https://haszno.com/hu/allasok/kulso/697338) – United States · **76**
-- [Outpatient Coding Associate (Flexible)](https://haszno.com/hu/allasok/kulso/697329) – United States · **76**
+- [Audit QA &amp; Project Coordinator (1099 Contract, Part-Time)](https://haszno.com/hu/allasok/kulso/697354) – United States · **74**
+- [Inpatient Coding Associate (Flexible)](https://haszno.com/hu/allasok/kulso/697338) – United States · **74**
+- [Outpatient Coding Associate (Flexible)](https://haszno.com/hu/allasok/kulso/697329) – United States · **74**
 
 ## Revvity (1)
 
@@ -1651,7 +1651,7 @@ Haszno Score: **64**/100
 
 Haszno Score: **72**/100
 
-- [Billing Compliance Auditor - Senior](https://haszno.com/hu/allasok/kulso/831883) – United States · **75** · 🆕
+- [Billing Compliance Auditor - Senior](https://haszno.com/hu/allasok/kulso/831883) – United States · **75**
 - [Manager, Governance, Risk &amp; Compliance](https://haszno.com/hu/allasok/kulso/675640) – United States · **68**
 
 ## Rock Bottom Farms, Inc. (1)
@@ -2605,12 +2605,12 @@ Haszno Score: **74**/100
 
 ## Sagility (4)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Program Management Support](https://haszno.com/hu/allasok/kulso/836374) – United States · **73** · 🆕
 - [Sales Coach](https://haszno.com/hu/allasok/kulso/836371) – United States · **73** · 🆕
 - [RN Utilization Management Reviewer](https://haszno.com/hu/allasok/kulso/788558) – United States · **73**
-- [Officer - Procurement](https://haszno.com/hu/allasok/kulso/697309) – United States · **68**
+- [Officer - Procurement](https://haszno.com/hu/allasok/kulso/697309) – United States · **66**
 
 ## SailPoint (1)
 
@@ -2864,8 +2864,8 @@ Haszno Score: **76**/100
 
 Haszno Score: **75**/100
 
-- [3rd Party Risk Management - Associate](https://haszno.com/hu/allasok/kulso/831913) – United States · **75** · 🆕
-- [AVP, Commercial Underwriting Associate – Dealer Floorplan Financing](https://haszno.com/hu/allasok/kulso/831896) – United States · **75** · 🆕
+- [3rd Party Risk Management - Associate](https://haszno.com/hu/allasok/kulso/831913) – United States · **75**
+- [AVP, Commercial Underwriting Associate – Dealer Floorplan Financing](https://haszno.com/hu/allasok/kulso/831896) – United States · **75**
 
 ## Santel Landscape and Design, LLC (1)
 
@@ -6732,9 +6732,9 @@ Haszno Score: **68**/100
 
 ## Synterex (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Senior Medical Writer](https://haszno.com/hu/allasok/kulso/697342) – United States · **65**
+- [Senior Medical Writer](https://haszno.com/hu/allasok/kulso/697342) – United States · **63**
 
 ## Sysco (1)
 
@@ -10640,11 +10640,11 @@ Haszno Score: **67**/100
 
 ## Vigilance Health (3)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Remote Care Manager (Bilingual)](https://haszno.com/hu/allasok/kulso/697372) – United States · **68**
-- [Enrollment Specialist](https://haszno.com/hu/allasok/kulso/697320) – United States · **68**
-- [Quality Improvement Project Manager - ACO &amp; Population Health RN](https://haszno.com/hu/allasok/kulso/697319) – United States · **68**
+- [Remote Care Manager (Bilingual)](https://haszno.com/hu/allasok/kulso/697372) – United States · **66**
+- [Enrollment Specialist](https://haszno.com/hu/allasok/kulso/697320) – United States · **66**
+- [Quality Improvement Project Manager - ACO &amp; Population Health RN](https://haszno.com/hu/allasok/kulso/697319) – United States · **66**
 
 ## Villalobos Lawncare and Landscaping Inc. (1)
 
@@ -12231,7 +12231,7 @@ Haszno Score: **78**/100
 
 - [Founding Product Engineer](https://haszno.com/hu/allasok/kulso/840576) – United States · **80** · 🆕
 - [Member of Technical Staff, Product Engineering](https://haszno.com/hu/allasok/kulso/840521) – United States · **80** · 🆕
-- [Director, Data &amp; AI Product Management](https://haszno.com/hu/allasok/kulso/831906) – United States · **80** · 🆕
+- [Director, Data &amp; AI Product Management](https://haszno.com/hu/allasok/kulso/831906) – United States · **80**
 - [GTM Leader, Manufacturing](https://haszno.com/hu/allasok/kulso/827339) – United States · **80**
 - [Founding Designer](https://haszno.com/hu/allasok/kulso/817633) – United States · **80**
 - [Senior Backend Engineer](https://haszno.com/hu/allasok/kulso/813024) – United States · **80**

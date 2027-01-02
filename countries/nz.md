@@ -10,9 +10,9 @@
 
 ## Bring On Monday (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Business Advisor (Build Your Own Portfolio)](https://haszno.com/hu/allasok/kulso/697353) – New Zealand · **65**
+- [Business Advisor (Build Your Own Portfolio)](https://haszno.com/hu/allasok/kulso/697353) – New Zealand · **63**
 
 ## Datacom (3)
 
@@ -61,9 +61,9 @@ Haszno Score: **73**/100
 
 ## Stroke Aotearoa (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Community Stroke Navigator](https://haszno.com/hu/allasok/kulso/697398) – New Zealand · **65**
+- [Community Stroke Navigator](https://haszno.com/hu/allasok/kulso/697398) – New Zealand · **63**
 
 ## Xe.com (1)
 

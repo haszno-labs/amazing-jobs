@@ -1,13 +1,12 @@
 # Zalaegerszeg · Hungary – Magyarország
 
-39 open jobs · 20 companies · Haszno Score 79/100 · 🆕 2 new in 24 h
+38 open jobs · 20 companies · Haszno Score 79/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Építőipari szakmunkások, segédmunkás](https://haszno.com/hu/allasok/kulso/841334) – Architect Dent Kereskedelmi és Szolgáltató Kft. – Zalaegerszeg · **78** · 🆕
-- [Raktári anyagmozgató-targoncás](https://haszno.com/hu/allasok/kulso/832669) – Flextronics International Kft. – Zalaegerszeg · **85** · 🆕
 
 ## Anton Paar (1)
 
@@ -43,7 +42,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **83**/100
 
-- [Raktári anyagmozgató-targoncás](https://haszno.com/hu/allasok/kulso/832669) – Zalaegerszeg · **85** · 🆕
+- [Raktári anyagmozgató-targoncás](https://haszno.com/hu/allasok/kulso/832669) – Zalaegerszeg · **85**
 - [Sorvezető](https://haszno.com/hu/allasok/kulso/794466) – Zalaegerszeg · **85**
 - [Mérnökségi technikus SMT](https://haszno.com/hu/allasok/kulso/703696) – Zalaegerszeg · **78**
 - [Teszter technikus](https://haszno.com/hu/allasok/kulso/703695) – Zalaegerszeg · **83**
@@ -139,11 +138,10 @@ Haszno Score: **75**/100
 
 - [Irodai adminisztrátor-kismama (WHC071529)](https://haszno.com/hu/allasok/kulso/813111) – Zalaegerszeg · **75**
 
-## wherewework Jobs (4)
+## wherewework Jobs (3)
 
-Haszno Score: **80**/100
+Haszno Score: **83**/100
 
 - [ILS Szerviz műveleti vezető](https://haszno.com/hu/allasok/kulso/829253) – Zalaegerszeg · **84**
 - [Raktáros](https://haszno.com/hu/allasok/kulso/819872) – Zalaegerszeg · **84**
 - [On-Site support TeamLead (Hungary Romania)](https://haszno.com/hu/allasok/kulso/807185) – Zalaegerszeg · **80**
-- [Hegesztő](https://haszno.com/hu/allasok/kulso/635303) – Zalaegerszeg · **70**

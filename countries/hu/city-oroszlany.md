@@ -1,12 +1,8 @@
 # Oroszlány · Hungary – Magyarország
 
-20 open jobs · 8 companies · Haszno Score 87/100 · 🆕 1 new in 24 h
+20 open jobs · 8 companies · Haszno Score 87/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Raktáros – ADR gépjárművezető](https://haszno.com/hu/allasok/kulso/832562) – Beck And Partners Kft. – Oroszlány · **85** · 🆕
 
 ## Bebusch Hungaria Kft. (1)
 
@@ -18,7 +14,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **85**/100
 
-- [Raktáros – ADR gépjárművezető](https://haszno.com/hu/allasok/kulso/832562) – Oroszlány · **85** · 🆕
+- [Raktáros – ADR gépjárművezető](https://haszno.com/hu/allasok/kulso/832562) – Oroszlány · **85**
 
 ## Humán Navigátor Kft. (2)
 

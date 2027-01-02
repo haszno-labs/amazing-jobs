@@ -432,9 +432,9 @@ Haszno Score: **71**/100
 
 ## Adient (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Plant Assistant](https://haszno.com/hu/allasok/kulso/635851) – Bratislava · **70**
+- [Plant Assistant](https://haszno.com/hu/allasok/kulso/635851) – Bratislava · **65**
 
 ## Adient Slovakia s.r.o. (2)
 
@@ -1975,9 +1975,9 @@ Haszno Score: **70**/100
 
 ## Atlas Copco Group (2)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
-- [Field Service Engineer SAS SK](https://haszno.com/hu/allasok/kulso/694936) – Bratislava · remote · **75**
+- [Field Service Engineer SAS SK](https://haszno.com/hu/allasok/kulso/694936) – Bratislava · remote · **73**
 - [Inside Sales](https://haszno.com/hu/allasok/kulso/658717) – Bratislava · remote · **71**
 
 ## Atlas Copco s. r. o. (3)
@@ -2398,10 +2398,10 @@ Haszno Score: **77**/100
 
 ## Axelera AI (2)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
 - [Technical Sales Development Representative - EMEA](https://haszno.com/hu/allasok/kulso/682985) – Slovakia · remote · **73**
-- [Field Application Engineer AI-Infrastructure (EMEA)](https://haszno.com/hu/allasok/kulso/635843) – Slovakia · remote · **71**
+- [Field Application Engineer AI-Infrastructure (EMEA)](https://haszno.com/hu/allasok/kulso/635843) – Slovakia · remote · **66**
 
 ## Axiom Technologies (1)
 
@@ -5615,14 +5615,14 @@ Haszno Score: **69**/100
 
 ## Danfoss (6)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Senior Professional, OT &amp; IoT](https://haszno.com/hu/allasok/kulso/792445) – Považská Bystrica · **80**
 - [Senior Manager, Qualification Laboratory](https://haszno.com/hu/allasok/kulso/792444) – Vrbové · **82**
 - [Development Application Engineer](https://haszno.com/hu/allasok/kulso/755357) – Vrbové · **75**
 - [PLC/Automation Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/677430) – Považská Bystrica · **73**
-- [Service Specialist - Programmer](https://haszno.com/hu/allasok/kulso/635850) – Vrbové · **75**
-- [Vedúci/Vedúca výrobného ostrova](https://haszno.com/hu/allasok/kulso/635845) – Dubnica nad Váhom · **73**
+- [Service Specialist - Programmer](https://haszno.com/hu/allasok/kulso/635850) – Vrbové · **70**
+- [Vedúci/Vedúca výrobného ostrova](https://haszno.com/hu/allasok/kulso/635845) – Dubnica nad Váhom · **68**
 
 ## Danfoss Power Solutions a.s. (12)
 

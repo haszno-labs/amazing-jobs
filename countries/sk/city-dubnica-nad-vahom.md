@@ -59,9 +59,9 @@ Haszno Score: **69**/100
 
 ## Danfoss (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Vedúci/Vedúca výrobného ostrova](https://haszno.com/hu/allasok/kulso/635845) – Dubnica nad Váhom · **73**
+- [Vedúci/Vedúca výrobného ostrova](https://haszno.com/hu/allasok/kulso/635845) – Dubnica nad Váhom · **68**
 
 ## Danfoss Power Solutions a.s. (2)
 

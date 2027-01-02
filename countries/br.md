@@ -1,10 +1,10 @@
 # Brazil – Brazília
 
-300 open jobs · 193 companies · Haszno Score 70/100 · 🆕 7 new in 24 h
+300 open jobs · 193 companies · Haszno Score 70/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [Default Job Template](https://haszno.com/hu/allasok/kulso/840492) – Chainlink Labs – Brazil · **70** · 🆕
 - [24Ours \| Consultor(a) de Viagens Pleno/Sênior \| Plantão Emergencial \| Remoto](https://haszno.com/hu/allasok/kulso/836259) – COPASTUR VIAGENS E TURISMO – Brazil · **70** · 🆕
@@ -12,7 +12,6 @@
 - [Professor de espanhol - Online](https://haszno.com/hu/allasok/kulso/831747) – Grupo TD consulting – Brazil · **70** · 🆕
 - [Director of DFIR](https://haszno.com/hu/allasok/kulso/831834) – Latino Legends – Brazil · **73** · 🆕
 - [Security Engineer](https://haszno.com/hu/allasok/kulso/831852) – BEON.tech – Brazil · **70** · 🆕
-- [Promo Writer](https://haszno.com/hu/allasok/kulso/831878) – PocketFM – Brazil · **70** · 🆕
 
 ## \#VEMPRAIT4US (7)
 
@@ -366,11 +365,11 @@ Haszno Score: **70**/100
 
 ## DealerSpace (3)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Business Developer (BD)](https://haszno.com/hu/allasok/kulso/697422) – Brazil · **68**
-- [Staff Software Engineer](https://haszno.com/hu/allasok/kulso/697413) – Brazil · **68**
-- [Software Engineer \| F&amp;I (Java, Spring Boot e React)](https://haszno.com/hu/allasok/kulso/697412) – Brazil · **68**
+- [Business Developer (BD)](https://haszno.com/hu/allasok/kulso/697422) – Brazil · **66**
+- [Staff Software Engineer](https://haszno.com/hu/allasok/kulso/697413) – Brazil · **66**
+- [Software Engineer \| F&amp;I (Java, Spring Boot e React)](https://haszno.com/hu/allasok/kulso/697412) – Brazil · **66**
 
 ## Dentsply Sirona (1)
 
@@ -777,12 +776,12 @@ Haszno Score: **70**/100
 
 ## Mindrift (4)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/793624) – Brazil · **77**
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/793614) – Brazil · **77**
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/707556) – Brazil · **72**
-- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/697391) – Brazil · **72**
+- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/697391) – Brazil · **70**
 
 ## MJV INNOVATION (5)
 
@@ -822,10 +821,10 @@ Haszno Score: **70**/100
 
 ## Neoway (2)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Analista de Engenharia de Software II](https://haszno.com/hu/allasok/kulso/697416) – Brazil · **68**
-- [Engenheiro de IA III](https://haszno.com/hu/allasok/kulso/697380) – Brazil · **68**
+- [Analista de Engenharia de Software II](https://haszno.com/hu/allasok/kulso/697416) – Brazil · **66**
+- [Engenheiro de IA III](https://haszno.com/hu/allasok/kulso/697380) – Brazil · **66**
 
 ## Nexdom Healthtech (1)
 
@@ -923,7 +922,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **70**/100
 
-- [Promo Writer](https://haszno.com/hu/allasok/kulso/831878) – Brazil · **70** · 🆕
+- [Promo Writer](https://haszno.com/hu/allasok/kulso/831878) – Brazil · **70**
 
 ## Principia (1)
 
@@ -1119,9 +1118,9 @@ Haszno Score: **65**/100
 
 ## TRM Labs (2)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
-- [Senior Software Engineer, AI Engineer (Brazil)](https://haszno.com/hu/allasok/kulso/707609) – São Paulo, Brazil · **76**
+- [Senior Software Engineer, AI Engineer (Brazil)](https://haszno.com/hu/allasok/kulso/707609) – São Paulo, Brazil · **71**
 - [Software Engineer, Marketing AI &amp; Automation](https://haszno.com/hu/allasok/kulso/659227) – São Paulo, Brazil · **69**
 
 ## Truelogic (2)

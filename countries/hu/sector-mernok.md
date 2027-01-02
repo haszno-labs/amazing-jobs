@@ -1,6 +1,6 @@
 # Engineering – Mérnöki munka · Hungary – Magyarország
 
-263 open jobs · 177 companies · Haszno Score 77/100 · 🆕 14 new in 24 h
+262 open jobs · 177 companies · Haszno Score 77/100 · 🆕 14 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -139,9 +139,9 @@ Haszno Score: **87**/100
 
 ## BRF (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [R&amp;D Senior Analyst - Bandırma](https://haszno.com/hu/allasok/kulso/761053) – Bánd · **69**
+- [R&amp;D Senior Analyst - Bandırma](https://haszno.com/hu/allasok/kulso/761053) – Bánd · **64**
 
 ## Budapest Waterworks (1)
 
@@ -465,9 +465,9 @@ Haszno Score: **73**/100
 
 ## Hilti Hungaria Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **69**/100
 
-- [Engineering Leadership Development Program](https://haszno.com/hu/allasok/kulso/261297) – Budapest · **73**
+- [Engineering Leadership Development Program](https://haszno.com/hu/allasok/kulso/261297) – Budapest · **69**
 
 ## Howmet Aerospace (1)
 
@@ -562,9 +562,9 @@ Haszno Score: **73**/100
 
 ## Job Szemelyzeti Tanacsado Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [NPD engineer](https://haszno.com/hu/allasok/kulso/703596) – Rétság · **78**
+- [NPD engineer](https://haszno.com/hu/allasok/kulso/703596) – Rétság · **76**
 
 ## Johnson Electric Hungary Kft. (1)
 
@@ -1156,12 +1156,11 @@ Haszno Score: **75**/100
 - [Talent Pool - Operations - Aviation Safety and Security](https://haszno.com/hu/allasok/kulso/783361) – Budapest · **78**
 - [Talent Pool - Operations - Engineering in Aviation](https://haszno.com/hu/allasok/kulso/760253) – Budapest · **71**
 
-## Yanfeng (2)
+## Yanfeng (1)
 
-Haszno Score: **68**/100
+Haszno Score: **69**/100
 
 - [Advanced Manufacturing Engineer](https://haszno.com/hu/allasok/kulso/635299) – Pápa · **69**
-- [Senior Industrial Engineer](https://haszno.com/hu/allasok/kulso/635298) – Pápa · **66**
 
 ## Zollner Kft. (1)
 

@@ -1049,12 +1049,6 @@ Haszno Score: **70**/100
 
 - [iREMS Manual Tester](https://haszno.com/hu/allasok/kulso/823249) – Hungary · **70**
 
-## iSpeedtoLead (1)
-
-Haszno Score: **80**/100
-
-- [Customer Success Manager](https://haszno.com/hu/allasok/kulso/845828) – Armenia, Azerbaijan, Bulgaria, Canada, Egypt, Georgia, Germany, Hungary, Moldova, Netherlands, Poland, Portugal, Romania, Serbia, Spain, Ukraine, United Kingdom, United States · **80** · 🆕
-
 ## Istroseed Zrt. (2)
 
 Haszno Score: **65**/100
@@ -1785,6 +1779,12 @@ Haszno Score: **78**/100
 Haszno Score: **63**/100
 
 - [Ingatlanértékesítő](https://haszno.com/hu/allasok/kulso/678589) – Hungary · **63**
+
+## Richter Gedeon Nyrt. (1)
+
+Haszno Score: **66**/100
+
+- [Orvoslátogató (Tolna megye, bajai, kalocsai, dunaújvárosi kistérség)](https://haszno.com/hu/allasok/kulso/218888) – Hungary · **66**
 
 ## Rozmaring Szalo Hutes és Klimatechnikai Kft. (1)
 

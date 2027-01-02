@@ -7626,11 +7626,11 @@ Haszno Score: **64**/100
 
 ## Esko (3)
 
-Haszno Score: **72**/100
+Haszno Score: **69**/100
 
 - [Senior Software Engineer – Agentic AI &amp; Python](https://haszno.com/hu/allasok/kulso/722301) – Prague, Czech Republic · remote · **71**
-- [Senior AI Platform Engineer - Knowledge &amp; Reasoning](https://haszno.com/hu/allasok/kulso/593778) – Prague, Czech Republic · remote · **73**
-- [Senior AI Platform Engineer - Knowledge &amp; Reasoning](https://haszno.com/hu/allasok/kulso/593771) – Jičín, Hradec Králové, Czech Republic · remote · **73**
+- [Senior AI Platform Engineer - Knowledge &amp; Reasoning](https://haszno.com/hu/allasok/kulso/593778) – Prague, Czech Republic · remote · **68**
+- [Senior AI Platform Engineer - Knowledge &amp; Reasoning](https://haszno.com/hu/allasok/kulso/593771) – Jičín, Hradec Králové, Czech Republic · remote · **68**
 
 ## ESM INVEST s.r.o. (1)
 

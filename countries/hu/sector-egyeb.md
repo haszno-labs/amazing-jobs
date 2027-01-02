@@ -656,9 +656,9 @@ Haszno Score: **75**/100
 
 ## Smart Ingatlan (2)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Új év, új lehetőségek, új célok!Nálunk kivételes bevételre tehetsz szert](https://haszno.com/hu/allasok/kulso/761052) – Budapest · **74**
+- [Új év, új lehetőségek, új célok!Nálunk kivételes bevételre tehetsz szert](https://haszno.com/hu/allasok/kulso/761052) – Budapest · **69**
 - [Anyuka vagy és visszatérnél a munka világába? Itt a helyed nálunk!!!](https://haszno.com/hu/allasok/kulso/760260) – Budapest XV. kerület · **66**
 
 ## Swibeco SA (1)

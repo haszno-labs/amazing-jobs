@@ -341,9 +341,9 @@ Haszno Score: **74**/100
 
 ## KRONOSPAN, s.r.o. (2)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
-- [Supervisor Electrician](https://haszno.com/hu/allasok/kulso/775529) – Presov · **80**
+- [Supervisor Electrician](https://haszno.com/hu/allasok/kulso/775529) – Presov · **75**
 - [Fitter](https://haszno.com/hu/allasok/kulso/655956) – Presov · **73**
 
 ## LABAŠ s.r.o. (1)

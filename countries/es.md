@@ -1,6 +1,6 @@
 # Spain – Spanyolország
 
-237 open jobs · 114 companies · Haszno Score 73/100 · 🆕 7 new in 24 h
+236 open jobs · 113 companies · Haszno Score 73/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -291,10 +291,10 @@ Haszno Score: **55**/100
 
 ## Grupo Euroformac (2)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
 - [Docente de Plan de Empresa y Emprendimiento-Online](https://haszno.com/hu/allasok/kulso/738355) – Spain · **68**
-- [Docente de Emprendimiento y Elaboración de Planes de Empresa – Aula Virtual](https://haszno.com/hu/allasok/kulso/697316) – Spain · **68**
+- [Docente de Emprendimiento y Elaboración de Planes de Empresa – Aula Virtual](https://haszno.com/hu/allasok/kulso/697316) – Spain · **66**
 
 ## Grupo NS (1)
 
@@ -432,12 +432,6 @@ Haszno Score: **70**/100
 Haszno Score: **65**/100
 
 - [Docente en Ciberseguridad Defensiva](https://haszno.com/hu/allasok/kulso/662167) – Spain · **65**
-
-## OGA.ai (1)
-
-Haszno Score: **59**/100
-
-- [Generative AI Engineer](https://haszno.com/hu/allasok/kulso/635310) – Camas, Andalusia, Spain · **59**
 
 ## Omilia (1)
 

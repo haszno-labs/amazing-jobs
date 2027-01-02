@@ -2567,9 +2567,9 @@ Haszno Score: **59**/100
 
 ## KLENOTA, s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **70**/100
 
-- [Product &amp; E-commerce specialista/ka pro šperkařskou značku](https://haszno.com/hu/allasok/kulso/543816) – Praha · **74**
+- [Product &amp; E-commerce specialista/ka pro šperkařskou značku](https://haszno.com/hu/allasok/kulso/543816) – Praha · **70**
 
 ## KLEPÁČ Production, s.r.o. (1)
 
@@ -6636,7 +6636,7 @@ Haszno Score: **74**/100
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/802604) – Czechia · **77**
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/738401) – Czechia · **72**
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/738385) – Czechia · **72**
-- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/697415) – Czechia · **72**
+- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/697415) – Czechia · **70**
 
 ## Mindwell (1)
 

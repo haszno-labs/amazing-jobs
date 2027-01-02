@@ -1,14 +1,14 @@
 # Saudi Arabia – Szaúd-Arábia
 
-12 open jobs · 10 companies · Haszno Score 73/100
+12 open jobs · 10 companies · Haszno Score 72/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## Cohere (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Forward Deployed Engineer, Agentic Platform](https://haszno.com/hu/allasok/kulso/762286) – Riyadh, Saudi Arabia · remote · **78**
+- [Forward Deployed Engineer, Agentic Platform](https://haszno.com/hu/allasok/kulso/762286) – Riyadh, Saudi Arabia · remote · **73**
 
 ## Crowdstrike (1)
 

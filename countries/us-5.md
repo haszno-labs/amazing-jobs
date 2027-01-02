@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-11,022 open jobs · 7,818 companies · Haszno Score 71/100 · 🆕 547 new in 24 h
+11,021 open jobs · 7,818 companies · Haszno Score 71/100 · 🆕 512 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -205,10 +205,10 @@ Haszno Score: **65**/100
 
 ## xScion Solutions (2)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Capacity, Benchmarking and Scaling Blueprint Architect](https://haszno.com/hu/allasok/kulso/697423) – United States · **68**
-- [Managed Services Operations and Automation Lead](https://haszno.com/hu/allasok/kulso/697389) – United States · **68**
+- [Capacity, Benchmarking and Scaling Blueprint Architect](https://haszno.com/hu/allasok/kulso/697423) – United States · **66**
+- [Managed Services Operations and Automation Lead](https://haszno.com/hu/allasok/kulso/697389) – United States · **66**
 
 ## xSuite Solutions Inc. (1)
 
@@ -532,12 +532,12 @@ Haszno Score: **72**/100
 
 ## Zillow Group (4)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Principal Software Development Engineer, Design Systems (Web)](https://haszno.com/hu/allasok/kulso/831932) – United States · **73**
 - [Photo Editor](https://haszno.com/hu/allasok/kulso/788554) – United States · **73**
 - [Senior Manager, Software Development Engineering](https://haszno.com/hu/allasok/kulso/782914) – United States · **73**
-- [Senior Manager, Corporate Development](https://haszno.com/hu/allasok/kulso/697371) – United States · **68**
+- [Senior Manager, Corporate Development](https://haszno.com/hu/allasok/kulso/697371) – United States · **66**
 
 ## Zimba Dairy Inc (1)
 

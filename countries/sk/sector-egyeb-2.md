@@ -3913,9 +3913,9 @@ Haszno Score: **55**/100
 
 ## Siemens (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Pomocný pracovník v servise lokomotív (ž/m)](https://haszno.com/hu/allasok/kulso/752007) – Bratislava · **76**
+- [Pomocný pracovník v servise lokomotív (ž/m)](https://haszno.com/hu/allasok/kulso/752007) – Bratislava · **71**
 
 ## Siemens Slovensko (4)
 

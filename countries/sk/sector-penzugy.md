@@ -642,11 +642,11 @@ Haszno Score: **72**/100
 
 ## PwC Slovakia (3)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [Senior Corporate Income TAX Consultant (CIT, M&amp;A) (m/f)](https://haszno.com/hu/allasok/kulso/782649) – Bratislava · **80**
 - [AR - Credit and Collection Support (m/f)](https://haszno.com/hu/allasok/kulso/778953) – Bratislava · **84**
-- [Junior Accountant with German (m/f)](https://haszno.com/hu/allasok/kulso/593734) – Bratislava · **77**
+- [Junior Accountant with German (m/f)](https://haszno.com/hu/allasok/kulso/593734) – Bratislava · **72**
 
 ## Rastislav Sojka (2)
 

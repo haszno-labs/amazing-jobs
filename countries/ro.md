@@ -1,10 +1,10 @@
 # Romania – Románia
 
-1,800 open jobs · 534 companies · Haszno Score 73/100 · 🆕 45 new in 24 h
+1,800 open jobs · 534 companies · Haszno Score 73/100 · 🆕 44 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (45)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (44)
 
 - [ASISTENT BROKER, ACCES DIRECT LA MARII ASIGURATORII, ALLIANZ ȚIRIAC, GROUPAMA, GENERALII, SIGNAL INDUNA, NN ETC](https://haszno.com/hu/allasok/kulso/843727) – MORARU V. P. GHEORGHE PERSOANĂ FIZICĂ AUTORIZATĂ – București · remote · **49** · 🆕
 - [Operator Magazin online si masina gravare laser](https://haszno.com/hu/allasok/kulso/843728) – MARINA GIFT S.R.L. – Alba Iulia · **67** · 🆕
@@ -46,7 +46,7 @@
 - [Invoice Resolution Analyst - Indirect Procurement](https://haszno.com/hu/allasok/kulso/843942) – Celestica – Oradea · **78** · 🆕
 - [Manager, Global Quality](https://haszno.com/hu/allasok/kulso/843943) – Celestica – Oradea · **78** · 🆕
 - [SDE Orchestration](https://haszno.com/hu/allasok/kulso/843944) – Atos – Brașov · **76** · 🆕
-- … 5 more, marked 🆕 in the company list (all parts)
+- … 4 more, marked 🆕 in the company list (all parts)
 
 ## 2D BARCODE SOLUTIONS SRL (1)
 
@@ -2502,7 +2502,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **81**/100
 
-- [HR Admin &amp; Payroll Specialist](https://haszno.com/hu/allasok/kulso/621706) – București · **85**
+- [HR Admin &amp; Payroll Specialist](https://haszno.com/hu/allasok/kulso/621706) – București · **81**
 - [Business Development Manager](https://haszno.com/hu/allasok/kulso/618869) – București · **81**
 - [Prepress &amp; Artwork Designer - Tartasesti](https://haszno.com/hu/allasok/kulso/616445) – București · **83**
 - [Prepress &amp; Artwork Specialist - Tartasesti](https://haszno.com/hu/allasok/kulso/616392) – București · **83**
@@ -3582,7 +3582,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **72**/100
 
-- [Senior Endpoint Management Engineer](https://haszno.com/hu/allasok/kulso/831867) – Romania · **75** · 🆕
+- [Senior Endpoint Management Engineer](https://haszno.com/hu/allasok/kulso/831867) – Romania · **75**
 - [Junior Software Developer (SAP ABAP) - German speaker](https://haszno.com/hu/allasok/kulso/657559) – Romania · **68**
 
 ## SARKKROM TRADING SRL (1)

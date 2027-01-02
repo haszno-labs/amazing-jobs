@@ -1,6 +1,6 @@
 # Manufacturing – Gyártás · Hungary – Magyarország
 
-317 open jobs · 184 companies · Haszno Score 77/100 · 🆕 23 new in 24 h
+316 open jobs · 184 companies · Haszno Score 78/100 · 🆕 23 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -226,11 +226,10 @@ Haszno Score: **71**/100
 
 - [Termelési elemző](https://haszno.com/hu/allasok/kulso/678597) – Győr · **71**
 
-## Ceva Santé Animale (2)
+## Ceva Santé Animale (1)
 
-Haszno Score: **72**/100
+Haszno Score: **75**/100
 
-- [Vakcinagyártó operátor](https://haszno.com/hu/allasok/kulso/635305) – Budapest · **68**
 - [Gyártási technikus (12 órás)](https://haszno.com/hu/allasok/kulso/635301) – Budapest · **75**
 
 ## Civis Mould Szerszamgyarto Kft. (2)
@@ -651,9 +650,9 @@ Haszno Score: **65**/100
 
 ## Lingurar Ep Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Műszaki előkészítő](https://haszno.com/hu/allasok/kulso/703517) – Csakvar · **73**
+- [Műszaki előkészítő](https://haszno.com/hu/allasok/kulso/703517) – Csakvar · **71**
 
 ## M Tech Forgacsolo Kft. (4)
 

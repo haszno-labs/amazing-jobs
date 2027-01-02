@@ -25,13 +25,13 @@ Haszno Score: **73**/100
 
 ## Blacksmith Agency (5)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
 - [AI Agent Engineer (Remote, Vina del Mar)](https://haszno.com/hu/allasok/kulso/821791) – Chile · remote · **76**
 - [Generative AI Engineer (Remote, Temuco)](https://haszno.com/hu/allasok/kulso/755381) – Chile · remote · **69**
 - [Generative AI Engineer (Remote, Vina del Mar)](https://haszno.com/hu/allasok/kulso/644046) – Chile · remote · **69**
-- [Generative AI Engineer (Remote, Valparaiso)](https://haszno.com/hu/allasok/kulso/635893) – Chile · remote · **69**
-- [Generative AI Engineer (Remote, Concepcion)](https://haszno.com/hu/allasok/kulso/635891) – Chile · remote · **69**
+- [Generative AI Engineer (Remote, Valparaiso)](https://haszno.com/hu/allasok/kulso/635893) – Chile · remote · **64**
+- [Generative AI Engineer (Remote, Concepcion)](https://haszno.com/hu/allasok/kulso/635891) – Chile · remote · **64**
 
 ## Cencosud (1)
 
@@ -94,10 +94,10 @@ Haszno Score: **69**/100
 
 ## Pick Up Consultores SPA (2)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
 - [Asistente Reclutamiento y Selección Reemplazo Remoto](https://haszno.com/hu/allasok/kulso/738389) – Chile · **68**
-- [Asistente Reclutamiento y Selección Reemplazo Vacaciones - Remoto Teletrabajo](https://haszno.com/hu/allasok/kulso/697390) – Chile · **68**
+- [Asistente Reclutamiento y Selección Reemplazo Vacaciones - Remoto Teletrabajo](https://haszno.com/hu/allasok/kulso/697390) – Chile · **66**
 
 ## Rebootmonkey (1)
 

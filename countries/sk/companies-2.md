@@ -3438,9 +3438,9 @@ Haszno Score: **73**/100
 
 ## Hitachi Energy (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Junior Electrical Designer for HV Stations (thorough training under the supervision of an experienced colleague)](https://haszno.com/hu/allasok/kulso/694935) – Košice · **75**
+- [Junior Electrical Designer for HV Stations (thorough training under the supervision of an experienced colleague)](https://haszno.com/hu/allasok/kulso/694935) – Košice · **73**
 
 ## Hitachi Energy Slovakia, s.r.o. (3)
 
@@ -6254,7 +6254,7 @@ Haszno Score: **81**/100
 Haszno Score: **78**/100
 
 - [Elektrikár (m, ž)](https://haszno.com/hu/allasok/kulso/792640) – Lučenecká cesta 1335/21, Zvolen-Bučina · **86**
-- [Supervisor Electrician](https://haszno.com/hu/allasok/kulso/775529) – Presov · **80**
+- [Supervisor Electrician](https://haszno.com/hu/allasok/kulso/775529) – Presov · **75**
 - [Fitter](https://haszno.com/hu/allasok/kulso/655956) – Presov · **73**
 - [Operátor/ka baliacej linky](https://haszno.com/hu/allasok/kulso/593891) – Lučenecká cesta 1335/21, Zvolen-Bučina · **77**
 - [Operátor/ka skladu hotových výrobkov s obsluhou VZV](https://haszno.com/hu/allasok/kulso/587893) – Lučenecká cesta 1335/21, Zvolen-Bučina · **77**

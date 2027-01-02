@@ -127,10 +127,10 @@ Haszno Score: **76**/100
 
 ## Betsson (3)
 
-Haszno Score: **88**/100
+Haszno Score: **86**/100
 
 - [Sportsbook - AI Tech Lead](https://haszno.com/hu/allasok/kulso/757876) – Budapest · **91**
-- [Data Engineer - Real-Time](https://haszno.com/hu/allasok/kulso/263994) – Budapest · **88**
+- [Data Engineer - Real-Time](https://haszno.com/hu/allasok/kulso/263994) – Budapest · **84**
 - [Backend QA Engineer](https://haszno.com/hu/allasok/kulso/253249) – Budapest · **84**
 
 ## Betsson Group (1)

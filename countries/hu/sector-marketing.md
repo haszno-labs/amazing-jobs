@@ -1,10 +1,10 @@
 # Marketing · Hungary – Magyarország
 
-158 open jobs · 107 companies · Haszno Score 77/100 · 🆕 7 new in 24 h
+158 open jobs · 107 companies · Haszno Score 77/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [Adminisztratív és kommunikációs munkatárs](https://haszno.com/hu/allasok/kulso/841174) – Szent Gyorgyi Albert Agora – Szeged · **70** · 🆕
 - [Belső kommunikációs gyakornok](https://haszno.com/hu/allasok/kulso/841304) – Furge Diak Iskolaszövetkezet – Budapest · **85** · 🆕
@@ -12,7 +12,6 @@
 - [Marketing manager(Budapest)](https://haszno.com/hu/allasok/kulso/841308) – Bardi Auto – Budapest · **85** · 🆕
 - [CRM kampánymenedzser](https://haszno.com/hu/allasok/kulso/841309) – Szerencsejatek Zrt. – Budapest · **83** · 🆕
 - [Senior Paid Social Consultant](https://haszno.com/hu/allasok/kulso/829260) – DEPT® – Budapest · **82** · 🆕
-- [Marketing és értékesítési asszisztens](https://haszno.com/hu/allasok/kulso/841310) – Wing Zrt. – Budapest · **78** · 🆕
 
 ## 4flow (1)
 
@@ -681,7 +680,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **78**/100
 
-- [Marketing és értékesítési asszisztens](https://haszno.com/hu/allasok/kulso/841310) – Budapest · **78** · 🆕
+- [Marketing és értékesítési asszisztens](https://haszno.com/hu/allasok/kulso/841310) – Budapest · **78**
 
 ## WP Media (1)
 

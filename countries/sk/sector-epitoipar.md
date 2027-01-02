@@ -455,9 +455,9 @@ Haszno Score: **79**/100
 
 ## Siemens (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Servisný technik (ž/m)](https://haszno.com/hu/allasok/kulso/775526) – Bratislava · **76**
+- [Servisný technik (ž/m)](https://haszno.com/hu/allasok/kulso/775526) – Bratislava · **71**
 
 ## Siemens Slovensko (1)
 

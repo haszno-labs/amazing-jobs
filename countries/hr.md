@@ -1,13 +1,12 @@
 # Croatia – Horvátország
 
-8 open jobs · 7 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
+8 open jobs · 7 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [PreSales Engineer - Security](https://haszno.com/hu/allasok/kulso/831815) – Exclusive Networks USA – Croatia · **70** · 🆕
-- [Principal Agentic AI FD Engineer (NVIDIA NeMo / LLM) IRC307151](https://haszno.com/hu/allasok/kulso/828099) – GlobalLogic – Zagreb, Croatia · **80** · 🆕
 
 ## Canonical (1)
 
@@ -25,7 +24,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **80**/100
 
-- [Principal Agentic AI FD Engineer (NVIDIA NeMo / LLM) IRC307151](https://haszno.com/hu/allasok/kulso/828099) – Zagreb, Croatia · **80** · 🆕
+- [Principal Agentic AI FD Engineer (NVIDIA NeMo / LLM) IRC307151](https://haszno.com/hu/allasok/kulso/828099) – Zagreb, Croatia · **80**
 
 ## Mindrift (2)
 

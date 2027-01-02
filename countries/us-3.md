@@ -1,22 +1,10 @@
 # United States – Egyesült Államok
 
-11,022 open jobs · 7,818 companies · Haszno Score 71/100 · 🆕 547 new in 24 h
+11,021 open jobs · 7,818 companies · Haszno Score 71/100 · 🆕 512 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [#–D](us.md) · [D–K](us-2.md) · **K–R** · [R–W](us-4.md) · [W–Z](us-5.md)
-
-## K D Farm &amp; Ranch (1)
-
-Haszno Score: **66**/100
-
-- [Ag Equipment Operator](https://haszno.com/hu/allasok/kulso/700056) – Harper, KS · **66**
-
-## K Farms Inc. (1)
-
-Haszno Score: **77**/100
-
-- [Agricultural Equipment Operator](https://haszno.com/hu/allasok/kulso/805301) – Pingree, ND · **77**
 
 ## K.L. Scott &amp; Associates LLC (1)
 
@@ -125,9 +113,9 @@ Haszno Score: **73**/100
 
 ## Kanrad Technologies Inc. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Self Direction Program Specialist](https://haszno.com/hu/allasok/kulso/697407) – United States · **73**
+- [Self Direction Program Specialist](https://haszno.com/hu/allasok/kulso/697407) – United States · **71**
 
 ## Kanten Farms, Inc. (1)
 
@@ -2398,7 +2386,7 @@ Haszno Score: **73**/100
 
 - [Instructional Designer / eLearning Developer](https://haszno.com/hu/allasok/kulso/845771) – United States · **77** · 🆕
 - [Program Analyst](https://haszno.com/hu/allasok/kulso/831930) – United States · **77**
-- [Power Delivery Project Manager](https://haszno.com/hu/allasok/kulso/831877) – United States · **77** · 🆕
+- [Power Delivery Project Manager](https://haszno.com/hu/allasok/kulso/831877) – United States · **77**
 - [Electrical Sr. Designer](https://haszno.com/hu/allasok/kulso/831779) – United States · **77** · 🆕
 - [Senior Maximo Application Suite Developer/Administrator](https://haszno.com/hu/allasok/kulso/817648) – United States · **77**
 - [Operations Subject Matter Expert (Senior)](https://haszno.com/hu/allasok/kulso/738479) – United States · **72**
@@ -2411,8 +2399,8 @@ Haszno Score: **73**/100
 - [Systems Administrator (Senior)](https://haszno.com/hu/allasok/kulso/707573) – United States · **72**
 - [Cloud Network Engineer](https://haszno.com/hu/allasok/kulso/707564) – United States · **72**
 - [Backup &amp; Storage Administrator](https://haszno.com/hu/allasok/kulso/707539) – United States · **72**
-- [Tier 1 Customer Service Representative](https://haszno.com/hu/allasok/kulso/697326) – United States · **72**
-- [Senior Threat Hunter](https://haszno.com/hu/allasok/kulso/697314) – United States · **72**
+- [Tier 1 Customer Service Representative](https://haszno.com/hu/allasok/kulso/697326) – United States · **70**
+- [Senior Threat Hunter](https://haszno.com/hu/allasok/kulso/697314) – United States · **70**
 - [Senior Digital Thread Functional Lead Kinaxis Maestro](https://haszno.com/hu/allasok/kulso/697297) – United States · **72**
 - [CMDB Administrator](https://haszno.com/hu/allasok/kulso/697295) – United States · **72**
 - [Project Manager](https://haszno.com/hu/allasok/kulso/697285) – United States · **72**
@@ -2504,10 +2492,10 @@ Haszno Score: **70**/100
 
 ## LeonaBio, Inc. (2)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Sr. Director, Biostatistics](https://haszno.com/hu/allasok/kulso/697404) – United States · **76**
-- [Vice President, Quality](https://haszno.com/hu/allasok/kulso/697387) – United States · **76**
+- [Sr. Director, Biostatistics](https://haszno.com/hu/allasok/kulso/697404) – United States · **74**
+- [Vice President, Quality](https://haszno.com/hu/allasok/kulso/697387) – United States · **74**
 
 ## Leonard Artz (1)
 
@@ -3341,7 +3329,7 @@ Haszno Score: **70**/100
 Haszno Score: **75**/100
 
 - [Account Manager II - DB Sales](https://haszno.com/hu/allasok/kulso/836257) – United States · **77** · 🆕
-- [Senior Journey Marketing Manager, Network Infrastructure Portfolio](https://haszno.com/hu/allasok/kulso/831888) – United States · **77** · 🆕
+- [Senior Journey Marketing Manager, Network Infrastructure Portfolio](https://haszno.com/hu/allasok/kulso/831888) – United States · **77**
 - [Principal Software Engineer](https://haszno.com/hu/allasok/kulso/793698) – United States · **77**
 - [Senior Lead Cloud Security &amp; Identity Architect](https://haszno.com/hu/allasok/kulso/793697) – United States · **77**
 - [Senior Systems Security Engineer](https://haszno.com/hu/allasok/kulso/793696) – United States · **77**
@@ -3354,9 +3342,9 @@ Haszno Score: **75**/100
 
 ## LUMN, LLC (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Graphic Designer](https://haszno.com/hu/allasok/kulso/697365) – United States · **73**
+- [Graphic Designer](https://haszno.com/hu/allasok/kulso/697365) – United States · **71**
 
 ## LUSA Holdings, LLC. (3)
 
@@ -3712,9 +3700,9 @@ Haszno Score: **63**/100
 
 ## Magnus Medical, Inc. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Senior Clinical Research Associate](https://haszno.com/hu/allasok/kulso/697403) – United States · **73**
+- [Senior Clinical Research Associate](https://haszno.com/hu/allasok/kulso/697403) – United States · **71**
 
 ## Magnussen Bros Inc (1)
 
@@ -4512,7 +4500,7 @@ Haszno Score: **66**/100
 
 Haszno Score: **75**/100
 
-- [Manager, Real Estate Projects](https://haszno.com/hu/allasok/kulso/831895) – United States · **75** · 🆕
+- [Manager, Real Estate Projects](https://haszno.com/hu/allasok/kulso/831895) – United States · **75**
 
 ## Mauck &amp; Mauck LLC (1)
 
@@ -4929,9 +4917,9 @@ Haszno Score: **65**/100
 
 ## MediStreams LLC (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Technical Account Manager](https://haszno.com/hu/allasok/kulso/697312) – United States · **73**
+- [Technical Account Manager](https://haszno.com/hu/allasok/kulso/697312) – United States · **71**
 
 ## MedReview Inc. (1)
 
@@ -5789,7 +5777,7 @@ Haszno Score: **67**/100
 
 - [Finance Expert (FP&amp;A / Controllership / Accounting Ops)\: AI Evaluation](https://haszno.com/hu/allasok/kulso/845803) – United States · **77** · 🆕
 - [US Adult with Health Insurance - Freelance AI Data Contributor](https://haszno.com/hu/allasok/kulso/840478) – United States · **57** · 🆕
-- [Health Insurance Card Holder - Freelance AI Data Contributor](https://haszno.com/hu/allasok/kulso/831881) – United States · **57** · 🆕
+- [Health Insurance Card Holder - Freelance AI Data Contributor](https://haszno.com/hu/allasok/kulso/831881) – United States · **57**
 - [Insured US Adult - Freelance Document Data Contributor](https://haszno.com/hu/allasok/kulso/831832) – United States · **57** · 🆕
 - [Commercial Contracts Attorney (US)\: AI Evaluation Expert](https://haszno.com/hu/allasok/kulso/831764) – United States · **77** · 🆕
 - [US Commercial Contracts Attorney for AI Projects](https://haszno.com/hu/allasok/kulso/777926) – United States · **77**
@@ -6154,10 +6142,10 @@ Haszno Score: **70**/100
 
 ## Monge &amp; Associates (2)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [New Client Acquisition Specialist](https://haszno.com/hu/allasok/kulso/697317) – United States · **68**
-- [Lead Client Acquisition Specialist](https://haszno.com/hu/allasok/kulso/697308) – United States · **68**
+- [New Client Acquisition Specialist](https://haszno.com/hu/allasok/kulso/697317) – United States · **66**
+- [Lead Client Acquisition Specialist](https://haszno.com/hu/allasok/kulso/697308) – United States · **66**
 
 ## MonoWorX, LLC (1)
 
@@ -6432,10 +6420,10 @@ Haszno Score: **68**/100
 
 ## Mowat Mackie &amp; Anderson LLP (2)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Tax Manager](https://haszno.com/hu/allasok/kulso/697377) – United States · **68**
-- [Audit Manager](https://haszno.com/hu/allasok/kulso/697358) – United States · **68**
+- [Tax Manager](https://haszno.com/hu/allasok/kulso/697377) – United States · **66**
+- [Audit Manager](https://haszno.com/hu/allasok/kulso/697358) – United States · **66**
 
 ## Mowmasters of Ascension (1)
 
@@ -8326,7 +8314,7 @@ Haszno Score: **68**/100
 
 - [SOLUTIONS ANALYST, CLEARINGHOUSE (3614)](https://haszno.com/hu/allasok/kulso/845806) – United States · **63** · 🆕
 - [Manager, Technical Assistance Center (3455)](https://haszno.com/hu/allasok/kulso/836243) – United States · **73** · 🆕
-- [SOLUTIONS ANALYST, CLEARINGHOUSE (3615)](https://haszno.com/hu/allasok/kulso/831899) – United States · **63** · 🆕
+- [SOLUTIONS ANALYST, CLEARINGHOUSE (3615)](https://haszno.com/hu/allasok/kulso/831899) – United States · **63**
 - [MEMBER SUCCESS PARTNER, West Coast (Tribal)(3236) \[4692866\]](https://haszno.com/hu/allasok/kulso/817640) – United States · **73**
 
 ## Ochsner Health (1)
@@ -8673,9 +8661,9 @@ Haszno Score: **70**/100
 
 ## OneView Commerce (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [\# Technical Product Owner, DevOps Platform - US](https://haszno.com/hu/allasok/kulso/697321) – United States · **65**
+- [\# Technical Product Owner, DevOps Platform - US](https://haszno.com/hu/allasok/kulso/697321) – United States · **63**
 
 ## ONIONS, LLC (1)
 
@@ -8722,9 +8710,9 @@ Haszno Score: **73**/100
 
 ## Onyx Coffee (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Account Manager](https://haszno.com/hu/allasok/kulso/697348) – United States · **65**
+- [Account Manager](https://haszno.com/hu/allasok/kulso/697348) – United States · **63**
 
 ## OpenAI (7)
 

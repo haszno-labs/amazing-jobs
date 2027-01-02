@@ -123,10 +123,10 @@ Haszno Score: **74**/100
 
 ## Axelera AI (2)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
 - [Technical Sales Development Representative - EMEA](https://haszno.com/hu/allasok/kulso/682985) – Slovakia · remote · **73**
-- [Field Application Engineer AI-Infrastructure (EMEA)](https://haszno.com/hu/allasok/kulso/635843) – Slovakia · remote · **71**
+- [Field Application Engineer AI-Infrastructure (EMEA)](https://haszno.com/hu/allasok/kulso/635843) – Slovakia · remote · **66**
 
 ## AYMO s.r.o. (1)
 

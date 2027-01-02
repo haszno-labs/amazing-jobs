@@ -1,12 +1,11 @@
 # Customer service – Ügyfélszolgálat · Hungary – Magyarország
 
-169 open jobs · 115 companies · Haszno Score 77/100 · 🆕 10 new in 24 h
+167 open jobs · 114 companies · Haszno Score 76/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
-- [Customer Success Manager](https://haszno.com/hu/allasok/kulso/845828) – iSpeedtoLead – Armenia, Azerbaijan, Bulgaria, Canada, Egypt, Georgia, Germany, Hungary, Moldova, Netherlands, Poland, Portugal, Romania, Serbia, Spain, Ukraine, United Kingdom, United States · **80** · 🆕
 - [Customer Service Representative (EMEA)](https://haszno.com/hu/allasok/kulso/841237) – Apex Tool Group Hungaria Kft. – Győr · **78** · 🆕
 - [Ügyfélszolgálati tanácsadó](https://haszno.com/hu/allasok/kulso/841357) – Borondy Zsuzsanna Erzsebet – Mosonmagyaróvár · **73** · 🆕
 - [Ügyfélkapcsolati munkatárs](https://haszno.com/hu/allasok/kulso/841179) – H Derma Kft. – Budapest · **78** · 🆕
@@ -14,8 +13,6 @@
 - [Ügyfélszolgálati vezető](https://haszno.com/hu/allasok/kulso/841362) – D Trace Bt. – Kistarcsa · **78** · 🆕
 - [Logisztikai ügyfélszolgálati csoportvezető](https://haszno.com/hu/allasok/kulso/841213) – Dreher Sorgyarak Zrt. – Budapest · **83** · 🆕
 - [Senior ügyfélkapcsolati szakértő](https://haszno.com/hu/allasok/kulso/841363) – E Hungary Zrt. – Szeged · **83** · 🆕
-- [Ügyfélszolgálati munkatárs](https://haszno.com/hu/allasok/kulso/841366) – Sirowa Hungary Kft. – Budapest · **78** · 🆕
-- [Kiemelt ügyfélkapcsolati munkatárs](https://haszno.com/hu/allasok/kulso/841367) – Doktor Medicina Zrt. – Budapest · **78** · 🆕
 
 ## A.P. Moller - Maersk (1)
 
@@ -194,7 +191,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **78**/100
 
-- [Kiemelt ügyfélkapcsolati munkatárs](https://haszno.com/hu/allasok/kulso/841367) – Budapest · **78** · 🆕
+- [Kiemelt ügyfélkapcsolati munkatárs](https://haszno.com/hu/allasok/kulso/841367) – Budapest · **78**
 
 ## Dreher Sorgyarak Zrt. (1)
 
@@ -345,12 +342,6 @@ Haszno Score: **76**/100
 Haszno Score: **93**/100
 
 - [Customer Service Operations Analyst](https://haszno.com/hu/allasok/kulso/465302) – Budapest, Hungary · remote · **93**
-
-## iSpeedtoLead (1)
-
-Haszno Score: **80**/100
-
-- [Customer Success Manager](https://haszno.com/hu/allasok/kulso/845828) – Armenia, Azerbaijan, Bulgaria, Canada, Egypt, Georgia, Germany, Hungary, Moldova, Netherlands, Poland, Portugal, Romania, Serbia, Spain, Ukraine, United Kingdom, United States · **80** · 🆕
 
 ## Jab Josef Anstoetz Kg Magyarországi Kozvetlen Kereskedelmi Kepviselete (1)
 
@@ -586,7 +577,7 @@ Haszno Score: **64**/100
 
 Haszno Score: **78**/100
 
-- [Ügyfélszolgálati munkatárs](https://haszno.com/hu/allasok/kulso/841366) – Budapest · **78** · 🆕
+- [Ügyfélszolgálati munkatárs](https://haszno.com/hu/allasok/kulso/841366) – Budapest · **78**
 
 ## Soproni Vizmu Zrt. (1)
 
@@ -681,9 +672,9 @@ Haszno Score: **84**/100
 
 ## Vasitum (3)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [IT Service Desk Analyst (Dutch)](https://haszno.com/hu/allasok/kulso/754790) – Budapest XI. kerület · remote · **70**
+- [IT Service Desk Analyst (Dutch)](https://haszno.com/hu/allasok/kulso/754790) – Budapest XI. kerület · remote · **65**
 - [Service Desk Agent (Czech)](https://haszno.com/hu/allasok/kulso/754785) – Budapest XI. kerület · remote · **74**
 - [Service Desk Associate (French)](https://haszno.com/hu/allasok/kulso/754784) – Budapest · remote · **74**
 
@@ -693,12 +684,11 @@ Haszno Score: **80**/100
 
 - [Product Support Engineer](https://haszno.com/hu/allasok/kulso/807173) – Hungary · remote · **80**
 
-## VELUX (2)
+## VELUX (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
 - [Dutch-Speaking Customer Service Representative](https://haszno.com/hu/allasok/kulso/658081) – Budapest · **75**
-- [Vevőszolgálati tanácsadó](https://haszno.com/hu/allasok/kulso/624261) – Budapest · **70**
 
 ## Velux Magyarország Lkr Kft. (1)
 

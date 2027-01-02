@@ -322,12 +322,12 @@ Haszno Score: **71**/100
 
 ## Szent II. János Pál Katolikus Általános Iskola (4)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [Kémia-fizika szakos tanár](https://haszno.com/hu/allasok/kulso/761056) – Köröm · **73**
 - [Matematika szakos tanár](https://haszno.com/hu/allasok/kulso/758021) – Köröm · **73**
 - [Tanító](https://haszno.com/hu/allasok/kulso/758017) – Köröm · **83**
-- [Digitális kultúra - bármely szakos tanár](https://haszno.com/hu/allasok/kulso/758012) – Köröm · **88**
+- [Digitális kultúra - bármely szakos tanár](https://haszno.com/hu/allasok/kulso/758012) – Köröm · **83**
 
 ## Szent Istvan Gorogkatolikus Gyermekvedelmi Központ (1)
 

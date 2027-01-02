@@ -160,9 +160,9 @@ Haszno Score: **69**/100
 
 ## Apcurium - MAKERS OF DISPATCH SCIENCE (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Senior Implementation Consultant](https://haszno.com/hu/allasok/kulso/697382) – Canada · **65**
+- [Senior Implementation Consultant](https://haszno.com/hu/allasok/kulso/697382) – Canada · **63**
 
 ## Appfire (4)
 
@@ -368,10 +368,10 @@ Haszno Score: **80**/100
 
 ## Copernicus Animation Studios (2)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Storyboard Director](https://haszno.com/hu/allasok/kulso/697351) – Canada · **68**
-- [Freelance Storyboard Artist](https://haszno.com/hu/allasok/kulso/697313) – Canada · **68**
+- [Storyboard Director](https://haszno.com/hu/allasok/kulso/697351) – Canada · **66**
+- [Freelance Storyboard Artist](https://haszno.com/hu/allasok/kulso/697313) – Canada · **66**
 
 ## Copper CRM (1)
 
@@ -452,17 +452,17 @@ Haszno Score: **65**/100
 
 ## Elastic Path (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Financial Accountant](https://haszno.com/hu/allasok/kulso/697311) – Canada · **65**
+- [Financial Accountant](https://haszno.com/hu/allasok/kulso/697311) – Canada · **63**
 
 ## ELEVATE (3)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Sales Lead](https://haszno.com/hu/allasok/kulso/697350) – Canada · **70**
-- [ABX Engagement Strategist](https://haszno.com/hu/allasok/kulso/697325) – Canada · **70**
-- [Outreach Capability Lead](https://haszno.com/hu/allasok/kulso/697315) – Canada · **70**
+- [Sales Lead](https://haszno.com/hu/allasok/kulso/697350) – Canada · **68**
+- [ABX Engagement Strategist](https://haszno.com/hu/allasok/kulso/697325) – Canada · **68**
+- [Outreach Capability Lead](https://haszno.com/hu/allasok/kulso/697315) – Canada · **68**
 
 ## Elevate Reach (1)
 
@@ -511,9 +511,9 @@ Haszno Score: **68**/100
 
 ## Everest Solutions and Images Ltd. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Sales Account Executive (5-Month Term) - Winnipeg, MB](https://haszno.com/hu/allasok/kulso/697376) – Canada · **73**
+- [Sales Account Executive (5-Month Term) - Winnipeg, MB](https://haszno.com/hu/allasok/kulso/697376) – Canada · **71**
 
 ## EXFO (1)
 
@@ -555,9 +555,9 @@ Haszno Score: **70**/100
 
 ## Foci Solutions Inc. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Technology Lead](https://haszno.com/hu/allasok/kulso/697327) – Canada · **73**
+- [Technology Lead](https://haszno.com/hu/allasok/kulso/697327) – Canada · **71**
 
 ## Fortinet (1)
 
@@ -915,10 +915,10 @@ Haszno Score: **73**/100
 
 ## MASV (2)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Test Automation Engineer](https://haszno.com/hu/allasok/kulso/697386) – Canada · **68**
-- [Systems Engineering Lead](https://haszno.com/hu/allasok/kulso/697383) – Canada · **68**
+- [Test Automation Engineer](https://haszno.com/hu/allasok/kulso/697386) – Canada · **66**
+- [Systems Engineering Lead](https://haszno.com/hu/allasok/kulso/697383) – Canada · **66**
 
 ## Mattermost (2)
 
@@ -1272,16 +1272,16 @@ Haszno Score: **70**/100
 
 ## Sky High ERP (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Principal NetSuite Consultant](https://haszno.com/hu/allasok/kulso/697396) – Canada · **65**
+- [Principal NetSuite Consultant](https://haszno.com/hu/allasok/kulso/697396) – Canada · **63**
 
 ## Smooth Commerce (2)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Accountant](https://haszno.com/hu/allasok/kulso/697339) – Canada · **68**
-- [Client Services Specialist](https://haszno.com/hu/allasok/kulso/697333) – Canada · **68**
+- [Accountant](https://haszno.com/hu/allasok/kulso/697339) – Canada · **66**
+- [Client Services Specialist](https://haszno.com/hu/allasok/kulso/697333) – Canada · **66**
 
 ## Snowflake (1)
 

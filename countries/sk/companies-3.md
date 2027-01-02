@@ -5312,9 +5312,9 @@ Haszno Score: **67**/100
 
 ## Plastics Academy (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Global Moulding Process Specialist](https://haszno.com/hu/allasok/kulso/586382) – Nitra Region · **70**
+- [Global Moulding Process Specialist](https://haszno.com/hu/allasok/kulso/586382) – Nitra Region · **65**
 
 ## Plastmont-SK, s.r.o. (1)
 

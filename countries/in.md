@@ -1,10 +1,10 @@
 # India
 
-344 open jobs · 233 companies · Haszno Score 72/100 · 🆕 26 new in 24 h
+344 open jobs · 233 companies · Haszno Score 72/100 · 🆕 24 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (26)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (24)
 
 - [Senior DevOps Engineer](https://haszno.com/hu/allasok/kulso/845802) – o9 Solutions, Inc. – India · **78** · 🆕
 - [Lead Software Developer](https://haszno.com/hu/allasok/kulso/845808) – Numerix – India · **70** · 🆕
@@ -30,8 +30,6 @@
 - [Sr Network Architect](https://haszno.com/hu/allasok/kulso/831756) – Harris – India · **77** · 🆕
 - [AI/ML Engineer II](https://haszno.com/hu/allasok/kulso/831814) – Astreya – India · **73** · 🆕
 - [HR Systems Administrator](https://haszno.com/hu/allasok/kulso/831860) – Irth – India · **75** · 🆕
-- [Senior Medical Writer (Abstracts, Manuscripts)](https://haszno.com/hu/allasok/kulso/831904) – Syneos Health India Private Limited – India · **88** · 🆕
-- [Senior Full-Stack Engineer - 3-Months Contract](https://haszno.com/hu/allasok/kulso/831907) – COGNNA – India · **73** · 🆕
 
 ## A10 Networks (2)
 
@@ -313,7 +311,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **73**/100
 
-- [Senior Full-Stack Engineer - 3-Months Contract](https://haszno.com/hu/allasok/kulso/831907) – India · **73** · 🆕
+- [Senior Full-Stack Engineer - 3-Months Contract](https://haszno.com/hu/allasok/kulso/831907) – India · **73**
 
 ## CoinDCX (1)
 
@@ -603,10 +601,10 @@ Haszno Score: **68**/100
 
 ## GitLab (2)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
 - [Staff Software Engineer](https://haszno.com/hu/allasok/kulso/836346) – India · **77** · 🆕
-- [Senior Software Engineer - AI Engineering\: Agent Foundations](https://haszno.com/hu/allasok/kulso/593779) – Bengaluru, Karnataka, India · remote · **71**
+- [Senior Software Engineer - AI Engineering\: Agent Foundations](https://haszno.com/hu/allasok/kulso/593779) – Bengaluru, Karnataka, India · remote · **66**
 
 ## Give (1)
 
@@ -1319,7 +1317,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **84**/100
 
-- [Senior Medical Writer (Abstracts, Manuscripts)](https://haszno.com/hu/allasok/kulso/831904) – India · **88** · 🆕
+- [Senior Medical Writer (Abstracts, Manuscripts)](https://haszno.com/hu/allasok/kulso/831904) – India · **88**
 - [Senior Statistical Programmer](https://haszno.com/hu/allasok/kulso/783819) – India · **88**
 - [Biostatistician- Future Roles (India)](https://haszno.com/hu/allasok/kulso/771718) – India · **83**
 - [Medical Writer I (CTT)](https://haszno.com/hu/allasok/kulso/684561) – India · **81**
@@ -1395,9 +1393,9 @@ Haszno Score: **70**/100
 
 ## Unravel Technologies (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Video &amp; Image Curation Intern](https://haszno.com/hu/allasok/kulso/697392) – India · **65**
+- [Video &amp; Image Curation Intern](https://haszno.com/hu/allasok/kulso/697392) – India · **63**
 
 ## Uplers (1)
 

@@ -183,7 +183,7 @@ Haszno Score: **65**/100
 
 ## Dust (8)
 
-Haszno Score: **89**/100
+Haszno Score: **88**/100
 
 - [Recruiting Coordinator](https://haszno.com/hu/allasok/kulso/627560) – Paris · **90**
 - [Solutions Architect, Enterprise](https://haszno.com/hu/allasok/kulso/465338) – Paris · **91**
@@ -192,7 +192,7 @@ Haszno Score: **89**/100
 - [Account Executive - (Strategic)](https://haszno.com/hu/allasok/kulso/162198) – Paris · **85**
 - [Senior Talent Partner, Tech](https://haszno.com/hu/allasok/kulso/162196) – Paris · **87**
 - [GTM Lead, France - SMB/MM](https://haszno.com/hu/allasok/kulso/162191) – Paris · **87**
-- [User Researcher](https://haszno.com/hu/allasok/kulso/162190) – Paris · **87**
+- [User Researcher](https://haszno.com/hu/allasok/kulso/162190) – Paris · **84**
 
 ## Eduneo (1)
 

@@ -144,9 +144,9 @@ Haszno Score: **86**/100
 
 ## Indotek Group (1)
 
-Haszno Score: **62**/100
+Haszno Score: **58**/100
 
-- [Ügyvédjelölt - Bérbeadás](https://haszno.com/hu/allasok/kulso/268291) – Budapest · **62**
+- [Ügyvédjelölt - Bérbeadás](https://haszno.com/hu/allasok/kulso/268291) – Budapest · **58**
 
 ## Kozlekedesi és Beruhazasi Miniszterium (1)
 

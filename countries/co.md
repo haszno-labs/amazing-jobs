@@ -75,9 +75,9 @@ Haszno Score: **65**/100
 
 ## elev8.io (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [SEO Analyst](https://haszno.com/hu/allasok/kulso/697362) – Colombia · **70**
+- [SEO Analyst](https://haszno.com/hu/allasok/kulso/697362) – Colombia · **68**
 
 ## EMTELCO S.A. (17)
 

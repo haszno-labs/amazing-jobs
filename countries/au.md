@@ -418,7 +418,7 @@ Haszno Score: **71**/100
 
 ## Zscaler (2)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
-- [Senior Technical Support Engineer](https://haszno.com/hu/allasok/kulso/706479) – Australia · remote · **80**
+- [Senior Technical Support Engineer](https://haszno.com/hu/allasok/kulso/706479) – Australia · remote · **78**
 - [Senior Sales Engineer - Perth](https://haszno.com/hu/allasok/kulso/679568) – Australia · remote · **78**

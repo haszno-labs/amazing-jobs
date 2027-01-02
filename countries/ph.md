@@ -201,7 +201,7 @@ Haszno Score: **70**/100
 - [Marketing Director - Full Remote](https://haszno.com/hu/allasok/kulso/738470) – Philippines · **70**
 - [Property Manager - Full Remote](https://haszno.com/hu/allasok/kulso/707571) – Philippines · **70**
 - [Human Resources Generalist - Full Remote](https://haszno.com/hu/allasok/kulso/707489) – Philippines · **70**
-- [Project Assistant - Full Remote](https://haszno.com/hu/allasok/kulso/697355) – Philippines · **70**
+- [Project Assistant - Full Remote](https://haszno.com/hu/allasok/kulso/697355) – Philippines · **68**
 
 ## Deccan AI (3)
 
@@ -283,9 +283,9 @@ Haszno Score: **65**/100
 
 ## Horizon Advisors (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Accounting and Finance Manager](https://haszno.com/hu/allasok/kulso/697397) – Philippines · **65**
+- [Accounting and Finance Manager](https://haszno.com/hu/allasok/kulso/697397) – Philippines · **63**
 
 ## HRTx, Inc. (1)
 
@@ -640,9 +640,9 @@ Haszno Score: **66**/100
 
 ## Supply Chimp (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Operations Representative - Permanent WFH](https://haszno.com/hu/allasok/kulso/697363) – Philippines · **65**
+- [Operations Representative - Permanent WFH](https://haszno.com/hu/allasok/kulso/697363) – Philippines · **63**
 
 ## SupportNinja (2)
 

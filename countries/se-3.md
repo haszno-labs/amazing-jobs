@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-8,548 open jobs · 2,188 companies · Haszno Score 76/100 · 🆕 108 new in 24 h
+8,547 open jobs · 2,187 companies · Haszno Score 76/100 · 🆕 106 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -77,7 +77,7 @@ Haszno Score: **72**/100
 - [Samordnare säkerhet och trygghet till Säkerhet och Beredskap](https://haszno.com/hu/allasok/kulso/745627) – Västerås · **71**
 - [Tandsköterska eller operationstandsköterska till Enheten för käkkirurgi](https://haszno.com/hu/allasok/kulso/745614) – Västerås · **71**
 - [Sjuksköterska till Närakuten/Akutvårdsenheten](https://haszno.com/hu/allasok/kulso/745607) – Köping · **71**
-- [Anestesisjuksköterska med arbetsledande funktion till EPOS, Sala](https://haszno.com/hu/allasok/kulso/695470) – Sala · **71**
+- [Anestesisjuksköterska med arbetsledande funktion till EPOS, Sala](https://haszno.com/hu/allasok/kulso/695470) – Sala · **69**
 - [Undersköterska till Lågtröskelmottagningen](https://haszno.com/hu/allasok/kulso/683038) – Västerås · **69**
 - [Servicemedarbetare/transportmedarbetare till transportservice i Västmanland](https://haszno.com/hu/allasok/kulso/638903) – Västerås · **69**
 - [Servicemedarbetare till vårdnära service i Västmanland](https://haszno.com/hu/allasok/kulso/638893) – Västerås · **69**
@@ -484,10 +484,10 @@ Haszno Score: **71**/100
 
 ## SAIANSH AB (2)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
 - [Medarbetare](https://haszno.com/hu/allasok/kulso/844985) – Täby · **84** · 🆕
-- [Medarbetare](https://haszno.com/hu/allasok/kulso/541099) – Täby · **75**
+- [Medarbetare](https://haszno.com/hu/allasok/kulso/541099) – Täby · **72**
 
 ## Säkerhetspolisen (4)
 
@@ -4510,8 +4510,8 @@ Haszno Score: **74**/100
 
 Haszno Score: **82**/100
 
-- [Självgående snickare i Göteborg/Kungsbacka](https://haszno.com/hu/allasok/kulso/828129) – Göteborg · **82** · 🆕
-- [Självgående snickare i Göteborg/Kungsbacka](https://haszno.com/hu/allasok/kulso/828128) – Kungsbacka · **82** · 🆕
+- [Självgående snickare i Göteborg/Kungsbacka](https://haszno.com/hu/allasok/kulso/828129) – Göteborg · **82**
+- [Självgående snickare i Göteborg/Kungsbacka](https://haszno.com/hu/allasok/kulso/828128) – Kungsbacka · **82**
 
 ## Vattenfall (1)
 
@@ -4530,10 +4530,10 @@ Haszno Score: **79**/100
 
 ## Vau de ville Aktiebolag (3)
 
-Haszno Score: **64**/100
+Haszno Score: **63**/100
 
 - [Diskare](https://haszno.com/hu/allasok/kulso/791317) – Stockholm · **68**
-- [Bartender](https://haszno.com/hu/allasok/kulso/695474) – Stockholm · **63**
+- [Bartender](https://haszno.com/hu/allasok/kulso/695474) – Stockholm · **61**
 - [Kock](https://haszno.com/hu/allasok/kulso/694354) – Stockholm · **61**
 
 ## VÄXA odling i Sverige AB (1)

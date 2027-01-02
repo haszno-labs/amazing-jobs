@@ -1,17 +1,16 @@
 # South Africa – Dél-afrikai Köztársaság
 
-43 open jobs · 23 companies · Haszno Score 72/100 · 🆕 6 new in 24 h
+43 open jobs · 23 companies · Haszno Score 72/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [Spanish Intake Specialist](https://haszno.com/hu/allasok/kulso/840532) – Exclusively Remote – South Africa · **77** · 🆕
 - [Operations Manager](https://haszno.com/hu/allasok/kulso/840603) – ReWorks Solutions – South Africa · **75** · 🆕
 - [Blue-Collar Recruiter (SA)](https://haszno.com/hu/allasok/kulso/840627) – The OE Agency – South Africa · **73** · 🆕
 - [Outbound Sales Specialist](https://haszno.com/hu/allasok/kulso/840638) – Exclusively Remote – South Africa · **77** · 🆕
 - [Social Media Specialist](https://haszno.com/hu/allasok/kulso/836330) – Purpleglow – South Africa · **70** · 🆕
-- [HR Generalist](https://haszno.com/hu/allasok/kulso/831901) – ReWorks Solutions – South Africa · **75** · 🆕
 
 ## 1Nebula (1)
 
@@ -132,7 +131,7 @@ Haszno Score: **74**/100
 
 - [Operations Manager](https://haszno.com/hu/allasok/kulso/840603) – South Africa · **75** · 🆕
 - [Accounts Payable Specialist](https://haszno.com/hu/allasok/kulso/831937) – South Africa · **75**
-- [HR Generalist](https://haszno.com/hu/allasok/kulso/831901) – South Africa · **75** · 🆕
+- [HR Generalist](https://haszno.com/hu/allasok/kulso/831901) – South Africa · **75**
 - [Authorizations Specialist](https://haszno.com/hu/allasok/kulso/827343) – South Africa · **75**
 - [Data Entry Specialist](https://haszno.com/hu/allasok/kulso/798376) – South Africa · **75**
 - [Pharmacy Technician](https://haszno.com/hu/allasok/kulso/793645) – South Africa · **75**

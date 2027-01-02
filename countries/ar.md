@@ -104,10 +104,10 @@ Haszno Score: **79**/100
 
 ## elev8.io (2)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Backlinks Analyst](https://haszno.com/hu/allasok/kulso/697379) – Argentina · **70**
-- [PPC Specialist](https://haszno.com/hu/allasok/kulso/697352) – Argentina · **70**
+- [Backlinks Analyst](https://haszno.com/hu/allasok/kulso/697379) – Argentina · **68**
+- [PPC Specialist](https://haszno.com/hu/allasok/kulso/697352) – Argentina · **68**
 
 ## EMCD (1)
 

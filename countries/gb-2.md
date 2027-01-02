@@ -1,37 +1,10 @@
 # United Kingdom – Egyesült Királyság
 
-4,985 open jobs · 1,094 companies · Haszno Score 76/100 · 🆕 37 new in 24 h
+4,984 open jobs · 1,093 companies · Haszno Score 76/100 · 🆕 32 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [#–P](gb.md) · **P–Z**
-
-## Proactive Appointments (2)
-
-Haszno Score: **76**/100
-
-- [1st Line Support](https://haszno.com/hu/allasok/kulso/613819) – Taunton · **74**
-- [CRM Application Developer](https://haszno.com/hu/allasok/kulso/555829) – Northampton · **77**
-
-## Process Instruments (2)
-
-Haszno Score: **75**/100
-
-- [Senior Embedded Electronics &amp; Firmware Engineer](https://haszno.com/hu/allasok/kulso/633509) – Burnley · **76**
-- [Development Chemist - Team Leader](https://haszno.com/hu/allasok/kulso/633507) – Burnley · **74**
-
-## Profectus Recruitment (1)
-
-Haszno Score: **72**/100
-
-- [Senior Cloud Platform Engineer](https://haszno.com/hu/allasok/kulso/555494) – Reading · **72**
-
-## Profile 29 (2)
-
-Haszno Score: **75**/100
-
-- [Technical Solutions Consultant](https://haszno.com/hu/allasok/kulso/618380) – London · remote · **74**
-- [Technical Support Engineer](https://haszno.com/hu/allasok/kulso/618319) – Sidmouth · **76**
 
 ## Proman UK (1)
 
@@ -1376,9 +1349,9 @@ Haszno Score: **73**/100
 
 ## Securys Limited (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Marketing &amp; BD Officer](https://haszno.com/hu/allasok/kulso/697335) – United Kingdom · **73**
+- [Marketing &amp; BD Officer](https://haszno.com/hu/allasok/kulso/697335) – United Kingdom · **71**
 
 ## Sellick Partnership (4)
 
@@ -1457,9 +1430,9 @@ Haszno Score: **73**/100
 
 ## Shero Commerce Inc. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Director of Delivery](https://haszno.com/hu/allasok/kulso/697381) – United Kingdom · **73**
+- [Director of Delivery](https://haszno.com/hu/allasok/kulso/697381) – United Kingdom · **71**
 
 ## Shorterm Group (1)
 
@@ -1836,7 +1809,7 @@ Haszno Score: **71**/100
 Haszno Score: **81**/100
 
 - [Incident Response Manager](https://haszno.com/hu/allasok/kulso/840528) – United Kingdom · **81** · 🆕
-- [Incident Response Team Lead](https://haszno.com/hu/allasok/kulso/831897) – United Kingdom · **81** · 🆕
+- [Incident Response Team Lead](https://haszno.com/hu/allasok/kulso/831897) – United Kingdom · **81**
 - [Incident Response Expert](https://haszno.com/hu/allasok/kulso/831776) – United Kingdom · **81** · 🆕
 
 ## Syneos Health India Private Limited (1)
@@ -2342,11 +2315,11 @@ Haszno Score: **73**/100
 
 ## Trace \| Expert Accountancy &amp; Finance Recruitment (3)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Fund Financial Accountant](https://haszno.com/hu/allasok/kulso/618600) – London · **78**
 - [Interim Regulatory Reporting Controller](https://haszno.com/hu/allasok/kulso/557024) – London · **75**
-- [REG Reporting Analyst](https://haszno.com/hu/allasok/kulso/544057) – London · **76**
+- [REG Reporting Analyst](https://haszno.com/hu/allasok/kulso/544057) – London · **73**
 
 ## TRADEBE UK (1)
 
@@ -2440,7 +2413,7 @@ Haszno Score: **75**/100
 - [1\:1 SEND Teacher](https://haszno.com/hu/allasok/kulso/554391) – Leicester · **73**
 - [Behaviour Mentor](https://haszno.com/hu/allasok/kulso/554262) – Leicestershire · **71**
 - [Primary Teaching Assistant](https://haszno.com/hu/allasok/kulso/554260) – Potters Bar · **71**
-- [Primary Supply Teacher - Stockport](https://haszno.com/hu/allasok/kulso/544059) – Stockport · **74**
+- [Primary Supply Teacher - Stockport](https://haszno.com/hu/allasok/kulso/544059) – Stockport · **71**
 
 ## Trapeze Recruitment Services Limited (1)
 
@@ -2504,10 +2477,10 @@ Haszno Score: **83**/100
 
 ## TryHackMe (2)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [GRC Room Builder (Contract paid per room - Full remote)](https://haszno.com/hu/allasok/kulso/812990) – United Kingdom · **77**
-- [GRC Content Engineer - Room Builder (Full remote)](https://haszno.com/hu/allasok/kulso/793637) – United Kingdom · **77**
+- [GRC Room Builder (Contract paid per room - Full remote)](https://haszno.com/hu/allasok/kulso/812990) – United Kingdom · **75**
+- [GRC Content Engineer - Room Builder (Full remote)](https://haszno.com/hu/allasok/kulso/793637) – United Kingdom · **75**
 
 ## TSL Lighting (2)
 
@@ -2826,9 +2799,9 @@ Haszno Score: **71**/100
 
 ## Warner Recruitment Limited (1)
 
-Haszno Score: **79**/100
+Haszno Score: **76**/100
 
-- [Accountant](https://haszno.com/hu/allasok/kulso/544056) – Northampton · **79**
+- [Accountant](https://haszno.com/hu/allasok/kulso/544056) – Northampton · **76**
 
 ## watchTowr (1)
 

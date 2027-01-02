@@ -1815,9 +1815,9 @@ Haszno Score: **81**/100
 
 ## KRONOSPAN, s.r.o. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Supervisor Electrician](https://haszno.com/hu/allasok/kulso/775529) – Presov · **80**
+- [Supervisor Electrician](https://haszno.com/hu/allasok/kulso/775529) – Presov · **75**
 
 ## KROS a.s. (2)
 
@@ -2601,9 +2601,9 @@ Haszno Score: **78**/100
 
 ## Plastics Academy (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Global Moulding Process Specialist](https://haszno.com/hu/allasok/kulso/586382) – Nitra Region · **70**
+- [Global Moulding Process Specialist](https://haszno.com/hu/allasok/kulso/586382) – Nitra Region · **65**
 
 ## Pôdohospodárska Platobná Agentúra (2)
 
@@ -2752,10 +2752,10 @@ Haszno Score: **71**/100
 
 ## PwC Slovakia (2)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
 - [Project Manager with German (m/f)](https://haszno.com/hu/allasok/kulso/662178) – Košice · **71**
-- [Process Consultant – Technology Consulting (German Projects) (m/f)](https://haszno.com/hu/allasok/kulso/635842) – Bratislava · **77**
+- [Process Consultant – Technology Consulting (German Projects) (m/f)](https://haszno.com/hu/allasok/kulso/635842) – Bratislava · **72**
 
 ## radixal s.r.o. (1)
 
@@ -2957,11 +2957,11 @@ Haszno Score: **77**/100
 
 ## Siemens (3)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
-- [Technický špecialista/tka – elektro](https://haszno.com/hu/allasok/kulso/775524) – Bratislava · **78**
+- [Technický špecialista/tka – elektro](https://haszno.com/hu/allasok/kulso/775524) – Bratislava · **73**
 - [Senior Configuration &amp; Change Manager (f/m)](https://haszno.com/hu/allasok/kulso/752014) – Žilina · remote · **77**
-- [Technický špecialista/tka - mechanik/čka](https://haszno.com/hu/allasok/kulso/752010) – Bratislava · **76**
+- [Technický špecialista/tka - mechanik/čka](https://haszno.com/hu/allasok/kulso/752010) – Bratislava · **71**
 
 ## Siemens Slovensko (12)
 
@@ -3385,9 +3385,9 @@ Haszno Score: **78**/100
 
 ## TESCO STORES SR, a.s. (3)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [ŠPECIALISTA/TKA mobilnej údržby pre Tesco Banská Bystrica a okolie](https://haszno.com/hu/allasok/kulso/775530) – Banská Bystrica · **78**
+- [ŠPECIALISTA/TKA mobilnej údržby pre Tesco Banská Bystrica a okolie](https://haszno.com/hu/allasok/kulso/775530) – Banská Bystrica · **73**
 - [Property Development Manager](https://haszno.com/hu/allasok/kulso/579113) – Bratislava · **69**
 - [Špecialista/tka mobilnej údržby pre Tesco Banská Bystrica a okolie](https://haszno.com/hu/allasok/kulso/575764) – Banskobystrický kraj · **65**
 

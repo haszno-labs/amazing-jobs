@@ -276,10 +276,10 @@ Haszno Score: **63**/100
 
 ## SAP (2)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
 - [Agent Tooling Senior AI Developer](https://haszno.com/hu/allasok/kulso/736472) – Oeiras, Lisbon, Portugal · **71**
-- [(Chief) Development Architect (f/m/d) for Agentic Tooling Team](https://haszno.com/hu/allasok/kulso/635889) – Oeiras, Lisbon, Portugal · **71**
+- [(Chief) Development Architect (f/m/d) for Agentic Tooling Team](https://haszno.com/hu/allasok/kulso/635889) – Oeiras, Lisbon, Portugal · **66**
 
 ## SingleStore (1)
 
@@ -295,9 +295,9 @@ Haszno Score: **70**/100
 
 ## Staq.io (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Android Developer](https://haszno.com/hu/allasok/kulso/697373) – Portugal · **65**
+- [Android Developer](https://haszno.com/hu/allasok/kulso/697373) – Portugal · **63**
 
 ## Strada (1)
 

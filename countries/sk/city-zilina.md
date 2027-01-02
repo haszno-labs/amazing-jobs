@@ -858,9 +858,9 @@ Haszno Score: **70**/100
 
 ## Siemens (2)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Hardvérový Inžinier (ž/m) - Retrofit](https://haszno.com/hu/allasok/kulso/775525) – Žilina · **78**
+- [Hardvérový Inžinier (ž/m) - Retrofit](https://haszno.com/hu/allasok/kulso/775525) – Žilina · **73**
 - [Senior Configuration &amp; Change Manager (f/m)](https://haszno.com/hu/allasok/kulso/752014) – Žilina · remote · **77**
 
 ## Siemens Slovensko (18)

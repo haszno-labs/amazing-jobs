@@ -73,9 +73,9 @@ Haszno Score: **78**/100
 
 ## Aztec Foundation (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Fractional Director of Finance/Head of Finance](https://haszno.com/hu/allasok/kulso/697401) – Switzerland · **65**
+- [Fractional Director of Finance/Head of Finance](https://haszno.com/hu/allasok/kulso/697401) – Switzerland · **63**
 
 ## baseVISION (1)
 
