@@ -1,10 +1,118 @@
 # United States – Egyesült Államok
 
-11,021 open jobs · 7,818 companies · Haszno Score 71/100 · 🆕 512 new in 24 h
+11,060 open jobs · 7,825 companies · Haszno Score 71/100 · 🆕 506 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-[#–D](us.md) · [D–K](us-2.md) · [K–R](us-3.md) · [R–W](us-4.md) · **W–Z**
+[#–D](us.md) · [D–J](us-2.md) · [J–R](us-3.md) · [R–W](us-4.md) · **W–Z**
+
+## Woodlynbrook Farms LLC (1)
+
+Haszno Score: **79**/100
+
+- [Nursery Worker](https://haszno.com/hu/allasok/kulso/805080) – Weatherly, PA · **79**
+
+## Woods Farms, Inc. (1)
+
+Haszno Score: **79**/100
+
+- [Agricultural Equipment Operator](https://haszno.com/hu/allasok/kulso/826855) – Paincourtville, LA · **79**
+
+## Woods Planting and Farms (1)
+
+Haszno Score: **64**/100
+
+- [Ag Equipment Operator](https://haszno.com/hu/allasok/kulso/701888) – Stanton, TN · **64**
+
+## Woodstone Earth Construction, Inc. (1)
+
+Haszno Score: **79**/100
+
+- [Concrete Finisher](https://haszno.com/hu/allasok/kulso/699574) – Palmyra, NY · **79**
+
+## Workday (1)
+
+Haszno Score: **73**/100
+
+- [Technical Eligibility Analyst - LHB](https://haszno.com/hu/allasok/kulso/836277) – United States · **73** · 🆕
+
+## Workera AI (1)
+
+Haszno Score: **69**/100
+
+- [Enterprise Account Executive, US](https://haszno.com/hu/allasok/kulso/670297) – United States · remote · **69**
+
+## Working Families Party (2)
+
+Haszno Score: **70**/100
+
+- [Compliance Counsel](https://haszno.com/hu/allasok/kulso/766403) – United States · remote · **71**
+- [Inland Empire &amp; Orange County Political Lead](https://haszno.com/hu/allasok/kulso/766398) – United States · remote · **69**
+
+## Working Solutions (1)
+
+Haszno Score: **70**/100
+
+- [Manager, Agent Onboarding - Remote](https://haszno.com/hu/allasok/kulso/782947) – United States · **70**
+
+## Workiva (4)
+
+Haszno Score: **74**/100
+
+- [Senior Director of Strategic Planning and Analysis](https://haszno.com/hu/allasok/kulso/836427) – United States · **77** · 🆕
+- [Principal Product Designer](https://haszno.com/hu/allasok/kulso/836422) – United States · **77** · 🆕
+- [Senior Leave &amp; Accommodations Partner (US, Canada, Brazil)](https://haszno.com/hu/allasok/kulso/771757) – United States · **72**
+- [Senior Partner Sales Executive - Financial Services](https://haszno.com/hu/allasok/kulso/671118) – United States · **70**
+
+## WORKMAN FARMS INC (2)
+
+Haszno Score: **74**/100
+
+- [Farm worker labor](https://haszno.com/hu/allasok/kulso/705043) – Hazel, KY · **70**
+- [Farm worker labor](https://haszno.com/hu/allasok/kulso/699351) – Hazel, KY · **78**
+
+## WorkWave (5)
+
+Haszno Score: **82**/100
+
+- [Senior Product-Led Growth Marketing Manager](https://haszno.com/hu/allasok/kulso/799901) – United States · remote · **83**
+- [Customer Success Specialist](https://haszno.com/hu/allasok/kulso/790292) – United States · remote · **85**
+- [Director, Deal Desk](https://haszno.com/hu/allasok/kulso/790291) – United States · remote · **81**
+- [Senior Product Marketing Manager](https://haszno.com/hu/allasok/kulso/790290) – United States · remote · **83**
+- [Account Manager - SMB Sales](https://haszno.com/hu/allasok/kulso/652083) – United States · remote · **78**
+
+## World Fuel Services (1)
+
+Haszno Score: **73**/100
+
+- [Senior Wholesale Fuel Sales Executive](https://haszno.com/hu/allasok/kulso/836401) – United States · **73** · 🆕
+
+## World Relief (4)
+
+Haszno Score: **73**/100
+
+- [Employee Relations Investigator - 2025951](https://haszno.com/hu/allasok/kulso/804290) – United States · remote · **76**
+- [National Director of Principal Gifts - 2025728](https://haszno.com/hu/allasok/kulso/804285) – United States · remote · **76**
+- [Advancement Data and Reporting Analyst - 2025960](https://haszno.com/hu/allasok/kulso/737385) – United States · remote · **69**
+- [Director, Monitoring, Evaluation, Accountability, and Learning - 2025948](https://haszno.com/hu/allasok/kulso/737380) – United States · remote · **71**
+
+## World Vision International (1)
+
+Haszno Score: **65**/100
+
+- [Senior Finance Program Manager](https://haszno.com/hu/allasok/kulso/657457) – United States · **65**
+
+## Worldly (1)
+
+Haszno Score: **72**/100
+
+- [Account Manager, Supply Chain ESG](https://haszno.com/hu/allasok/kulso/647420) – United States · remote · **72**
+
+## WorldPantry.com (1)
+
+Haszno Score: **65**/100
+
+- [Web Developer](https://haszno.com/hu/allasok/kulso/666531) – United States · **65**
 
 ## Worldwide Clinical Trials (2)
 
@@ -40,9 +148,9 @@ Haszno Score: **79**/100
 
 ## WPS Health Solutions (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Cost Report Audit Intern- Summer 2027](https://haszno.com/hu/allasok/kulso/684425) – United States · **63**
+- [Cost Report Audit Intern- Summer 2027](https://haszno.com/hu/allasok/kulso/684425) – United States · **65**
 
 ## Wray Ridge Farms (1)
 
@@ -119,9 +227,9 @@ Haszno Score: **81**/100
 
 ## Wurth Industry North America (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Competency Center Sales Representative](https://haszno.com/hu/allasok/kulso/684514) – United States · **63**
+- [Competency Center Sales Representative](https://haszno.com/hu/allasok/kulso/684514) – United States · **65**
 
 ## WVU Medicine (1)
 
@@ -395,9 +503,9 @@ Haszno Score: **70**/100
 
 ## YPO (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Sr. Developer, API](https://haszno.com/hu/allasok/kulso/684465) – United States · **63**
+- [Sr. Developer, API](https://haszno.com/hu/allasok/kulso/684465) – United States · **65**
 
 ## Yubico (6)
 
@@ -523,12 +631,12 @@ Haszno Score: **71**/100
 
 ## Zillow (4)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Learning Operations Manager](https://haszno.com/hu/allasok/kulso/827389) – United States · **77**
-- [Principal Machine Learning Engineer, Agentic AI](https://haszno.com/hu/allasok/kulso/666435) – United States · **70**
-- [HR Process Analyst](https://haszno.com/hu/allasok/kulso/638025) – United States · **70**
-- [Software Development Engineer, Full Stack](https://haszno.com/hu/allasok/kulso/637984) – United States · **70**
+- [Learning Operations Manager](https://haszno.com/hu/allasok/kulso/827389) – United States · **75**
+- [Principal Machine Learning Engineer, Agentic AI](https://haszno.com/hu/allasok/kulso/666435) – United States · **68**
+- [HR Process Analyst](https://haszno.com/hu/allasok/kulso/638025) – United States · **68**
+- [Software Development Engineer, Full Stack](https://haszno.com/hu/allasok/kulso/637984) – United States · **68**
 
 ## Zillow Group (4)
 
@@ -582,11 +690,11 @@ Haszno Score: **70**/100
 
 ## Zocks (3)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [Strategic Account Executive](https://haszno.com/hu/allasok/kulso/656897) – United States · remote · **75**
-- [Principal Partner Marketing Manager](https://haszno.com/hu/allasok/kulso/642880) – United States · remote · **73**
-- [Solution Consultant](https://haszno.com/hu/allasok/kulso/642866) – United States · remote · **75**
+- [Strategic Account Executive](https://haszno.com/hu/allasok/kulso/656897) – United States · remote · **73**
+- [Principal Partner Marketing Manager](https://haszno.com/hu/allasok/kulso/642880) – United States · remote · **71**
+- [Solution Consultant](https://haszno.com/hu/allasok/kulso/642866) – United States · remote · **73**
 
 ## ZOLL Medical (1)
 
@@ -609,9 +717,9 @@ Haszno Score: **73**/100
 
 ## Zoom Communications, Inc. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [Head of Online FP&amp;A](https://haszno.com/hu/allasok/kulso/813073) – United States · **83**
+- [Head of Online FP&amp;A](https://haszno.com/hu/allasok/kulso/813073) – United States · **78**
 
 ## Zoom Video Communications (1)
 

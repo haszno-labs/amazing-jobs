@@ -53,6 +53,6 @@ Haszno Score: **75**/100
 
 ## Zulay Kitchen (1)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Customer Service Representative](https://haszno.com/hu/allasok/kulso/802666) – Venezuela · **75**
+- [Customer Service Representative](https://haszno.com/hu/allasok/kulso/802666) – Venezuela · **77**

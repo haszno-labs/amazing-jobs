@@ -12,9 +12,9 @@ Haszno Score: **78**/100
 
 ## Aprocikk Kft. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Eladó](https://haszno.com/hu/allasok/kulso/687659) – Pécs · **71**
+- [Eladó](https://haszno.com/hu/allasok/kulso/687659) – Pécs · **73**
 
 ## Ballia Kft. (1)
 
@@ -65,9 +65,9 @@ Haszno Score: **73**/100
 
 ## EUTALENTS (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Tapasztalt fodrászok Dániába – prémium szalonlánc](https://haszno.com/hu/allasok/kulso/694397) – Pécs · **71**
+- [Tapasztalt fodrászok Dániába – prémium szalonlánc](https://haszno.com/hu/allasok/kulso/694397) – Pécs · **73**
 
 ## Filmex Kft. (2)
 
@@ -109,9 +109,9 @@ Haszno Score: **70**/100
 
 ## Lpp Hungary Kft. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **86**/100
 
-- [Eladó Pécs Árkád MOHITO (részmunkaidő)](https://haszno.com/hu/allasok/kulso/660477) – Pécs · **83**
+- [Eladó Pécs Árkád MOHITO (részmunkaidő)](https://haszno.com/hu/allasok/kulso/660477) – Pécs · **86**
 
 ## M Tech Forgacsolo Kft. (4)
 

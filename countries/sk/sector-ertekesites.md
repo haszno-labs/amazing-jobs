@@ -172,9 +172,9 @@ Haszno Score: **76**/100
 
 ## Be Lenka s.r.o. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Key Account Specialist](https://haszno.com/hu/allasok/kulso/594819) – Obchodná 9076/3d, Žilina-Vlčince · **70**
+- [Key Account Specialist](https://haszno.com/hu/allasok/kulso/594819) – Obchodná 9076/3d, Žilina-Vlčince · **68**
 
 ## BEGARD - Real Estate HR (2)
 

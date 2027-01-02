@@ -1,14 +1,13 @@
 # Egypt – Egyiptom
 
-31 open jobs · 23 companies · Haszno Score 71/100 · 🆕 3 new in 24 h
+31 open jobs · 23 companies · Haszno Score 71/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Arabic Consecutive Interpreter -Inexperienced](https://haszno.com/hu/allasok/kulso/845807) – Reviver Global – Egypt · **75** · 🆕
 - [Team Coordinator](https://haszno.com/hu/allasok/kulso/836256) – TSMG – Egypt · **80** · 🆕
-- [Senior Data Engineer - 3-months Contract](https://haszno.com/hu/allasok/kulso/831842) – COGNNA – Egypt · **73** · 🆕
 
 ## Abbott (1)
 
@@ -33,15 +32,15 @@ Haszno Score: **77**/100
 
 Haszno Score: **67**/100
 
-- [Senior Data Engineer - 3-months Contract](https://haszno.com/hu/allasok/kulso/831842) – Egypt · **73** · 🆕
+- [Senior Data Engineer - 3-months Contract](https://haszno.com/hu/allasok/kulso/831842) – Egypt · **73**
 - [Staff AI Engineer](https://haszno.com/hu/allasok/kulso/821796) – Egypt · **54**
 - [Technical Support Team Lead](https://haszno.com/hu/allasok/kulso/788510) – Egypt · **73**
 
 ## Dawam Business Solutions (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Operation Manager - Egypt](https://haszno.com/hu/allasok/kulso/680097) – Egypt · **63**
+- [Operation Manager - Egypt](https://haszno.com/hu/allasok/kulso/680097) – Egypt · **65**
 
 ## Deloitte (3)
 
@@ -102,9 +101,9 @@ Haszno Score: **73**/100
 
 ## Qsource (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Artificial Intelligence Engineer](https://haszno.com/hu/allasok/kulso/688929) – New Cairo, Cairo, Egypt · **66**
+- [Artificial Intelligence Engineer](https://haszno.com/hu/allasok/kulso/688929) – New Cairo, Cairo, Egypt · **68**
 
 ## RayaCX (1)
 
@@ -114,9 +113,9 @@ Haszno Score: **65**/100
 
 ## RE Partners (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Full Stack Engineer (Frontend-Leaning)](https://haszno.com/hu/allasok/kulso/675610) – Egypt · **63**
+- [Full Stack Engineer (Frontend-Leaning)](https://haszno.com/hu/allasok/kulso/675610) – Egypt · **65**
 
 ## Rebootmonkey (1)
 

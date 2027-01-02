@@ -183,9 +183,9 @@ Haszno Score: **70**/100
 
 ## Open Assessment Technologies (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Business Analyst](https://haszno.com/hu/allasok/kulso/697304) – Luxembourg · **68**
+- [Business Analyst](https://haszno.com/hu/allasok/kulso/697304) – Luxembourg · **66**
 
 ## Post Luxembourg (6)
 

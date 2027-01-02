@@ -632,12 +632,12 @@ Haszno Score: **80**/100
 
 ## Wolt Slovensko s. r. o. (4)
 
-Haszno Score: **64**/100
+Haszno Score: **62**/100
 
-- [Wolt\: Atraktívna práca kuriéra v Bratislave!](https://haszno.com/hu/allasok/kulso/594666) – Bratislava · **64**
-- [Wolt\: Atraktívna práca kuriéra v Košiciach!](https://haszno.com/hu/allasok/kulso/594589) – Košice · **64**
-- [Wolt\: Atraktívna práca kuriéra v Trnave!](https://haszno.com/hu/allasok/kulso/594584) – Trnava · **64**
-- [Wolt\: Atraktívna práca kuriéra v Nitre!](https://haszno.com/hu/allasok/kulso/594566) – Nitra · **64**
+- [Wolt\: Atraktívna práca kuriéra v Bratislave!](https://haszno.com/hu/allasok/kulso/594666) – Bratislava · **62**
+- [Wolt\: Atraktívna práca kuriéra v Košiciach!](https://haszno.com/hu/allasok/kulso/594589) – Košice · **62**
+- [Wolt\: Atraktívna práca kuriéra v Trnave!](https://haszno.com/hu/allasok/kulso/594584) – Trnava · **62**
+- [Wolt\: Atraktívna práca kuriéra v Nitre!](https://haszno.com/hu/allasok/kulso/594566) – Nitra · **62**
 
 ## Wolters Kluwer SR s.r.o. (1)
 
@@ -879,9 +879,9 @@ Haszno Score: **74**/100
 
 ## YS s. r. o. ÚsmevDent (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Zdravotná sestra](https://haszno.com/hu/allasok/kulso/695463) – Sládkovičova 9, Banská Bystrica-Radvaň · **69**
+- [Zdravotná sestra](https://haszno.com/hu/allasok/kulso/695463) – Sládkovičova 9, Banská Bystrica-Radvaň · **71**
 
 ## Yucatan Transport s. r. o. (1)
 
@@ -1170,12 +1170,12 @@ Haszno Score: **74**/100
 
 ## Zebra Technologies Slovakia s.r.o. (4)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Robotics Software Developer](https://haszno.com/hu/allasok/kulso/812134) – Bratislava · **74**
-- [Computer Vision Software Developer (3D Vision &amp; AI)](https://haszno.com/hu/allasok/kulso/812133) – Bratislava · **74**
-- [Embedded Linux Platform Engineer](https://haszno.com/hu/allasok/kulso/615952) – Bratislava · **72**
-- [Senior Network Engineer](https://haszno.com/hu/allasok/kulso/615951) – Bratislava · **72**
+- [Robotics Software Developer](https://haszno.com/hu/allasok/kulso/812134) – Bratislava · **72**
+- [Computer Vision Software Developer (3D Vision &amp; AI)](https://haszno.com/hu/allasok/kulso/812133) – Bratislava · **72**
+- [Embedded Linux Platform Engineer](https://haszno.com/hu/allasok/kulso/615952) – Bratislava · **70**
+- [Senior Network Engineer](https://haszno.com/hu/allasok/kulso/615951) – Bratislava · **70**
 
 ## Železiarne Podbrezová a.s. (2)
 
@@ -1276,10 +1276,11 @@ Haszno Score: **79**/100
 - [Predajca / predajkyňa servisných služieb zn. Caterpillar - Banská Bystrica](https://haszno.com/hu/allasok/kulso/610859) – Bratislavský kraj, Banskobystrický kraj · **82**
 - [Technický komunikátor/-ka Caterpillar](https://haszno.com/hu/allasok/kulso/609018) – Zvolenská cesta 14605/50, Banská Bystrica · **82**
 
-## Zerrenpach s.r.o. (3)
+## Zerrenpach s.r.o. (4)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
+- [Čašník/servírka](https://haszno.com/hu/allasok/kulso/846562) – Látky, , Prašivá, Látky · **84** · 🆕
 - [Chyžná chyžný s praxou](https://haszno.com/hu/allasok/kulso/829913) – Látky Zerrenpach, Látky · **82**
 - [Kuchár,Kuchárka](https://haszno.com/hu/allasok/kulso/588316) – Látky · **73**
 - [Údržbár hotela /technik hotela](https://haszno.com/hu/allasok/kulso/548418) – Látky · **79**

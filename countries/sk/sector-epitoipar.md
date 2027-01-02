@@ -65,9 +65,9 @@ Haszno Score: **66**/100
 
 ## ANTIK Telecom s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
-- [Servisný technik pre inovatívne technológie](https://haszno.com/hu/allasok/kulso/581955) – Košice · **77**
+- [Servisný technik pre inovatívne technológie](https://haszno.com/hu/allasok/kulso/581955) – Košice · **74**
 
 ## ARMOVŇA Galanta s. r. o. (1)
 
@@ -423,9 +423,9 @@ Haszno Score: **79**/100
 
 ## ROTHLEHNER pracovné plošiny s.r.o. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **68**/100
 
-- [Servisný technik/servisná technička, elektrotechnik/elektrotechnička](https://haszno.com/hu/allasok/kulso/565167) – Slovakia · **71**
+- [Servisný technik/servisná technička, elektrotechnik/elektrotechnička](https://haszno.com/hu/allasok/kulso/565167) – Slovakia · **68**
 
 ## ROTOX s.r.o. (1)
 

@@ -214,9 +214,9 @@ Haszno Score: **61**/100
 
 ## Mister Croissant s. r. o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **71**/100
 
-- [Čašník/čašníčka](https://haszno.com/hu/allasok/kulso/645373) – Zvolen · **74**
+- [Čašník/čašníčka](https://haszno.com/hu/allasok/kulso/645373) – Zvolen · **71**
 
 ## NANTE, s.r.o. (1)
 

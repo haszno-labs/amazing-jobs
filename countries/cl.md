@@ -1,6 +1,6 @@
 # Chile
 
-29 open jobs · 18 companies · Haszno Score 70/100
+27 open jobs · 18 companies · Haszno Score 71/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -23,15 +23,13 @@ Haszno Score: **73**/100
 - [supervisor clientes](https://haszno.com/hu/allasok/kulso/784155) – Chile · **73**
 - [Gestor de Inversiones](https://haszno.com/hu/allasok/kulso/784154) – Chile · **73**
 
-## Blacksmith Agency (5)
+## Blacksmith Agency (3)
 
-Haszno Score: **68**/100
+Haszno Score: **71**/100
 
 - [AI Agent Engineer (Remote, Vina del Mar)](https://haszno.com/hu/allasok/kulso/821791) – Chile · remote · **76**
 - [Generative AI Engineer (Remote, Temuco)](https://haszno.com/hu/allasok/kulso/755381) – Chile · remote · **69**
 - [Generative AI Engineer (Remote, Vina del Mar)](https://haszno.com/hu/allasok/kulso/644046) – Chile · remote · **69**
-- [Generative AI Engineer (Remote, Valparaiso)](https://haszno.com/hu/allasok/kulso/635893) – Chile · remote · **64**
-- [Generative AI Engineer (Remote, Concepcion)](https://haszno.com/hu/allasok/kulso/635891) – Chile · remote · **64**
 
 ## Cencosud (1)
 
@@ -113,9 +111,9 @@ Haszno Score: **70**/100
 
 ## Snowflake (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [District Manager, CONOSUR](https://haszno.com/hu/allasok/kulso/784259) – Chile · **73**
+- [District Manager, CONOSUR](https://haszno.com/hu/allasok/kulso/784259) – Chile · **75**
 
 ## Tenpo (1)
 

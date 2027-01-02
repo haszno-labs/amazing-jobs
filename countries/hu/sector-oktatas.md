@@ -22,11 +22,11 @@ Haszno Score: **70**/100
 
 ## Berettyóújfalui Tankerületi Központ (3)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [2 fő utazó gyógypedagógus](https://haszno.com/hu/allasok/kulso/710047) – Berettyóújfalu · **63**
-- [Gyógypedagógus](https://haszno.com/hu/allasok/kulso/710043) – Berettyóújfalu · **63**
-- [Gyógypedagógus (értelmileg akadályozottak pedagógiája szakirányon)](https://haszno.com/hu/allasok/kulso/686433) – Hajdúszoboszló · **63**
+- [2 fő utazó gyógypedagógus](https://haszno.com/hu/allasok/kulso/710047) – Berettyóújfalu · **65**
+- [Gyógypedagógus](https://haszno.com/hu/allasok/kulso/710043) – Berettyóújfalu · **65**
+- [Gyógypedagógus (értelmileg akadályozottak pedagógiája szakirányon)](https://haszno.com/hu/allasok/kulso/686433) – Hajdúszoboszló · **65**
 
 ## Bernath Kalman Reformatus Gimnazium (3)
 
@@ -56,9 +56,9 @@ Haszno Score: **73**/100
 
 ## Brit Magyar Oktatasert Alapítvány (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Ált. iskolai gondnok (Budapest II. kerület)](https://haszno.com/hu/allasok/kulso/678679) – Budapest · **71**
+- [Ált. iskolai gondnok (Budapest II. kerület)](https://haszno.com/hu/allasok/kulso/678679) – Budapest · **73**
 
 ## Britannica Angolnyelvu Nemzetkozi Ovoda Altalanos Iskola és Gimnazium (1)
 
@@ -138,9 +138,9 @@ Haszno Score: **78**/100
 
 ## Egri Tankerületi Központ (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [2 fő gyógypedagógus](https://haszno.com/hu/allasok/kulso/748546) – Eger · **72**
+- [2 fő gyógypedagógus](https://haszno.com/hu/allasok/kulso/748546) – Eger · **67**
 
 ## Érdi Tankerületi Központ (3)
 
@@ -171,9 +171,9 @@ Haszno Score: **82**/100
 
 ## Győri Tankerületi Központ (1)
 
-Haszno Score: **67**/100
+Haszno Score: **65**/100
 
-- [tanító - magyar műveltségterülettel](https://haszno.com/hu/allasok/kulso/641177) – Győr · **67**
+- [tanító - magyar műveltségterülettel](https://haszno.com/hu/allasok/kulso/641177) – Győr · **65**
 
 ## Győrladaméri Kismanó Bölcsőde (1)
 
@@ -213,9 +213,9 @@ Haszno Score: **75**/100
 
 ## Kecskeméti Tankerületi Központ (1)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [gyógypedagógus](https://haszno.com/hu/allasok/kulso/676918) – Kecskemét · **70**
+- [gyógypedagógus](https://haszno.com/hu/allasok/kulso/676918) – Kecskemét · **72**
 
 ## KESZTHELYI ÉLETFA ÓVODA ÉS BÖLCSŐDE (1)
 
@@ -316,9 +316,9 @@ Haszno Score: **68**/100
 
 ## Szegedi Nemzetkozi Altalanos Iskola (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Preschool Teacher](https://haszno.com/hu/allasok/kulso/687694) – Szeged · **71**
+- [Preschool Teacher](https://haszno.com/hu/allasok/kulso/687694) – Szeged · **73**
 
 ## Szent II. János Pál Katolikus Általános Iskola (4)
 
@@ -343,16 +343,16 @@ Haszno Score: **73**/100
 
 ## Tatabanyai Szakkepzesi Centrum (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Magyar nyelv és irodalom - angol szakos középiskolai tanár](https://haszno.com/hu/allasok/kulso/678659) – Tatabánya · **71**
+- [Magyar nyelv és irodalom - angol szakos középiskolai tanár](https://haszno.com/hu/allasok/kulso/678659) – Tatabánya · **73**
 
 ## Tatabányai Tankerületi Központ (2)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [gyógypedagógus](https://haszno.com/hu/allasok/kulso/745562) – Esztergom · **63**
-- [gyógypedagógus](https://haszno.com/hu/allasok/kulso/710021) – Tata · **63**
+- [gyógypedagógus](https://haszno.com/hu/allasok/kulso/745562) – Esztergom · **65**
+- [gyógypedagógus](https://haszno.com/hu/allasok/kulso/710021) – Tata · **65**
 
 ## Third-Party Job Posts (1)
 

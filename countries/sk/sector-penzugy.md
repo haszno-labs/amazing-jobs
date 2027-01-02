@@ -1,6 +1,6 @@
 # Finance – Pénzügy · Slovakia – Szlovákia
 
-280 open jobs · 127 companies · Haszno Score 74/100
+279 open jobs · 127 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -77,9 +77,9 @@ Haszno Score: **67**/100
 
 ## Be Lenka s.r.o. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Tax &amp; Accounting Specialist](https://haszno.com/hu/allasok/kulso/592232) – Obchodná 9076/3d, Žilina-Vlčince · **70**
+- [Tax &amp; Accounting Specialist](https://haszno.com/hu/allasok/kulso/592232) – Obchodná 9076/3d, Žilina-Vlčince · **68**
 
 ## BPS Tax, s. r. o. (1)
 
@@ -194,9 +194,9 @@ Haszno Score: **66**/100
 
 ## Delta Electronics (Slovakia), s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
-- [Audítor dodávateľov / Audítorka dodávateľov](https://haszno.com/hu/allasok/kulso/581882) – Pálenica 53/79, Liptovský Hrádok · **79**
+- [Audítor dodávateľov / Audítorka dodávateľov](https://haszno.com/hu/allasok/kulso/581882) – Pálenica 53/79, Liptovský Hrádok · **77**
 
 ## Dentsply Sirona Slovakia s. r. o. (4)
 
@@ -303,9 +303,9 @@ Haszno Score: **72**/100
 
 ## Hengstler, s.r.o. (1)
 
-Haszno Score: **88**/100
+Haszno Score: **86**/100
 
-- [Payroll Analyst](https://haszno.com/hu/allasok/kulso/608867) – Remote work · **88**
+- [Payroll Analyst](https://haszno.com/hu/allasok/kulso/608867) – Remote work · **86**
 
 ## HENKEL SLOVENSKO, spol. s r.o. (8)
 
@@ -640,13 +640,12 @@ Haszno Score: **72**/100
 - [Senior Treasury Management System Implementation Specialist (m/f)](https://haszno.com/hu/allasok/kulso/585317) – Bratislava · **73**
 - [Senior AP Accountant (m/f)](https://haszno.com/hu/allasok/kulso/552585) – Bratislava · **75**
 
-## PwC Slovakia (3)
+## PwC Slovakia (2)
 
-Haszno Score: **79**/100
+Haszno Score: **80**/100
 
-- [Senior Corporate Income TAX Consultant (CIT, M&amp;A) (m/f)](https://haszno.com/hu/allasok/kulso/782649) – Bratislava · **80**
-- [AR - Credit and Collection Support (m/f)](https://haszno.com/hu/allasok/kulso/778953) – Bratislava · **84**
-- [Junior Accountant with German (m/f)](https://haszno.com/hu/allasok/kulso/593734) – Bratislava · **72**
+- [Senior Corporate Income TAX Consultant (CIT, M&amp;A) (m/f)](https://haszno.com/hu/allasok/kulso/782649) – Bratislava · **78**
+- [AR - Credit and Collection Support (m/f)](https://haszno.com/hu/allasok/kulso/778953) – Bratislava · **82**
 
 ## Rastislav Sojka (2)
 

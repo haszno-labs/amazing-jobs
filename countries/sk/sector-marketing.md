@@ -454,9 +454,9 @@ Haszno Score: **72**/100
 
 ## Charged Monkey s.r.o. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **72**/100
 
-- [Sr. Gameplay CAPTURE Artist with Unity](https://haszno.com/hu/allasok/kulso/543815) – Bratislava · **76**
+- [Sr. Gameplay CAPTURE Artist with Unity](https://haszno.com/hu/allasok/kulso/543815) – Bratislava · **72**
 
 ## CHETRA SK, s.r.o. (1)
 
@@ -2137,9 +2137,9 @@ Haszno Score: **69**/100
 
 ## Oerlikon Balzers Coating Slovakia s. r. o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **71**/100
 
-- [Fixture Engineer / Konštruktér výrobných prípravkov (m/ž)](https://haszno.com/hu/allasok/kulso/608904) – Veľká Ida 770, Veľká Ida · **74**
+- [Fixture Engineer / Konštruktér výrobných prípravkov (m/ž)](https://haszno.com/hu/allasok/kulso/608904) – Veľká Ida 770, Veľká Ida · **71**
 
 ## OK AMBULANCIA, a. s. (2)
 
@@ -3381,12 +3381,12 @@ Haszno Score: **62**/100
 
 ## Wolt Slovensko s. r. o. (4)
 
-Haszno Score: **64**/100
+Haszno Score: **62**/100
 
-- [Wolt\: Atraktívna práca kuriéra v Bratislave!](https://haszno.com/hu/allasok/kulso/594666) – Bratislava · **64**
-- [Wolt\: Atraktívna práca kuriéra v Košiciach!](https://haszno.com/hu/allasok/kulso/594589) – Košice · **64**
-- [Wolt\: Atraktívna práca kuriéra v Trnave!](https://haszno.com/hu/allasok/kulso/594584) – Trnava · **64**
-- [Wolt\: Atraktívna práca kuriéra v Nitre!](https://haszno.com/hu/allasok/kulso/594566) – Nitra · **64**
+- [Wolt\: Atraktívna práca kuriéra v Bratislave!](https://haszno.com/hu/allasok/kulso/594666) – Bratislava · **62**
+- [Wolt\: Atraktívna práca kuriéra v Košiciach!](https://haszno.com/hu/allasok/kulso/594589) – Košice · **62**
+- [Wolt\: Atraktívna práca kuriéra v Trnave!](https://haszno.com/hu/allasok/kulso/594584) – Trnava · **62**
+- [Wolt\: Atraktívna práca kuriéra v Nitre!](https://haszno.com/hu/allasok/kulso/594566) – Nitra · **62**
 
 ## woodbard s. r. o. (1)
 

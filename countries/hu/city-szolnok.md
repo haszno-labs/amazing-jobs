@@ -54,9 +54,9 @@ Haszno Score: **78**/100
 
 ## Lpp Hungary Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **81**/100
 
-- [Eladó Szolnok új üzlet SINSAY](https://haszno.com/hu/allasok/kulso/641816) – Szolnok · **78**
+- [Eladó Szolnok új üzlet SINSAY](https://haszno.com/hu/allasok/kulso/641816) – Szolnok · **81**
 
 ## Mads Marton Aron Iskolaszövetkezet (1)
 
@@ -87,9 +87,9 @@ Haszno Score: **92**/100
 
 ## Mav Palyamukodtetesi Zrt. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **83**/100
 
-- [Betanított pályakarbantartó](https://haszno.com/hu/allasok/kulso/703563) – Szolnok · **80**
+- [Betanított pályakarbantartó](https://haszno.com/hu/allasok/kulso/703563) – Szolnok · **83**
 
 ## Otp Bank Nyrt. (1)
 

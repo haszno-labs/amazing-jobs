@@ -1,11 +1,12 @@
 # Australia – Ausztrália
 
-111 open jobs · 60 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
+112 open jobs · 61 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
+- [Channel Account Manager, APAC](https://haszno.com/hu/allasok/kulso/847454) – UpGuard – Australia · remote · **78** · 🆕
 - [Technical Product Manager - AI Neobank](https://haszno.com/hu/allasok/kulso/845826) – Bjak – Australia · **80** · 🆕
 - [Technical Product Manager - AI Investing](https://haszno.com/hu/allasok/kulso/840476) – Bjak – Australia · **80** · 🆕
 - [VIP &amp; Institutional Sales](https://haszno.com/hu/allasok/kulso/842235) – Binance – Australia · remote · **80** · 🆕
@@ -176,9 +177,9 @@ Haszno Score: **70**/100
 
 ## FullStory (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Account Executive, Growth (APAC)](https://haszno.com/hu/allasok/kulso/762062) – Australia · remote · **73**
+- [Account Executive, Growth (APAC)](https://haszno.com/hu/allasok/kulso/762062) – Australia · remote · **68**
 
 ## Getaway Travel Agency (1)
 
@@ -188,9 +189,9 @@ Haszno Score: **77**/100
 
 ## GitLab (2)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
-- [Candidate Experience Specialist, Contractor (AUS)](https://haszno.com/hu/allasok/kulso/770636) – Australia · remote · **80**
+- [Candidate Experience Specialist, Contractor (AUS)](https://haszno.com/hu/allasok/kulso/770636) – Australia · remote · **75**
 - [Business Development Representative, Australia](https://haszno.com/hu/allasok/kulso/696326) – Australia · remote · **73**
 
 ## Grondia (CampOne GmbH) (1)
@@ -208,7 +209,7 @@ Haszno Score: **73**/100
 - [Field Operations Specialist (Queensland)](https://haszno.com/hu/allasok/kulso/790466) – Australia · remote · **78**
 - [Territory Manager (Rockhampton)](https://haszno.com/hu/allasok/kulso/790465) – Australia · remote · **76**
 - [Territory Manager (Traralgon)](https://haszno.com/hu/allasok/kulso/790304) – Australia · remote · **76**
-- [Regional Sales Manager (North Queensland)](https://haszno.com/hu/allasok/kulso/756637) – Australia · remote · **76**
+- [Regional Sales Manager (North Queensland)](https://haszno.com/hu/allasok/kulso/756637) – Australia · remote · **71**
 - [Field Operations Team Lead](https://haszno.com/hu/allasok/kulso/742026) – Australia · remote · **73**
 - [Business Development Executive (Shepparton)](https://haszno.com/hu/allasok/kulso/737406) – Australia · remote · **73**
 - [Territory Manager (Mount Gambier)](https://haszno.com/hu/allasok/kulso/737403) – Australia · remote · **71**
@@ -251,17 +252,17 @@ Haszno Score: **73**/100
 
 ## infisical (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [Solutions Engineer (ANZ)](https://haszno.com/hu/allasok/kulso/621170) – Australia · remote · **71**
+- [Solutions Engineer (ANZ)](https://haszno.com/hu/allasok/kulso/621170) – Australia · remote · **66**
 
 ## Jamf (3)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Enterprise Support Engineer, APAC](https://haszno.com/hu/allasok/kulso/737404) – Australia · remote · **75**
 - [Technical Support Engineer, APAC](https://haszno.com/hu/allasok/kulso/706464) – Australia · remote · **75**
-- [Cloud Operations Engineer I (Weekend Shift)](https://haszno.com/hu/allasok/kulso/621167) – Australia · remote · **73**
+- [Cloud Operations Engineer I (Weekend Shift)](https://haszno.com/hu/allasok/kulso/621167) – Australia · remote · **68**
 
 ## Kinsta (1)
 
@@ -374,9 +375,9 @@ Haszno Score: **71**/100
 
 ## Talentful (2)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Senior GTM Recruiter (6-month FTC)](https://haszno.com/hu/allasok/kulso/621168) – Australia · remote · **75**
+- [Senior GTM Recruiter (6-month FTC)](https://haszno.com/hu/allasok/kulso/621168) – Australia · remote · **70**
 - [Senior Technical Recruiter (6-month FTC)](https://haszno.com/hu/allasok/kulso/621162) – Australia · remote · **75**
 
 ## TeraRecon, Inc. (1)
@@ -387,15 +388,21 @@ Haszno Score: **73**/100
 
 ## Thread Recruitment (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Head of Strategy &amp; Global Expansion](https://haszno.com/hu/allasok/kulso/684521) – Australia · **63**
+- [Head of Strategy &amp; Global Expansion](https://haszno.com/hu/allasok/kulso/684521) – Australia · **65**
 
 ## Twilio (1)
 
 Haszno Score: **80**/100
 
 - [Senior Manager, Customer Success](https://haszno.com/hu/allasok/kulso/795551) – Australia · remote · **80**
+
+## UpGuard (1)
+
+Haszno Score: **78**/100
+
+- [Channel Account Manager, APAC](https://haszno.com/hu/allasok/kulso/847454) – Australia · remote · **78** · 🆕
 
 ## Vivanti Consulting (1)
 

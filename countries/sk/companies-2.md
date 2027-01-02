@@ -937,9 +937,9 @@ Haszno Score: **76**/100
 
 ## EXACT Invest s. r. o. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **63**/100
 
-- [Hľadáme šikovného asistenta vedúceho skladu.](https://haszno.com/hu/allasok/kulso/574928) – Chocholná - Velčice · **66**
+- [Hľadáme šikovného asistenta vedúceho skladu.](https://haszno.com/hu/allasok/kulso/574928) – Chocholná - Velčice · **63**
 
 ## EXATA GROUP, a.s. (5)
 
@@ -2150,9 +2150,9 @@ Haszno Score: **70**/100
 
 ## Gastro LM s.r.o. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Zdravotná sestra](https://haszno.com/hu/allasok/kulso/683028) – Jurkovičova, Prešov-Sekčov · **68**
+- [Zdravotná sestra](https://haszno.com/hu/allasok/kulso/683028) – Jurkovičova, Prešov-Sekčov · **70**
 
 ## Gastro Quo Vadis s.r.o. (1)
 
@@ -2458,9 +2458,9 @@ Haszno Score: **70**/100
 
 ## GlobalLogic (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [FDE NVIDIA Digital Twin Expert IRC309466](https://haszno.com/hu/allasok/kulso/677428) – Košice · **71**
+- [FDE NVIDIA Digital Twin Expert IRC309466](https://haszno.com/hu/allasok/kulso/677428) – Košice · **73**
 
 ## GLOVIS SLOVAKIA, s.r.o. (1)
 
@@ -2859,9 +2859,9 @@ Haszno Score: **62**/100
 
 ## Grow2FIT (1)
 
-Haszno Score: **65**/100
+Haszno Score: **67**/100
 
-- [Jira / Confluence Cloud Administrator](https://haszno.com/hu/allasok/kulso/680277) – Slovakia · remote · **65**
+- [Jira / Confluence Cloud Administrator](https://haszno.com/hu/allasok/kulso/680277) – Slovakia · remote · **67**
 
 ## GrowMind, a.s. (1)
 
@@ -2974,9 +2974,9 @@ Haszno Score: **78**/100
 
 ## H&amp;O Group (1)
 
-Haszno Score: **62**/100
+Haszno Score: **59**/100
 
-- [Hľadáme skúseného hlavného účtovníka pre stabilnú firmu](https://haszno.com/hu/allasok/kulso/585692) – Modra · **62**
+- [Hľadáme skúseného hlavného účtovníka pre stabilnú firmu](https://haszno.com/hu/allasok/kulso/585692) – Modra · **59**
 
 ## H11 CENTER s. r. o. (1)
 
@@ -3255,12 +3255,12 @@ Haszno Score: **74**/100
 
 ## Hengstler, s.r.o. (4)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
-- [Senior Oracle Fusion Analyst](https://haszno.com/hu/allasok/kulso/633650) – Weinova 2, Pradiareň, Kežmarok · **86**
-- [Payroll Analyst](https://haszno.com/hu/allasok/kulso/608867) – Remote work · **88**
-- [Vedúci výroby/Vedúca výroby](https://haszno.com/hu/allasok/kulso/595165) – Weinova, Pradiareň, Kežmarok · **70**
-- [Senior Logistics Specialist](https://haszno.com/hu/allasok/kulso/575068) – Weinova, Pradiareň, Kežmarok · **83**
+- [Senior Oracle Fusion Analyst](https://haszno.com/hu/allasok/kulso/633650) – Weinova 2, Pradiareň, Kežmarok · **84**
+- [Payroll Analyst](https://haszno.com/hu/allasok/kulso/608867) – Remote work · **86**
+- [Vedúci výroby/Vedúca výroby](https://haszno.com/hu/allasok/kulso/595165) – Weinova, Pradiareň, Kežmarok · **68**
+- [Senior Logistics Specialist](https://haszno.com/hu/allasok/kulso/575068) – Weinova, Pradiareň, Kežmarok · **81**
 
 ## HENKEL SLOVENSKO, spol. s r.o. (31)
 
@@ -3300,9 +3300,9 @@ Haszno Score: **74**/100
 
 ## HENNLICH s.r.o. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Obchodno technický zástupca / Obchodno technická zástupkyňa](https://haszno.com/hu/allasok/kulso/683027) – Slovakia · **69**
+- [Obchodno technický zástupca / Obchodno technická zástupkyňa](https://haszno.com/hu/allasok/kulso/683027) – Slovakia · **71**
 
 ## Herbal Life s.r.o. (1)
 
@@ -3438,9 +3438,9 @@ Haszno Score: **73**/100
 
 ## Hitachi Energy (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Junior Electrical Designer for HV Stations (thorough training under the supervision of an experienced colleague)](https://haszno.com/hu/allasok/kulso/694935) – Košice · **73**
+- [Junior Electrical Designer for HV Stations (thorough training under the supervision of an experienced colleague)](https://haszno.com/hu/allasok/kulso/694935) – Košice · **75**
 
 ## Hitachi Energy Slovakia, s.r.o. (3)
 
@@ -5312,9 +5312,9 @@ Haszno Score: **78**/100
 
 ## Kallis, s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Fakturant/fakturantka + administratíva](https://haszno.com/hu/allasok/kulso/588275) – Sládkovičova 248/8, Ružomberok · **72**
+- [Fakturant/fakturantka + administratíva](https://haszno.com/hu/allasok/kulso/588275) – Sládkovičova 248/8, Ružomberok · **70**
 
 ## KAMA PREŠOV, s.r.o. (1)
 
@@ -5742,9 +5742,9 @@ Haszno Score: **74**/100
 
 ## Klauke Slovakia s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **76**/100
 
-- [Zoraďovač / Zoraďovačka strojov](https://haszno.com/hu/allasok/kulso/585068) – Dolný Kubín-Mokraď · **79**
+- [Zoraďovač / Zoraďovačka strojov](https://haszno.com/hu/allasok/kulso/585068) – Dolný Kubín-Mokraď · **76**
 
 ## Klíma pre Teba s. r. o. (1)
 
@@ -6233,9 +6233,9 @@ Haszno Score: **69**/100
 
 ## KRAVKY, s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
-- [Recepčná/ý / asistent/ka vo fitness prevádzke](https://haszno.com/hu/allasok/kulso/574874) – Technopol II, Kutlíkova, Petržalka · **77**
+- [Recepčná/ý / asistent/ka vo fitness prevádzke](https://haszno.com/hu/allasok/kulso/574874) – Technopol II, Kutlíkova, Petržalka · **74**
 
 ## KŘÍŽ DENTAL CLINIC, s.r.o. (1)
 
@@ -6642,10 +6642,10 @@ Haszno Score: **78**/100
 
 ## Legend (2)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Senior Product Manager](https://haszno.com/hu/allasok/kulso/752016) – Bratislava · **71**
-- [Product Manager](https://haszno.com/hu/allasok/kulso/694931) – Bratislava · **69**
+- [Senior Product Manager](https://haszno.com/hu/allasok/kulso/752016) – Bratislava · **73**
+- [Product Manager](https://haszno.com/hu/allasok/kulso/694931) – Bratislava · **71**
 
 ## Legendhotels Slovakia, s.r.o. (3)
 
@@ -7036,9 +7036,9 @@ Haszno Score: **76**/100
 
 ## Lienka DD, n.o. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Opatrovateľ/ka seniorov v zariadení rodinného typu- DOMOV Lienka Vráble](https://haszno.com/hu/allasok/kulso/785097) – Dyčka 301, Vráble · **76**
+- [Opatrovateľ/ka seniorov v zariadení rodinného typu- DOMOV Lienka Vráble](https://haszno.com/hu/allasok/kulso/785097) – Dyčka 301, Vráble · **71**
 
 ## LieXy, s. r. o. (1)
 
@@ -7204,10 +7204,10 @@ Haszno Score: **79**/100
 
 ## LOFT HOTEL, s.r.o. (2)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Kuchár](https://haszno.com/hu/allasok/kulso/785038) – Štefánikova 4, Bratislava · **80**
-- [Čašníčka, čašník](https://haszno.com/hu/allasok/kulso/772490) – Štefánikova 4, Bratislava · **80**
+- [Kuchár](https://haszno.com/hu/allasok/kulso/785038) – Štefánikova 4, Bratislava · **78**
+- [Čašníčka, čašník](https://haszno.com/hu/allasok/kulso/772490) – Štefánikova 4, Bratislava · **78**
 
 ## Logiscool Senec (1)
 

@@ -23,9 +23,9 @@ Haszno Score: **70**/100
 
 ## Binance (1)
 
-Haszno Score: **84**/100
+Haszno Score: **79**/100
 
-- [Customer Service Representative (Arabic &amp; English)](https://haszno.com/hu/allasok/kulso/766374) – Malaysia · remote · **84**
+- [Customer Service Representative (Arabic &amp; English)](https://haszno.com/hu/allasok/kulso/766374) – Malaysia · remote · **79**
 
 ## Bjak (7)
 
@@ -41,9 +41,9 @@ Haszno Score: **80**/100
 
 ## CoinGecko (1)
 
-Haszno Score: **73**/100
+Haszno Score: **76**/100
 
-- [Operations Associate](https://haszno.com/hu/allasok/kulso/790463) – Malaysia · remote · **73**
+- [Operations Associate](https://haszno.com/hu/allasok/kulso/790463) – Malaysia · remote · **76**
 
 ## CONFIDENTIAL (1)
 
@@ -120,9 +120,9 @@ Haszno Score: **65**/100
 
 ## U Mobile (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Senior Specialist, AI &amp; Automation Developer](https://haszno.com/hu/allasok/kulso/683007) – Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia · **68**
+- [Senior Specialist, AI &amp; Automation Developer](https://haszno.com/hu/allasok/kulso/683007) – Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia · **70**
 
 ## Uplift People Consulting (1)
 

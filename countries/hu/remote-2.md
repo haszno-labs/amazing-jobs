@@ -1,12 +1,33 @@
 # Remote work open from here – Innen is végezhető távmunka · Hungary – Magyarország
 
-3,420 open jobs · 1,251 companies · Haszno Score 73/100 · 🆕 8 new in 24 h
+3,423 open jobs · 1,252 companies · Haszno Score 73/100 · 🆕 12 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
+
+## Truvio (3)
+
+Haszno Score: **71**/100
+
+- [Solution Advisory](https://haszno.com/hu/allasok/kulso/319239) – remote · **76**
+- [Senior AI Platform Engineer](https://haszno.com/hu/allasok/kulso/2138) – remote · **68**
+- [Principal AI Engineer](https://haszno.com/hu/allasok/kulso/2004) – remote · **70**
+
+## TryHackMe (2)
+
+Haszno Score: **77**/100
+
+- [Growth &amp; Product Marketing Manager](https://haszno.com/hu/allasok/kulso/553230) – remote · **76**
+- [B2B CRM &amp; Lifecycle Contractor (6-month FTC)](https://haszno.com/hu/allasok/kulso/553219) – remote · **78**
+
+## TS Imagine (1)
+
+Haszno Score: **72**/100
+
+- [Sales Executive](https://haszno.com/hu/allasok/kulso/375026) – remote · **72**
 
 ## TSMG (3)
 
@@ -600,7 +621,7 @@ Haszno Score: **77**/100
 - [English to Serbian (Cyrillic) Review Lead for UI, Marketing &amp; Product Content](https://haszno.com/hu/allasok/kulso/789952) – remote · **77**
 - [English to Bulgarian Review Lead for UI, Marketing &amp; Product Content](https://haszno.com/hu/allasok/kulso/789448) – remote · **81**
 - [Freelance Patent Linguists \| English into Slovenian- Biology](https://haszno.com/hu/allasok/kulso/785592) – remote · **83**
-- [English to Belarusian Review Lead for UI, Marketing &amp; Product Content](https://haszno.com/hu/allasok/kulso/679224) – remote · **75**
+- [English to Belarusian Review Lead for UI, Marketing &amp; Product Content](https://haszno.com/hu/allasok/kulso/679224) – remote · **70**
 - [English to Bosnian (Cyrillic) Review Lead for UI, Marketing &amp; Product Content](https://haszno.com/hu/allasok/kulso/650390) – remote · **79**
 - [English to German (Switzerland) Review Lead for UI, Marketing &amp; Product Content](https://haszno.com/hu/allasok/kulso/522756) – remote · **79**
 - [English to Lao Review Lead for UI, Marketing &amp; Product Content](https://haszno.com/hu/allasok/kulso/522750) – remote · **79**
@@ -867,11 +888,11 @@ Haszno Score: **73**/100
 
 ## Your Personal AI (3)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
-- [Video Session Moderator – AI Data Collection](https://haszno.com/hu/allasok/kulso/256460) – remote · **71**
-- [Research Participant\: AI Digital Trust &amp; Security Study](https://haszno.com/hu/allasok/kulso/256456) – remote · **67**
-- [Data Collection Operations Specialist (Contract)](https://haszno.com/hu/allasok/kulso/256393) – remote · **71**
+- [Video Session Moderator – AI Data Collection](https://haszno.com/hu/allasok/kulso/256460) – remote · **74**
+- [Research Participant\: AI Digital Trust &amp; Security Study](https://haszno.com/hu/allasok/kulso/256456) – remote · **70**
+- [Data Collection Operations Specialist (Contract)](https://haszno.com/hu/allasok/kulso/256393) – remote · **74**
 
 ## Yourhosting (4)
 
@@ -955,10 +976,10 @@ Haszno Score: **76**/100
 
 ## Zscaler (3)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
 - [Sales Engineering Director - Emerging Markets](https://haszno.com/hu/allasok/kulso/806644) – EMEA · remote · **81**
-- [Principal Technical Marketing Engineer](https://haszno.com/hu/allasok/kulso/630409) – remote · **79**
+- [Principal Technical Marketing Engineer](https://haszno.com/hu/allasok/kulso/630409) – remote · **74**
 - [Principal Technical Marketing Engineer](https://haszno.com/hu/allasok/kulso/106107) – remote · **76**
 
 ## Аrctic7 (1)

@@ -157,9 +157,9 @@ Haszno Score: **75**/100
 
 ## Neumann Consulting s. r. o. (1)
 
-Haszno Score: **67**/100
+Haszno Score: **64**/100
 
-- [Junior špecialista/tka nákupu](https://haszno.com/hu/allasok/kulso/588005) – Nové Mesto nad Váhom · **67**
+- [Junior špecialista/tka nákupu](https://haszno.com/hu/allasok/kulso/588005) – Nové Mesto nad Váhom · **64**
 
 ## NT Automation s.r.o. (1)
 

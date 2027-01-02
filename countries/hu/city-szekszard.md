@@ -86,9 +86,9 @@ Haszno Score: **78**/100
 
 ## Samsonite Hungaria Kft. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **69**/100
 
-- [Tervezési koordinátor](https://haszno.com/hu/allasok/kulso/248678) – Szekszárd · **66**
+- [Tervezési koordinátor](https://haszno.com/hu/allasok/kulso/248678) – Szekszárd · **69**
 
 ## Tolna Megyei Kormányhivatal (1)
 

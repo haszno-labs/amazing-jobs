@@ -143,11 +143,11 @@ Haszno Score: **84**/100
 
 ## Exotec (3)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [HR Operations Manager](https://haszno.com/hu/allasok/kulso/697291) – Netherlands · **75**
-- [Senior Account Manager - Warehouse Automation (Japanese Speaking) - BENELUX](https://haszno.com/hu/allasok/kulso/697290) – Netherlands · **75**
-- [Lead Account Manager - Warehouse Automation - BENELUX](https://haszno.com/hu/allasok/kulso/697289) – Netherlands · **75**
+- [HR Operations Manager](https://haszno.com/hu/allasok/kulso/697291) – Netherlands · **73**
+- [Senior Account Manager - Warehouse Automation (Japanese Speaking) - BENELUX](https://haszno.com/hu/allasok/kulso/697290) – Netherlands · **73**
+- [Lead Account Manager - Warehouse Automation - BENELUX](https://haszno.com/hu/allasok/kulso/697289) – Netherlands · **73**
 
 ## Fareon-Z Nederland B.V. (8)
 
@@ -170,9 +170,9 @@ Haszno Score: **70**/100
 
 ## Futurewhiz (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Tutor](https://haszno.com/hu/allasok/kulso/680040) – Netherlands · **63**
+- [Tutor](https://haszno.com/hu/allasok/kulso/680040) – Netherlands · **65**
 
 ## GitLab (3)
 
@@ -188,7 +188,7 @@ Haszno Score: **76**/100
 
 - [Enterprise Account Executive, Growth \| Remote \| Netherlands](https://haszno.com/hu/allasok/kulso/841997) – Netherlands · remote · **80** · 🆕
 - [Commercial Account Executive, Acquisition \| Remote \| Netherlands](https://haszno.com/hu/allasok/kulso/814482) – Netherlands · remote · **80**
-- [Major Account Executive \| Remote \| Netherlands](https://haszno.com/hu/allasok/kulso/706244) – Netherlands · remote · **80**
+- [Major Account Executive \| Remote \| Netherlands](https://haszno.com/hu/allasok/kulso/706244) – Netherlands · remote · **78**
 - [Senior Observability Architect \| Netherlands \| Remote](https://haszno.com/hu/allasok/kulso/591151) – Netherlands · remote · **71**
 - [Manager, Solutions Engineering \| NorBen \| Remote](https://haszno.com/hu/allasok/kulso/516721) – Netherlands · remote · **70**
 
@@ -309,10 +309,10 @@ Haszno Score: **68**/100
 
 ## McDermott (2)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Offshore Principal Telecom Engineer](https://haszno.com/hu/allasok/kulso/684501) – Netherlands · **66**
-- [Offshore Control Systems Lead Engineer](https://haszno.com/hu/allasok/kulso/684457) – Netherlands · **66**
+- [Offshore Principal Telecom Engineer](https://haszno.com/hu/allasok/kulso/684501) – Netherlands · **68**
+- [Offshore Control Systems Lead Engineer](https://haszno.com/hu/allasok/kulso/684457) – Netherlands · **68**
 
 ## Medikus UBT Německo (2)
 
@@ -323,9 +323,9 @@ Haszno Score: **74**/100
 
 ## Mindler AB (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [GZ-Psycholoog / Regiebehandelaar](https://haszno.com/hu/allasok/kulso/684562) – Netherlands · **76**
+- [GZ-Psycholoog / Regiebehandelaar](https://haszno.com/hu/allasok/kulso/684562) – Netherlands · **73**
 
 ## Mindrift (1)
 
@@ -335,9 +335,9 @@ Haszno Score: **77**/100
 
 ## Mobility Care Group BV (1)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Junior AI Engineer](https://haszno.com/hu/allasok/kulso/683010) – Oosterhout, North Brabant, Netherlands · **70**
+- [Junior AI Engineer](https://haszno.com/hu/allasok/kulso/683010) – Oosterhout, North Brabant, Netherlands · **72**
 
 ## Mora Montagebedrijf BV (1)
 
@@ -499,9 +499,9 @@ Haszno Score: **73**/100
 
 ## Veeam Software (1)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
-- [Sr. Sales Systems Engineer](https://haszno.com/hu/allasok/kulso/524890) – Netherlands · remote · **73**
+- [Sr. Sales Systems Engineer](https://haszno.com/hu/allasok/kulso/524890) – Netherlands · remote · **70**
 
 ## VM Recruitment s.r.o. (6)
 
@@ -528,7 +528,7 @@ Haszno Score: **52**/100
 
 ## Zscaler (2)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [Principal AI Security Specialist, BeNeLux &amp; Nordics](https://haszno.com/hu/allasok/kulso/679339) – Netherlands · remote · **79**
-- [Sales Account Executive 2 - Enterprise](https://haszno.com/hu/allasok/kulso/679336) – Netherlands · remote · **83**
+- [Principal AI Security Specialist, BeNeLux &amp; Nordics](https://haszno.com/hu/allasok/kulso/679339) – Netherlands · remote · **74**
+- [Sales Account Executive 2 - Enterprise](https://haszno.com/hu/allasok/kulso/679336) – Netherlands · remote · **78**

@@ -82,9 +82,9 @@ Haszno Score: **68**/100
 
 ## Be Lenka s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [PPC Špecialista](https://haszno.com/hu/allasok/kulso/594817) – Žilina · **72**
+- [PPC Špecialista](https://haszno.com/hu/allasok/kulso/594817) – Žilina · **70**
 
 ## BENU / PHOENIX (1)
 
@@ -967,9 +967,9 @@ Haszno Score: **62**/100
 
 ## Starbucks (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Kaviareň STARBUCKS Žilina hľadá nových Baristov!](https://haszno.com/hu/allasok/kulso/546753) – Žilina · **73**
+- [Kaviareň STARBUCKS Žilina hľadá nových Baristov!](https://haszno.com/hu/allasok/kulso/546753) – Žilina · **71**
 
 ## Stavebniny DEK s.r.o. (1)
 

@@ -1,25 +1,26 @@
 # Japan – Japán
 
-53 open jobs · 31 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
+54 open jobs · 32 companies · Haszno Score 76/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Sales Recruiter](https://haszno.com/hu/allasok/kulso/847437) – EDB – Japan · remote · **80** · 🆕
 - [Technical Product Manager - AI Investing](https://haszno.com/hu/allasok/kulso/840471) – Bjak – Japan · **80** · 🆕
 - [Technical Product Manager - AI Neobank](https://haszno.com/hu/allasok/kulso/840507) – Bjak – Japan · **80** · 🆕
 
 ## Acquia, Inc. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **81**/100
 
-- [Lead Solutions Engineer](https://haszno.com/hu/allasok/kulso/642861) – Japan · remote · **79**
+- [Lead Solutions Engineer](https://haszno.com/hu/allasok/kulso/642861) – Japan · remote · **81**
 
 ## Aghanim (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Customer Success Producer (Japan)](https://haszno.com/hu/allasok/kulso/688786) – Japan · remote · **69**
+- [Customer Success Producer (Japan)](https://haszno.com/hu/allasok/kulso/688786) – Japan · remote · **71**
 
 ## Agilent Technologies (2)
 
@@ -30,9 +31,9 @@ Haszno Score: **72**/100
 
 ## Agora (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Business Development Manager – Japan (Tokyo)](https://haszno.com/hu/allasok/kulso/680068) – Japan · **63**
+- [Business Development Manager – Japan (Tokyo)](https://haszno.com/hu/allasok/kulso/680068) – Japan · **65**
 
 ## Akamai Technologies (1)
 
@@ -48,10 +49,10 @@ Haszno Score: **77**/100
 
 ## Binance (2)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
 - [Compliance Lead, Japan](https://haszno.com/hu/allasok/kulso/790433) – Japan · remote · **82**
-- [Chief Information Security Officer - Japan](https://haszno.com/hu/allasok/kulso/766376) – Japan · remote · **80**
+- [Chief Information Security Officer - Japan](https://haszno.com/hu/allasok/kulso/766376) – Japan · remote · **75**
 
 ## Bjak (11)
 
@@ -114,6 +115,12 @@ Haszno Score: **77**/100
 
 - [Native Japanese Speakers - Remote Freelance Project](https://haszno.com/hu/allasok/kulso/802686) – Japan · **77**
 
+## EDB (1)
+
+Haszno Score: **80**/100
+
+- [Sales Recruiter](https://haszno.com/hu/allasok/kulso/847437) – Japan · remote · **80** · 🆕
+
 ## Freightos (1)
 
 Haszno Score: **70**/100
@@ -170,9 +177,9 @@ Haszno Score: **83**/100
 
 ## Rakuten (1)
 
-Haszno Score: **64**/100
+Haszno Score: **66**/100
 
-- [Senior AI Agent Engineer - AI Agent Development Section, Business Support Development Department (BSD)](https://haszno.com/hu/allasok/kulso/694921) – Tokyo, Japan · **64**
+- [Senior AI Agent Engineer - AI Agent Development Section, Business Support Development Department (BSD)](https://haszno.com/hu/allasok/kulso/694921) – Tokyo, Japan · **66**
 
 ## StackAdapt (1)
 
@@ -188,9 +195,9 @@ Haszno Score: **73**/100
 
 ## UpGuard (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Country Manager, Japan](https://haszno.com/hu/allasok/kulso/751223) – Japan · remote · **69**
+- [Country Manager, Japan](https://haszno.com/hu/allasok/kulso/751223) – Japan · remote · **71**
 
 ## Vercel (1)
 

@@ -1,6 +1,6 @@
 # Tatabánya · Hungary – Magyarország
 
-29 open jobs · 27 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
+29 open jobs · 27 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -29,9 +29,9 @@ Haszno Score: **73**/100
 
 ## GRUNDFOS (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Distribution Complaint Coordinator](https://haszno.com/hu/allasok/kulso/791048) – Tatabánya · **76**
+- [Distribution Complaint Coordinator](https://haszno.com/hu/allasok/kulso/791048) – Tatabánya · **78**
 
 ## Grundfos Magyarország Kft. (1)
 
@@ -89,9 +89,9 @@ Haszno Score: **83**/100
 
 ## Menton Jobs Kft. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **74**/100
 
-- [Beszerző](https://haszno.com/hu/allasok/kulso/248619) – Tatabánya · **71**
+- [Beszerző](https://haszno.com/hu/allasok/kulso/248619) – Tatabánya · **74**
 
 ## Motor Classic Zrt. (1)
 
@@ -138,9 +138,9 @@ Haszno Score: **81**/100
 
 ## Tatabanyai Szakkepzesi Centrum (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Magyar nyelv és irodalom - angol szakos középiskolai tanár](https://haszno.com/hu/allasok/kulso/678659) – Tatabánya · **71**
+- [Magyar nyelv és irodalom - angol szakos középiskolai tanár](https://haszno.com/hu/allasok/kulso/678659) – Tatabánya · **73**
 
 ## Teya Hungary Zrt. (1)
 

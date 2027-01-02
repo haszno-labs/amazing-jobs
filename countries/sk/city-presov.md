@@ -502,10 +502,10 @@ Haszno Score: **74**/100
 
 ## Občianske združenie Barlička (2)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Sociálny pracovník](https://haszno.com/hu/allasok/kulso/772550) – Matice slovenskej 13, Prešov · **74**
-- [Opatrovateľ, opatrovateľka](https://haszno.com/hu/allasok/kulso/584417) – Matice slovenskej 13, Prešov · **67**
+- [Sociálny pracovník](https://haszno.com/hu/allasok/kulso/772550) – Matice slovenskej 13, Prešov · **72**
+- [Opatrovateľ, opatrovateľka](https://haszno.com/hu/allasok/kulso/584417) – Matice slovenskej 13, Prešov · **65**
 
 ## OZEX s.r.o. Prešov (1)
 

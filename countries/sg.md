@@ -1,11 +1,12 @@
 # Singapore – Szingapúr
 
-99 open jobs · 54 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
+100 open jobs · 55 companies · Haszno Score 70/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Senior API Partnerships Executive (L3)](https://haszno.com/hu/allasok/kulso/847438) – CoinGecko – Singapore · remote · **72** · 🆕
 - [Sales Manager (Marine, India Market)](https://haszno.com/hu/allasok/kulso/836305) – Talent Titans Pte Ltd – Singapore · **78** · 🆕
 
 ## A\*STAR - Agency for Science, Technology and Research (1)
@@ -36,10 +37,10 @@ Haszno Score: **77**/100
 
 ## Binance (2)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
 - [Complaint Analysis Manager](https://haszno.com/hu/allasok/kulso/790432) – Singapore · remote · **82**
-- [Product Designer](https://haszno.com/hu/allasok/kulso/770689) – Singapore · remote · **82**
+- [Product Designer](https://haszno.com/hu/allasok/kulso/770689) – Singapore · remote · **77**
 
 ## Bjak (14)
 
@@ -93,10 +94,10 @@ Haszno Score: **60**/100
 
 ## Cloudera (2)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Forward Deployed AI Engineer, Singapore](https://haszno.com/hu/allasok/kulso/812691) – Singapore · remote · **74**
-- [Staff ML Inference Engineer](https://haszno.com/hu/allasok/kulso/677987) – Singapore · remote · **67**
+- [Forward Deployed AI Engineer, Singapore](https://haszno.com/hu/allasok/kulso/812691) – Singapore · remote · **76**
+- [Staff ML Inference Engineer](https://haszno.com/hu/allasok/kulso/677987) – Singapore · remote · **69**
 
 ## Codex Solutions (7)
 
@@ -109,6 +110,12 @@ Haszno Score: **69**/100
 - [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/820446) – Singapore · **70**
 - [Software Engineer](https://haszno.com/hu/allasok/kulso/820445) – Singapore · **70**
 - [Senior Business Analyst](https://haszno.com/hu/allasok/kulso/735206) – Singapore · **63**
+
+## CoinGecko (1)
+
+Haszno Score: **72**/100
+
+- [Senior API Partnerships Executive (L3)](https://haszno.com/hu/allasok/kulso/847438) – Singapore · remote · **72** · 🆕
 
 ## Crowdstrike (3)
 
@@ -126,9 +133,9 @@ Haszno Score: **71**/100
 
 ## Echodyne (1)
 
-Haszno Score: **74**/100
+Haszno Score: **69**/100
 
-- [Marketing Director, APAC](https://haszno.com/hu/allasok/kulso/770685) – Singapore · remote · **74**
+- [Marketing Director, APAC](https://haszno.com/hu/allasok/kulso/770685) – Singapore · remote · **69**
 
 ## Elliott Moss Consulting (1)
 
@@ -138,9 +145,9 @@ Haszno Score: **65**/100
 
 ## Filigran (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Customer Platform Architect - Singapore](https://haszno.com/hu/allasok/kulso/762044) – Singapore · remote · **80**
+- [Customer Platform Architect - Singapore](https://haszno.com/hu/allasok/kulso/762044) – Singapore · remote · **75**
 
 ## Forcepoint (1)
 
@@ -165,11 +172,11 @@ Haszno Score: **75**/100
 
 ## GovTech Singapore (3)
 
-Haszno Score: **62**/100
+Haszno Score: **64**/100
 
-- [Software Engineer (Applied AI), MOE IHL AI Capability Enablement Team](https://haszno.com/hu/allasok/kulso/812692) – Singapore · **66**
-- [Staff / Senior / Software Engineer, Ministry of Education](https://haszno.com/hu/allasok/kulso/677993) – Singapore · **59**
-- [Senior/ Software Engineer, AI Programme](https://haszno.com/hu/allasok/kulso/677988) – Singapore · **61**
+- [Software Engineer (Applied AI), MOE IHL AI Capability Enablement Team](https://haszno.com/hu/allasok/kulso/812692) – Singapore · **68**
+- [Staff / Senior / Software Engineer, Ministry of Education](https://haszno.com/hu/allasok/kulso/677993) – Singapore · **61**
+- [Senior/ Software Engineer, AI Programme](https://haszno.com/hu/allasok/kulso/677988) – Singapore · **63**
 
 ## Hire Digital (1)
 
@@ -326,10 +333,10 @@ Haszno Score: **65**/100
 
 ## Temporal Technologies (2)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
 - [Manager, Business Development, APJ](https://haszno.com/hu/allasok/kulso/776774) – Singapore · remote · **82**
-- [ASEAN Partnerships Manager](https://haszno.com/hu/allasok/kulso/756636) – Singapore · remote · **82**
+- [ASEAN Partnerships Manager](https://haszno.com/hu/allasok/kulso/756636) – Singapore · remote · **77**
 
 ## TikTok (4)
 

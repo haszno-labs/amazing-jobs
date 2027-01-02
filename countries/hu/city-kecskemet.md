@@ -1,6 +1,6 @@
 # Kecskemét · Hungary – Magyarország
 
-64 open jobs · 38 companies · Haszno Score 77/100 · 🆕 4 new in 24 h
+64 open jobs · 38 companies · Haszno Score 78/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -92,9 +92,9 @@ Haszno Score: **71**/100
 
 ## Fornetti Kft. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Termelési adminisztrátor](https://haszno.com/hu/allasok/kulso/687657) – Kecskemét · **74**
+- [Termelési adminisztrátor](https://haszno.com/hu/allasok/kulso/687657) – Kecskemét · **76**
 
 ## Freudenberg Sealing Technologies Kft. (3)
 
@@ -132,28 +132,28 @@ Haszno Score: **74**/100
 
 ## Kecskeméti Tankerületi Központ (1)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [gyógypedagógus](https://haszno.com/hu/allasok/kulso/676918) – Kecskemét · **70**
+- [gyógypedagógus](https://haszno.com/hu/allasok/kulso/676918) – Kecskemét · **72**
 
 ## Leadec Kft. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **83**/100
 
-- [Villamosmérnök](https://haszno.com/hu/allasok/kulso/813632) – Kecskemét · **81**
-- [Épületgépész mérnök](https://haszno.com/hu/allasok/kulso/813631) – Kecskemét · **81**
+- [Villamosmérnök](https://haszno.com/hu/allasok/kulso/813632) – Kecskemét · **83**
+- [Épületgépész mérnök](https://haszno.com/hu/allasok/kulso/813631) – Kecskemét · **83**
 
 ## Lipoti Pekseg Kft. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Tehergépjármű vezető (Kecskemét)](https://haszno.com/hu/allasok/kulso/687678) – Kecskemét · **71**
+- [Tehergépjármű vezető (Kecskemét)](https://haszno.com/hu/allasok/kulso/687678) – Kecskemét · **73**
 
 ## Lpp Hungary Kft. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **83**/100
 
-- [Eladó Kecskemét MOHITO (részmunkaidő)](https://haszno.com/hu/allasok/kulso/769764) – Kecskemét · **80**
+- [Eladó Kecskemét MOHITO (részmunkaidő)](https://haszno.com/hu/allasok/kulso/769764) – Kecskemét · **83**
 
 ## Mads Marton Aron Iskolaszövetkezet (2)
 
@@ -219,9 +219,9 @@ Haszno Score: **87**/100
 
 ## Smp Hungary (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Gyártósori operátor](https://haszno.com/hu/allasok/kulso/687655) – Kecskemét · **63**
+- [Gyártósori operátor](https://haszno.com/hu/allasok/kulso/687655) – Kecskemét · **65**
 
 ## Sos Gyermekfalu Magyarországi Alapitvanya (1)
 

@@ -1,13 +1,16 @@
 # Other – Egyéb · Slovakia – Szlovákia
 
-4,763 open jobs · 2,211 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
+4,765 open jobs · 2,212 companies · Haszno Score 72/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](sector-egyeb-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [Zubný Lekár v zabehnutej klinike v Topoľčanoch](https://haszno.com/hu/allasok/kulso/846563) – TOPDENT, s. r. o. – Topdental - Zubná klinika Topoľčany, Streďanská, Topoľčany · **74** · 🆕
+- [Čašník/servírka](https://haszno.com/hu/allasok/kulso/846562) – Zerrenpach s.r.o. – Látky, , Prašivá, Látky · **84** · 🆕
+- [Hľadáme skúseného ofsetového tlačiara (M/Ž)](https://haszno.com/hu/allasok/kulso/846561) – Bittner print s.r.o. – Bratislava · **84** · 🆕
 - [Pracovník infolinky pre ČSOB (M/Ž)](https://haszno.com/hu/allasok/kulso/843596) – ČSOB Finančná skupina – Bratislava · **78** · 🆕
 - [VEDÚCI ÚDRŽBY (m./ž.)](https://haszno.com/hu/allasok/kulso/843589) – ZF – Levice-Géňa · **78** · 🆕
 
@@ -299,9 +302,9 @@ Haszno Score: **76**/100
 
 ## AGEL a.s. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [Lékař/ka - Oddělení ORL a chirurgie hlavy a krku \| Široká operativa a návaznost na KOC](https://haszno.com/hu/allasok/kulso/574759) – Purkyňova 2138, Nový Jičín 1, Nový Jičín · **75**
+- [Lékař/ka - Oddělení ORL a chirurgie hlavy a krku \| Široká operativa a návaznost na KOC](https://haszno.com/hu/allasok/kulso/574759) – Purkyňova 2138, Nový Jičín 1, Nový Jičín · **72**
 
 ## AGEL SK a.s. (62)
 
@@ -1752,9 +1755,9 @@ Haszno Score: **70**/100
 
 ## Biely zub, s.r.o. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **67**/100
 
-- [Zubár / zubárka na špičkovej zubnej klinike BIELY ZUB v centre Martina](https://haszno.com/hu/allasok/kulso/683029) – Martin · **65**
+- [Zubár / zubárka na špičkovej zubnej klinike BIELY ZUB v centre Martina](https://haszno.com/hu/allasok/kulso/683029) – Martin · **67**
 
 ## Bilingválne gymnázium C. S. LEWISA (1)
 
@@ -1853,6 +1856,12 @@ Haszno Score: **72**/100
 Haszno Score: **57**/100
 
 - [Obchodník/čka v B2B - Akvizícia, riešenia, uzatváranie objednávok (regálové systémy, plastové prepravky - Intralogistika)](https://haszno.com/hu/allasok/kulso/594690) – Slovakia · **57**
+
+## Bittner print s.r.o. (1)
+
+Haszno Score: **84**/100
+
+- [Hľadáme skúseného ofsetového tlačiara (M/Ž)](https://haszno.com/hu/allasok/kulso/846561) – Bratislava · **84** · 🆕
 
 ## BizMachine s.r.o. (1)
 
@@ -3116,12 +3125,6 @@ Haszno Score: **69**/100
 
 - [Senior účtovník](https://haszno.com/hu/allasok/kulso/592610) – Tomášikova 64, Bratislava · **69**
 
-## Danfoss (1)
-
-Haszno Score: **68**/100
-
-- [Vedúci/Vedúca výrobného ostrova](https://haszno.com/hu/allasok/kulso/635845) – Dubnica nad Váhom · **68**
-
 ## Danfoss Power Solutions a.s. (1)
 
 Haszno Score: **77**/100
@@ -3271,9 +3274,9 @@ Haszno Score: **61**/100
 
 ## Delta Electronics (Slovakia), s.r.o. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
-- [Skladník / Skladníčka](https://haszno.com/hu/allasok/kulso/567264) – Pálenica 53/79, Liptovský Hrádok · **81**
+- [Skladník / Skladníčka](https://haszno.com/hu/allasok/kulso/567264) – Pálenica 53/79, Liptovský Hrádok · **79**
 
 ## DELTA med, spol. s r.o. (1)
 
@@ -5471,9 +5474,9 @@ Haszno Score: **78**/100
 
 ## H&amp;O Group (1)
 
-Haszno Score: **62**/100
+Haszno Score: **59**/100
 
-- [Hľadáme skúseného hlavného účtovníka pre stabilnú firmu](https://haszno.com/hu/allasok/kulso/585692) – Modra · **62**
+- [Hľadáme skúseného hlavného účtovníka pre stabilnú firmu](https://haszno.com/hu/allasok/kulso/585692) – Modra · **59**
 
 ## HABERL Investment, s.r.o. (1)
 
@@ -5615,9 +5618,9 @@ Haszno Score: **68**/100
 
 ## Hengstler, s.r.o. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Vedúci výroby/Vedúca výroby](https://haszno.com/hu/allasok/kulso/595165) – Weinova, Pradiareň, Kežmarok · **70**
+- [Vedúci výroby/Vedúca výroby](https://haszno.com/hu/allasok/kulso/595165) – Weinova, Pradiareň, Kežmarok · **68**
 
 ## HENKEL SLOVENSKO, spol. s r.o. (2)
 
@@ -5628,9 +5631,9 @@ Haszno Score: **74**/100
 
 ## HENNLICH s.r.o. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Obchodno technický zástupca / Obchodno technická zástupkyňa](https://haszno.com/hu/allasok/kulso/683027) – Slovakia · **69**
+- [Obchodno technický zástupca / Obchodno technická zástupkyňa](https://haszno.com/hu/allasok/kulso/683027) – Slovakia · **71**
 
 ## Herman Slovakia Production s.r.o. (1)
 
@@ -6975,9 +6978,9 @@ Haszno Score: **73**/100
 
 ## Klauke Slovakia s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **76**/100
 
-- [Zoraďovač / Zoraďovačka strojov](https://haszno.com/hu/allasok/kulso/585068) – Dolný Kubín-Mokraď · **79**
+- [Zoraďovač / Zoraďovačka strojov](https://haszno.com/hu/allasok/kulso/585068) – Dolný Kubín-Mokraď · **76**
 
 ## KLIMAK SERVICE, s.r.o. (4)
 
@@ -7773,9 +7776,9 @@ Haszno Score: **65**/100
 
 ## Lienka DD, n.o. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Opatrovateľ/ka seniorov v zariadení rodinného typu- DOMOV Lienka Vráble](https://haszno.com/hu/allasok/kulso/785097) – Dyčka 301, Vráble · **76**
+- [Opatrovateľ/ka seniorov v zariadení rodinného typu- DOMOV Lienka Vráble](https://haszno.com/hu/allasok/kulso/785097) – Dyčka 301, Vráble · **71**
 
 ## LieXy, s. r. o. (1)
 
@@ -7867,10 +7870,10 @@ Haszno Score: **79**/100
 
 ## LOFT HOTEL, s.r.o. (2)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Kuchár](https://haszno.com/hu/allasok/kulso/785038) – Štefánikova 4, Bratislava · **80**
-- [Čašníčka, čašník](https://haszno.com/hu/allasok/kulso/772490) – Štefánikova 4, Bratislava · **80**
+- [Kuchár](https://haszno.com/hu/allasok/kulso/785038) – Štefánikova 4, Bratislava · **78**
+- [Čašníčka, čašník](https://haszno.com/hu/allasok/kulso/772490) – Štefánikova 4, Bratislava · **78**
 
 ## LOGISTEED Slovakia s. r. o. (2)
 

@@ -1,6 +1,6 @@
 # Latvia – Lettország
 
-695 open jobs · 215 companies · Haszno Score 61/100
+694 open jobs · 215 companies · Haszno Score 61/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -43,9 +43,9 @@ Haszno Score: **62**/100
 - [Informācijas sistēmas drošības pārvaldnieks](https://haszno.com/hu/allasok/kulso/589486) – Rīga · **61**
 - [Būvniecības projektu VADĪTĀJS](https://haszno.com/hu/allasok/kulso/589309) – Rīga · **61**
 
-## Reģ. Nr. 40003052790 (11)
+## Reģ. Nr. 40003052790 (10)
 
-Haszno Score: **62**/100
+Haszno Score: **63**/100
 
 - [Projekta vadītājs](https://haszno.com/hu/allasok/kulso/810862) – Lidosta "Rīga" · **66**
 - [Pastnieks](https://haszno.com/hu/allasok/kulso/781781) – Ogre · **66**
@@ -53,7 +53,6 @@ Haszno Score: **62**/100
 - [Pastnieks](https://haszno.com/hu/allasok/kulso/653447) – Rīga · **64**
 - [Kurjers](https://haszno.com/hu/allasok/kulso/653446) – Valmiera · **59**
 - [Pastnieks](https://haszno.com/hu/allasok/kulso/589640) – Rīga · **61**
-- [Finanšu direktors](https://haszno.com/hu/allasok/kulso/589585) – Lidosta "Rīga" · **56**
 - [Skaitļošanas sistēmu analītiķis](https://haszno.com/hu/allasok/kulso/589532) – Lidosta "Rīga" · **61**
 - [Pastnieks](https://haszno.com/hu/allasok/kulso/589439) – Ogre · **61**
 - [Pastnieks](https://haszno.com/hu/allasok/kulso/589438) – Jūrmala · **61**
@@ -706,9 +705,9 @@ Haszno Score: **59**/100
 
 ## Reģ. Nr. 90000022399 (1)
 
-Haszno Score: **59**/100
+Haszno Score: **56**/100
 
-- [Vispārējās vidējās izglītības skolotājs](https://haszno.com/hu/allasok/kulso/589660) – Rīga · **59**
+- [Vispārējās vidējās izglītības skolotājs](https://haszno.com/hu/allasok/kulso/589660) – Rīga · **56**
 
 ## Reģ. Nr. 90000024008 (1)
 

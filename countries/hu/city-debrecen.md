@@ -1,10 +1,10 @@
 # Debrecen · Hungary – Magyarország
 
-119 open jobs · 79 companies · Haszno Score 77/100 · 🆕 9 new in 24 h
+119 open jobs · 79 companies · Haszno Score 77/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [Termelési technikus (FAM)](https://haszno.com/hu/allasok/kulso/841244) – Contemporary Amperex Technology Hungary Kft. Cath – Debrecen · **88** · 🆕
 - [Export Sales Coordinator](https://haszno.com/hu/allasok/kulso/832516) – Beck And Partners Kft. – Debrecen · **85** · 🆕
@@ -12,9 +12,6 @@
 - [Brand Manager](https://haszno.com/hu/allasok/kulso/832518) – Beck And Partners Kft. – Debrecen · **85** · 🆕
 - [ügyfélszolgálati munkatárs - Debrecen](https://haszno.com/hu/allasok/kulso/832521) – K H Bank Zrt. – Debrecen · **88** · 🆕
 - [Targoncavezető](https://haszno.com/hu/allasok/kulso/832523) – Landewyck Magyarország Kft. – Debrecen · **81** · 🆕
-- [Projektmérnök](https://haszno.com/hu/allasok/kulso/832525) – Grafton Recruitment – Debrecen · **77** · 🆕
-- [Csomagolási operátor - külső csomagolási projektek](https://haszno.com/hu/allasok/kulso/832526) – Deufol Hungary Kft. – Debrecen · **78** · 🆕
-- [Bérszámfejtési és juttatási tanácsadó](https://haszno.com/hu/allasok/kulso/832527) – Bmw AG – Debrecen · **78** · 🆕
 
 ## Adecco Kft. (3)
 
@@ -74,7 +71,7 @@ Haszno Score: **85**/100
 
 Haszno Score: **78**/100
 
-- [Bérszámfejtési és juttatási tanácsadó](https://haszno.com/hu/allasok/kulso/832527) – Debrecen · **78** · 🆕
+- [Bérszámfejtési és juttatási tanácsadó](https://haszno.com/hu/allasok/kulso/832527) – Debrecen · **78**
 
 ## BMW Group (2)
 
@@ -156,7 +153,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **78**/100
 
-- [Csomagolási operátor - külső csomagolási projektek](https://haszno.com/hu/allasok/kulso/832526) – Debrecen · **78** · 🆕
+- [Csomagolási operátor - külső csomagolási projektek](https://haszno.com/hu/allasok/kulso/832526) – Debrecen · **78**
 
 ## Deutsche Telekom IT Solutions HU (1)
 
@@ -172,10 +169,10 @@ Haszno Score: **74**/100
 
 ## DP World (2)
 
-Haszno Score: **76**/100
+Haszno Score: **72**/100
 
-- [Targoncavezető](https://haszno.com/hu/allasok/kulso/688922) – Debrecen · **75**
-- [Rendszeradminisztrátor](https://haszno.com/hu/allasok/kulso/637744) – Debrecen · **77**
+- [Targoncavezető](https://haszno.com/hu/allasok/kulso/688922) – Debrecen · **73**
+- [Rendszeradminisztrátor](https://haszno.com/hu/allasok/kulso/637744) – Debrecen · **70**
 
 ## Dp World Logistics Hungary Kft. (2)
 
@@ -230,9 +227,9 @@ Haszno Score: **80**/100
 
 ## EUTALENTS (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Tapasztalt fodrászok Dániába – prémium szalonlánc](https://haszno.com/hu/allasok/kulso/696503) – Debrecen · **71**
+- [Tapasztalt fodrászok Dániába – prémium szalonlánc](https://haszno.com/hu/allasok/kulso/696503) – Debrecen · **73**
 
 ## Eve Power Hungary Kft. (1)
 
@@ -254,9 +251,9 @@ Haszno Score: **78**/100
 
 ## Grafton Recruitment (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Projektmérnök](https://haszno.com/hu/allasok/kulso/832525) – Debrecen · **77** · 🆕
+- [Projektmérnök](https://haszno.com/hu/allasok/kulso/832525) – Debrecen · **75**
 
 ## Gws Szolgáltató Iskolaszövetkezet (1)
 
@@ -303,9 +300,9 @@ Haszno Score: **81**/100
 
 ## Leadec Kft. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Diszpécser](https://haszno.com/hu/allasok/kulso/678697) – Debrecen · **74**
+- [Diszpécser](https://haszno.com/hu/allasok/kulso/678697) – Debrecen · **76**
 
 ## Mads Marton Aron Iskolaszövetkezet (2)
 
@@ -334,17 +331,17 @@ Haszno Score: **92**/100
 
 ## Mav Palyamukodtetesi Zrt. (2)
 
-Haszno Score: **77**/100
+Haszno Score: **80**/100
 
-- [Pályakarbantartó](https://haszno.com/hu/allasok/kulso/703533) – Debrecen · **80**
-- [Műszerész (biztosítóberendezési területre)](https://haszno.com/hu/allasok/kulso/641792) – Debrecen · **74**
+- [Pályakarbantartó](https://haszno.com/hu/allasok/kulso/703533) – Debrecen · **83**
+- [Műszerész (biztosítóberendezési területre)](https://haszno.com/hu/allasok/kulso/641792) – Debrecen · **77**
 
 ## McCone Properties (2)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Real Estate Agent – Relocate to Dubai](https://haszno.com/hu/allasok/kulso/816114) – Debrecen · **72**
-- [Real Estate Consultant – Relocation to Dubai](https://haszno.com/hu/allasok/kulso/688917) – Debrecen · **65**
+- [Real Estate Agent – Relocate to Dubai](https://haszno.com/hu/allasok/kulso/816114) – Debrecen · **74**
+- [Real Estate Consultant – Relocation to Dubai](https://haszno.com/hu/allasok/kulso/688917) – Debrecen · **67**
 
 ## Medicare Zrt. (1)
 
@@ -360,10 +357,10 @@ Haszno Score: **83**/100
 
 ## Menton Jobs Kft. (2)
 
-Haszno Score: **80**/100
+Haszno Score: **81**/100
 
-- [HR vezető](https://haszno.com/hu/allasok/kulso/813732) – Debrecen · **85**
-- [HR vezető - Debrecen](https://haszno.com/hu/allasok/kulso/261419) – Debrecen · **75**
+- [HR vezető](https://haszno.com/hu/allasok/kulso/813732) – Debrecen · **88**
+- [HR vezető - Debrecen](https://haszno.com/hu/allasok/kulso/261419) – Debrecen · **74**
 
 ## Mind-Diák Iskolaszövetkezet (2)
 
@@ -492,10 +489,10 @@ Haszno Score: **67**/100
 
 ## Tranzit Ker Zrt. (2)
 
-Haszno Score: **73**/100
+Haszno Score: **76**/100
 
-- [Állattenyésztő mérnök](https://haszno.com/hu/allasok/kulso/629742) – Debrecen · **76**
-- [Munkaügyi, bér- és TB ügyintéző](https://haszno.com/hu/allasok/kulso/248578) – Debrecen · **69**
+- [Állattenyésztő mérnök](https://haszno.com/hu/allasok/kulso/629742) – Debrecen · **79**
+- [Munkaügyi, bér- és TB ügyintéző](https://haszno.com/hu/allasok/kulso/248578) – Debrecen · **72**
 
 ## Trenkwalder (3)
 

@@ -1,6 +1,6 @@
 # Other – Egyéb · Slovakia – Szlovákia
 
-4,763 open jobs · 2,211 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
+4,765 open jobs · 2,212 companies · Haszno Score 72/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -806,9 +806,9 @@ Haszno Score: **59**/100
 
 ## Mister Croissant s. r. o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **71**/100
 
-- [Čašník/čašníčka](https://haszno.com/hu/allasok/kulso/645373) – Zvolen · **74**
+- [Čašník/čašníčka](https://haszno.com/hu/allasok/kulso/645373) – Zvolen · **71**
 
 ## MIVA Market, spol. s r.o. (1)
 
@@ -993,9 +993,9 @@ Haszno Score: **69**/100
 
 ## MS Express s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **76**/100
 
-- [Vodič/ka na rozvoz zásielok pre Packetu – Trnava](https://haszno.com/hu/allasok/kulso/566250) – Trnavský kraj · **79**
+- [Vodič/ka na rozvoz zásielok pre Packetu – Trnava](https://haszno.com/hu/allasok/kulso/566250) – Trnavský kraj · **76**
 
 ## MSM GROUP s.r.o. (2)
 
@@ -1412,9 +1412,9 @@ Haszno Score: **66**/100
 
 ## Nitrianska teplárenská spoločnosť, a.s. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **65**/100
 
-- [Technický manažér (m/ž)](https://haszno.com/hu/allasok/kulso/594684) – Nitra · **68**
+- [Technický manažér (m/ž)](https://haszno.com/hu/allasok/kulso/594684) – Nitra · **65**
 
 ## Nitriansky samosprávny kraj (1)
 
@@ -1543,11 +1543,11 @@ Haszno Score: **55**/100
 
 ## Občianske združenie Barlička (3)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Sociálny pracovník](https://haszno.com/hu/allasok/kulso/772550) – Matice slovenskej 13, Prešov · **74**
-- [Opatrovateľ, opatrovateľka](https://haszno.com/hu/allasok/kulso/584418) – Hlavná 56, Veľký Šariš · **71**
-- [Opatrovateľ, opatrovateľka](https://haszno.com/hu/allasok/kulso/584417) – Matice slovenskej 13, Prešov · **67**
+- [Sociálny pracovník](https://haszno.com/hu/allasok/kulso/772550) – Matice slovenskej 13, Prešov · **72**
+- [Opatrovateľ, opatrovateľka](https://haszno.com/hu/allasok/kulso/584418) – Hlavná 56, Veľký Šariš · **69**
+- [Opatrovateľ, opatrovateľka](https://haszno.com/hu/allasok/kulso/584417) – Matice slovenskej 13, Prešov · **65**
 
 ## Obec Abrahám (1)
 
@@ -1890,9 +1890,9 @@ Haszno Score: **67**/100
 
 ## P.O.SERVICE,s.r.o. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Kurier](https://haszno.com/hu/allasok/kulso/683030) – Tvrdošín · **71**
+- [Kurier](https://haszno.com/hu/allasok/kulso/683030) – Tvrdošín · **73**
 
 ## P&amp;P Construction s.r.o. (22)
 
@@ -5522,7 +5522,7 @@ Haszno Score: **81**/100
 - [Predavač Pokladník (M/Ž) Terno - Malinovo (možnosť aj skráteného úväzku)](https://haszno.com/hu/allasok/kulso/753852) – Malinovo · **86**
 - [Predavač obsluhovaného úseku (M/Ž) TERNO - Malinovo (možnosť aj skráteného úväzku)](https://haszno.com/hu/allasok/kulso/753851) – Malinovo · **86**
 - [Predavač Pokladník M/Ž) Terno - Beňuš (okres Brezno) - skrátený úväzok](https://haszno.com/hu/allasok/kulso/753850) – Beňuš · **86**
-- [Predavač Pokladník (M/Ž) Terno Pezinok](https://haszno.com/hu/allasok/kulso/753848) – Pezinok · **86**
+- [Predavač Pokladník (M/Ž) Terno Pezinok](https://haszno.com/hu/allasok/kulso/753848) – Pezinok · **81**
 - [Predavač Pokladník (M/Ž) Terno Bratislava - Zlaté Piesky](https://haszno.com/hu/allasok/kulso/593879) – Bratislava · **72**
 - [Predavač Pokladník (M/Ž) TERNO Lehnice](https://haszno.com/hu/allasok/kulso/593875) – Lehnice · **72**
 - [Predavač Pokladník (M/Ž) Terno- Pezinok](https://haszno.com/hu/allasok/kulso/593874) – Pezinok · **72**
@@ -5563,10 +5563,10 @@ Haszno Score: **81**/100
 
 ## TESCO STORES SR, a.s. (6)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
 - [Pracovník/Čka Mobilnej Údržby pre Tesco Košice Trolejbusová](https://haszno.com/hu/allasok/kulso/787244) – Košice · **74**
-- [Pracovník/Čka Mobilnej Údržby pre Tesco Košice Trolejbusová](https://haszno.com/hu/allasok/kulso/775645) – Košice · **74**
+- [Pracovník/Čka Mobilnej Údržby pre Tesco Košice Trolejbusová](https://haszno.com/hu/allasok/kulso/775645) – Košice · **69**
 - [Vedúci/a zmeny v tréningu pre Tesco Supermarket Hálova](https://haszno.com/hu/allasok/kulso/595177) – Bratislava · **60**
 - [Vedúci zmeny v zácviku pre Tesco Rohožník](https://haszno.com/hu/allasok/kulso/582409) – Rohožník · **65**
 - [Tímlíder/ka pre Tesco Bratislava](https://haszno.com/hu/allasok/kulso/567249) – Bratislava · **69**
@@ -5812,6 +5812,12 @@ Haszno Score: **70**/100
 - [Stavbyvedúci - pozemné stavby (m/ž)](https://haszno.com/hu/allasok/kulso/609120) – Bratislavský kraj, Žilinský kraj, Trenčiansky kraj · **74**
 - [Vodič nákladných vozidiel, Strojník - Gréder, Dozer, Pásový báger, Traktorbáger,Traktor Fendt + stabilizačná a deštrukčná fréza](https://haszno.com/hu/allasok/kulso/588041) – Slovakia · **59**
 - [Nákupca v stavebnej spoločnosti (m/ž)](https://haszno.com/hu/allasok/kulso/581795) – Považská Bystrica · **69**
+
+## TOPDENT, s. r. o. (1)
+
+Haszno Score: **74**/100
+
+- [Zubný Lekár v zabehnutej klinike v Topoľčanoch](https://haszno.com/hu/allasok/kulso/846563) – Topdental - Zubná klinika Topoľčany, Streďanská, Topoľčany · **74** · 🆕
 
 ## TOPPRES D.A., spol. s r.o. (1)
 
@@ -7333,10 +7339,11 @@ Haszno Score: **82**/100
 - [Predajca / predajkyňa servisných služieb zn. Caterpillar - Banská Bystrica](https://haszno.com/hu/allasok/kulso/610859) – Bratislavský kraj, Banskobystrický kraj · **82**
 - [Technický komunikátor/-ka Caterpillar](https://haszno.com/hu/allasok/kulso/609018) – Zvolenská cesta 14605/50, Banská Bystrica · **82**
 
-## Zerrenpach s.r.o. (2)
+## Zerrenpach s.r.o. (3)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
+- [Čašník/servírka](https://haszno.com/hu/allasok/kulso/846562) – Látky, , Prašivá, Látky · **84** · 🆕
 - [Chyžná chyžný s praxou](https://haszno.com/hu/allasok/kulso/829913) – Látky Zerrenpach, Látky · **82**
 - [Kuchár,Kuchárka](https://haszno.com/hu/allasok/kulso/588316) – Látky · **73**
 

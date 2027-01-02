@@ -168,9 +168,9 @@ Haszno Score: **70**/100
 
 ## Luware (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Senior Software Engineer (f/m/d) AI Services](https://haszno.com/hu/allasok/kulso/676290) – Zurich, Switzerland · **66**
+- [Senior Software Engineer (f/m/d) AI Services](https://haszno.com/hu/allasok/kulso/676290) – Zurich, Switzerland · **68**
 
 ## Nestlé (37)
 
@@ -216,9 +216,9 @@ Haszno Score: **74**/100
 
 ## OTTO'S AG (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [AI Application Engineer 100%](https://haszno.com/hu/allasok/kulso/683005) – Sursee, Lucerne, Switzerland · **74**
+- [AI Application Engineer 100%](https://haszno.com/hu/allasok/kulso/683005) – Sursee, Lucerne, Switzerland · **76**
 
 ## PSI CRO (1)
 

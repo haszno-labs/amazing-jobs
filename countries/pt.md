@@ -1,20 +1,19 @@
 # Portugal – Portugália
 
-80 open jobs · 50 companies · Haszno Score 73/100 · 🆕 9 new in 24 h
+79 open jobs · 50 companies · Haszno Score 73/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
 - [Cloudflare Security Engineer (Portuguese and English), Portugal or Angola](https://haszno.com/hu/allasok/kulso/845742) – Vigilbase – Angola, Portugal · **70** · 🆕
 - [Senior Security Engineer - Cloud Security](https://haszno.com/hu/allasok/kulso/840653) – OutSystems – Portugal · **70** · 🆕
 - [Customer Success Engineer with Portuguese](https://haszno.com/hu/allasok/kulso/840657) – Infotree Global Solutions – Portugal · **73** · 🆕
 - [Digital Operations Center Engineer](https://haszno.com/hu/allasok/kulso/834859) – EDP S.A. – Portugalia · **76** · 🆕
 - [Networks Planning &amp; Projects Electrician (Santa Maria da…](https://haszno.com/hu/allasok/kulso/834860) – EDP S.A. – Portugalia · **76** · 🆕
-- [Deal Desk Specialist](https://haszno.com/hu/allasok/kulso/831765) – Bitsight – Portugal · **75** · 🆕
+- [Deal Desk Specialist](https://haszno.com/hu/allasok/kulso/831765) – Bitsight – Portugal · **70** · 🆕
 - [Senior Java Backend Engineer \| Remote](https://haszno.com/hu/allasok/kulso/831777) – Grupo Data – Portugal · **70** · 🆕
 - [Payroll Portugal, Senior Associate (with SAP)](https://haszno.com/hu/allasok/kulso/831807) – Strada – Portugal · **80** · 🆕
-- [Art Producer](https://haszno.com/hu/allasok/kulso/831819) – Pole To Win International – Portugal · **80** · 🆕
 
 ## act digital (1)
 
@@ -57,9 +56,9 @@ Haszno Score: **84**/100
 
 ## Bitsight (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Deal Desk Specialist](https://haszno.com/hu/allasok/kulso/831765) – Portugal · **75** · 🆕
+- [Deal Desk Specialist](https://haszno.com/hu/allasok/kulso/831765) – Portugal · **70** · 🆕
 
 ## Bjak (7)
 
@@ -176,9 +175,9 @@ Haszno Score: **69**/100
 
 ## Gopuff (1)
 
-Haszno Score: **69**/100
+Haszno Score: **66**/100
 
-- [Administrative &amp; Support Agent](https://haszno.com/hu/allasok/kulso/661245) – Portugal · remote · **69**
+- [Administrative &amp; Support Agent](https://haszno.com/hu/allasok/kulso/661245) – Portugal · remote · **66**
 
 ## Grupo Data (1)
 
@@ -239,9 +238,9 @@ Haszno Score: **72**/100
 
 ## Moniepoint (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/757697) – Portugal · **70**
+- [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/757697) – Portugal · **68**
 
 ## NOS (2)
 
@@ -266,20 +265,19 @@ Haszno Score: **70**/100
 
 Haszno Score: **80**/100
 
-- [Art Producer](https://haszno.com/hu/allasok/kulso/831819) – Portugal · **80** · 🆕
+- [Art Producer](https://haszno.com/hu/allasok/kulso/831819) – Portugal · **80**
 
 ## Recruityard (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [German-Speaking Customer Support Specialist - Remote in Portugal](https://haszno.com/hu/allasok/kulso/684510) – Portugal · **63**
+- [German-Speaking Customer Support Specialist - Remote in Portugal](https://haszno.com/hu/allasok/kulso/684510) – Portugal · **65**
 
-## SAP (2)
+## SAP (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
 - [Agent Tooling Senior AI Developer](https://haszno.com/hu/allasok/kulso/736472) – Oeiras, Lisbon, Portugal · **71**
-- [(Chief) Development Architect (f/m/d) for Agentic Tooling Team](https://haszno.com/hu/allasok/kulso/635889) – Oeiras, Lisbon, Portugal · **66**
 
 ## SingleStore (1)
 

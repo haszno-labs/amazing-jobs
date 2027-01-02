@@ -215,9 +215,9 @@ Haszno Score: **79**/100
 
 ## Axiom Technologies (1)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Technical Support Engineer](https://haszno.com/hu/allasok/kulso/788577) – Bratislava · remote · **78**
+- [Technical Support Engineer](https://haszno.com/hu/allasok/kulso/788577) – Bratislava · remote · **80**
 
 ## Baker Hughes Slovakia, s.r.o. (1)
 
@@ -479,10 +479,10 @@ Haszno Score: **62**/100
 
 ## Delta Electronics (Slovakia), s.r.o. (2)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Mechanický inžinier / Mechanická inžinierka](https://haszno.com/hu/allasok/kulso/594556) – Pálenica 53/79, Liptovský Hrádok · **70**
-- [Procesný inžinier / Procesná inžinierka](https://haszno.com/hu/allasok/kulso/594547) – Pálenica 53/79, Liptovský Hrádok · **68**
+- [Mechanický inžinier / Mechanická inžinierka](https://haszno.com/hu/allasok/kulso/594556) – Pálenica 53/79, Liptovský Hrádok · **68**
+- [Procesný inžinier / Procesná inžinierka](https://haszno.com/hu/allasok/kulso/594547) – Pálenica 53/79, Liptovský Hrádok · **66**
 
 ## Devoteam (1)
 
@@ -846,9 +846,9 @@ Haszno Score: **76**/100
 
 ## GlobalLogic (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [FDE NVIDIA Digital Twin Expert IRC309466](https://haszno.com/hu/allasok/kulso/677428) – Košice · **71**
+- [FDE NVIDIA Digital Twin Expert IRC309466](https://haszno.com/hu/allasok/kulso/677428) – Košice · **73**
 
 ## GoodWill Recruitment, s.r.o. (9)
 
@@ -936,9 +936,9 @@ Haszno Score: **75**/100
 
 ## Hitachi Energy (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Junior Electrical Designer for HV Stations (thorough training under the supervision of an experienced colleague)](https://haszno.com/hu/allasok/kulso/694935) – Košice · **73**
+- [Junior Electrical Designer for HV Stations (thorough training under the supervision of an experienced colleague)](https://haszno.com/hu/allasok/kulso/694935) – Košice · **75**
 
 ## Hitachi Energy Slovakia, s.r.o. (1)
 
@@ -1434,10 +1434,10 @@ Haszno Score: **70**/100
 
 ## MEGGLE Slovakia s. r. o. (2)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Technik/Technička údržby - elektro](https://haszno.com/hu/allasok/kulso/756896) – Studená 35, Bratislava · **78**
-- [Junior energetik/energetička](https://haszno.com/hu/allasok/kulso/554490) – Studená ulica 35, Bratislava · **73**
+- [Technik/Technička údržby - elektro](https://haszno.com/hu/allasok/kulso/756896) – Studená 35, Bratislava · **76**
+- [Junior energetik/energetička](https://haszno.com/hu/allasok/kulso/554490) – Studená ulica 35, Bratislava · **71**
 
 ## Mestská časť Bratislava-Petržalka (1)
 

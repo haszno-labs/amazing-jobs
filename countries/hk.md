@@ -1,6 +1,6 @@
 # Hong Kong SAR China – Hongkong KKT
 
-45 open jobs · 11 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+45 open jobs · 11 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -10,10 +10,10 @@
 
 ## Binance (3)
 
-Haszno Score: **80**/100
+Haszno Score: **76**/100
 
-- [Techical Support](https://haszno.com/hu/allasok/kulso/770688) – Hong Kong SAR China · remote · **82**
-- [Client Manager, VIP/ Institutional Clients- Senior Specialist](https://haszno.com/hu/allasok/kulso/766375) – Hong Kong SAR China · remote · **82**
+- [Techical Support](https://haszno.com/hu/allasok/kulso/770688) – Hong Kong SAR China · remote · **77**
+- [Client Manager, VIP/ Institutional Clients- Senior Specialist](https://haszno.com/hu/allasok/kulso/766375) – Hong Kong SAR China · remote · **77**
 - [Product Operations Manager](https://haszno.com/hu/allasok/kulso/621127) – Hong Kong SAR China · remote · **75**
 
 ## Bjak (25)
@@ -60,9 +60,9 @@ Haszno Score: **70**/100
 
 ## Lalamove (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [Workplace Automation Engineer](https://haszno.com/hu/allasok/kulso/739728) – Hong Kong, Hong Kong SAR · **71**
+- [Workplace Automation Engineer](https://haszno.com/hu/allasok/kulso/739728) – Hong Kong, Hong Kong SAR · **66**
 
 ## Madison Pearl (1)
 

@@ -18,15 +18,15 @@ Haszno Score: **72**/100
 
 ## DA Hospitality (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [F&amp;B Procurement Manager](https://haszno.com/hu/allasok/kulso/684540) – Saudi Arabia · **63**
+- [F&amp;B Procurement Manager](https://haszno.com/hu/allasok/kulso/684540) – Saudi Arabia · **65**
 
 ## DataRobot (1)
 
-Haszno Score: **68**/100
+Haszno Score: **65**/100
 
-- [Senior AI Engineer - Professional Services - KSA](https://haszno.com/hu/allasok/kulso/684492) – Saudi Arabia · **68**
+- [Senior AI Engineer - Professional Services - KSA](https://haszno.com/hu/allasok/kulso/684492) – Saudi Arabia · **65**
 
 ## dell (1)
 

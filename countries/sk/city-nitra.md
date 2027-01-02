@@ -229,10 +229,10 @@ Haszno Score: **70**/100
 
 ## DP World (2)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [WMS Super User - East (f/m)](https://haszno.com/hu/allasok/kulso/755360) – Nitra · **75**
-- [Launch Operations Lead - Sector / Customer Group (f/m)](https://haszno.com/hu/allasok/kulso/755359) – Nitra · **75**
+- [WMS Super User - East (f/m)](https://haszno.com/hu/allasok/kulso/755360) – Nitra · **73**
+- [Launch Operations Lead - Sector / Customer Group (f/m)](https://haszno.com/hu/allasok/kulso/755359) – Nitra · **73**
 
 ## DP World Logistics Slovakia s. r. o. (2)
 
@@ -869,9 +869,9 @@ Haszno Score: **80**/100
 
 ## Nitrianska teplárenská spoločnosť, a.s. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **65**/100
 
-- [Technický manažér (m/ž)](https://haszno.com/hu/allasok/kulso/594684) – Nitra · **68**
+- [Technický manažér (m/ž)](https://haszno.com/hu/allasok/kulso/594684) – Nitra · **65**
 
 ## Nitriansky samosprávny kraj (1)
 
@@ -1283,9 +1283,9 @@ Haszno Score: **81**/100
 
 ## Wolt Slovensko s. r. o. (1)
 
-Haszno Score: **64**/100
+Haszno Score: **62**/100
 
-- [Wolt\: Atraktívna práca kuriéra v Nitre!](https://haszno.com/hu/allasok/kulso/594566) – Nitra · **64**
+- [Wolt\: Atraktívna práca kuriéra v Nitre!](https://haszno.com/hu/allasok/kulso/594566) – Nitra · **62**
 
 ## Wüstenrot (1)
 

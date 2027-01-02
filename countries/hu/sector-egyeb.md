@@ -112,9 +112,9 @@ Haszno Score: **77**/100
 
 ## Bonafarm Csoport (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [Üzemi rendszerkezelő](https://haszno.com/hu/allasok/kulso/637750) – Szentes · **71**
+- [Üzemi rendszerkezelő](https://haszno.com/hu/allasok/kulso/637750) – Szentes · **66**
 
 ## Bosch (1)
 
@@ -173,9 +173,9 @@ Haszno Score: **67**/100
 
 ## Con Work Szolgáltató és Kereskedelmi Iskolaszövetkezet (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Budapest Park – Poharas](https://haszno.com/hu/allasok/kulso/687644) – Budapest · **68**
+- [Budapest Park – Poharas](https://haszno.com/hu/allasok/kulso/687644) – Budapest · **70**
 
 ## CS Outsource (1)
 
@@ -250,9 +250,9 @@ Haszno Score: **69**/100
 
 ## DITEP Marx Dormoy (1)
 
-Haszno Score: **62**/100
+Haszno Score: **64**/100
 
-- [Educateur spécialisé H/F](https://haszno.com/hu/allasok/kulso/688921) – Dömös · **62**
+- [Educateur spécialisé H/F](https://haszno.com/hu/allasok/kulso/688921) – Dömös · **64**
 
 ## Dl Kft. (1)
 
@@ -262,9 +262,9 @@ Haszno Score: **67**/100
 
 ## DP World (1)
 
-Haszno Score: **77**/100
+Haszno Score: **70**/100
 
-- [Rendszeradminisztrátor](https://haszno.com/hu/allasok/kulso/637744) – Debrecen · **77**
+- [Rendszeradminisztrátor](https://haszno.com/hu/allasok/kulso/637744) – Debrecen · **70**
 
 ## DŘEVO - PALETY - VLK s. r. o. (1)
 
@@ -274,11 +274,11 @@ Haszno Score: **52**/100
 
 ## education (3)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Directeurs/trices de séjour de vacances - été 2027 (H/F)](https://haszno.com/hu/allasok/kulso/771853) – Vác · **70**
-- [Animateurs/trices de séjour de vacances - été 2027 (H/F)](https://haszno.com/hu/allasok/kulso/771850) – Vác · **72**
-- [Agent d'animation et d'entretien 15,4/35 (H/F)](https://haszno.com/hu/allasok/kulso/771824) – Vác · **62**
+- [Directeurs/trices de séjour de vacances - été 2027 (H/F)](https://haszno.com/hu/allasok/kulso/771853) – Vác · **72**
+- [Animateurs/trices de séjour de vacances - été 2027 (H/F)](https://haszno.com/hu/allasok/kulso/771850) – Vác · **74**
+- [Agent d'animation et d'entretien 15,4/35 (H/F)](https://haszno.com/hu/allasok/kulso/771824) – Vác · **64**
 
 ## Egis Pharmaceuticals PLC (2)
 
@@ -289,13 +289,13 @@ Haszno Score: **84**/100
 
 ## EPTA GROUP (5)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Croatian/Serbian Speaking Future Opportunities](https://haszno.com/hu/allasok/kulso/754769) – Budapest · **71**
-- [German Speaking Opportunities](https://haszno.com/hu/allasok/kulso/754764) – Budapest · **74**
-- [Spanish/Portuguese Speaking Future Opportunities](https://haszno.com/hu/allasok/kulso/738166) – Budapest · **74**
-- [Scandinavian (Swedish, Norwegian, Danish, Finnish) Speaking Future Opportunities](https://haszno.com/hu/allasok/kulso/734136) – Budapest · **69**
-- [Internship Future Opportunities](https://haszno.com/hu/allasok/kulso/734135) – Budapest · **71**
+- [Croatian/Serbian Speaking Future Opportunities](https://haszno.com/hu/allasok/kulso/754769) – Budapest · **73**
+- [German Speaking Opportunities](https://haszno.com/hu/allasok/kulso/754764) – Budapest · **76**
+- [Spanish/Portuguese Speaking Future Opportunities](https://haszno.com/hu/allasok/kulso/738166) – Budapest · **76**
+- [Scandinavian (Swedish, Norwegian, Danish, Finnish) Speaking Future Opportunities](https://haszno.com/hu/allasok/kulso/734136) – Budapest · **71**
+- [Internship Future Opportunities](https://haszno.com/hu/allasok/kulso/734135) – Budapest · **73**
 
 ## Everbridge (1)
 
@@ -329,9 +329,9 @@ Haszno Score: **70**/100
 
 ## Grafton Recruitment (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Dutch Speaking AP Specialist](https://haszno.com/hu/allasok/kulso/645983) – Budapest · **71**
+- [Dutch Speaking AP Specialist](https://haszno.com/hu/allasok/kulso/645983) – Budapest · **69**
 
 ## Groupama (1)
 
@@ -353,9 +353,9 @@ Haszno Score: **70**/100
 
 ## Győri Tankerületi Központ (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [iskolapszichológus](https://haszno.com/hu/allasok/kulso/579447) – Győr · **77**
+- [iskolapszichológus](https://haszno.com/hu/allasok/kulso/579447) – Győr · **75**
 
 ## Hotel Ozon Kft. (1)
 
@@ -365,10 +365,10 @@ Haszno Score: **78**/100
 
 ## Howmet Aerospace (2)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Folyamatfelelős](https://haszno.com/hu/allasok/kulso/745762) – Székesfehérvár · **75**
-- [Vízműkezelő](https://haszno.com/hu/allasok/kulso/620215) – Székesfehérvár · **71**
+- [Folyamatfelelős](https://haszno.com/hu/allasok/kulso/745762) – Székesfehérvár · **73**
+- [Vízműkezelő](https://haszno.com/hu/allasok/kulso/620215) – Székesfehérvár · **69**
 
 ## HRS Reinigungsservice GmbH (1)
 
@@ -398,9 +398,9 @@ Haszno Score: **76**/100
 
 ## KARDEX (1)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Human Rights Sustainability Specialist](https://haszno.com/hu/allasok/kulso/686432) – Budaörs · **70**
+- [Human Rights Sustainability Specialist](https://haszno.com/hu/allasok/kulso/686432) – Budaörs · **72**
 
 ## Káron Pakk Kft (1)
 
@@ -451,12 +451,12 @@ Haszno Score: **90**/100
 
 ## Mav Palyamukodtetesi Zrt. (4)
 
-Haszno Score: **79**/100
+Haszno Score: **82**/100
 
-- [Forgalmi szolgálattevő](https://haszno.com/hu/allasok/kulso/781691) – Hungary · **77**
-- [Forgalmi szolgálattevő](https://haszno.com/hu/allasok/kulso/703619) – Vacratot · **80**
-- [Forgalmi szolgálattevő](https://haszno.com/hu/allasok/kulso/703615) – Veroce · **80**
-- [Váltókezelő](https://haszno.com/hu/allasok/kulso/703578) – Tokod · **80**
+- [Forgalmi szolgálattevő](https://haszno.com/hu/allasok/kulso/781691) – Hungary · **80**
+- [Forgalmi szolgálattevő](https://haszno.com/hu/allasok/kulso/703619) – Vacratot · **83**
+- [Forgalmi szolgálattevő](https://haszno.com/hu/allasok/kulso/703615) – Veroce · **83**
+- [Váltókezelő](https://haszno.com/hu/allasok/kulso/703578) – Tokod · **83**
 
 ## MAVIR Hungarian Transmission Operator Co. (1)
 
@@ -693,9 +693,9 @@ Haszno Score: **62**/100
 
 ## Tessero (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [French speaking Order Specialist](https://haszno.com/hu/allasok/kulso/643071) – Budapest · **73**
+- [French speaking Order Specialist](https://haszno.com/hu/allasok/kulso/643071) – Budapest · **71**
 
 ## Teva Pharmaceuticals (1)
 

@@ -24,9 +24,9 @@ Haszno Score: **73**/100
 
 ## Balluff Elektronika Kft. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **69**/100
 
-- [HR business partner](https://haszno.com/hu/allasok/kulso/248703) – Veszprém · **66**
+- [HR business partner](https://haszno.com/hu/allasok/kulso/248703) – Veszprém · **69**
 
 ## Bps Tanulok Egyesulete (1)
 
@@ -60,9 +60,9 @@ Haszno Score: **78**/100
 
 ## Filmlogistics B V Magyarországi Fióktelepe (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Movie Operations Associate](https://haszno.com/hu/allasok/kulso/678564) – Veszprém · **76**
+- [Movie Operations Associate](https://haszno.com/hu/allasok/kulso/678564) – Veszprém · **78**
 
 ## Finance Sales Hungary Kft. (1)
 
@@ -115,9 +115,9 @@ Haszno Score: **77**/100
 
 ## Lpp Hungary Kft. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **78**/100
 
-- [Eladó Veszprém HOUSE (részmunkaidő)](https://haszno.com/hu/allasok/kulso/491035) – Veszprém · **75**
+- [Eladó Veszprém HOUSE (részmunkaidő)](https://haszno.com/hu/allasok/kulso/491035) – Veszprém · **78**
 
 ## Magnum Icc Hungary Supply Kft. (2)
 
@@ -134,9 +134,9 @@ Haszno Score: **86**/100
 
 ## Menton Jobs Kft. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **83**/100
 
-- [Technikai operátor](https://haszno.com/hu/allasok/kulso/750289) – Veszprém · **80**
+- [Technikai operátor](https://haszno.com/hu/allasok/kulso/750289) – Veszprém · **83**
 
 ## OPSWAT (3)
 
@@ -184,13 +184,13 @@ Haszno Score: **83**/100
 
 ## Valeo (5)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [Project Buyer](https://haszno.com/hu/allasok/kulso/735381) – Veszprém · **75**
-- [Projekt logisztikus (Supply Chain PTM)](https://haszno.com/hu/allasok/kulso/706653) – Veszprém · **75**
-- [Projekt logisztikus (Supply Chain PTM)](https://haszno.com/hu/allasok/kulso/706652) – Veszprém · **73**
-- [Tesztmérnök](https://haszno.com/hu/allasok/kulso/706648) – Veszprém · **75**
-- [Project Launch Manager](https://haszno.com/hu/allasok/kulso/702950) – Veszprém · **73**
+- [Project Buyer](https://haszno.com/hu/allasok/kulso/735381) – Veszprém · **73**
+- [Projekt logisztikus (Supply Chain PTM)](https://haszno.com/hu/allasok/kulso/706653) – Veszprém · **73**
+- [Projekt logisztikus (Supply Chain PTM)](https://haszno.com/hu/allasok/kulso/706652) – Veszprém · **71**
+- [Tesztmérnök](https://haszno.com/hu/allasok/kulso/706648) – Veszprém · **73**
+- [Project Launch Manager](https://haszno.com/hu/allasok/kulso/702950) – Veszprém · **71**
 
 ## Valeo Auto Electric Magyarország Kft. (2)
 

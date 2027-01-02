@@ -167,9 +167,9 @@ Haszno Score: **72**/100
 
 ## Starbucks (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Kaviareň STARBUCKS Košice Urban hľadá nových baristov na TPP!](https://haszno.com/hu/allasok/kulso/791214) – OD Urban, Hlavná, Staré Mesto · **78**
+- [Kaviareň STARBUCKS Košice Urban hľadá nových baristov na TPP!](https://haszno.com/hu/allasok/kulso/791214) – OD Urban, Hlavná, Staré Mesto · **76**
 
 ## Súkromná materská škola Gan Menachem (1)
 

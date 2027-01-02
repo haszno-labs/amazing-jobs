@@ -93,9 +93,9 @@ Haszno Score: **70**/100
 
 ## Aprocikk Kft. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Eladó](https://haszno.com/hu/allasok/kulso/687659) – Pécs · **71**
+- [Eladó](https://haszno.com/hu/allasok/kulso/687659) – Pécs · **73**
 
 ## Aranyablak Kft. (1)
 
@@ -330,9 +330,9 @@ Haszno Score: **73**/100
 
 ## Con Work Szolgáltató és Kereskedelmi Iskolaszövetkezet (1)
 
-Haszno Score: **83**/100
+Haszno Score: **85**/100
 
-- [Hostess / Host belvárosi szórakozóhelyen](https://haszno.com/hu/allasok/kulso/803226) – Erzsebet · **83**
+- [Hostess / Host belvárosi szórakozóhelyen](https://haszno.com/hu/allasok/kulso/803226) – Erzsebet · **85**
 
 ## Concentrix (1)
 
@@ -770,9 +770,9 @@ Haszno Score: **76**/100
 
 ## Intrum Zrt. (1)
 
-Haszno Score: **58**/100
+Haszno Score: **61**/100
 
-- [Személyes felkereső (vállalkozói jogviszony)](https://haszno.com/hu/allasok/kulso/248596) – Hungary · **58**
+- [Személyes felkereső (vállalkozói jogviszony)](https://haszno.com/hu/allasok/kulso/248596) – Hungary · **61**
 
 ## Invest Work (1)
 
@@ -933,17 +933,17 @@ Haszno Score: **80**/100
 
 ## Lpp Hungary Kft. (9)
 
-Haszno Score: **80**/100
+Haszno Score: **83**/100
 
-- [Eladó Békéscsaba SINSAY (teljes munkaidő)](https://haszno.com/hu/allasok/kulso/823395) – Békéscsaba · **85**
-- [Regional Sales Manager SINSAY](https://haszno.com/hu/allasok/kulso/813705) – Budapest · **85**
-- [Eladó Kecskemét MOHITO (részmunkaidő)](https://haszno.com/hu/allasok/kulso/769764) – Kecskemét · **80**
-- [Eladó Budapest RESERVED (rész és teljes munkaidő)](https://haszno.com/hu/allasok/kulso/669385) – Budapest · **83**
-- [Eladó Pécs Árkád MOHITO (részmunkaidő)](https://haszno.com/hu/allasok/kulso/660477) – Pécs · **83**
-- [Eladó Szolnok új üzlet SINSAY](https://haszno.com/hu/allasok/kulso/641816) – Szolnok · **78**
-- [Üzletvezető Budapest RESERVED](https://haszno.com/hu/allasok/kulso/499281) – Budapest · **75**
-- [Eladó Veszprém HOUSE (részmunkaidő)](https://haszno.com/hu/allasok/kulso/491035) – Veszprém · **75**
-- [Üzletvezető Budapest MOHITO](https://haszno.com/hu/allasok/kulso/375306) – Budapest · **75**
+- [Eladó Békéscsaba SINSAY (teljes munkaidő)](https://haszno.com/hu/allasok/kulso/823395) – Békéscsaba · **88**
+- [Regional Sales Manager SINSAY](https://haszno.com/hu/allasok/kulso/813705) – Budapest · **88**
+- [Eladó Kecskemét MOHITO (részmunkaidő)](https://haszno.com/hu/allasok/kulso/769764) – Kecskemét · **83**
+- [Eladó Budapest RESERVED (rész és teljes munkaidő)](https://haszno.com/hu/allasok/kulso/669385) – Budapest · **86**
+- [Eladó Pécs Árkád MOHITO (részmunkaidő)](https://haszno.com/hu/allasok/kulso/660477) – Pécs · **86**
+- [Eladó Szolnok új üzlet SINSAY](https://haszno.com/hu/allasok/kulso/641816) – Szolnok · **81**
+- [Üzletvezető Budapest RESERVED](https://haszno.com/hu/allasok/kulso/499281) – Budapest · **78**
+- [Eladó Veszprém HOUSE (részmunkaidő)](https://haszno.com/hu/allasok/kulso/491035) – Veszprém · **78**
+- [Üzletvezető Budapest MOHITO](https://haszno.com/hu/allasok/kulso/375306) – Budapest · **78**
 
 ## Luxury Experts SARL (2)
 
@@ -1357,9 +1357,9 @@ Haszno Score: **80**/100
 
 ## Reckitt (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Senior Key Account Manager OTC](https://haszno.com/hu/allasok/kulso/796402) – Budapest · **76**
+- [Senior Key Account Manager OTC](https://haszno.com/hu/allasok/kulso/796402) – Budapest · **78**
 
 ## regio játék (1)
 

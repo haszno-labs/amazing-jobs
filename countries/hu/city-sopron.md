@@ -18,9 +18,9 @@ Haszno Score: **70**/100
 
 ## Eatrend Kft. (1)
 
-Haszno Score: **88**/100
+Haszno Score: **91**/100
 
-- [Szakács](https://haszno.com/hu/allasok/kulso/764422) – Sopron · **88**
+- [Szakács](https://haszno.com/hu/allasok/kulso/764422) – Sopron · **91**
 
 ## Eventus Sopron Kft. (1)
 
@@ -30,9 +30,9 @@ Haszno Score: **73**/100
 
 ## Győri Tankerületi Központ (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Karbantartó - gondnok](https://haszno.com/hu/allasok/kulso/635859) – Sopron · **77**
+- [Karbantartó - gondnok](https://haszno.com/hu/allasok/kulso/635859) – Sopron · **75**
 
 ## Hun Ren Magyar Kutatasi Halozat (1)
 

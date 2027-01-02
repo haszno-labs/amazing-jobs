@@ -30,9 +30,9 @@ Haszno Score: **69**/100
 
 ## Biely zub, s.r.o. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **67**/100
 
-- [Zubár / zubárka na špičkovej zubnej klinike BIELY ZUB v centre Martina](https://haszno.com/hu/allasok/kulso/683029) – Martin · **65**
+- [Zubár / zubárka na špičkovej zubnej klinike BIELY ZUB v centre Martina](https://haszno.com/hu/allasok/kulso/683029) – Martin · **67**
 
 ## BILLA s.r.o. (5)
 
@@ -301,9 +301,9 @@ Haszno Score: **68**/100
 
 ## TSM SLOVAKIA s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Technický špecialista/špecialistka pre predaj náhradných dielov a servis vozidiel.](https://haszno.com/hu/allasok/kulso/683034) – Francúzskych partizánov 5666, Záturčie, Martin · **77**
+- [Technický špecialista/špecialistka pre predaj náhradných dielov a servis vozidiel.](https://haszno.com/hu/allasok/kulso/683034) – Francúzskych partizánov 5666, Záturčie, Martin · **79**
 
 ## Turčianske kultúrne stredisko v Martine (1)
 

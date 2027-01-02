@@ -1,10 +1,54 @@
 # Italy – Olaszország
 
-4,408 open jobs · 1,115 companies · Haszno Score 66/100 · 🆕 7 new in 24 h
+4,415 open jobs · 1,115 companies · Haszno Score 66/100 · 🆕 14 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [A–O](it.md) · **O–W**
+
+## Orienta Filiale di Pisa (3)
+
+Haszno Score: **63**/100
+
+- [Infermiere/a – Medicina di Precisione Milano](https://haszno.com/hu/allasok/kulso/618809) – Milano (MI) · **70**
+- [INFERMIERE - INFERMIERA](https://haszno.com/hu/allasok/kulso/565640) – Figline e Incisa Valdarno (FI) · **59**
+- [ANIMATORE/TRICE SOCIALE](https://haszno.com/hu/allasok/kulso/554377) – Figline e Incisa Valdarno (FI) · **59**
+
+## Orienta Filiale di Rimini (2)
+
+Haszno Score: **61**/100
+
+- [INFERMIERE \| INFERMIERA](https://haszno.com/hu/allasok/kulso/777002) – Medicina (BO) · **62**
+- [FISIOTERAPISTA](https://haszno.com/hu/allasok/kulso/614027) – San Lazzaro di Savena (BO) · **60**
+
+## Orienta Filiale di Roma Labicana (6)
+
+Haszno Score: **67**/100
+
+- [INFERMIERE \| INFERMIERA](https://haszno.com/hu/allasok/kulso/809020) – Sulmona (AQ) · **62**
+- [HSE Specialist](https://haszno.com/hu/allasok/kulso/617360) – Desio (MB) · **76**
+- [Magazziniere](https://haszno.com/hu/allasok/kulso/606012) – Monfalcone (GO) · **76**
+- [RUNNER DI NEGOZIO](https://haszno.com/hu/allasok/kulso/553550) – Valmontone (RM) · **61**
+- [TECNICO SANITARIO DI RADIOLOGIA MEDICA – Ales (OR)](https://haszno.com/hu/allasok/kulso/549620) – Ales (OR) · **62**
+- [AUTISTA AMBULANZA – Bosa (OR)](https://haszno.com/hu/allasok/kulso/549226) – Bosa (OR) · **62**
+
+## Orienta Filiale di Rovereto (7)
+
+Haszno Score: **65**/100
+
+- [IMPIEGATO BACK OFFICE AUTOMOTIVE](https://haszno.com/hu/allasok/kulso/618595) – Trento (TN) · **66**
+- [AUTISTA PATENTE B](https://haszno.com/hu/allasok/kulso/618513) – Trento Provincia · **64**
+- [ADDETTO/A GESTIONE FLOTTA E OPERATIONS](https://haszno.com/hu/allasok/kulso/618279) – Trento (TN) · **66**
+- [COMMERCIALE B2B AUTOMOTIVE](https://haszno.com/hu/allasok/kulso/618198) – Trento (TN) · **66**
+- [PRICING SPECIALIST](https://haszno.com/hu/allasok/kulso/618115) – Trento (TN) · **66**
+- [PERITO CHIMICO DEI MATERIALI](https://haszno.com/hu/allasok/kulso/614029) – Levico Terme (TN) · **66**
+- [MAGAZZINIERE LOGISTICA - L.68/99](https://haszno.com/hu/allasok/kulso/613524) – Trento (TN) · **64**
+
+## Orienta Filiale di Saluzzo (1)
+
+Haszno Score: **59**/100
+
+- [ADDETTO AL FRONT OFFICE](https://haszno.com/hu/allasok/kulso/613156) – Saluzzo (CN) · **59**
 
 ## Orienta Filiale di San Bendetto del Tronto (4)
 
@@ -528,9 +572,9 @@ Haszno Score: **57**/100
 
 ## Randstad Filiale di Bra (1)
 
-Haszno Score: **69**/100
+Haszno Score: **66**/100
 
-- [TECNICO RIPARAZIONE CARRELLI ELEVATORI - JR (f/m/nb)](https://haszno.com/hu/allasok/kulso/556751) – provincia di Cuneo · **69**
+- [TECNICO RIPARAZIONE CARRELLI ELEVATORI - JR (f/m/nb)](https://haszno.com/hu/allasok/kulso/556751) – provincia di Cuneo · **66**
 
 ## Randstad Filiale di Brescia Medical (2)
 
@@ -596,9 +640,9 @@ Haszno Score: **64**/100
 
 ## Randstad Filiale di Chivasso (1)
 
-Haszno Score: **67**/100
+Haszno Score: **64**/100
 
-- [Manutentore Elettromeccanico (M/F/NB)](https://haszno.com/hu/allasok/kulso/549823) – provincia di Torino · **67**
+- [Manutentore Elettromeccanico (M/F/NB)](https://haszno.com/hu/allasok/kulso/549823) – provincia di Torino · **64**
 
 ## Randstad Filiale di Città di Castello (PG) (1)
 
@@ -1883,10 +1927,11 @@ Haszno Score: **61**/100
 - [MAGAZZINIERE/A USO CARROPONTE](https://haszno.com/hu/allasok/kulso/618812) – Mezzolombardo · **62**
 - [MAGAZZINIERE/A CARRELLISTA](https://haszno.com/hu/allasok/kulso/613939) – Aldeno · **60**
 
-## Sentra Energia S.p.A. (101)
+## Sentra Energia S.p.A. (102)
 
 Haszno Score: **65**/100
 
+- [RECRUITER PER RETI DI AFFILIAZIONE POINT LUCE GAS E PAGAMENTI ELETTRONICI](https://haszno.com/hu/allasok/kulso/846571) – Biella · **66** · 🆕
 - [RECRUITER PER RETI DI AFFILIAZIONE POINT LUCE GAS E PAGAMENTI ELETTRONICI](https://haszno.com/hu/allasok/kulso/843574) – Brindisi · **66** · 🆕
 - [RECRUITER PER RETI DI AFFILIAZIONE POINT LUCE GAS E PAGAMENTI ELETTRONICI](https://haszno.com/hu/allasok/kulso/843573) – Cagliari · **66** · 🆕
 - [RECRUITER PER RETI DI AFFILIAZIONE POINT LUCE GAS E PAGAMENTI ELETTRONICI](https://haszno.com/hu/allasok/kulso/843572) – Caltanissetta · **66** · 🆕

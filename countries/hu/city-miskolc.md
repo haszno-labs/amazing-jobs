@@ -1,13 +1,12 @@
 # Miskolc · Hungary – Magyarország
 
-83 open jobs · 29 companies · Haszno Score 80/100 · 🆕 2 new in 24 h
+83 open jobs · 29 companies · Haszno Score 80/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Targoncavezető](https://haszno.com/hu/allasok/kulso/844969) – Humán Centrum Kft. – Miskolc · **82** · 🆕
-- [Villamos célgépépítő technikus /McP - kéziszerszám gyár/](https://haszno.com/hu/allasok/kulso/829261) – wherewework Jobs – Miskolc · **84** · 🆕
 
 ## Auchan Mh Magyarország Kft. (1)
 
@@ -182,9 +181,9 @@ Haszno Score: **80**/100
 
 ## Miskolc Megyei Jogú Város Polgármesteri Hivatala (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Városépítészeti ügyintéző](https://haszno.com/hu/allasok/kulso/686370) – Miskolc · **76**
+- [Városépítészeti ügyintéző](https://haszno.com/hu/allasok/kulso/686370) – Miskolc · **78**
 
 ## MŰISZ Iskolaszövetkezet (1)
 
@@ -212,11 +211,11 @@ Haszno Score: **88**/100
 
 ## Sanofi (3)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [HR Intern](https://haszno.com/hu/allasok/kulso/740933) – Miskolc · **75**
-- [Area Maintenance Technician](https://haszno.com/hu/allasok/kulso/740932) – Miskolc · **75**
-- [Karbantartó műszerész](https://haszno.com/hu/allasok/kulso/687692) – Miskolc · **70**
+- [HR Intern](https://haszno.com/hu/allasok/kulso/740933) – Miskolc · **73**
+- [Area Maintenance Technician](https://haszno.com/hu/allasok/kulso/740932) – Miskolc · **73**
+- [Karbantartó műszerész](https://haszno.com/hu/allasok/kulso/687692) – Miskolc · **68**
 
 ## WHC PERSONAL KFT. (1)
 
@@ -228,7 +227,7 @@ Haszno Score: **86**/100
 
 Haszno Score: **77**/100
 
-- [Villamos célgépépítő technikus /McP - kéziszerszám gyár/](https://haszno.com/hu/allasok/kulso/829261) – Miskolc · **84** · 🆕
+- [Villamos célgépépítő technikus /McP - kéziszerszám gyár/](https://haszno.com/hu/allasok/kulso/829261) – Miskolc · **84**
 - [Targoncavezető / McP - kéziszerszám gyár/](https://haszno.com/hu/allasok/kulso/661745) – Miskolc · **75**
 - [Villamos karbantartó technikus / McP - kéziszerszám gyár/](https://haszno.com/hu/allasok/kulso/660399) – Miskolc · **77**
 - [Villamos karbantartó technikus (eBike területre) / McP - kéziszerszám gyár/](https://haszno.com/hu/allasok/kulso/660397) – Miskolc · **77**

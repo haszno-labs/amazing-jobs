@@ -60,9 +60,9 @@ Haszno Score: **76**/100
 
 ## Guydeez (1)
 
-Haszno Score: **28**/100
+Haszno Score: **30**/100
 
-- [Freelance Tour Guide ( Italian Speaker) - H/F](https://haszno.com/hu/allasok/kulso/686430) – Budapest · **28**
+- [Freelance Tour Guide ( Italian Speaker) - H/F](https://haszno.com/hu/allasok/kulso/686430) – Budapest · **30**
 
 ## IFF (1)
 

@@ -18,9 +18,9 @@ Haszno Score: **75**/100
 
 ## Betsson (1)
 
-Haszno Score: **86**/100
+Haszno Score: **89**/100
 
-- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/373177) – Budapest · **86**
+- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/373177) – Budapest · **89**
 
 ## Bosch (3)
 
@@ -199,9 +199,9 @@ Haszno Score: **79**/100
 
 ## Telekom HU (1)
 
-Haszno Score: **64**/100
+Haszno Score: **66**/100
 
-- [AI Solutions Engineer](https://haszno.com/hu/allasok/kulso/688924) – Budapest · **64**
+- [AI Solutions Engineer](https://haszno.com/hu/allasok/kulso/688924) – Budapest · **66**
 
 ## Tudatos Diak Iskolaszövetkezet (1)
 
@@ -241,6 +241,6 @@ Haszno Score: **78**/100
 
 ## x1F (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Senior Expert AI Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/688920) – Budapest · **69**
+- [Senior Expert AI Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/688920) – Budapest · **71**

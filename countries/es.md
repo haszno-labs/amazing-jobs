@@ -56,9 +56,9 @@ Haszno Score: **70**/100
 
 ## Alvarez &amp; Marsal (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [AI Forward-Deployed Engineer](https://haszno.com/hu/allasok/kulso/752430) – Madrid, Community of Madrid, Spain · **69**
+- [AI Forward-Deployed Engineer](https://haszno.com/hu/allasok/kulso/752430) – Madrid, Community of Madrid, Spain · **71**
 
 ## Anyone AI (1)
 
@@ -129,9 +129,9 @@ Haszno Score: **68**/100
 
 ## Client Server (1)
 
-Haszno Score: **71**/100
+Haszno Score: **68**/100
 
-- [AI Engineer - Machine Learning LLM](https://haszno.com/hu/allasok/kulso/625001) – Humanes de Madrid, Community of Madrid, Spain · remote · **71**
+- [AI Engineer - Machine Learning LLM](https://haszno.com/hu/allasok/kulso/625001) – Humanes de Madrid, Community of Madrid, Spain · remote · **68**
 
 ## COMEXI GROUP (1)
 
@@ -232,9 +232,9 @@ Haszno Score: **71**/100
 
 ## Falcon Funded (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [UGC Creator - Spain](https://haszno.com/hu/allasok/kulso/684539) – Spain · **66**
+- [UGC Creator - Spain](https://haszno.com/hu/allasok/kulso/684539) – Spain · **68**
 
 ## Fever (4)
 
@@ -352,9 +352,9 @@ Haszno Score: **73**/100
 
 ## IRIUM (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Especialista BMC Helix](https://haszno.com/hu/allasok/kulso/793656) – Spain · **75**
+- [Especialista BMC Helix](https://haszno.com/hu/allasok/kulso/793656) – Spain · **70**
 
 ## JUNGLE 21, S.A. (1)
 
@@ -423,9 +423,9 @@ Haszno Score: **78**/100
 
 ## Moniepoint (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/771761) – Spain · **70**
+- [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/771761) – Spain · **68**
 
 ## Nombre (1)
 
@@ -447,9 +447,9 @@ Haszno Score: **75**/100
 
 ## Open Assessment Technologies (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Business Analyst](https://haszno.com/hu/allasok/kulso/697303) – Spain · **68**
+- [Business Analyst](https://haszno.com/hu/allasok/kulso/697303) – Spain · **66**
 
 ## Oyster (1)
 
@@ -484,10 +484,10 @@ Haszno Score: **70**/100
 
 ## Precision Medicine Group (2)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
 - [Regulatory and Start Up Specialist (Portuguese speaker)](https://haszno.com/hu/allasok/kulso/790079) – Spain · remote · **83**
-- [Clinical Research Associate II](https://haszno.com/hu/allasok/kulso/683783) – Spain · remote · **83**
+- [Clinical Research Associate II](https://haszno.com/hu/allasok/kulso/683783) – Spain · remote · **78**
 
 ## Product Hackers (5)
 
@@ -501,10 +501,10 @@ Haszno Score: **70**/100
 
 ## Productive Playhouse (2)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Basque (Euskara) Language Project Contributor](https://haszno.com/hu/allasok/kulso/638118) – Spain · **70**
-- [Bilingual Project Contributor (Basque (Euskara) / English)](https://haszno.com/hu/allasok/kulso/638112) – Spain · **70**
+- [Basque (Euskara) Language Project Contributor](https://haszno.com/hu/allasok/kulso/638118) – Spain · **68**
+- [Bilingual Project Contributor (Basque (Euskara) / English)](https://haszno.com/hu/allasok/kulso/638112) – Spain · **68**
 
 ## PSI CRO (2)
 
@@ -704,9 +704,9 @@ Haszno Score: **69**/100
 
 ## TomTom (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [AI Engineer](https://haszno.com/hu/allasok/kulso/681797) – Madrid, Community of Madrid, Spain · **68**
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/681797) – Madrid, Community of Madrid, Spain · **70**
 
 ## TransPerfect (1)
 
@@ -764,9 +764,9 @@ Haszno Score: **73**/100
 
 ## Viseven (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Freelance Pharma &amp; Life Sciences Marketing Writer](https://haszno.com/hu/allasok/kulso/689797) – Spain · **66**
+- [Freelance Pharma &amp; Life Sciences Marketing Writer](https://haszno.com/hu/allasok/kulso/689797) – Spain · **68**
 
 ## Vitae Consultores (1)
 
@@ -776,9 +776,9 @@ Haszno Score: **62**/100
 
 ## Wellhub (1)
 
-Haszno Score: **69**/100
+Haszno Score: **66**/100
 
-- [Partner Marketing Manager](https://haszno.com/hu/allasok/kulso/524892) – Spain · remote · **69**
+- [Partner Marketing Manager](https://haszno.com/hu/allasok/kulso/524892) – Spain · remote · **66**
 
 ## Welo Global (6)
 
@@ -793,9 +793,9 @@ Haszno Score: **74**/100
 
 ## WEP (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [ES - Coordinadores/as Locales](https://haszno.com/hu/allasok/kulso/697244) – Spain · **65**
+- [ES - Coordinadores/as Locales](https://haszno.com/hu/allasok/kulso/697244) – Spain · **63**
 
 ## Wisor.AI (1)
 

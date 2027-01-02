@@ -1,25 +1,37 @@
 # Italy – Olaszország
 
-4,408 open jobs · 1,115 companies · Haszno Score 66/100 · 🆕 7 new in 24 h
+4,415 open jobs · 1,115 companies · Haszno Score 66/100 · 🆕 14 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **A–O** · [O–W](it-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
 
 - [Cercasi Laureati in Scienze Economiche per Lezioni di Statistica](https://haszno.com/hu/allasok/kulso/845791) – LeTueLezioni – Italy · **77** · 🆕
 - [Insegnante di Tedesco per Aziende](https://haszno.com/hu/allasok/kulso/845831) – LeTueLezioni – Italy · **77** · 🆕
+- [RECRUITER PER RETI DI AFFILIAZIONE POINT LUCE GAS E PAGAMENTI ELETTRONICI](https://haszno.com/hu/allasok/kulso/846571) – Sentra Energia S.p.A. – Biella · **66** · 🆕
+- [ELETTRICISTA CON ESPERIENZA - M/F - Giussano - Tempo indeterminato - Ottimo trattamento economico](https://haszno.com/hu/allasok/kulso/846570) – AB Lavoro – provincia di Monza e della Brianza · **82** · 🆕
+- [CONTABILE DIPENDENTE O COLLABORATORE COMMERCIALISTA/ESPERTO CONTABILE CON P.IVA PER STUDIO DI COMMERCIALISTI DI MILANO (zona ZARA) - M/F](https://haszno.com/hu/allasok/kulso/846569) – AB Lavoro – provincia di Milano · **84** · 🆕
+- [CONTABILE DIPENDENTE O COLLABORATORE COMMERCIALISTA/ESPERTO CONTABILE CON P.IVA PER STUDIO DI COMMERCIALISTI DI VEDANO AL LAMBRO - M/F](https://haszno.com/hu/allasok/kulso/846568) – AB Lavoro – provincia di Monza e della Brianza · **84** · 🆕
+- [PAYROLL SPECIALIST - ADDETTO/A PAGHE E CONTRIBUTI M/F - PER CONSULENTE DEL LAVORO DI GIUSSANO](https://haszno.com/hu/allasok/kulso/846567) – AB Lavoro – provincia di Monza e della Brianza · **84** · 🆕
+- [MECCANICO PER VEICOLI INDUSTRIALI/AUTOCARRI/CAMION - CARUGO - M/F](https://haszno.com/hu/allasok/kulso/846566) – AB Lavoro – Carugo (CO) · **82** · 🆕
+- [Addetto/a portierato Padova](https://haszno.com/hu/allasok/kulso/846565) – Openjobmetis Filiale di Padova – Padova (PD) · **72** · 🆕
 - [RECRUITER PER RETI DI AFFILIAZIONE POINT LUCE GAS E PAGAMENTI ELETTRONICI](https://haszno.com/hu/allasok/kulso/843574) – Sentra Energia S.p.A. – Brindisi · **66** · 🆕
 - [RECRUITER PER RETI DI AFFILIAZIONE POINT LUCE GAS E PAGAMENTI ELETTRONICI](https://haszno.com/hu/allasok/kulso/843573) – Sentra Energia S.p.A. – Cagliari · **66** · 🆕
 - [RECRUITER PER RETI DI AFFILIAZIONE POINT LUCE GAS E PAGAMENTI ELETTRONICI](https://haszno.com/hu/allasok/kulso/843572) – Sentra Energia S.p.A. – Caltanissetta · **66** · 🆕
 - [Traduttore di Tedesco per Lezioni Private Online](https://haszno.com/hu/allasok/kulso/831797) – LeTueLezioni – Italy · **77** · 🆕
 - [Application Consultant - Digital Pathology (f/m/d)](https://haszno.com/hu/allasok/kulso/831803) – Danaher – Italy · **80** · 🆕
 
-## AB Lavoro (10)
+## AB Lavoro (15)
 
-Haszno Score: **79**/100
+Haszno Score: **81**/100
 
+- [ELETTRICISTA CON ESPERIENZA - M/F - Giussano - Tempo indeterminato - Ottimo trattamento economico](https://haszno.com/hu/allasok/kulso/846570) – provincia di Monza e della Brianza · **82** · 🆕
+- [CONTABILE DIPENDENTE O COLLABORATORE COMMERCIALISTA/ESPERTO CONTABILE CON P.IVA PER STUDIO DI COMMERCIALISTI DI MILANO (zona ZARA) - M/F](https://haszno.com/hu/allasok/kulso/846569) – provincia di Milano · **84** · 🆕
+- [CONTABILE DIPENDENTE O COLLABORATORE COMMERCIALISTA/ESPERTO CONTABILE CON P.IVA PER STUDIO DI COMMERCIALISTI DI VEDANO AL LAMBRO - M/F](https://haszno.com/hu/allasok/kulso/846568) – provincia di Monza e della Brianza · **84** · 🆕
+- [PAYROLL SPECIALIST - ADDETTO/A PAGHE E CONTRIBUTI M/F - PER CONSULENTE DEL LAVORO DI GIUSSANO](https://haszno.com/hu/allasok/kulso/846567) – provincia di Monza e della Brianza · **84** · 🆕
+- [MECCANICO PER VEICOLI INDUSTRIALI/AUTOCARRI/CAMION - CARUGO - M/F](https://haszno.com/hu/allasok/kulso/846566) – Carugo (CO) · **82** · 🆕
 - [AREA MANAGER RETAIL - GENOVA](https://haszno.com/hu/allasok/kulso/589756) – provincia di Genova · **82**
 - [ELETTROTECNICO ESPERTO CON RUOLO OPERATIVO E DI RESPONSABILITA' SUL PERSONALE DI CANTIERE - ZONA COMO](https://haszno.com/hu/allasok/kulso/589755) – provincia di Como · **80**
 - [Ottici esperti &amp;amp; ottico store manager - Piacenza - Negozio su strada (NO CENTRI COMMERCIALI, NO DOMENICHE)](https://haszno.com/hu/allasok/kulso/554234) – provincia di Piacenza · **79**
@@ -1171,18 +1183,18 @@ Haszno Score: **60**/100
 
 ## Ajax Systems (4)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Pre-Sales Engineer (Emilia Romagna Region)](https://haszno.com/hu/allasok/kulso/679332) – Italy · remote · **80**
-- [Pre-Sales Engineer (Lombardia)](https://haszno.com/hu/allasok/kulso/679331) – Italy · remote · **80**
-- [Pre-Sales Engineer (Sicilia)](https://haszno.com/hu/allasok/kulso/679330) – Italy · remote · **80**
-- [Area Sales Manager Central Italy (Lazio and Abruzzo)](https://haszno.com/hu/allasok/kulso/516741) – Italy · remote · **72**
+- [Pre-Sales Engineer (Emilia Romagna Region)](https://haszno.com/hu/allasok/kulso/679332) – Italy · remote · **75**
+- [Pre-Sales Engineer (Lombardia)](https://haszno.com/hu/allasok/kulso/679331) – Italy · remote · **75**
+- [Pre-Sales Engineer (Sicilia)](https://haszno.com/hu/allasok/kulso/679330) – Italy · remote · **75**
+- [Area Sales Manager Central Italy (Lazio and Abruzzo)](https://haszno.com/hu/allasok/kulso/516741) – Italy · remote · **67**
 
 ## Ali Spa - Filiale di Bologna (9)
 
-Haszno Score: **64**/100
+Haszno Score: **63**/100
 
-- [RESPOSABILE BAR](https://haszno.com/hu/allasok/kulso/775686) – Bologna (BO) · **66**
+- [RESPOSABILE BAR](https://haszno.com/hu/allasok/kulso/775686) – Bologna (BO) · **61**
 - [RESPONSABILE RISTORANTE / PIZZERIA](https://haszno.com/hu/allasok/kulso/621522) – Bologna (BO) · **64**
 - [MANUTENTORE TERMOIDRAULICO JUNIOR](https://haszno.com/hu/allasok/kulso/621378) – Bologna (BO) · **64**
 - [IMPIEGATA/O AMMINISTRATIVA/O](https://haszno.com/hu/allasok/kulso/620008) – Bologna (BO) · **64**
@@ -1502,9 +1514,9 @@ Haszno Score: **56**/100
 
 ## Areajob Filiale di Borgosesia-O (1)
 
-Haszno Score: **60**/100
+Haszno Score: **57**/100
 
-- [TERMOIDRAULICO / ELETTRICISTA](https://haszno.com/hu/allasok/kulso/618204) – Romentino (NO) · **60**
+- [TERMOIDRAULICO / ELETTRICISTA](https://haszno.com/hu/allasok/kulso/618204) – Romentino (NO) · **57**
 
 ## Areajob Filiale di Brescia (3)
 
@@ -1842,9 +1854,9 @@ Haszno Score: **69**/100
 
 ## Checkmarx (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Regional Sales Director, Europe MEDEE](https://haszno.com/hu/allasok/kulso/697262) – Italy · **68**
+- [Regional Sales Director, Europe MEDEE](https://haszno.com/hu/allasok/kulso/697262) – Italy · **66**
 
 ## Click Risorse Srl (1)
 
@@ -2038,9 +2050,9 @@ Haszno Score: **80**/100
 
 ## Datacolor (1)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [SDET/SQA Automation Engineer](https://haszno.com/hu/allasok/kulso/672939) – Reggio nell'Emilia, Emilia-Romagna, Italy · remote · **75**
+- [SDET/SQA Automation Engineer](https://haszno.com/hu/allasok/kulso/672939) – Reggio nell'Emilia, Emilia-Romagna, Italy · remote · **72**
 
 ## Dedalus (1)
 
@@ -2959,13 +2971,13 @@ Haszno Score: **69**/100
 
 ## Gi Group SpA Filiale di Ancona (5)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [OTTICO/A CON ABILITAZIONE\_SIENA](https://haszno.com/hu/allasok/kulso/805685) – provincia di Siena · **66**
-- [Referente Reparto Pescheria\_ Nuova Apertura Superstore](https://haszno.com/hu/allasok/kulso/805672) – provincia di Ancona · **76**
-- [Referente Reparto Ortofrutta\_ Nuova Apertura Superstore](https://haszno.com/hu/allasok/kulso/805671) – provincia di Ancona · **76**
-- [Referente Reparto Macelleria \_ Nuova Apertura Superstore](https://haszno.com/hu/allasok/kulso/805670) – provincia di Ancona · **76**
-- [Referente Reparto Gastronomia/Salumeria \_ Nuova Apertura Superstore](https://haszno.com/hu/allasok/kulso/805669) – provincia di Ancona · **76**
+- [OTTICO/A CON ABILITAZIONE\_SIENA](https://haszno.com/hu/allasok/kulso/805685) – provincia di Siena · **64**
+- [Referente Reparto Pescheria\_ Nuova Apertura Superstore](https://haszno.com/hu/allasok/kulso/805672) – provincia di Ancona · **74**
+- [Referente Reparto Ortofrutta\_ Nuova Apertura Superstore](https://haszno.com/hu/allasok/kulso/805671) – provincia di Ancona · **74**
+- [Referente Reparto Macelleria \_ Nuova Apertura Superstore](https://haszno.com/hu/allasok/kulso/805670) – provincia di Ancona · **74**
+- [Referente Reparto Gastronomia/Salumeria \_ Nuova Apertura Superstore](https://haszno.com/hu/allasok/kulso/805669) – provincia di Ancona · **74**
 
 ## Gi Group SpA Filiale di Atessa (1)
 
@@ -3489,9 +3501,9 @@ Haszno Score: **59**/100
 
 ## Gi Group SpA Filiale di Orbassano (1)
 
-Haszno Score: **59**/100
+Haszno Score: **56**/100
 
-- [ADDETTO/A INSACCHETTATURA MANUALE, SEMI E AUTOMATICA DI PRODOTTI CHIMICI, MESCOLATORE ED ASSEMB](https://haszno.com/hu/allasok/kulso/544748) – provincia di Torino · **59**
+- [ADDETTO/A INSACCHETTATURA MANUALE, SEMI E AUTOMATICA DI PRODOTTI CHIMICI, MESCOLATORE ED ASSEMB](https://haszno.com/hu/allasok/kulso/544748) – provincia di Torino · **56**
 
 ## Gi Group SpA Filiale di Paderno Dugnano (3)
 
@@ -3568,9 +3580,9 @@ Haszno Score: **64**/100
 
 ## Gi Group SpA Filiale di Piacenza (1)
 
-Haszno Score: **72**/100
+Haszno Score: **69**/100
 
-- [Addetto/a Market](https://haszno.com/hu/allasok/kulso/617107) – provincia di Piacenza · **72**
+- [Addetto/a Market](https://haszno.com/hu/allasok/kulso/617107) – provincia di Piacenza · **69**
 
 ## Gi Group SpA Filiale di Piove di Sacco (3)
 
@@ -3638,9 +3650,9 @@ Haszno Score: **59**/100
 
 ## Gi Group SpA Filiale di Rivoli (1)
 
-Haszno Score: **62**/100
+Haszno Score: **59**/100
 
-- [MANUTENTORE MECCANICO](https://haszno.com/hu/allasok/kulso/611015) – provincia di Torino · **62**
+- [MANUTENTORE MECCANICO](https://haszno.com/hu/allasok/kulso/611015) – provincia di Torino · **59**
 
 ## Gi Group SpA Filiale di Roma Bissolati (9)
 
@@ -3845,12 +3857,12 @@ Haszno Score: **65**/100
 
 ## Gi Group SpA Filiale di Vicenza San Felice (4)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [OTTICO/A CON ABILITAZIONE](https://haszno.com/hu/allasok/kulso/805679) – provincia di Vicenza · **66**
-- [JR PROJECT BUYER](https://haszno.com/hu/allasok/kulso/554854) – provincia di Vicenza · **61**
-- [Sistemista Junior](https://haszno.com/hu/allasok/kulso/544519) – provincia di Vicenza · **71**
-- [TIROCINIO RISORSE UMANE/SELEZIONE DEL PERSONALE](https://haszno.com/hu/allasok/kulso/544498) – provincia di Vicenza · **61**
+- [OTTICO/A CON ABILITAZIONE](https://haszno.com/hu/allasok/kulso/805679) – provincia di Vicenza · **64**
+- [JR PROJECT BUYER](https://haszno.com/hu/allasok/kulso/554854) – provincia di Vicenza · **59**
+- [Sistemista Junior](https://haszno.com/hu/allasok/kulso/544519) – provincia di Vicenza · **69**
+- [TIROCINIO RISORSE UMANE/SELEZIONE DEL PERSONALE](https://haszno.com/hu/allasok/kulso/544498) – provincia di Vicenza · **59**
 
 ## Gi Group SpA Filiale di Villafranca di Verona (12)
 
@@ -3878,9 +3890,9 @@ Haszno Score: **66**/100
 
 ## Gi Group SpA Filiale di Vimercate (1)
 
-Haszno Score: **69**/100
+Haszno Score: **66**/100
 
-- [magazziniere](https://haszno.com/hu/allasok/kulso/545408) – provincia di Monza e della Brianza · **69**
+- [magazziniere](https://haszno.com/hu/allasok/kulso/545408) – provincia di Monza e della Brianza · **66**
 
 ## Gottardo Spa (8)
 
@@ -6121,9 +6133,9 @@ Haszno Score: **66**/100
 
 ## NHRG Agenzia per il lavoro - Filiale di Roma (1)
 
-Haszno Score: **67**/100
+Haszno Score: **62**/100
 
-- [ADDETTO ALL'ACCOGLIENZA - A CHIAMATA - settore museale - ROMA CENTRO](https://haszno.com/hu/allasok/kulso/750349) – Roma (RM) · **67**
+- [ADDETTO ALL'ACCOGLIENZA - A CHIAMATA - settore museale - ROMA CENTRO](https://haszno.com/hu/allasok/kulso/750349) – Roma (RM) · **62**
 
 ## NHRG Agenzia per il lavoro - Filiale di Torino 2 (4)
 
@@ -6505,10 +6517,11 @@ Haszno Score: **67**/100
 - [OPERAIO/A LAVORAZIONE LEGNO](https://haszno.com/hu/allasok/kulso/775913) – Oderzo (TV) · **62**
 - [CARRELLISTA](https://haszno.com/hu/allasok/kulso/775698) – Vazzola (TV) · **72**
 
-## Openjobmetis Filiale di Padova (2)
+## Openjobmetis Filiale di Padova (3)
 
-Haszno Score: **63**/100
+Haszno Score: **66**/100
 
+- [Addetto/a portierato Padova](https://haszno.com/hu/allasok/kulso/846565) – Padova (PD) · **72** · 🆕
 - [Addetto/a rifornimento distributori automatici](https://haszno.com/hu/allasok/kulso/548481) – Padova (PD) · **69**
 - [OPERAIO/A DI PRODUZIONE](https://haszno.com/hu/allasok/kulso/548480) – provincia di Padova · **57**
 
@@ -6828,47 +6841,3 @@ Haszno Score: **66**/100
 - [ADDETTO/A MENSA SANITARIA](https://haszno.com/hu/allasok/kulso/549228) – Verona (VR) · **61**
 - [Operatore/Operatrice di Cucina](https://haszno.com/hu/allasok/kulso/545166) – Pastrengo (VR) · **71**
 - [addetto/a mensa](https://haszno.com/hu/allasok/kulso/545162) – Tregnago (VR) · **71**
-
-## Orienta Filiale di Pisa (3)
-
-Haszno Score: **63**/100
-
-- [Infermiere/a – Medicina di Precisione Milano](https://haszno.com/hu/allasok/kulso/618809) – Milano (MI) · **70**
-- [INFERMIERE - INFERMIERA](https://haszno.com/hu/allasok/kulso/565640) – Figline e Incisa Valdarno (FI) · **59**
-- [ANIMATORE/TRICE SOCIALE](https://haszno.com/hu/allasok/kulso/554377) – Figline e Incisa Valdarno (FI) · **59**
-
-## Orienta Filiale di Rimini (2)
-
-Haszno Score: **61**/100
-
-- [INFERMIERE \| INFERMIERA](https://haszno.com/hu/allasok/kulso/777002) – Medicina (BO) · **62**
-- [FISIOTERAPISTA](https://haszno.com/hu/allasok/kulso/614027) – San Lazzaro di Savena (BO) · **60**
-
-## Orienta Filiale di Roma Labicana (6)
-
-Haszno Score: **67**/100
-
-- [INFERMIERE \| INFERMIERA](https://haszno.com/hu/allasok/kulso/809020) – Sulmona (AQ) · **62**
-- [HSE Specialist](https://haszno.com/hu/allasok/kulso/617360) – Desio (MB) · **76**
-- [Magazziniere](https://haszno.com/hu/allasok/kulso/606012) – Monfalcone (GO) · **76**
-- [RUNNER DI NEGOZIO](https://haszno.com/hu/allasok/kulso/553550) – Valmontone (RM) · **61**
-- [TECNICO SANITARIO DI RADIOLOGIA MEDICA – Ales (OR)](https://haszno.com/hu/allasok/kulso/549620) – Ales (OR) · **62**
-- [AUTISTA AMBULANZA – Bosa (OR)](https://haszno.com/hu/allasok/kulso/549226) – Bosa (OR) · **62**
-
-## Orienta Filiale di Rovereto (7)
-
-Haszno Score: **65**/100
-
-- [IMPIEGATO BACK OFFICE AUTOMOTIVE](https://haszno.com/hu/allasok/kulso/618595) – Trento (TN) · **66**
-- [AUTISTA PATENTE B](https://haszno.com/hu/allasok/kulso/618513) – Trento Provincia · **64**
-- [ADDETTO/A GESTIONE FLOTTA E OPERATIONS](https://haszno.com/hu/allasok/kulso/618279) – Trento (TN) · **66**
-- [COMMERCIALE B2B AUTOMOTIVE](https://haszno.com/hu/allasok/kulso/618198) – Trento (TN) · **66**
-- [PRICING SPECIALIST](https://haszno.com/hu/allasok/kulso/618115) – Trento (TN) · **66**
-- [PERITO CHIMICO DEI MATERIALI](https://haszno.com/hu/allasok/kulso/614029) – Levico Terme (TN) · **66**
-- [MAGAZZINIERE LOGISTICA - L.68/99](https://haszno.com/hu/allasok/kulso/613524) – Trento (TN) · **64**
-
-## Orienta Filiale di Saluzzo (1)
-
-Haszno Score: **59**/100
-
-- [ADDETTO AL FRONT OFFICE](https://haszno.com/hu/allasok/kulso/613156) – Saluzzo (CN) · **59**

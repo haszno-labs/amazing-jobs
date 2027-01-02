@@ -24,9 +24,9 @@ Haszno Score: **84**/100
 
 ## Lpp Hungary Kft. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **74**/100
 
-- [Csoportvezető Salgótarján új üzlet SINSAY](https://haszno.com/hu/allasok/kulso/248628) – Salgótarján · **71**
+- [Csoportvezető Salgótarján új üzlet SINSAY](https://haszno.com/hu/allasok/kulso/248628) – Salgótarján · **74**
 
 ## Mbh Bank Nyrt. (1)
 
@@ -66,9 +66,9 @@ Haszno Score: **78**/100
 
 ## Orszagos Rendor Fokapitanysag (1)
 
-Haszno Score: **58**/100
+Haszno Score: **61**/100
 
-- [Foglalkozás-egészségügyi orvos](https://haszno.com/hu/allasok/kulso/248629) – Salgótarján · **58**
+- [Foglalkozás-egészségügyi orvos](https://haszno.com/hu/allasok/kulso/248629) – Salgótarján · **61**
 
 ## POSTAAUTÓ DUNA ZRT. (1)
 

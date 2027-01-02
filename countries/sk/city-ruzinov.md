@@ -358,9 +358,9 @@ Haszno Score: **59**/100
 
 ## SHP SK s.r.o., odštěpný závod (1)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Vedúci projekčného tímu/Senior projektant dopravných stavieb](https://haszno.com/hu/allasok/kulso/695464) – Galvaniho 16615/15b, Ružinov · **77**
+- [Vedúci projekčného tímu/Senior projektant dopravných stavieb](https://haszno.com/hu/allasok/kulso/695464) – Galvaniho 16615/15b, Ružinov · **79**
 
 ## Shvets clinic s. r. o. (1)
 

@@ -1,8 +1,12 @@
 # Estonia – Észtország
 
-1,007 open jobs · 336 companies · Haszno Score 58/100
+1,008 open jobs · 337 companies · Haszno Score 58/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Eraõpetaja](https://haszno.com/hu/allasok/kulso/846564) – SUPERPROF SAS – Estonia · remote · **67** · 🆕
 
 ## 1OFFICE OÜ (1)
 
@@ -743,10 +747,10 @@ Haszno Score: **51**/100
 
 ## If P&amp;C Insurance AS (2)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Skandinaavia keele oskusega kindlustustoe spetsialist](https://haszno.com/hu/allasok/kulso/755433) – Estonia · remote · **70**
-- [Senior Finance Business Partner](https://haszno.com/hu/allasok/kulso/685273) – Estonia · remote · **65**
+- [Skandinaavia keele oskusega kindlustustoe spetsialist](https://haszno.com/hu/allasok/kulso/755433) – Estonia · remote · **72**
+- [Senior Finance Business Partner](https://haszno.com/hu/allasok/kulso/685273) – Estonia · remote · **67**
 
 ## IMS Solutions OÜ (1)
 
@@ -1472,9 +1476,9 @@ Haszno Score: **56**/100
 
 ## Playtech Estonia OÜ (1)
 
-Haszno Score: **51**/100
+Haszno Score: **48**/100
 
-- [QA Engineer](https://haszno.com/hu/allasok/kulso/591672) – Estonia · **51**
+- [QA Engineer](https://haszno.com/hu/allasok/kulso/591672) – Estonia · **48**
 
 ## Põhja-Eesti Regionaalhaigla SA (12)
 
@@ -1546,10 +1550,10 @@ Haszno Score: **56**/100
 
 ## Rae Noortekeskus (2)
 
-Haszno Score: **54**/100
+Haszno Score: **52**/100
 
 - [Mobiilne noorsootöötaja (tähtajaline)](https://haszno.com/hu/allasok/kulso/779585) – Estonia · **54**
-- [Mobiilne noorsootöötaja](https://haszno.com/hu/allasok/kulso/775675) – Estonia · **54**
+- [Mobiilne noorsootöötaja](https://haszno.com/hu/allasok/kulso/775675) – Estonia · **49**
 
 ## Rahvusarhiiv (1)
 
@@ -1773,11 +1777,11 @@ Haszno Score: **64**/100
 
 ## Saaremaa Vallavalitsus (3)
 
-Haszno Score: **56**/100
+Haszno Score: **54**/100
 
-- [E-teenuste ja infosüsteemide spetsialist](https://haszno.com/hu/allasok/kulso/758110) – Estonia · **56**
-- [IT-tehnik](https://haszno.com/hu/allasok/kulso/758109) – Estonia · **56**
-- [Vallaarhitekt](https://haszno.com/hu/allasok/kulso/743132) – Estonia · **56**
+- [E-teenuste ja infosüsteemide spetsialist](https://haszno.com/hu/allasok/kulso/758110) – Estonia · **54**
+- [IT-tehnik](https://haszno.com/hu/allasok/kulso/758109) – Estonia · **54**
+- [Vallaarhitekt](https://haszno.com/hu/allasok/kulso/743132) – Estonia · **54**
 
 ## Saku Gümnaasium (1)
 
@@ -2091,6 +2095,12 @@ Haszno Score: **64**/100
 - [Mehhatroonik](https://haszno.com/hu/allasok/kulso/590373) – Estonia · **62**
 - [Sorteerija](https://haszno.com/hu/allasok/kulso/590283) – Estonia · **62**
 
+## SUPERPROF SAS (1)
+
+Haszno Score: **67**/100
+
+- [Eraõpetaja](https://haszno.com/hu/allasok/kulso/846564) – Estonia · remote · **67** · 🆕
+
 ## Swedbank AS (3)
 
 Haszno Score: **66**/100
@@ -2234,12 +2244,12 @@ Haszno Score: **51**/100
 
 ## Tallinna Laagna Lasteaed-Põhikool (4)
 
-Haszno Score: **53**/100
+Haszno Score: **51**/100
 
-- [Tallinna Laagna Lasteaed-Põhikooli sotsiaalpedagoog](https://haszno.com/hu/allasok/kulso/591786) – Estonia · **53**
-- [Tallinna Laagna Lasteaed-Põhikooli kooli eripedagoog](https://haszno.com/hu/allasok/kulso/591785) – Estonia · **53**
-- [Tallinna Laagna Lasteaed-Põhikooli kooli logopeed](https://haszno.com/hu/allasok/kulso/591784) – Estonia · **53**
-- [Tallinna Laagna Lasteaed-Põhikooli lasteaia logopeed](https://haszno.com/hu/allasok/kulso/591783) – Estonia · **53**
+- [Tallinna Laagna Lasteaed-Põhikooli sotsiaalpedagoog](https://haszno.com/hu/allasok/kulso/591786) – Estonia · **51**
+- [Tallinna Laagna Lasteaed-Põhikooli kooli eripedagoog](https://haszno.com/hu/allasok/kulso/591785) – Estonia · **51**
+- [Tallinna Laagna Lasteaed-Põhikooli kooli logopeed](https://haszno.com/hu/allasok/kulso/591784) – Estonia · **51**
+- [Tallinna Laagna Lasteaed-Põhikooli lasteaia logopeed](https://haszno.com/hu/allasok/kulso/591783) – Estonia · **51**
 
 ## Tallinna Läänemere Gümnaasium (1)
 
@@ -2300,9 +2310,9 @@ Haszno Score: **53**/100
 
 ## Tallinna Liivaku Lasteaed (1)
 
-Haszno Score: **54**/100
+Haszno Score: **51**/100
 
-- [Lasteaiaõpetaja (vanemapuhkuse asendajaks)](https://haszno.com/hu/allasok/kulso/590322) – Estonia · **54**
+- [Lasteaiaõpetaja (vanemapuhkuse asendajaks)](https://haszno.com/hu/allasok/kulso/590322) – Estonia · **51**
 
 ## Tallinna Lilleküla Gümnaasium (1)
 
@@ -2359,10 +2369,10 @@ Haszno Score: **53**/100
 
 ## Tallinna Mustakivi Lasteaed (2)
 
-Haszno Score: **56**/100
+Haszno Score: **54**/100
 
-- [Lasteaia asendusõpetaja](https://haszno.com/hu/allasok/kulso/774105) – Estonia · **56**
-- [Tallinna Mustakivi Lasteaia eripedagoogi](https://haszno.com/hu/allasok/kulso/774104) – Estonia · **56**
+- [Lasteaia asendusõpetaja](https://haszno.com/hu/allasok/kulso/774105) – Estonia · **54**
+- [Tallinna Mustakivi Lasteaia eripedagoogi](https://haszno.com/hu/allasok/kulso/774104) – Estonia · **54**
 
 ## Tallinna Mustamäe Gümnaasium (2)
 

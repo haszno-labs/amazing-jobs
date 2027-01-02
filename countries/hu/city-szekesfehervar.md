@@ -1,10 +1,10 @@
 # Székesfehérvár · Hungary – Magyarország
 
-93 open jobs · 61 companies · Haszno Score 78/100 · 🆕 7 new in 24 h
+93 open jobs · 61 companies · Haszno Score 78/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [Automatizálási mérnök](https://haszno.com/hu/allasok/kulso/841254) – Howmet Kofem Kft. Kerektermekgyar – Székesfehérvár · **81** · 🆕
 - [Mobil-szerviztechnikus](https://haszno.com/hu/allasok/kulso/832487) – Vertes Ker Kft. – Székesfehérvár · **83** · 🆕
@@ -12,7 +12,6 @@
 - [Elektromos karbantartó](https://haszno.com/hu/allasok/kulso/832494) – Adecco Kft. – Székesfehérvár · **85** · 🆕
 - [Gépészeti karbantartó](https://haszno.com/hu/allasok/kulso/832495) – Adecco Kft. – Székesfehérvár · **85** · 🆕
 - [Targoncavezető, raktáros](https://haszno.com/hu/allasok/kulso/832496) – Alba Zochling Kft. – Székesfehérvár · **78** · 🆕
-- [Asztalos](https://haszno.com/hu/allasok/kulso/832499) – Drspeed Kft. – Székesfehérvár · **78** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -86,7 +85,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **78**/100
 
-- [Asztalos](https://haszno.com/hu/allasok/kulso/832499) – Székesfehérvár · **78** · 🆕
+- [Asztalos](https://haszno.com/hu/allasok/kulso/832499) – Székesfehérvár · **78**
 
 ## Emerson Process Management Mo Kft. (2)
 
@@ -97,9 +96,9 @@ Haszno Score: **80**/100
 
 ## EUTALENTS (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Tapasztalt fodrászok Dániába – prémium szalonlánc](https://haszno.com/hu/allasok/kulso/738160) – Székesfehérvár · **71**
+- [Tapasztalt fodrászok Dániába – prémium szalonlánc](https://haszno.com/hu/allasok/kulso/738160) – Székesfehérvár · **73**
 
 ## Fejer Megyei Katasztrofavedelmi Igazgatosag (1)
 
@@ -121,15 +120,15 @@ Haszno Score: **75**/100
 
 ## Grafton Recruitment (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Főépítésvezető](https://haszno.com/hu/allasok/kulso/794299) – Székesfehérvár · **77**
+- [Főépítésvezető](https://haszno.com/hu/allasok/kulso/794299) – Székesfehérvár · **75**
 
 ## GRUNDFOS (1)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Electrical Technician](https://haszno.com/hu/allasok/kulso/812680) – Székesfehérvár · **78**
+- [Electrical Technician](https://haszno.com/hu/allasok/kulso/812680) – Székesfehérvár · **80**
 
 ## Grundfos Pumps (1)
 
@@ -146,12 +145,12 @@ Haszno Score: **76**/100
 
 ## Howmet Aerospace (4)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [DuraBright lab technician](https://haszno.com/hu/allasok/kulso/812678) – Székesfehérvár · **80**
-- [Folyamatfelelős](https://haszno.com/hu/allasok/kulso/745762) – Székesfehérvár · **75**
-- [Gépjárműszerelő](https://haszno.com/hu/allasok/kulso/694406) – Székesfehérvár · **68**
-- [Vízműkezelő](https://haszno.com/hu/allasok/kulso/620215) – Székesfehérvár · **71**
+- [DuraBright lab technician](https://haszno.com/hu/allasok/kulso/812678) – Székesfehérvár · **78**
+- [Folyamatfelelős](https://haszno.com/hu/allasok/kulso/745762) – Székesfehérvár · **73**
+- [Gépjárműszerelő](https://haszno.com/hu/allasok/kulso/694406) – Székesfehérvár · **66**
+- [Vízműkezelő](https://haszno.com/hu/allasok/kulso/620215) – Székesfehérvár · **69**
 
 ## Howmet Kofem Kft. Kerektermekgyar (2)
 
@@ -240,9 +239,9 @@ Haszno Score: **80**/100
 
 ## Mav Palyamukodtetesi Zrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **81**/100
 
-- [Fegyveres biztonsági őr](https://haszno.com/hu/allasok/kulso/641763) – Székesfehérvár · **78**
+- [Fegyveres biztonsági őr](https://haszno.com/hu/allasok/kulso/641763) – Székesfehérvár · **81**
 
 ## Mbh Bank Nyrt. (1)
 
@@ -299,9 +298,9 @@ Haszno Score: **88**/100
 
 ## Ozon Kft. (1)
 
-Haszno Score: **84**/100
+Haszno Score: **78**/100
 
-- [EHS mérnök](https://haszno.com/hu/allasok/kulso/678600) – Székesfehérvár · **84**
+- [EHS mérnök](https://haszno.com/hu/allasok/kulso/678600) – Székesfehérvár · **78**
 
 ## Pannon Work Iskolaszövetkezet (1)
 
@@ -356,9 +355,9 @@ Haszno Score: **83**/100
 
 ## Supratec Membrane Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Üzemi gépkezelő](https://haszno.com/hu/allasok/kulso/678681) – Székesfehérvár · **76**
+- [Üzemi gépkezelő](https://haszno.com/hu/allasok/kulso/678681) – Székesfehérvár · **78**
 
 ## Teya (2)
 

@@ -32,9 +32,9 @@ Haszno Score: **77**/100
 
 ## Lpp Hungary Kft. (1)
 
-Haszno Score: **85**/100
+Haszno Score: **88**/100
 
-- [Eladó Békéscsaba SINSAY (teljes munkaidő)](https://haszno.com/hu/allasok/kulso/823395) – Békéscsaba · **85**
+- [Eladó Békéscsaba SINSAY (teljes munkaidő)](https://haszno.com/hu/allasok/kulso/823395) – Békéscsaba · **88**
 
 ## Mbh Bank Nyrt. (1)
 

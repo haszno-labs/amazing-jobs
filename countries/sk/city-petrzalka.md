@@ -277,9 +277,9 @@ Haszno Score: **74**/100
 
 ## KRAVKY, s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
-- [Recepčná/ý / asistent/ka vo fitness prevádzke](https://haszno.com/hu/allasok/kulso/574874) – Technopol II, Kutlíkova, Petržalka · **77**
+- [Recepčná/ý / asistent/ka vo fitness prevádzke](https://haszno.com/hu/allasok/kulso/574874) – Technopol II, Kutlíkova, Petržalka · **74**
 
 ## Leberfinger s. r. o. (1)
 
@@ -481,9 +481,9 @@ Haszno Score: **59**/100
 
 ## Starbucks (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Kaviareň STARBUCKS Bratislava Aupark hľadá nových Baristov a Vedúcich zmeny!](https://haszno.com/hu/allasok/kulso/791222) – Aupark, Einsteinova, Petržalka · **78**
+- [Kaviareň STARBUCKS Bratislava Aupark hľadá nových Baristov a Vedúcich zmeny!](https://haszno.com/hu/allasok/kulso/791222) – Aupark, Einsteinova, Petržalka · **76**
 
 ## Stonadent spol. s r. o. (1)
 

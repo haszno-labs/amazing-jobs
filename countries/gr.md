@@ -1,18 +1,19 @@
 # Greece – Görögország
 
-29 open jobs · 19 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+30 open jobs · 19 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Customer Engineer (Greek speaking)](https://haszno.com/hu/allasok/kulso/845799) – Open – Greece · **77** · 🆕
+- [Performance Marketer (Remote - Greece)](https://haszno.com/hu/allasok/kulso/847180) – EverAI – Greece · remote · **85** · 🆕
 
 ## Accenture Greece (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [AI Value Engineering Analyst](https://haszno.com/hu/allasok/kulso/677983) – Athens, Attiki, Greece · **66**
+- [AI Value Engineering Analyst](https://haszno.com/hu/allasok/kulso/677983) – Athens, Attiki, Greece · **68**
 
 ## Ajax Systems (1)
 
@@ -22,9 +23,9 @@ Haszno Score: **82**/100
 
 ## Brazino777 (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Head of Sales (iGaming)](https://haszno.com/hu/allasok/kulso/680174) – Greece · **66**
+- [Head of Sales (iGaming)](https://haszno.com/hu/allasok/kulso/680174) – Greece · **68**
 
 ## Capture One (2)
 
@@ -46,10 +47,11 @@ Haszno Score: **77**/100
 
 - [AI Engineer \| NLP &amp; Large Language Models Specialist](https://haszno.com/hu/allasok/kulso/788154) – Salonica, Central Macedonia, Greece · **77**
 
-## EverAI (1)
+## EverAI (2)
 
-Haszno Score: **78**/100
+Haszno Score: **82**/100
 
+- [Performance Marketer (Remote - Greece)](https://haszno.com/hu/allasok/kulso/847180) – Greece · remote · **85** · 🆕
 - [LLM Engineer — Post-Training (Remote - Greece)](https://haszno.com/hu/allasok/kulso/591156) – Greece · remote · **78**
 
 ## iKnowHow S.A. (2)
@@ -61,11 +63,11 @@ Haszno Score: **68**/100
 
 ## Keyvoto (3)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Front-End Developer (Remote/Mid-Senior Level/Angular)](https://haszno.com/hu/allasok/kulso/689694) – Greece · **66**
-- [Front-End Developer (Remote/Senior Level/Angular)](https://haszno.com/hu/allasok/kulso/680053) – Greece · **66**
-- [.Net Developer (Remote/Senior Level)](https://haszno.com/hu/allasok/kulso/680005) – Greece · **66**
+- [Front-End Developer (Remote/Mid-Senior Level/Angular)](https://haszno.com/hu/allasok/kulso/689694) – Greece · **68**
+- [Front-End Developer (Remote/Senior Level/Angular)](https://haszno.com/hu/allasok/kulso/680053) – Greece · **68**
+- [.Net Developer (Remote/Senior Level)](https://haszno.com/hu/allasok/kulso/680005) – Greece · **68**
 
 ## Lifted (an Upwork Company) (2)
 

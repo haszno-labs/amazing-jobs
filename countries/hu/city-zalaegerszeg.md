@@ -10,9 +10,9 @@
 
 ## Anton Paar (1)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [CNC Machinist (m/f/d)](https://haszno.com/hu/allasok/kulso/693669) – Zalaegerszeg · **70**
+- [CNC Machinist (m/f/d)](https://haszno.com/hu/allasok/kulso/693669) – Zalaegerszeg · **72**
 
 ## Architect Dent Kereskedelmi és Szolgáltató Kft. (1)
 
@@ -22,15 +22,15 @@ Haszno Score: **78**/100
 
 ## Biofilter Zrt. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Rakodó/Telephelyi anyagmozgató (Zalaegerszeg)](https://haszno.com/hu/allasok/kulso/678680) – Zalaegerszeg · **76**
+- [Rakodó/Telephelyi anyagmozgató (Zalaegerszeg)](https://haszno.com/hu/allasok/kulso/678680) – Zalaegerszeg · **78**
 
 ## Elastic Packaging Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Pénzügyi és számviteli ügyintéző](https://haszno.com/hu/allasok/kulso/678688) – Zalaegerszeg · **76**
+- [Pénzügyi és számviteli ügyintéző](https://haszno.com/hu/allasok/kulso/678688) – Zalaegerszeg · **78**
 
 ## Euroleasing Zrt. (1)
 

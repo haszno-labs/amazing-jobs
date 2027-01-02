@@ -89,9 +89,9 @@ Haszno Score: **65**/100
 
 ## Job Mobz (1)
 
-Haszno Score: **68**/100
+Haszno Score: **65**/100
 
-- [Customer Success Associate](https://haszno.com/hu/allasok/kulso/657524) – South Africa · **68**
+- [Customer Success Associate](https://haszno.com/hu/allasok/kulso/657524) – South Africa · **65**
 
 ## Mediboost (1)
 
@@ -137,7 +137,7 @@ Haszno Score: **74**/100
 - [Pharmacy Technician](https://haszno.com/hu/allasok/kulso/793645) – South Africa · **75**
 - [Medical Scheduler](https://haszno.com/hu/allasok/kulso/788568) – South Africa · **75**
 - [Quality Assurance Specialist](https://haszno.com/hu/allasok/kulso/763043) – South Africa · **70**
-- [Junior Recruiter](https://haszno.com/hu/allasok/kulso/697257) – South Africa · **70**
+- [Junior Recruiter](https://haszno.com/hu/allasok/kulso/697257) – South Africa · **68**
 
 ## SupportYourApp (1)
 

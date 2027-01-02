@@ -76,7 +76,7 @@ Haszno Score: **74**/100
 - [Product Engineer - AI Finance](https://haszno.com/hu/allasok/kulso/822548) – Austria · **80**
 - [Technical Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822542) – Austria · **80**
 - [Product Owner, Technical - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822531) – Austria · **80**
-- [Android Developer](https://haszno.com/hu/allasok/kulso/683787) – Austria · remote · **74**
+- [Android Developer](https://haszno.com/hu/allasok/kulso/683787) – Austria · remote · **69**
 - [Mobile Application Developer](https://haszno.com/hu/allasok/kulso/674879) – Austria · remote · **69**
 - [Android Developer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/533175) – Austria · remote · **69**
 - [Applied AI Engineer](https://haszno.com/hu/allasok/kulso/533169) – Austria · remote · **69**
@@ -91,10 +91,10 @@ Haszno Score: **68**/100
 
 ## COSMO CONSULT (2)
 
-Haszno Score: **65**/100
+Haszno Score: **67**/100
 
-- [Data Security Analyst (all genders welcome)](https://haszno.com/hu/allasok/kulso/694246) – Traun, Upper Austria, Austria · **65**
-- [Data Security Analyst (all genders welcome)](https://haszno.com/hu/allasok/kulso/694245) – Wiener Neustadt, Lower Austria, Austria · **65**
+- [Data Security Analyst (all genders welcome)](https://haszno.com/hu/allasok/kulso/694246) – Traun, Upper Austria, Austria · **67**
+- [Data Security Analyst (all genders welcome)](https://haszno.com/hu/allasok/kulso/694245) – Wiener Neustadt, Lower Austria, Austria · **67**
 
 ## Dedalus (1)
 
@@ -110,9 +110,9 @@ Haszno Score: **75**/100
 
 ## ENGEL Österreich - Wir sind ENGEL (1)
 
-Haszno Score: **64**/100
+Haszno Score: **66**/100
 
-- [Software Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/677986) – Rankweil, Vorarlberg, Austria · **64**
+- [Software Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/677986) – Rankweil, Vorarlberg, Austria · **66**
 
 ## Erste Group (43)
 
@@ -229,9 +229,9 @@ Haszno Score: **76**/100
 
 ## Helvetia Insurance Austria (1)
 
-Haszno Score: **62**/100
+Haszno Score: **64**/100
 
-- [AI Engineer (w/m/d).](https://haszno.com/hu/allasok/kulso/682457) – Vienna, Austria · **62**
+- [AI Engineer (w/m/d).](https://haszno.com/hu/allasok/kulso/682457) – Vienna, Austria · **64**
 
 ## Ing. Petra Hugecová (1)
 

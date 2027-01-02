@@ -1,6 +1,6 @@
 # United Arab Emirates – Egyesült Arab Emírségek
 
-36 open jobs · 31 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
+35 open jobs · 30 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -20,9 +20,9 @@ Haszno Score: **70**/100
 
 ## AE Studio (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Forward Deployed Engineer - Curveglass](https://haszno.com/hu/allasok/kulso/706495) – United Arab Emirates · remote · **73**
+- [Forward Deployed Engineer - Curveglass](https://haszno.com/hu/allasok/kulso/706495) – United Arab Emirates · remote · **68**
 
 ## Bain &amp; Company (1)
 
@@ -32,9 +32,9 @@ Haszno Score: **71**/100
 
 ## Binance (1)
 
-Haszno Score: **84**/100
+Haszno Score: **79**/100
 
-- [Executive Administrative Assistant](https://haszno.com/hu/allasok/kulso/766372) – United Arab Emirates · remote · **84**
+- [Executive Administrative Assistant](https://haszno.com/hu/allasok/kulso/766372) – United Arab Emirates · remote · **79**
 
 ## BlackStone eIT (1)
 
@@ -105,12 +105,6 @@ Haszno Score: **69**/100
 Haszno Score: **66**/100
 
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/664510) – Dubai, United Arab Emirates · **66**
-
-## DataRobot (1)
-
-Haszno Score: **66**/100
-
-- [Principal AI Engineer](https://haszno.com/hu/allasok/kulso/593772) – Dubai, United Arab Emirates · **66**
 
 ## dell (1)
 

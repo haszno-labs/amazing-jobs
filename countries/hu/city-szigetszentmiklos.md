@@ -64,9 +64,9 @@ Haszno Score: **84**/100
 
 ## Pex Automotive Systems Kft. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Termelési PLC technikus](https://haszno.com/hu/allasok/kulso/678599) – Szigetszentmiklós · **71**
+- [Termelési PLC technikus](https://haszno.com/hu/allasok/kulso/678599) – Szigetszentmiklós · **73**
 
 ## Sport Hungary Kft. (1)
 

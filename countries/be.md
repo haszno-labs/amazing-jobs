@@ -58,9 +58,9 @@ Haszno Score: **73**/100
 
 ## Axon (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Technical Account Manager - C-UAS](https://haszno.com/hu/allasok/kulso/683796) – Belgium · remote · **78**
+- [Technical Account Manager - C-UAS](https://haszno.com/hu/allasok/kulso/683796) – Belgium · remote · **73**
 
 ## Car Specialist, s. r. o. (2)
 
@@ -272,9 +272,9 @@ Haszno Score: **69**/100
 
 ## Regnology (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Senior Presales Consultant - RFH](https://haszno.com/hu/allasok/kulso/679989) – Belgium · **70**
+- [Senior Presales Consultant - RFH](https://haszno.com/hu/allasok/kulso/679989) – Belgium · **68**
 
 ## RMT Labs (11)
 
@@ -424,9 +424,9 @@ Haszno Score: **74**/100
 
 ## Veeam Software (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Senior Systems Engineer Belgium &amp; Luxembourg](https://haszno.com/hu/allasok/kulso/683781) – Belgium · remote · **78**
+- [Senior Systems Engineer Belgium &amp; Luxembourg](https://haszno.com/hu/allasok/kulso/683781) – Belgium · remote · **73**
 
 ## Veolia (1)
 

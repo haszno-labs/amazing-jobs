@@ -27,10 +27,10 @@ Haszno Score: **66**/100
 
 ## Občianske združenie Barlička (2)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Opatrovateľ, opatrovateľka](https://haszno.com/hu/allasok/kulso/584418) – Hlavná 56, Veľký Šariš · **71**
-- [Zdravotná sestra so špecializáciou](https://haszno.com/hu/allasok/kulso/581873) – Hlavná 56, Veľký Šariš · **67**
+- [Opatrovateľ, opatrovateľka](https://haszno.com/hu/allasok/kulso/584418) – Hlavná 56, Veľký Šariš · **69**
+- [Zdravotná sestra so špecializáciou](https://haszno.com/hu/allasok/kulso/581873) – Hlavná 56, Veľký Šariš · **65**
 
 ## Plzeňský Prazdroj Slovensko, a.s. (2)
 

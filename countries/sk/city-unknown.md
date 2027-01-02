@@ -121,12 +121,11 @@ Haszno Score: **74**/100
 
 - [C++ Software Engineer](https://haszno.com/hu/allasok/kulso/575760) – Remote work · **74**
 
-## Axelera AI (2)
+## Axelera AI (1)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
 - [Technical Sales Development Representative - EMEA](https://haszno.com/hu/allasok/kulso/682985) – Slovakia · remote · **73**
-- [Field Application Engineer AI-Infrastructure (EMEA)](https://haszno.com/hu/allasok/kulso/635843) – Slovakia · remote · **66**
 
 ## AYMO s.r.o. (1)
 
@@ -573,9 +572,9 @@ Haszno Score: **65**/100
 
 ## Grow2FIT (1)
 
-Haszno Score: **65**/100
+Haszno Score: **67**/100
 
-- [Jira / Confluence Cloud Administrator](https://haszno.com/hu/allasok/kulso/680277) – Slovakia · remote · **65**
+- [Jira / Confluence Cloud Administrator](https://haszno.com/hu/allasok/kulso/680277) – Slovakia · remote · **67**
 
 ## HALO reality s. r. o. (3)
 
@@ -593,15 +592,15 @@ Haszno Score: **79**/100
 
 ## Hengstler, s.r.o. (1)
 
-Haszno Score: **88**/100
+Haszno Score: **86**/100
 
-- [Payroll Analyst](https://haszno.com/hu/allasok/kulso/608867) – Remote work · **88**
+- [Payroll Analyst](https://haszno.com/hu/allasok/kulso/608867) – Remote work · **86**
 
 ## HENNLICH s.r.o. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Obchodno technický zástupca / Obchodno technická zástupkyňa](https://haszno.com/hu/allasok/kulso/683027) – Slovakia · **69**
+- [Obchodno technický zástupca / Obchodno technická zástupkyňa](https://haszno.com/hu/allasok/kulso/683027) – Slovakia · **71**
 
 ## HESTA, spol. s r.o. (1)
 
@@ -1089,12 +1088,6 @@ Haszno Score: **73**/100
 
 - [Head of AI Strategy &amp; Adoption](https://haszno.com/hu/allasok/kulso/549534) – Slovakia · remote · **73**
 
-## Productive Playhouse (1)
-
-Haszno Score: **73**/100
-
-- [Bilingual Project Contributor (Slovak / English)](https://haszno.com/hu/allasok/kulso/571504) – Slovakia · remote · **73**
-
 ## PROPLUSCO spol. s r. o. (1)
 
 Haszno Score: **68**/100
@@ -1169,9 +1162,9 @@ Haszno Score: **78**/100
 
 ## ROTHLEHNER pracovné plošiny s.r.o. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **68**/100
 
-- [Servisný technik/servisná technička, elektrotechnik/elektrotechnička](https://haszno.com/hu/allasok/kulso/565167) – Slovakia · **71**
+- [Servisný technik/servisná technička, elektrotechnik/elektrotechnička](https://haszno.com/hu/allasok/kulso/565167) – Slovakia · **68**
 
 ## RWS Group (1)
 

@@ -47,9 +47,9 @@ Haszno Score: **70**/100
 
 ## Trend Butor Studio Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Bútortervező (gyártáselőkészítő)](https://haszno.com/hu/allasok/kulso/687537) – Törökbálint · **76**
+- [Bútortervező (gyártáselőkészítő)](https://haszno.com/hu/allasok/kulso/687537) – Törökbálint · **78**
 
 ## WHC Diák Iskolaszövetkezet (1)
 

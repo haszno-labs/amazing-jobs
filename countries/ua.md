@@ -1,19 +1,20 @@
 # Ukraine – Ukrajna
 
-20 open jobs · 15 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+21 open jobs · 15 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Performance Marketer (Remote - Ukraine)](https://haszno.com/hu/allasok/kulso/847179) – EverAI – Ukraine · remote · **85** · 🆕
 - [Prompt Engineering / Mentor for Vibe Coding Implementation (Part-Time)](https://haszno.com/hu/allasok/kulso/840570) – Langate – Ukraine · **70** · 🆕
 - [Senior Product Designer](https://haszno.com/hu/allasok/kulso/836362) – Reface – Ukraine · **70** · 🆕
 
 ## Alcor (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Junior/Middle Linkbuilder](https://haszno.com/hu/allasok/kulso/675633) – Ukraine · **63**
+- [Junior/Middle Linkbuilder](https://haszno.com/hu/allasok/kulso/675633) – Ukraine · **65**
 
 ## Belkins (1)
 
@@ -28,10 +29,11 @@ Haszno Score: **77**/100
 - [Asset/Graphic Designer](https://haszno.com/hu/allasok/kulso/802515) – Ukraine · **77**
 - [Support Engineer (Unique)](https://haszno.com/hu/allasok/kulso/782882) – Ukraine · **77**
 
-## EverAI (1)
+## EverAI (2)
 
-Haszno Score: **78**/100
+Haszno Score: **82**/100
 
+- [Performance Marketer (Remote - Ukraine)](https://haszno.com/hu/allasok/kulso/847179) – Ukraine · remote · **85** · 🆕
 - [LLM Engineer — Post-Training (Remote - Ukraine)](https://haszno.com/hu/allasok/kulso/591162) – Ukraine · remote · **78**
 
 ## GT (1)
@@ -80,9 +82,9 @@ Haszno Score: **82**/100
 
 ## PwC Ukraine (1)
 
-Haszno Score: **64**/100
+Haszno Score: **66**/100
 
-- [Senior AI Agent Engineer](https://haszno.com/hu/allasok/kulso/696518) – Lviv, Ukraine · **64**
+- [Senior AI Agent Engineer](https://haszno.com/hu/allasok/kulso/696518) – Lviv, Ukraine · **66**
 
 ## Reface (1)
 

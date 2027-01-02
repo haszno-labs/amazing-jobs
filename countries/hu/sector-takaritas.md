@@ -94,9 +94,9 @@ Haszno Score: **75**/100
 
 ## Dome Facility Services Kft. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [Információs és parkolóirodai munkatárs](https://haszno.com/hu/allasok/kulso/678700) – Budapest · **74**
+- [Információs és parkolóirodai munkatárs](https://haszno.com/hu/allasok/kulso/678700) – Budapest · **76**
 
 ## Elmu Halozati Eloszto Kft. (1)
 
@@ -144,9 +144,9 @@ Haszno Score: **85**/100
 
 ## Mav Palyamukodtetesi Zrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **81**/100
 
-- [Fegyveres biztonsági őr](https://haszno.com/hu/allasok/kulso/641763) – Székesfehérvár · **78**
+- [Fegyveres biztonsági őr](https://haszno.com/hu/allasok/kulso/641763) – Székesfehérvár · **81**
 
 ## Mind-Diák Iskolaszövetkezet (1)
 

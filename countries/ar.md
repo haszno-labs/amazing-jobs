@@ -1,14 +1,14 @@
 # Argentina – Argentína
 
-71 open jobs · 53 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
+72 open jobs · 53 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Head of Sales, Pampas](https://haszno.com/hu/allasok/kulso/847453) – Halter – Argentina · remote · **78** · 🆕
 - [Marketing Lead - B2B SaaS Content &amp; Growth Manager](https://haszno.com/hu/allasok/kulso/836322) – Listo – Argentina · **70** · 🆕
 - [Customer Support Manager - Mendoza](https://haszno.com/hu/allasok/kulso/836390) – Motorola Solutions – Argentina · **77** · 🆕
-- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/833577) – BigID – Argentina · remote · **76** · 🆕
 
 ## AgileEngine (1)
 
@@ -18,9 +18,9 @@ Haszno Score: **77**/100
 
 ## Allata (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Product Owner](https://haszno.com/hu/allasok/kulso/689666) – Argentina · **63**
+- [Product Owner](https://haszno.com/hu/allasok/kulso/689666) – Argentina · **65**
 
 ## Anyone AI (2)
 
@@ -45,7 +45,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **76**/100
 
-- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/833577) – Argentina · remote · **76** · 🆕
+- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/833577) – Argentina · remote · **76**
 
 ## Bolder Apps (1)
 
@@ -128,15 +128,16 @@ Haszno Score: **68**/100
 - [Call Center - Atención al cliente Zona Norte - PARA CAMPAÑA DE ELECTRODOMESTICOS](https://haszno.com/hu/allasok/kulso/742937) – Argentina · **68**
 - [Generalista RRHH guardia / Tucumán](https://haszno.com/hu/allasok/kulso/738488) – Argentina · **68**
 
-## Halter (5)
+## Halter (6)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
+- [Head of Sales, Pampas](https://haszno.com/hu/allasok/kulso/847453) – Argentina · remote · **78** · 🆕
 - [Regional Sales Manager (Sur)](https://haszno.com/hu/allasok/kulso/670304) – Argentina · remote · **69**
-- [Head of Sales, Buenos Aires](https://haszno.com/hu/allasok/kulso/602367) – Argentina · remote · **71**
-- [Head of Sales, Grand Chaco North](https://haszno.com/hu/allasok/kulso/602365) – Argentina · remote · **71**
-- [Head of Sales, Central Argentina](https://haszno.com/hu/allasok/kulso/602364) – Argentina · remote · **71**
-- [Head of Sales, Mesopotamia](https://haszno.com/hu/allasok/kulso/602363) – Argentina · remote · **71**
+- [Head of Sales, Buenos Aires](https://haszno.com/hu/allasok/kulso/602367) – Argentina · remote · **66**
+- [Head of Sales, Grand Chaco North](https://haszno.com/hu/allasok/kulso/602365) – Argentina · remote · **66**
+- [Head of Sales, Central Argentina](https://haszno.com/hu/allasok/kulso/602364) – Argentina · remote · **66**
+- [Head of Sales, Mesopotamia](https://haszno.com/hu/allasok/kulso/602363) – Argentina · remote · **66**
 
 ## Hello Sunshine Travels (1)
 
@@ -177,12 +178,12 @@ Haszno Score: **75**/100
 
 ## Mindrift (4)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/808340) – Argentina · **77**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/808175) – Argentina · **77**
-- [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/697293) – Argentina · **72**
-- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/697286) – Argentina · **72**
+- [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/697293) – Argentina · **70**
+- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/697286) – Argentina · **70**
 
 ## Mize (1)
 
@@ -216,9 +217,9 @@ Haszno Score: **65**/100
 
 ## RAB2B (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Copy of Media Performance Analyst](https://haszno.com/hu/allasok/kulso/684568) – Argentina · **66**
+- [Copy of Media Performance Analyst](https://haszno.com/hu/allasok/kulso/684568) – Argentina · **68**
 
 ## Relm Insurance (1)
 
@@ -234,10 +235,10 @@ Haszno Score: **70**/100
 
 ## Softtek (2)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [Desarrollador Full Stack Mobile + Azure SR](https://haszno.com/hu/allasok/kulso/782936) – Argentina · **77**
-- [Desarrollador Java/Quarkus Junior](https://haszno.com/hu/allasok/kulso/666349) – Argentina · **70**
+- [Desarrollador Full Stack Mobile + Azure SR](https://haszno.com/hu/allasok/kulso/782936) – Argentina · **75**
+- [Desarrollador Java/Quarkus Junior](https://haszno.com/hu/allasok/kulso/666349) – Argentina · **68**
 
 ## Sovos (1)
 
@@ -253,9 +254,9 @@ Haszno Score: **78**/100
 
 ## Stefanini (1)
 
-Haszno Score: **72**/100
+Haszno Score: **68**/100
 
-- [Ingeniero de IA Aplicada y Automatización Semi senior avanzado / Senior](https://haszno.com/hu/allasok/kulso/767363) – Argentina · **72**
+- [Ingeniero de IA Aplicada y Automatización Semi senior avanzado / Senior](https://haszno.com/hu/allasok/kulso/767363) – Argentina · **68**
 
 ## Superside (1)
 
@@ -305,9 +306,9 @@ Haszno Score: **73**/100
 
 ## Tort Experts (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Data Analyst](https://haszno.com/hu/allasok/kulso/680044) – Argentina · **63**
+- [Data Analyst](https://haszno.com/hu/allasok/kulso/680044) – Argentina · **65**
 
 ## TransPerfect (1)
 
@@ -341,7 +342,7 @@ Haszno Score: **70**/100
 
 ## Zulay Kitchen (2)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [E-Commerce Graphic Designer](https://haszno.com/hu/allasok/kulso/793688) – Argentina · **75**
-- [Customer Service Representative](https://haszno.com/hu/allasok/kulso/793603) – Argentina · **75**
+- [E-Commerce Graphic Designer](https://haszno.com/hu/allasok/kulso/793688) – Argentina · **77**
+- [Customer Service Representative](https://haszno.com/hu/allasok/kulso/793603) – Argentina · **77**

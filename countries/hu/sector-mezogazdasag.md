@@ -70,9 +70,9 @@ Haszno Score: **81**/100
 
 ## Le Sorelle Kereskedelmi és Szolgáltató Bt. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **65**/100
 
-- [Patikus](https://haszno.com/hu/allasok/kulso/687540) – Hungary · **68**
+- [Patikus](https://haszno.com/hu/allasok/kulso/687540) – Hungary · **65**
 
 ## Lidea Hungary Kft. (1)
 
@@ -140,9 +140,9 @@ Haszno Score: **80**/100
 
 ## Tranzit Ker Zrt. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **79**/100
 
-- [Állattenyésztő mérnök](https://haszno.com/hu/allasok/kulso/629742) – Debrecen · **76**
+- [Állattenyésztő mérnök](https://haszno.com/hu/allasok/kulso/629742) – Debrecen · **79**
 
 ## Újbuda Prizma Közhasznú Nonprofit Kft. (1)
 

@@ -272,9 +272,9 @@ Haszno Score: **77**/100
 
 ## Hengstler, s.r.o. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [Senior Logistics Specialist](https://haszno.com/hu/allasok/kulso/575068) – Weinova, Pradiareň, Kežmarok · **83**
+- [Senior Logistics Specialist](https://haszno.com/hu/allasok/kulso/575068) – Weinova, Pradiareň, Kežmarok · **81**
 
 ## HENKEL SLOVENSKO, spol. s r.o. (2)
 
@@ -551,9 +551,9 @@ Haszno Score: **71**/100
 
 ## SOITRON, s.r.o. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [Procurement Operations Specialist](https://haszno.com/hu/allasok/kulso/582228) – Bratislava · **83**
+- [Procurement Operations Specialist](https://haszno.com/hu/allasok/kulso/582228) – Bratislava · **81**
 
 ## SpedDKa s.r.o. (1)
 

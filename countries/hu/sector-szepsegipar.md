@@ -1,6 +1,6 @@
 # Beauty – Szépségipar · Hungary – Magyarország
 
-3 open jobs · 3 companies · Haszno Score 77/100
+3 open jobs · 3 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -12,9 +12,9 @@ Haszno Score: **73**/100
 
 ## EUTALENTS (1)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Senior Hairdressers for Denmark – Premium Salon Chain](https://haszno.com/hu/allasok/kulso/782091) – Győr · **78**
+- [Senior Hairdressers for Denmark – Premium Salon Chain](https://haszno.com/hu/allasok/kulso/782091) – Győr · **80**
 
 ## VICTUS&amp;T Kft (1)
 

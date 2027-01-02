@@ -1,11 +1,12 @@
 # Bulgaria – Bulgária
 
-953 open jobs · 378 companies · Haszno Score 59/100 · 🆕 3 new in 24 h
+954 open jobs · 379 companies · Haszno Score 59/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Performance Marketer (Remote - Bulgaria)](https://haszno.com/hu/allasok/kulso/847181) – EverAI – Bulgaria · remote · **85** · 🆕
 - [Software Engineer - Mobile iOS (Remote Eligible in Bulgaria)](https://haszno.com/hu/allasok/kulso/841999) – Smartsheet – Bulgaria · remote · **80** · 🆕
 - [Служители на кантар за камиони](https://haszno.com/hu/allasok/kulso/843570) – Еспол Секюрити Груп ООД – Търговище · **59** · 🆕
 - [Principal Harness Engineer](https://haszno.com/hu/allasok/kulso/836407) – FICO – Bulgaria · **77** · 🆕
@@ -18,11 +19,11 @@ Haszno Score: **56**/100
 
 ## Appfire (3)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Lead Product Marketing Manager](https://haszno.com/hu/allasok/kulso/766139) – Bulgaria · remote · **78**
 - [Senior Solution Engineer (Presales) - Atlassian Ecosystem](https://haszno.com/hu/allasok/kulso/737184) – Bulgaria · remote · **78**
-- [Senior Digital Marketing Specialist](https://haszno.com/hu/allasok/kulso/524888) – Bulgaria · remote · **73**
+- [Senior Digital Marketing Specialist](https://haszno.com/hu/allasok/kulso/524888) – Bulgaria · remote · **70**
 
 ## AR CONSULT&amp;PARTNERS Ltd (5)
 
@@ -178,6 +179,12 @@ Haszno Score: **60**/100
 
 - [USA Truck Dispatcher/Coordinator](https://haszno.com/hu/allasok/kulso/544248) – София · **60**
 
+## EverAI (1)
+
+Haszno Score: **85**/100
+
+- [Performance Marketer (Remote - Bulgaria)](https://haszno.com/hu/allasok/kulso/847181) – Bulgaria · remote · **85** · 🆕
+
 ## felmo Operations GmbH &amp; Co. KG (1)
 
 Haszno Score: **60**/100
@@ -270,7 +277,7 @@ Haszno Score: **74**/100
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/793717) – Bulgaria · **77**
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/738391) – Bulgaria · **72**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/707552) – Bulgaria · **72**
-- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/697265) – Bulgaria · **72**
+- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/697265) – Bulgaria · **70**
 
 ## MV Reinigungsservice GmbH (1)
 
@@ -321,11 +328,11 @@ Haszno Score: **64**/100
 
 ## Smartsheet (4)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
 - [Software Engineer - Mobile iOS (Remote Eligible in Bulgaria)](https://haszno.com/hu/allasok/kulso/841999) – Bulgaria · remote · **80** · 🆕
 - [DevOps Engineer, Edge and Developer Experience (Remote Eligible in Bulgaria)](https://haszno.com/hu/allasok/kulso/706235) – Bulgaria · remote · **78**
-- [Product Readiness Manager (Remote eligible in Bulgaria)](https://haszno.com/hu/allasok/kulso/674875) – Bulgaria · remote · **76**
+- [Product Readiness Manager (Remote eligible in Bulgaria)](https://haszno.com/hu/allasok/kulso/674875) – Bulgaria · remote · **71**
 - [Manager, Engineering (Remote Eligible in Bulgaria)](https://haszno.com/hu/allasok/kulso/516727) – Bulgaria · remote · **68**
 
 ## SoftwareOne (1)
@@ -2529,11 +2536,11 @@ Haszno Score: **56**/100
 
 ## Столична община (3)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
-- [Началник на отдел](https://haszno.com/hu/allasok/kulso/580000) – София · **64**
-- [Директор на „Център за подкрепа на личностно развитие КОК-София“](https://haszno.com/hu/allasok/kulso/544254) – София · **51**
-- [Главен експерт](https://haszno.com/hu/allasok/kulso/543171) – София · **61**
+- [Началник на отдел](https://haszno.com/hu/allasok/kulso/580000) – София · **62**
+- [Директор на „Център за подкрепа на личностно развитие КОК-София“](https://haszno.com/hu/allasok/kulso/544254) – София · **49**
+- [Главен експерт](https://haszno.com/hu/allasok/kulso/543171) – София · **59**
 
 ## СТОЛИЧНА ОБЩИНА РАЙОН СЛАТИНА (1)
 

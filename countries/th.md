@@ -1,14 +1,13 @@
 # Thailand – Thaiföld
 
-33 open jobs · 16 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
+33 open jobs · 16 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Chinese Mandarin Consecutive Interpreter](https://haszno.com/hu/allasok/kulso/845737) – Reviver Global – Thailand · **75** · 🆕
 - [Project Manager Digital - German speaking (m/w/x \| Bangkok / Remote)](https://haszno.com/hu/allasok/kulso/836289) – Useware Systems GmbH – Thailand · **78** · 🆕
-- [Security Project Engineer - Data Centres](https://haszno.com/hu/allasok/kulso/831845) – JLL – Thailand · **77** · 🆕
 
 ## AIA Thailand (1)
 
@@ -18,9 +17,9 @@ Haszno Score: **73**/100
 
 ## Binance (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Marketing Manager (Thailand)](https://haszno.com/hu/allasok/kulso/766369) – Thailand · remote · **80**
+- [Marketing Manager (Thailand)](https://haszno.com/hu/allasok/kulso/766369) – Thailand · remote · **75**
 
 ## Bjak (15)
 
@@ -72,7 +71,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **77**/100
 
-- [Security Project Engineer - Data Centres](https://haszno.com/hu/allasok/kulso/831845) – Thailand · **77** · 🆕
+- [Security Project Engineer - Data Centres](https://haszno.com/hu/allasok/kulso/831845) – Thailand · **77**
 
 ## NOUS AI, Inc. (1)
 

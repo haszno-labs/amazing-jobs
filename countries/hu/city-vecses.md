@@ -46,9 +46,9 @@ Haszno Score: **72**/100
 
 ## Cityfood Magyarország Kft. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Telefonos ügyfélszolgálati munkatárs](https://haszno.com/hu/allasok/kulso/678707) – Vecsés · **71**
+- [Telefonos ügyfélszolgálati munkatárs](https://haszno.com/hu/allasok/kulso/678707) – Vecsés · **73**
 
 ## Dynamit Nobel Defence Hungary Zrt. (1)
 

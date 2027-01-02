@@ -66,9 +66,9 @@ Haszno Score: **70**/100
 
 ## Cyber System (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Medical Coder](https://haszno.com/hu/allasok/kulso/685107) – Lahore District, Punjab, Pakistan · **66**
+- [Medical Coder](https://haszno.com/hu/allasok/kulso/685107) – Lahore District, Punjab, Pakistan · **68**
 
 ## Founder Institute (1)
 
@@ -78,10 +78,10 @@ Haszno Score: **65**/100
 
 ## HR Ways (2)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [International Sales Representative - Remote from Pakistan \| Salary in PKR](https://haszno.com/hu/allasok/kulso/793620) – Pakistan · **75**
-- [Statistical Inventory Reconciliation (SIR) Analyst Remote from Pakistan \| USD Sa](https://haszno.com/hu/allasok/kulso/777952) – Pakistan · **75**
+- [International Sales Representative - Remote from Pakistan \| Salary in PKR](https://haszno.com/hu/allasok/kulso/793620) – Pakistan · **73**
+- [Statistical Inventory Reconciliation (SIR) Analyst Remote from Pakistan \| USD Sa](https://haszno.com/hu/allasok/kulso/777952) – Pakistan · **73**
 
 ## Huzzle (1)
 

@@ -1,6 +1,6 @@
 # Denmark – Dánia
 
-8 open jobs · 8 companies · Haszno Score 69/100
+8 open jobs · 8 companies · Haszno Score 68/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -18,9 +18,9 @@ Haszno Score: **77**/100
 
 ## Databricks (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Strategic Account Executive, Life Science](https://haszno.com/hu/allasok/kulso/679343) – Denmark · remote · **78**
+- [Strategic Account Executive, Life Science](https://haszno.com/hu/allasok/kulso/679343) – Denmark · remote · **73**
 
 ## If Insurance (1)
 
@@ -36,9 +36,9 @@ Haszno Score: **64**/100
 
 ## MegaGroup Tradeholding B.V. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **65**/100
 
-- [Account Manager – Norden \| Fokus på Sverige och Norge](https://haszno.com/hu/allasok/kulso/643377) – Denmark · **68**
+- [Account Manager – Norden \| Fokus på Sverige och Norge](https://haszno.com/hu/allasok/kulso/643377) – Denmark · **65**
 
 ## Rebuild (1)
 

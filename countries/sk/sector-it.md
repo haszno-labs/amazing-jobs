@@ -1,6 +1,6 @@
 # IT · Slovakia – Szlovákia
 
-537 open jobs · 250 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
+536 open jobs · 250 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -157,9 +157,9 @@ Haszno Score: **70**/100
 
 ## Be Lenka s.r.o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [BI Analyst (m/f/x) – Power BI &amp; MySQL](https://haszno.com/hu/allasok/kulso/581929) – Obchodná, Žilina-Vlčince · **75**
+- [BI Analyst (m/f/x) – Power BI &amp; MySQL](https://haszno.com/hu/allasok/kulso/581929) – Obchodná, Žilina-Vlčince · **73**
 
 ## BEGARD - Real Estate HR (1)
 
@@ -345,12 +345,11 @@ Haszno Score: **64**/100
 
 - [IT Špecialista / Správca IT](https://haszno.com/hu/allasok/kulso/587901) – Kutuzovova, Bratislava · **64**
 
-## Danfoss (2)
+## Danfoss (1)
 
-Haszno Score: **75**/100
+Haszno Score: **80**/100
 
 - [Senior Professional, OT &amp; IoT](https://haszno.com/hu/allasok/kulso/792445) – Považská Bystrica · **80**
-- [Service Specialist - Programmer](https://haszno.com/hu/allasok/kulso/635850) – Vrbové · **70**
 
 ## Datacomp s.r.o. (1)
 
@@ -429,9 +428,9 @@ Haszno Score: **72**/100
 
 ## DP World (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [WMS Super User - East (f/m)](https://haszno.com/hu/allasok/kulso/755360) – Nitra · **75**
+- [WMS Super User - East (f/m)](https://haszno.com/hu/allasok/kulso/755360) – Nitra · **73**
 
 ## DRB Dongil Rubber Belt Slovakia, s.r.o. (1)
 
@@ -1467,10 +1466,10 @@ Haszno Score: **65**/100
 
 ## SOITRON, s.r.o. (2)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
-- [Senior DevOps Developer (Kubernetes)](https://haszno.com/hu/allasok/kulso/624408) – Bratislava region · **88**
-- [Senior Java Developer](https://haszno.com/hu/allasok/kulso/588031) – Plynárenská 5, Bratislava · **75**
+- [Senior DevOps Developer (Kubernetes)](https://haszno.com/hu/allasok/kulso/624408) – Bratislava region · **86**
+- [Senior Java Developer](https://haszno.com/hu/allasok/kulso/588031) – Plynárenská 5, Bratislava · **73**
 
 ## Spin Master International B.V. (1)
 
@@ -1543,9 +1542,9 @@ Haszno Score: **73**/100
 
 ## SYNOT Games SK s. r. o. (1)
 
-Haszno Score: **62**/100
+Haszno Score: **59**/100
 
-- [QA Engineer – Client Portals](https://haszno.com/hu/allasok/kulso/594532) – Kalinčiakova, Bratislava · **62**
+- [QA Engineer – Client Portals](https://haszno.com/hu/allasok/kulso/594532) – Kalinčiakova, Bratislava · **59**
 
 ## Synpulse Slovakia s.r.o. (1)
 
@@ -1754,11 +1753,11 @@ Haszno Score: **58**/100
 
 ## Zebra Technologies Slovakia s.r.o. (3)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Robotics Software Developer](https://haszno.com/hu/allasok/kulso/812134) – Bratislava · **74**
-- [Embedded Linux Platform Engineer](https://haszno.com/hu/allasok/kulso/615952) – Bratislava · **72**
-- [Senior Network Engineer](https://haszno.com/hu/allasok/kulso/615951) – Bratislava · **72**
+- [Robotics Software Developer](https://haszno.com/hu/allasok/kulso/812134) – Bratislava · **72**
+- [Embedded Linux Platform Engineer](https://haszno.com/hu/allasok/kulso/615952) – Bratislava · **70**
+- [Senior Network Engineer](https://haszno.com/hu/allasok/kulso/615951) – Bratislava · **70**
 
 ## Železnice Slovenskej republiky (2)
 

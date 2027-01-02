@@ -1,6 +1,6 @@
 # Trnavský kraj · Slovakia – Szlovákia
 
-74 open jobs · 60 companies · Haszno Score 73/100
+74 open jobs · 60 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -242,9 +242,9 @@ Haszno Score: **70**/100
 
 ## MS Express s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **76**/100
 
-- [Vodič/ka na rozvoz zásielok pre Packetu – Trnava](https://haszno.com/hu/allasok/kulso/566250) – Trnavský kraj · **79**
+- [Vodič/ka na rozvoz zásielok pre Packetu – Trnava](https://haszno.com/hu/allasok/kulso/566250) – Trnavský kraj · **76**
 
 ## MST Trans s.r.o. (1)
 

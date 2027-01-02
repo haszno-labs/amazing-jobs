@@ -1,17 +1,16 @@
 # Győr · Hungary – Magyarország
 
-78 open jobs · 51 companies · Haszno Score 78/100 · 🆕 6 new in 24 h
+78 open jobs · 51 companies · Haszno Score 78/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [Gépészmérnök gyakornok (WHC02803)](https://haszno.com/hu/allasok/kulso/846549) – WHC Diák Iskolaszövetkezet – Győr · **86** · 🆕
 - [Megtaláljuk a számodra megfelelő GYŐRI diákmunkát (WHC02275)](https://haszno.com/hu/allasok/kulso/845935) – WHC Diák Iskolaszövetkezet – Győr · **82** · 🆕
 - [Customer Service Representative (EMEA)](https://haszno.com/hu/allasok/kulso/841237) – Apex Tool Group Hungaria Kft. – Győr · **78** · 🆕
 - [Befektetési tanácsadó](https://haszno.com/hu/allasok/kulso/841189) – Borondy Zsuzsanna Erzsebet – Győr · **73** · 🆕
 - [Biztosítási szaktanácsadó](https://haszno.com/hu/allasok/kulso/841238) – Borondy Zsuzsanna Erzsebet – Győr · **73** · 🆕
-- [Festő operátor](https://haszno.com/hu/allasok/kulso/832510) – Off Highway Hungary Kft. – Győr · **83** · 🆕
 
 ## Apex Tool Group Hungaria Kft. (1)
 
@@ -59,9 +58,9 @@ Haszno Score: **73**/100
 
 ## Ceres Zrt. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Termelési elemző](https://haszno.com/hu/allasok/kulso/678597) – Győr · **71**
+- [Termelési elemző](https://haszno.com/hu/allasok/kulso/678597) – Győr · **73**
 
 ## Dana Hungary Gyártó Kft. Pt (1)
 
@@ -117,10 +116,10 @@ Haszno Score: **75**/100
 
 ## EUTALENTS (2)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Senior Hairdressers for Denmark – Premium Salon Chain](https://haszno.com/hu/allasok/kulso/782091) – Győr · **78**
-- [Tapasztalt fodrászok Dániába – prémium szalonlánc](https://haszno.com/hu/allasok/kulso/738161) – Győr · **71**
+- [Senior Hairdressers for Denmark – Premium Salon Chain](https://haszno.com/hu/allasok/kulso/782091) – Győr · **80**
+- [Tapasztalt fodrászok Dániába – prémium szalonlánc](https://haszno.com/hu/allasok/kulso/738161) – Győr · **73**
 
 ## Flexwork Hungary Kft. (1)
 
@@ -161,11 +160,11 @@ Haszno Score: **80**/100
 
 ## Győri Tankerületi Központ (3)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [gazdasági ügyintéző](https://haszno.com/hu/allasok/kulso/671714) – Győr · **77**
-- [tanító - magyar műveltségterülettel](https://haszno.com/hu/allasok/kulso/641177) – Győr · **67**
-- [iskolapszichológus](https://haszno.com/hu/allasok/kulso/579447) – Győr · **77**
+- [gazdasági ügyintéző](https://haszno.com/hu/allasok/kulso/671714) – Győr · **75**
+- [tanító - magyar műveltségterülettel](https://haszno.com/hu/allasok/kulso/641177) – Győr · **65**
+- [iskolapszichológus](https://haszno.com/hu/allasok/kulso/579447) – Győr · **75**
 
 ## Harmonia Alapfoku Muveszeti Iskola (3)
 
@@ -207,9 +206,9 @@ Haszno Score: **75**/100
 
 ## Lpp Hungary Kft. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **74**/100
 
-- [Csoportvezető Győr új üzletek SINSAY (Győr Ménfőcsanak/Győr Interspar)](https://haszno.com/hu/allasok/kulso/248562) – Győr · **71**
+- [Csoportvezető Győr új üzletek SINSAY (Győr Ménfőcsanak/Győr Interspar)](https://haszno.com/hu/allasok/kulso/248562) – Győr · **74**
 
 ## Mateco-Hungary Kft. (1)
 
@@ -239,9 +238,9 @@ Haszno Score: **76**/100
 
 ## Menton Jobs Kft. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **78**/100
 
-- [Pék/Cukrász - Győr](https://haszno.com/hu/allasok/kulso/276660) – Győr · **75**
+- [Pék/Cukrász - Győr](https://haszno.com/hu/allasok/kulso/276660) – Győr · **78**
 
 ## Mind-Diák Iskolaszövetkezet (1)
 
@@ -253,7 +252,7 @@ Haszno Score: **86**/100
 
 Haszno Score: **80**/100
 
-- [Festő operátor](https://haszno.com/hu/allasok/kulso/832510) – Győr · **83** · 🆕
+- [Festő operátor](https://haszno.com/hu/allasok/kulso/832510) – Győr · **83**
 - [Incoming &amp; shipping koordinátor](https://haszno.com/hu/allasok/kulso/546175) – Győr · **76**
 
 ## Otp Ingatlanpont Kft. (1)

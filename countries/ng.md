@@ -1,14 +1,14 @@
 # Nigeria – Nigéria
 
-5 open jobs · 5 companies · Haszno Score 69/100
+5 open jobs · 5 companies · Haszno Score 70/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## GUS Consulting Ltd (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Senior Instrumentation Technician](https://haszno.com/hu/allasok/kulso/684549) – Nigeria · **71**
+- [Senior Instrumentation Technician](https://haszno.com/hu/allasok/kulso/684549) – Nigeria · **73**
 
 ## Mindrift (1)
 

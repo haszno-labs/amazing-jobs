@@ -1,12 +1,8 @@
 # Üllő · Hungary – Magyarország
 
-22 open jobs · 5 companies · Haszno Score 79/100 · 🆕 1 new in 24 h
+22 open jobs · 5 companies · Haszno Score 79/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [HR Business Partner](https://haszno.com/hu/allasok/kulso/841265) – Rossmann Magyarország Kft. – Üllő · **85** · 🆕
 
 ## Civil Ertek Egyesulet (1)
 
@@ -36,7 +32,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **80**/100
 
-- [HR Business Partner](https://haszno.com/hu/allasok/kulso/841265) – Üllő · **85** · 🆕
+- [HR Business Partner](https://haszno.com/hu/allasok/kulso/841265) – Üllő · **85**
 - [Infrastruktúra és IT-beszerzés vezető](https://haszno.com/hu/allasok/kulso/760927) – Üllő · **80**
 - [Senior IT üzemeltetési szakértő](https://haszno.com/hu/allasok/kulso/760926) – Üllő · **80**
 - [Senior IT transzformációs szakértő](https://haszno.com/hu/allasok/kulso/760925) – Üllő · **80**

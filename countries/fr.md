@@ -108,9 +108,9 @@ Haszno Score: **77**/100
 
 ## ALTEN (1)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
-- [AI Engineer – IA Générative &amp; Agents IA (H/F)](https://haszno.com/hu/allasok/kulso/762287) – Paris, Île-de-France, France · **74**
+- [AI Engineer – IA Générative &amp; Agents IA (H/F)](https://haszno.com/hu/allasok/kulso/762287) – Paris, Île-de-France, France · **76**
 
 ## Arrow Electronics, Inc. (1)
 
@@ -132,16 +132,16 @@ Haszno Score: **73**/100
 
 ## BIOCODEX (2)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Chargé de Surveillance - Tous genres](https://haszno.com/hu/allasok/kulso/820443) – Gentilly, Île-de-France, France · **74**
-- [Responsable S&amp;OP - Tous genres](https://haszno.com/hu/allasok/kulso/740941) – Gentilly, Île-de-France, France · **67**
+- [Chargé de Surveillance - Tous genres](https://haszno.com/hu/allasok/kulso/820443) – Gentilly, Île-de-France, France · **76**
+- [Responsable S&amp;OP - Tous genres](https://haszno.com/hu/allasok/kulso/740941) – Gentilly, Île-de-France, France · **69**
 
 ## Bjak (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Lead Brand Designer](https://haszno.com/hu/allasok/kulso/683786) – France · remote · **76**
+- [Lead Brand Designer](https://haszno.com/hu/allasok/kulso/683786) – France · remote · **71**
 
 ## Cloudbeds (1)
 
@@ -279,9 +279,9 @@ Haszno Score: **73**/100
 
 ## Hubency (1)
 
-Haszno Score: **53**/100
+Haszno Score: **55**/100
 
-- [CHARGE DE FACTURATION H/F](https://haszno.com/hu/allasok/kulso/675686) – France · **53**
+- [CHARGE DE FACTURATION H/F](https://haszno.com/hu/allasok/kulso/675686) – France · **55**
 
 ## Infotel (1)
 
@@ -667,9 +667,9 @@ Haszno Score: **68**/100
 
 ## Ofelia (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Cloud Architect](https://haszno.com/hu/allasok/kulso/684548) – France · **63**
+- [Cloud Architect](https://haszno.com/hu/allasok/kulso/684548) – France · **65**
 
 ## Orange S.A. France (250)
 
@@ -1031,7 +1031,7 @@ Haszno Score: **73**/100
 - [Systems Administrator](https://haszno.com/hu/allasok/kulso/788458) – France · **77**
 - [Cybersecurity Specialist](https://haszno.com/hu/allasok/kulso/738450) – France · **72**
 - [Service Support – Junior (Service Desk)](https://haszno.com/hu/allasok/kulso/707444) – France · **72**
-- [Service Manager](https://haszno.com/hu/allasok/kulso/697263) – France · **72**
+- [Service Manager](https://haszno.com/hu/allasok/kulso/697263) – France · **70**
 
 ## Semperis (2)
 
@@ -1133,10 +1133,10 @@ Haszno Score: **70**/100
 
 ## Welo Global (3)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
 - [Project Sceptrum - Multilingual AI Coding Evaluation Specialist - French](https://haszno.com/hu/allasok/kulso/814479) – France · remote · **81**
-- [MSR Project - French (France) Quality Control](https://haszno.com/hu/allasok/kulso/679340) – France · remote · **79**
+- [MSR Project - French (France) Quality Control](https://haszno.com/hu/allasok/kulso/679340) – France · remote · **74**
 - [Ads Quality Rater - Dutch (France)](https://haszno.com/hu/allasok/kulso/572749) – France · remote · **56**
 
 ## Y Strategie (1)

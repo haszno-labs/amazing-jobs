@@ -1,218 +1,10 @@
 # Czechia – Csehország
 
-7,785 open jobs · 4,607 companies · Haszno Score 67/100 · 🆕 11 new in 24 h
+7,708 open jobs · 4,589 companies · Haszno Score 67/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](cz.md) · [2](cz-2.md) · **3**
-
-## Propagační podnik Hradec Králové s.r.o. (9)
-
-Haszno Score: **70**/100
-
-- [FAKTURANT / FAKTURANTKA - VYHRAZENO PRO OZP](https://haszno.com/hu/allasok/kulso/563496) – Hradec Králové · **68**
-- [Vedoucí seřizovač/ technik- pracovní pozice vhodná i pro OZP](https://haszno.com/hu/allasok/kulso/563465) – Hradec Králové · **71**
-- [PRACOVNÍK / PRACOVNICE MANIPULACE - VYHRAZENO PRO OZP](https://haszno.com/hu/allasok/kulso/563457) – Hradec Králové · **68**
-- [MISTR/ MISTROVÁ DÍLNY - VYHRAZENO PRO OZP](https://haszno.com/hu/allasok/kulso/562622) – Hradec Králové · **73**
-- [SEŘIZOVAČ / SEŘIZOVAČKA - VYHRAZENO PRO OZP](https://haszno.com/hu/allasok/kulso/562609) – Hradec Králové · **68**
-- [OBSLUHA BLISTROVACÍHO STROJE - VYHRAZENO PRO OZP](https://haszno.com/hu/allasok/kulso/562602) – Hradec Králové · **71**
-- [ASISTENT/ ASISTENTKA VEDENÍ FIRMY - VYHRAZENO PRO OZP](https://haszno.com/hu/allasok/kulso/562595) – Hradec Králové · **71**
-- [VÝSTUPNÍ KONTROLA / KOMPLETACE - vyhrazeno pro OZP](https://haszno.com/hu/allasok/kulso/562588) – Hradec Králové · **71**
-- [PRACOVNÍK/CE ZÁSOBOVÁNÍ - ŘIDIČ/KA - VYHRAZENO PRO OZP](https://haszno.com/hu/allasok/kulso/562578) – Hradec Králové · **68**
-
-## PRORESTA, s.r.o. (1)
-
-Haszno Score: **60**/100
-
-- [Automechanik - karosář M/Ž](https://haszno.com/hu/allasok/kulso/562338) – Příbram · **60**
-
-## PROROK SPORT, s.r.o. (1)
-
-Haszno Score: **70**/100
-
-- [Pracovník úklidu (m/ž)](https://haszno.com/hu/allasok/kulso/558601) – Dolní Bečva · **70**
-
-## ProSmile Clinic, s. r. o. (2)
-
-Haszno Score: **74**/100
-
-- [Dentální hygienistka](https://haszno.com/hu/allasok/kulso/615241) – Praha · **75**
-- [zubní instrumentář](https://haszno.com/hu/allasok/kulso/561143) – Praha · **72**
-
-## PROSTOR-design, s.r.o. (1)
-
-Haszno Score: **67**/100
-
-- [konstruktér plechových dílů](https://haszno.com/hu/allasok/kulso/558461) – Prachatice · **67**
-
-## protechnik consulting s. r. o. (2)
-
-Haszno Score: **70**/100
-
-- [Směnový mistr (m/ž)](https://haszno.com/hu/allasok/kulso/561644) – Moravská Třebová · **71**
-- [Obsluha automatických pil - dělení a příjem materiálu (m/ž)](https://haszno.com/hu/allasok/kulso/559240) – Moravská Třebová · **69**
-
-## Protektia s.r.o. (10)
-
-Haszno Score: **76**/100
-
-- [Ostraha prodejny Lidl (m/ž)](https://haszno.com/hu/allasok/kulso/560545) – Kopřivnice · **77**
-- [PRACOVNÍK/ PRACOVNICE PRO OSTRAHU PRODEJNY LIDL MIKULOV](https://haszno.com/hu/allasok/kulso/560480) – Mikulov · **69**
-- [Ostraha prodejny Kaufland](https://haszno.com/hu/allasok/kulso/559235) – Havířov · **77**
-- [Ostraha prodejny](https://haszno.com/hu/allasok/kulso/559179) – Mladá Boleslav · **77**
-- [Ostraha prodejny DM drogerie](https://haszno.com/hu/allasok/kulso/559109) – Olomouc · **77**
-- [Ostraha prodejny Kaufland](https://haszno.com/hu/allasok/kulso/559082) – Olomouc · **77**
-- [ostraha prodejny Kaufland](https://haszno.com/hu/allasok/kulso/558992) – Roudnice nad Labem · **77**
-- [Ostraha prodejny Lidl (m/ž)](https://haszno.com/hu/allasok/kulso/558930) – Český Brod · **77**
-- [Ostraha prodejny Lidl](https://haszno.com/hu/allasok/kulso/558573) – Zlín · **77**
-- [Ostraha prodejny DM drogerie](https://haszno.com/hu/allasok/kulso/558570) – Zlín · **77**
-
-## Prova Productions s.r.o. (2)
-
-Haszno Score: **66**/100
-
-- [Obchodní ředitel](https://haszno.com/hu/allasok/kulso/564358) – Praha · **66**
-- [Obchodní ředitelé](https://haszno.com/hu/allasok/kulso/564140) – Praha · **66**
-
-## Průmysl kamene a.s. (2)
-
-Haszno Score: **68**/100
-
-- [Dělník v lomu - Horníci v dolech jiných než uhelných a rudných, kamenolamači (převážně ruční) M/Ž](https://haszno.com/hu/allasok/kulso/563012) – Kozárovice · **66**
-- [UKLÍZEČKA, SVAČINÁŘKA - občasný zástup](https://haszno.com/hu/allasok/kulso/560943) – Slatina · **70**
-
-## První brněnská strojírna Velká Bíteš, a. s. (2)
-
-Haszno Score: **58**/100
-
-- [Strojní zámečník (m/ž)](https://haszno.com/hu/allasok/kulso/564429) – Velká Bíteš · **58**
-- [Obsluha CNC (m/ž)](https://haszno.com/hu/allasok/kulso/563777) – Velká Bíteš · **58**
-
-## První novinová společnost a.s. (2)
-
-Haszno Score: **63**/100
-
-- [Doručovatel/Doručovatelka](https://haszno.com/hu/allasok/kulso/561738) – Praha · **56**
-- [Doručovatel / doručovatelka tisku](https://haszno.com/hu/allasok/kulso/559466) – Rychnov nad Kněžnou · **70**
-
-## První plzeňská galvanovna s.r.o. (1)
-
-Haszno Score: **60**/100
-
-- [Formíři a jádraři ve slévárnách](https://haszno.com/hu/allasok/kulso/563786) – Dýšina · **60**
-
-## První Víteňská s.r.o. (1)
-
-Haszno Score: **67**/100
-
-- [OŠETŘOVATEL MASNÉHO SKOTU, TRAKTORISTA](https://haszno.com/hu/allasok/kulso/560818) – Strážov · **67**
-
-## PSOTA transport s.r.o. (1)
-
-Haszno Score: **67**/100
-
-- [Řidič tahače - m/ž](https://haszno.com/hu/allasok/kulso/561357) – Znojmo · **67**
-
-## PST CLC Mitsui-Soko a.s. (1)
-
-Haszno Score: **67**/100
-
-- [Skladníci (m/ž)](https://haszno.com/hu/allasok/kulso/653536) – Úžice · **67**
-
-## Psychiatrická léčebna Šternberk (1)
-
-Haszno Score: **52**/100
-
-- [PSYCHOLOG /PSYCHOLOŽKA VE ZDRAVOTNICTVÍ](https://haszno.com/hu/allasok/kulso/564433) – Šternberk · **52**
-
-## Psychiatrická nemocnice Kosmonosy (2)
-
-Haszno Score: **62**/100
-
-- [Obsluha strojů v prádelnách a čistírnách](https://haszno.com/hu/allasok/kulso/561838) – Kosmonosy · **58**
-- [Mzdová účetní](https://haszno.com/hu/allasok/kulso/558738) – Kosmonosy · **65**
-
-## PTF financial s.r.o. (1)
-
-Haszno Score: **63**/100
-
-- [Technik mobilních telefonů](https://haszno.com/hu/allasok/kulso/562968) – Brno · **63**
-
-## Publicis Groupe (5)
-
-Haszno Score: **68**/100
-
-- [Webový analytik](https://haszno.com/hu/allasok/kulso/545511) – Praha · **64**
-- [Influencer Marketing Specialist](https://haszno.com/hu/allasok/kulso/545249) – Praha · **67**
-- [Content Specialist](https://haszno.com/hu/allasok/kulso/544140) – Praha · **67**
-- [Senior Media Strategist](https://haszno.com/hu/allasok/kulso/540876) – Praha · **71**
-- [Data Engineer \| Azure &amp; Databricks \| Medior / Senior](https://haszno.com/hu/allasok/kulso/540875) – Praha · **71**
-
-## Půjčovna MARENT s. r. o. (1)
-
-Haszno Score: **48**/100
-
-- [MECHANICI/OPRAVÁŘI STAVEBNÍCH STROJŮ (M+Ž)](https://haszno.com/hu/allasok/kulso/561914) – Most · **48**
-
-## Pulire s.r.o. (1)
-
-Haszno Score: **64**/100
-
-- [Uklízeči a pomocníci v domácnostech, hotelích, administrativních, průmyslových a jiných objektech](https://haszno.com/hu/allasok/kulso/559281) – Praha · **64**
-
-## PULS investiční s.r.o. (1)
-
-Haszno Score: **63**/100
-
-- [Pracovníci v elektrotechnice](https://haszno.com/hu/allasok/kulso/563304) – Chomutov · **63**
-
-## Purem Rakovník spol. s r.o. (5)
-
-Haszno Score: **71**/100
-
-- [Mistr výroby (m/ž)](https://haszno.com/hu/allasok/kulso/564194) – Rakovník · **65**
-- [Technik výrobní kvality (m/ž)](https://haszno.com/hu/allasok/kulso/558401) – Rakovník · **73**
-- [Inženýr zákaznické kvality (m/ž)](https://haszno.com/hu/allasok/kulso/558400) – Rakovník · **71**
-- [Inženýr dodavatelské kvality (m/ž)](https://haszno.com/hu/allasok/kulso/558399) – Rakovník · **71**
-- [Programový inženýr kvality (m/ž)](https://haszno.com/hu/allasok/kulso/558397) – Rakovník · **73**
-
-## PURETA s.r.o. (1)
-
-Haszno Score: **68**/100
-
-- [prodejce "back office" M/Ž](https://haszno.com/hu/allasok/kulso/562898) – Hodonín · **68**
-
-## Purkyňovo gymnázium, Strážnice, Masarykova 379, příspěvková organizace (1)
-
-Haszno Score: **56**/100
-
-- [učitel/učitelka všeobecně vzdělávacích předmětů- matematika, fyzika](https://haszno.com/hu/allasok/kulso/560716) – Strážnice · **56**
-
-## Puzzle Park, s.r.o. (1)
-
-Haszno Score: **66**/100
-
-- [Manažer provozovny](https://haszno.com/hu/allasok/kulso/562766) – Praha · **66**
-
-## PVK Company s.r.o. (1)
-
-Haszno Score: **67**/100
-
-- [manipulační dělník/skladník (m/ž)](https://haszno.com/hu/allasok/kulso/558429) – Teplice · **67**
-
-## PWO Czech Republic a.s. (2)
-
-Haszno Score: **73**/100
-
-- [Seřizovači montážní linky](https://haszno.com/hu/allasok/kulso/564583) – Valašské Meziříčí · **73**
-- [Operátoři výroby](https://haszno.com/hu/allasok/kulso/564451) – Valašské Meziříčí · **73**
-
-## PZP HEATING a.s. (2)
-
-Haszno Score: **75**/100
-
-- [Skladový manipulant / skladová manipulantka](https://haszno.com/hu/allasok/kulso/558795) – Opočno · **75**
-- [strojírenský dělník / strojírenská dělnice](https://haszno.com/hu/allasok/kulso/558784) – Opočno · **75**
 
 ## PZP KOMPLET a.s. (1)
 
@@ -761,13 +553,6 @@ Haszno Score: **68**/100
 
 - [květinář/ka](https://haszno.com/hu/allasok/kulso/562119) – Havířov · **68**
 
-## Řemeslné stavby s.r.o. (2)
-
-Haszno Score: **62**/100
-
-- [STAVEBNÍ DĚLNÍK M/Ž](https://haszno.com/hu/allasok/kulso/560355) – Miletín · **62**
-- [STAVEBNÍ DĚLNÍK M/Ž](https://haszno.com/hu/allasok/kulso/560353) – Miletín · **62**
-
 ## REMIVA, s.r.o. (1)
 
 Haszno Score: **67**/100
@@ -1284,16 +1069,14 @@ Haszno Score: **59**/100
 
 - [Pracovník/pracovnice v sociálních službách](https://haszno.com/hu/allasok/kulso/560199) – Pastviny · **59**
 
-## Röchling Industrial Nové Město NM s.r.o. (6)
+## Röchling Industrial Nové Město NM s.r.o. (4)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
-- [Technický kontrolor do Žďáru nad Sázavou (m/ž)](https://haszno.com/hu/allasok/kulso/615157) – Žďár nad Sázavou · **75**
-- [Obsluha lisu – provozovna Žďár nad Sázavou (m/ž)](https://haszno.com/hu/allasok/kulso/615153) – Žďár nad Sázavou · **80**
-- [Technolog frézování (m/ž)](https://haszno.com/hu/allasok/kulso/615151) – Nové Město na Moravě · **80**
-- [CNC SOUSTRUŹNÍK / CNC FRÉZAŘ (m/ž)](https://haszno.com/hu/allasok/kulso/558977) – Nové Město na Moravě · **77**
-- [Údržbář (m/ž)](https://haszno.com/hu/allasok/kulso/558969) – Nové Město na Moravě · **75**
-- [IT specialista (m/ž)](https://haszno.com/hu/allasok/kulso/558960) – Nové Město na Moravě · **72**
+- [Obsluha lisu – provozovna Žďár nad Sázavou (m/ž)](https://haszno.com/hu/allasok/kulso/615153) – Žďár nad Sázavou · **78**
+- [Technolog frézování (m/ž)](https://haszno.com/hu/allasok/kulso/615151) – Nové Město na Moravě · **78**
+- [CNC SOUSTRUŹNÍK / CNC FRÉZAŘ (m/ž)](https://haszno.com/hu/allasok/kulso/558977) – Nové Město na Moravě · **75**
+- [Údržbář (m/ž)](https://haszno.com/hu/allasok/kulso/558969) – Nové Město na Moravě · **73**
 
 ## RP Climbing s. r. o. (1)
 
@@ -1894,12 +1677,6 @@ Haszno Score: **69**/100
 
 - [Zubní technici](https://haszno.com/hu/allasok/kulso/710063) – Praha · **70**
 - [Zubní technici](https://haszno.com/hu/allasok/kulso/560714) – Praha · **67**
-
-## SDI GROUP s.r.o. (1)
-
-Haszno Score: **59**/100
-
-- [Prodavači smíšeného zboží](https://haszno.com/hu/allasok/kulso/560928) – Praha · **59**
 
 ## SDK Nerheš s.r.o. (1)
 
@@ -2666,9 +2443,9 @@ Haszno Score: **63**/100
 
 ## Skupina Klik.cz (1)
 
-Haszno Score: **69**/100
+Haszno Score: **66**/100
 
-- [IT Support Specialist](https://haszno.com/hu/allasok/kulso/543518) – Praha · **69**
+- [IT Support Specialist](https://haszno.com/hu/allasok/kulso/543518) – Praha · **66**
 
 ## SKY &amp; FACILITY s.r.o. (1)
 
@@ -3274,12 +3051,6 @@ Haszno Score: **62**/100
 
 - [INVESTIČNÍ REFERENT/ka](https://haszno.com/hu/allasok/kulso/561792) – Vikýřovice · **62**
 
-## Správa škol Teplice příspěvková organizace (1)
-
-Haszno Score: **63**/100
-
-- [Skladový účetní, administrativní a spisový pracovník (m/ž)](https://haszno.com/hu/allasok/kulso/558910) – Teplice · **63**
-
 ## Správa sportovních zařízení města Domažlice s.r.o. (1)
 
 Haszno Score: **63**/100
@@ -3337,12 +3108,6 @@ Haszno Score: **64**/100
 Haszno Score: **64**/100
 
 - [Kurýři, doručovatelé balíků a nosiči zavazadel](https://haszno.com/hu/allasok/kulso/561485) – Unhošť · **64**
-
-## SSElstav s.r.o. (1)
-
-Haszno Score: **51**/100
-
-- [Dělníci v oblasti výstavby budov](https://haszno.com/hu/allasok/kulso/559295) – Czechia · **51**
 
 ## STABAMA s.r.o. (2)
 
@@ -3930,12 +3695,6 @@ Haszno Score: **65**/100
 - [Pomocná síla v kuchyni ( m/ž )](https://haszno.com/hu/allasok/kulso/564734) – Jihlava · **66**
 - [Pomocná síla v kuchyni ( m/ž )](https://haszno.com/hu/allasok/kulso/564726) – Jihlava · **63**
 
-## Střechy Sedlák s.r.o. (1)
-
-Haszno Score: **61**/100
-
-- [Pomocný stavební dělník - opravy střech (m/ž)](https://haszno.com/hu/allasok/kulso/562003) – Velká Bíteš · **61**
-
 ## Středisko sociální prevence Olomouc, příspěvková organizace (1)
 
 Haszno Score: **50**/100
@@ -4185,12 +3944,6 @@ Haszno Score: **64**/100
 
 - [ostatní uklízeči a pomocníci](https://haszno.com/hu/allasok/kulso/560387) – Praha · **64**
 
-## StroiTehAlt s.r.o. (1)
-
-Haszno Score: **59**/100
-
-- [dělníci v oblasti výstavby a údržby budov (m+ž)](https://haszno.com/hu/allasok/kulso/558920) – Hostivice · **59**
-
 ## Stroj industry s.r.o. (1)
 
 Haszno Score: **60**/100
@@ -4359,12 +4112,11 @@ Haszno Score: **59**/100
 
 - [Pomocní kuchaři (M/Ž)](https://haszno.com/hu/allasok/kulso/783207) – Šumperk · **59**
 
-## SV Holding CZ s.r.o. (2)
+## SV Holding CZ s.r.o. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **64**/100
 
-- [Brusiči nástrojů a kovů](https://haszno.com/hu/allasok/kulso/558870) – Brno · **67**
-- [Obsluha strojů na úpravu vláken (m/ž)](https://haszno.com/hu/allasok/kulso/558763) – Tišnov · **65**
+- [Brusiči nástrojů a kovů](https://haszno.com/hu/allasok/kulso/558870) – Brno · **64**
 
 ## SV Holding Human Resources s.r.o. (1)
 
@@ -5508,15 +5260,11 @@ Haszno Score: **64**/100
 
 - [Obsluha strojů na balení, plnění a etiketování](https://haszno.com/hu/allasok/kulso/636163) – Praha · **64**
 
-## TORDE Company s.r.o. (5)
+## TORDE Company s.r.o. (1)
 
-Haszno Score: **61**/100
+Haszno Score: **60**/100
 
-- [pomocní pracovníci v rostlinné výrobě (m+ž)](https://haszno.com/hu/allasok/kulso/562428) – Praha-západ · **60**
-- [pomocní pracovníci v rostlinné výrobě (m+ž)](https://haszno.com/hu/allasok/kulso/562427) – Praha-západ · **60**
-- [pomocní pracovníci v rostlinné výrobě (m+ž)](https://haszno.com/hu/allasok/kulso/562426) – Praha-západ · **65**
-- [pomocní pracovníci v rostlinné výrobě (m+ž)](https://haszno.com/hu/allasok/kulso/562425) – Praha-západ · **60**
-- [pomocní pracovníci v rostlinné výrobě (m+ž)](https://haszno.com/hu/allasok/kulso/562336) – Praha-západ · **60**
+- [pomocní pracovníci v rostlinné výrobě (m+ž)](https://haszno.com/hu/allasok/kulso/562426) – Praha-západ · **60**
 
 ## TOREAL, spol. s r.o. (2)
 
@@ -6071,9 +5819,9 @@ Haszno Score: **60**/100
 
 ## uLékaře.cz s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
-- [Sales Consultant uLékaře.cz](https://haszno.com/hu/allasok/kulso/540881) – Praha · **77**
+- [Sales Consultant uLékaře.cz](https://haszno.com/hu/allasok/kulso/540881) – Praha · **74**
 
 ## ULLMANNA (1)
 
@@ -6121,9 +5869,9 @@ Haszno Score: **71**/100
 
 ## Unique People spółka z ograniczoną odpowiedzialnością (1)
 
-Haszno Score: **65**/100
+Haszno Score: **62**/100
 
-- [Operations Manager / Site Lead – buduj s námi novou pobočku CCIG \| \[Praha / Brno / Ostrava](https://haszno.com/hu/allasok/kulso/544123) – Praha · **65**
+- [Operations Manager / Site Lead – buduj s námi novou pobočku CCIG \| \[Praha / Brno / Ostrava](https://haszno.com/hu/allasok/kulso/544123) – Praha · **62**
 
 ## UNIRON s.r.o. (2)
 
@@ -6597,12 +6345,6 @@ Haszno Score: **63**/100
 Haszno Score: **60**/100
 
 - [Pomocný dělník ve výstavbě budov](https://haszno.com/hu/allasok/kulso/563004) – Praha · **60**
-
-## Vasyl Shymon (1)
-
-Haszno Score: **51**/100
-
-- [Dělníci v oblasti výstavby a údržby budov (m/ž)](https://haszno.com/hu/allasok/kulso/560366) – Ponětovice · **51**
 
 ## Vault Enterprise z. s. (1)
 
@@ -7812,9 +7554,9 @@ Haszno Score: **58**/100
 
 ## World work agency s.r.o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Montážní dělníci mechanických zařízení (m+ž)](https://haszno.com/hu/allasok/kulso/783199) – Hlavenec · **75**
+- [Montážní dělníci mechanických zařízení (m+ž)](https://haszno.com/hu/allasok/kulso/783199) – Hlavenec · **70**
 
 ## Wotan Forest, a.s. (15)
 
@@ -8431,9 +8173,9 @@ Haszno Score: **56**/100
 
 ## Základní škola Chýnov, okres Tábor (1)
 
-Haszno Score: **62**/100
+Haszno Score: **59**/100
 
-- [Asistenti pedagogů](https://haszno.com/hu/allasok/kulso/653529) – Chýnov · **62**
+- [Asistenti pedagogů](https://haszno.com/hu/allasok/kulso/653529) – Chýnov · **59**
 
 ## Základní škola Dobříš, Lidická 384 (1)
 

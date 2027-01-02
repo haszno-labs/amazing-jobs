@@ -1,6 +1,6 @@
 # Management – Menedzsment · Slovakia – Szlovákia
 
-1,087 open jobs · 552 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
+1,085 open jobs · 551 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -382,9 +382,9 @@ Haszno Score: **66**/100
 
 ## Be Lenka s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [PPC Špecialista](https://haszno.com/hu/allasok/kulso/594817) – Žilina · **72**
+- [PPC Špecialista](https://haszno.com/hu/allasok/kulso/594817) – Žilina · **70**
 
 ## BEAUTEX s.r.o. (1)
 
@@ -900,9 +900,9 @@ Haszno Score: **59**/100
 
 ## DP World (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Launch Operations Lead - Sector / Customer Group (f/m)](https://haszno.com/hu/allasok/kulso/755359) – Nitra · **75**
+- [Launch Operations Lead - Sector / Customer Group (f/m)](https://haszno.com/hu/allasok/kulso/755359) – Nitra · **73**
 
 ## DRAFTCOM s.r.o. (1)
 
@@ -1382,9 +1382,9 @@ Haszno Score: **73**/100
 
 ## Grow2FIT (1)
 
-Haszno Score: **65**/100
+Haszno Score: **67**/100
 
-- [Jira / Confluence Cloud Administrator](https://haszno.com/hu/allasok/kulso/680277) – Slovakia · remote · **65**
+- [Jira / Confluence Cloud Administrator](https://haszno.com/hu/allasok/kulso/680277) – Slovakia · remote · **67**
 
 ## HAINBUCH Slovakia s. r. o. (1)
 
@@ -1422,9 +1422,9 @@ Haszno Score: **79**/100
 
 ## Hengstler, s.r.o. (1)
 
-Haszno Score: **86**/100
+Haszno Score: **84**/100
 
-- [Senior Oracle Fusion Analyst](https://haszno.com/hu/allasok/kulso/633650) – Weinova 2, Pradiareň, Kežmarok · **86**
+- [Senior Oracle Fusion Analyst](https://haszno.com/hu/allasok/kulso/633650) – Weinova 2, Pradiareň, Kežmarok · **84**
 
 ## HENKEL SLOVENSKO, spol. s r.o. (3)
 
@@ -1853,10 +1853,10 @@ Haszno Score: **69**/100
 
 ## Legend (2)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Senior Product Manager](https://haszno.com/hu/allasok/kulso/752016) – Bratislava · **71**
-- [Product Manager](https://haszno.com/hu/allasok/kulso/694931) – Bratislava · **69**
+- [Senior Product Manager](https://haszno.com/hu/allasok/kulso/752016) – Bratislava · **73**
+- [Product Manager](https://haszno.com/hu/allasok/kulso/694931) – Bratislava · **71**
 
 ## Lekárne Dr.Max (1)
 
@@ -2373,9 +2373,9 @@ Haszno Score: **71**/100
 
 ## Neumann Consulting s. r. o. (1)
 
-Haszno Score: **67**/100
+Haszno Score: **64**/100
 
-- [Junior špecialista/tka nákupu](https://haszno.com/hu/allasok/kulso/588005) – Nové Mesto nad Váhom · **67**
+- [Junior špecialista/tka nákupu](https://haszno.com/hu/allasok/kulso/588005) – Nové Mesto nad Váhom · **64**
 
 ## New Originals (SK) s.r.o. (2)
 
@@ -2599,12 +2599,6 @@ Haszno Score: **78**/100
 
 - [Vybavovateľ/ka a organizátor/ka obradov](https://haszno.com/hu/allasok/kulso/787296) – Bratislava · **78**
 
-## Plastics Academy (1)
-
-Haszno Score: **65**/100
-
-- [Global Moulding Process Specialist](https://haszno.com/hu/allasok/kulso/586382) – Nitra Region · **65**
-
 ## Pôdohospodárska Platobná Agentúra (2)
 
 Haszno Score: **67**/100
@@ -2750,12 +2744,11 @@ Haszno Score: **71**/100
 - [Data &amp; AI Governance Consultant – Technology Consulting (German Projects) (m/f)](https://haszno.com/hu/allasok/kulso/567024) – Bratislava · **75**
 - [Data Quality Consultant – Technology Consulting (German Projects) (m/f)](https://haszno.com/hu/allasok/kulso/567023) – Bratislava · **75**
 
-## PwC Slovakia (2)
+## PwC Slovakia (1)
 
-Haszno Score: **72**/100
+Haszno Score: **69**/100
 
-- [Project Manager with German (m/f)](https://haszno.com/hu/allasok/kulso/662178) – Košice · **71**
-- [Process Consultant – Technology Consulting (German Projects) (m/f)](https://haszno.com/hu/allasok/kulso/635842) – Bratislava · **72**
+- [Project Manager with German (m/f)](https://haszno.com/hu/allasok/kulso/662178) – Košice · **69**
 
 ## radixal s.r.o. (1)
 
@@ -2951,9 +2944,9 @@ Haszno Score: **76**/100
 
 ## SHP SK s.r.o., odštěpný závod (1)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Vedúci projekčného tímu/Senior projektant dopravných stavieb](https://haszno.com/hu/allasok/kulso/695464) – Galvaniho 16615/15b, Ružinov · **77**
+- [Vedúci projekčného tímu/Senior projektant dopravných stavieb](https://haszno.com/hu/allasok/kulso/695464) – Galvaniho 16615/15b, Ružinov · **79**
 
 ## Siemens (3)
 
@@ -3153,9 +3146,9 @@ Haszno Score: **61**/100
 
 ## SOITRON, s.r.o. (1)
 
-Haszno Score: **90**/100
+Haszno Score: **88**/100
 
-- [Senior Backup Consultant](https://haszno.com/hu/allasok/kulso/607499) – Bratislava region · **90**
+- [Senior Backup Consultant](https://haszno.com/hu/allasok/kulso/607499) – Bratislava region · **88**
 
 ## Sora An s. r. o. (1)
 
@@ -3476,9 +3469,9 @@ Haszno Score: **73**/100
 
 ## TSM SLOVAKIA s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Technický špecialista/špecialistka pre predaj náhradných dielov a servis vozidiel.](https://haszno.com/hu/allasok/kulso/683034) – Francúzskych partizánov 5666, Záturčie, Martin · **77**
+- [Technický špecialista/špecialistka pre predaj náhradných dielov a servis vozidiel.](https://haszno.com/hu/allasok/kulso/683034) – Francúzskych partizánov 5666, Záturčie, Martin · **79**
 
 ## TSR Slovakia, s.r.o. (2)
 

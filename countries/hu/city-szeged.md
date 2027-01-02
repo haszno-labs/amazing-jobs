@@ -1,14 +1,13 @@
 # Szeged · Hungary – Magyarország
 
-45 open jobs · 37 companies · Haszno Score 78/100 · 🆕 3 new in 24 h
+45 open jobs · 37 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Adminisztratív és kommunikációs munkatárs](https://haszno.com/hu/allasok/kulso/841174) – Szent Gyorgyi Albert Agora – Szeged · **70** · 🆕
 - [Pártfogó toborzó](https://haszno.com/hu/allasok/kulso/843571) – Mind-Diák Iskolaszövetkezet – Szeged · **84** · 🆕
-- [Senior ügyfélkapcsolati szakértő](https://haszno.com/hu/allasok/kulso/841363) – E Hungary Zrt. – Szeged · **83** · 🆕
 
 ## Alarm Trade Kft. (1)
 
@@ -82,7 +81,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **83**/100
 
-- [Senior ügyfélkapcsolati szakértő](https://haszno.com/hu/allasok/kulso/841363) – Szeged · **83** · 🆕
+- [Senior ügyfélkapcsolati szakértő](https://haszno.com/hu/allasok/kulso/841363) – Szeged · **83**
 
 ## Friss Kertesz Kft. (1)
 
@@ -110,9 +109,9 @@ Haszno Score: **73**/100
 
 ## Home And People Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Ingatlanértékesítő](https://haszno.com/hu/allasok/kulso/687703) – Szeged · **76**
+- [Ingatlanértékesítő](https://haszno.com/hu/allasok/kulso/687703) – Szeged · **78**
 
 ## Ingyen Energia Haz Kft. (1)
 
@@ -128,9 +127,9 @@ Haszno Score: **75**/100
 
 ## Lpp Hungary Kft. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **78**/100
 
-- [Department Manager Szeged RESERVED](https://haszno.com/hu/allasok/kulso/484164) – Szeged · **75**
+- [Department Manager Szeged RESERVED](https://haszno.com/hu/allasok/kulso/484164) – Szeged · **78**
 
 ## Magyarországi Kis- és Középvállalkozások Egyesülete (1)
 
@@ -208,9 +207,9 @@ Haszno Score: **92**/100
 
 ## Szegedi Nemzetkozi Altalanos Iskola (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Preschool Teacher](https://haszno.com/hu/allasok/kulso/687694) – Szeged · **71**
+- [Preschool Teacher](https://haszno.com/hu/allasok/kulso/687694) – Szeged · **73**
 
 ## Szent Gyorgyi Albert Agora (1)
 

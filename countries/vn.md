@@ -1,19 +1,19 @@
 # Vietnam – Vietnám
 
-26 open jobs · 16 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
+27 open jobs · 17 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Ads Quality Rater - Vietnamese (Vietnam)](https://haszno.com/hu/allasok/kulso/847435) – Welo Global – Vietnam · remote · **63** · 🆕
 - [Korean Consecutive Interpreter](https://haszno.com/hu/allasok/kulso/836261) – Reviver Global – Vietnam · **75** · 🆕
-- [UX Designer (HCMC)](https://haszno.com/hu/allasok/kulso/831828) – Second Talent – Vietnam · **70** · 🆕
 
 ## Aghanim (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Customer Success Producer (Vietnam)](https://haszno.com/hu/allasok/kulso/688782) – Vietnam · remote · **69**
+- [Customer Success Producer (Vietnam)](https://haszno.com/hu/allasok/kulso/688782) – Vietnam · remote · **71**
 
 ## Arc'teryx (1)
 
@@ -29,16 +29,16 @@ Haszno Score: **77**/100
 
 ## Binance (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Binance Accelerator Program - Growth Marketing (Vietnam)](https://haszno.com/hu/allasok/kulso/766377) – Vietnam · remote · **78**
+- [Binance Accelerator Program - Growth Marketing (Vietnam)](https://haszno.com/hu/allasok/kulso/766377) – Vietnam · remote · **73**
 
 ## BIOCODEX (2)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Modern Trade, Key Account Manager, All Genders](https://haszno.com/hu/allasok/kulso/753715) – Ho Chi Minh City, Vietnam · **73**
-- [ETC, Key Account Executive, All Genders](https://haszno.com/hu/allasok/kulso/715330) – Ho Chi Minh City, Vietnam · **73**
+- [Modern Trade, Key Account Manager, All Genders](https://haszno.com/hu/allasok/kulso/753715) – Ho Chi Minh City, Vietnam · **75**
+- [ETC, Key Account Executive, All Genders](https://haszno.com/hu/allasok/kulso/715330) – Ho Chi Minh City, Vietnam · **75**
 
 ## Bjak (10)
 
@@ -49,7 +49,7 @@ Haszno Score: **76**/100
 - [Product Engineer - AI Finance](https://haszno.com/hu/allasok/kulso/822656) – Vietnam · **80**
 - [Product Lead - AI Finance](https://haszno.com/hu/allasok/kulso/822645) – Vietnam · **80**
 - [Technical Product Lead - AI Investing](https://haszno.com/hu/allasok/kulso/822596) – Vietnam · **80**
-- [Product Lead - AI Finance](https://haszno.com/hu/allasok/kulso/762063) – Vietnam · remote · **76**
+- [Product Lead - AI Finance](https://haszno.com/hu/allasok/kulso/762063) – Vietnam · remote · **71**
 - [Technical Product Lead - AI Finance](https://haszno.com/hu/allasok/kulso/737448) – Vietnam · remote · **73**
 - [Technical Product Manager - AI Stockbroking](https://haszno.com/hu/allasok/kulso/737445) – Vietnam · remote · **73**
 - [Business Unit Head - AI Native Email App](https://haszno.com/hu/allasok/kulso/737437) – Vietnam · remote · **71**
@@ -107,7 +107,13 @@ Haszno Score: **75**/100
 
 Haszno Score: **70**/100
 
-- [UX Designer (HCMC)](https://haszno.com/hu/allasok/kulso/831828) – Vietnam · **70** · 🆕
+- [UX Designer (HCMC)](https://haszno.com/hu/allasok/kulso/831828) – Vietnam · **70**
+
+## Welo Global (1)
+
+Haszno Score: **63**/100
+
+- [Ads Quality Rater - Vietnamese (Vietnam)](https://haszno.com/hu/allasok/kulso/847435) – Vietnam · remote · **63** · 🆕
 
 ## YCP (1)
 

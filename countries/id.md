@@ -12,9 +12,9 @@ Haszno Score: **65**/100
 
 ## AXA Mandiri Financial Services (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [AI Engineer](https://haszno.com/hu/allasok/kulso/676907) – Jakarta, Indonesia · remote · **68**
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/676907) – Jakarta, Indonesia · remote · **70**
 
 ## Bjak (4)
 
@@ -63,9 +63,9 @@ Haszno Score: **70**/100
 
 ## Shiji Group (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Business Development Representative (Indonesia)](https://haszno.com/hu/allasok/kulso/680171) – Indonesia · **63**
+- [Business Development Representative (Indonesia)](https://haszno.com/hu/allasok/kulso/680171) – Indonesia · **65**
 
 ## Write Edge (2)
 

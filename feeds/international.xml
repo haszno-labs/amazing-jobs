@@ -5,7 +5,47 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/international.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2027-01-02T11:11:23.303Z</updated>
+  <updated>2027-01-02T13:11:26.349Z</updated>
+  <entry>
+    <title>Engineering Manager - Bank Accounts – Mercury</title>
+    <id>https://haszno.com/hu/allasok/kulso/847404</id>
+    <link href="https://haszno.com/hu/allasok/kulso/847404"/>
+    <published>2027-01-02T08:57:43.000Z</published>
+    <updated>2027-01-02T08:57:43.000Z</updated>
+    <summary>remote · Haszno Score 71/100</summary>
+  </entry>
+  <entry>
+    <title>Telemedicine Physician Consultant – Carrot</title>
+    <id>https://haszno.com/hu/allasok/kulso/847076</id>
+    <link href="https://haszno.com/hu/allasok/kulso/847076"/>
+    <published>2027-01-02T08:35:19.000Z</published>
+    <updated>2027-01-02T08:35:19.000Z</updated>
+    <summary>remote · Haszno Score 72/100</summary>
+  </entry>
+  <entry>
+    <title>Software Engineer in Hardware Infrastructure – Nebius</title>
+    <id>https://haszno.com/hu/allasok/kulso/847077</id>
+    <link href="https://haszno.com/hu/allasok/kulso/847077"/>
+    <published>2027-01-02T06:27:14.000Z</published>
+    <updated>2027-01-02T06:27:14.000Z</updated>
+    <summary>remote · Haszno Score 85/100</summary>
+  </entry>
+  <entry>
+    <title>Account Executive (German-Speaking) – Supabase</title>
+    <id>https://haszno.com/hu/allasok/kulso/847080</id>
+    <link href="https://haszno.com/hu/allasok/kulso/847080"/>
+    <published>2027-01-02T05:45:31.000Z</published>
+    <updated>2027-01-02T05:45:31.000Z</updated>
+    <summary>remote · Haszno Score 78/100</summary>
+  </entry>
+  <entry>
+    <title>Support Engineer (EMEA) – Supabase</title>
+    <id>https://haszno.com/hu/allasok/kulso/847081</id>
+    <link href="https://haszno.com/hu/allasok/kulso/847081"/>
+    <published>2027-01-02T05:45:28.000Z</published>
+    <updated>2027-01-02T05:45:28.000Z</updated>
+    <summary>remote · Haszno Score 82/100</summary>
+  </entry>
   <entry>
     <title>Google Workspace Administrator - based in Europe only – Talentuch</title>
     <id>https://haszno.com/hu/allasok/kulso/841383</id>
@@ -13,6 +53,30 @@
     <published>2027-01-02T05:04:09.000Z</published>
     <updated>2027-01-02T11:11:23.303Z</updated>
     <summary>remote · Haszno Score 64/100</summary>
+  </entry>
+  <entry>
+    <title>Account Manager - OpenRAN (Africa) – Parallel Wireless</title>
+    <id>https://haszno.com/hu/allasok/kulso/847082</id>
+    <link href="https://haszno.com/hu/allasok/kulso/847082"/>
+    <published>2027-01-02T04:41:55.000Z</published>
+    <updated>2027-01-02T04:41:55.000Z</updated>
+    <summary>remote · Haszno Score 74/100</summary>
+  </entry>
+  <entry>
+    <title>Senior Pre-Sales Solutions Engineer (Singapore) – Deepgram</title>
+    <id>https://haszno.com/hu/allasok/kulso/847452</id>
+    <link href="https://haszno.com/hu/allasok/kulso/847452"/>
+    <published>2027-01-02T04:00:29.000Z</published>
+    <updated>2027-01-02T04:00:29.000Z</updated>
+    <summary>remote · Haszno Score 76/100</summary>
+  </entry>
+  <entry>
+    <title>Head of Platform &amp; Infrastructure Engineering – Ashby</title>
+    <id>https://haszno.com/hu/allasok/kulso/847184</id>
+    <link href="https://haszno.com/hu/allasok/kulso/847184"/>
+    <published>2027-01-02T03:46:19.000Z</published>
+    <updated>2027-01-02T03:46:19.000Z</updated>
+    <summary>remote · Haszno Score 80/100</summary>
   </entry>
   <entry>
     <title>Customer Success Manager – iSpeedtoLead</title>
@@ -341,69 +405,5 @@
     <published>2027-01-01T00:17:37.000Z</published>
     <updated>2027-01-01T00:17:37.000Z</updated>
     <summary>remote · Haszno Score 92/100</summary>
-  </entry>
-  <entry>
-    <title>Senior Software Engineer, Data Infrastructure (RDBMS) – TRM Labs</title>
-    <id>https://haszno.com/hu/allasok/kulso/824307</id>
-    <link href="https://haszno.com/hu/allasok/kulso/824307"/>
-    <published>2027-01-01T00:11:32.000Z</published>
-    <updated>2027-01-01T00:11:32.000Z</updated>
-    <summary>remote · Haszno Score 78/100</summary>
-  </entry>
-  <entry>
-    <title>Senior Data Scientist, Full Stack – TRM Labs</title>
-    <id>https://haszno.com/hu/allasok/kulso/824309</id>
-    <link href="https://haszno.com/hu/allasok/kulso/824309"/>
-    <published>2027-01-01T00:11:29.000Z</published>
-    <updated>2027-01-01T00:11:29.000Z</updated>
-    <summary>remote · Haszno Score 82/100</summary>
-  </entry>
-  <entry>
-    <title>Senior Software Engineer - Infrastructure Security – Quora</title>
-    <id>https://haszno.com/hu/allasok/kulso/824312</id>
-    <link href="https://haszno.com/hu/allasok/kulso/824312"/>
-    <published>2027-01-01T00:11:24.000Z</published>
-    <updated>2027-01-01T00:11:24.000Z</updated>
-    <summary>remote · Haszno Score 76/100</summary>
-  </entry>
-  <entry>
-    <title>Customer Success Engineer – Socket</title>
-    <id>https://haszno.com/hu/allasok/kulso/824320</id>
-    <link href="https://haszno.com/hu/allasok/kulso/824320"/>
-    <published>2027-01-01T00:02:05.000Z</published>
-    <updated>2027-01-02T07:11:41.806Z</updated>
-    <summary>remote · Haszno Score 78/100</summary>
-  </entry>
-  <entry>
-    <title>Junior Team Lead (AV) - EMEA market – TSMG</title>
-    <id>https://haszno.com/hu/allasok/kulso/821279</id>
-    <link href="https://haszno.com/hu/allasok/kulso/821279"/>
-    <published>2026-12-31T23:28:38.000Z</published>
-    <updated>2026-12-31T23:28:38.000Z</updated>
-    <summary>remote · Haszno Score 83/100</summary>
-  </entry>
-  <entry>
-    <title>Backend Software Engineer (Rust, Fully Remote) – MetalBear</title>
-    <id>https://haszno.com/hu/allasok/kulso/821280</id>
-    <link href="https://haszno.com/hu/allasok/kulso/821280"/>
-    <published>2026-12-31T22:58:53.000Z</published>
-    <updated>2026-12-31T22:58:53.000Z</updated>
-    <summary>remote · Haszno Score 78/100</summary>
-  </entry>
-  <entry>
-    <title>Agentic Audio Specialist - Freelance AI Trainer Project – Invisible Technologies</title>
-    <id>https://haszno.com/hu/allasok/kulso/832467</id>
-    <link href="https://haszno.com/hu/allasok/kulso/832467"/>
-    <published>2026-12-31T22:55:18.000Z</published>
-    <updated>2026-12-31T22:55:18.000Z</updated>
-    <summary>remote · Haszno Score 65/100</summary>
-  </entry>
-  <entry>
-    <title>SAP BW / BDC Developer (Data Engineer – SAP Data &amp; BI) (m/f/d) – TD SYNNEX</title>
-    <id>https://haszno.com/hu/allasok/kulso/832475</id>
-    <link href="https://haszno.com/hu/allasok/kulso/832475"/>
-    <published>2026-12-31T22:54:24.000Z</published>
-    <updated>2026-12-31T22:54:24.000Z</updated>
-    <summary>remote · Haszno Score 84/100</summary>
   </entry>
 </feed>

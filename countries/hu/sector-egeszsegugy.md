@@ -1,16 +1,14 @@
 # Healthcare – Egészségügy · Hungary – Magyarország
 
-175 open jobs · 100 companies · Haszno Score 76/100 · 🆕 5 new in 24 h
+175 open jobs · 100 companies · Haszno Score 76/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Radiográfus](https://haszno.com/hu/allasok/kulso/841216) – Nagyatadi Kórház – Nagyatad · **81** · 🆕
 - [Bőrgyógyász szakorvos](https://haszno.com/hu/allasok/kulso/841217) – Ferencvarosi Egeszsegugyi Szolgalat – Budapest · **73** · 🆕
 - [Rehabilitációs orvosszakértő](https://haszno.com/hu/allasok/kulso/841218) – Budapest Fovaros Kormanyhivatala – Budapest · **85** · 🆕
-- [Gyógyszertári szakasszisztens](https://haszno.com/hu/allasok/kulso/841221) – Szent Lorinc Patika Bt. – Budapest · **78** · 🆕
-- [Safety Evaluation and Risk Management Physician (LV)](https://haszno.com/hu/allasok/kulso/841223) – Tech People Hungary Kft. – Budapest · **85** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -20,11 +18,11 @@ Haszno Score: **80**/100
 
 ## Affidea Group Kft. (3)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Foglalkozás-Egészségügyi Szakorvos](https://haszno.com/hu/allasok/kulso/687645) – Hungary · **66**
-- [Foglalkozás egészségügyi asszisztens](https://haszno.com/hu/allasok/kulso/687643) – Hungary · **66**
-- [Mentőtiszt / Mentőápoló](https://haszno.com/hu/allasok/kulso/687563) – Hungary · **66**
+- [Foglalkozás-Egészségügyi Szakorvos](https://haszno.com/hu/allasok/kulso/687645) – Hungary · **68**
+- [Foglalkozás egészségügyi asszisztens](https://haszno.com/hu/allasok/kulso/687643) – Hungary · **68**
+- [Mentőtiszt / Mentőápoló](https://haszno.com/hu/allasok/kulso/687563) – Hungary · **68**
 
 ## Arany Osz Nyugdijas Otthon Szolgáltató Kozhasznu Nonprofit Kft. (1)
 
@@ -142,11 +140,11 @@ Haszno Score: **78**/100
 
 ## Ceva Santé Animale (3)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [GID Laboráns](https://haszno.com/hu/allasok/kulso/716751) – Budapest · **66**
-- [GID Laboráns](https://haszno.com/hu/allasok/kulso/676920) – Budapest · **66**
-- [GID Laboráns](https://haszno.com/hu/allasok/kulso/676280) – Budapest · **66**
+- [GID Laboráns](https://haszno.com/hu/allasok/kulso/716751) – Budapest · **68**
+- [GID Laboráns](https://haszno.com/hu/allasok/kulso/676920) – Budapest · **68**
+- [GID Laboráns](https://haszno.com/hu/allasok/kulso/676280) – Budapest · **68**
 
 ## Civil Ertek Egyesulet (1)
 
@@ -236,9 +234,9 @@ Haszno Score: **72**/100
 
 ## Fővárosi Önkormányzat Vázsonyi Vilmos Idősek Otthona (1)
 
-Haszno Score: **83**/100
+Haszno Score: **80**/100
 
-- [Szakápoló](https://haszno.com/hu/allasok/kulso/622146) – Budapest · **83**
+- [Szakápoló](https://haszno.com/hu/allasok/kulso/622146) – Budapest · **80**
 
 ## Goodwill Pharma Nyrt. (1)
 
@@ -280,9 +278,9 @@ Haszno Score: **70**/100
 
 ## Johnson &amp; Johnson MedTech (1)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
-- [Senior Territory Manager Orthopedics](https://haszno.com/hu/allasok/kulso/652390) – Budapest · **73**
+- [Senior Territory Manager Orthopedics](https://haszno.com/hu/allasok/kulso/652390) – Budapest · **70**
 
 ## Katholische Kirche in Oberösterreich (1)
 
@@ -452,9 +450,9 @@ Haszno Score: **78**/100
 
 ## Orszagos Rendor Fokapitanysag (1)
 
-Haszno Score: **58**/100
+Haszno Score: **61**/100
 
-- [Foglalkozás-egészségügyi orvos](https://haszno.com/hu/allasok/kulso/248629) – Salgótarján · **58**
+- [Foglalkozás-egészségügyi orvos](https://haszno.com/hu/allasok/kulso/248629) – Salgótarján · **61**
 
 ## Pater Barkanyi Janos Katolikus Ovoda Altalanos Iskola és Gimnazium (1)
 
@@ -535,9 +533,9 @@ Haszno Score: **75**/100
 
 ## Sarvari Szent Laszlo Kórház (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Segédápoló](https://haszno.com/hu/allasok/kulso/687564) – Sárvár · **71**
+- [Segédápoló](https://haszno.com/hu/allasok/kulso/687564) – Sárvár · **73**
 
 ## Semmelweis University (2)
 
@@ -574,7 +572,7 @@ Haszno Score: **89**/100
 
 Haszno Score: **78**/100
 
-- [Gyógyszertári szakasszisztens](https://haszno.com/hu/allasok/kulso/841221) – Budapest · **78** · 🆕
+- [Gyógyszertári szakasszisztens](https://haszno.com/hu/allasok/kulso/841221) – Budapest · **78**
 
 ## Szent Vince Otthon (2)
 
@@ -593,7 +591,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **85**/100
 
-- [Safety Evaluation and Risk Management Physician (LV)](https://haszno.com/hu/allasok/kulso/841223) – Budapest · **85** · 🆕
+- [Safety Evaluation and Risk Management Physician (LV)](https://haszno.com/hu/allasok/kulso/841223) – Budapest · **85**
 
 ## Telemedi (1)
 

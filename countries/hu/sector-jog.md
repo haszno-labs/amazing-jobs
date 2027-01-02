@@ -269,9 +269,9 @@ Haszno Score: **78**/100
 
 ## SunTech (1)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Regulatory Affairs Specialist](https://haszno.com/hu/allasok/kulso/694399) – Budapest · remote · **70**
+- [Regulatory Affairs Specialist](https://haszno.com/hu/allasok/kulso/694399) – Budapest · remote · **72**
 
 ## Szikora Ugyvedi (1)
 

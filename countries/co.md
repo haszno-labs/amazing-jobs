@@ -45,9 +45,9 @@ Haszno Score: **65**/100
 
 ## Check Point Software (1)
 
-Haszno Score: **77**/100
+Haszno Score: **73**/100
 
-- [Country Manager, North LATAM, Central America, Caribbean](https://haszno.com/hu/allasok/kulso/822697) – Colombia · **77**
+- [Country Manager, North LATAM, Central America, Caribbean](https://haszno.com/hu/allasok/kulso/822697) – Colombia · **73**
 
 ## Christie (1)
 
@@ -98,14 +98,14 @@ Haszno Score: **70**/100
 - [Trabaja desde CASA/ Descansa domingos y festivos](https://haszno.com/hu/allasok/kulso/707447) – Colombia · **70**
 - [Buscamos Asesores de Servicio al Cliente y/o recuperación de cartera / Trabajo d](https://haszno.com/hu/allasok/kulso/707439) – Colombia · **70**
 - [Buscamos personas con discapacidad física trabaja desde casa como Asesor(a) de c](https://haszno.com/hu/allasok/kulso/707422) – Colombia · **70**
-- [Vendedor Call Center // Teletrabajo](https://haszno.com/hu/allasok/kulso/697277) – Colombia · **70**
-- [Buscamos Estudiantes en Áreas de Sistemas, Software para trabajar desde casa //](https://haszno.com/hu/allasok/kulso/697275) – Colombia · **70**
+- [Vendedor Call Center // Teletrabajo](https://haszno.com/hu/allasok/kulso/697277) – Colombia · **68**
+- [Buscamos Estudiantes en Áreas de Sistemas, Software para trabajar desde casa //](https://haszno.com/hu/allasok/kulso/697275) – Colombia · **68**
 
 ## First Line Software (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Sitefinity Engineer](https://haszno.com/hu/allasok/kulso/675635) – Colombia · **63**
+- [Sitefinity Engineer](https://haszno.com/hu/allasok/kulso/675635) – Colombia · **65**
 
 ## Gesthion Organizacional S.A.S. (1)
 
@@ -183,9 +183,9 @@ Haszno Score: **64**/100
 
 ## Mercy Corps (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Oficial de beneficios globales - Colombia.](https://haszno.com/hu/allasok/kulso/675602) – Colombia · **63**
+- [Oficial de beneficios globales - Colombia.](https://haszno.com/hu/allasok/kulso/675602) – Colombia · **65**
 
 ## Mindrift (5)
 
@@ -195,7 +195,7 @@ Haszno Score: **73**/100
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/738495) – Colombia · **72**
 - [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/738340) – Colombia · **72**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/707477) – Colombia · **72**
-- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/697298) – Colombia · **72**
+- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/697298) – Colombia · **70**
 
 ## NovoPayment (1)
 
@@ -219,7 +219,7 @@ Haszno Score: **72**/100
 - [Hacker Senior](https://haszno.com/hu/allasok/kulso/738398) – Colombia · **72**
 - [Desarrollador Cobol - Mainframe](https://haszno.com/hu/allasok/kulso/738348) – Colombia · **72**
 - [Líder de Inteligencia Artificial - Machine Learning](https://haszno.com/hu/allasok/kulso/707448) – Colombia · **72**
-- [Desarrollador Backend Java](https://haszno.com/hu/allasok/kulso/697254) – Colombia · **72**
+- [Desarrollador Backend Java](https://haszno.com/hu/allasok/kulso/697254) – Colombia · **70**
 
 ## Okendo (1)
 
@@ -256,9 +256,9 @@ Haszno Score: **70**/100
 
 ## RAB2B (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Media Planner](https://haszno.com/hu/allasok/kulso/684577) – Colombia · **66**
+- [Media Planner](https://haszno.com/hu/allasok/kulso/684577) – Colombia · **68**
 
 ## Sezzle (1)
 
@@ -277,9 +277,9 @@ Haszno Score: **70**/100
 
 ## SnappyCX (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Healthcare Compliance Onboarding Specialist](https://haszno.com/hu/allasok/kulso/684401) – Colombia · **63**
+- [Healthcare Compliance Onboarding Specialist](https://haszno.com/hu/allasok/kulso/684401) – Colombia · **65**
 
 ## Structured Agency (1)
 
@@ -309,9 +309,9 @@ Haszno Score: **70**/100
 
 ## TaskUs (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Corporate Talent Acquisition Specialist - Internship Program](https://haszno.com/hu/allasok/kulso/679999) – Colombia · **63**
+- [Corporate Talent Acquisition Specialist - Internship Program](https://haszno.com/hu/allasok/kulso/679999) – Colombia · **65**
 
 ## TeamTalent (1)
 

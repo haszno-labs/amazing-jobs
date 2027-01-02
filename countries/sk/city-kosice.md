@@ -101,9 +101,9 @@ Haszno Score: **79**/100
 
 ## ANTIK Telecom s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
-- [Servisný technik pre inovatívne technológie](https://haszno.com/hu/allasok/kulso/581955) – Košice · **77**
+- [Servisný technik pre inovatívne technológie](https://haszno.com/hu/allasok/kulso/581955) – Košice · **74**
 
 ## APLEND, s.r.o. (1)
 
@@ -662,9 +662,9 @@ Haszno Score: **62**/100
 
 ## GlobalLogic (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [FDE NVIDIA Digital Twin Expert IRC309466](https://haszno.com/hu/allasok/kulso/677428) – Košice · **71**
+- [FDE NVIDIA Digital Twin Expert IRC309466](https://haszno.com/hu/allasok/kulso/677428) – Košice · **73**
 
 ## GOLDEN ROYAL Group, s.r.o. (2)
 
@@ -758,9 +758,9 @@ Haszno Score: **69**/100
 
 ## Hitachi Energy (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Junior Electrical Designer for HV Stations (thorough training under the supervision of an experienced colleague)](https://haszno.com/hu/allasok/kulso/694935) – Košice · **73**
+- [Junior Electrical Designer for HV Stations (thorough training under the supervision of an experienced colleague)](https://haszno.com/hu/allasok/kulso/694935) – Košice · **75**
 
 ## Hitachi Energy Slovakia, s.r.o. (3)
 
@@ -1397,9 +1397,9 @@ Haszno Score: **79**/100
 
 ## PwC Slovakia (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Project Manager with German (m/f)](https://haszno.com/hu/allasok/kulso/662178) – Košice · **71**
+- [Project Manager with German (m/f)](https://haszno.com/hu/allasok/kulso/662178) – Košice · **69**
 
 ## Rafano s.r.o. (1)
 
@@ -1627,10 +1627,10 @@ Haszno Score: **79**/100
 
 ## TESCO STORES SR, a.s. (2)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
 - [Pracovník/Čka Mobilnej Údržby pre Tesco Košice Trolejbusová](https://haszno.com/hu/allasok/kulso/787244) – Košice · **74**
-- [Pracovník/Čka Mobilnej Údržby pre Tesco Košice Trolejbusová](https://haszno.com/hu/allasok/kulso/775645) – Košice · **74**
+- [Pracovník/Čka Mobilnej Údržby pre Tesco Košice Trolejbusová](https://haszno.com/hu/allasok/kulso/775645) – Košice · **69**
 
 ## Textile House for EURO TRADE, s.r.o. (2)
 
@@ -1813,9 +1813,9 @@ Haszno Score: **80**/100
 
 ## Wolt Slovensko s. r. o. (1)
 
-Haszno Score: **64**/100
+Haszno Score: **62**/100
 
-- [Wolt\: Atraktívna práca kuriéra v Košiciach!](https://haszno.com/hu/allasok/kulso/594589) – Košice · **64**
+- [Wolt\: Atraktívna práca kuriéra v Košiciach!](https://haszno.com/hu/allasok/kulso/594589) – Košice · **62**
 
 ## XLSK nábytok, s.r.o (2)
 

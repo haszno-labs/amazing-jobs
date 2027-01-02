@@ -1,6 +1,6 @@
 # Administration – Adminisztráció · Slovakia – Szlovákia
 
-564 open jobs · 427 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+563 open jobs · 426 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -37,12 +37,6 @@ Haszno Score: **76**/100
 Haszno Score: **73**/100
 
 - [Administratívna pracovníčka/pracovník v skladových priestoroch](https://haszno.com/hu/allasok/kulso/587753) – Cukrovarská, Sládkovičovo · **73**
-
-## Adient (1)
-
-Haszno Score: **65**/100
-
-- [Plant Assistant](https://haszno.com/hu/allasok/kulso/635851) – Bratislava · **65**
 
 ## Adient Slovakia s.r.o. (1)
 
@@ -658,9 +652,9 @@ Haszno Score: **61**/100
 
 ## EXACT Invest s. r. o. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **63**/100
 
-- [Hľadáme šikovného asistenta vedúceho skladu.](https://haszno.com/hu/allasok/kulso/574928) – Chocholná - Velčice · **66**
+- [Hľadáme šikovného asistenta vedúceho skladu.](https://haszno.com/hu/allasok/kulso/574928) – Chocholná - Velčice · **63**
 
 ## EXIsport, s.r.o. (1)
 
@@ -1096,9 +1090,9 @@ Haszno Score: **65**/100
 
 ## Kallis, s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Fakturant/fakturantka + administratíva](https://haszno.com/hu/allasok/kulso/588275) – Sládkovičova 248/8, Ružomberok · **72**
+- [Fakturant/fakturantka + administratíva](https://haszno.com/hu/allasok/kulso/588275) – Sládkovičova 248/8, Ružomberok · **70**
 
 ## Kanadevia Inova Slovensko s.r.o. (5)
 
@@ -1173,9 +1167,9 @@ Haszno Score: **72**/100
 
 ## KRAVKY, s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
-- [Recepčná/ý / asistent/ka vo fitness prevádzke](https://haszno.com/hu/allasok/kulso/574874) – Technopol II, Kutlíkova, Petržalka · **77**
+- [Recepčná/ý / asistent/ka vo fitness prevádzke](https://haszno.com/hu/allasok/kulso/574874) – Technopol II, Kutlíkova, Petržalka · **74**
 
 ## KUKA Slovakia s.r.o. (1)
 

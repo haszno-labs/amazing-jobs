@@ -24,9 +24,9 @@ Haszno Score: **78**/100
 
 ## Caip Hungary Intelligent Cockpit System Kft. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **69**/100
 
-- [Senior Finance &amp; Tax Accountant](https://haszno.com/hu/allasok/kulso/248673) – Nyíregyháza · **66**
+- [Senior Finance &amp; Tax Accountant](https://haszno.com/hu/allasok/kulso/248673) – Nyíregyháza · **69**
 
 ## Dape Trade Kft. (1)
 
@@ -85,9 +85,9 @@ Haszno Score: **78**/100
 
 ## Mav Palyamukodtetesi Zrt. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **77**/100
 
-- [Műszerész (biztosítóberendezési területre)](https://haszno.com/hu/allasok/kulso/641869) – Nyíregyháza · **74**
+- [Műszerész (biztosítóberendezési területre)](https://haszno.com/hu/allasok/kulso/641869) – Nyíregyháza · **77**
 
 ## Minczer Laszlo Ferenc (1)
 

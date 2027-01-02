@@ -1,13 +1,12 @@
 # Budaörs · Hungary – Magyarország
 
-52 open jobs · 35 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
+52 open jobs · 35 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Beszerzési csoportvezető](https://haszno.com/hu/allasok/kulso/841211) – Er Partners Consulting Korlátolt Felelősségű Társaság – Budaörs · **78** · 🆕
-- [Univerzális tanácsadó - Budaörs/Törökbálint](https://haszno.com/hu/allasok/kulso/841200) – Mbh Bank Nyrt. – Budaörs · **85** · 🆕
 
 ## Adok Kft. (1)
 
@@ -60,9 +59,9 @@ Haszno Score: **73**/100
 
 ## Flaga Hungaria Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Logisztikai adminisztrátor](https://haszno.com/hu/allasok/kulso/619623) – Budaörs · **76**
+- [Logisztikai adminisztrátor](https://haszno.com/hu/allasok/kulso/619623) – Budaörs · **73**
 
 ## IKEA (2)
 
@@ -73,9 +72,9 @@ Haszno Score: **81**/100
 
 ## KARDEX (1)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Human Rights Sustainability Specialist](https://haszno.com/hu/allasok/kulso/686432) – Budaörs · **70**
+- [Human Rights Sustainability Specialist](https://haszno.com/hu/allasok/kulso/686432) – Budaörs · **72**
 
 ## Kfc (2)
 
@@ -112,7 +111,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **85**/100
 
-- [Univerzális tanácsadó - Budaörs/Törökbálint](https://haszno.com/hu/allasok/kulso/841200) – Budaörs · **85** · 🆕
+- [Univerzális tanácsadó - Budaörs/Törökbálint](https://haszno.com/hu/allasok/kulso/841200) – Budaörs · **85**
 
 ## Medi Radiopharma Kft. (1)
 
@@ -202,9 +201,9 @@ Haszno Score: **73**/100
 
 ## TotalEnergies (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Accountant Assistant (m/f/x)](https://haszno.com/hu/allasok/kulso/685788) – Budaörs · **66**
+- [Accountant Assistant (m/f/x)](https://haszno.com/hu/allasok/kulso/685788) – Budaörs · **68**
 
 ## Újbuda Prizma Közhasznú Nonprofit Kft. (1)
 

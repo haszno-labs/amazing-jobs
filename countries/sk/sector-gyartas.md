@@ -1043,9 +1043,9 @@ Haszno Score: **84**/100
 
 ## MEGGLE Slovakia s. r. o. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Operátor/Operátorka výroby](https://haszno.com/hu/allasok/kulso/608466) – Studená 35, Bratislava · **76**
+- [Operátor/Operátorka výroby](https://haszno.com/hu/allasok/kulso/608466) – Studená 35, Bratislava · **74**
 
 ## Metal Service Centre - IMC Slovakia, s.r.o. (1)
 
@@ -1583,9 +1583,9 @@ Haszno Score: **76**/100
 
 ## Stranger Soccer (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [License Owner / Operator, Bratislava](https://haszno.com/hu/allasok/kulso/682983) – Bratislava · **69**
+- [License Owner / Operator, Bratislava](https://haszno.com/hu/allasok/kulso/682983) – Bratislava · **71**
 
 ## Stredoslovenská distribučná, a.s. (1)
 

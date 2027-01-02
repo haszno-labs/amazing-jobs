@@ -18,18 +18,18 @@ Haszno Score: **76**/100
 
 ## Falcon Funded (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [UGC Creator - Ecuador](https://haszno.com/hu/allasok/kulso/684545) – Ecuador · **66**
+- [UGC Creator - Ecuador](https://haszno.com/hu/allasok/kulso/684545) – Ecuador · **68**
 
 ## Mindrift (4)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/798328) – Ecuador · **77**
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/793588) – Ecuador · **77**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/738449) – Ecuador · **72**
-- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/697261) – Ecuador · **72**
+- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/697261) – Ecuador · **70**
 
 ## Rebootmonkey (1)
 

@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/ca.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2027-01-02T11:11:23.303Z</updated>
+  <updated>2027-01-02T13:11:26.349Z</updated>
   <entry>
     <title>Scaled Implementation Consultant, Canada – Samsara</title>
     <id>https://haszno.com/hu/allasok/kulso/845744</id>
@@ -37,6 +37,22 @@
     <published>2027-01-02T07:02:37.000Z</published>
     <updated>2027-01-02T07:02:37.000Z</updated>
     <summary>Canada · Haszno Score 75/100</summary>
+  </entry>
+  <entry>
+    <title>Senior Software Engineer – 3Y Health</title>
+    <id>https://haszno.com/hu/allasok/kulso/847433</id>
+    <link href="https://haszno.com/hu/allasok/kulso/847433"/>
+    <published>2027-01-02T06:46:37.000Z</published>
+    <updated>2027-01-02T06:46:37.000Z</updated>
+    <summary>remote · Haszno Score 82/100</summary>
+  </entry>
+  <entry>
+    <title>Member of Technical Staff – 3Y Health</title>
+    <id>https://haszno.com/hu/allasok/kulso/847446</id>
+    <link href="https://haszno.com/hu/allasok/kulso/847446"/>
+    <published>2027-01-02T04:41:45.000Z</published>
+    <updated>2027-01-02T04:41:45.000Z</updated>
+    <summary>remote · Haszno Score 82/100</summary>
   </entry>
   <entry>
     <title>Senior Software Engineer (Conductor) – PocketHealth</title>
@@ -203,8 +219,8 @@
     <id>https://haszno.com/hu/allasok/kulso/833553</id>
     <link href="https://haszno.com/hu/allasok/kulso/833553"/>
     <published>2027-01-01T14:07:19.000Z</published>
-    <updated>2027-01-01T14:07:19.000Z</updated>
-    <summary>remote · Haszno Score 76/100</summary>
+    <updated>2027-01-02T13:11:26.349Z</updated>
+    <summary>remote · Haszno Score 78/100</summary>
   </entry>
   <entry>
     <title>Corporate Finance Manager – Babylist</title>
@@ -243,8 +259,8 @@
     <id>https://haszno.com/hu/allasok/kulso/831812</id>
     <link href="https://haszno.com/hu/allasok/kulso/831812"/>
     <published>2027-01-01T13:15:12.000Z</published>
-    <updated>2027-01-01T13:15:12.000Z</updated>
-    <summary>Canada · Haszno Score 75/100</summary>
+    <updated>2027-01-02T13:11:26.349Z</updated>
+    <summary>Canada · Haszno Score 70/100</summary>
   </entry>
   <entry>
     <title>Senior Machine Learning Engineer – Mozilla</title>
@@ -307,8 +323,8 @@
     <id>https://haszno.com/hu/allasok/kulso/827311</id>
     <link href="https://haszno.com/hu/allasok/kulso/827311"/>
     <published>2027-01-01T09:44:07.000Z</published>
-    <updated>2027-01-01T09:44:07.000Z</updated>
-    <summary>Canada · Haszno Score 73/100</summary>
+    <updated>2027-01-02T13:11:26.349Z</updated>
+    <summary>Canada · Haszno Score 75/100</summary>
   </entry>
   <entry>
     <title>Cloud Network Engineer – Thrive</title>
@@ -323,8 +339,8 @@
     <id>https://haszno.com/hu/allasok/kulso/827400</id>
     <link href="https://haszno.com/hu/allasok/kulso/827400"/>
     <published>2027-01-01T07:57:56.000Z</published>
-    <updated>2027-01-01T07:57:56.000Z</updated>
-    <summary>Canada · Haszno Score 77/100</summary>
+    <updated>2027-01-02T13:11:26.349Z</updated>
+    <summary>Canada · Haszno Score 73/100</summary>
   </entry>
   <entry>
     <title>Sr. Product Manager, IT Digital &amp; eCommerce – Envista</title>
@@ -379,8 +395,8 @@
     <id>https://haszno.com/hu/allasok/kulso/824316</id>
     <link href="https://haszno.com/hu/allasok/kulso/824316"/>
     <published>2027-01-01T00:02:11.000Z</published>
-    <updated>2027-01-01T00:02:11.000Z</updated>
-    <summary>remote · Haszno Score 76/100</summary>
+    <updated>2027-01-02T13:11:26.349Z</updated>
+    <summary>remote · Haszno Score 72/100</summary>
   </entry>
   <entry>
     <title>Spécialiste IA et automatisation de processus – EXFO</title>
@@ -389,21 +405,5 @@
     <published>2026-12-31T23:43:42.187Z</published>
     <updated>2026-12-31T23:43:42.187Z</updated>
     <summary>Québec, Quebec, Canada · Haszno Score 71/100</summary>
-  </entry>
-  <entry>
-    <title>Fullstack Software Engineer – Cardata</title>
-    <id>https://haszno.com/hu/allasok/kulso/817614</id>
-    <link href="https://haszno.com/hu/allasok/kulso/817614"/>
-    <published>2026-12-31T20:45:00.000Z</published>
-    <updated>2026-12-31T20:45:00.000Z</updated>
-    <summary>Canada · Haszno Score 70/100</summary>
-  </entry>
-  <entry>
-    <title>Senior Incident Response Engagement Manager – Arctic Wolf</title>
-    <id>https://haszno.com/hu/allasok/kulso/817625</id>
-    <link href="https://haszno.com/hu/allasok/kulso/817625"/>
-    <published>2026-12-31T20:20:26.000Z</published>
-    <updated>2026-12-31T20:20:26.000Z</updated>
-    <summary>Canada · Haszno Score 75/100</summary>
   </entry>
 </feed>

@@ -47,10 +47,10 @@ Haszno Score: **80**/100
 
 ## AGCO Corporation (2)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
 - [Receptionist](https://haszno.com/hu/allasok/kulso/644118) – Budapest · **73**
-- [Receptionist](https://haszno.com/hu/allasok/kulso/637745) – Budapest · **73**
+- [Receptionist](https://haszno.com/hu/allasok/kulso/637745) – Budapest · **68**
 
 ## Akacfa Idoseket Gondozo és Segito Nonprofit Kozhasznu Kft. (1)
 
@@ -115,9 +115,9 @@ Haszno Score: **78**/100
 
 ## Con Work Szolgáltató és Kereskedelmi Iskolaszövetkezet (1)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
-- [Konyhai kisegítős diákot keresünk](https://haszno.com/hu/allasok/kulso/803260) – Hungary · **75**
+- [Konyhai kisegítős diákot keresünk](https://haszno.com/hu/allasok/kulso/803260) – Hungary · **77**
 
 ## Derek Bt. (1)
 
@@ -144,15 +144,15 @@ Haszno Score: **67**/100
 
 ## Eatrend Kft. (1)
 
-Haszno Score: **88**/100
+Haszno Score: **91**/100
 
-- [Szakács](https://haszno.com/hu/allasok/kulso/764422) – Sopron · **88**
+- [Szakács](https://haszno.com/hu/allasok/kulso/764422) – Sopron · **91**
 
 ## education (1)
 
-Haszno Score: **65**/100
+Haszno Score: **67**/100
 
-- [Adjoint au chef d'équipe restauration entretien scolaire 31,5/35 - CDD (H/F)](https://haszno.com/hu/allasok/kulso/686371) – Vác · **65**
+- [Adjoint au chef d'équipe restauration entretien scolaire 31,5/35 - CDD (H/F)](https://haszno.com/hu/allasok/kulso/686371) – Vác · **67**
 
 ## Elevenpark Kft. (3)
 
@@ -281,10 +281,10 @@ Haszno Score: **86**/100
 
 ## JLL (2)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
 - [Receptionist](https://haszno.com/hu/allasok/kulso/659315) – Budapest · **75**
-- [Receptionist](https://haszno.com/hu/allasok/kulso/637753) – Budapest · **71**
+- [Receptionist](https://haszno.com/hu/allasok/kulso/637753) – Budapest · **66**
 
 ## Kapernaum Szeretetotthon (1)
 
@@ -300,15 +300,15 @@ Haszno Score: **78**/100
 
 ## Kerekegyházi Közös Önkormányzati Hivatal (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [szakács](https://haszno.com/hu/allasok/kulso/595190) – Kerekegyháza · **78**
+- [szakács](https://haszno.com/hu/allasok/kulso/595190) – Kerekegyháza · **73**
 
 ## KESZTHELYI KÓRHÁZ (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [szakács](https://haszno.com/hu/allasok/kulso/595191) – Keszthely · **80**
+- [szakács](https://haszno.com/hu/allasok/kulso/595191) – Keszthely · **75**
 
 ## Kfc (34)
 
@@ -464,9 +464,9 @@ Haszno Score: **78**/100
 
 ## Menton Jobs Kft. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **78**/100
 
-- [Pék/Cukrász - Győr](https://haszno.com/hu/allasok/kulso/276660) – Győr · **75**
+- [Pék/Cukrász - Győr](https://haszno.com/hu/allasok/kulso/276660) – Győr · **78**
 
 ## Mercure Hotels (1)
 
@@ -546,11 +546,11 @@ Haszno Score: **78**/100
 
 ## Padthaiwokbar Kft. (3)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Asisstant Restaurant Manager](https://haszno.com/hu/allasok/kulso/750258) – Hungary · **77**
-- [éttermi dolgozó (wok-előkészítő) Buda](https://haszno.com/hu/allasok/kulso/532415) – Budapest · **78**
-- [Étteremvezető-helyettes - Budapest](https://haszno.com/hu/allasok/kulso/434331) – Budapest · **80**
+- [Asisstant Restaurant Manager](https://haszno.com/hu/allasok/kulso/750258) – Hungary · **75**
+- [éttermi dolgozó (wok-előkészítő) Buda](https://haszno.com/hu/allasok/kulso/532415) – Budapest · **76**
+- [Étteremvezető-helyettes - Budapest](https://haszno.com/hu/allasok/kulso/434331) – Budapest · **78**
 
 ## Pannon Hotel Menedzsment Kft. (1)
 
@@ -633,9 +633,9 @@ Haszno Score: **81**/100
 
 ## Sodexo Services Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **79**/100
 
-- [Recepciós](https://haszno.com/hu/allasok/kulso/650714) – Budapest · **76**
+- [Recepciós](https://haszno.com/hu/allasok/kulso/650714) – Budapest · **79**
 
 ## Soroksári Buci Pékség (1)
 

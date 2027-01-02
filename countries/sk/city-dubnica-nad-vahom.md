@@ -1,6 +1,6 @@
 # Dubnica nad Váhom · Slovakia – Szlovákia
 
-77 open jobs · 40 companies · Haszno Score 71/100
+76 open jobs · 39 companies · Haszno Score 71/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -56,12 +56,6 @@ Haszno Score: **79**/100
 Haszno Score: **69**/100
 
 - [Kuchár/kuchárka so zápalom pre gastronómiu - staňte sa súčasťou nášho profesionálneho tímu a rozvíjajte svoje zručnosti](https://haszno.com/hu/allasok/kulso/567114) – Dubnica nad Váhom · **69**
-
-## Danfoss (1)
-
-Haszno Score: **68**/100
-
-- [Vedúci/Vedúca výrobného ostrova](https://haszno.com/hu/allasok/kulso/635845) – Dubnica nad Váhom · **68**
 
 ## Danfoss Power Solutions a.s. (2)
 

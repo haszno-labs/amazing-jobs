@@ -429,9 +429,9 @@ Haszno Score: **72**/100
 
 ## Gastro LM s.r.o. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Zdravotná sestra](https://haszno.com/hu/allasok/kulso/683028) – Jurkovičova, Prešov-Sekčov · **68**
+- [Zdravotná sestra](https://haszno.com/hu/allasok/kulso/683028) – Jurkovičova, Prešov-Sekčov · **70**
 
 ## GEA s.r.o. (1)
 
@@ -694,9 +694,9 @@ Haszno Score: **59**/100
 
 ## Občianske združenie Barlička (1)
 
-Haszno Score: **67**/100
+Haszno Score: **65**/100
 
-- [Zdravotná sestra so špecializáciou](https://haszno.com/hu/allasok/kulso/581873) – Hlavná 56, Veľký Šariš · **67**
+- [Zdravotná sestra so špecializáciou](https://haszno.com/hu/allasok/kulso/581873) – Hlavná 56, Veľký Šariš · **65**
 
 ## OK AMBULANCIA, a. s. (3)
 
@@ -999,9 +999,9 @@ Haszno Score: **74**/100
 
 ## TOPDENT, s. r. o. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **74**/100
 
-- [Zdravotná sestra v zabehnutej zubnej klinike v Topoľčanoch](https://haszno.com/hu/allasok/kulso/578897) – Topdental - Zubná klinika Topoľčany, Streďanská, Topoľčany · **71**
+- [Zdravotná sestra v zabehnutej zubnej klinike v Topoľčanoch](https://haszno.com/hu/allasok/kulso/578897) – Topdental - Zubná klinika Topoľčany, Streďanská, Topoľčany · **74**
 
 ## TREA plus s.r.o. (1)
 
@@ -1085,9 +1085,9 @@ Haszno Score: **75**/100
 
 ## YS s. r. o. ÚsmevDent (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Zdravotná sestra](https://haszno.com/hu/allasok/kulso/695463) – Sládkovičova 9, Banská Bystrica-Radvaň · **69**
+- [Zdravotná sestra](https://haszno.com/hu/allasok/kulso/695463) – Sládkovičova 9, Banská Bystrica-Radvaň · **71**
 
 ## Zariadenie sociálnych služieb Náruč (1)
 

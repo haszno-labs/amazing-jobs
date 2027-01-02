@@ -11,9 +11,9 @@
 
 ## Aghanim (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Customer Success Producer (South Korea)](https://haszno.com/hu/allasok/kulso/688783) – South Korea · remote · **69**
+- [Customer Success Producer (South Korea)](https://haszno.com/hu/allasok/kulso/688783) – South Korea · remote · **71**
 
 ## AIA KOREA (1)
 
@@ -82,9 +82,9 @@ Haszno Score: **74**/100
 
 ## Google (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Software Engineer, Machine Learning, Edge TPU](https://haszno.com/hu/allasok/kulso/687502) – Seoul, South Korea · **69**
+- [Software Engineer, Machine Learning, Edge TPU](https://haszno.com/hu/allasok/kulso/687502) – Seoul, South Korea · **71**
 
 ## Harper (1)
 
@@ -94,15 +94,15 @@ Haszno Score: **73**/100
 
 ## Hyundai AutoEver (1)
 
-Haszno Score: **62**/100
+Haszno Score: **64**/100
 
-- [\[Tech\] AI Engineer - Physical AI Engineer](https://haszno.com/hu/allasok/kulso/687505) – Seoul, South Korea · **62**
+- [\[Tech\] AI Engineer - Physical AI Engineer](https://haszno.com/hu/allasok/kulso/687505) – Seoul, South Korea · **64**
 
 ## Hyundai Motor Company (1)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [NPU Deep Learning Compiler Engineer](https://haszno.com/hu/allasok/kulso/677985) – Seongnam, Gyeonggi, South Korea · **70**
+- [NPU Deep Learning Compiler Engineer](https://haszno.com/hu/allasok/kulso/677985) – Seongnam, Gyeonggi, South Korea · **72**
 
 ## ICEYE (1)
 

@@ -67,9 +67,9 @@ Haszno Score: **80**/100
 
 ## Lienka DD, n.o. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Opatrovateľ/ka seniorov v zariadení rodinného typu- DOMOV Lienka Vráble](https://haszno.com/hu/allasok/kulso/785097) – Dyčka 301, Vráble · **76**
+- [Opatrovateľ/ka seniorov v zariadení rodinného typu- DOMOV Lienka Vráble](https://haszno.com/hu/allasok/kulso/785097) – Dyčka 301, Vráble · **71**
 
 ## MAGNUM Co.,s.r.o. (1)
 

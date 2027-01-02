@@ -171,9 +171,9 @@ Haszno Score: **80**/100
 
 ## AutoStore (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Global Talent Acquisition Lead](https://haszno.com/hu/allasok/kulso/680127) – Poland · **63**
+- [Global Talent Acquisition Lead](https://haszno.com/hu/allasok/kulso/680127) – Poland · **65**
 
 ## Banyan Software (1)
 
@@ -198,10 +198,10 @@ Haszno Score: **80**/100
 
 ## Booksy (2)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Pricing &amp; Monetisation Strategy Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/675701) – Poland · **66**
-- [Design Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/675612) – Poland · **66**
+- [Pricing &amp; Monetisation Strategy Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/675701) – Poland · **68**
+- [Design Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/675612) – Poland · **68**
 
 ## Boosta (1)
 
@@ -272,17 +272,17 @@ Haszno Score: **70**/100
 
 ## Digital Forms (3)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [React Native Developer (Mid)](https://haszno.com/hu/allasok/kulso/643390) – Poland · **70**
-- [Backend Developer (Senior)](https://haszno.com/hu/allasok/kulso/643379) – Poland · **70**
-- [iOS Developer (Senior)](https://haszno.com/hu/allasok/kulso/643353) – Poland · **70**
+- [React Native Developer (Mid)](https://haszno.com/hu/allasok/kulso/643390) – Poland · **68**
+- [Backend Developer (Senior)](https://haszno.com/hu/allasok/kulso/643379) – Poland · **68**
+- [iOS Developer (Senior)](https://haszno.com/hu/allasok/kulso/643353) – Poland · **68**
 
 ## Distro (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Sales-Driven Personal Assistant (Freelance)](https://haszno.com/hu/allasok/kulso/683776) – Poland · remote · **78**
+- [Sales-Driven Personal Assistant (Freelance)](https://haszno.com/hu/allasok/kulso/683776) – Poland · remote · **75**
 
 ## Docplanner (5)
 
@@ -374,9 +374,9 @@ Haszno Score: **82**/100
 
 ## Housecall Pro (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Software Engineer II - Poland](https://haszno.com/hu/allasok/kulso/516737) – Poland · remote · **70**
+- [Software Engineer II - Poland](https://haszno.com/hu/allasok/kulso/516737) – Poland · remote · **65**
 
 ## HSP Group (1)
 
@@ -455,9 +455,9 @@ Haszno Score: **67**/100
 
 ## Ledgebrook (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Underwriting Support Analyst](https://haszno.com/hu/allasok/kulso/784067) – Poland · **75**
+- [Underwriting Support Analyst](https://haszno.com/hu/allasok/kulso/784067) – Poland · **73**
 
 ## Lenovo (1)
 
@@ -726,9 +726,9 @@ Haszno Score: **74**/100
 
 ## Moniepoint (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/757696) – Poland · **70**
+- [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/757696) – Poland · **68**
 
 ## myPOS (1)
 
@@ -830,10 +830,10 @@ Haszno Score: **70**/100
 
 ## OX Security (2)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Senior Backend engineer - OX Code](https://haszno.com/hu/allasok/kulso/812916) – Poland · **73**
-- [Senior Backend Engineer (Platform &amp; Architecture) - AppSec Solution](https://haszno.com/hu/allasok/kulso/684599) – Poland · **66**
+- [Senior Backend engineer - OX Code](https://haszno.com/hu/allasok/kulso/812916) – Poland · **75**
+- [Senior Backend Engineer (Platform &amp; Architecture) - AppSec Solution](https://haszno.com/hu/allasok/kulso/684599) – Poland · **68**
 
 ## Össur (1)
 
@@ -1037,10 +1037,10 @@ Haszno Score: **86**/100
 
 ## Sphera (2)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Manager, DevOps](https://haszno.com/hu/allasok/kulso/680128) – Poland · **70**
-- [Software Quality Engineering Manager](https://haszno.com/hu/allasok/kulso/680104) – Poland · **70**
+- [Manager, DevOps](https://haszno.com/hu/allasok/kulso/680128) – Poland · **68**
+- [Software Quality Engineering Manager](https://haszno.com/hu/allasok/kulso/680104) – Poland · **68**
 
 ## Sprout Social (1)
 
@@ -1194,9 +1194,9 @@ Haszno Score: **83**/100
 
 ## VirtusLab (1)
 
-Haszno Score: **63**/100
+Haszno Score: **65**/100
 
-- [Python Tooling Engineer](https://haszno.com/hu/allasok/kulso/684536) – Poland · **63**
+- [Python Tooling Engineer](https://haszno.com/hu/allasok/kulso/684536) – Poland · **65**
 
 ## Vonage (2)
 

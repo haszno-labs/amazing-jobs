@@ -1,15 +1,14 @@
 # China – Kína
 
-106 open jobs · 55 companies · Haszno Score 72/100 · 🆕 4 new in 24 h
+106 open jobs · 55 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Technical Product Manager - AI Neobank](https://haszno.com/hu/allasok/kulso/840477) – Bjak – China · **80** · 🆕
 - [CEO - AI Neobank](https://haszno.com/hu/allasok/kulso/840544) – Bjak – China · **80** · 🆕
 - [District Manager](https://haszno.com/hu/allasok/kulso/836313) – AbbVie – China · **77** · 🆕
-- [Content Manager](https://haszno.com/hu/allasok/kulso/831833) – VT Markets – China · **70** · 🆕
 
 ## ABB (1)
 
@@ -41,9 +40,9 @@ Haszno Score: **66**/100
 
 ## Aghanim (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Customer Success Producer (China)](https://haszno.com/hu/allasok/kulso/688784) – China · remote · **69**
+- [Customer Success Producer (China)](https://haszno.com/hu/allasok/kulso/688784) – China · remote · **71**
 
 ## Agilent Technologies (1)
 
@@ -109,7 +108,7 @@ Haszno Score: **75**/100
 - [Business Unit Head - AI Native Email App](https://haszno.com/hu/allasok/kulso/822553) – China · **80**
 - [Technical Product Manager - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822528) – China · **80**
 - [Technical Product Lead - AI Finance](https://haszno.com/hu/allasok/kulso/822527) – China · **80**
-- [Strategy &amp; Operations Associate](https://haszno.com/hu/allasok/kulso/762064) – China · remote · **76**
+- [Strategy &amp; Operations Associate](https://haszno.com/hu/allasok/kulso/762064) – China · remote · **71**
 - [People Operations Associate - Regional](https://haszno.com/hu/allasok/kulso/742041) – China · remote · **75**
 - [People Operations Coordinator](https://haszno.com/hu/allasok/kulso/742040) – China · remote · **75**
 - [Engineering Lead](https://haszno.com/hu/allasok/kulso/737464) – China · remote · **71**
@@ -142,9 +141,9 @@ Haszno Score: **55**/100
 
 ## Canonical (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [IoT Field Engineer - China &amp; Region](https://haszno.com/hu/allasok/kulso/706477) – China · remote · **78**
+- [IoT Field Engineer - China &amp; Region](https://haszno.com/hu/allasok/kulso/706477) – China · remote · **76**
 
 ## CAXA (4)
 
@@ -163,9 +162,9 @@ Haszno Score: **76**/100
 
 ## ChinaNetCenter - The leading CDN &amp; IDC provider in China (1)
 
-Haszno Score: **55**/100
+Haszno Score: **52**/100
 
-- [27届校招-大模型开发工程师](https://haszno.com/hu/allasok/kulso/660436) – Xiamen, Fujian, China · **55**
+- [27届校招-大模型开发工程师](https://haszno.com/hu/allasok/kulso/660436) – Xiamen, Fujian, China · **52**
 
 ## Coherent Corp. (1)
 
@@ -315,15 +314,15 @@ Haszno Score: **73**/100
 
 ## Valeo (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Artificial Intelligence Engineer](https://haszno.com/hu/allasok/kulso/744243) – Wuhan, Hubei, China · **72**
+- [Artificial Intelligence Engineer](https://haszno.com/hu/allasok/kulso/744243) – Wuhan, Hubei, China · **70**
 
 ## VT Markets (1)
 
 Haszno Score: **70**/100
 
-- [Content Manager](https://haszno.com/hu/allasok/kulso/831833) – China · **70** · 🆕
+- [Content Manager](https://haszno.com/hu/allasok/kulso/831833) – China · **70**
 
 ## Welo Global (1)
 
@@ -351,10 +350,10 @@ Haszno Score: **62**/100
 
 ## 成都创信信息技术有限公司 (2)
 
-Haszno Score: **67**/100
+Haszno Score: **69**/100
 
-- [Machine Learning AI 工程师](https://haszno.com/hu/allasok/kulso/694241) – Qingdao, Shandong, China · **63**
-- [投标协调员](https://haszno.com/hu/allasok/kulso/685112) – Qingdao, Shandong, China · **71**
+- [Machine Learning AI 工程师](https://haszno.com/hu/allasok/kulso/694241) – Qingdao, Shandong, China · **65**
+- [投标协调员](https://haszno.com/hu/allasok/kulso/685112) – Qingdao, Shandong, China · **73**
 
 ## 泰康养老保险股份有限公司 (1)
 
@@ -388,6 +387,6 @@ Haszno Score: **60**/100
 
 ## 阿尔特 (1)
 
-Haszno Score: **62**/100
+Haszno Score: **64**/100
 
-- [智能体工程师](https://haszno.com/hu/allasok/kulso/687503) – Beijing, China · **62**
+- [智能体工程师](https://haszno.com/hu/allasok/kulso/687503) – Beijing, China · **64**

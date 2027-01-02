@@ -1,18 +1,19 @@
 # Türkiye – Törökország
 
-26 open jobs · 18 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+27 open jobs · 19 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Performance Marketer (Remote - Turkey)](https://haszno.com/hu/allasok/kulso/847451) – EverAI – Türkiye · remote · **85** · 🆕
 - [Sales Manager (m/w/d) 100 % Remote \| Fixum + Top-Provision](https://haszno.com/hu/allasok/kulso/831745) – Simplyright GmbH – Turkey · **85** · 🆕
 
 ## AZURREO (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [QoS Specialist](https://haszno.com/hu/allasok/kulso/808176) – Lebanon, Syrian Arab Republic, Turkey · **77**
+- [QoS Specialist](https://haszno.com/hu/allasok/kulso/808176) – Lebanon, Syrian Arab Republic, Turkey · **75**
 
 ## Bentego (2)
 
@@ -41,9 +42,15 @@ Haszno Score: **70**/100
 
 ## Docplanner (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Senior Platform Engineer (100% Remote within Türkiye)](https://haszno.com/hu/allasok/kulso/776789) – Türkiye · remote · **78**
+- [Senior Platform Engineer (100% Remote within Türkiye)](https://haszno.com/hu/allasok/kulso/776789) – Türkiye · remote · **73**
+
+## EverAI (1)
+
+Haszno Score: **85**/100
+
+- [Performance Marketer (Remote - Turkey)](https://haszno.com/hu/allasok/kulso/847451) – Türkiye · remote · **85** · 🆕
 
 ## GE Vernova (1)
 

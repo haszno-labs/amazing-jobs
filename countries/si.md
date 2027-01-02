@@ -159,9 +159,9 @@ Haszno Score: **62**/100
 
 ## Celtra (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [DevOps Engineer](https://haszno.com/hu/allasok/kulso/685113) – Ljubljana, Slovenia · remote · **68**
+- [DevOps Engineer](https://haszno.com/hu/allasok/kulso/685113) – Ljubljana, Slovenia · remote · **70**
 
 ## Cinkarna Celje d.d. (6)
 
@@ -226,10 +226,10 @@ Haszno Score: **59**/100
 
 ## DS SMITH SLOVENIJA d.o.o. (2)
 
-Haszno Score: **64**/100
+Haszno Score: **62**/100
 
-- [Strojnik (m/ž)](https://haszno.com/hu/allasok/kulso/772014) – Logatec, Rakek · **64**
-- [Pomočnik strojnika (m/ž)](https://haszno.com/hu/allasok/kulso/772013) – Rakek · **64**
+- [Strojnik (m/ž)](https://haszno.com/hu/allasok/kulso/772014) – Logatec, Rakek · **62**
+- [Pomočnik strojnika (m/ž)](https://haszno.com/hu/allasok/kulso/772013) – Rakek · **62**
 
 ## EES sistemi d.o.o. (10)
 

@@ -989,9 +989,9 @@ Haszno Score: **79**/100
 
 ## Wolt Slovensko s. r. o. (1)
 
-Haszno Score: **64**/100
+Haszno Score: **62**/100
 
-- [Wolt\: Atraktívna práca kuriéra v Trnave!](https://haszno.com/hu/allasok/kulso/594584) – Trnava · **64**
+- [Wolt\: Atraktívna práca kuriéra v Trnave!](https://haszno.com/hu/allasok/kulso/594584) – Trnava · **62**
 
 ## Woolworth Slovensko s.r.o. (2)
 

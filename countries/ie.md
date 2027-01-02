@@ -42,9 +42,9 @@ Haszno Score: **71**/100
 
 ## Arctic Wolf (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Incident Response Engagement Manager](https://haszno.com/hu/allasok/kulso/812942) – Ireland · **75**
+- [Incident Response Engagement Manager](https://haszno.com/hu/allasok/kulso/812942) – Ireland · **73**
 
 ## Astronomer (1)
 
@@ -68,15 +68,15 @@ Haszno Score: **78**/100
 
 ## Blackline Systems Inc (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Enterprise Account Executive](https://haszno.com/hu/allasok/kulso/679992) – Ireland · **71**
+- [Enterprise Account Executive](https://haszno.com/hu/allasok/kulso/679992) – Ireland · **73**
 
 ## ClickUp (3)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [Senior Technical Account Manager - Strategic Services (EMEA)](https://haszno.com/hu/allasok/kulso/679338) – Ireland · remote · **80**
+- [Senior Technical Account Manager - Strategic Services (EMEA)](https://haszno.com/hu/allasok/kulso/679338) – Ireland · remote · **75**
 - [Enterprise Account Executive - DACH- Germany Based](https://haszno.com/hu/allasok/kulso/620927) – Ireland · remote · **71**
 - [Enterprise Account Executive - DACH](https://haszno.com/hu/allasok/kulso/620921) – Ireland · remote · **71**
 
@@ -95,9 +95,9 @@ Haszno Score: **71**/100
 
 ## Dropbox (1)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
-- [Senior Client Platform Engineer, Endpoint Platform &amp; Automation](https://haszno.com/hu/allasok/kulso/524893) – Ireland · remote · **73**
+- [Senior Client Platform Engineer, Endpoint Platform &amp; Automation](https://haszno.com/hu/allasok/kulso/524893) – Ireland · remote · **70**
 
 ## Ecolab Inc. (1)
 
@@ -158,9 +158,9 @@ Haszno Score: **77**/100
 
 ## OpenText (1)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Sr. AI Developer](https://haszno.com/hu/allasok/kulso/728445) – Cork, County Cork, Ireland · **69**
+- [Sr. AI Developer](https://haszno.com/hu/allasok/kulso/728445) – Cork, County Cork, Ireland · **67**
 
 ## Reddit (1)
 
@@ -207,9 +207,9 @@ Haszno Score: **76**/100
 
 ## Tines (1)
 
-Haszno Score: **74**/100
+Haszno Score: **71**/100
 
-- [Project Manager II](https://haszno.com/hu/allasok/kulso/679328) – Ireland · remote · **74**
+- [Project Manager II](https://haszno.com/hu/allasok/kulso/679328) – Ireland · remote · **71**
 
 ## Trolley (1)
 
