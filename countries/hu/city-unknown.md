@@ -310,9 +310,9 @@ Haszno Score: **65**/100
 
 ## BlackBelt Technology (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [Java Software Developer](https://haszno.com/hu/allasok/kulso/96) – Hungary · remote · **71**
+- [Java Software Developer](https://haszno.com/hu/allasok/kulso/96) – Hungary · remote · **66**
 
 ## Blackrock Hungary Kft. (1)
 
@@ -399,7 +399,7 @@ Haszno Score: **67**/100
 
 Haszno Score: **75**/100
 
-- [Senior Product Manager - all genders](https://haszno.com/hu/allasok/kulso/823336) – Hungary · **75** · 🆕
+- [Senior Product Manager - all genders](https://haszno.com/hu/allasok/kulso/823336) – Hungary · **75**
 - [Business Process Engineer \| AI &amp; Automation - all genders](https://haszno.com/hu/allasok/kulso/803206) – Hungary · **75**
 
 ## Centervill Kft. (1)
@@ -532,11 +532,11 @@ Haszno Score: **67**/100
 
 Haszno Score: **75**/100
 
-- [Manager - IT Infrastructure Technology Strategy &amp; Transformation](https://haszno.com/hu/allasok/kulso/823298) – Hungary · **75** · 🆕
-- [Cyber Detect &amp; Respond Advisor](https://haszno.com/hu/allasok/kulso/823296) – Hungary · **75** · 🆕
-- [AI and cloud Security Consultant, Technology &amp; Transformation](https://haszno.com/hu/allasok/kulso/823293) – Hungary · **75** · 🆕
-- [Business Analyst / Consultant in Cyber Security, Technology &amp; Transformation](https://haszno.com/hu/allasok/kulso/823291) – Hungary · **75** · 🆕
-- [Operational Technology Security Manager, Technology &amp; Transformation](https://haszno.com/hu/allasok/kulso/823288) – Hungary · **75** · 🆕
+- [Manager - IT Infrastructure Technology Strategy &amp; Transformation](https://haszno.com/hu/allasok/kulso/823298) – Hungary · **75**
+- [Cyber Detect &amp; Respond Advisor](https://haszno.com/hu/allasok/kulso/823296) – Hungary · **75**
+- [AI and cloud Security Consultant, Technology &amp; Transformation](https://haszno.com/hu/allasok/kulso/823293) – Hungary · **75**
+- [Business Analyst / Consultant in Cyber Security, Technology &amp; Transformation](https://haszno.com/hu/allasok/kulso/823291) – Hungary · **75**
+- [Operational Technology Security Manager, Technology &amp; Transformation](https://haszno.com/hu/allasok/kulso/823288) – Hungary · **75**
 
 ## DeutschAkademie (1)
 
@@ -713,7 +713,7 @@ Haszno Score: **61**/100
 
 Haszno Score: **70**/100
 
-- [Consultant - AI, Software Development and Data Analytics - Assurance Advisory Technical Team](https://haszno.com/hu/allasok/kulso/823329) – Hungary · **70** · 🆕
+- [Consultant - AI, Software Development and Data Analytics - Assurance Advisory Technical Team](https://haszno.com/hu/allasok/kulso/823329) – Hungary · **70**
 
 ## Finance And More Kft. (1)
 
@@ -894,7 +894,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **72**/100
 
-- [Embedded Systems Project Lead - Consumer Electronics](https://haszno.com/hu/allasok/kulso/823342) – Hungary · **75** · 🆕
+- [Embedded Systems Project Lead - Consumer Electronics](https://haszno.com/hu/allasok/kulso/823342) – Hungary · **75**
 - [Project Engineer – Mechanical Engineering](https://haszno.com/hu/allasok/kulso/660545) – Hungary · **68**
 
 ## Helloparks Partnership C V Magyarországi Fióktelepe (1)
@@ -1002,9 +1002,9 @@ Haszno Score: **70**/100
 
 ## Indero (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Senior Project Manager - Dermatology/Rheumatology](https://haszno.com/hu/allasok/kulso/442686) – Hungary · remote · **72**
+- [Senior Project Manager - Dermatology/Rheumatology](https://haszno.com/hu/allasok/kulso/442686) – Hungary · remote · **74**
 
 ## Infokrafts AG (1)
 
@@ -1136,10 +1136,10 @@ Haszno Score: **73**/100
 
 ## Kong (2)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
-- [Senior Software Engineer, Metering &amp; Billing](https://haszno.com/hu/allasok/kulso/822725) – Hungary · remote · **80**
-- [Staff Software Engineer, Metering and Billing](https://haszno.com/hu/allasok/kulso/821278) – Hungary · remote · **80**
+- [Senior Software Engineer, Metering &amp; Billing](https://haszno.com/hu/allasok/kulso/822725) – Hungary · remote · **82**
+- [Staff Software Engineer, Metering and Billing](https://haszno.com/hu/allasok/kulso/821278) – Hungary · remote · **82**
 
 ## KOSTAL Group (2)
 
@@ -1158,7 +1158,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **64**/100
 
-- [Consultant / Senior Consultant - Microsoft - PMO](https://haszno.com/hu/allasok/kulso/823337) – Hungary · **69** · 🆕
+- [Consultant / Senior Consultant - Microsoft - PMO](https://haszno.com/hu/allasok/kulso/823337) – Hungary · **69**
 - [Manager - US Accounting and Reporting Group - USARG](https://haszno.com/hu/allasok/kulso/687599) – Hungary · **62**
 - [SAP Finance Manager - Business Transformation](https://haszno.com/hu/allasok/kulso/629801) – Hungary · **62**
 - [Director - Internal Audit and Controls](https://haszno.com/hu/allasok/kulso/619772) – Hungary · **62**
@@ -1853,16 +1853,16 @@ Haszno Score: **73**/100
 
 Haszno Score: **70**/100
 
-- [Global Category Manager \*](https://haszno.com/hu/allasok/kulso/823334) – Hungary · **70** · 🆕
+- [Global Category Manager \*](https://haszno.com/hu/allasok/kulso/823334) – Hungary · **70**
 
 ## Sensirion AG (4)
 
 Haszno Score: **77**/100
 
-- [Teamleader - Process Engineering](https://haszno.com/hu/allasok/kulso/823351) – Hungary · **77** · 🆕
-- [Mechanical Engineer - Automation Equipment](https://haszno.com/hu/allasok/kulso/823345) – Hungary · **77** · 🆕
-- [Intern Reliability Gas Sensors](https://haszno.com/hu/allasok/kulso/823344) – Hungary · **77** · 🆕
-- [R&amp;D Engineer Core Components](https://haszno.com/hu/allasok/kulso/823343) – Hungary · **77** · 🆕
+- [Teamleader - Process Engineering](https://haszno.com/hu/allasok/kulso/823351) – Hungary · **77**
+- [Mechanical Engineer - Automation Equipment](https://haszno.com/hu/allasok/kulso/823345) – Hungary · **77**
+- [Intern Reliability Gas Sensors](https://haszno.com/hu/allasok/kulso/823344) – Hungary · **77**
+- [R&amp;D Engineer Core Components](https://haszno.com/hu/allasok/kulso/823343) – Hungary · **77**
 
 ## Shell Hungary Kereskedelmi Zrt. (1)
 
@@ -1986,10 +1986,10 @@ Haszno Score: **73**/100
 
 Haszno Score: **73**/100
 
-- [Client Success Associate](https://haszno.com/hu/allasok/kulso/823333) – Hungary · **73** · 🆕
-- [Sales Intern](https://haszno.com/hu/allasok/kulso/823332) – Hungary · **73** · 🆕
-- [Spontaneous Application](https://haszno.com/hu/allasok/kulso/823331) – Hungary · **73** · 🆕
-- [Client Success Internship](https://haszno.com/hu/allasok/kulso/823330) – Hungary · **73** · 🆕
+- [Client Success Associate](https://haszno.com/hu/allasok/kulso/823333) – Hungary · **73**
+- [Sales Intern](https://haszno.com/hu/allasok/kulso/823332) – Hungary · **73**
+- [Spontaneous Application](https://haszno.com/hu/allasok/kulso/823331) – Hungary · **73**
+- [Client Success Internship](https://haszno.com/hu/allasok/kulso/823330) – Hungary · **73**
 
 ## Swisslinx AG (1)
 
@@ -2153,7 +2153,7 @@ Haszno Score: **66**/100
 - [International Payroll Team Lead – German Speaking](https://haszno.com/hu/allasok/kulso/769724) – Hungary · **69**
 - [Materials Planner](https://haszno.com/hu/allasok/kulso/769723) – Hungary · **69**
 - [Termékfejlesztő (sütőipar)](https://haszno.com/hu/allasok/kulso/769652) – Hungary · **69**
-- [Business Development Consultant](https://haszno.com/hu/allasok/kulso/687638) – Hungary · **64**
+- [Business Development Consultant](https://haszno.com/hu/allasok/kulso/687638) – Hungary · **62**
 - [Service Delivery Leader](https://haszno.com/hu/allasok/kulso/678608) – Hungary · **62**
 - [Szenior GMP minőségbiztosító](https://haszno.com/hu/allasok/kulso/678569) – Hungary · **62**
 - [Ipari villanyszerelő](https://haszno.com/hu/allasok/kulso/660488) – Hungary · **62**
@@ -2200,13 +2200,13 @@ Haszno Score: **70**/100
 
 Haszno Score: **76**/100
 
-- [Development Engineer](https://haszno.com/hu/allasok/kulso/823356) – Hungary · **77** · 🆕
-- [Development Engineer - Embedded Systems](https://haszno.com/hu/allasok/kulso/823355) – Hungary · **77** · 🆕
-- [Development Engineer - Machine Learning](https://haszno.com/hu/allasok/kulso/823354) – Hungary · **77** · 🆕
-- [Head of Engineering](https://haszno.com/hu/allasok/kulso/823353) – Hungary · **77** · 🆕
-- [Development Engineer](https://haszno.com/hu/allasok/kulso/823352) – Hungary · **77** · 🆕
-- [Team Coordinator Product Management](https://haszno.com/hu/allasok/kulso/823348) – Hungary · **77** · 🆕
-- [Product Quality Engineer](https://haszno.com/hu/allasok/kulso/823346) – Hungary · **77** · 🆕
+- [Development Engineer](https://haszno.com/hu/allasok/kulso/823356) – Hungary · **77**
+- [Development Engineer - Embedded Systems](https://haszno.com/hu/allasok/kulso/823355) – Hungary · **77**
+- [Development Engineer - Machine Learning](https://haszno.com/hu/allasok/kulso/823354) – Hungary · **77**
+- [Head of Engineering](https://haszno.com/hu/allasok/kulso/823353) – Hungary · **77**
+- [Development Engineer](https://haszno.com/hu/allasok/kulso/823352) – Hungary · **77**
+- [Team Coordinator Product Management](https://haszno.com/hu/allasok/kulso/823348) – Hungary · **77**
+- [Product Quality Engineer](https://haszno.com/hu/allasok/kulso/823346) – Hungary · **77**
 - [Project Manager Engineering](https://haszno.com/hu/allasok/kulso/660518) – Hungary · **70**
 
 ## Veeva Systems (15)
@@ -2245,7 +2245,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **70**/100
 
-- [DevOps Engineer Expert](https://haszno.com/hu/allasok/kulso/823295) – Hungary · **70** · 🆕
+- [DevOps Engineer Expert](https://haszno.com/hu/allasok/kulso/823295) – Hungary · **70**
 
 ## Vision Recruitment Kft. (5)
 

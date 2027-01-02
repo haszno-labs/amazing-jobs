@@ -1,16 +1,15 @@
 # Administration – Adminisztráció · Hungary – Magyarország
 
-311 open jobs · 230 companies · Haszno Score 76/100 · 🆕 5 new in 24 h
+311 open jobs · 230 companies · Haszno Score 76/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [RFP helyszíni ellenőrzési referens (Tatabánya)](https://haszno.com/hu/allasok/kulso/832558) – Magyar Allamkincstar – Tatabánya · **85** · 🆕
 - [Hr Manager](https://haszno.com/hu/allasok/kulso/832572) – Trenkwalder – Rétság · **77** · 🆕
 - [Titkársági asszisztens](https://haszno.com/hu/allasok/kulso/832498) – Vakuum Hokezelo Kft. – Kincsesbanya · **78** · 🆕
 - [Külkereskedelmi asszisztens](https://haszno.com/hu/allasok/kulso/832657) – Bakony Ipari Keramia Kft. – Veszprém · **78** · 🆕
-- [HR &amp; People Development Intern - Eaton - Diákmunka](https://haszno.com/hu/allasok/kulso/823362) – Mads Marton Aron Iskolaszövetkezet – Budapest · **85** · 🆕
 
 ## Abz Innovation Kft. (1)
 
@@ -764,7 +763,7 @@ Haszno Score: **83**/100
 
 Haszno Score: **85**/100
 
-- [HR &amp; People Development Intern - Eaton - Diákmunka](https://haszno.com/hu/allasok/kulso/823362) – Budapest · **85** · 🆕
+- [HR &amp; People Development Intern - Eaton - Diákmunka](https://haszno.com/hu/allasok/kulso/823362) – Budapest · **85**
 
 ## Magyar Agrar Elelmiszergazdasagi és Videkfejlesztesi Kamara (1)
 

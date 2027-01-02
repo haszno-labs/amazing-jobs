@@ -1,14 +1,13 @@
 # Ireland – Írország
 
-53 open jobs · 37 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
+54 open jobs · 37 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Technical Product Manager - AI Investing](https://haszno.com/hu/allasok/kulso/840489) – Bjak – Ireland · **80** · 🆕
 - [Technical Program Manager](https://haszno.com/hu/allasok/kulso/831763) – Guidewire Software – Ireland · **70** · 🆕
-- [Technical Lead](https://haszno.com/hu/allasok/kulso/822530) – Bjak – Ireland · **80** · 🆕
-- [Product Engineer - AI Neobank](https://haszno.com/hu/allasok/kulso/822583) – Bjak – Ireland · **80** · 🆕
 
 ## 8 West Consulting (1)
 
@@ -53,16 +52,17 @@ Haszno Score: **71**/100
 
 - [Senior Technical Program Manager](https://haszno.com/hu/allasok/kulso/620937) – Ireland · remote · **71**
 
-## Bjak (8)
+## Bjak (9)
 
 Haszno Score: **78**/100
 
+- [Technical Product Manager - AI Investing](https://haszno.com/hu/allasok/kulso/840489) – Ireland · **80** · 🆕
 - [Technical Product Lead - AI Finance](https://haszno.com/hu/allasok/kulso/822715) – Ireland · **80**
 - [Product Lead - AI Finance](https://haszno.com/hu/allasok/kulso/822712) – Ireland · **80**
 - [Technical Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822634) – Ireland · **80**
 - [Product Lead - AI Investing](https://haszno.com/hu/allasok/kulso/822631) – Ireland · **80**
-- [Product Engineer - AI Neobank](https://haszno.com/hu/allasok/kulso/822583) – Ireland · **80** · 🆕
-- [Technical Lead](https://haszno.com/hu/allasok/kulso/822530) – Ireland · **80** · 🆕
+- [Product Engineer - AI Neobank](https://haszno.com/hu/allasok/kulso/822583) – Ireland · **80**
+- [Technical Lead](https://haszno.com/hu/allasok/kulso/822530) – Ireland · **80**
 - [Product Owner, Technical - AI Stockbroking](https://haszno.com/hu/allasok/kulso/737188) – Ireland · remote · **76**
 - [Mobile Engineer](https://haszno.com/hu/allasok/kulso/516718) – Ireland · remote · **66**
 

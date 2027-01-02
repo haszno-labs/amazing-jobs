@@ -1,18 +1,14 @@
 # Customer service – Ügyfélszolgálat · Hungary – Magyarország
 
-163 open jobs · 108 companies · Haszno Score 76/100 · 🆕 7 new in 24 h
+163 open jobs · 108 companies · Haszno Score 76/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [ügyfélszolgálati munkatárs - Debrecen](https://haszno.com/hu/allasok/kulso/832521) – K H Bank Zrt. – Debrecen · **85** · 🆕
 - [Vevői kapcsolattartó](https://haszno.com/hu/allasok/kulso/832555) – Trenkwalder – Jaszarokszallas · **77** · 🆕
 - [Fuvarozási diszpécser](https://haszno.com/hu/allasok/kulso/832536) – Hrt Intertrans Kft. – Eger · **78** · 🆕
-- [Client Success Internship](https://haszno.com/hu/allasok/kulso/823330) – Swibeco SA – Hungary · **73** · 🆕
-- [Client Success Associate](https://haszno.com/hu/allasok/kulso/823333) – Swibeco SA – Hungary · **73** · 🆕
-- [Customer Support Representative (Dutch) - Eaton - Diákmunka](https://haszno.com/hu/allasok/kulso/823358) – Mads Marton Aron Iskolaszövetkezet – Budapest · **85** · 🆕
-- [Customer Service Representative Intern (Nordics) - Eaton - Diákmunka](https://haszno.com/hu/allasok/kulso/823359) – Mads Marton Aron Iskolaszövetkezet – Budapest · **85** · 🆕
 
 ## A.P. Moller - Maersk (1)
 
@@ -347,8 +343,8 @@ Haszno Score: **76**/100
 
 Haszno Score: **85**/100
 
-- [Customer Service Representative Intern (Nordics) - Eaton - Diákmunka](https://haszno.com/hu/allasok/kulso/823359) – Budapest · **85** · 🆕
-- [Customer Support Representative (Dutch) - Eaton - Diákmunka](https://haszno.com/hu/allasok/kulso/823358) – Budapest · **85** · 🆕
+- [Customer Service Representative Intern (Nordics) - Eaton - Diákmunka](https://haszno.com/hu/allasok/kulso/823359) – Budapest · **85**
+- [Customer Support Representative (Dutch) - Eaton - Diákmunka](https://haszno.com/hu/allasok/kulso/823358) – Budapest · **85**
 
 ## Magyar Posta Zrt. (2)
 
@@ -566,8 +562,8 @@ Haszno Score: **71**/100
 
 Haszno Score: **73**/100
 
-- [Client Success Associate](https://haszno.com/hu/allasok/kulso/823333) – Hungary · **73** · 🆕
-- [Client Success Internship](https://haszno.com/hu/allasok/kulso/823330) – Hungary · **73** · 🆕
+- [Client Success Associate](https://haszno.com/hu/allasok/kulso/823333) – Hungary · **73**
+- [Client Success Internship](https://haszno.com/hu/allasok/kulso/823330) – Hungary · **73**
 
 ## The HEINEKEN Company (1)
 

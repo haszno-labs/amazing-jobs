@@ -1,11 +1,12 @@
 # Hong Kong SAR China – Hongkong KKT
 
-45 open jobs · 12 companies · Haszno Score 73/100 · 🆕 10 new in 24 h
+46 open jobs · 12 companies · Haszno Score 74/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
+- [Technical Product Manager](https://haszno.com/hu/allasok/kulso/840527) – Bjak – Hong Kong · **80** · 🆕
 - [Lead Engineer (Hong Kong)](https://haszno.com/hu/allasok/kulso/829001) – Bjak – Hong Kong SAR China · remote · **76** · 🆕
 - [Lead Engineer - AI Payments App](https://haszno.com/hu/allasok/kulso/829002) – Bjak – Hong Kong SAR China · remote · **76** · 🆕
 - [Lead Engineer - Travel FX App](https://haszno.com/hu/allasok/kulso/829003) – Bjak – Hong Kong SAR China · remote · **76** · 🆕
@@ -31,10 +32,11 @@ Haszno Score: **80**/100
 - [Client Manager, VIP/ Institutional Clients- Senior Specialist](https://haszno.com/hu/allasok/kulso/766375) – Hong Kong SAR China · remote · **82**
 - [Product Operations Manager](https://haszno.com/hu/allasok/kulso/621127) – Hong Kong SAR China · remote · **75**
 
-## Bjak (24)
+## Bjak (25)
 
-Haszno Score: **74**/100
+Haszno Score: **75**/100
 
+- [Technical Product Manager](https://haszno.com/hu/allasok/kulso/840527) – Hong Kong · **80** · 🆕
 - [Engineering Manager - AI-Native Email App](https://haszno.com/hu/allasok/kulso/829036) – Hong Kong SAR China · remote · **76**
 - [Engineering Manager - Stock Trading App](https://haszno.com/hu/allasok/kulso/829035) – Hong Kong SAR China · remote · **76**
 - [Engineering Manager - Wealth Management App](https://haszno.com/hu/allasok/kulso/829023) – Hong Kong SAR China · remote · **76** · 🆕

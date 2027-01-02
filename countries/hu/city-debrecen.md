@@ -1,10 +1,10 @@
 # Debrecen · Hungary – Magyarország
 
-119 open jobs · 80 companies · Haszno Score 77/100 · 🆕 10 new in 24 h
+119 open jobs · 80 companies · Haszno Score 77/100 · 🆕 8 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
 - [Export Sales Coordinator](https://haszno.com/hu/allasok/kulso/832516) – Beck And Partners Kft. – Debrecen · **85** · 🆕
 - [Piaci Elemző](https://haszno.com/hu/allasok/kulso/832517) – Beck And Partners Kft. – Debrecen · **85** · 🆕
@@ -14,8 +14,6 @@
 - [Projektmérnök](https://haszno.com/hu/allasok/kulso/832525) – Grafton Recruitment – Debrecen · **77** · 🆕
 - [Csomagolási operátor - külső csomagolási projektek](https://haszno.com/hu/allasok/kulso/832526) – Deufol Hungary Kft. – Debrecen · **78** · 🆕
 - [Bérszámfejtési és juttatási tanácsadó](https://haszno.com/hu/allasok/kulso/832527) – Bmw AG – Debrecen · **78** · 🆕
-- [Csatlakozz a KFC csapatához! – Debrecen, Kishegyesi út - Diákmunka](https://haszno.com/hu/allasok/kulso/823231) – Mads Marton Aron Iskolaszövetkezet – Debrecen · **85** · 🆕
-- [Raktári kisegítő diákmunka - Debrecen](https://haszno.com/hu/allasok/kulso/823279) – Mads Marton Aron Iskolaszövetkezet – Debrecen · **85** · 🆕
 
 ## Adecco Kft. (3)
 
@@ -317,8 +315,8 @@ Haszno Score: **76**/100
 
 Haszno Score: **85**/100
 
-- [Raktári kisegítő diákmunka - Debrecen](https://haszno.com/hu/allasok/kulso/823279) – Debrecen · **85** · 🆕
-- [Csatlakozz a KFC csapatához! – Debrecen, Kishegyesi út - Diákmunka](https://haszno.com/hu/allasok/kulso/823231) – Debrecen · **85** · 🆕
+- [Raktári kisegítő diákmunka - Debrecen](https://haszno.com/hu/allasok/kulso/823279) – Debrecen · **85**
+- [Csatlakozz a KFC csapatához! – Debrecen, Kishegyesi út - Diákmunka](https://haszno.com/hu/allasok/kulso/823231) – Debrecen · **85**
 
 ## Magyar Allamkincstar (1)
 

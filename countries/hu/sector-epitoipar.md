@@ -1,10 +1,10 @@
 # Construction – Építőipar · Hungary – Magyarország
 
-304 open jobs · 206 companies · Haszno Score 77/100 · 🆕 14 new in 24 h
+304 open jobs · 206 companies · Haszno Score 77/100 · 🆕 13 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
 
 - [Villanyszerelő](https://haszno.com/hu/allasok/kulso/832638) – Faerch Hungary Kft. – Szombathely · **85** · 🆕
 - [Vasúti járműszerelő](https://haszno.com/hu/allasok/kulso/832589) – Szabadteri Neprajzi Muzeum – Szentendre · **73** · 🆕
@@ -19,7 +19,6 @@
 - [Asztalos](https://haszno.com/hu/allasok/kulso/832499) – Drspeed Kft. – Székesfehérvár · **78** · 🆕
 - [Oktatási csoportvezető – FAM és kábelszerelő képzések](https://haszno.com/hu/allasok/kulso/832528) – Opus Titasz Zrt. – Hajdúszoboszló · **85** · 🆕
 - [Alállomási villanyszerelő](https://haszno.com/hu/allasok/kulso/832512) – E On Eszak Dunantuli Aramhalozati Zrt. – Győr · **83** · 🆕
-- [Leltározó diákmunka Soroksáron](https://haszno.com/hu/allasok/kulso/823281) – Mads Marton Aron Iskolaszövetkezet – Budapest · **85** · 🆕
 
 ## Adecco Kft. (2)
 
@@ -703,7 +702,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **85**/100
 
-- [Leltározó diákmunka Soroksáron](https://haszno.com/hu/allasok/kulso/823281) – Budapest · **85** · 🆕
+- [Leltározó diákmunka Soroksáron](https://haszno.com/hu/allasok/kulso/823281) – Budapest · **85**
 
 ## Magnaindustrial Építő és Szereloipari Kft. (2)
 
@@ -714,11 +713,11 @@ Haszno Score: **81**/100
 
 ## Magyar Vagon Vasuti Kft. (3)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Műszerész](https://haszno.com/hu/allasok/kulso/703575) – Szolnok · **78**
-- [Járműszerelő (klímaszerelő)](https://haszno.com/hu/allasok/kulso/703574) – Szolnok · **78**
-- [Járművillamossági szerelő](https://haszno.com/hu/allasok/kulso/703573) – Szolnok · **78**
+- [Műszerész](https://haszno.com/hu/allasok/kulso/703575) – Szolnok · **76**
+- [Járműszerelő (klímaszerelő)](https://haszno.com/hu/allasok/kulso/703574) – Szolnok · **76**
+- [Járművillamossági szerelő](https://haszno.com/hu/allasok/kulso/703573) – Szolnok · **76**
 
 ## Mate Egyetemi Szolgáltató Nonprofit Kft. (1)
 

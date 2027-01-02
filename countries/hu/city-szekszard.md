@@ -1,12 +1,8 @@
 # Szekszárd · Hungary – Magyarország
 
-17 open jobs · 15 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
+17 open jobs · 15 companies · Haszno Score 77/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Gyorséttermi diákmunka a KFC-ben - Szekszárd DT](https://haszno.com/hu/allasok/kulso/823243) – Mads Marton Aron Iskolaszövetkezet – Szekszárd · **85** · 🆕
 
 ## Adval Tech Hungary Kft. (1)
 
@@ -43,7 +39,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **85**/100
 
-- [Gyorséttermi diákmunka a KFC-ben - Szekszárd DT](https://haszno.com/hu/allasok/kulso/823243) – Szekszárd · **85** · 🆕
+- [Gyorséttermi diákmunka a KFC-ben - Szekszárd DT](https://haszno.com/hu/allasok/kulso/823243) – Szekszárd · **85**
 
 ## Magyar Posta Zrt. (1)
 

@@ -1,12 +1,8 @@
 # Sopron · Hungary – Magyarország
 
-19 open jobs · 15 companies · Haszno Score 79/100 · 🆕 1 new in 24 h
+19 open jobs · 15 companies · Haszno Score 79/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Gyorséttermi diákmunka a KFC-ben - Sopron](https://haszno.com/hu/allasok/kulso/823233) – Mads Marton Aron Iskolaszövetkezet – Sopron · **85** · 🆕
 
 ## Adecco Kft. (1)
 
@@ -54,7 +50,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **85**/100
 
-- [Gyorséttermi diákmunka a KFC-ben - Sopron](https://haszno.com/hu/allasok/kulso/823233) – Sopron · **85** · 🆕
+- [Gyorséttermi diákmunka a KFC-ben - Sopron](https://haszno.com/hu/allasok/kulso/823233) – Sopron · **85**
 
 ## Med Praxis Kft. (1)
 

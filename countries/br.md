@@ -1,11 +1,12 @@
 # Brazil – Brazília
 
-313 open jobs · 200 companies · Haszno Score 71/100 · 🆕 7 new in 24 h
+314 open jobs · 201 companies · Haszno Score 71/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
+- [Default Job Template](https://haszno.com/hu/allasok/kulso/840492) – Chainlink Labs – Brazil · **77** · 🆕
 - [24Ours \| Consultor(a) de Viagens Pleno/Sênior \| Plantão Emergencial \| Remoto](https://haszno.com/hu/allasok/kulso/836259) – COPASTUR VIAGENS E TURISMO – Brazil · **70** · 🆕
 - [Senior Full Stack Software Engineer (Brazil)](https://haszno.com/hu/allasok/kulso/836338) – Parade – Brazil · **70** · 🆕
 - [Professor de espanhol - Online](https://haszno.com/hu/allasok/kulso/831747) – Grupo TD consulting – Brazil · **70** · 🆕
@@ -267,6 +268,12 @@ Haszno Score: **73**/100
 Haszno Score: **63**/100
 
 - [Analista de Crédito I- Foco em Políticas de Crédito](https://haszno.com/hu/allasok/kulso/684414) – Brazil · **63**
+
+## Chainlink Labs (1)
+
+Haszno Score: **77**/100
+
+- [Default Job Template](https://haszno.com/hu/allasok/kulso/840492) – Brazil · **77** · 🆕
 
 ## Cheesecake Labs (1)
 

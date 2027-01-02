@@ -6,18 +6,6 @@ All jobs by company – Minden állás cégek szerint · Hungary – Magyarorsz�
 
 [#–O](companies.md) · **O–Z**
 
-## OEC Clinical Research Sites (1)
-
-Haszno Score: **72**/100
-
-- [Study Coordinator](https://haszno.com/hu/allasok/kulso/658694) – Budapest · **72**
-
-## Oerlikon Eldim Hu Kft. (1)
-
-Haszno Score: **78**/100
-
-- [Karbantartó munkatárs](https://haszno.com/hu/allasok/kulso/781565) – Székesfehérvár · **78**
-
 ## Off Highway Hungary Kft. (2)
 
 Haszno Score: **80**/100
@@ -278,7 +266,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **76**/100
 
-- [Éttermi kisegítő - Diákmunka](https://haszno.com/hu/allasok/kulso/823230) – Sárvár · **83** · 🆕
+- [Éttermi kisegítő - Diákmunka](https://haszno.com/hu/allasok/kulso/823230) – Sárvár · **83**
 - [Raktári kisegítő diákmunka](https://haszno.com/hu/allasok/kulso/703625) – Zala · **78**
 - [Árufeltöltő diákmunka](https://haszno.com/hu/allasok/kulso/678580) – Székesfehérvár · **76**
 - [Leltározó - diákmunka](https://haszno.com/hu/allasok/kulso/660578) – Hungary · **68**
@@ -287,8 +275,8 @@ Haszno Score: **76**/100
 
 Haszno Score: **81**/100
 
-- [Csongrád diák árufeltöltő és takarító](https://haszno.com/hu/allasok/kulso/823411) – Csongrad · **81** · 🆕
-- [Csongrád diák pénztáros](https://haszno.com/hu/allasok/kulso/823410) – Csongrad · **81** · 🆕
+- [Csongrád diák árufeltöltő és takarító](https://haszno.com/hu/allasok/kulso/823411) – Csongrad · **81**
+- [Csongrád diák pénztáros](https://haszno.com/hu/allasok/kulso/823410) – Csongrad · **81**
 
 ## Pannonjob Kft. (15)
 
@@ -1642,7 +1630,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **70**/100
 
-- [Global Category Manager \*](https://haszno.com/hu/allasok/kulso/823334) – Hungary · **70** · 🆕
+- [Global Category Manager \*](https://haszno.com/hu/allasok/kulso/823334) – Hungary · **70**
 
 ## Sci Halozat Zrt. (2)
 
@@ -1718,10 +1706,10 @@ Haszno Score: **75**/100
 
 Haszno Score: **77**/100
 
-- [Teamleader - Process Engineering](https://haszno.com/hu/allasok/kulso/823351) – Hungary · **77** · 🆕
-- [Mechanical Engineer - Automation Equipment](https://haszno.com/hu/allasok/kulso/823345) – Hungary · **77** · 🆕
-- [Intern Reliability Gas Sensors](https://haszno.com/hu/allasok/kulso/823344) – Hungary · **77** · 🆕
-- [R&amp;D Engineer Core Components](https://haszno.com/hu/allasok/kulso/823343) – Hungary · **77** · 🆕
+- [Teamleader - Process Engineering](https://haszno.com/hu/allasok/kulso/823351) – Hungary · **77**
+- [Mechanical Engineer - Automation Equipment](https://haszno.com/hu/allasok/kulso/823345) – Hungary · **77**
+- [Intern Reliability Gas Sensors](https://haszno.com/hu/allasok/kulso/823344) – Hungary · **77**
+- [R&amp;D Engineer Core Components](https://haszno.com/hu/allasok/kulso/823343) – Hungary · **77**
 
 ## SEON (7)
 
@@ -2304,10 +2292,10 @@ Haszno Score: **70**/100
 
 Haszno Score: **73**/100
 
-- [Client Success Associate](https://haszno.com/hu/allasok/kulso/823333) – Hungary · **73** · 🆕
-- [Sales Intern](https://haszno.com/hu/allasok/kulso/823332) – Hungary · **73** · 🆕
-- [Spontaneous Application](https://haszno.com/hu/allasok/kulso/823331) – Hungary · **73** · 🆕
-- [Client Success Internship](https://haszno.com/hu/allasok/kulso/823330) – Hungary · **73** · 🆕
+- [Client Success Associate](https://haszno.com/hu/allasok/kulso/823333) – Hungary · **73**
+- [Sales Intern](https://haszno.com/hu/allasok/kulso/823332) – Hungary · **73**
+- [Spontaneous Application](https://haszno.com/hu/allasok/kulso/823331) – Hungary · **73**
+- [Client Success Internship](https://haszno.com/hu/allasok/kulso/823330) – Hungary · **73**
 
 ## SwiconGroup (1)
 
@@ -3125,9 +3113,9 @@ Haszno Score: **72**/100
 - [Termékfejlesztő (sütőipar)](https://haszno.com/hu/allasok/kulso/769652) – Hungary · **69**
 - [Szerviztechnikus](https://haszno.com/hu/allasok/kulso/703671) – Szombathely · **72**
 - [Folyamatmérnök - Porfestő üzem](https://haszno.com/hu/allasok/kulso/703628) – Kaposvár · **72**
-- [CNC forgácsoló](https://haszno.com/hu/allasok/kulso/703572) – Jaszarokszallas · **72**
+- [CNC forgácsoló](https://haszno.com/hu/allasok/kulso/703572) – Jaszarokszallas · **70**
 - [Területi értékesítési képviselő](https://haszno.com/hu/allasok/kulso/687680) – Békéscsaba · **70**
-- [Business Development Consultant](https://haszno.com/hu/allasok/kulso/687638) – Hungary · **64**
+- [Business Development Consultant](https://haszno.com/hu/allasok/kulso/687638) – Hungary · **62**
 - [Raktári csoportvezető](https://haszno.com/hu/allasok/kulso/678677) – Kecskemét · **70**
 - [Service Delivery Leader](https://haszno.com/hu/allasok/kulso/678608) – Hungary · **62**
 - [Szenior GMP minőségbiztosító](https://haszno.com/hu/allasok/kulso/678569) – Hungary · **62**
@@ -3526,13 +3514,13 @@ Haszno Score: **73**/100
 
 Haszno Score: **76**/100
 
-- [Development Engineer](https://haszno.com/hu/allasok/kulso/823356) – Hungary · **77** · 🆕
-- [Development Engineer - Embedded Systems](https://haszno.com/hu/allasok/kulso/823355) – Hungary · **77** · 🆕
-- [Development Engineer - Machine Learning](https://haszno.com/hu/allasok/kulso/823354) – Hungary · **77** · 🆕
-- [Head of Engineering](https://haszno.com/hu/allasok/kulso/823353) – Hungary · **77** · 🆕
-- [Development Engineer](https://haszno.com/hu/allasok/kulso/823352) – Hungary · **77** · 🆕
-- [Team Coordinator Product Management](https://haszno.com/hu/allasok/kulso/823348) – Hungary · **77** · 🆕
-- [Product Quality Engineer](https://haszno.com/hu/allasok/kulso/823346) – Hungary · **77** · 🆕
+- [Development Engineer](https://haszno.com/hu/allasok/kulso/823356) – Hungary · **77**
+- [Development Engineer - Embedded Systems](https://haszno.com/hu/allasok/kulso/823355) – Hungary · **77**
+- [Development Engineer - Machine Learning](https://haszno.com/hu/allasok/kulso/823354) – Hungary · **77**
+- [Head of Engineering](https://haszno.com/hu/allasok/kulso/823353) – Hungary · **77**
+- [Development Engineer](https://haszno.com/hu/allasok/kulso/823352) – Hungary · **77**
+- [Team Coordinator Product Management](https://haszno.com/hu/allasok/kulso/823348) – Hungary · **77**
+- [Product Quality Engineer](https://haszno.com/hu/allasok/kulso/823346) – Hungary · **77**
 - [Project Manager Engineering](https://haszno.com/hu/allasok/kulso/660518) – Hungary · **70**
 
 ## Veeva Systems (17)
@@ -3721,7 +3709,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **70**/100
 
-- [DevOps Engineer Expert](https://haszno.com/hu/allasok/kulso/823295) – Hungary · **70** · 🆕
+- [DevOps Engineer Expert](https://haszno.com/hu/allasok/kulso/823295) – Hungary · **70**
 
 ## Vision Recruitment Kft. (5)
 

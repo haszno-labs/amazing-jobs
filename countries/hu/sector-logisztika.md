@@ -1,10 +1,10 @@
 # Logistics – Logisztika · Hungary – Magyarország
 
-364 open jobs · 230 companies · Haszno Score 78/100 · 🆕 13 new in 24 h
+364 open jobs · 230 companies · Haszno Score 78/100 · 🆕 10 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
 - [Vasúti járművezető (Skanzenvasút)](https://haszno.com/hu/allasok/kulso/832586) – Szabadteri Neprajzi Muzeum – Szentendre · **73** · 🆕
 - [Vevői diszponens supervisor](https://haszno.com/hu/allasok/kulso/832547) – Adecco Kft. – Turkeve · **85** · 🆕
@@ -16,9 +16,6 @@
 - [Raktáros – ADR gépjárművezető](https://haszno.com/hu/allasok/kulso/832562) – Beck And Partners Kft. – Oroszlány · **85** · 🆕
 - [Raktári anyagmozgató-targoncás](https://haszno.com/hu/allasok/kulso/832669) – Flextronics International Kft. – Zalaegerszeg · **85** · 🆕
 - [Logisztikai vezető](https://haszno.com/hu/allasok/kulso/832577) – Trenkwalder – Kallo · **77** · 🆕
-- [Csongrád diák árufeltöltő és takarító](https://haszno.com/hu/allasok/kulso/823411) – Pannon Work Zrt. – Csongrad · **81** · 🆕
-- [Raktári kisegítő diákmunka - Debrecen](https://haszno.com/hu/allasok/kulso/823279) – Mads Marton Aron Iskolaszövetkezet – Debrecen · **85** · 🆕
-- [Wolt futár diákmunka - Gödöllőn, suli mellett](https://haszno.com/hu/allasok/kulso/823284) – Mads Marton Aron Iskolaszövetkezet – Budapest · **85** · 🆕
 
 ## A.P. Moller - Maersk (2)
 
@@ -785,8 +782,8 @@ Haszno Score: **75**/100
 
 Haszno Score: **85**/100
 
-- [Wolt futár diákmunka - Gödöllőn, suli mellett](https://haszno.com/hu/allasok/kulso/823284) – Budapest · **85** · 🆕
-- [Raktári kisegítő diákmunka - Debrecen](https://haszno.com/hu/allasok/kulso/823279) – Debrecen · **85** · 🆕
+- [Wolt futár diákmunka - Gödöllőn, suli mellett](https://haszno.com/hu/allasok/kulso/823284) – Budapest · **85**
+- [Raktári kisegítő diákmunka - Debrecen](https://haszno.com/hu/allasok/kulso/823279) – Debrecen · **85**
 
 ## Maglod Projekt Ingatlanfejleszto és Hasznosito Kft. (1)
 
@@ -1060,7 +1057,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **81**/100
 
-- [Csongrád diák árufeltöltő és takarító](https://haszno.com/hu/allasok/kulso/823411) – Csongrad · **81** · 🆕
+- [Csongrád diák árufeltöltő és takarító](https://haszno.com/hu/allasok/kulso/823411) – Csongrad · **81**
 
 ## Payer Industries Hungary Kft. (1)
 

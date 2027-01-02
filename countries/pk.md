@@ -1,11 +1,12 @@
 # Pakistan – Pakisztán
 
-32 open jobs · 20 companies · Haszno Score 71/100 · 🆕 4 new in 24 h
+33 open jobs · 21 companies · Haszno Score 71/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [B2C Sales Representative](https://haszno.com/hu/allasok/kulso/840667) – Community Phone – Pakistan · **73** · 🆕
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/836307) – Leading Edge – Pakistan · **70** · 🆕
 - [Director Marketing](https://haszno.com/hu/allasok/kulso/836418) – Kamayi – Pakistan · **73** · 🆕
 - [Accountant](https://haszno.com/hu/allasok/kulso/836424) – Kamayi – Pakistan · **73** · 🆕
@@ -48,6 +49,12 @@ Haszno Score: **68**/100
 Haszno Score: **73**/100
 
 - [Senior/Principal Software Engineer (Java Full Stack)](https://haszno.com/hu/allasok/kulso/820444) – Lahore, Punjab, Pakistan · **73**
+
+## Community Phone (1)
+
+Haszno Score: **73**/100
+
+- [B2C Sales Representative](https://haszno.com/hu/allasok/kulso/840667) – Pakistan · **73** · 🆕
 
 ## Contour Software (3)
 

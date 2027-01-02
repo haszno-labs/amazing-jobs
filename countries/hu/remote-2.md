@@ -1,47 +1,12 @@
 # Remote work open from here – Innen is végezhető távmunka · Hungary – Magyarország
 
-3,449 open jobs · 1,259 companies · Haszno Score 73/100 · 🆕 14 new in 24 h
+3,444 open jobs · 1,258 companies · Haszno Score 73/100 · 🆕 13 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
-
-## TransPerfect (18)
-
-Haszno Score: **75**/100
-
-- [Search Marketing Specialist](https://haszno.com/hu/allasok/kulso/825216) – remote · **83**
-- [TransPerfect \| Exciting Remote Game Linguist Opportunity \| ZHCN&gt;EN Game](https://haszno.com/hu/allasok/kulso/824925) – remote · **83**
-- [Financial Translator (Slovenian &lt;-&gt; English)](https://haszno.com/hu/allasok/kulso/664539) – Austria, Hungary, Italy · remote · **79**
-- [Freelance Full-Time English into Simplified Chinese (China) CTD Module Language](https://haszno.com/hu/allasok/kulso/650381) – remote · **81**
-- [Player Support Agent (Korean)](https://haszno.com/hu/allasok/kulso/516104) – remote · **80**
-- [TransPerfect \| Spanish into Latvian Freelance Linguist](https://haszno.com/hu/allasok/kulso/516096) – remote · **70**
-- [Freelance English into Tajik - Technical](https://haszno.com/hu/allasok/kulso/416151) – remote · **73**
-- [Player Support Agent (German) - Remote](https://haszno.com/hu/allasok/kulso/297858) – remote · **80**
-- [Language Champion - French](https://haszno.com/hu/allasok/kulso/293834) – remote · **76**
-- [Language Champion - Spanish](https://haszno.com/hu/allasok/kulso/289997) – remote · **76**
-- [Technical and Marketing MTPE EN&gt;NL-BE](https://haszno.com/hu/allasok/kulso/256441) – remote · **72**
-- [Linguist](https://haszno.com/hu/allasok/kulso/248843) – remote · **67**
-- [Digital Analytics Engineer](https://haszno.com/hu/allasok/kulso/243325) – remote · **72**
-- [Freelance English into Mongolian - Technical Marketing](https://haszno.com/hu/allasok/kulso/198037) – remote · **74**
-- [Freelance Traditional Chinese (Taiwan) into English Investment Banking Translato](https://haszno.com/hu/allasok/kulso/1991) – remote · **72**
-- [Freelance English into Traditional Chinese (Taiwan) Investment Banking Translato](https://haszno.com/hu/allasok/kulso/1981) – remote · **72**
-- [Hungarian to English Translation, Pharmacovigilance, Serious Adverse Event Form](https://haszno.com/hu/allasok/kulso/1848) – Hungary, United Kingdom · remote · **68**
-- [Freelance English into Simplified Chinese (Singapore) Legal and Insurance Transl](https://haszno.com/hu/allasok/kulso/11) – remote · **67**
-
-## Travel Diaries (1)
-
-Haszno Score: **66**/100
-
-- [New Business Developer\: B2B expansion](https://haszno.com/hu/allasok/kulso/654632) – remote · **66**
-
-## Trax (1)
-
-Haszno Score: **66**/100
-
-- [Product Support / Implementation Specialist - Aviation IT](https://haszno.com/hu/allasok/kulso/264414) – remote · **66**
 
 ## Trax Technologies (3)
 
@@ -290,9 +255,9 @@ Haszno Score: **68**/100
 
 ## UTILITY PARTNERS GmbH (1)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
-- [Consultant (m/w/d) Smart Metering](https://haszno.com/hu/allasok/kulso/758900) – remote · **80**
+- [Consultant (m/w/d) Smart Metering](https://haszno.com/hu/allasok/kulso/758900) – remote · **82**
 
 ## Utopia Co-Living (1)
 
@@ -676,12 +641,6 @@ Haszno Score: **81**/100
 - [Security Analyst 2nd Lvl (m/w/d)](https://haszno.com/hu/allasok/kulso/341268) – remote · **81**
 - [Chief of Staff (all genders)](https://haszno.com/hu/allasok/kulso/335449) – remote · **81**
 - [Senior Cloud Architect (m/w/d)](https://haszno.com/hu/allasok/kulso/276972) – remote · **83**
-
-## Wavelength Network (1)
-
-Haszno Score: **64**/100
-
-- [Freelance Paralegal (Media &amp; IP)](https://haszno.com/hu/allasok/kulso/178615) – remote · **64**
 
 ## Wazo (1)
 

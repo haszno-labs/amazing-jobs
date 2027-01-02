@@ -1457,9 +1457,9 @@ Haszno Score: **79**/100
 
 ## BlackBelt Technology (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [Java Software Developer](https://haszno.com/hu/allasok/kulso/96) – Hungary · remote · **71**
+- [Java Software Developer](https://haszno.com/hu/allasok/kulso/96) – Hungary · remote · **66**
 
 ## BlackRock (1)
 
@@ -2144,7 +2144,7 @@ Haszno Score: **82**/100
 
 Haszno Score: **75**/100
 
-- [Senior Product Manager - all genders](https://haszno.com/hu/allasok/kulso/823336) – Hungary · **75** · 🆕
+- [Senior Product Manager - all genders](https://haszno.com/hu/allasok/kulso/823336) – Hungary · **75**
 - [Business Process Engineer \| AI &amp; Automation - all genders](https://haszno.com/hu/allasok/kulso/803206) – Hungary · **75**
 
 ## Centervill Kft. (1)
@@ -2864,11 +2864,11 @@ Haszno Score: **78**/100
 
 Haszno Score: **77**/100
 
-- [Manager - IT Infrastructure Technology Strategy &amp; Transformation](https://haszno.com/hu/allasok/kulso/823298) – Hungary · **75** · 🆕
-- [Cyber Detect &amp; Respond Advisor](https://haszno.com/hu/allasok/kulso/823296) – Hungary · **75** · 🆕
-- [AI and cloud Security Consultant, Technology &amp; Transformation](https://haszno.com/hu/allasok/kulso/823293) – Hungary · **75** · 🆕
-- [Business Analyst / Consultant in Cyber Security, Technology &amp; Transformation](https://haszno.com/hu/allasok/kulso/823291) – Hungary · **75** · 🆕
-- [Operational Technology Security Manager, Technology &amp; Transformation](https://haszno.com/hu/allasok/kulso/823288) – Hungary · **75** · 🆕
+- [Manager - IT Infrastructure Technology Strategy &amp; Transformation](https://haszno.com/hu/allasok/kulso/823298) – Hungary · **75**
+- [Cyber Detect &amp; Respond Advisor](https://haszno.com/hu/allasok/kulso/823296) – Hungary · **75**
+- [AI and cloud Security Consultant, Technology &amp; Transformation](https://haszno.com/hu/allasok/kulso/823293) – Hungary · **75**
+- [Business Analyst / Consultant in Cyber Security, Technology &amp; Transformation](https://haszno.com/hu/allasok/kulso/823291) – Hungary · **75**
+- [Operational Technology Security Manager, Technology &amp; Transformation](https://haszno.com/hu/allasok/kulso/823288) – Hungary · **75**
 - [Cyber Manager\: Full Stack](https://haszno.com/hu/allasok/kulso/793347) – Portland, OR · **78**
 - [Finance Manager - CFO Services Team](https://haszno.com/hu/allasok/kulso/780134) – Budapest · remote · **84**
 - [Workday Functional Consultant - Absence / Time Tracking \| Budapest](https://haszno.com/hu/allasok/kulso/763247) – Budapest · **84**
@@ -4032,7 +4032,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **70**/100
 
-- [Consultant - AI, Software Development and Data Analytics - Assurance Advisory Technical Team](https://haszno.com/hu/allasok/kulso/823329) – Hungary · **70** · 🆕
+- [Consultant - AI, Software Development and Data Analytics - Assurance Advisory Technical Team](https://haszno.com/hu/allasok/kulso/823329) – Hungary · **70**
 
 ## Faber Kft. (1)
 
@@ -5259,7 +5259,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **72**/100
 
-- [Embedded Systems Project Lead - Consumer Electronics](https://haszno.com/hu/allasok/kulso/823342) – Hungary · **75** · 🆕
+- [Embedded Systems Project Lead - Consumer Electronics](https://haszno.com/hu/allasok/kulso/823342) – Hungary · **75**
 - [Project Engineer – Mechanical Engineering](https://haszno.com/hu/allasok/kulso/660545) – Hungary · **68**
 
 ## HELIT Kereskedelmi Kft. (1)
@@ -5298,8 +5298,8 @@ Haszno Score: **73**/100
 
 Haszno Score: **73**/100
 
-- [Solution Architect IAM Full-time/Part-time](https://haszno.com/hu/allasok/kulso/823292) – Versicherungen · **73** · 🆕
-- [Senior IAM / Authentication Engineer Part-time/Full-time](https://haszno.com/hu/allasok/kulso/823289) – Versicherungen · **73** · 🆕
+- [Solution Architect IAM Full-time/Part-time](https://haszno.com/hu/allasok/kulso/823292) – Versicherungen · **73**
+- [Senior IAM / Authentication Engineer Part-time/Full-time](https://haszno.com/hu/allasok/kulso/823289) – Versicherungen · **73**
 
 ## Henkel (3)
 
@@ -5819,9 +5819,9 @@ Haszno Score: **73**/100
 
 ## Indero (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Senior Project Manager - Dermatology/Rheumatology](https://haszno.com/hu/allasok/kulso/442686) – Hungary · remote · **72**
+- [Senior Project Manager - Dermatology/Rheumatology](https://haszno.com/hu/allasok/kulso/442686) – Hungary · remote · **74**
 
 ## Indotek Group (1)
 
@@ -6610,10 +6610,10 @@ Haszno Score: **73**/100
 
 ## Kong (2)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
-- [Senior Software Engineer, Metering &amp; Billing](https://haszno.com/hu/allasok/kulso/822725) – Hungary · remote · **80**
-- [Staff Software Engineer, Metering and Billing](https://haszno.com/hu/allasok/kulso/821278) – Hungary · remote · **80**
+- [Senior Software Engineer, Metering &amp; Billing](https://haszno.com/hu/allasok/kulso/822725) – Hungary · remote · **82**
+- [Staff Software Engineer, Metering and Billing](https://haszno.com/hu/allasok/kulso/821278) – Hungary · remote · **82**
 
 ## Kontron Hungary (1)
 
@@ -6757,7 +6757,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **64**/100
 
-- [Consultant / Senior Consultant - Microsoft - PMO](https://haszno.com/hu/allasok/kulso/823337) – Hungary · **69** · 🆕
+- [Consultant / Senior Consultant - Microsoft - PMO](https://haszno.com/hu/allasok/kulso/823337) – Hungary · **69**
 - [Manager - US Accounting and Reporting Group - USARG](https://haszno.com/hu/allasok/kulso/687599) – Hungary · **62**
 - [SAP Finance Manager - Business Transformation](https://haszno.com/hu/allasok/kulso/629801) – Hungary · **62**
 - [Director - Internal Audit and Controls](https://haszno.com/hu/allasok/kulso/619772) – Hungary · **62**
@@ -7322,39 +7322,39 @@ Haszno Score: **66**/100
 
 Haszno Score: **82**/100
 
-- [Hétvégi promóter diákmunka Keszthelyen](https://haszno.com/hu/allasok/kulso/832672) – Keszthely · **85** · 🆕
-- [Gyorséttermi mosogató diákmunka a KFC-ben - Kisvárda](https://haszno.com/hu/allasok/kulso/832621) – Kisvarda · **85** · 🆕
-- [Gyorséttermi diákmunka a KFC-ben - Siófok](https://haszno.com/hu/allasok/kulso/832607) – Siófok · **85** · 🆕
-- [Hétvégi promóter diákmunka Pécsen](https://haszno.com/hu/allasok/kulso/823376) – Pécs · **85** · 🆕
-- [Gyorséttermi munkatárs - Kecskemét Izsáki DT - Diákmunka](https://haszno.com/hu/allasok/kulso/823364) – Kecskemét · **85** · 🆕
-- [HR &amp; People Development Intern - Eaton - Diákmunka](https://haszno.com/hu/allasok/kulso/823362) – Budapest · **85** · 🆕
-- [Concierge diákmunka városligeti gyógyfürdőben](https://haszno.com/hu/allasok/kulso/823361) – Budapest · **85** · 🆕
-- [Takarító Supervisor főzőiskolában - Diákmunka](https://haszno.com/hu/allasok/kulso/823360) – Budapest · **85** · 🆕
-- [Customer Service Representative Intern (Nordics) - Eaton - Diákmunka](https://haszno.com/hu/allasok/kulso/823359) – Budapest · **85** · 🆕
-- [Customer Support Representative (Dutch) - Eaton - Diákmunka](https://haszno.com/hu/allasok/kulso/823358) – Budapest · **85** · 🆕
-- [Orvosi asszisztens diákmunka](https://haszno.com/hu/allasok/kulso/823357) – Budapest · **85** · 🆕
-- [Kávé, szép kilátás, laza hangulat - barista diákmunka a Promenade Starbucks-ban](https://haszno.com/hu/allasok/kulso/823285) – Budapest · **85** · 🆕
-- [Wolt futár diákmunka - Gödöllőn, suli mellett](https://haszno.com/hu/allasok/kulso/823284) – Budapest · **85** · 🆕
-- [Barista diákmunka a Starbucks-ban - Fashion street](https://haszno.com/hu/allasok/kulso/823283) – Budapest · **85** · 🆕
-- [Starbucks diákmunka Vecsés Market Central - itt kezdődik a kávés karriered!](https://haszno.com/hu/allasok/kulso/823282) – Vecsés · **85** · 🆕
-- [Leltározó diákmunka Soroksáron](https://haszno.com/hu/allasok/kulso/823281) – Budapest · **85** · 🆕
-- [Raktári kisegítő diákmunka - Debrecen](https://haszno.com/hu/allasok/kulso/823279) – Debrecen · **85** · 🆕
-- [Starbucks diákmunka - suli mellett is belefér! - Westend Niagara](https://haszno.com/hu/allasok/kulso/823278) – Budapest · **85** · 🆕
-- [Starbucks diákmunka - suli mellett is belefér! - Westend Terasz](https://haszno.com/hu/allasok/kulso/823277) – Budapest · **85** · 🆕
-- [Gyorséttermi diákmunka a KFC-ben - Lőrinc Center DT](https://haszno.com/hu/allasok/kulso/823244) – Budapest · **85** · 🆕
-- [Gyorséttermi diákmunka a KFC-ben - Szekszárd DT](https://haszno.com/hu/allasok/kulso/823243) – Szekszárd · **85** · 🆕
-- [Diákmunka a KFC-ben - Deák tér](https://haszno.com/hu/allasok/kulso/823242) – Budapest · **85** · 🆕
-- [Csatlakozz a legújabb KFC csapatához - Balatonfüred - Diákmunka](https://haszno.com/hu/allasok/kulso/823241) – Balatonfüred · **85** · 🆕
-- [Gyorséttermi diákmunka a KFC-ben - Westend](https://haszno.com/hu/allasok/kulso/823240) – Budapest · **85** · 🆕
-- [Gyorséttermi diákmunka a KFC-ben - Budapest, Árkád](https://haszno.com/hu/allasok/kulso/823239) – Budapest · **85** · 🆕
-- [Gyorséttermi munkatárs a KFC-ben! - Inárcs - Diákmunka](https://haszno.com/hu/allasok/kulso/823238) – Inarcs · **85** · 🆕
-- [Gyorséttermi futár diákmunka a KFC-ben - Inárcs](https://haszno.com/hu/allasok/kulso/823237) – Inarcs · **85** · 🆕
-- [Dolgozz a Subway-ben! Szendvicskészítő diákmunka](https://haszno.com/hu/allasok/kulso/823236) – Budapest · **85** · 🆕
-- [Éttermi diákmunka a Mesopotamiában (Etele Pláza)](https://haszno.com/hu/allasok/kulso/823235) – Budapest · **85** · 🆕
-- [Éttermi diákmunka a Mesopotamiában (Westend)](https://haszno.com/hu/allasok/kulso/823234) – Budapest · **85** · 🆕
-- [Gyorséttermi diákmunka a KFC-ben - Sopron](https://haszno.com/hu/allasok/kulso/823233) – Sopron · **85** · 🆕
-- [Gyorséttermi diákmunka a KFC-ben - Pécs Pláza](https://haszno.com/hu/allasok/kulso/823232) – Pécs · **85** · 🆕
-- [Csatlakozz a KFC csapatához! – Debrecen, Kishegyesi út - Diákmunka](https://haszno.com/hu/allasok/kulso/823231) – Debrecen · **85** · 🆕
+- [Hétvégi promóter diákmunka Keszthelyen](https://haszno.com/hu/allasok/kulso/832672) – Keszthely · **85**
+- [Gyorséttermi mosogató diákmunka a KFC-ben - Kisvárda](https://haszno.com/hu/allasok/kulso/832621) – Kisvarda · **85**
+- [Gyorséttermi diákmunka a KFC-ben - Siófok](https://haszno.com/hu/allasok/kulso/832607) – Siófok · **85**
+- [Hétvégi promóter diákmunka Pécsen](https://haszno.com/hu/allasok/kulso/823376) – Pécs · **85**
+- [Gyorséttermi munkatárs - Kecskemét Izsáki DT - Diákmunka](https://haszno.com/hu/allasok/kulso/823364) – Kecskemét · **85**
+- [HR &amp; People Development Intern - Eaton - Diákmunka](https://haszno.com/hu/allasok/kulso/823362) – Budapest · **85**
+- [Concierge diákmunka városligeti gyógyfürdőben](https://haszno.com/hu/allasok/kulso/823361) – Budapest · **85**
+- [Takarító Supervisor főzőiskolában - Diákmunka](https://haszno.com/hu/allasok/kulso/823360) – Budapest · **85**
+- [Customer Service Representative Intern (Nordics) - Eaton - Diákmunka](https://haszno.com/hu/allasok/kulso/823359) – Budapest · **85**
+- [Customer Support Representative (Dutch) - Eaton - Diákmunka](https://haszno.com/hu/allasok/kulso/823358) – Budapest · **85**
+- [Orvosi asszisztens diákmunka](https://haszno.com/hu/allasok/kulso/823357) – Budapest · **85**
+- [Kávé, szép kilátás, laza hangulat - barista diákmunka a Promenade Starbucks-ban](https://haszno.com/hu/allasok/kulso/823285) – Budapest · **85**
+- [Wolt futár diákmunka - Gödöllőn, suli mellett](https://haszno.com/hu/allasok/kulso/823284) – Budapest · **85**
+- [Barista diákmunka a Starbucks-ban - Fashion street](https://haszno.com/hu/allasok/kulso/823283) – Budapest · **85**
+- [Starbucks diákmunka Vecsés Market Central - itt kezdődik a kávés karriered!](https://haszno.com/hu/allasok/kulso/823282) – Vecsés · **85**
+- [Leltározó diákmunka Soroksáron](https://haszno.com/hu/allasok/kulso/823281) – Budapest · **85**
+- [Raktári kisegítő diákmunka - Debrecen](https://haszno.com/hu/allasok/kulso/823279) – Debrecen · **85**
+- [Starbucks diákmunka - suli mellett is belefér! - Westend Niagara](https://haszno.com/hu/allasok/kulso/823278) – Budapest · **85**
+- [Starbucks diákmunka - suli mellett is belefér! - Westend Terasz](https://haszno.com/hu/allasok/kulso/823277) – Budapest · **85**
+- [Gyorséttermi diákmunka a KFC-ben - Lőrinc Center DT](https://haszno.com/hu/allasok/kulso/823244) – Budapest · **85**
+- [Gyorséttermi diákmunka a KFC-ben - Szekszárd DT](https://haszno.com/hu/allasok/kulso/823243) – Szekszárd · **85**
+- [Diákmunka a KFC-ben - Deák tér](https://haszno.com/hu/allasok/kulso/823242) – Budapest · **85**
+- [Csatlakozz a legújabb KFC csapatához - Balatonfüred - Diákmunka](https://haszno.com/hu/allasok/kulso/823241) – Balatonfüred · **85**
+- [Gyorséttermi diákmunka a KFC-ben - Westend](https://haszno.com/hu/allasok/kulso/823240) – Budapest · **85**
+- [Gyorséttermi diákmunka a KFC-ben - Budapest, Árkád](https://haszno.com/hu/allasok/kulso/823239) – Budapest · **85**
+- [Gyorséttermi munkatárs a KFC-ben! - Inárcs - Diákmunka](https://haszno.com/hu/allasok/kulso/823238) – Inarcs · **85**
+- [Gyorséttermi futár diákmunka a KFC-ben - Inárcs](https://haszno.com/hu/allasok/kulso/823237) – Inarcs · **85**
+- [Dolgozz a Subway-ben! Szendvicskészítő diákmunka](https://haszno.com/hu/allasok/kulso/823236) – Budapest · **85**
+- [Éttermi diákmunka a Mesopotamiában (Etele Pláza)](https://haszno.com/hu/allasok/kulso/823235) – Budapest · **85**
+- [Éttermi diákmunka a Mesopotamiában (Westend)](https://haszno.com/hu/allasok/kulso/823234) – Budapest · **85**
+- [Gyorséttermi diákmunka a KFC-ben - Sopron](https://haszno.com/hu/allasok/kulso/823233) – Sopron · **85**
+- [Gyorséttermi diákmunka a KFC-ben - Pécs Pláza](https://haszno.com/hu/allasok/kulso/823232) – Pécs · **85**
+- [Csatlakozz a KFC csapatához! – Debrecen, Kishegyesi út - Diákmunka](https://haszno.com/hu/allasok/kulso/823231) – Debrecen · **85**
 - [Diákmunka a Széna téri Starbucks-ban - légy te a kávézók lelke!](https://haszno.com/hu/allasok/kulso/687556) – Budapest · **78**
 - [Kávé, jófej csapat, laza hangulat - barista diákmunka a Mammut Starbucks-ban](https://haszno.com/hu/allasok/kulso/687555) – Budapest · **78**
 - [Pizza Hut Budaörs Auchan – pörgős csapat, rugalmas beosztás! - Diákmunka](https://haszno.com/hu/allasok/kulso/687518) – Budaörs · **78**
@@ -7527,11 +7527,11 @@ Haszno Score: **69**/100
 
 ## Magyar Vagon Vasuti Kft. (4)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Műszerész](https://haszno.com/hu/allasok/kulso/703575) – Szolnok · **78**
-- [Járműszerelő (klímaszerelő)](https://haszno.com/hu/allasok/kulso/703574) – Szolnok · **78**
-- [Járművillamossági szerelő](https://haszno.com/hu/allasok/kulso/703573) – Szolnok · **78**
+- [Műszerész](https://haszno.com/hu/allasok/kulso/703575) – Szolnok · **76**
+- [Járműszerelő (klímaszerelő)](https://haszno.com/hu/allasok/kulso/703574) – Szolnok · **76**
+- [Járművillamossági szerelő](https://haszno.com/hu/allasok/kulso/703573) – Szolnok · **76**
 - [Kárpitos](https://haszno.com/hu/allasok/kulso/300222) – Szolnok · **73**
 
 ## Magyarországi Kis- és Középvállalkozások Egyesülete (1)
@@ -8159,7 +8159,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **80**/100
 
-- [EHS gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/823276) – Fuzesgyarmat · **85** · 🆕
+- [EHS gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/823276) – Fuzesgyarmat · **85**
 - [Környezetvédelmi gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/823266) – Veresegyhaz · **85**
 - [HR gyakornok toborzási területen - diákmunka](https://haszno.com/hu/allasok/kulso/813724) – Miskolc · **85**
 - [HR gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/813723) – Miskolc · **85**
@@ -9234,3 +9234,15 @@ Haszno Score: **65**/100
 Haszno Score: **78**/100
 
 - [Projekt pénzügyi menedzser](https://haszno.com/hu/allasok/kulso/813802) – Budapest · **78**
+
+## OEC Clinical Research Sites (1)
+
+Haszno Score: **72**/100
+
+- [Study Coordinator](https://haszno.com/hu/allasok/kulso/658694) – Budapest · **72**
+
+## Oerlikon Eldim Hu Kft. (1)
+
+Haszno Score: **78**/100
+
+- [Karbantartó munkatárs](https://haszno.com/hu/allasok/kulso/781565) – Székesfehérvár · **78**

@@ -1,18 +1,15 @@
 # Australia – Ausztrália
 
-109 open jobs · 60 companies · Haszno Score 73/100 · 🆕 7 new in 24 h
+110 open jobs · 60 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Technical Product Manager - AI Investing](https://haszno.com/hu/allasok/kulso/840476) – Bjak – Australia · **80** · 🆕
 - [Sales Development Representative - Australia](https://haszno.com/hu/allasok/kulso/836314) – MATTR – Australia · **70** · 🆕
 - [Become a Vendor](https://haszno.com/hu/allasok/kulso/836343) – clockOn.io – Australia · **70** · 🆕
 - [Executive Assistant](https://haszno.com/hu/allasok/kulso/828986) – Ping Identity – Australia · remote · **76** · 🆕
-- [Staff Software Engineer](https://haszno.com/hu/allasok/kulso/822543) – Bjak – Australia · **80** · 🆕
-- [Technical Product Lead - AI Neobank](https://haszno.com/hu/allasok/kulso/822545) – Bjak – Australia · **80** · 🆕
-- [Product Engineer - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822550) – Bjak – Australia · **80** · 🆕
-- [Product Engineer - AI Finance](https://haszno.com/hu/allasok/kulso/822592) – Bjak – Australia · **80** · 🆕
 
 ## ActiveCampaign (1)
 
@@ -57,10 +54,11 @@ Haszno Score: **70**/100
 
 - [Content Manager &amp; Digital Marketing Expert](https://haszno.com/hu/allasok/kulso/647955) – Australia · **70**
 
-## Bjak (24)
+## Bjak (25)
 
 Haszno Score: **75**/100
 
+- [Technical Product Manager - AI Investing](https://haszno.com/hu/allasok/kulso/840476) – Australia · **80** · 🆕
 - [Product Owner, Technical - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822709) – Australia · **80**
 - [Product Lead - AI Finance](https://haszno.com/hu/allasok/kulso/822705) – Australia · **80**
 - [Technical Product Manager - AI Finance](https://haszno.com/hu/allasok/kulso/822658) – Australia · **80**
@@ -68,10 +66,10 @@ Haszno Score: **75**/100
 - [Technical Product Manager - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822625) – Australia · **80**
 - [Technical Product Lead - AI Finance](https://haszno.com/hu/allasok/kulso/822624) – Australia · **80**
 - [Product Manager - AI Investing](https://haszno.com/hu/allasok/kulso/822595) – Australia · **80**
-- [Product Engineer - AI Finance](https://haszno.com/hu/allasok/kulso/822592) – Australia · **80** · 🆕
-- [Product Engineer - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822550) – Australia · **80** · 🆕
-- [Technical Product Lead - AI Neobank](https://haszno.com/hu/allasok/kulso/822545) – Australia · **80** · 🆕
-- [Staff Software Engineer](https://haszno.com/hu/allasok/kulso/822543) – Australia · **80** · 🆕
+- [Product Engineer - AI Finance](https://haszno.com/hu/allasok/kulso/822592) – Australia · **80**
+- [Product Engineer - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822550) – Australia · **80**
+- [Technical Product Lead - AI Neobank](https://haszno.com/hu/allasok/kulso/822545) – Australia · **80**
+- [Staff Software Engineer](https://haszno.com/hu/allasok/kulso/822543) – Australia · **80**
 - [Product Engineer - AI Stockbroking](https://haszno.com/hu/allasok/kulso/737480) – Australia · remote · **71**
 - [Product Manager - AI Investing](https://haszno.com/hu/allasok/kulso/737465) – Australia · remote · **71**
 - [Technical Product Manager - AI Finance](https://haszno.com/hu/allasok/kulso/737449) – Australia · remote · **73**
@@ -206,8 +204,8 @@ Haszno Score: **73**/100
 - [Field Operations Team Lead](https://haszno.com/hu/allasok/kulso/742026) – Australia · remote · **73**
 - [Business Development Executive (Shepparton)](https://haszno.com/hu/allasok/kulso/737406) – Australia · remote · **73**
 - [Territory Manager (Mount Gambier)](https://haszno.com/hu/allasok/kulso/737403) – Australia · remote · **71**
-- [Territory Manager (Charleville)](https://haszno.com/hu/allasok/kulso/696341) – Australia · remote · **71**
-- [Territory Manager (Bundaberg)](https://haszno.com/hu/allasok/kulso/696340) – Australia · remote · **71**
+- [Territory Manager (Charleville)](https://haszno.com/hu/allasok/kulso/696341) – Australia · remote · **69**
+- [Territory Manager (Bundaberg)](https://haszno.com/hu/allasok/kulso/696340) – Australia · remote · **69**
 - [Enterprise Performance Manager (Victoria)](https://haszno.com/hu/allasok/kulso/670305) – Australia · remote · **69**
 - [Territory Manager (Taroom)](https://haszno.com/hu/allasok/kulso/670303) – Australia · remote · **69**
 

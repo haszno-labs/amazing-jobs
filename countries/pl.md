@@ -1,18 +1,19 @@
 # Poland – Lengyelország
 
-659 open jobs · 102 companies · Haszno Score 74/100 · 🆕 7 new in 24 h
+661 open jobs · 104 companies · Haszno Score 74/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
+- [Senior Program Manager](https://haszno.com/hu/allasok/kulso/840482) – HSP Group – Poland · **80** · 🆕
+- [Customer Experience Manager (English, Spanish and Portuguese)](https://haszno.com/hu/allasok/kulso/840494) – GetResponse – Poland · **70** · 🆕
 - [AIS ISC Digital &amp; AI Capabilities, Director](https://haszno.com/hu/allasok/kulso/836378) – GE HealthCare – Poland · **80** · 🆕
 - [Field Application Engineer IP&amp;E](https://haszno.com/hu/allasok/kulso/836423) – Arrow Electronics, Inc. – Poland · **88** · 🆕
 - [Lead Business Analyst – Freelance](https://haszno.com/hu/allasok/kulso/837597) – Lingaro – Poland · remote · **84** · 🆕
 - [AI Developer](https://haszno.com/hu/allasok/kulso/829800) – Atos – Wrocław, Dolnośląskie, Poland · **80** · 🆕
 - [Senior Sales Manager](https://haszno.com/hu/allasok/kulso/831865) – Ocado Group – Poland · **70** · 🆕
 - [Senior Technical Support Engineer - Cortex XDR](https://haszno.com/hu/allasok/kulso/831916) – Palo Alto Networks – Poland · **80** · 🆕
-- [Product Engineer - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822561) – Bjak – Poland · **80** · 🆕
 
 ## 360dialog (3)
 
@@ -165,7 +166,7 @@ Haszno Score: **77**/100
 
 - [Product Manager - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822638) – Poland · **80**
 - [Technical Product Lead - AI Finance](https://haszno.com/hu/allasok/kulso/822609) – Poland · **80**
-- [Product Engineer - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822561) – Poland · **80** · 🆕
+- [Product Engineer - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822561) – Poland · **80**
 - [Backend Developer](https://haszno.com/hu/allasok/kulso/516714) – Poland · remote · **68**
 
 ## BOLD (1)
@@ -324,6 +325,12 @@ Haszno Score: **80**/100
 
 - [AIS ISC Digital &amp; AI Capabilities, Director](https://haszno.com/hu/allasok/kulso/836378) – Poland · **80** · 🆕
 
+## GetResponse (1)
+
+Haszno Score: **70**/100
+
+- [Customer Experience Manager (English, Spanish and Portuguese)](https://haszno.com/hu/allasok/kulso/840494) – Poland · **70** · 🆕
+
 ## GitLab (4)
 
 Haszno Score: **76**/100
@@ -351,11 +358,17 @@ Haszno Score: **70**/100
 
 - [Software Engineer II - Poland](https://haszno.com/hu/allasok/kulso/516737) – Poland · remote · **70**
 
+## HSP Group (1)
+
+Haszno Score: **80**/100
+
+- [Senior Program Manager](https://haszno.com/hu/allasok/kulso/840482) – Poland · **80** · 🆕
+
 ## Infotree Global Solutions (1)
 
-Haszno Score: **65**/100
+Haszno Score: **68**/100
 
-- [Snowflake Architect](https://haszno.com/hu/allasok/kulso/747765) – Poland · **65**
+- [Snowflake Architect](https://haszno.com/hu/allasok/kulso/747765) – Poland · **68**
 
 ## InPost (7)
 

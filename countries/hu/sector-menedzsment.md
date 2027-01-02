@@ -1,10 +1,10 @@
 # Management – Menedzsment · Hungary – Magyarország
 
-570 open jobs · 356 companies · Haszno Score 76/100 · 🆕 16 new in 24 h
+570 open jobs · 356 companies · Haszno Score 76/100 · 🆕 8 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
 - [Piaci Elemző](https://haszno.com/hu/allasok/kulso/832517) – Beck And Partners Kft. – Debrecen · **85** · 🆕
 - [Project and Product Cost Analyst](https://haszno.com/hu/allasok/kulso/829934) – KUKA – Taksony · **77** · 🆕
@@ -14,14 +14,6 @@
 - [MPS Business Operations Manager DACH](https://haszno.com/hu/allasok/kulso/827054) – Xerox – Budapest · **80** · 🆕
 - [ÜIK csoportvezető](https://haszno.com/hu/allasok/kulso/832513) – E On Eszak Dunantuli Aramhalozati Zrt. – Győr · **83** · 🆕
 - [Ellenálló Képességért Felelős Vezető (EKFV)](https://haszno.com/hu/allasok/kulso/823260) – Multiegis Kft. – Budapest · **78** · 🆕
-- [Embedded Systems Project Lead - Consumer Electronics](https://haszno.com/hu/allasok/kulso/823342) – Helbling Technik AG – Hungary · **75** · 🆕
-- [Operational Technology Security Manager, Technology &amp; Transformation](https://haszno.com/hu/allasok/kulso/823288) – Deloitte AG – Hungary · **75** · 🆕
-- [Team Coordinator Product Management](https://haszno.com/hu/allasok/kulso/823348) – Vat Vakuumventile AG – Hungary · **77** · 🆕
-- [AI and cloud Security Consultant, Technology &amp; Transformation](https://haszno.com/hu/allasok/kulso/823293) – Deloitte AG – Hungary · **75** · 🆕
-- [Global Category Manager \*](https://haszno.com/hu/allasok/kulso/823334) – Schott Pharma Schweiz AG – Hungary · **70** · 🆕
-- [Cyber Detect &amp; Respond Advisor](https://haszno.com/hu/allasok/kulso/823296) – Deloitte AG – Hungary · **75** · 🆕
-- [Senior Product Manager - all genders](https://haszno.com/hu/allasok/kulso/823336) – Cembra Money Bank AG – Hungary · **75** · 🆕
-- [Consultant / Senior Consultant - Microsoft - PMO](https://haszno.com/hu/allasok/kulso/823337) – KPMG – Hungary · **69** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -357,7 +349,7 @@ Haszno Score: **67**/100
 
 Haszno Score: **75**/100
 
-- [Senior Product Manager - all genders](https://haszno.com/hu/allasok/kulso/823336) – Hungary · **75** · 🆕
+- [Senior Product Manager - all genders](https://haszno.com/hu/allasok/kulso/823336) – Hungary · **75**
 
 ## CEVA Logistics (1)
 
@@ -472,9 +464,9 @@ Haszno Score: **88**/100
 
 Haszno Score: **77**/100
 
-- [Cyber Detect &amp; Respond Advisor](https://haszno.com/hu/allasok/kulso/823296) – Hungary · **75** · 🆕
-- [AI and cloud Security Consultant, Technology &amp; Transformation](https://haszno.com/hu/allasok/kulso/823293) – Hungary · **75** · 🆕
-- [Operational Technology Security Manager, Technology &amp; Transformation](https://haszno.com/hu/allasok/kulso/823288) – Hungary · **75** · 🆕
+- [Cyber Detect &amp; Respond Advisor](https://haszno.com/hu/allasok/kulso/823296) – Hungary · **75**
+- [AI and cloud Security Consultant, Technology &amp; Transformation](https://haszno.com/hu/allasok/kulso/823293) – Hungary · **75**
+- [Operational Technology Security Manager, Technology &amp; Transformation](https://haszno.com/hu/allasok/kulso/823288) – Hungary · **75**
 - [Workday Functional Consultant - Absence / Time Tracking \| Budapest](https://haszno.com/hu/allasok/kulso/763247) – Budapest · **84**
 
 ## DEPT® (13)
@@ -847,7 +839,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **75**/100
 
-- [Embedded Systems Project Lead - Consumer Electronics](https://haszno.com/hu/allasok/kulso/823342) – Hungary · **75** · 🆕
+- [Embedded Systems Project Lead - Consumer Electronics](https://haszno.com/hu/allasok/kulso/823342) – Hungary · **75**
 
 ## HELIT Kereskedelmi Kft. (1)
 
@@ -1136,7 +1128,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **66**/100
 
-- [Consultant / Senior Consultant - Microsoft - PMO](https://haszno.com/hu/allasok/kulso/823337) – Hungary · **69** · 🆕
+- [Consultant / Senior Consultant - Microsoft - PMO](https://haszno.com/hu/allasok/kulso/823337) – Hungary · **69**
 - [Director - Internal Audit and Controls](https://haszno.com/hu/allasok/kulso/619772) – Hungary · **62**
 
 ## KUKA (1)
@@ -1914,7 +1906,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **70**/100
 
-- [Global Category Manager \*](https://haszno.com/hu/allasok/kulso/823334) – Hungary · **70** · 🆕
+- [Global Category Manager \*](https://haszno.com/hu/allasok/kulso/823334) – Hungary · **70**
 
 ## Securitas (1)
 
@@ -2199,7 +2191,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **77**/100
 
-- [Team Coordinator Product Management](https://haszno.com/hu/allasok/kulso/823348) – Hungary · **77** · 🆕
+- [Team Coordinator Product Management](https://haszno.com/hu/allasok/kulso/823348) – Hungary · **77**
 
 ## Veeva Systems (2)
 

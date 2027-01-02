@@ -1,20 +1,13 @@
 # Switzerland – Svájc
 
-254 open jobs · 36 companies · Haszno Score 73/100 · 🆕 9 new in 24 h
+255 open jobs · 37 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Hydrus - Voice Contributor - Swiss German (CH)](https://haszno.com/hu/allasok/kulso/840634) – Welo Global – Switzerland · **80** · 🆕
 - [Graphic designer and more - Freelance](https://haszno.com/hu/allasok/kulso/836321) – Visiva – Switzerland · **70** · 🆕
-- [Industrial Project Coordinator – Special Machinery](https://haszno.com/hu/allasok/kulso/823347) – Expleo Technology – Switzerland · **70** · 🆕
-- [Observatory Systems Engineer for LIFE Space Mission](https://haszno.com/hu/allasok/kulso/823349) – Eth – Zurich · **75** · 🆕
-- [Doctoral Student in Environmental Bioengineering](https://haszno.com/hu/allasok/kulso/823350) – Eth – Zurich · **75** · 🆕
-- [Machine Learning Engineer\: Network Telemetry &amp; Path Prediction](https://haszno.com/hu/allasok/kulso/823290) – Eth – Zurich · **75** · 🆕
-- [Systems Engineering / Storage Engineer](https://haszno.com/hu/allasok/kulso/823294) – Eth – Zurich · **75** · 🆕
-- [Senior Network Systems Engineer](https://haszno.com/hu/allasok/kulso/823297) – Eth – Zurich · **75** · 🆕
-- [Program Manager, Global Industrial Technology Cooperation Center](https://haszno.com/hu/allasok/kulso/823335) – Eth – Zurich · **75** · 🆕
-- [Network and Infrastructure Engineer](https://haszno.com/hu/allasok/kulso/823299) – Eth – Zurich · **75** · 🆕
 
 ## ABB (20)
 
@@ -121,19 +114,19 @@ Haszno Score: **76**/100
 
 Haszno Score: **75**/100
 
-- [Doctoral Student in Environmental Bioengineering](https://haszno.com/hu/allasok/kulso/823350) – Zurich · **75** · 🆕
-- [Observatory Systems Engineer for LIFE Space Mission](https://haszno.com/hu/allasok/kulso/823349) – Zurich · **75** · 🆕
-- [Program Manager, Global Industrial Technology Cooperation Center](https://haszno.com/hu/allasok/kulso/823335) – Zurich · **75** · 🆕
-- [Network and Infrastructure Engineer](https://haszno.com/hu/allasok/kulso/823299) – Zurich · **75** · 🆕
-- [Senior Network Systems Engineer](https://haszno.com/hu/allasok/kulso/823297) – Zurich · **75** · 🆕
-- [Systems Engineering / Storage Engineer](https://haszno.com/hu/allasok/kulso/823294) – Zurich · **75** · 🆕
-- [Machine Learning Engineer\: Network Telemetry &amp; Path Prediction](https://haszno.com/hu/allasok/kulso/823290) – Zurich · **75** · 🆕
+- [Doctoral Student in Environmental Bioengineering](https://haszno.com/hu/allasok/kulso/823350) – Zurich · **75**
+- [Observatory Systems Engineer for LIFE Space Mission](https://haszno.com/hu/allasok/kulso/823349) – Zurich · **75**
+- [Program Manager, Global Industrial Technology Cooperation Center](https://haszno.com/hu/allasok/kulso/823335) – Zurich · **75**
+- [Network and Infrastructure Engineer](https://haszno.com/hu/allasok/kulso/823299) – Zurich · **75**
+- [Senior Network Systems Engineer](https://haszno.com/hu/allasok/kulso/823297) – Zurich · **75**
+- [Systems Engineering / Storage Engineer](https://haszno.com/hu/allasok/kulso/823294) – Zurich · **75**
+- [Machine Learning Engineer\: Network Telemetry &amp; Path Prediction](https://haszno.com/hu/allasok/kulso/823290) – Zurich · **75**
 
 ## Expleo Technology (1)
 
 Haszno Score: **70**/100
 
-- [Industrial Project Coordinator – Special Machinery](https://haszno.com/hu/allasok/kulso/823347) – Switzerland · **70** · 🆕
+- [Industrial Project Coordinator – Special Machinery](https://haszno.com/hu/allasok/kulso/823347) – Switzerland · **70**
 
 ## FOXJOBS AG (1)
 
@@ -436,6 +429,12 @@ Haszno Score: **75**/100
 Haszno Score: **70**/100
 
 - [Graphic designer and more - Freelance](https://haszno.com/hu/allasok/kulso/836321) – Switzerland · **70** · 🆕
+
+## Welo Global (1)
+
+Haszno Score: **80**/100
+
+- [Hydrus - Voice Contributor - Swiss German (CH)](https://haszno.com/hu/allasok/kulso/840634) – Switzerland · **80** · 🆕
 
 ## Workiva (1)
 

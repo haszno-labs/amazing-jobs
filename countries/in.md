@@ -1,11 +1,17 @@
 # India
 
-342 open jobs · 230 companies · Haszno Score 72/100 · 🆕 25 new in 24 h
+348 open jobs · 233 companies · Haszno Score 72/100 · 🆕 31 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (25)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (31)
 
+- [Contract Analyst II](https://haszno.com/hu/allasok/kulso/840468) – Fortrea – India · **80** · 🆕
+- [Audit Professionals\: Paid Review of Financial Controls](https://haszno.com/hu/allasok/kulso/840472) – Terac – India · **77** · 🆕
+- [Implementation Lead - Liquidity Management](https://haszno.com/hu/allasok/kulso/840473) – Unison Group – India · **70** · 🆕
+- [Sourcing Professionals\: Evaluate Category Management Scenarios](https://haszno.com/hu/allasok/kulso/840498) – Terac – India · **77** · 🆕
+- [Accounts Payable Professionals\: Review Realistic Invoice Scenarios](https://haszno.com/hu/allasok/kulso/840515) – Terac – India · **77** · 🆕
+- [Technical Recruiter- India](https://haszno.com/hu/allasok/kulso/840615) – Sizanid HR Inc – India · **78** · 🆕
 - [Temporary Accounts Payable Executive](https://haszno.com/hu/allasok/kulso/836240) – adm Group – India · **75** · 🆕
 - [L1 Customer Support Specialist- Night shift (EMEA and US hours)](https://haszno.com/hu/allasok/kulso/836272) – Freightos – India · **75** · 🆕
 - [AI Operations Associate](https://haszno.com/hu/allasok/kulso/836279) – Wintermeyer Ventures – India · **80** · 🆕
@@ -81,10 +87,10 @@ Haszno Score: **71**/100
 
 ## AHEAD (2)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Senior Engineer – AWS (FinOps)](https://haszno.com/hu/allasok/kulso/747657) – India · **70**
-- [ServiceNow Senior Technical Consultant - ITSM](https://haszno.com/hu/allasok/kulso/747616) – India · **70**
+- [Senior Engineer – AWS (FinOps)](https://haszno.com/hu/allasok/kulso/747657) – India · **72**
+- [ServiceNow Senior Technical Consultant - ITSM](https://haszno.com/hu/allasok/kulso/747616) – India · **72**
 
 ## Alimentiv (1)
 
@@ -576,10 +582,11 @@ Haszno Score: **75**/100
 - [Software Engineering P17](https://haszno.com/hu/allasok/kulso/798500) – India · **77**
 - [Senior AI / ML Engineer](https://haszno.com/hu/allasok/kulso/631173) – India · **70**
 
-## Fortrea (1)
+## Fortrea (2)
 
-Haszno Score: **73**/100
+Haszno Score: **77**/100
 
+- [Contract Analyst II](https://haszno.com/hu/allasok/kulso/840468) – India · **80** · 🆕
 - [Hosting Architect](https://haszno.com/hu/allasok/kulso/662089) – India · **73**
 
 ## Foundrings LLP (2)
@@ -1236,6 +1243,12 @@ Haszno Score: **70**/100
 
 - [Artificial Intelligence Engineer](https://haszno.com/hu/allasok/kulso/646001) – Ahmedabad, Gujarat, India · **70**
 
+## Sizanid HR Inc (1)
+
+Haszno Score: **78**/100
+
+- [Technical Recruiter- India](https://haszno.com/hu/allasok/kulso/840615) – India · **78** · 🆕
+
 ## Snapscale (1)
 
 Haszno Score: **75**/100
@@ -1339,6 +1352,14 @@ Haszno Score: **75**/100
 
 - [Senior Technology Business Manager](https://haszno.com/hu/allasok/kulso/798351) – India · **75**
 
+## Terac (3)
+
+Haszno Score: **77**/100
+
+- [Accounts Payable Professionals\: Review Realistic Invoice Scenarios](https://haszno.com/hu/allasok/kulso/840515) – India · **77** · 🆕
+- [Sourcing Professionals\: Evaluate Category Management Scenarios](https://haszno.com/hu/allasok/kulso/840498) – India · **77** · 🆕
+- [Audit Professionals\: Paid Review of Financial Controls](https://haszno.com/hu/allasok/kulso/840472) – India · **77** · 🆕
+
 ## Teradyne (1)
 
 Haszno Score: **70**/100
@@ -1368,6 +1389,12 @@ Haszno Score: **70**/100
 Haszno Score: **77**/100
 
 - [Strategic Account Executive](https://haszno.com/hu/allasok/kulso/788380) – India · **77**
+
+## Unison Group (1)
+
+Haszno Score: **70**/100
+
+- [Implementation Lead - Liquidity Management](https://haszno.com/hu/allasok/kulso/840473) – India · **70** · 🆕
 
 ## Unravel Technologies (1)
 
@@ -1490,9 +1517,9 @@ Haszno Score: **80**/100
 
 ## World Business Lenders (1)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
-- [Valuation Analyst](https://haszno.com/hu/allasok/kulso/738388) – India · **70**
+- [Valuation Analyst](https://haszno.com/hu/allasok/kulso/738388) – India · **72**
 
 ## Xloud Technologies (1)
 

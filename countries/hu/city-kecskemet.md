@@ -1,12 +1,8 @@
 # Kecskemét · Hungary – Magyarország
 
-62 open jobs · 39 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
+62 open jobs · 39 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Gyorséttermi munkatárs - Kecskemét Izsáki DT - Diákmunka](https://haszno.com/hu/allasok/kulso/823364) – Mads Marton Aron Iskolaszövetkezet – Kecskemét · **85** · 🆕
 
 ## ABB (1)
 
@@ -153,7 +149,7 @@ Haszno Score: **85**/100
 
 Haszno Score: **82**/100
 
-- [Gyorséttermi munkatárs - Kecskemét Izsáki DT - Diákmunka](https://haszno.com/hu/allasok/kulso/823364) – Kecskemét · **85** · 🆕
+- [Gyorséttermi munkatárs - Kecskemét Izsáki DT - Diákmunka](https://haszno.com/hu/allasok/kulso/823364) – Kecskemét · **85**
 - [Gyorséttermi munkatárs - Kecskemét Malom - Diákmunka](https://haszno.com/hu/allasok/kulso/687515) – Kecskemét · **78**
 
 ## Magyar Allamkincstar (1)

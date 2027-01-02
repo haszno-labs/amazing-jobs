@@ -1,16 +1,15 @@
 # Other – Egyéb · Hungary – Magyarország
 
-209 open jobs · 118 companies · Haszno Score 75/100 · 🆕 5 new in 24 h
+209 open jobs · 118 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [Vasútforgalmi munkatárs](https://haszno.com/hu/allasok/kulso/832584) – Szabadteri Neprajzi Muzeum – Szentendre · **73** · 🆕
 - [Készletgazda - Gyál](https://haszno.com/hu/allasok/kulso/832595) – Dhl Supply Chain Magyarország Kft. – Gyál · **85** · 🆕
 - [Nemzetközi ellátástervező](https://haszno.com/hu/allasok/kulso/832619) – Trenkwalder – Mateszalka · **77** · 🆕
 - [Patikalátogató (Fejér/Somogy/Veszprém/Pest vármegyék)](https://haszno.com/hu/allasok/kulso/832606) – Krka Magyarország Kft. – Veszprém · **70** · 🆕
-- [Spontaneous Application](https://haszno.com/hu/allasok/kulso/823331) – Swibeco SA – Hungary · **73** · 🆕
 
 ## ABACUS MEDICINE (1)
 
@@ -680,7 +679,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **73**/100
 
-- [Spontaneous Application](https://haszno.com/hu/allasok/kulso/823331) – Hungary · **73** · 🆕
+- [Spontaneous Application](https://haszno.com/hu/allasok/kulso/823331) – Hungary · **73**
 
 ## Syneos Health Commercial Solutions (1)
 

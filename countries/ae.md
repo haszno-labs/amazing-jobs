@@ -1,11 +1,12 @@
 # United Arab Emirates – Egyesült Arab Emírségek
 
-35 open jobs · 31 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
+36 open jobs · 31 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [Enterprise Account Executive](https://haszno.com/hu/allasok/kulso/840562) – Kong Inc. – United Arab Emirates · **77** · 🆕
 - [Legal Counsel](https://haszno.com/hu/allasok/kulso/836430) – RGH-Global Limited – United Arab Emirates · **83** · 🆕
 - [Business Development Manager](https://haszno.com/hu/allasok/kulso/831758) – Colab – United Arab Emirates · **70** · 🆕
 - [ADIA Lab Quantitative Graduate Internship](https://haszno.com/hu/allasok/kulso/831796) – Abu Dhabi Investment Authority – United Arab Emirates · **70** · 🆕
@@ -171,11 +172,12 @@ Haszno Score: **80**/100
 
 - [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/775545) – United Arab Emirates · remote · **80**
 
-## Kong Inc. (1)
+## Kong Inc. (2)
 
-Haszno Score: **83**/100
+Haszno Score: **79**/100
 
-- [Enterprise Account Executive](https://haszno.com/hu/allasok/kulso/696345) – United Arab Emirates · remote · **83**
+- [Enterprise Account Executive](https://haszno.com/hu/allasok/kulso/840562) – United Arab Emirates · **77** · 🆕
+- [Enterprise Account Executive](https://haszno.com/hu/allasok/kulso/696345) – United Arab Emirates · remote · **81**
 
 ## RGH-Global Limited (1)
 

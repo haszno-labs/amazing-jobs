@@ -1,12 +1,8 @@
 # Georgia – Grúzia
 
-12 open jobs · 7 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
+12 open jobs · 7 companies · Haszno Score 76/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Data Analyst](https://haszno.com/hu/allasok/kulso/822571) – Pavebank – Georgia · **85** · 🆕
 
 ## Crystalia Glass (2)
 
@@ -39,7 +35,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **80**/100
 
-- [Data Analyst](https://haszno.com/hu/allasok/kulso/822571) – Georgia · **85** · 🆕
+- [Data Analyst](https://haszno.com/hu/allasok/kulso/822571) – Georgia · **85**
 - [IT Operations Specialist](https://haszno.com/hu/allasok/kulso/631310) – Georgia · **78**
 - [Client Operations Specialist](https://haszno.com/hu/allasok/kulso/631200) – Georgia · **78**
 

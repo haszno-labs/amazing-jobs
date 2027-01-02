@@ -1,11 +1,13 @@
 # Portugal – Portugália
 
-77 open jobs · 47 companies · Haszno Score 73/100 · 🆕 10 new in 24 h
+79 open jobs · 49 companies · Haszno Score 73/100 · 🆕 10 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
+- [Senior Security Engineer - Cloud Security](https://haszno.com/hu/allasok/kulso/840653) – OutSystems – Portugal · **70** · 🆕
+- [Customer Success Engineer with Portuguese](https://haszno.com/hu/allasok/kulso/840657) – Infotree Global Solutions – Portugal · **73** · 🆕
 - [Digital Operations Center Engineer](https://haszno.com/hu/allasok/kulso/834859) – EDP S.A. – Portugalia · **76** · 🆕
 - [Networks Planning &amp; Projects Electrician (Santa Maria da…](https://haszno.com/hu/allasok/kulso/834860) – EDP S.A. – Portugalia · **76** · 🆕
 - [Deal Desk Specialist](https://haszno.com/hu/allasok/kulso/831765) – Bitsight – Portugal · **75** · 🆕
@@ -14,8 +16,6 @@
 - [Art Producer](https://haszno.com/hu/allasok/kulso/831819) – Pole To Win International – Portugal · **80** · 🆕
 - [Sales Development Representative – UK Market – Remote within Northern Portugal](https://haszno.com/hu/allasok/kulso/827375) – Ayming – Portugal · **70** · 🆕
 - [(fluent Ukrainian) DevOps Engineer (Portugal, remote)](https://haszno.com/hu/allasok/kulso/827396) – SupportYourApp – Portugal · **77** · 🆕
-- [Technical Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822546) – Bjak – Portugal · **80** · 🆕
-- [Product Manager - AI Finance](https://haszno.com/hu/allasok/kulso/822580) – Bjak – Portugal · **80** · 🆕
 
 ## act digital (1)
 
@@ -70,8 +70,8 @@ Haszno Score: **78**/100
 - [Product Owner, Technical - AI Investing](https://haszno.com/hu/allasok/kulso/822615) – Portugal · **80**
 - [Product Engineer - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822599) – Portugal · **80**
 - [Product Engineer - AI Investing](https://haszno.com/hu/allasok/kulso/822598) – Portugal · **80**
-- [Product Manager - AI Finance](https://haszno.com/hu/allasok/kulso/822580) – Portugal · **80** · 🆕
-- [Technical Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822546) – Portugal · **80** · 🆕
+- [Product Manager - AI Finance](https://haszno.com/hu/allasok/kulso/822580) – Portugal · **80**
+- [Technical Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822546) – Portugal · **80**
 - [Product Lead - AI Investing](https://haszno.com/hu/allasok/kulso/516722) – Portugal · remote · **66**
 
 ## Canonical (1)
@@ -218,6 +218,12 @@ Haszno Score: **80**/100
 - [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/817380) – Lisbon, Portugal · **80**
 - [Generative AI Developer](https://haszno.com/hu/allasok/kulso/738523) – Lisboa, Lisbon, Portugal · remote · **80**
 
+## Infotree Global Solutions (1)
+
+Haszno Score: **73**/100
+
+- [Customer Success Engineer with Portuguese](https://haszno.com/hu/allasok/kulso/840657) – Portugal · **73** · 🆕
+
 ## Kairos Labs (1)
 
 Haszno Score: **65**/100
@@ -250,6 +256,12 @@ Haszno Score: **72**/100
 Haszno Score: **75**/100
 
 - [Customer Success Manager - Remote, Portugal](https://haszno.com/hu/allasok/kulso/777801) – Portugal · **75**
+
+## OutSystems (1)
+
+Haszno Score: **70**/100
+
+- [Senior Security Engineer - Cloud Security](https://haszno.com/hu/allasok/kulso/840653) – Portugal · **70** · 🆕
 
 ## Pole To Win International (1)
 

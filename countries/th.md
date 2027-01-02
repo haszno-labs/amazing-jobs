@@ -1,18 +1,14 @@
 # Thailand – Thaiföld
 
-32 open jobs · 15 companies · Haszno Score 74/100 · 🆕 7 new in 24 h
+32 open jobs · 15 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Project Manager Digital - German speaking (m/w/x \| Bangkok / Remote)](https://haszno.com/hu/allasok/kulso/836289) – Useware Systems GmbH – Thailand · **78** · 🆕
 - [Security Project Engineer - Data Centres](https://haszno.com/hu/allasok/kulso/831845) – JLL – Thailand · **77** · 🆕
 - [Lead Engineer (Thailand)](https://haszno.com/hu/allasok/kulso/828998) – Bjak – Thailand · remote · **76** · 🆕
-- [Technical Product Lead - AI Investing](https://haszno.com/hu/allasok/kulso/822549) – Bjak – Thailand · **80** · 🆕
-- [Product Owner, Technical - AI Finance](https://haszno.com/hu/allasok/kulso/822559) – Bjak – Thailand · **80** · 🆕
-- [Product Manager - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822563) – Bjak – Thailand · **80** · 🆕
-- [Product Engineer - AI Neobank](https://haszno.com/hu/allasok/kulso/822575) – Bjak – Thailand · **80** · 🆕
 
 ## AIA Thailand (1)
 
@@ -36,10 +32,10 @@ Haszno Score: **76**/100
 - [Product Lead - AI Investing](https://haszno.com/hu/allasok/kulso/822711) – Thailand · **80**
 - [Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822698) – Thailand · **80**
 - [Technical Lead](https://haszno.com/hu/allasok/kulso/822611) – Thailand · **80**
-- [Product Engineer - AI Neobank](https://haszno.com/hu/allasok/kulso/822575) – Thailand · **80** · 🆕
-- [Product Manager - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822563) – Thailand · **80** · 🆕
-- [Product Owner, Technical - AI Finance](https://haszno.com/hu/allasok/kulso/822559) – Thailand · **80** · 🆕
-- [Technical Product Lead - AI Investing](https://haszno.com/hu/allasok/kulso/822549) – Thailand · **80** · 🆕
+- [Product Engineer - AI Neobank](https://haszno.com/hu/allasok/kulso/822575) – Thailand · **80**
+- [Product Manager - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822563) – Thailand · **80**
+- [Product Owner, Technical - AI Finance](https://haszno.com/hu/allasok/kulso/822559) – Thailand · **80**
+- [Technical Product Lead - AI Investing](https://haszno.com/hu/allasok/kulso/822549) – Thailand · **80**
 - [Technical Lead](https://haszno.com/hu/allasok/kulso/737479) – Thailand · remote · **71**
 - [Business Unit Head - AI Payments App](https://haszno.com/hu/allasok/kulso/737435) – Thailand · remote · **71**
 - [Product Manager - AI Neobank App](https://haszno.com/hu/allasok/kulso/688770) – Thailand · remote · **69**

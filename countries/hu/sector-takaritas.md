@@ -1,13 +1,8 @@
 # Cleaning – Takarítás · Hungary – Magyarország
 
-57 open jobs · 38 companies · Haszno Score 79/100 · 🆕 2 new in 24 h
+57 open jobs · 38 companies · Haszno Score 79/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
-
-- [Takarító Supervisor főzőiskolában - Diákmunka](https://haszno.com/hu/allasok/kulso/823360) – Mads Marton Aron Iskolaszövetkezet – Budapest · **85** · 🆕
-- [Concierge diákmunka városligeti gyógyfürdőben](https://haszno.com/hu/allasok/kulso/823361) – Mads Marton Aron Iskolaszövetkezet – Budapest · **85** · 🆕
 
 ## Accor (1)
 
@@ -134,8 +129,8 @@ Haszno Score: **78**/100
 
 Haszno Score: **85**/100
 
-- [Concierge diákmunka városligeti gyógyfürdőben](https://haszno.com/hu/allasok/kulso/823361) – Budapest · **85** · 🆕
-- [Takarító Supervisor főzőiskolában - Diákmunka](https://haszno.com/hu/allasok/kulso/823360) – Budapest · **85** · 🆕
+- [Concierge diákmunka városligeti gyógyfürdőben](https://haszno.com/hu/allasok/kulso/823361) – Budapest · **85**
+- [Takarító Supervisor főzőiskolában - Diákmunka](https://haszno.com/hu/allasok/kulso/823360) – Budapest · **85**
 
 ## Mav Palyamukodtetesi Zrt. (1)
 

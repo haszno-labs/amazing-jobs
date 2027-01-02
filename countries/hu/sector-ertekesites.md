@@ -1,10 +1,10 @@
 # Sales – Értékesítés · Hungary – Magyarország
 
-446 open jobs · 260 companies · Haszno Score 77/100 · 🆕 17 new in 24 h
+446 open jobs · 260 companies · Haszno Score 77/100 · 🆕 13 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
 
 - [Export Sales Coordinator](https://haszno.com/hu/allasok/kulso/832516) – Beck And Partners Kft. – Debrecen · **85** · 🆕
 - [Ecommerce Optimization &amp; Content Specialist](https://haszno.com/hu/allasok/kulso/832697) – Tenengroup Ltd. – Hungary · remote · **84** · 🆕
@@ -19,10 +19,6 @@
 - [Bolti munkatárs - Wolt Market Buda](https://haszno.com/hu/allasok/kulso/827053) – Wolt – Budapest · **87** · 🆕
 - [Bemutatótermi értékesítő - Gyöngyös](https://haszno.com/hu/allasok/kulso/832534) – Balint és Tarsai Kft. – Gyöngyös · **81** · 🆕
 - [Értékesítő Kelet-Magyarország](https://haszno.com/hu/allasok/kulso/832535) – Boller Ker Kft. – Hungary · **70** · 🆕
-- [Sales Intern](https://haszno.com/hu/allasok/kulso/823332) – Swibeco SA – Hungary · **73** · 🆕
-- [Csongrád diák pénztáros](https://haszno.com/hu/allasok/kulso/823410) – Pannon Work Zrt. – Csongrad · **81** · 🆕
-- [Hétvégi promóter diákmunka Pécsen](https://haszno.com/hu/allasok/kulso/823376) – Mads Marton Aron Iskolaszövetkezet – Pécs · **85** · 🆕
-- [Hétvégi promóter diákmunka Keszthelyen](https://haszno.com/hu/allasok/kulso/832672) – Mads Marton Aron Iskolaszövetkezet – Keszthely · **85** · 🆕
 
 ## Abacus Medicine Group (1)
 
@@ -971,8 +967,8 @@ Haszno Score: **73**/100
 
 Haszno Score: **83**/100
 
-- [Hétvégi promóter diákmunka Keszthelyen](https://haszno.com/hu/allasok/kulso/832672) – Keszthely · **85** · 🆕
-- [Hétvégi promóter diákmunka Pécsen](https://haszno.com/hu/allasok/kulso/823376) – Pécs · **85** · 🆕
+- [Hétvégi promóter diákmunka Keszthelyen](https://haszno.com/hu/allasok/kulso/832672) – Keszthely · **85**
+- [Hétvégi promóter diákmunka Pécsen](https://haszno.com/hu/allasok/kulso/823376) – Pécs · **85**
 - [Beszélgess, ajánlj és keress pénzt promóter diákmunkával az Alleeban - Diákmunka](https://haszno.com/hu/allasok/kulso/650829) – Budapest · **78**
 
 ## Magyar Eremkibocsato Kft. (1)
@@ -1187,7 +1183,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **81**/100
 
-- [Csongrád diák pénztáros](https://haszno.com/hu/allasok/kulso/823410) – Csongrad · **81** · 🆕
+- [Csongrád diák pénztáros](https://haszno.com/hu/allasok/kulso/823410) – Csongrad · **81**
 
 ## Pannonjob Kft. (1)
 
@@ -1524,7 +1520,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **73**/100
 
-- [Sales Intern](https://haszno.com/hu/allasok/kulso/823332) – Hungary · **73** · 🆕
+- [Sales Intern](https://haszno.com/hu/allasok/kulso/823332) – Hungary · **73**
 
 ## SZENTKIRÁLYI MAGYARORSZÁG (2)
 
@@ -1589,10 +1585,10 @@ Haszno Score: **76**/100
 
 ## Trenkwalder (2)
 
-Haszno Score: **67**/100
+Haszno Score: **66**/100
 
 - [Területi értékesítési képviselő](https://haszno.com/hu/allasok/kulso/687680) – Békéscsaba · **70**
-- [Business Development Consultant](https://haszno.com/hu/allasok/kulso/687638) – Hungary · **64**
+- [Business Development Consultant](https://haszno.com/hu/allasok/kulso/687638) – Hungary · **62**
 
 ## Tumlare Corporation Hungary Kft. (1)
 

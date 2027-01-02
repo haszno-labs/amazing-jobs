@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,636 open jobs · 1,081 companies · Haszno Score 76/100 · 🆕 34 new in 24 h
+4,628 open jobs · 1,079 companies · Haszno Score 76/100 · 🆕 35 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1223,10 +1223,11 @@ Haszno Score: **70**/100
 - [Sales Development Representative - EMEA](https://haszno.com/hu/allasok/kulso/665662) – United Kingdom · remote · **71**
 - [Sales Development Representative - EMEA](https://haszno.com/hu/allasok/kulso/631312) – United Kingdom · **68**
 
-## Sygnia Consulting Ltd. (2)
+## Sygnia Consulting Ltd. (3)
 
 Haszno Score: **81**/100
 
+- [Incident Response Manager](https://haszno.com/hu/allasok/kulso/840528) – United Kingdom · **81** · 🆕
 - [Incident Response Team Lead](https://haszno.com/hu/allasok/kulso/831897) – United Kingdom · **81** · 🆕
 - [Incident Response Expert](https://haszno.com/hu/allasok/kulso/831776) – United Kingdom · **81** · 🆕
 
@@ -1251,9 +1252,9 @@ Haszno Score: **70**/100
 
 ## Sysco (1)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
-- [Evening Sales Advisor](https://haszno.com/hu/allasok/kulso/822678) – United Kingdom · **70**
+- [Evening Sales Advisor](https://haszno.com/hu/allasok/kulso/822678) – United Kingdom · **73**
 
 ## Sytner Group (9)
 
@@ -1379,9 +1380,9 @@ Haszno Score: **72**/100
 
 ## Terac (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Power Grid Operators\: Review A Fictional Texas Grid Scenario](https://haszno.com/hu/allasok/kulso/631241) – United Kingdom · **68**
+- [Power Grid Operators\: Review A Fictional Texas Grid Scenario](https://haszno.com/hu/allasok/kulso/631241) – United Kingdom · **70**
 
 ## Terry Parris Associates Ltd (1)
 
@@ -1534,12 +1535,6 @@ Haszno Score: **75**/100
 Haszno Score: **69**/100
 
 - [Head of Security (Interim)](https://haszno.com/hu/allasok/kulso/616135) – London · **69**
-
-## The National Farmers Union Mutual Insurance Society Limited (1)
-
-Haszno Score: **83**/100
-
-- [Digital Product Owner](https://haszno.com/hu/allasok/kulso/545105) – Stratford-upon-Avon · remote · **83**
 
 ## The One Group (1)
 
@@ -1958,6 +1953,12 @@ Haszno Score: **73**/100
 Haszno Score: **73**/100
 
 - [People &amp; Organisation Development (POD) Lead](https://haszno.com/hu/allasok/kulso/576732) – UK Only · remote · **73**
+
+## Unit4 (1)
+
+Haszno Score: **73**/100
+
+- [VP, Product &amp; Engineering Coda &amp; FP&amp;A](https://haszno.com/hu/allasok/kulso/840629) – United Kingdom · **73** · 🆕
 
 ## Unit21 (1)
 

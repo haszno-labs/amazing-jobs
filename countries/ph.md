@@ -1,11 +1,14 @@
 # Philippines – Fülöp-szigetek
 
-205 open jobs · 106 companies · Haszno Score 74/100 · 🆕 11 new in 24 h
+208 open jobs · 109 companies · Haszno Score 74/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
+- [Community Manager (Philippines)](https://haszno.com/hu/allasok/kulso/840508) – Selkirk Sport – Philippines · **70** · 🆕
+- [Chinese Mandarin Consecutive Interpreter](https://haszno.com/hu/allasok/kulso/840522) – Reviver Global – Philippines · **73** · 🆕
+- [QA Tester (Testing)](https://haszno.com/hu/allasok/kulso/840612) – Volga Partners – Philippines · **77** · 🆕
 - [Medical Billing Specialist, Workers' Compensation and No-Fault (ModMed, Neurosur](https://haszno.com/hu/allasok/kulso/836236) – RCM Staff LLC – Philippines · **78** · 🆕
 - [Website Developer](https://haszno.com/hu/allasok/kulso/836241) – Mira Staffing – Philippines · **70** · 🆕
 - [Learning and Development Specialist](https://haszno.com/hu/allasok/kulso/836294) – HRTx, Inc. – Philippines · **78** · 🆕
@@ -14,9 +17,6 @@
 - [Commercial Finance Analyst](https://haszno.com/hu/allasok/kulso/831801) – Stranger Soccer – Philippines · **75** · 🆕
 - [Japanese OPI\\VRI Medical Interpretation Vacancy](https://haszno.com/hu/allasok/kulso/831823) – AsiaLocalize – Philippines · **77** · 🆕
 - [Manhattan OMS Production Support Specialist (L1/L2)](https://haszno.com/hu/allasok/kulso/827323) – Brixio – Philippines · **70** · 🆕
-- [Product Manager - AI Finance](https://haszno.com/hu/allasok/kulso/822540) – Bjak – Philippines · **80** · 🆕
-- [Technical Product Lead - AI Investing](https://haszno.com/hu/allasok/kulso/822572) – Bjak – Philippines · **80** · 🆕
-- [Lead Software Engineer](https://haszno.com/hu/allasok/kulso/822589) – Bjak – Philippines · **80** · 🆕
 
 ## 8x8 (1)
 
@@ -117,9 +117,9 @@ Haszno Score: **77**/100
 - [Product Lead - AI Investing](https://haszno.com/hu/allasok/kulso/822679) – Philippines · **80**
 - [Technical Product Manager - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822670) – Philippines · **80**
 - [Product Owner, Technical - AI Investing](https://haszno.com/hu/allasok/kulso/822627) – Philippines · **80**
-- [Lead Software Engineer](https://haszno.com/hu/allasok/kulso/822589) – Philippines · **80** · 🆕
-- [Technical Product Lead - AI Investing](https://haszno.com/hu/allasok/kulso/822572) – Philippines · **80** · 🆕
-- [Product Manager - AI Finance](https://haszno.com/hu/allasok/kulso/822540) – Philippines · **80** · 🆕
+- [Lead Software Engineer](https://haszno.com/hu/allasok/kulso/822589) – Philippines · **80**
+- [Technical Product Lead - AI Investing](https://haszno.com/hu/allasok/kulso/822572) – Philippines · **80**
+- [Product Manager - AI Finance](https://haszno.com/hu/allasok/kulso/822540) – Philippines · **80**
 - [Lead Engineer (Philippines)](https://haszno.com/hu/allasok/kulso/688764) – Philippines · remote · **69**
 - [Mobile Engineer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/684016) – Philippines · remote · **69**
 - [Engineering Manager](https://haszno.com/hu/allasok/kulso/631252) – Philippines · **73**
@@ -537,6 +537,12 @@ Haszno Score: **72**/100
 - [Level 1 Technical Support Specialist](https://haszno.com/hu/allasok/kulso/802579) – Philippines · **75**
 - [Corporate Services Coordinator](https://haszno.com/hu/allasok/kulso/638101) – Philippines · **68**
 
+## Reviver Global (1)
+
+Haszno Score: **73**/100
+
+- [Chinese Mandarin Consecutive Interpreter](https://haszno.com/hu/allasok/kulso/840522) – Philippines · **73** · 🆕
+
 ## Salesforce (1)
 
 Haszno Score: **77**/100
@@ -563,6 +569,12 @@ Haszno Score: **70**/100
 
 - [B2B Meta Ads &amp; Creative Specialist](https://haszno.com/hu/allasok/kulso/742936) – Philippines · **70**
 - [B2B Cold Email &amp; LinkedIn Specialist](https://haszno.com/hu/allasok/kulso/742934) – Philippines · **70**
+
+## Selkirk Sport (1)
+
+Haszno Score: **70**/100
+
+- [Community Manager (Philippines)](https://haszno.com/hu/allasok/kulso/840508) – Philippines · **70** · 🆕
 
 ## Shore360 (1)
 
@@ -712,6 +724,12 @@ Haszno Score: **78**/100
 - [Medical Billing Team Leader (RCM) \| Work from Home](https://haszno.com/hu/allasok/kulso/763109) – Philippines · **78**
 - [Dental Billing Team Leader (RCM) \| Work from Home](https://haszno.com/hu/allasok/kulso/757698) – Philippines · **78**
 - [Medical Billing Manager \| Work from Home](https://haszno.com/hu/allasok/kulso/647845) – Philippines · **76**
+
+## Volga Partners (1)
+
+Haszno Score: **77**/100
+
+- [QA Tester (Testing)](https://haszno.com/hu/allasok/kulso/840612) – Philippines · **77** · 🆕
 
 ## Voyager Internet (1)
 

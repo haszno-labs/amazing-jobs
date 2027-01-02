@@ -1,12 +1,8 @@
 # Vecsés · Hungary – Magyarország
 
-27 open jobs · 19 companies · Haszno Score 79/100 · 🆕 1 new in 24 h
+27 open jobs · 19 companies · Haszno Score 79/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Starbucks diákmunka Vecsés Market Central - itt kezdődik a kávés karriered!](https://haszno.com/hu/allasok/kulso/823282) – Mads Marton Aron Iskolaszövetkezet – Vecsés · **85** · 🆕
 
 ## Airmax Cargo Budapest Zrt. (1)
 
@@ -83,7 +79,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **85**/100
 
-- [Starbucks diákmunka Vecsés Market Central - itt kezdődik a kávés karriered!](https://haszno.com/hu/allasok/kulso/823282) – Vecsés · **85** · 🆕
+- [Starbucks diákmunka Vecsés Market Central - itt kezdődik a kávés karriered!](https://haszno.com/hu/allasok/kulso/823282) – Vecsés · **85**
 
 ## Magna International (1)
 

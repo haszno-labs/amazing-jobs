@@ -1,11 +1,13 @@
 # Spain – Spanyolország
 
-238 open jobs · 113 companies · Haszno Score 73/100 · 🆕 9 new in 24 h
+240 open jobs · 114 companies · Haszno Score 73/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
+- [Senior Treasury Specialist](https://haszno.com/hu/allasok/kulso/840505) – BMAT – Spain · **73** · 🆕
+- [Senior Software Engineer (Mobile SDK, Android)](https://haszno.com/hu/allasok/kulso/840650) – Ookla – Spain · **75** · 🆕
 - [DevOps Engineer](https://haszno.com/hu/allasok/kulso/836234) – Allot – Spain · **70** · 🆕
 - [iOS Developer](https://haszno.com/hu/allasok/kulso/837596) – Airalo – Spain · remote · **85** · 🆕
 - [GenAI Engineer](https://haszno.com/hu/allasok/kulso/830450) – Minsait – Madrid, Community of Madrid, Spain · **69** · 🆕
@@ -13,8 +15,6 @@
 - [(Senior) Manager Quality Management Medical Devices &amp; Combination Products (m/f/](https://haszno.com/hu/allasok/kulso/827278) – Fresenius Group – Spain · **70** · 🆕
 - [(fluent Ukrainian) DevOps Engineer (Spain, remote)](https://haszno.com/hu/allasok/kulso/827393) – SupportYourApp – Spain · **77** · 🆕
 - [Quant Finance Expert (Spain)](https://haszno.com/hu/allasok/kulso/827470) – Anyone AI – Spain · **80** · 🆕
-- [Technical Lead](https://haszno.com/hu/allasok/kulso/822566) – Bjak – Spain · **80** · 🆕
-- [Product Manager - AI Investing](https://haszno.com/hu/allasok/kulso/822591) – Bjak – Spain · **80** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -94,15 +94,16 @@ Haszno Score: **78**/100
 - [Product Lead - AI Investing](https://haszno.com/hu/allasok/kulso/822689) – Spain · **80**
 - [Technical Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822651) – Spain · **80**
 - [Product Manager - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822648) – Spain · **80**
-- [Product Manager - AI Investing](https://haszno.com/hu/allasok/kulso/822591) – Spain · **80** · 🆕
-- [Technical Lead](https://haszno.com/hu/allasok/kulso/822566) – Spain · **80** · 🆕
+- [Product Manager - AI Investing](https://haszno.com/hu/allasok/kulso/822591) – Spain · **80**
+- [Technical Lead](https://haszno.com/hu/allasok/kulso/822566) – Spain · **80**
 - [Full Stack Engineer](https://haszno.com/hu/allasok/kulso/516715) – Spain · remote · **66**
 
-## BMAT (1)
+## BMAT (2)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
-- [Backend Python Developer (Mid/Senior) - DSP Processing](https://haszno.com/hu/allasok/kulso/777923) – Spain · **70**
+- [Senior Treasury Specialist](https://haszno.com/hu/allasok/kulso/840505) – Spain · **73** · 🆕
+- [Backend Python Developer (Mid/Senior) - DSP Processing](https://haszno.com/hu/allasok/kulso/777923) – Spain · **73**
 
 ## Boston Scientific (1)
 
@@ -166,9 +167,9 @@ Haszno Score: **65**/100
 
 ## Dandy (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Revenue Strategy &amp; Operations Senior Manager – Planning &amp; Analytics](https://haszno.com/hu/allasok/kulso/799670) – Spain · remote · **76**
+- [Revenue Strategy &amp; Operations Senior Manager – Planning &amp; Analytics](https://haszno.com/hu/allasok/kulso/799670) – Spain · remote · **78**
 
 ## dentsu (1)
 
@@ -440,6 +441,12 @@ Haszno Score: **64**/100
 Haszno Score: **73**/100
 
 - [Solution Consultant, Iberia](https://haszno.com/hu/allasok/kulso/763087) – Spain · **73**
+
+## Ookla (1)
+
+Haszno Score: **75**/100
+
+- [Senior Software Engineer (Mobile SDK, Android)](https://haszno.com/hu/allasok/kulso/840650) – Spain · **75** · 🆕
 
 ## Open Assessment Technologies (1)
 
@@ -789,7 +796,7 @@ Haszno Score: **74**/100
 
 - [Sterrennacht Catalan - Audio Transcription Adjudicator](https://haszno.com/hu/allasok/kulso/799680) – Spain · remote · **81**
 - [Ads Quality Rater - Catalan (Spain)](https://haszno.com/hu/allasok/kulso/790063) – Spain · remote · **63**
-- [MSR Project - Spanish (Spain) Quality Control](https://haszno.com/hu/allasok/kulso/696095) – Spain · remote · **81**
+- [MSR Project - Spanish (Spain) Quality Control](https://haszno.com/hu/allasok/kulso/696095) – Spain · remote · **79**
 - [Alpheratz Project - Catalan (Spain) Translation Quality Rater](https://haszno.com/hu/allasok/kulso/572730) – Spain · remote · **74**
 - [Alpheratz Project - Galician (Spain) Translation Quality Rater](https://haszno.com/hu/allasok/kulso/572729) – Spain · remote · **74**
 - [Alpheratz Project - Valencia (Spain) Translation Quality Rater](https://haszno.com/hu/allasok/kulso/572727) – Spain · remote · **74**

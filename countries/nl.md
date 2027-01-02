@@ -1,12 +1,12 @@
 # Netherlands – Hollandia
 
-181 open jobs · 67 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+182 open jobs · 67 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
-- [Technical Product Lead - AI Finance](https://haszno.com/hu/allasok/kulso/822536) – Bjak – Netherlands · **80** · 🆕
+- [Mid Market Account Executive - Benelux](https://haszno.com/hu/allasok/kulso/840588) – Samsara – Netherlands · **77** · 🆕
 
 ## ABN AMRO Bank N.V. (1)
 
@@ -76,7 +76,7 @@ Haszno Score: **77**/100
 - [Product Lead - AI Finance](https://haszno.com/hu/allasok/kulso/822684) – Netherlands · **80**
 - [Product Manager - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822657) – Netherlands · **80**
 - [Product Engineer - AI Finance](https://haszno.com/hu/allasok/kulso/822612) – Netherlands · **80**
-- [Technical Product Lead - AI Finance](https://haszno.com/hu/allasok/kulso/822536) – Netherlands · **80** · 🆕
+- [Technical Product Lead - AI Finance](https://haszno.com/hu/allasok/kulso/822536) – Netherlands · **80**
 - [Full Stack Software Engineer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/533173) – Netherlands · remote · **71**
 - [Applied AI Engineer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/516717) – Netherlands · remote · **66**
 
@@ -418,10 +418,11 @@ Haszno Score: **70**/100
 - [Zariaďte si prácu bez nočných! Práca v sklade - vychystávanie objednávok nábytku v Holandsku – iba denné zmeny](https://haszno.com/hu/allasok/kulso/592492) – Raamsdonksveer, Holandsko · **68**
 - [Staňte sa kľúčovým členom nášho tímu v Holandsku - hľadáme koordinátora](https://haszno.com/hu/allasok/kulso/590266) – Roosendaal, Holandsko · **73**
 
-## Samsara (2)
+## Samsara (3)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
+- [Mid Market Account Executive - Benelux](https://haszno.com/hu/allasok/kulso/840588) – Netherlands · **77** · 🆕
 - [Outbound Account Development Representative - BeNeLux](https://haszno.com/hu/allasok/kulso/824054) – Netherlands · remote · **80**
 - [Mid Market Account Executive - Benelux](https://haszno.com/hu/allasok/kulso/696082) – Netherlands · remote · **78**
 

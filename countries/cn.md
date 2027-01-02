@@ -1,21 +1,19 @@
 # China – Kína
 
-107 open jobs · 56 companies · Haszno Score 72/100 · 🆕 10 new in 24 h
+109 open jobs · 56 companies · Haszno Score 72/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
+- [Technical Product Manager - AI Neobank](https://haszno.com/hu/allasok/kulso/840477) – Bjak – China · **80** · 🆕
+- [CEO - AI Neobank](https://haszno.com/hu/allasok/kulso/840544) – Bjak – China · **80** · 🆕
 - [District Manager](https://haszno.com/hu/allasok/kulso/836313) – AbbVie – China · **77** · 🆕
 - [Content Manager](https://haszno.com/hu/allasok/kulso/831833) – VT Markets – China · **70** · 🆕
 - [Senior MSL (Home Office, CN)](https://haszno.com/hu/allasok/kulso/827318) – Grifols – China · **73** · 🆕
 - [Lead Engineer (China)](https://haszno.com/hu/allasok/kulso/828999) – Bjak – China · remote · **76** · 🆕
 - [Gas Power China Resource Manager](https://haszno.com/hu/allasok/kulso/827421) – GE Vernova – China · **80** · 🆕
 - [Lead Engineer - Wealth Management Apps](https://haszno.com/hu/allasok/kulso/829018) – Bjak – China · remote · **76** · 🆕
-- [Technical Product Lead - AI Finance](https://haszno.com/hu/allasok/kulso/822527) – Bjak – China · **80** · 🆕
-- [Technical Product Manager - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822528) – Bjak – China · **80** · 🆕
-- [Business Unit Head - AI Native Email App](https://haszno.com/hu/allasok/kulso/822553) – Bjak – China · **80** · 🆕
-- [Technical Product Lead - AI Neobank](https://haszno.com/hu/allasok/kulso/822567) – Bjak – China · **80** · 🆕
 
 ## ABB (1)
 
@@ -97,10 +95,12 @@ Haszno Score: **68**/100
 
 - [Clinical Specialist (Remote, SH, CN)](https://haszno.com/hu/allasok/kulso/602902) – China · **68**
 
-## Bjak (31)
+## Bjak (33)
 
 Haszno Score: **75**/100
 
+- [CEO - AI Neobank](https://haszno.com/hu/allasok/kulso/840544) – China · **80** · 🆕
+- [Technical Product Manager - AI Neobank](https://haszno.com/hu/allasok/kulso/840477) – China · **80** · 🆕
 - [Strategy &amp; Operations Lead](https://haszno.com/hu/allasok/kulso/829043) – China · remote · **76**
 - [Founder's Office](https://haszno.com/hu/allasok/kulso/829042) – China · remote · **78**
 - [Chief of Staff - AI Neobank App](https://haszno.com/hu/allasok/kulso/829040) – China · remote · **76**
@@ -110,10 +110,10 @@ Haszno Score: **75**/100
 - [Technical Product Manager - AI Finance](https://haszno.com/hu/allasok/kulso/822696) – China · **80**
 - [Product Manager - AI Finance](https://haszno.com/hu/allasok/kulso/822682) – China · **80**
 - [Product Engineer - AI Investing](https://haszno.com/hu/allasok/kulso/822664) – China · **80**
-- [Technical Product Lead - AI Neobank](https://haszno.com/hu/allasok/kulso/822567) – China · **80** · 🆕
-- [Business Unit Head - AI Native Email App](https://haszno.com/hu/allasok/kulso/822553) – China · **80** · 🆕
-- [Technical Product Manager - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822528) – China · **80** · 🆕
-- [Technical Product Lead - AI Finance](https://haszno.com/hu/allasok/kulso/822527) – China · **80** · 🆕
+- [Technical Product Lead - AI Neobank](https://haszno.com/hu/allasok/kulso/822567) – China · **80**
+- [Business Unit Head - AI Native Email App](https://haszno.com/hu/allasok/kulso/822553) – China · **80**
+- [Technical Product Manager - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822528) – China · **80**
+- [Technical Product Lead - AI Finance](https://haszno.com/hu/allasok/kulso/822527) – China · **80**
 - [Strategy &amp; Operations Associate](https://haszno.com/hu/allasok/kulso/762064) – China · remote · **76**
 - [People Operations Associate - Regional](https://haszno.com/hu/allasok/kulso/742041) – China · remote · **75**
 - [People Operations Coordinator](https://haszno.com/hu/allasok/kulso/742040) – China · remote · **75**
@@ -339,9 +339,9 @@ Haszno Score: **70**/100
 
 ## Welo Global (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Quality Manager](https://haszno.com/hu/allasok/kulso/696336) – China · remote · **78**
+- [Quality Manager](https://haszno.com/hu/allasok/kulso/696336) – China · remote · **76**
 
 ## 北京汽车研究总院有限公司 (1)
 

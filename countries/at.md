@@ -1,15 +1,12 @@
 # Austria – Ausztria
 
-367 open jobs · 52 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
+367 open jobs · 52 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Microsoft Security &amp; AI Governance Specialist](https://haszno.com/hu/allasok/kulso/836405) – Experts Inside AG – Austria · **85** · 🆕
-- [Product Owner, Technical - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822531) – Bjak – Austria · **80** · 🆕
-- [Technical Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822542) – Bjak – Austria · **80** · 🆕
-- [Product Engineer - AI Finance](https://haszno.com/hu/allasok/kulso/822548) – Bjak – Austria · **80** · 🆕
 
 ## A1 Telekom Austria (11)
 
@@ -64,9 +61,9 @@ Haszno Score: **86**/100
 Haszno Score: **75**/100
 
 - [Product Manager - AI Finance](https://haszno.com/hu/allasok/kulso/822671) – Austria · **80**
-- [Product Engineer - AI Finance](https://haszno.com/hu/allasok/kulso/822548) – Austria · **80** · 🆕
-- [Technical Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822542) – Austria · **80** · 🆕
-- [Product Owner, Technical - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822531) – Austria · **80** · 🆕
+- [Product Engineer - AI Finance](https://haszno.com/hu/allasok/kulso/822548) – Austria · **80**
+- [Technical Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822542) – Austria · **80**
+- [Product Owner, Technical - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822531) – Austria · **80**
 - [Android Developer](https://haszno.com/hu/allasok/kulso/683787) – Austria · remote · **74**
 - [Mobile Application Developer](https://haszno.com/hu/allasok/kulso/674879) – Austria · remote · **74**
 - [Android Developer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/533175) – Austria · remote · **69**

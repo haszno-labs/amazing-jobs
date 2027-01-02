@@ -72,11 +72,11 @@ Haszno Score: **69**/100
 
 ## Magyar Vagon Vasuti Kft. (4)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Műszerész](https://haszno.com/hu/allasok/kulso/703575) – Szolnok · **78**
-- [Járműszerelő (klímaszerelő)](https://haszno.com/hu/allasok/kulso/703574) – Szolnok · **78**
-- [Járművillamossági szerelő](https://haszno.com/hu/allasok/kulso/703573) – Szolnok · **78**
+- [Műszerész](https://haszno.com/hu/allasok/kulso/703575) – Szolnok · **76**
+- [Járműszerelő (klímaszerelő)](https://haszno.com/hu/allasok/kulso/703574) – Szolnok · **76**
+- [Járművillamossági szerelő](https://haszno.com/hu/allasok/kulso/703573) – Szolnok · **76**
 - [Kárpitos](https://haszno.com/hu/allasok/kulso/300222) – Szolnok · **73**
 
 ## MÁV Felépítménykarbantartó és Gépjavító Kft. (1)

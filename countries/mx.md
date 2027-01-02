@@ -1,11 +1,17 @@
 # Mexico – Mexikó
 
-158 open jobs · 99 companies · Haszno Score 73/100 · 🆕 12 new in 24 h
+164 open jobs · 102 companies · Haszno Score 73/100 · 🆕 18 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
 
+- [Sales Recovery Specialist - Pet Supplements](https://haszno.com/hu/allasok/kulso/840512) – Tribe Wellness Sales, Inc. – Mexico · **78** · 🆕
+- [Regional Sales Director, Enterprise Select](https://haszno.com/hu/allasok/kulso/840550) – Samsara – Mexico · **77** · 🆕
+- [Associate Sales Engineer, SE Desk- Mexico](https://haszno.com/hu/allasok/kulso/840587) – Samsara – Mexico · **77** · 🆕
+- [Workday Associate Project Manager (Mexico)](https://haszno.com/hu/allasok/kulso/840592) – TopBloc – Mexico · **70** · 🆕
+- [Supervisor de Logística y Reparto – 100% Remoto – Tuxtla Gutiérrez](https://haszno.com/hu/allasok/kulso/840602) – SmartHire – Mexico · **73** · 🆕
+- [Customer Care Representative](https://haszno.com/hu/allasok/kulso/840605) – Resolv.Global – Mexico · **73** · 🆕
 - [Design Engineer (React &amp; TypeScript) - México Only](https://haszno.com/hu/allasok/kulso/836269) – DaCodes – Mexico · **73** · 🆕
 - [Accounts Payable Manager](https://haszno.com/hu/allasok/kulso/836367) – GES – Mexico · **70** · 🆕
 - [Senior Applied AI Engineer (Python &amp; AI Agents) - México Only](https://haszno.com/hu/allasok/kulso/831840) – DaCodes – Mexico · **73** · 🆕
@@ -17,7 +23,7 @@
 - [HR Service Partner - Americas](https://haszno.com/hu/allasok/kulso/827380) – Veralto – Mexico · **75** · 🆕
 - [Cybersecurity Analyst (Mexico)](https://haszno.com/hu/allasok/kulso/827401) – DYOPATH – Mexico · **75** · 🆕
 - [Software Asset Management Analyst](https://haszno.com/hu/allasok/kulso/829004) – Dropbox – Mexico · remote · **80** · 🆕
-- [Supervisor de Logística y Reparto – 100% Remoto – Mexicali](https://haszno.com/hu/allasok/kulso/827450) – SmartHire – Mexico · **70** · 🆕
+- [Supervisor de Logística y Reparto – 100% Remoto – Mexicali](https://haszno.com/hu/allasok/kulso/827450) – SmartHire – Mexico · **73** · 🆕
 
 ## Acceleration Partners (1)
 
@@ -173,10 +179,10 @@ Haszno Score: **73**/100
 
 ## Dandy (2)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Operations &amp; Strategy Manager (Mexico)](https://haszno.com/hu/allasok/kulso/670290) – Mexico · remote · **75**
-- [Customer Onboarding Operations Manager](https://haszno.com/hu/allasok/kulso/630843) – Mexico · remote · **71**
+- [Operations &amp; Strategy Manager (Mexico)](https://haszno.com/hu/allasok/kulso/670290) – Mexico · remote · **77**
+- [Customer Onboarding Operations Manager](https://haszno.com/hu/allasok/kulso/630843) – Mexico · remote · **73**
 
 ## Datamark, Inc. (1)
 
@@ -462,6 +468,12 @@ Haszno Score: **65**/100
 
 - [Ejecutivo PYME](https://haszno.com/hu/allasok/kulso/647979) – Mexico · **65**
 
+## Resolv.Global (1)
+
+Haszno Score: **73**/100
+
+- [Customer Care Representative](https://haszno.com/hu/allasok/kulso/840605) – Mexico · **73** · 🆕
+
 ## Respond.io (1)
 
 Haszno Score: **70**/100
@@ -484,10 +496,12 @@ Haszno Score: **75**/100
 
 - [Senior Security Engineer](https://haszno.com/hu/allasok/kulso/827320) – Mexico · **75** · 🆕
 
-## Samsara (12)
+## Samsara (14)
 
-Haszno Score: **74**/100
+Haszno Score: **75**/100
 
+- [Associate Sales Engineer, SE Desk- Mexico](https://haszno.com/hu/allasok/kulso/840587) – Mexico · **77** · 🆕
+- [Regional Sales Director, Enterprise Select](https://haszno.com/hu/allasok/kulso/840550) – Mexico · **77** · 🆕
 - [Mid-Market Account Executive - Mexico](https://haszno.com/hu/allasok/kulso/827325) – Mexico · **77** · 🆕
 - [Sr. Sales Operations Analyst](https://haszno.com/hu/allasok/kulso/817611) – Mexico · **77**
 - [Account Executive, Commercial - Mexico](https://haszno.com/hu/allasok/kulso/817605) – Mexico · **77**
@@ -508,11 +522,12 @@ Haszno Score: **73**/100
 - [Software Engineer II (Mexico)](https://haszno.com/hu/allasok/kulso/767476) – Mexico · **70**
 - [Senior Software Engineer (Mexico)](https://haszno.com/hu/allasok/kulso/767314) – Mexico · **75**
 
-## SmartHire (1)
+## SmartHire (2)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
-- [Supervisor de Logística y Reparto – 100% Remoto – Mexicali](https://haszno.com/hu/allasok/kulso/827450) – Mexico · **70** · 🆕
+- [Supervisor de Logística y Reparto – 100% Remoto – Tuxtla Gutiérrez](https://haszno.com/hu/allasok/kulso/840602) – Mexico · **73** · 🆕
+- [Supervisor de Logística y Reparto – 100% Remoto – Mexicali](https://haszno.com/hu/allasok/kulso/827450) – Mexico · **73** · 🆕
 
 ## Smile Train (3)
 
@@ -560,6 +575,12 @@ Haszno Score: **71**/100
 - [Lead Product Analyst](https://haszno.com/hu/allasok/kulso/679573) – Mexico · remote · **71**
 - [Senior SecOps Engineer](https://haszno.com/hu/allasok/kulso/679572) – Mexico · remote · **71**
 
+## TopBloc (1)
+
+Haszno Score: **70**/100
+
+- [Workday Associate Project Manager (Mexico)](https://haszno.com/hu/allasok/kulso/840592) – Mexico · **70** · 🆕
+
 ## Toplent (1)
 
 Haszno Score: **73**/100
@@ -571,6 +592,12 @@ Haszno Score: **73**/100
 Haszno Score: **68**/100
 
 - [Regional Account Manager](https://haszno.com/hu/allasok/kulso/638116) – Mexico · **68**
+
+## Tribe Wellness Sales, Inc. (1)
+
+Haszno Score: **78**/100
+
+- [Sales Recovery Specialist - Pet Supplements](https://haszno.com/hu/allasok/kulso/840512) – Mexico · **78** · 🆕
 
 ## Trimble (1)
 

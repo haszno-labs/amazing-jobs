@@ -1,12 +1,8 @@
 # Healthcare – Egészségügy · Hungary – Magyarország
 
-168 open jobs · 97 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
+168 open jobs · 97 companies · Haszno Score 76/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Orvosi asszisztens diákmunka](https://haszno.com/hu/allasok/kulso/823357) – Mads Marton Aron Iskolaszövetkezet – Budapest · **85** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -242,9 +238,9 @@ Haszno Score: **66**/100
 
 ## Indero (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Senior Project Manager - Dermatology/Rheumatology](https://haszno.com/hu/allasok/kulso/442686) – Hungary · remote · **72**
+- [Senior Project Manager - Dermatology/Rheumatology](https://haszno.com/hu/allasok/kulso/442686) – Hungary · remote · **74**
 
 ## intellect (1)
 
@@ -323,7 +319,7 @@ Haszno Score: **66**/100
 
 Haszno Score: **85**/100
 
-- [Orvosi asszisztens diákmunka](https://haszno.com/hu/allasok/kulso/823357) – Budapest · **85** · 🆕
+- [Orvosi asszisztens diákmunka](https://haszno.com/hu/allasok/kulso/823357) – Budapest · **85**
 
 ## Márta Mária Otthon (1)
 

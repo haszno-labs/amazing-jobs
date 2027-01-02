@@ -1,6 +1,6 @@
 # International, several countries or worldwide – Nemzetközi, több országban vagy világszerte
 
-4,956 open jobs · 1,580 companies · Haszno Score 73/100 · 🆕 24 new in 24 h
+4,951 open jobs · 1,579 companies · Haszno Score 73/100 · 🆕 23 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -490,9 +490,9 @@ Haszno Score: **76**/100
 
 ## Ookla (1)
 
-Haszno Score: **72**/100
+Haszno Score: **75**/100
 
-- [Software Engineer II - Frontend](https://haszno.com/hu/allasok/kulso/396624) – remote · **72**
+- [Software Engineer II - Frontend](https://haszno.com/hu/allasok/kulso/396624) – remote · **75**
 
 ## Oowlish Technology (3)
 
@@ -1015,13 +1015,13 @@ Haszno Score: **69**/100
 
 ## PM Group (5)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
 - [Head of SEO](https://haszno.com/hu/allasok/kulso/703292) – remote · **77**
 - [Tax Lawyer](https://haszno.com/hu/allasok/kulso/486449) – remote · **80**
 - [Head of Tax Planning &amp; Structuring](https://haszno.com/hu/allasok/kulso/195839) – remote · **74**
-- [Security Operations Centre Analyst](https://haszno.com/hu/allasok/kulso/49334) – remote · **76**
-- [IT Security Engineer](https://haszno.com/hu/allasok/kulso/1820) – remote · **76**
+- [Security Operations Centre Analyst](https://haszno.com/hu/allasok/kulso/49334) – remote · **71**
+- [IT Security Engineer](https://haszno.com/hu/allasok/kulso/1820) – remote · **71**
 
 ## PMO Strategies / Global Transformation Group (2)
 
@@ -1670,13 +1670,12 @@ Haszno Score: **73**/100
 - [Frontend Engineer, Web Funnels - Remote](https://haszno.com/hu/allasok/kulso/539210) – remote · **72**
 - [Software Engineer (Senior, Staff) - Remote](https://haszno.com/hu/allasok/kulso/534321) – remote · **72**
 
-## REPLUG (3)
+## REPLUG (2)
 
-Haszno Score: **76**/100
+Haszno Score: **80**/100
 
 - [Head of Sales - Mobile Performance Advertising](https://haszno.com/hu/allasok/kulso/600789) – remote · **81**
 - [Senior Sales Manager – Mobile Performance Advertising](https://haszno.com/hu/allasok/kulso/585029) – remote · **79**
-- [Mobile Paid User Acquisition Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/194477) – remote · **67**
 
 ## Represent (2)
 
@@ -1884,10 +1883,10 @@ Haszno Score: **74**/100
 
 ## Risk.Inc (2)
 
-Haszno Score: **82**/100
+Haszno Score: **77**/100
 
-- [Marketing Analyst](https://haszno.com/hu/allasok/kulso/61668) – remote · **82**
-- [Senior Performance Analyst](https://haszno.com/hu/allasok/kulso/49330) – remote · **82**
+- [Marketing Analyst](https://haszno.com/hu/allasok/kulso/61668) – remote · **77**
+- [Senior Performance Analyst](https://haszno.com/hu/allasok/kulso/49330) – remote · **77**
 
 ## RMG Talent (3)
 
@@ -2176,7 +2175,7 @@ Haszno Score: **78**/100
 Haszno Score: **79**/100
 
 - [Customer Success Manager](https://haszno.com/hu/allasok/kulso/694508) – remote · **78**
-- [Head of Sales](https://haszno.com/hu/allasok/kulso/688967) – remote · **82**
+- [Head of Sales](https://haszno.com/hu/allasok/kulso/688967) – remote · **80**
 - [Data analyst](https://haszno.com/hu/allasok/kulso/685836) – remote · **76**
 - [Financial Business Partner](https://haszno.com/hu/allasok/kulso/675759) – remote · **80**
 - [CRM marketing manager](https://haszno.com/hu/allasok/kulso/673621) – remote · **80**
@@ -2958,11 +2957,11 @@ Haszno Score: **81**/100
 
 ## Super Dispatch (3)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Senior Product Designer](https://haszno.com/hu/allasok/kulso/838717) – remote · **78** · 🆕
-- [Product Manager](https://haszno.com/hu/allasok/kulso/536624) – remote · **78**
-- [Product Manager](https://haszno.com/hu/allasok/kulso/535035) – Europe · remote · **73**
+- [Senior Product Designer](https://haszno.com/hu/allasok/kulso/838717) – remote · **80** · 🆕
+- [Product Manager](https://haszno.com/hu/allasok/kulso/536624) – remote · **80**
+- [Product Manager](https://haszno.com/hu/allasok/kulso/535035) – Europe · remote · **75**
 
 ## Superside (5)
 
@@ -3529,9 +3528,9 @@ Haszno Score: **74**/100
 
 ## The OE Agency (1)
 
-Haszno Score: **77**/100
+Haszno Score: **80**/100
 
-- [Marketing &amp; Operations Manager](https://haszno.com/hu/allasok/kulso/785572) – remote · **77**
+- [Marketing &amp; Operations Manager](https://haszno.com/hu/allasok/kulso/785572) – remote · **80**
 
 ## The Platform Group AG (1)
 
@@ -4047,9 +4046,9 @@ Haszno Score: **68**/100
 
 ## UTILITY PARTNERS GmbH (1)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
-- [Consultant (m/w/d) Smart Metering](https://haszno.com/hu/allasok/kulso/758900) – remote · **80**
+- [Consultant (m/w/d) Smart Metering](https://haszno.com/hu/allasok/kulso/758900) – remote · **82**
 
 ## Utility Profit (1)
 
@@ -4531,12 +4530,6 @@ Haszno Score: **81**/100
 - [Chief of Staff (all genders)](https://haszno.com/hu/allasok/kulso/335449) – remote · **81**
 - [Senior Cloud Architect (m/w/d)](https://haszno.com/hu/allasok/kulso/276972) – remote · **83**
 
-## Wavelength Network (1)
-
-Haszno Score: **64**/100
-
-- [Freelance Paralegal (Media &amp; IP)](https://haszno.com/hu/allasok/kulso/178615) – remote · **64**
-
 ## Wazo (1)
 
 Haszno Score: **67**/100
@@ -4623,8 +4616,8 @@ Haszno Score: **77**/100
 - [English to Serbian (Cyrillic) Review Lead for UI, Marketing &amp; Product Content](https://haszno.com/hu/allasok/kulso/789952) – remote · **77**
 - [English to Bulgarian Review Lead for UI, Marketing &amp; Product Content](https://haszno.com/hu/allasok/kulso/789448) – remote · **81**
 - [Freelance Patent Linguists \| English into Slovenian- Biology](https://haszno.com/hu/allasok/kulso/785592) – remote · **83**
-- [Project Beid - Korean E-commerce Product Matching Annotation Reviewer](https://haszno.com/hu/allasok/kulso/696338) – remote · **78**
-- [Project Beid - Korean E-commerce Product Matching Annotator](https://haszno.com/hu/allasok/kulso/696337) – remote · **58**
+- [Project Beid - Korean E-commerce Product Matching Annotation Reviewer](https://haszno.com/hu/allasok/kulso/696338) – remote · **76**
+- [Project Beid - Korean E-commerce Product Matching Annotator](https://haszno.com/hu/allasok/kulso/696337) – remote · **56**
 - [English to Belarusian Review Lead for UI, Marketing &amp; Product Content](https://haszno.com/hu/allasok/kulso/679224) – remote · **75**
 - [English to Bosnian (Cyrillic) Review Lead for UI, Marketing &amp; Product Content](https://haszno.com/hu/allasok/kulso/650390) – remote · **79**
 - [Finnish Tech Linguistic Tester](https://haszno.com/hu/allasok/kulso/602030) – remote · **76**

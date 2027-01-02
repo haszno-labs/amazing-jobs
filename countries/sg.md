@@ -1,15 +1,14 @@
 # Singapore – Szingapúr
 
-99 open jobs · 54 companies · Haszno Score 71/100 · 🆕 4 new in 24 h
+99 open jobs · 54 companies · Haszno Score 71/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Sales Manager (Marine, India Market)](https://haszno.com/hu/allasok/kulso/836305) – Talent Titans Pte Ltd – Singapore · **78** · 🆕
 - [Practice Lead / Capability Lead (Modernisation / Cloud / AI Ops) - APAC](https://haszno.com/hu/allasok/kulso/827406) – FPT Asia Pacific Pte Ltd – Singapore · **81** · 🆕
 - [Lead Engineer (Singapore)](https://haszno.com/hu/allasok/kulso/829000) – Bjak – Singapore · remote · **76** · 🆕
-- [Product Manager - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822544) – Bjak – Singapore · **80** · 🆕
 
 ## A\*STAR - Agency for Science, Technology and Research (1)
 
@@ -54,7 +53,7 @@ Haszno Score: **75**/100
 - [Product Lead - AI Investing](https://haszno.com/hu/allasok/kulso/822683) – Singapore · **80**
 - [Technical Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822621) – Singapore · **80**
 - [Lead Software Engineer](https://haszno.com/hu/allasok/kulso/822605) – Singapore · **80**
-- [Product Manager - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822544) – Singapore · **80** · 🆕
+- [Product Manager - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822544) – Singapore · **80**
 - [HR Operations Executive](https://haszno.com/hu/allasok/kulso/742039) – Singapore · remote · **75**
 - [Business Unit Head, Singapore](https://haszno.com/hu/allasok/kulso/737390) – Singapore · remote · **71**
 - [Creative Brand Strategist](https://haszno.com/hu/allasok/kulso/688761) – Singapore · remote · **71**

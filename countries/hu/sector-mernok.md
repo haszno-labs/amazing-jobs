@@ -1,10 +1,10 @@
 # Engineering – Mérnöki munka · Hungary – Magyarország
 
-260 open jobs · 176 companies · Haszno Score 77/100 · 🆕 19 new in 24 h
+260 open jobs · 176 companies · Haszno Score 77/100 · 🆕 8 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (19)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
 - [Mobil-szerviztechnikus](https://haszno.com/hu/allasok/kulso/832487) – Vertes Ker Kft. – Székesfehérvár · **83** · 🆕
 - [Product Development Engineer](https://haszno.com/hu/allasok/kulso/832573) – Trenkwalder – Balassagyarmat · **77** · 🆕
@@ -14,17 +14,6 @@
 - [Szerviztechnikus](https://haszno.com/hu/allasok/kulso/832554) – Trenkwalder – Jaszarokszallas · **77** · 🆕
 - [Felelős műszaki vezető (telekommunikációs terület)](https://haszno.com/hu/allasok/kulso/832629) – Comfidence Kft. – Hungary · **70** · 🆕
 - [Méréstechnikus](https://haszno.com/hu/allasok/kulso/832569) – Profession Services – Hungary · **77** · 🆕
-- [R&amp;D Engineer Core Components](https://haszno.com/hu/allasok/kulso/823343) – Sensirion AG – Hungary · **77** · 🆕
-- [Intern Reliability Gas Sensors](https://haszno.com/hu/allasok/kulso/823344) – Sensirion AG – Hungary · **77** · 🆕
-- [Mechanical Engineer - Automation Equipment](https://haszno.com/hu/allasok/kulso/823345) – Sensirion AG – Hungary · **77** · 🆕
-- [Product Quality Engineer](https://haszno.com/hu/allasok/kulso/823346) – Vat Vakuumventile AG – Hungary · **77** · 🆕
-- [Senior IAM / Authentication Engineer Part-time/Full-time](https://haszno.com/hu/allasok/kulso/823289) – Helvetia – Versicherungen · **73** · 🆕
-- [Teamleader - Process Engineering](https://haszno.com/hu/allasok/kulso/823351) – Sensirion AG – Hungary · **77** · 🆕
-- [Development Engineer](https://haszno.com/hu/allasok/kulso/823352) – Vat Vakuumventile AG – Hungary · **77** · 🆕
-- [Head of Engineering](https://haszno.com/hu/allasok/kulso/823353) – Vat Vakuumventile AG – Hungary · **77** · 🆕
-- [Development Engineer - Embedded Systems](https://haszno.com/hu/allasok/kulso/823355) – Vat Vakuumventile AG – Hungary · **77** · 🆕
-- [Development Engineer](https://haszno.com/hu/allasok/kulso/823356) – Vat Vakuumventile AG – Hungary · **77** · 🆕
-- [EHS gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/823276) – Mind-Diák Iskolaszövetkezet – Fuzesgyarmat · **85** · 🆕
 
 ## Affidea SA (1)
 
@@ -460,7 +449,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **73**/100
 
-- [Senior IAM / Authentication Engineer Part-time/Full-time](https://haszno.com/hu/allasok/kulso/823289) – Versicherungen · **73** · 🆕
+- [Senior IAM / Authentication Engineer Part-time/Full-time](https://haszno.com/hu/allasok/kulso/823289) – Versicherungen · **73**
 
 ## Hilti Hungaria Kft. (1)
 
@@ -667,7 +656,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **82**/100
 
-- [EHS gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/823276) – Fuzesgyarmat · **85** · 🆕
+- [EHS gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/823276) – Fuzesgyarmat · **85**
 - [Környezetvédelmi gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/823266) – Veresegyhaz · **85**
 - [EHS gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/769670) – Taksony · **85**
 - [EHS gyakornok – Taksony](https://haszno.com/hu/allasok/kulso/707621) – Taksony · **88**
@@ -918,10 +907,10 @@ Haszno Score: **74**/100
 
 Haszno Score: **77**/100
 
-- [Teamleader - Process Engineering](https://haszno.com/hu/allasok/kulso/823351) – Hungary · **77** · 🆕
-- [Mechanical Engineer - Automation Equipment](https://haszno.com/hu/allasok/kulso/823345) – Hungary · **77** · 🆕
-- [Intern Reliability Gas Sensors](https://haszno.com/hu/allasok/kulso/823344) – Hungary · **77** · 🆕
-- [R&amp;D Engineer Core Components](https://haszno.com/hu/allasok/kulso/823343) – Hungary · **77** · 🆕
+- [Teamleader - Process Engineering](https://haszno.com/hu/allasok/kulso/823351) – Hungary · **77**
+- [Mechanical Engineer - Automation Equipment](https://haszno.com/hu/allasok/kulso/823345) – Hungary · **77**
+- [Intern Reliability Gas Sensors](https://haszno.com/hu/allasok/kulso/823344) – Hungary · **77**
+- [R&amp;D Engineer Core Components](https://haszno.com/hu/allasok/kulso/823343) – Hungary · **77**
 
 ## SEON (1)
 
@@ -1079,11 +1068,11 @@ Haszno Score: **85**/100
 
 Haszno Score: **76**/100
 
-- [Development Engineer](https://haszno.com/hu/allasok/kulso/823356) – Hungary · **77** · 🆕
-- [Development Engineer - Embedded Systems](https://haszno.com/hu/allasok/kulso/823355) – Hungary · **77** · 🆕
-- [Head of Engineering](https://haszno.com/hu/allasok/kulso/823353) – Hungary · **77** · 🆕
-- [Development Engineer](https://haszno.com/hu/allasok/kulso/823352) – Hungary · **77** · 🆕
-- [Product Quality Engineer](https://haszno.com/hu/allasok/kulso/823346) – Hungary · **77** · 🆕
+- [Development Engineer](https://haszno.com/hu/allasok/kulso/823356) – Hungary · **77**
+- [Development Engineer - Embedded Systems](https://haszno.com/hu/allasok/kulso/823355) – Hungary · **77**
+- [Head of Engineering](https://haszno.com/hu/allasok/kulso/823353) – Hungary · **77**
+- [Development Engineer](https://haszno.com/hu/allasok/kulso/823352) – Hungary · **77**
+- [Product Quality Engineer](https://haszno.com/hu/allasok/kulso/823346) – Hungary · **77**
 - [Project Manager Engineering](https://haszno.com/hu/allasok/kulso/660518) – Hungary · **70**
 
 ## Veeva Systems (1)

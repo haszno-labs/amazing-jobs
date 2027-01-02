@@ -1,8 +1,12 @@
 # Belgium
 
-241 open jobs · 39 companies · Haszno Score 73/100
+242 open jobs · 40 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Sr. CRAI\_Belgium](https://haszno.com/hu/allasok/kulso/840646) – Syneos Health India Private Limited – Belgium · **88** · 🆕
 
 ## AB InBev (13)
 
@@ -361,6 +365,12 @@ Haszno Score: **76**/100
 - [AUA - Magazijnier - In Ploeg (V/M/X)](https://haszno.com/hu/allasok/kulso/555639) – Belgia · **71**
 - [AUA - Magazijnier - In Ploeg (V/M/X)](https://haszno.com/hu/allasok/kulso/555638) – Belgia · **75**
 - [Production Manager - Oudenaarde, BE](https://haszno.com/hu/allasok/kulso/543013) – Belgia · **80**
+
+## Syneos Health India Private Limited (1)
+
+Haszno Score: **88**/100
+
+- [Sr. CRAI\_Belgium](https://haszno.com/hu/allasok/kulso/840646) – Belgium · **88** · 🆕
 
 ## Talent Quanta (4)
 

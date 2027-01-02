@@ -1,12 +1,14 @@
 # Colombia – Kolumbia
 
-98 open jobs · 52 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
+101 open jobs · 53 companies · Haszno Score 71/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
-- [Senior Product Manager (Part-Time)](https://haszno.com/hu/allasok/kulso/822579) – Applaudo – Colombia · **77** · 🆕
+- [CONSULTOR SSFF](https://haszno.com/hu/allasok/kulso/840499) – PERCEPTIO S.A.S – Colombia · **81** · 🆕
+- [CONSULTOR SAP TÉCNICO S/4HANA](https://haszno.com/hu/allasok/kulso/840518) – PERCEPTIO S.A.S – Colombia · **81** · 🆕
+- [CPG Paid Advertising Strategist, Client Experience](https://haszno.com/hu/allasok/kulso/840633) – Power Digital Marketing – Colombia · **75** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -25,7 +27,7 @@ Haszno Score: **66**/100
 
 Haszno Score: **73**/100
 
-- [Senior Product Manager (Part-Time)](https://haszno.com/hu/allasok/kulso/822579) – Colombia · **77** · 🆕
+- [Senior Product Manager (Part-Time)](https://haszno.com/hu/allasok/kulso/822579) – Colombia · **77**
 - [Product Coach (Part Time)](https://haszno.com/hu/allasok/kulso/738457) – Colombia · **72**
 - [Data Engineer (GCP / BigQuery)](https://haszno.com/hu/allasok/kulso/631326) – Colombia · **70**
 
@@ -227,10 +229,18 @@ Haszno Score: **68**/100
 - [Ingeniero de Desarrollo Senior](https://haszno.com/hu/allasok/kulso/738406) – Colombia · **68**
 - [Analista de Talento Humano](https://haszno.com/hu/allasok/kulso/738347) – Colombia · **68**
 
-## Power Digital Marketing (1)
+## PERCEPTIO S.A.S (2)
 
-Haszno Score: **70**/100
+Haszno Score: **81**/100
 
+- [CONSULTOR SAP TÉCNICO S/4HANA](https://haszno.com/hu/allasok/kulso/840518) – Colombia · **81** · 🆕
+- [CONSULTOR SSFF](https://haszno.com/hu/allasok/kulso/840499) – Colombia · **81** · 🆕
+
+## Power Digital Marketing (2)
+
+Haszno Score: **73**/100
+
+- [CPG Paid Advertising Strategist, Client Experience](https://haszno.com/hu/allasok/kulso/840633) – Colombia · **75** · 🆕
 - [Project Manager, Digital Marketing](https://haszno.com/hu/allasok/kulso/747745) – Colombia · **70**
 
 ## Qualcomm (1)
