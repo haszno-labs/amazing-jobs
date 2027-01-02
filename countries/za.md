@@ -1,10 +1,10 @@
 # South Africa – Dél-afrikai Köztársaság
 
-44 open jobs · 24 companies · Haszno Score 72/100 · 🆕 10 new in 24 h
+43 open jobs · 23 companies · Haszno Score 72/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
 - [Spanish Intake Specialist](https://haszno.com/hu/allasok/kulso/840532) – Exclusively Remote – South Africa · **77** · 🆕
 - [Operations Manager](https://haszno.com/hu/allasok/kulso/840603) – ReWorks Solutions – South Africa · **75** · 🆕
@@ -15,7 +15,6 @@
 - [Accounts Payable Specialist](https://haszno.com/hu/allasok/kulso/831937) – ReWorks Solutions – South Africa · **75** · 🆕
 - [Sr Solution Consultant](https://haszno.com/hu/allasok/kulso/827338) – ACI Worldwide – South Africa · **75** · 🆕
 - [Authorizations Specialist](https://haszno.com/hu/allasok/kulso/827343) – ReWorks Solutions – South Africa · **75** · 🆕
-- [(Fluent English) Customer Support Consultant, SaaS](https://haszno.com/hu/allasok/kulso/827418) – SupportYourApp – South Africa · **77** · 🆕
 
 ## 1Nebula (1)
 
@@ -28,12 +27,6 @@ Haszno Score: **65**/100
 Haszno Score: **70**/100
 
 - [Product Support Specialist I](https://haszno.com/hu/allasok/kulso/752232) – South Africa · **70**
-
-## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
-
-Haszno Score: **81**/100
-
-- [Clinincal Trial Coordinator](https://haszno.com/hu/allasok/kulso/631176) – South Africa · **81**
 
 ## ACI Worldwide (1)
 
@@ -154,7 +147,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **77**/100
 
-- [(Fluent English) Customer Support Consultant, SaaS](https://haszno.com/hu/allasok/kulso/827418) – South Africa · **77** · 🆕
+- [(Fluent English) Customer Support Consultant, SaaS](https://haszno.com/hu/allasok/kulso/827418) – South Africa · **77**
 
 ## The OE Agency (1)
 

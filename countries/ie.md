@@ -1,6 +1,6 @@
 # Ireland – Írország
 
-54 open jobs · 37 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
+53 open jobs · 36 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -235,12 +235,6 @@ Haszno Score: **72**/100
 Haszno Score: **69**/100
 
 - [Senior Machine Learning Engineer](https://haszno.com/hu/allasok/kulso/744903) – Dublin, County Dublin, Ireland · remote · **69**
-
-## Wrike (1)
-
-Haszno Score: **73**/100
-
-- [Solutions Architect](https://haszno.com/hu/allasok/kulso/631270) – Ireland · **73**
 
 ## Zeelo (1)
 

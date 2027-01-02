@@ -1169,7 +1169,7 @@ Haszno Score: **62**/100
 
 ## Trenkwalder kadrovske storitve d.o.o. (215)
 
-Haszno Score: **63**/100
+Haszno Score: **62**/100
 
 - [Lažja dela v proizvodnji (m/ž) v Komendi](https://haszno.com/hu/allasok/kulso/789240) – Komenda · **66**
 - [Lažja proizvodna dela (m/ž) v Logatcu](https://haszno.com/hu/allasok/kulso/789239) – Logatec · **66**
@@ -1299,10 +1299,10 @@ Haszno Score: **63**/100
 - [Poslovodja (m/ž) v Murski Soboti](https://haszno.com/hu/allasok/kulso/639195) – Murska Sobota · **64**
 - [Vodja tehničnega oddelka (m/ž) v Mariboru](https://haszno.com/hu/allasok/kulso/639194) – Maribor · **64**
 - [Skladiščnik (m/ž) v Celju](https://haszno.com/hu/allasok/kulso/639193) – Celje · **64**
-- [Proizvodni delavec (m/ž) Jugovzhodna regija](https://haszno.com/hu/allasok/kulso/615751) – Ribnica · **64**
-- [Viličarist (m/ž) v Ljubljani, Črnuče](https://haszno.com/hu/allasok/kulso/615750) – Ljubljana · **64**
+- [Proizvodni delavec (m/ž) Jugovzhodna regija](https://haszno.com/hu/allasok/kulso/615751) – Ribnica · **59**
+- [Viličarist (m/ž) v Ljubljani, Črnuče](https://haszno.com/hu/allasok/kulso/615750) – Ljubljana · **59**
 - [Kontrolor kakovosti v proizvodnji (m/ž) v Novem mestu](https://haszno.com/hu/allasok/kulso/615749) – Novo Mesto · **64**
-- [Upravljalec proizvodne linije (m/ž) v Gradišču pri Materiji](https://haszno.com/hu/allasok/kulso/615747) – Gradišče pri Materiji · **64**
+- [Upravljalec proizvodne linije (m/ž) v Gradišču pri Materiji](https://haszno.com/hu/allasok/kulso/615747) – Gradišče pri Materiji · **59**
 - [Strojnik - dvoizmensko (m/ž) v Logatcu](https://haszno.com/hu/allasok/kulso/615746) – Logatec · **64**
 - [Serviser v proizvodnji (m/ž) v Ljubljani](https://haszno.com/hu/allasok/kulso/615745) – Ljubljana · **64**
 - [Skladišče - komisionar (m/ž) v Ljubljani - Bežigrad](https://haszno.com/hu/allasok/kulso/615744) – Ljubljana · **64**
@@ -1310,10 +1310,10 @@ Haszno Score: **63**/100
 - [Vzdrževalec (m/ž) v Logatcu](https://haszno.com/hu/allasok/kulso/615742) – Logatec · **64**
 - [CNC operater (m/ž) v Ivančni Gorici](https://haszno.com/hu/allasok/kulso/610842) – Ivančna Gorica · **64**
 - [Tehnolog v živilski proizvodnji (m/ž) v Logatcu](https://haszno.com/hu/allasok/kulso/610841) – Logatec · **64**
-- [Viličarist v popoldanski izmeni (m/ž) v Ljubljani](https://haszno.com/hu/allasok/kulso/610840) – Ljubljana · **64**
-- [Serviser na terenu (m/ž) osrednja Slovenija](https://haszno.com/hu/allasok/kulso/610839) – Ljubljana · **64**
+- [Viličarist v popoldanski izmeni (m/ž) v Ljubljani](https://haszno.com/hu/allasok/kulso/610840) – Ljubljana · **59**
+- [Serviser na terenu (m/ž) osrednja Slovenija](https://haszno.com/hu/allasok/kulso/610839) – Ljubljana · **59**
 - [Proizvodni delavec (m/ž) v Ljubljani - Stegne](https://haszno.com/hu/allasok/kulso/610835) – Ljubljana · **64**
-- [Prodajalec v pekarni (m/ž) v Ljubljani](https://haszno.com/hu/allasok/kulso/610834) – Ljubljana · **64**
+- [Prodajalec v pekarni (m/ž) v Ljubljani](https://haszno.com/hu/allasok/kulso/610834) – Ljubljana · **59**
 - [Viličarist - enoizmensko (m/ž) v okolici Ljubljane](https://haszno.com/hu/allasok/kulso/610833) – Dol pri Ljubljani · **59**
 - [Lažja dela v proizvodnji (m/ž) v Komendi](https://haszno.com/hu/allasok/kulso/610832) – Komenda · **64**
 - [Lažja proizvodna dela (m/ž) v Logatcu](https://haszno.com/hu/allasok/kulso/610831) – Logatec · **64**
@@ -1322,7 +1322,7 @@ Haszno Score: **63**/100
 - [Tehnični specialist za podporo servisni mreži (m/ž) – hibridno delo](https://haszno.com/hu/allasok/kulso/606301) – Ljubljana · **64**
 - [Upravljalec skladiščnih procesov (m/ž) v Trebnjem](https://haszno.com/hu/allasok/kulso/606295) – Trebnje · **64**
 - [Voznik viličarja (m/ž) v Novem mestu](https://haszno.com/hu/allasok/kulso/606294) – Novo Mesto · **64**
-- [Pomoč v skladišču - razvrščanje (m/ž) v Ljubljani](https://haszno.com/hu/allasok/kulso/606293) – Ljubljana · **64**
+- [Pomoč v skladišču - razvrščanje (m/ž) v Ljubljani](https://haszno.com/hu/allasok/kulso/606293) – Ljubljana · **59**
 - [Viličarist (m/ž) v okolici Logatca](https://haszno.com/hu/allasok/kulso/606291) – Logatec · **64**
 - [MIG/MAG varilec (m/ž) v Slovenskih Konjicah](https://haszno.com/hu/allasok/kulso/548345) – Slovenske Konjice · **61**
 - [Prodajni zastopnik (m/ž) na terenu v obalni regiji](https://haszno.com/hu/allasok/kulso/547187) – Koper · **61**
@@ -1441,11 +1441,11 @@ Haszno Score: **63**/100
 
 ## TS LAB d.o.o. (3)
 
-Haszno Score: **62**/100
+Haszno Score: **61**/100
 
 - [Operater kapsulirnega stroja za prehranska dopolnila (m/ž)](https://haszno.com/hu/allasok/kulso/775654) – Komenda, Potok pri Komendi · **64**
 - [Operater mešalnika za prehranska dopolnila (m/ž)](https://haszno.com/hu/allasok/kulso/775653) – Komenda, Potok pri Komendi · **64**
-- [Operater kapsulirnega stroja za prehranska dopolnila (m/ž)](https://haszno.com/hu/allasok/kulso/545502) – Komenda, Potok pri Komendi · **59**
+- [Operater kapsulirnega stroja za prehranska dopolnila (m/ž)](https://haszno.com/hu/allasok/kulso/545502) – Komenda, Potok pri Komendi · **54**
 
 ## UKCLJ (36)
 

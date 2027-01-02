@@ -1596,11 +1596,11 @@ Haszno Score: **71**/100
 
 ## TESCO STORES SR, a.s. (3)
 
-Haszno Score: **69**/100
+Haszno Score: **66**/100
 
 - [Brigádnik/Čka na oddelenie TESCO Mobile pre Tesco Zlaté Piesky - vhodné pre študentov VŠ](https://haszno.com/hu/allasok/kulso/576495) – Bratislava · **69**
-- [Špecialista/Ka Predaja TESCO Mobile pre Tesco Zlaté Piesky](https://haszno.com/hu/allasok/kulso/576493) – Bratislava · **69**
-- [Špecialista/ka predaja TESCO MOBILE pre Tesco Trnava](https://haszno.com/hu/allasok/kulso/556922) – Trnava · **69**
+- [Špecialista/Ka Predaja TESCO Mobile pre Tesco Zlaté Piesky](https://haszno.com/hu/allasok/kulso/576493) – Bratislava · **64**
+- [Špecialista/ka predaja TESCO MOBILE pre Tesco Trnava](https://haszno.com/hu/allasok/kulso/556922) – Trnava · **64**
 
 ## TH SOFT, s.r.o. (1)
 

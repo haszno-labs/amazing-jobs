@@ -1,6 +1,6 @@
 # North Macedonia – Észak-Macedónia
 
-4 open jobs · 4 companies · Haszno Score 70/100
+2 open jobs · 2 companies · Haszno Score 72/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -15,15 +15,3 @@ Haszno Score: **73**/100
 Haszno Score: **70**/100
 
 - [Senior Cloud &amp; AI First Engineer](https://haszno.com/hu/allasok/kulso/657502) – North Macedonia · **70**
-
-## IT Labs (1)
-
-Haszno Score: **68**/100
-
-- [Data Architect – Databricks &amp; Healthcare](https://haszno.com/hu/allasok/kulso/631288) – North Macedonia · **68**
-
-## Verint (1)
-
-Haszno Score: **68**/100
-
-- [Renewals Consultant](https://haszno.com/hu/allasok/kulso/631263) – North Macedonia · **68**

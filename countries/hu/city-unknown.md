@@ -883,9 +883,9 @@ Haszno Score: **65**/100
 
 ## High 5 Games (1)
 
-Haszno Score: **74**/100
+Haszno Score: **69**/100
 
-- [Senior Slot Game Designer](https://haszno.com/hu/allasok/kulso/243345) – Hungary · remote · **74**
+- [Senior Slot Game Designer](https://haszno.com/hu/allasok/kulso/243345) – Hungary · remote · **69**
 
 ## Hireload (1)
 
@@ -1160,9 +1160,9 @@ Haszno Score: **71**/100
 
 ## Kv Cad Kft. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **62**/100
 
-- [Épületgépész mérnök / konstruktőr](https://haszno.com/hu/allasok/kulso/532522) – Hungary · **65**
+- [Épületgépész mérnök / konstruktőr](https://haszno.com/hu/allasok/kulso/532522) – Hungary · **62**
 
 ## Kv Kereskedelmi Kft. (2)
 
@@ -1675,9 +1675,9 @@ Haszno Score: **73**/100
 
 ## Pro Futuro Consulting (1)
 
-Haszno Score: **65**/100
+Haszno Score: **68**/100
 
-- [Telesales Hungary](https://haszno.com/hu/allasok/kulso/256395) – Hungary · remote · **65**
+- [Telesales Hungary](https://haszno.com/hu/allasok/kulso/256395) – Hungary · remote · **68**
 
 ## Prodiák Iskolaszövetkezet (2)
 

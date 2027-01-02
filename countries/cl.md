@@ -1,6 +1,6 @@
 # Chile
 
-29 open jobs · 18 companies · Haszno Score 71/100
+29 open jobs · 18 companies · Haszno Score 70/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -107,9 +107,9 @@ Haszno Score: **70**/100
 
 ## Sezzle (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Senior Software Engineer (Chile)](https://haszno.com/hu/allasok/kulso/767316) – Chile · **75**
+- [Senior Software Engineer (Chile)](https://haszno.com/hu/allasok/kulso/767316) – Chile · **70**
 
 ## Snowflake (1)
 

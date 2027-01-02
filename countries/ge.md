@@ -1,6 +1,6 @@
 # Georgia – Grúzia
 
-12 open jobs · 7 companies · Haszno Score 76/100
+10 open jobs · 7 companies · Haszno Score 75/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -31,13 +31,11 @@ Haszno Score: **75**/100
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/802659) – Georgia · **77**
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/738410) – Georgia · **72**
 
-## Pavebank (3)
+## Pavebank (1)
 
-Haszno Score: **80**/100
+Haszno Score: **85**/100
 
 - [Data Analyst](https://haszno.com/hu/allasok/kulso/822571) – Georgia · **85**
-- [IT Operations Specialist](https://haszno.com/hu/allasok/kulso/631310) – Georgia · **78**
-- [Client Operations Specialist](https://haszno.com/hu/allasok/kulso/631200) – Georgia · **78**
 
 ## Scalify (1)
 

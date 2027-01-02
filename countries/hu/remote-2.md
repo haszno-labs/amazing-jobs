@@ -1,46 +1,12 @@
 # Remote work open from here – Innen is végezhető távmunka · Hungary – Magyarország
 
-3,432 open jobs · 1,253 companies · Haszno Score 73/100 · 🆕 14 new in 24 h
+3,425 open jobs · 1,253 companies · Haszno Score 73/100 · 🆕 11 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
-
-## Tripledot Studios (3)
-
-Haszno Score: **75**/100
-
-- [Data Analyst](https://haszno.com/hu/allasok/kulso/823698) – remote · **81**
-- [Fraud Analyst](https://haszno.com/hu/allasok/kulso/256455) – remote · **72**
-- [Product Manager - Lion Studios](https://haszno.com/hu/allasok/kulso/256390) – remote · **72**
-
-## TripleTen (1)
-
-Haszno Score: **76**/100
-
-- [Outbound Sales Development Representative USA](https://haszno.com/hu/allasok/kulso/696536) – remote · **76**
-
-## TRM Labs (3)
-
-Haszno Score: **76**/100
-
-- [Threat Intelligence Analyst, Crypto (Transnational Crime Organizations)](https://haszno.com/hu/allasok/kulso/776436) – remote · **76**
-- [Solutions Architect, Onchain Compliance - EMEA](https://haszno.com/hu/allasok/kulso/695978) – remote · **82**
-- [Instructional Designer, OSINT Training – TRM Academy](https://haszno.com/hu/allasok/kulso/620783) – remote · **69**
-
-## TrueCommerce (1)
-
-Haszno Score: **71**/100
-
-- [Manager, TechOps](https://haszno.com/hu/allasok/kulso/199785) – remote · **71**
-
-## TrueContext (1)
-
-Haszno Score: **69**/100
-
-- [Technical Support Analyst](https://haszno.com/hu/allasok/kulso/165345) – remote · **69**
 
 ## Trustpair (1)
 
@@ -240,10 +206,10 @@ Haszno Score: **73**/100
 
 ## Valkental (4)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Video Editor (Cutter) - Video Ads für Meta (m/w/d)](https://haszno.com/hu/allasok/kulso/266744) – remote · **74**
-- [Junior Creative Strategist - Video Ads für Meta (m/w/d)](https://haszno.com/hu/allasok/kulso/264924) – remote · **74**
+- [Junior Creative Strategist - Video Ads für Meta (m/w/d)](https://haszno.com/hu/allasok/kulso/264924) – remote · **70**
 - [Senior Creative Strategist - Video Ads für Meta (m/w/d)](https://haszno.com/hu/allasok/kulso/264409) – remote · **70**
 - [Performance Marketing Manager - Meta Ads / Senior Media Buyer (m/w/d)](https://haszno.com/hu/allasok/kulso/198036) – remote · **70**
 

@@ -1,10 +1,10 @@
 # Customer service – Ügyfélszolgálat · Hungary – Magyarország
 
-169 open jobs · 114 companies · Haszno Score 77/100 · 🆕 11 new in 24 h
+169 open jobs · 114 companies · Haszno Score 77/100 · 🆕 10 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
 - [Customer Service Representative (EMEA)](https://haszno.com/hu/allasok/kulso/841237) – Apex Tool Group Hungaria Kft. – Győr · **78** · 🆕
 - [Ügyfélszolgálati tanácsadó](https://haszno.com/hu/allasok/kulso/841357) – Borondy Zsuzsanna Erzsebet – Mosonmagyaróvár · **73** · 🆕
@@ -16,7 +16,6 @@
 - [Ügyfélszolgálati munkatárs](https://haszno.com/hu/allasok/kulso/841366) – Sirowa Hungary Kft. – Budapest · **78** · 🆕
 - [Kiemelt ügyfélkapcsolati munkatárs](https://haszno.com/hu/allasok/kulso/841367) – Doktor Medicina Zrt. – Budapest · **78** · 🆕
 - [Vevői kapcsolattartó](https://haszno.com/hu/allasok/kulso/832555) – Trenkwalder – Jaszarokszallas · **77** · 🆕
-- [Fuvarozási diszpécser](https://haszno.com/hu/allasok/kulso/832536) – Hrt Intertrans Kft. – Eger · **78** · 🆕
 
 ## A.P. Moller - Maersk (1)
 
@@ -326,7 +325,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **78**/100
 
-- [Fuvarozási diszpécser](https://haszno.com/hu/allasok/kulso/832536) – Eger · **78** · 🆕
+- [Fuvarozási diszpécser](https://haszno.com/hu/allasok/kulso/832536) – Eger · **78**
 
 ## INFUSE (2)
 
@@ -513,11 +512,11 @@ Haszno Score: **72**/100
 
 ## Optesz Opus Zrt. (3)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
 - [Telefonos ügyfélszolgálat munkatárs](https://haszno.com/hu/allasok/kulso/813818) – Miskolc · **85**
 - [Írásos ügyfélszolgálat csoportvezető](https://haszno.com/hu/allasok/kulso/813816) – Hungary · **77**
-- [Személyes ügyfélszolgálati munkatárs (diákmunka)](https://haszno.com/hu/allasok/kulso/703571) – Tiszaug · **80**
+- [Személyes ügyfélszolgálati munkatárs (diákmunka)](https://haszno.com/hu/allasok/kulso/703571) – Tiszaug · **78**
 
 ## Otp Bank Nyrt. (6)
 

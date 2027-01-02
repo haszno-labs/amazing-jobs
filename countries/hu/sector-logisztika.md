@@ -1331,10 +1331,10 @@ Haszno Score: **78**/100
 
 ## TAKKT Group (2)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
 - [Category Buyer (m/f/d)](https://haszno.com/hu/allasok/kulso/817368) – Budapest · **82**
-- [Operational Purchaser (m/f/d)](https://haszno.com/hu/allasok/kulso/643074) – Budapest · **80**
+- [Operational Purchaser (m/f/d)](https://haszno.com/hu/allasok/kulso/643074) – Budapest · **75**
 
 ## Tanci Szolgáltató és Kereskedelmi Kft. (1)
 

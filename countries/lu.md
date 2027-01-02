@@ -135,7 +135,7 @@ Haszno Score: **75**/100
 - [IT Project Manager](https://haszno.com/hu/allasok/kulso/556967) – Luxemburg · **75**
 - [Travel Market Controlling Specialist (12 months fixed-term…](https://haszno.com/hu/allasok/kulso/556966) – Luxemburg · **73**
 - [INTERNSHIP eCommerce Channel Development (D2C) (Starting…](https://haszno.com/hu/allasok/kulso/556965) – Luxemburg · **73**
-- [Hazelnut Procurement PMO](https://haszno.com/hu/allasok/kulso/556964) – Luxemburg · **77**
+- [Hazelnut Procurement PMO](https://haszno.com/hu/allasok/kulso/556964) – Luxemburg · **72**
 - [Cybersecurity Planning &amp; PMO Specialist](https://haszno.com/hu/allasok/kulso/556963) – Luxemburg · **73**
 - [INTERNSHIP Finance\: Kinder Controlling (Starting from March)](https://haszno.com/hu/allasok/kulso/556962) – Luxemburg · **75**
 - [INTERNSHIP Accounting &amp; Financial Reporting (Starting from…](https://haszno.com/hu/allasok/kulso/556957) – Luxemburg · **73**

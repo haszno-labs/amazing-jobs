@@ -1,14 +1,14 @@
 # Indonesia – Indonézia
 
-19 open jobs · 12 companies · Haszno Score 73/100
+18 open jobs · 12 companies · Haszno Score 73/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## AccorHotel (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Sales Manager](https://haszno.com/hu/allasok/kulso/771695) – Indonesia · **70**
+- [Sales Manager](https://haszno.com/hu/allasok/kulso/771695) – Indonesia · **65**
 
 ## AXA Mandiri Financial Services (1)
 
@@ -16,15 +16,14 @@ Haszno Score: **68**/100
 
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/676907) – Jakarta, Indonesia · remote · **68**
 
-## Bjak (5)
+## Bjak (4)
 
-Haszno Score: **79**/100
+Haszno Score: **80**/100
 
 - [Product Manager - AI Finance](https://haszno.com/hu/allasok/kulso/822681) – Indonesia · **80**
 - [Lead Software Engineer](https://haszno.com/hu/allasok/kulso/822635) – Indonesia · **80**
 - [Product Manager - AI Investing](https://haszno.com/hu/allasok/kulso/822573) – Indonesia · **80**
 - [Product Engineer - AI Finance](https://haszno.com/hu/allasok/kulso/822526) – Indonesia · **80**
-- [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/631216) – Indonesia · **73**
 
 ## ClinicOS - Powered by NoscAi (1)
 

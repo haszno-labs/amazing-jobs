@@ -5268,7 +5268,7 @@ Haszno Score: **74**/100
 - [Reprezentant ČSOB Poisťovne pre Košice (M/Ž)](https://haszno.com/hu/allasok/kulso/639162) – Košice · **76**
 - [Špecialista pre riadenie aktív a pasív (ALM) - ČSOB (M/Ž)](https://haszno.com/hu/allasok/kulso/639157) – Bratislava · **74**
 - [Brigádnik pre divíziu viazaných finančných agentov ČSOB Poisťovňa (M/Ž)](https://haszno.com/hu/allasok/kulso/636628) – Bratislava · **74**
-- [Obchodník pre Trnavu - ČSOB Leasing (M/Ž)](https://haszno.com/hu/allasok/kulso/608737) – Trnava · **74**
+- [Obchodník pre Trnavu - ČSOB Leasing (M/Ž)](https://haszno.com/hu/allasok/kulso/608737) – Trnava · **69**
 - [PPC špecialista ČSOB (M/Ž)](https://haszno.com/hu/allasok/kulso/608726) – Bratislava · **74**
 - [Klientsky pracovník pre Poštovú banku - Dolný Kubín (M/Ž)](https://haszno.com/hu/allasok/kulso/607500) – Dolný Kubín · **76**
 - [Klientsky pracovník pre Poštovú banku - Žilina (M/Ž)](https://haszno.com/hu/allasok/kulso/607498) – Žilina · **76**
@@ -5279,7 +5279,7 @@ Haszno Score: **74**/100
 - [Vzťahový manažér pre Poštovú banku - región západ (M/Ž)](https://haszno.com/hu/allasok/kulso/585163) – Bratislavský kraj, Trnavský kraj · **71**
 - [Vzťahový manažér pre Poštovú banku - región juh (M/Ž)](https://haszno.com/hu/allasok/kulso/585161) – Nitriansky kraj · **71**
 - [Senior metodik účtovníctva pre ČSOB (M/Ž)](https://haszno.com/hu/allasok/kulso/585128) – Bratislava · **71**
-- [Obchodník pre Poprad - ČSOB Leasing (M/Ž)](https://haszno.com/hu/allasok/kulso/584498) – Poprad · **71**
+- [Obchodník pre Poprad - ČSOB Leasing (M/Ž)](https://haszno.com/hu/allasok/kulso/584498) – Poprad · **66**
 - [IT analytik pre digitálne kanály (M/Ž)](https://haszno.com/hu/allasok/kulso/584462) – Bratislava · **71**
 - [Android developer pre ČSOB SmartBanking (M/Ž)](https://haszno.com/hu/allasok/kulso/584461) – Bratislava · **71**
 - [iOS developer pre ČSOB SmartBanking (M/Ž)](https://haszno.com/hu/allasok/kulso/584460) – Bratislava · **73**

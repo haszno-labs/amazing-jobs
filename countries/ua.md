@@ -1,6 +1,6 @@
 # Ukraine – Ukrajna
 
-21 open jobs · 16 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+20 open jobs · 15 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -20,12 +20,6 @@ Haszno Score: **63**/100
 Haszno Score: **70**/100
 
 - [Head of Client Onboarding](https://haszno.com/hu/allasok/kulso/783854) – Ukraine · **70**
-
-## Boosta (1)
-
-Haszno Score: **73**/100
-
-- [HR Administrator \| Head Office](https://haszno.com/hu/allasok/kulso/631255) – Ukraine · **73**
 
 ## Description Ciklum (2)
 

@@ -1,6 +1,6 @@
 # Kenya
 
-11 open jobs · 9 companies · Haszno Score 71/100 · 🆕 2 new in 24 h
+10 open jobs · 8 companies · Haszno Score 71/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -20,12 +20,6 @@ Haszno Score: **65**/100
 Haszno Score: **65**/100
 
 - [Request for Proposals (RFP)\: UPGI Business Process Analysis and Process Documen](https://haszno.com/hu/allasok/kulso/657414) – Kenya · **65**
-
-## Career Directions Limited (CDL) (1)
-
-Haszno Score: **73**/100
-
-- [Remote Account Manager(Real Estate Transaction Closing)](https://haszno.com/hu/allasok/kulso/631230) – Kenya · **73**
 
 ## Fika (1)
 

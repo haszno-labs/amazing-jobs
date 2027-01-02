@@ -190,9 +190,9 @@ Haszno Score: **75**/100
 
 ## Budapest Fovaros Kormanyhivatala (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Nemesfémellenőr](https://haszno.com/hu/allasok/kulso/741017) – Budapest · **80**
+- [Nemesfémellenőr](https://haszno.com/hu/allasok/kulso/741017) – Budapest · **78**
 
 ## Budapest Gyógyfürdői és Hévizei Zrt. (1)
 
@@ -532,12 +532,12 @@ Haszno Score: **81**/100
 
 ## Humán Centrum Kft. (13)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [Termeléstámogató munkatárs](https://haszno.com/hu/allasok/kulso/805994) – Veszprém · **86**
 - [Termeléstámogató munkatárs](https://haszno.com/hu/allasok/kulso/791175) – Veszprém · **77**
 - [Gépkezelő](https://haszno.com/hu/allasok/kulso/747890) – Újhartyán · **84**
-- [Gépkezelő operátor](https://haszno.com/hu/allasok/kulso/703698) – Gyál · **86**
+- [Gépkezelő operátor](https://haszno.com/hu/allasok/kulso/703698) – Gyál · **81**
 - [Gépkezelő operátor](https://haszno.com/hu/allasok/kulso/683022) – Gyál · **82**
 - [Nyugdíjas betanított munkatárs](https://haszno.com/hu/allasok/kulso/560339) – Budapest IV. · **74**
 - [Összeszerelő operátor](https://haszno.com/hu/allasok/kulso/560336) – Maklár · **77**

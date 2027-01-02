@@ -1,21 +1,12 @@
 # Hong Kong SAR China – Hongkong KKT
 
-46 open jobs · 12 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
+45 open jobs · 11 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Technical Product Manager](https://haszno.com/hu/allasok/kulso/840527) – Bjak – Hong Kong · **80** · 🆕
-- [Lead Engineer (Hong Kong)](https://haszno.com/hu/allasok/kulso/829001) – Bjak – Hong Kong SAR China · remote · **76** · 🆕
-- [Lead Engineer - AI Payments App](https://haszno.com/hu/allasok/kulso/829002) – Bjak – Hong Kong SAR China · remote · **76** · 🆕
-- [Lead Engineer - Travel FX App](https://haszno.com/hu/allasok/kulso/829003) – Bjak – Hong Kong SAR China · remote · **76** · 🆕
-
-## Agilent Technologies (1)
-
-Haszno Score: **60**/100
-
-- [安捷伦科技2027年校园招聘 - 现场服务工程师](https://haszno.com/hu/allasok/kulso/631327) – Hong Kong · **60**
 
 ## Binance (3)
 
@@ -39,9 +30,9 @@ Haszno Score: **75**/100
 - [Engineering Manager](https://haszno.com/hu/allasok/kulso/829019) – Hong Kong SAR China · remote · **76**
 - [Lead Engineer - Stock Trading App](https://haszno.com/hu/allasok/kulso/829017) – Hong Kong SAR China · remote · **76**
 - [Lead Engineer - Wealth Management App](https://haszno.com/hu/allasok/kulso/829016) – Hong Kong SAR China · remote · **76**
-- [Lead Engineer - Travel FX App](https://haszno.com/hu/allasok/kulso/829003) – Hong Kong SAR China · remote · **76** · 🆕
-- [Lead Engineer - AI Payments App](https://haszno.com/hu/allasok/kulso/829002) – Hong Kong SAR China · remote · **76** · 🆕
-- [Lead Engineer (Hong Kong)](https://haszno.com/hu/allasok/kulso/829001) – Hong Kong SAR China · remote · **76** · 🆕
+- [Lead Engineer - Travel FX App](https://haszno.com/hu/allasok/kulso/829003) – Hong Kong SAR China · remote · **76**
+- [Lead Engineer - AI Payments App](https://haszno.com/hu/allasok/kulso/829002) – Hong Kong SAR China · remote · **76**
+- [Lead Engineer (Hong Kong)](https://haszno.com/hu/allasok/kulso/829001) – Hong Kong SAR China · remote · **76**
 - [Technical Lead](https://haszno.com/hu/allasok/kulso/822665) – Hong Kong · **80**
 - [Business Operations Associate](https://haszno.com/hu/allasok/kulso/752396) – Hong Kong · **75**
 - [People Operations Specialist - Regional](https://haszno.com/hu/allasok/kulso/742042) – Hong Kong SAR China · remote · **75**

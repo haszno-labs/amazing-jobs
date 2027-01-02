@@ -1,6 +1,6 @@
 # Taiwan – Tajvan
 
-15 open jobs · 7 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+14 open jobs · 6 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -51,9 +51,3 @@ Haszno Score: **69**/100
 
 - [Engineering Digital Operations Engineer](https://haszno.com/hu/allasok/kulso/671702) – Xinyi District, Taipei City, Taiwan · **69**
 - [Engineering Digital Operations Engineer](https://haszno.com/hu/allasok/kulso/671701) – Taipei, Taipei City, Taiwan · **69**
-
-## Salesforce (1)
-
-Haszno Score: **70**/100
-
-- [Account Executive, Agentforce Marketing](https://haszno.com/hu/allasok/kulso/631181) – Taiwan · **70**

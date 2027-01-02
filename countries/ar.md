@@ -1,16 +1,14 @@
 # Argentina – Argentína
 
-71 open jobs · 53 companies · Haszno Score 72/100 · 🆕 5 new in 24 h
+71 open jobs · 53 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Marketing Lead - B2B SaaS Content &amp; Growth Manager](https://haszno.com/hu/allasok/kulso/836322) – Listo – Argentina · **70** · 🆕
 - [Customer Support Manager - Mendoza](https://haszno.com/hu/allasok/kulso/836390) – Motorola Solutions – Argentina · **77** · 🆕
 - [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/833577) – BigID – Argentina · remote · **76** · 🆕
-- [Sr CRA - Sponsor dedicated - Argentina Home Based](https://haszno.com/hu/allasok/kulso/827379) – Syneos Health India Private Limited – Argentina · **88** · 🆕
-- [(Fluent English) Technical Support Consultant (VPN &amp; Networking)](https://haszno.com/hu/allasok/kulso/827415) – SupportYourApp – Argentina · **77** · 🆕
 
 ## AgileEngine (1)
 
@@ -230,9 +228,9 @@ Haszno Score: **65**/100
 
 ## Sezzle (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Senior Software Engineer (Argentina)](https://haszno.com/hu/allasok/kulso/767318) – Argentina · **75**
+- [Senior Software Engineer (Argentina)](https://haszno.com/hu/allasok/kulso/767318) – Argentina · **70**
 
 ## Softtek (2)
 
@@ -269,7 +267,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **77**/100
 
-- [(Fluent English) Technical Support Consultant (VPN &amp; Networking)](https://haszno.com/hu/allasok/kulso/827415) – Argentina · **77** · 🆕
+- [(Fluent English) Technical Support Consultant (VPN &amp; Networking)](https://haszno.com/hu/allasok/kulso/827415) – Argentina · **77**
 
 ## Sweetcarolinatravels (3)
 
@@ -283,7 +281,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **88**/100
 
-- [Sr CRA - Sponsor dedicated - Argentina Home Based](https://haszno.com/hu/allasok/kulso/827379) – Argentina · **88** · 🆕
+- [Sr CRA - Sponsor dedicated - Argentina Home Based](https://haszno.com/hu/allasok/kulso/827379) – Argentina · **88**
 - [Assoc Dir, Central Monitoring](https://haszno.com/hu/allasok/kulso/784071) – Argentina · **88**
 - [Site Activation Specialist with Clinical Research Experience, Home-Based in Buen](https://haszno.com/hu/allasok/kulso/783005) – Argentina · **88**
 
@@ -337,9 +335,9 @@ Haszno Score: **65**/100
 
 ## WRS Health (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [UX Researcher](https://haszno.com/hu/allasok/kulso/771611) – Argentina · **75**
+- [UX Researcher](https://haszno.com/hu/allasok/kulso/771611) – Argentina · **70**
 
 ## Zulay Kitchen (2)
 

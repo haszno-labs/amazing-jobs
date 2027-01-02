@@ -256,12 +256,12 @@ Haszno Score: **73**/100
 
 ## PROPLUSCO spol. s r. o. (4)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Hľadáme vodičov VZV do skladu \| Manipulácia s tovarom\| Nástup ihneď](https://haszno.com/hu/allasok/kulso/812149) – Martin · **76**
 - [Hľadáme posily na triedenie odpadu vo výrobnej firme \| Martin](https://haszno.com/hu/allasok/kulso/753857) – Martin · **78**
 - [Manipulačný pracovník vo výrobe \| Jednoduchá práca na 2 zmeny](https://haszno.com/hu/allasok/kulso/633279) – Martin · **76**
-- [Nočná brigáda v Martine \| Vykladanie tovaru \| 18. a 22.12.2026](https://haszno.com/hu/allasok/kulso/567223) – Martin · **71**
+- [Nočná brigáda v Martine \| Vykladanie tovaru \| 18. a 22.12.2026](https://haszno.com/hu/allasok/kulso/567223) – Martin · **66**
 
 ## Reiwag Facility Service Sk s.r.o. (1)
 

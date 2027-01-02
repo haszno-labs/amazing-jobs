@@ -1,6 +1,6 @@
 # Poland – Lengyelország
 
-662 open jobs · 104 companies · Haszno Score 74/100 · 🆕 9 new in 24 h
+660 open jobs · 104 companies · Haszno Score 74/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -313,12 +313,11 @@ Haszno Score: **70**/100
 
 - [Full-Time Cold Email Lead\: AI-Personalized B2B Outbound (Poland)](https://haszno.com/hu/allasok/kulso/671003) – Poland · **70**
 
-## Fusion Consulting (2)
+## Fusion Consulting (1)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [IT Project Manager – OT Security in Pharma (m/f/d)](https://haszno.com/hu/allasok/kulso/771768) – Poland · **77**
-- [Senior MES SME Consultant - German Speaking](https://haszno.com/hu/allasok/kulso/631260) – Poland · **70**
+- [IT Project Manager – OT Security in Pharma (m/f/d)](https://haszno.com/hu/allasok/kulso/771768) – Poland · **72**
 
 ## GE HealthCare (1)
 
@@ -785,7 +784,7 @@ Haszno Score: **71**/100
 - [Konsultant / Konsultantka Orange - salon firmowy w Zabrzu…](https://haszno.com/hu/allasok/kulso/557211) – Polonia · **71**
 - [Director of IT Architecture and Quality Engineering](https://haszno.com/hu/allasok/kulso/555649) – Polonia · **73**
 - [Senior Product Manager/Managerka](https://haszno.com/hu/allasok/kulso/553955) – Polonia · **66**
-- [Reporting &amp; Controlling Analyst with French](https://haszno.com/hu/allasok/kulso/548684) – Polonia · **73**
+- [Reporting &amp; Controlling Analyst with French](https://haszno.com/hu/allasok/kulso/548684) – Polonia · **68**
 - [Sales Support Specialist](https://haszno.com/hu/allasok/kulso/548508) – Polonia · **71**
 - [Starszy Specjalista / Starsza Specjalistka ds. uzgodnień…](https://haszno.com/hu/allasok/kulso/548507) – Polonia · **71**
 - [Specjalista / Specjalistka ds. Cyberbezpieczeństwa](https://haszno.com/hu/allasok/kulso/548506) – Polonia · **71**
@@ -948,9 +947,9 @@ Haszno Score: **70**/100
 
 ## RubyPlay (2)
 
-Haszno Score: **72**/100
+Haszno Score: **69**/100
 
-- [Java Software Engineer](https://haszno.com/hu/allasok/kulso/771698) – Poland · **75**
+- [Java Software Engineer](https://haszno.com/hu/allasok/kulso/771698) – Poland · **70**
 - [Product Owner](https://haszno.com/hu/allasok/kulso/657495) – Poland · **68**
 
 ## Samsara (1)
@@ -1035,13 +1034,12 @@ Haszno Score: **76**/100
 
 - [Asistent/ka obchodného oddelenia – Poznaň, Poľsko](https://haszno.com/hu/allasok/kulso/585238) – Poznaň, Poľsko · **76**
 
-## Strada (3)
+## Strada (2)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
 - [HR &amp; Payroll Specialist (Polish Payroll)](https://haszno.com/hu/allasok/kulso/808189) – Poland · **80**
 - [Payroll Service Manager UK &amp; Ireland](https://haszno.com/hu/allasok/kulso/638143) – Poland · **73**
-- [Junior HR &amp; Payroll Specialist (Swiss Payroll)](https://haszno.com/hu/allasok/kulso/631336) – Poland · **73**
 
 ## Surventis Surface Treatment Hungária Kft., organizačná zložka (2)
 

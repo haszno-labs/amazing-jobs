@@ -1,6 +1,6 @@
 # France – Franciaország
 
-742 open jobs · 78 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
+741 open jobs · 77 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -166,12 +166,6 @@ Haszno Score: **73**/100
 Haszno Score: **80**/100
 
 - [Senior AI Engineer (x/f/m)](https://haszno.com/hu/allasok/kulso/753162) – Nantes, Pays de la Loire, France · remote · **80**
-
-## Dougs (1)
-
-Haszno Score: **65**/100
-
-- [Fiscaliste junior H/F](https://haszno.com/hu/allasok/kulso/631187) – France · **65**
 
 ## DSM (1)
 
@@ -656,9 +650,9 @@ Haszno Score: **80**/100
 
 ## niederwieser (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Technico-commercial (H/F) emballages alimentaires souples](https://haszno.com/hu/allasok/kulso/771692) – France · **73**
+- [Technico-commercial (H/F) emballages alimentaires souples](https://haszno.com/hu/allasok/kulso/771692) – France · **68**
 
 ## Ofelia (1)
 
@@ -747,7 +741,7 @@ Haszno Score: **70**/100
 - [STAGE Captation d'ondes sonores par des fibres optiques…](https://haszno.com/hu/allasok/kulso/651170) – Franta · **74**
 - [Pilote d'activité client et réseau contrat Atlas F/H](https://haszno.com/hu/allasok/kulso/651078) – Franta · **74**
 - [Technicien Opérations Marines F/H](https://haszno.com/hu/allasok/kulso/651077) – Franta · **71**
-- [OWF - Stage Analyste Connaissance Client et Stratégie…](https://haszno.com/hu/allasok/kulso/651075) – Franta · **74**
+- [OWF - Stage Analyste Connaissance Client et Stratégie…](https://haszno.com/hu/allasok/kulso/651075) – Franta · **69**
 - [Stage - Analyse de la performance de la sécurisation du…](https://haszno.com/hu/allasok/kulso/651074) – Franta · **74**
 - [Conseiller Client F/H](https://haszno.com/hu/allasok/kulso/651073) – Franta · **74**
 - [Technicien d'intervention Boucle Locale - Cahors F/H](https://haszno.com/hu/allasok/kulso/651072) – Franta · **74**
@@ -1099,9 +1093,9 @@ Haszno Score: **75**/100
 
 ## Tusclasesparticulares (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [English Teacher for Children – Remote](https://haszno.com/hu/allasok/kulso/771713) – France · **77**
+- [English Teacher for Children – Remote](https://haszno.com/hu/allasok/kulso/771713) – France · **72**
 
 ## Walter Learning (7)
 

@@ -1,14 +1,13 @@
 # Education – Oktatás · Hungary – Magyarország
 
-77 open jobs · 55 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+77 open jobs · 55 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Vasútforgalmi munkatárs](https://haszno.com/hu/allasok/kulso/832584) – Szabadteri Neprajzi Muzeum – Szentendre · **73** · 🆕
 - [Iskolaigazgató-helyettes](https://haszno.com/hu/allasok/kulso/841323) – Eduforyou Szakkepzo Iskola és Technikum – Pilisjaszfalu · **78** · 🆕
-- [Patikalátogató (Fejér/Somogy/Veszprém/Pest vármegyék)](https://haszno.com/hu/allasok/kulso/832606) – Krka Magyarország Kft. – Veszprém · **70** · 🆕
 
 ## Audi Hungaria Iskolakozpont Gyor (1)
 
@@ -229,7 +228,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **70**/100
 
-- [Patikalátogató (Fejér/Somogy/Veszprém/Pest vármegyék)](https://haszno.com/hu/allasok/kulso/832606) – Veszprém · **70** · 🆕
+- [Patikalátogató (Fejér/Somogy/Veszprém/Pest vármegyék)](https://haszno.com/hu/allasok/kulso/832606) – Veszprém · **70**
 
 ## Kucko (1)
 

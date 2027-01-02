@@ -1,6 +1,6 @@
 # Philippines – Fülöp-szigetek
 
-208 open jobs · 109 companies · Haszno Score 74/100 · 🆕 11 new in 24 h
+204 open jobs · 107 companies · Haszno Score 74/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -109,9 +109,9 @@ Haszno Score: **83**/100
 - [Social &amp; Content Manager](https://haszno.com/hu/allasok/kulso/804242) – Philippines · remote · **84**
 - [Binance Accelerator Program - Marketing (South East Asia)](https://haszno.com/hu/allasok/kulso/790354) – Philippines · remote · **82**
 
-## Bjak (11)
+## Bjak (9)
 
-Haszno Score: **77**/100
+Haszno Score: **78**/100
 
 - [Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822718) – Philippines · **80**
 - [Product Lead - AI Investing](https://haszno.com/hu/allasok/kulso/822679) – Philippines · **80**
@@ -122,8 +122,6 @@ Haszno Score: **77**/100
 - [Product Manager - AI Finance](https://haszno.com/hu/allasok/kulso/822540) – Philippines · **80**
 - [Lead Engineer (Philippines)](https://haszno.com/hu/allasok/kulso/688764) – Philippines · remote · **69**
 - [Mobile Engineer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/684016) – Philippines · remote · **69**
-- [Engineering Manager](https://haszno.com/hu/allasok/kulso/631252) – Philippines · **73**
-- [Lead Engineer - AI-Native Email App](https://haszno.com/hu/allasok/kulso/631222) – Philippines · **73**
 
 ## Boomering Inc (2)
 
@@ -152,10 +150,10 @@ Haszno Score: **65**/100
 
 ## Clark Outsourcing (2)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
 - [Medical Scheduler](https://haszno.com/hu/allasok/kulso/782909) – Philippines · **73**
-- [Account Operations Assistant](https://haszno.com/hu/allasok/kulso/771599) – Philippines · **73**
+- [Account Operations Assistant](https://haszno.com/hu/allasok/kulso/771599) – Philippines · **68**
 
 ## Cloudbeds (1)
 
@@ -247,12 +245,6 @@ Haszno Score: **68**/100
 Haszno Score: **68**/100
 
 - [Regional Sales Manager - Commercial &amp; Public Sector](https://haszno.com/hu/allasok/kulso/638087) – Philippines · **68**
-
-## Fortive (1)
-
-Haszno Score: **70**/100
-
-- [Product Specialist](https://haszno.com/hu/allasok/kulso/631237) – Philippines · **70**
 
 ## Foundever (1)
 
@@ -348,9 +340,9 @@ Haszno Score: **71**/100
 
 ## Level 9 Virtual (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Sales Support VA](https://haszno.com/hu/allasok/kulso/771697) – Philippines · **70**
+- [Sales Support VA](https://haszno.com/hu/allasok/kulso/771697) – Philippines · **65**
 
 ## LevelUp (6)
 
@@ -461,12 +453,6 @@ Haszno Score: **70**/100
 Haszno Score: **73**/100
 
 - [Insurance Contracting Administrator](https://haszno.com/hu/allasok/kulso/763095) – Philippines · **73**
-
-## PLACE (1)
-
-Haszno Score: **65**/100
-
-- [Compliance Monitoring Specialist – Social Media and Opt-Outs (Remote/WFH)](https://haszno.com/hu/allasok/kulso/631320) – Philippines · **65**
 
 ## Plan Left (2)
 
@@ -752,10 +738,10 @@ Haszno Score: **77**/100
 
 ## Winning Assistants (3)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
 - [Home Health Scheduling Coordinator](https://haszno.com/hu/allasok/kulso/802653) – Philippines · **77**
-- [Healthcare Lead Conversion Specialist](https://haszno.com/hu/allasok/kulso/771626) – Philippines · **77**
+- [Healthcare Lead Conversion Specialist](https://haszno.com/hu/allasok/kulso/771626) – Philippines · **72**
 - [Dental Billing &amp; Patient Support Specialist](https://haszno.com/hu/allasok/kulso/657431) – Philippines · **70**
 
 ## WRS Health (2)

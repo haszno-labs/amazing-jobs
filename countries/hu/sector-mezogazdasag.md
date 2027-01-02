@@ -96,9 +96,9 @@ Haszno Score: **81**/100
 
 ## Pest Megyei Kormányhivatal (2)
 
-Haszno Score: **86**/100
+Haszno Score: **84**/100
 
-- [hatósági állatorvos](https://haszno.com/hu/allasok/kulso/754811) – Budapest · **86**
+- [hatósági állatorvos](https://haszno.com/hu/allasok/kulso/754811) – Budapest · **81**
 - [határállomási hatósági állatorvos](https://haszno.com/hu/allasok/kulso/754810) – Budapest · **86**
 
 ## Royal Traktor Zrt. (2)

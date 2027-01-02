@@ -208,7 +208,7 @@ Haszno Score: **56**/100
 - [Staff Software Engineer](https://haszno.com/hu/allasok/kulso/613453) – Estonia · remote · **61**
 - [Senior Global Operations Manager](https://haszno.com/hu/allasok/kulso/613452) – Estonia · **53**
 - [Commercial Category Manager](https://haszno.com/hu/allasok/kulso/613451) – Estonia · remote · **61**
-- [Staff Product Designer, Incentives](https://haszno.com/hu/allasok/kulso/613368) – Estonia · **53**
+- [Staff Product Designer, Incentives](https://haszno.com/hu/allasok/kulso/613368) – Estonia · **48**
 - [Finance Systems &amp; Program Manager](https://haszno.com/hu/allasok/kulso/613367) – Estonia · **49**
 - [People Business Partner](https://haszno.com/hu/allasok/kulso/613366) – Estonia · remote · **61**
 - [Senior Data Analyst, Finance Technology](https://haszno.com/hu/allasok/kulso/613363) – Estonia · remote · **61**
@@ -1081,12 +1081,12 @@ Haszno Score: **48**/100
 
 ## Laulasmaa kool (4)
 
-Haszno Score: **53**/100
+Haszno Score: **50**/100
 
 - [Tugiisik](https://haszno.com/hu/allasok/kulso/634753) – Estonia · **54**
 - [Tegevusterapeut](https://haszno.com/hu/allasok/kulso/605766) – Estonia · **54**
-- [Lasteaiaõpetaja](https://haszno.com/hu/allasok/kulso/592372) – Estonia · **51**
-- [Lasteaia abiõpetaja](https://haszno.com/hu/allasok/kulso/592370) – Estonia · **51**
+- [Lasteaiaõpetaja](https://haszno.com/hu/allasok/kulso/592372) – Estonia · **46**
+- [Lasteaia abiõpetaja](https://haszno.com/hu/allasok/kulso/592370) – Estonia · **46**
 
 ## Lendurai OÜ (3)
 
@@ -1227,12 +1227,12 @@ Haszno Score: **53**/100
 - [Tallinna kaupluse juht](https://haszno.com/hu/allasok/kulso/611124) – Estonia · **53**
 - [Kaupluse töötaja Sindi Maximas](https://haszno.com/hu/allasok/kulso/611043) – Estonia · **53**
 - [Vahetuse vanem Nõmme Maximas](https://haszno.com/hu/allasok/kulso/611042) – Estonia · **53**
-- [Vahetuse juht Kuressaare Maximas](https://haszno.com/hu/allasok/kulso/592456) – Estonia · **53**
+- [Vahetuse juht Kuressaare Maximas](https://haszno.com/hu/allasok/kulso/592456) – Estonia · **48**
 - [Kaupluse töötaja Haabersti Maximas](https://haszno.com/hu/allasok/kulso/592358) – Estonia · **53**
 - [Viimsi XX Maxima kaupluse töötaja](https://haszno.com/hu/allasok/kulso/592355) – Estonia · **53**
 - [Kaupluse töötaja Laagri Maximas](https://haszno.com/hu/allasok/kulso/592316) – Estonia · **53**
 - [Vahetuse vanem Mustamäe Maximas](https://haszno.com/hu/allasok/kulso/592031) – Estonia · **53**
-- [Kaupluse töötaja Kuressaare Maximas](https://haszno.com/hu/allasok/kulso/591938) – Estonia · **53**
+- [Kaupluse töötaja Kuressaare Maximas](https://haszno.com/hu/allasok/kulso/591938) – Estonia · **48**
 - [Kaupluse töötaja Türi Maximas (töö talvevaheajaks (2 nädalat) – sobib kooliõpilastele)](https://haszno.com/hu/allasok/kulso/591933) – Estonia · **48**
 - [Vahetuse vanem Türi Maximas](https://haszno.com/hu/allasok/kulso/591929) – Estonia · **53**
 - [Puu- ja köögivilja kvaliteedispetsialist](https://haszno.com/hu/allasok/kulso/590474) – Estonia · **53**
@@ -1690,7 +1690,7 @@ Haszno Score: **71**/100
 - [Teenindaja (tähtajaline leping) - Rakvere Rimi Mini](https://haszno.com/hu/allasok/kulso/633244) – Estonia · **72**
 - [Ekspresskuller (käsundusleping) - Haabersti Rimi Hüpermarket](https://haszno.com/hu/allasok/kulso/633243) – Estonia · **72**
 - [Kokk-pagar - Alliku Rimi Supermarket](https://haszno.com/hu/allasok/kulso/633242) – Estonia · **72**
-- [Teenindaja - Postimaja Rimi Supermarket](https://haszno.com/hu/allasok/kulso/633235) – Estonia · **72**
+- [Teenindaja - Postimaja Rimi Supermarket](https://haszno.com/hu/allasok/kulso/633235) – Estonia · **67**
 - [Teenindaja - Sõpruse Rimi Hüpermarket](https://haszno.com/hu/allasok/kulso/633234) – Estonia · **72**
 - [Vahetuse vanem - Juhkentali Mini Rimi](https://haszno.com/hu/allasok/kulso/611863) – Estonia · **69**
 - [Teenindaja - Männiku Rimi Supermarket](https://haszno.com/hu/allasok/kulso/611851) – Estonia · **69**
@@ -1701,7 +1701,7 @@ Haszno Score: **71**/100
 - [Teenindaja - Tähe Rimi Mini](https://haszno.com/hu/allasok/kulso/611031) – Estonia · **72**
 - [E-poe komplekteerija - Laagri Rimi Hüpermarket](https://haszno.com/hu/allasok/kulso/593790) – Estonia · **69**
 - [Teenindaja - Juhkentali Rimi Mini](https://haszno.com/hu/allasok/kulso/593789) – Estonia · **69**
-- [Müügikorraldaja - Rapla Rimi Mini](https://haszno.com/hu/allasok/kulso/592428) – Estonia · **69**
+- [Müügikorraldaja - Rapla Rimi Mini](https://haszno.com/hu/allasok/kulso/592428) – Estonia · **64**
 - [Teenindaja - Aardla Rimi Mini](https://haszno.com/hu/allasok/kulso/592427) – Estonia · **69**
 - [Kokk-pagar - Telliskivi Rimi Supermarket](https://haszno.com/hu/allasok/kulso/592354) – Estonia · **69**
 - [Teenindaja (osaline koormus) - Luige Rimi Supermarket](https://haszno.com/hu/allasok/kulso/592318) – Estonia · **69**
@@ -1716,7 +1716,7 @@ Haszno Score: **71**/100
 - [Teenindaja - Tornimäe Rimi Express](https://haszno.com/hu/allasok/kulso/592038) – Estonia · **69**
 - [Kaubapaigutaja - Haabersti Rimi Hüpermarket](https://haszno.com/hu/allasok/kulso/591837) – Estonia · **69**
 - [Teenindaja - Türi Mini Rimi](https://haszno.com/hu/allasok/kulso/591836) – Estonia · **69**
-- [E-poe komplekteerija - Tartu Lõunakeskuse Rimi Hüpermarket](https://haszno.com/hu/allasok/kulso/591725) – Estonia · **69**
+- [E-poe komplekteerija - Tartu Lõunakeskuse Rimi Hüpermarket](https://haszno.com/hu/allasok/kulso/591725) – Estonia · **64**
 - [Juhataja asetäitja - Pääsküla Rimi Mini](https://haszno.com/hu/allasok/kulso/591621) – Estonia · **69**
 - [Teenindaja (osaline koormus) - Tuglase Rimi Mini](https://haszno.com/hu/allasok/kulso/591619) – Estonia · **69**
 - [Vahetuse vanem - Alliku Rimi Supermarket](https://haszno.com/hu/allasok/kulso/591616) – Estonia · **69**
@@ -2039,7 +2039,7 @@ Haszno Score: **54**/100
 - [Tehnosüsteemide hooldustehnik Tartumaal](https://haszno.com/hu/allasok/kulso/592407) – Estonia · **48**
 - [Kutsetunnistusega puhastusteenindaja riigiasutusse](https://haszno.com/hu/allasok/kulso/592076) – Estonia · **53**
 - [Puhastusteenindaja panga peakontorisse](https://haszno.com/hu/allasok/kulso/591932) – Estonia · **53**
-- [Õhtune puhastusteenindaja Laagri autoesindusse](https://haszno.com/hu/allasok/kulso/591618) – Estonia · **53**
+- [Õhtune puhastusteenindaja Laagri autoesindusse](https://haszno.com/hu/allasok/kulso/591618) – Estonia · **48**
 - [Puhastusteenindaja Haabersti autoesindusse](https://haszno.com/hu/allasok/kulso/591612) – Estonia · **53**
 - [Valvepuhastusteenindaja Port Arturisse](https://haszno.com/hu/allasok/kulso/590332) – Estonia · **56**
 - [Päevane puhastusteenidaja laeval (sadamas)](https://haszno.com/hu/allasok/kulso/590281) – Estonia · **56**
@@ -2188,9 +2188,9 @@ Haszno Score: **43**/100
 
 ## Tallinna Kadaka Lasteaed (1)
 
-Haszno Score: **51**/100
+Haszno Score: **46**/100
 
-- [Abiõpetaja](https://haszno.com/hu/allasok/kulso/758099) – Estonia · **51**
+- [Abiõpetaja](https://haszno.com/hu/allasok/kulso/758099) – Estonia · **46**
 
 ## Tallinna Kelmiküla Lasteaed (1)
 

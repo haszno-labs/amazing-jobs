@@ -1,6 +1,6 @@
 # Belgium
 
-242 open jobs · 40 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+240 open jobs · 38 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -34,9 +34,9 @@ Haszno Score: **59**/100
 
 ## Altia (4)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
-- [60370 - Software Test Automation Engineer](https://haszno.com/hu/allasok/kulso/771664) – Belgium · **75**
+- [60370 - Software Test Automation Engineer](https://haszno.com/hu/allasok/kulso/771664) – Belgium · **70**
 - [59757 - Business Analyst Normal](https://haszno.com/hu/allasok/kulso/671144) – Belgium · **68**
 - [58434 - Senior Business Analyst](https://haszno.com/hu/allasok/kulso/666431) – Belgium · **68**
 - [59760 - Business Analyst Normal](https://haszno.com/hu/allasok/kulso/662009) – Belgium · **68**
@@ -158,12 +158,6 @@ Haszno Score: **70**/100
 
 - [Full-Time Cold Email Lead\: AI-Personalized B2B Outbound (Belgium)](https://haszno.com/hu/allasok/kulso/675619) – Belgium · **70**
 
-## Fusion Consulting (1)
-
-Haszno Score: **70**/100
-
-- [Senior MES SME Consultant - German Speaking](https://haszno.com/hu/allasok/kulso/631185) – Belgium · **70**
-
 ## imec (1)
 
 Haszno Score: **68**/100
@@ -234,12 +228,6 @@ Haszno Score: **73**/100
 - [Release Planner](https://haszno.com/hu/allasok/kulso/545674) – Belgia · **71**
 - [Sr Sci Biostatistics](https://haszno.com/hu/allasok/kulso/545672) – Belgia · **68**
 - [Sr. Scientist Dissolution &amp; InVitro Release Sciences,…](https://haszno.com/hu/allasok/kulso/545468) – Belgia · **71**
-
-## KPMG Australia (1)
-
-Haszno Score: **65**/100
-
-- [IN\|KDN KRC\|Belgium \|Senior – Non FS – BLR](https://haszno.com/hu/allasok/kulso/631362) – Belgium · **65**
 
 ## MMbau SK, s. r. o. (1)
 

@@ -1,6 +1,6 @@
 # Czechia – Csehország
 
-7,796 open jobs · 4,613 companies · Haszno Score 67/100
+7,795 open jobs · 4,612 companies · Haszno Score 67/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1062,9 +1062,9 @@ Haszno Score: **67**/100
 
 ## RockFast (1)
 
-Haszno Score: **64**/100
+Haszno Score: **59**/100
 
-- [Marketingový manažer s možností růstu](https://haszno.com/hu/allasok/kulso/544388) – Teplice · **64**
+- [Marketingový manažer s možností růstu](https://haszno.com/hu/allasok/kulso/544388) – Teplice · **59**
 
 ## ROFAK Solution s.r.o. (1)
 

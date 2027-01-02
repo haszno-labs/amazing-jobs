@@ -1,6 +1,6 @@
 # Venezuela
 
-13 open jobs · 8 companies · Haszno Score 74/100
+13 open jobs · 8 companies · Haszno Score 73/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -21,9 +21,9 @@ Haszno Score: **73**/100
 
 ## Freelance Latin America (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Senior Technical Project Manager](https://haszno.com/hu/allasok/kulso/771724) – Venezuela · **75**
+- [Senior Technical Project Manager](https://haszno.com/hu/allasok/kulso/771724) – Venezuela · **70**
 
 ## Immiland Canada (1)
 

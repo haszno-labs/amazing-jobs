@@ -3365,9 +3365,9 @@ Haszno Score: **77**/100
 
 ## Nestlé Slovensko s.r.o. (3)
 
-Haszno Score: **64**/100
+Haszno Score: **62**/100
 
-- [Špecialista/ka pre rozvoj predajných kanálov SK - cukrovinky](https://haszno.com/hu/allasok/kulso/588492) – Bratislava · **63**
+- [Špecialista/ka pre rozvoj predajných kanálov SK - cukrovinky](https://haszno.com/hu/allasok/kulso/588492) – Bratislava · **58**
 - [Skladník/-čka](https://haszno.com/hu/allasok/kulso/580584) – Prievidza · **70**
 - [Key Account Executive](https://haszno.com/hu/allasok/kulso/548601) – Slovakia · **59**
 
@@ -5959,9 +5959,9 @@ Haszno Score: **79**/100
 
 ## Pro Futuro Consulting (1)
 
-Haszno Score: **60**/100
+Haszno Score: **63**/100
 
-- [Business Development Manager (Zoho riešenia)](https://haszno.com/hu/allasok/kulso/594876) – Slovakia · remote · **60**
+- [Business Development Manager (Zoho riešenia)](https://haszno.com/hu/allasok/kulso/594876) – Slovakia · remote · **63**
 
 ## Pro HR (40)
 
@@ -6142,7 +6142,7 @@ Haszno Score: **72**/100
 - [Inventúry v predajniach oblečenia v Trenčíne a okolí \| Január 2027 \| Povinné školenie v Žiline](https://haszno.com/hu/allasok/kulso/575163) – Trenčín · **71**
 - [Máš VZV preukaz? Pridaj sa k nám!](https://haszno.com/hu/allasok/kulso/575099) – Bratislava · **69**
 - [Operátor/ka CNC strojov](https://haszno.com/hu/allasok/kulso/575094) – Nižná · **73**
-- [Nočná brigáda v Martine \| Vykladanie tovaru \| 18. a 22.12.2026](https://haszno.com/hu/allasok/kulso/567223) – Martin · **71**
+- [Nočná brigáda v Martine \| Vykladanie tovaru \| 18. a 22.12.2026](https://haszno.com/hu/allasok/kulso/567223) – Martin · **66**
 - [VIANOČNÁ BRIGÁDA – NOČNÉ DOKLADANIE TOVARU \| 20. a 22. 12. 2026](https://haszno.com/hu/allasok/kulso/566248) – Bratislava · **69**
 - [Dvojdňová výpomoc v známom obchode s oblečením a doplnkami \| 17. – 18. 12. 2026 \| Piešťany](https://haszno.com/hu/allasok/kulso/557841) – Piešťany · **65**
 - [Výpomoc v obchode s oblečením Pezinok. 17. - 18. 12. 2026](https://haszno.com/hu/allasok/kulso/557770) – Pezinok · **65**

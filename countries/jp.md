@@ -156,10 +156,10 @@ Haszno Score: **87**/100
 
 ## Keywords Studios Plc (6)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
-- [Software Engineer](https://haszno.com/hu/allasok/kulso/771725) – Japan · **85**
-- [Technical Artist](https://haszno.com/hu/allasok/kulso/767326) – Japan · **85**
+- [Software Engineer](https://haszno.com/hu/allasok/kulso/771725) – Japan · **80**
+- [Technical Artist](https://haszno.com/hu/allasok/kulso/767326) – Japan · **80**
 - [3D キャラクターアーティスト](https://haszno.com/hu/allasok/kulso/763101) – Japan · **80**
 - [Game Server Developer](https://haszno.com/hu/allasok/kulso/763057) – Japan · **80**
 - [テクニカルアーティスト](https://haszno.com/hu/allasok/kulso/757695) – Japan · **80**

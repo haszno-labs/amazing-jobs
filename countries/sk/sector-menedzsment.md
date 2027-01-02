@@ -2357,9 +2357,9 @@ Haszno Score: **71**/100
 
 ## Nestlé Slovensko s.r.o. (1)
 
-Haszno Score: **63**/100
+Haszno Score: **58**/100
 
-- [Špecialista/ka pre rozvoj predajných kanálov SK - cukrovinky](https://haszno.com/hu/allasok/kulso/588492) – Bratislava · **63**
+- [Špecialista/ka pre rozvoj predajných kanálov SK - cukrovinky](https://haszno.com/hu/allasok/kulso/588492) – Bratislava · **58**
 
 ## NetCore j.s.a. (1)
 
@@ -3141,11 +3141,11 @@ Haszno Score: **70**/100
 
 ## SOFTEC (3)
 
-Haszno Score: **63**/100
+Haszno Score: **61**/100
 
 - [Business &amp; Technology Innovation Consultant (f/m) - automatizuj procesy a tvor riešenia, ktoré majú skutočný dopad](https://haszno.com/hu/allasok/kulso/779608) – Bratislava · **66**
 - [AI/ML Specialist (F/M) - rozvíjaj sa pri projektoch, ktoré majú zmysel](https://haszno.com/hu/allasok/kulso/578950) – Bratislava · **61**
-- [Business &amp; Technology Innovation Consultant (F/M) - automatizuj procesy a tvor riešenia, ktoré majú skutočný dopad](https://haszno.com/hu/allasok/kulso/576697) – Bratislava · **61**
+- [Business &amp; Technology Innovation Consultant (F/M) - automatizuj procesy a tvor riešenia, ktoré majú skutočný dopad](https://haszno.com/hu/allasok/kulso/576697) – Bratislava · **56**
 
 ## SOITRON, s.r.o. (1)
 

@@ -1,10 +1,10 @@
 # India
 
-348 open jobs · 233 companies · Haszno Score 72/100 · 🆕 31 new in 24 h
+342 open jobs · 231 companies · Haszno Score 72/100 · 🆕 28 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (31)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (28)
 
 - [Contract Analyst II](https://haszno.com/hu/allasok/kulso/840468) – Fortrea – India · **80** · 🆕
 - [Audit Professionals\: Paid Review of Financial Controls](https://haszno.com/hu/allasok/kulso/840472) – Terac – India · **77** · 🆕
@@ -34,9 +34,6 @@
 - [Manager- Demand Generation](https://haszno.com/hu/allasok/kulso/827306) – BrowserStack – India · **77** · 🆕
 - [Strategic Account Executive\: New Delhi](https://haszno.com/hu/allasok/kulso/827367) – A10 Networks – India · **73** · 🆕
 - [Systems Engineer \: Mumbai](https://haszno.com/hu/allasok/kulso/827372) – A10 Networks – India · **73** · 🆕
-- [Tax Analyst II](https://haszno.com/hu/allasok/kulso/827395) – Conduent – India · **77** · 🆕
-- [R&amp;D Engineer, Mechanical Design](https://haszno.com/hu/allasok/kulso/827433) – Energy Recovery, Inc. – India · **78** · 🆕
-- [Sr. Interoperability &amp; Integration Solutions Advisor](https://haszno.com/hu/allasok/kulso/827446) – NextGen Healthcare – India · **73** · 🆕
 
 ## A10 Networks (2)
 
@@ -45,12 +42,11 @@ Haszno Score: **73**/100
 - [Systems Engineer \: Mumbai](https://haszno.com/hu/allasok/kulso/827372) – India · **73** · 🆕
 - [Strategic Account Executive\: New Delhi](https://haszno.com/hu/allasok/kulso/827367) – India · **73** · 🆕
 
-## Abbott (2)
+## Abbott (1)
 
 Haszno Score: **70**/100
 
 - [Territory Business Manager - Mumbai](https://haszno.com/hu/allasok/kulso/657471) – India · **70**
-- [Therapy Business Manager - GI Prospera- Perinthalmanna](https://haszno.com/hu/allasok/kulso/631323) – India · **70**
 
 ## Accelon Consulting (1)
 
@@ -116,12 +112,11 @@ Haszno Score: **70**/100
 
 - [SOC Analyst / Security Operations Engineer](https://haszno.com/hu/allasok/kulso/798429) – India · **70**
 
-## Arista Networks (2)
+## Arista Networks (1)
 
 Haszno Score: **73**/100
 
 - [IT Business Analyst II](https://haszno.com/hu/allasok/kulso/657517) – India · **73**
-- [Salesforce Support Engineer (Techno Functional)](https://haszno.com/hu/allasok/kulso/631363) – India · **73**
 
 ## ASHWARYA INFOTECH (1)
 
@@ -344,7 +339,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **77**/100
 
-- [Tax Analyst II](https://haszno.com/hu/allasok/kulso/827395) – India · **77** · 🆕
+- [Tax Analyst II](https://haszno.com/hu/allasok/kulso/827395) – India · **77**
 - [Benefits Administration Services Associate IV](https://haszno.com/hu/allasok/kulso/808149) – India · **77**
 
 ## Connect Career (1)
@@ -387,9 +382,9 @@ Haszno Score: **73**/100
 
 ## Customertimes (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [JR-235315 Data Engineer Junior/Middle](https://haszno.com/hu/allasok/kulso/771708) – India · **80**
+- [JR-235315 Data Engineer Junior/Middle](https://haszno.com/hu/allasok/kulso/771708) – India · **75**
 
 ## Cytel (1)
 
@@ -494,7 +489,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **78**/100
 
-- [R&amp;D Engineer, Mechanical Design](https://haszno.com/hu/allasok/kulso/827433) – India · **78** · 🆕
+- [R&amp;D Engineer, Mechanical Design](https://haszno.com/hu/allasok/kulso/827433) – India · **78**
 
 ## ePlus inc. (1)
 
@@ -574,13 +569,12 @@ Haszno Score: **65**/100
 
 - [MLOps Engineer – L3](https://haszno.com/hu/allasok/kulso/643308) – India · **65**
 
-## Fortive (3)
+## Fortive (2)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
 - [Senior Salesforce Engineer](https://haszno.com/hu/allasok/kulso/802607) – India · **77**
 - [Software Engineering P17](https://haszno.com/hu/allasok/kulso/798500) – India · **77**
-- [Senior AI / ML Engineer](https://haszno.com/hu/allasok/kulso/631173) – India · **70**
 
 ## Fortrea (2)
 
@@ -962,7 +956,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **68**/100
 
-- [Sr. Interoperability &amp; Integration Solutions Advisor](https://haszno.com/hu/allasok/kulso/827446) – India · **73** · 🆕
+- [Sr. Interoperability &amp; Integration Solutions Advisor](https://haszno.com/hu/allasok/kulso/827446) – India · **73**
 - [Sr. Staff Data Engineer](https://haszno.com/hu/allasok/kulso/684478) – India · **66**
 - [Principal Data Engineer](https://haszno.com/hu/allasok/kulso/684451) – India · **66**
 
@@ -1120,18 +1114,11 @@ Haszno Score: **71**/100
 
 - [GCP Cloud Administrator](https://haszno.com/hu/allasok/kulso/680033) – India · **71**
 
-## Red Hat (1)
+## Redhat (1)
 
 Haszno Score: **70**/100
 
 - [Associate Partner Acceleration Lead](https://haszno.com/hu/allasok/kulso/757691) – India · **70**
-
-## Refold AI (2)
-
-Haszno Score: **68**/100
-
-- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/631290) – India · **68**
-- [Strategic Finance Associate](https://haszno.com/hu/allasok/kulso/631264) – India · **68**
 
 ## Rezifi (14)
 
@@ -1320,11 +1307,11 @@ Haszno Score: **70**/100
 
 ## Syneos Health India Private Limited (5)
 
-Haszno Score: **85**/100
+Haszno Score: **84**/100
 
 - [Senior Medical Writer (Abstracts, Manuscripts)](https://haszno.com/hu/allasok/kulso/831904) – India · **88** · 🆕
 - [Senior Statistical Programmer](https://haszno.com/hu/allasok/kulso/783819) – India · **88**
-- [Biostatistician- Future Roles (India)](https://haszno.com/hu/allasok/kulso/771718) – India · **88**
+- [Biostatistician- Future Roles (India)](https://haszno.com/hu/allasok/kulso/771718) – India · **83**
 - [Medical Writer I (CTT)](https://haszno.com/hu/allasok/kulso/684561) – India · **81**
 - [Regulatory Consultant](https://haszno.com/hu/allasok/kulso/637998) – India · **81**
 
@@ -1435,12 +1422,6 @@ Haszno Score: **70**/100
 Haszno Score: **75**/100
 
 - [Consultant](https://haszno.com/hu/allasok/kulso/747720) – India · **75**
-
-## Verint (1)
-
-Haszno Score: **68**/100
-
-- [Sr. Product Manager](https://haszno.com/hu/allasok/kulso/631338) – India · **68**
 
 ## Vertex Inc. (1)
 

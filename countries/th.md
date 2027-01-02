@@ -1,14 +1,13 @@
 # Thailand – Thaiföld
 
-32 open jobs · 15 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
+32 open jobs · 15 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Project Manager Digital - German speaking (m/w/x \| Bangkok / Remote)](https://haszno.com/hu/allasok/kulso/836289) – Useware Systems GmbH – Thailand · **78** · 🆕
 - [Security Project Engineer - Data Centres](https://haszno.com/hu/allasok/kulso/831845) – JLL – Thailand · **77** · 🆕
-- [Lead Engineer (Thailand)](https://haszno.com/hu/allasok/kulso/828998) – Bjak – Thailand · remote · **76** · 🆕
 
 ## AIA Thailand (1)
 
@@ -28,7 +27,7 @@ Haszno Score: **76**/100
 
 - [Chief of Staff](https://haszno.com/hu/allasok/kulso/829041) – Thailand · remote · **76**
 - [CEO Office - AI Neobank App](https://haszno.com/hu/allasok/kulso/829038) – Thailand · remote · **78**
-- [Lead Engineer (Thailand)](https://haszno.com/hu/allasok/kulso/828998) – Thailand · remote · **76** · 🆕
+- [Lead Engineer (Thailand)](https://haszno.com/hu/allasok/kulso/828998) – Thailand · remote · **76**
 - [Product Lead - AI Investing](https://haszno.com/hu/allasok/kulso/822711) – Thailand · **80**
 - [Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822698) – Thailand · **80**
 - [Technical Lead](https://haszno.com/hu/allasok/kulso/822611) – Thailand · **80**
@@ -58,9 +57,9 @@ Haszno Score: **70**/100
 
 ## GE Vernova (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Field Engineer Intern](https://haszno.com/hu/allasok/kulso/771749) – Thailand · **80**
+- [Field Engineer Intern](https://haszno.com/hu/allasok/kulso/771749) – Thailand · **75**
 
 ## GSG Impact (1)
 

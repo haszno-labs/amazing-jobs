@@ -507,9 +507,9 @@ Haszno Score: **75**/100
 
 ## University of Debrecen (2)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [elnök (magasabb vezető)](https://haszno.com/hu/allasok/kulso/754813) – Debrecen · **80**
+- [elnök (magasabb vezető)](https://haszno.com/hu/allasok/kulso/754813) – Debrecen · **75**
 - [ápoló](https://haszno.com/hu/allasok/kulso/622143) – Debrecen · **75**
 
 ## Univill Trade Kft. (1)

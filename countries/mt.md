@@ -1,14 +1,14 @@
 # Malta – Málta
 
-6 open jobs · 5 companies · Haszno Score 71/100
+6 open jobs · 5 companies · Haszno Score 70/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## APS Bank plc (2)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
-- [APS.102.26 - Digital Support Analyst](https://haszno.com/hu/allasok/kulso/771700) – Malta · **83**
+- [APS.102.26 - Digital Support Analyst](https://haszno.com/hu/allasok/kulso/771700) – Malta · **78**
 - [APS.43.25 - Senior Data Developer](https://haszno.com/hu/allasok/kulso/602888) – Malta · **81**
 
 ## OKX (1)

@@ -1,6 +1,6 @@
 # Pakistan – Pakisztán
 
-33 open jobs · 21 companies · Haszno Score 71/100 · 🆕 5 new in 24 h
+32 open jobs · 21 companies · Haszno Score 70/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -128,14 +128,13 @@ Haszno Score: **65**/100
 
 - [Telemedicine Associate Doctor (MBBS) - Remote](https://haszno.com/hu/allasok/kulso/666478) – Pakistan · **65**
 
-## Motive (4)
+## Motive (3)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
-- [Support Account Manager](https://haszno.com/hu/allasok/kulso/767321) – Pakistan · **77**
+- [Support Account Manager](https://haszno.com/hu/allasok/kulso/767321) – Pakistan · **72**
 - [Implementation Consultant](https://haszno.com/hu/allasok/kulso/747598) – Pakistan · **72**
 - [Risk Analyst I](https://haszno.com/hu/allasok/kulso/643357) – Pakistan · **70**
-- [Financial Product Specialist II (ENT)](https://haszno.com/hu/allasok/kulso/631299) – Pakistan · **70**
 
 ## Remington Pharma (2)
 

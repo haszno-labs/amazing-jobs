@@ -1,10 +1,10 @@
 # Romania – Románia
 
-1,804 open jobs · 523 companies · Haszno Score 73/100 · 🆕 16 new in 24 h
+1,804 open jobs · 523 companies · Haszno Score 73/100 · 🆕 15 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
 
 - [Sales Development Representative, Channel](https://haszno.com/hu/allasok/kulso/835488) – Veeam – București · **78** · 🆕
 - [Team Leader, Sales Development, UK&amp;I](https://haszno.com/hu/allasok/kulso/835489) – Veeam – București · **80** · 🆕
@@ -21,7 +21,6 @@
 - [Invoice Resolution Analyst - Indirect Procurement](https://haszno.com/hu/allasok/kulso/835500) – Celestica – Oradea · **78** · 🆕
 - [Stivuitorist senior](https://haszno.com/hu/allasok/kulso/835501) – DRÄXLMAIER Group – Satu Mare (Satu Mare) · **76** · 🆕
 - [Senior Endpoint Management Engineer](https://haszno.com/hu/allasok/kulso/831867) – SAP Fioneer – Romania · **75** · 🆕
-- [Asistent/a medicina veterinara](https://haszno.com/hu/allasok/kulso/826981) – SACHE VET S.R.L. – Tărtășești · **67** · 🆕
 
 ## 2D BARCODE SOLUTIONS SRL (1)
 
@@ -3482,7 +3481,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **67**/100
 
-- [Asistent/a medicina veterinara](https://haszno.com/hu/allasok/kulso/826981) – Tărtășești · **67** · 🆕
+- [Asistent/a medicina veterinara](https://haszno.com/hu/allasok/kulso/826981) – Tărtășești · **67**
 
 ## SAMCOM MEAT S.R.L. (7)
 

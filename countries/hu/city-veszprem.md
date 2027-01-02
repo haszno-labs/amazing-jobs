@@ -1,13 +1,12 @@
 # Veszprém · Hungary – Magyarország
 
-46 open jobs · 35 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
+46 open jobs · 35 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Külkereskedelmi asszisztens](https://haszno.com/hu/allasok/kulso/832657) – Bakony Ipari Keramia Kft. – Veszprém · **78** · 🆕
-- [Patikalátogató (Fejér/Somogy/Veszprém/Pest vármegyék)](https://haszno.com/hu/allasok/kulso/832606) – Krka Magyarország Kft. – Veszprém · **70** · 🆕
 
 ## AmRest Holdings SE (1)
 
@@ -110,7 +109,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **70**/100
 
-- [Patikalátogató (Fejér/Somogy/Veszprém/Pest vármegyék)](https://haszno.com/hu/allasok/kulso/832606) – Veszprém · **70** · 🆕
+- [Patikalátogató (Fejér/Somogy/Veszprém/Pest vármegyék)](https://haszno.com/hu/allasok/kulso/832606) – Veszprém · **70**
 
 ## Lidl (1)
 

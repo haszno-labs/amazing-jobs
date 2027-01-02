@@ -1,6 +1,6 @@
 # Construction – Építőipar · Hungary – Magyarország
 
-300 open jobs · 205 companies · Haszno Score 77/100 · 🆕 22 new in 24 h
+300 open jobs · 205 companies · Haszno Score 76/100 · 🆕 22 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -167,7 +167,7 @@ Haszno Score: **89**/100
 - [Villamos karbantartó technikus \| Electrical Maintenance Technician](https://haszno.com/hu/allasok/kulso/599213) – Miskolc · **88**
 - [Karbantartási specialista / McP - kéziszerszám gyár/](https://haszno.com/hu/allasok/kulso/599209) – Miskolc · **88**
 - [Sorépítő gyakornok/ McP - kéziszerszám gyár/](https://haszno.com/hu/allasok/kulso/599198) – Miskolc · **88**
-- [Karbantartási csoportvezető \| Maintenance Group Leader](https://haszno.com/hu/allasok/kulso/599197) – Maklár · **92**
+- [Karbantartási csoportvezető \| Maintenance Group Leader](https://haszno.com/hu/allasok/kulso/599197) – Maklár · **88**
 - [Villamos célgépépítő technikus /McP - kéziszerszám gyár/](https://haszno.com/hu/allasok/kulso/599194) – Miskolc · **90**
 - [V&amp;V Test Manager – Validation Lead / Test Architect](https://haszno.com/hu/allasok/kulso/599179) – Budapest · **92**
 
@@ -655,9 +655,9 @@ Haszno Score: **79**/100
 
 ## Kv Cad Kft. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **62**/100
 
-- [Épületgépész mérnök / konstruktőr](https://haszno.com/hu/allasok/kulso/532522) – Hungary · **65**
+- [Épületgépész mérnök / konstruktőr](https://haszno.com/hu/allasok/kulso/532522) – Hungary · **62**
 
 ## Kvv Zrt. (2)
 
@@ -954,10 +954,10 @@ Haszno Score: **73**/100
 
 ## Processhunt Kft. (2)
 
-Haszno Score: **87**/100
+Haszno Score: **85**/100
 
 - [Karbantartási csoportvezető](https://haszno.com/hu/allasok/kulso/739197) – Pest · **86**
-- [Karbantartási csoportvezető](https://haszno.com/hu/allasok/kulso/709976) – Budapest · **88**
+- [Karbantartási csoportvezető](https://haszno.com/hu/allasok/kulso/709976) – Budapest · **83**
 
 ## Prodiák Iskolaszövetkezet (1)
 

@@ -1079,9 +1079,9 @@ Haszno Score: **62**/100
 
 ## SIKO KÚPEĽNE a. s. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [Odborný skladník 1400-1600 EUR Nitra](https://haszno.com/hu/allasok/kulso/581884) – Nitra · **71**
+- [Odborný skladník 1400-1600 EUR Nitra](https://haszno.com/hu/allasok/kulso/581884) – Nitra · **66**
 
 ## Slovak Telekom, a.s. (1)
 

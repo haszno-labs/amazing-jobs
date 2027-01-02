@@ -163,9 +163,9 @@ Haszno Score: **82**/100
 
 ## Bat Pecsi Dohanygyar Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Fenntarthatósági fejlesztési vezető](https://haszno.com/hu/allasok/kulso/740977) – Pécs · **73**
+- [Fenntarthatósági fejlesztési vezető](https://haszno.com/hu/allasok/kulso/740977) – Pécs · **71**
 
 ## BAUHAUS SZAKÁRUHÁZAK Kereskedelmi Bt. (1)
 
@@ -1166,9 +1166,9 @@ Haszno Score: **77**/100
 
 ## Kyndryl (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [Vulnerability Management Services (VMS) analyst](https://haszno.com/hu/allasok/kulso/771881) – Budapest · remote · **71**
+- [Vulnerability Management Services (VMS) analyst](https://haszno.com/hu/allasok/kulso/771881) – Budapest · remote · **66**
 
 ## Lajta Duna Építő és Vizszigetelo Kft. (1)
 
@@ -1864,9 +1864,9 @@ Haszno Score: **78**/100
 
 ## Rossmann HU (1)
 
-Haszno Score: **84**/100
+Haszno Score: **79**/100
 
-- [Projektiroda vezető, Informatika](https://haszno.com/hu/allasok/kulso/771846) – Üllő · **84**
+- [Projektiroda vezető, Informatika](https://haszno.com/hu/allasok/kulso/771846) – Üllő · **79**
 
 ## Rossmann Magyarország Kft. (3)
 
@@ -2206,9 +2206,9 @@ Haszno Score: **75**/100
 
 ## University of Debrecen (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [elnök (magasabb vezető)](https://haszno.com/hu/allasok/kulso/754813) – Debrecen · **80**
+- [elnök (magasabb vezető)](https://haszno.com/hu/allasok/kulso/754813) – Debrecen · **75**
 
 ## Valeo (1)
 

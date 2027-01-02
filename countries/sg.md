@@ -1,14 +1,12 @@
 # Singapore – Szingapúr
 
-99 open jobs · 54 companies · Haszno Score 71/100 · 🆕 3 new in 24 h
+99 open jobs · 54 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Sales Manager (Marine, India Market)](https://haszno.com/hu/allasok/kulso/836305) – Talent Titans Pte Ltd – Singapore · **78** · 🆕
-- [Practice Lead / Capability Lead (Modernisation / Cloud / AI Ops) - APAC](https://haszno.com/hu/allasok/kulso/827406) – FPT Asia Pacific Pte Ltd – Singapore · **81** · 🆕
-- [Lead Engineer (Singapore)](https://haszno.com/hu/allasok/kulso/829000) – Bjak – Singapore · remote · **76** · 🆕
 
 ## A\*STAR - Agency for Science, Technology and Research (1)
 
@@ -48,7 +46,7 @@ Haszno Score: **82**/100
 Haszno Score: **75**/100
 
 - [Business Operations Associate](https://haszno.com/hu/allasok/kulso/829039) – Singapore · remote · **76**
-- [Lead Engineer (Singapore)](https://haszno.com/hu/allasok/kulso/829000) – Singapore · remote · **76** · 🆕
+- [Lead Engineer (Singapore)](https://haszno.com/hu/allasok/kulso/829000) – Singapore · remote · **76**
 - [Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822706) – Singapore · **80**
 - [Product Lead - AI Investing](https://haszno.com/hu/allasok/kulso/822683) – Singapore · **80**
 - [Technical Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822621) – Singapore · **80**
@@ -154,7 +152,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **81**/100
 
-- [Practice Lead / Capability Lead (Modernisation / Cloud / AI Ops) - APAC](https://haszno.com/hu/allasok/kulso/827406) – Singapore · **81** · 🆕
+- [Practice Lead / Capability Lead (Modernisation / Cloud / AI Ops) - APAC](https://haszno.com/hu/allasok/kulso/827406) – Singapore · **81**
 - [G03 - Platform Operations Engineer](https://haszno.com/hu/allasok/kulso/802596) – Singapore · **81**
 
 ## GitLab (3)

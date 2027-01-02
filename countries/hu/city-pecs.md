@@ -24,9 +24,9 @@ Haszno Score: **73**/100
 
 ## Bat Pecsi Dohanygyar Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Fenntarthatósági fejlesztési vezető](https://haszno.com/hu/allasok/kulso/740977) – Pécs · **73**
+- [Fenntarthatósági fejlesztési vezető](https://haszno.com/hu/allasok/kulso/740977) – Pécs · **71**
 
 ## Concentrix (9)
 

@@ -22,11 +22,11 @@ Haszno Score: **75**/100
 
 ## Rossmann HU (7)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
 - [Senior IT üzemeltetési szakértő, Informatika](https://haszno.com/hu/allasok/kulso/811581) – Üllő · **84**
 - [Senior IT transzformációs szakértő, Informatika](https://haszno.com/hu/allasok/kulso/783152) – Üllő · **84**
-- [Projektiroda vezető, Informatika](https://haszno.com/hu/allasok/kulso/771846) – Üllő · **84**
+- [Projektiroda vezető, Informatika](https://haszno.com/hu/allasok/kulso/771846) – Üllő · **79**
 - [Infrastruktúra és IT-beszerzés vezető, Informatika](https://haszno.com/hu/allasok/kulso/761059) – Üllő · **84**
 - [CRM vezető, Marketing](https://haszno.com/hu/allasok/kulso/662702) – Üllő · **77**
 - [Kontroller, Pénzügy](https://haszno.com/hu/allasok/kulso/614858) – Üllő · **75**

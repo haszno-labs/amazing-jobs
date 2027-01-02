@@ -1,10 +1,10 @@
 # Canada – Kanada
 
-398 open jobs · 244 companies · Haszno Score 72/100 · 🆕 36 new in 24 h
+394 open jobs · 241 companies · Haszno Score 72/100 · 🆕 34 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (36)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (34)
 
 - [Senior Software Engineer (Conductor)](https://haszno.com/hu/allasok/kulso/840485) – PocketHealth – Canada · **70** · 🆕
 - [Release Train Engineer](https://haszno.com/hu/allasok/kulso/840514) – TJX – Canada · **77** · 🆕
@@ -40,8 +40,6 @@
 - [Développeur Full Stack](https://haszno.com/hu/allasok/kulso/827295) – Harris – Canada · **77** · 🆕
 - [Mandat - Chef(fe) de projet TI principal(e) - Maintenance et chaîne d’approvisio](https://haszno.com/hu/allasok/kulso/827303) – M3C Recrutement Inc. – Canada · **78** · 🆕
 - [Design Specialist II - Interface Configuration, Data Import](https://haszno.com/hu/allasok/kulso/827311) – TELUS – Canada · **73** · 🆕
-- [Cloud Network Engineer](https://haszno.com/hu/allasok/kulso/827388) – Thrive – Canada · **70** · 🆕
-- [Lead AI Back-End Engineer](https://haszno.com/hu/allasok/kulso/827400) – Newfold Digital – Canada · **77** · 🆕
 
 ## 3Y Health (3)
 
@@ -59,12 +57,11 @@ Haszno Score: **66**/100
 - [Digital Marketing Strategist](https://haszno.com/hu/allasok/kulso/689855) – Canada · **66**
 - [Digital Project Manager](https://haszno.com/hu/allasok/kulso/689851) – Canada · **66**
 
-## Aequilibrium (2)
+## Aequilibrium (1)
 
-Haszno Score: **72**/100
+Haszno Score: **75**/100
 
 - [Head of Technology and AI](https://haszno.com/hu/allasok/kulso/831812) – Canada · **75** · 🆕
-- [Senior Technical Recruiter &amp; Talent Partner (Part-Time Contract)](https://haszno.com/hu/allasok/kulso/631284) – Canada · **68**
 
 ## Agiloft (2)
 
@@ -306,12 +303,6 @@ Haszno Score: **63**/100
 Haszno Score: **70**/100
 
 - [QA Practitioner](https://haszno.com/hu/allasok/kulso/802645) – Canada · **70**
-
-## Charter (1)
-
-Haszno Score: **68**/100
-
-- [Senior Business Architect – Digital Health](https://haszno.com/hu/allasok/kulso/631349) – Canada · **68**
 
 ## Chartwell Retirement Residences (1)
 
@@ -724,12 +715,6 @@ Haszno Score: **75**/100
 - [Marketing Mix Modeling Expert](https://haszno.com/hu/allasok/kulso/793618) – Canada · **75**
 - [Forward Deployed Marketing Engineer](https://haszno.com/hu/allasok/kulso/784144) – Canada · **75**
 
-## Indegene Private limited (1)
-
-Haszno Score: **73**/100
-
-- [Medical Information Specialist](https://haszno.com/hu/allasok/kulso/631208) – Canada · **73**
-
 ## Innodata (1)
 
 Haszno Score: **65**/100
@@ -1044,11 +1029,11 @@ Haszno Score: **76**/100
 
 ## Neo Financial (3)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Staff Software Developer](https://haszno.com/hu/allasok/kulso/790405) – Canada · remote · **74**
 - [Technical Product Manager](https://haszno.com/hu/allasok/kulso/790401) – Canada · remote · **76**
-- [Underwriter, Mortgages](https://haszno.com/hu/allasok/kulso/696314) – Canada · remote · **71**
+- [Underwriter, Mortgages](https://haszno.com/hu/allasok/kulso/696314) – Canada · remote · **69**
 
 ## Neo4j (1)
 
@@ -1072,7 +1057,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **79**/100
 
-- [Lead AI Back-End Engineer](https://haszno.com/hu/allasok/kulso/827400) – Canada · **77** · 🆕
+- [Lead AI Back-End Engineer](https://haszno.com/hu/allasok/kulso/827400) – Canada · **77**
 - [Senior Software Engineer - AI](https://haszno.com/hu/allasok/kulso/789103) – Greater Toronto Area, Canada · **80**
 
 ## Newfoundland Capital Corporation Limited (1)
@@ -1128,12 +1113,6 @@ Haszno Score: **66**/100
 Haszno Score: **67**/100
 
 - [Lead AI Developer (AI-Powered Applications)](https://haszno.com/hu/allasok/kulso/749080) – Waterloo, Ontario, Canada · **67**
-
-## OurRitual (1)
-
-Haszno Score: **65**/100
-
-- [Couples Therapist](https://haszno.com/hu/allasok/kulso/631322) – Canada · **65**
 
 ## PerfectServe (1)
 
@@ -1441,7 +1420,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **70**/100
 
-- [Cloud Network Engineer](https://haszno.com/hu/allasok/kulso/827388) – Canada · **70** · 🆕
+- [Cloud Network Engineer](https://haszno.com/hu/allasok/kulso/827388) – Canada · **70**
 
 ## Thumbtack (1)
 

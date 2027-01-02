@@ -179,9 +179,9 @@ Haszno Score: **81**/100
 
 ## ČSOB Finančná skupina (1)
 
-Haszno Score: **74**/100
+Haszno Score: **69**/100
 
-- [Obchodník pre Trnavu - ČSOB Leasing (M/Ž)](https://haszno.com/hu/allasok/kulso/608737) – Trnava · **74**
+- [Obchodník pre Trnavu - ČSOB Leasing (M/Ž)](https://haszno.com/hu/allasok/kulso/608737) – Trnava · **69**
 
 ## CWS Slovensko, s. r. o. (1)
 
@@ -856,9 +856,9 @@ Haszno Score: **79**/100
 
 ## TESCO STORES SR, a.s. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Špecialista/ka predaja TESCO MOBILE pre Tesco Trnava](https://haszno.com/hu/allasok/kulso/556922) – Trnava · **69**
+- [Špecialista/ka predaja TESCO MOBILE pre Tesco Trnava](https://haszno.com/hu/allasok/kulso/556922) – Trnava · **64**
 
 ## TextilEco a. s., organizačná zložka (1)
 

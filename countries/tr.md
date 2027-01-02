@@ -107,10 +107,10 @@ Haszno Score: **68**/100
 
 ## Viatris (2)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
 - [Viatris Representative - CV (Kocaeli)](https://haszno.com/hu/allasok/kulso/777915) – Turkey · **80**
-- [Viatris Representative - CV (Bursa)](https://haszno.com/hu/allasok/kulso/771717) – Turkey · **80**
+- [Viatris Representative - CV (Bursa)](https://haszno.com/hu/allasok/kulso/771717) – Turkey · **75**
 
 ## Welo Global (1)
 

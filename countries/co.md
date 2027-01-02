@@ -1,6 +1,6 @@
 # Colombia – Kolumbia
 
-101 open jobs · 53 companies · Haszno Score 71/100 · 🆕 3 new in 24 h
+98 open jobs · 52 companies · Haszno Score 71/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -23,13 +23,12 @@ Haszno Score: **66**/100
 - [ESPECIALISTA DE SOPORTE CLINICO](https://haszno.com/hu/allasok/kulso/763108) – Colombia · **62**
 - [Strategic Account Manager](https://haszno.com/hu/allasok/kulso/675679) – Colombia · **70**
 
-## Applaudo (3)
+## Applaudo (2)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
 - [Senior Product Manager (Part-Time)](https://haszno.com/hu/allasok/kulso/822579) – Colombia · **77**
 - [Product Coach (Part Time)](https://haszno.com/hu/allasok/kulso/738457) – Colombia · **72**
-- [Data Engineer (GCP / BigQuery)](https://haszno.com/hu/allasok/kulso/631326) – Colombia · **70**
 
 ## Auxis (1)
 
@@ -43,12 +42,11 @@ Haszno Score: **65**/100
 
 - [Auxiliar de Monitoreo de Servicios y Transacciones](https://haszno.com/hu/allasok/kulso/738344) – Colombia · **65**
 
-## Check Point Software (2)
+## Check Point Software (1)
 
-Haszno Score: **74**/100
+Haszno Score: **77**/100
 
 - [Country Manager, North LATAM, Central America, Caribbean](https://haszno.com/hu/allasok/kulso/822697) – Colombia · **77**
-- [Country Manager, North LATAM, Central America, Caribbean](https://haszno.com/hu/allasok/kulso/631278) – Colombia · **70**
 
 ## Codekeeper (1)
 
@@ -257,15 +255,15 @@ Haszno Score: **66**/100
 
 ## Sezzle (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Senior Software Engineer (Colombia)](https://haszno.com/hu/allasok/kulso/767315) – Colombia · **75**
+- [Senior Software Engineer (Colombia)](https://haszno.com/hu/allasok/kulso/767315) – Colombia · **70**
 
 ## Siigo (4)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
-- [Marketing Automation Specialist / Remoto](https://haszno.com/hu/allasok/kulso/771638) – Colombia · **75**
+- [Marketing Automation Specialist / Remoto](https://haszno.com/hu/allasok/kulso/771638) – Colombia · **70**
 - [Analista Junior de Entrenamiento y Contenidos PCD / Remoto](https://haszno.com/hu/allasok/kulso/742932) – Colombia · **70**
 - [Aprendiz de Comunicaciones / Remoto](https://haszno.com/hu/allasok/kulso/742924) – Colombia · **70**
 - [Practicante de Administración y Comunicaciones / Remoto](https://haszno.com/hu/allasok/kulso/666437) – Colombia · **68**
@@ -275,12 +273,6 @@ Haszno Score: **71**/100
 Haszno Score: **63**/100
 
 - [Healthcare Compliance Onboarding Specialist](https://haszno.com/hu/allasok/kulso/684401) – Colombia · **63**
-
-## Stefanini (1)
-
-Haszno Score: **70**/100
-
-- [Analista de Supply Chain SAP](https://haszno.com/hu/allasok/kulso/631249) – Colombia · **70**
 
 ## Structured Agency (1)
 

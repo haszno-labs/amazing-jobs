@@ -1079,9 +1079,9 @@ Haszno Score: **86**/100
 
 ## Pro Futuro Consulting (1)
 
-Haszno Score: **60**/100
+Haszno Score: **63**/100
 
-- [Business Development Manager (Zoho riešenia)](https://haszno.com/hu/allasok/kulso/594876) – Slovakia · remote · **60**
+- [Business Development Manager (Zoho riešenia)](https://haszno.com/hu/allasok/kulso/594876) – Slovakia · remote · **63**
 
 ## Pro HR (1)
 

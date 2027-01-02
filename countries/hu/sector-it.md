@@ -361,9 +361,9 @@ Haszno Score: **76**/100
 
 ## DEPT® (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [Data Engineer Trainee](https://haszno.com/hu/allasok/kulso/602979) – Budapest · **83**
+- [Data Engineer Trainee](https://haszno.com/hu/allasok/kulso/602979) – Budapest · **78**
 
 ## Deutsche Bahn (1)
 
@@ -769,9 +769,9 @@ Haszno Score: **72**/100
 
 ## KOSTAL Group (3)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
-- [SAP SD Specialist](https://haszno.com/hu/allasok/kulso/773090) – Budapest · remote · **81**
+- [SAP SD Specialist](https://haszno.com/hu/allasok/kulso/773090) – Budapest · remote · **76**
 - [Senior IT PLM Master Data Specialist](https://haszno.com/hu/allasok/kulso/717670) – Budapest · remote · **78**
 - [Senior Solution Architect - E-Mobility (m/f/d)](https://haszno.com/hu/allasok/kulso/411927) – Hungary · remote · **78**
 
@@ -886,9 +886,9 @@ Haszno Score: **79**/100
 
 ## Mbh Bank Nyrt. (1)
 
-Haszno Score: **90**/100
+Haszno Score: **85**/100
 
-- [IT stratégiai beszerző](https://haszno.com/hu/allasok/kulso/771856) – Budapest · **90**
+- [IT stratégiai beszerző](https://haszno.com/hu/allasok/kulso/771856) – Budapest · **85**
 
 ## Medicare Zrt. (1)
 
@@ -1043,9 +1043,9 @@ Haszno Score: **73**/100
 
 ## Powerprozesse (2)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
-- [Fullstack-Developer (100% Remote) – Deutsch fließend](https://haszno.com/hu/allasok/kulso/771799) – Budapest · remote · **78**
+- [Fullstack-Developer (100% Remote) – Deutsch fließend](https://haszno.com/hu/allasok/kulso/771799) – Budapest · remote · **73**
 - [Fullstack-Developer (100% Remote)](https://haszno.com/hu/allasok/kulso/771794) – Budapest · remote · **80**
 
 ## Processhunt Kft. (2)

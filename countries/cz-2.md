@@ -1,6 +1,6 @@
 # Czechia – Csehország
 
-7,796 open jobs · 4,613 companies · Haszno Score 67/100
+7,795 open jobs · 4,612 companies · Haszno Score 67/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -8992,12 +8992,6 @@ Haszno Score: **68**/100
 Haszno Score: **56**/100
 
 - [Ostatní uklízeči a pomocníci](https://haszno.com/hu/allasok/kulso/561120) – Czechia · **56**
-
-## Parexel (1)
-
-Haszno Score: **73**/100
-
-- [Clinical Trial Coordinator - FSP](https://haszno.com/hu/allasok/kulso/631182) – Czechia · **73**
 
 ## PARK Milín a.s. (1)
 

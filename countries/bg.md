@@ -1,14 +1,13 @@
 # Bulgaria – Bulgária
 
-956 open jobs · 379 companies · Haszno Score 59/100 · 🆕 3 new in 24 h
+956 open jobs · 379 companies · Haszno Score 59/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Software Engineer - Mobile iOS (Remote Eligible in Bulgaria)](https://haszno.com/hu/allasok/kulso/841999) – Smartsheet – Bulgaria · remote · **80** · 🆕
 - [Principal Harness Engineer](https://haszno.com/hu/allasok/kulso/836407) – FICO – Bulgaria · **77** · 🆕
-- [Legal Counsel (UK&amp;I Transactions)](https://haszno.com/hu/allasok/kulso/827437) – DXC Technology – Bulgaria · **77** · 🆕
 
 ## 55 СУ ПЕТКО КАРАВЕЛОВ (1)
 
@@ -139,7 +138,7 @@ Haszno Score: **59**/100
 
 Haszno Score: **75**/100
 
-- [Legal Counsel (UK&amp;I Transactions)](https://haszno.com/hu/allasok/kulso/827437) – Bulgaria · **77** · 🆕
+- [Legal Counsel (UK&amp;I Transactions)](https://haszno.com/hu/allasok/kulso/827437) – Bulgaria · **77**
 - [Country Communications Associate Manager with English and French](https://haszno.com/hu/allasok/kulso/760801) – Sofia, Sofia City, Bulgaria · **73**
 
 ## Easttalents - Robert Geisthardt (4)
@@ -1528,7 +1527,7 @@ Haszno Score: **59**/100
 
 ## ИЗИ АСЕТ МЕНИДЖМЪНТ АД (48)
 
-Haszno Score: **54**/100
+Haszno Score: **53**/100
 
 - [КРЕДИТЕН КОНСУЛТАНТ](https://haszno.com/hu/allasok/kulso/792621) – Русе · **56**
 - [КАСИЕР - София, ж.к. Надежда](https://haszno.com/hu/allasok/kulso/781790) – София · **66**
@@ -1536,13 +1535,13 @@ Haszno Score: **54**/100
 - [МЕНИДЖЪР РАЗВИТИЕ](https://haszno.com/hu/allasok/kulso/545926) – Своге · **51**
 - [КАСИЕР](https://haszno.com/hu/allasok/kulso/545925) – Своге · **61**
 - [МЕНИДЖЪР РАЗВИТИЕ](https://haszno.com/hu/allasok/kulso/545727) – Исперих · **51**
-- [РЕГИОНАЛЕН МЕНИДЖЪР](https://haszno.com/hu/allasok/kulso/545726) – Сливен · **51**
-- [РЕГИОНАЛЕН МЕНИДЖЪР](https://haszno.com/hu/allasok/kulso/545725) – Бургас · **51**
-- [РЕГИОНАЛЕН МЕНИДЖЪР](https://haszno.com/hu/allasok/kulso/545724) – Камено · **51**
-- [РЕГИОНАЛЕН МЕНИДЖЪР](https://haszno.com/hu/allasok/kulso/545723) – Стара Загора · **51**
-- [РЕГИОНАЛЕН МЕНИДЖЪР](https://haszno.com/hu/allasok/kulso/545546) – Поморие · **51**
-- [РЕГИОНАЛЕН МЕНИДЖЪР](https://haszno.com/hu/allasok/kulso/545545) – Казанлък · **51**
-- [РЕГИОНАЛЕН МЕНИДЖЪР](https://haszno.com/hu/allasok/kulso/545543) – Карлово · **51**
+- [РЕГИОНАЛЕН МЕНИДЖЪР](https://haszno.com/hu/allasok/kulso/545726) – Сливен · **46**
+- [РЕГИОНАЛЕН МЕНИДЖЪР](https://haszno.com/hu/allasok/kulso/545725) – Бургас · **46**
+- [РЕГИОНАЛЕН МЕНИДЖЪР](https://haszno.com/hu/allasok/kulso/545724) – Камено · **46**
+- [РЕГИОНАЛЕН МЕНИДЖЪР](https://haszno.com/hu/allasok/kulso/545723) – Стара Загора · **46**
+- [РЕГИОНАЛЕН МЕНИДЖЪР](https://haszno.com/hu/allasok/kulso/545546) – Поморие · **46**
+- [РЕГИОНАЛЕН МЕНИДЖЪР](https://haszno.com/hu/allasok/kulso/545545) – Казанлък · **46**
+- [РЕГИОНАЛЕН МЕНИДЖЪР](https://haszno.com/hu/allasok/kulso/545543) – Карлово · **46**
 - [РЕГИОНАЛЕН МЕНИДЖЪР](https://haszno.com/hu/allasok/kulso/545542) – Ямбол · **51**
 - [КРЕДИТЕН КОНСУЛТАНТ](https://haszno.com/hu/allasok/kulso/545538) – София · **51**
 - [МЕНИДЖЪР РАЗВИТИЕ](https://haszno.com/hu/allasok/kulso/545537) – София · **51**
@@ -1827,9 +1826,9 @@ Haszno Score: **59**/100
 
 ## Лорес ЕООД (1)
 
-Haszno Score: **59**/100
+Haszno Score: **54**/100
 
-- [Хигиенист/ка за офис 06\:00-12\:00](https://haszno.com/hu/allasok/kulso/606173) – София · **59**
+- [Хигиенист/ка за офис 06\:00-12\:00](https://haszno.com/hu/allasok/kulso/606173) – София · **54**
 
 ## Лучано Интернешънъл ООД (1)
 

@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,615 open jobs · 1,071 companies · Haszno Score 76/100 · 🆕 35 new in 24 h
+4,610 open jobs · 1,068 companies · Haszno Score 76/100 · 🆕 31 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -707,7 +707,7 @@ Haszno Score: **74**/100
 - [Senior Sales Engineer - Enterprise UK&amp;I](https://haszno.com/hu/allasok/kulso/776550) – United Kingdom · remote · **80**
 - [Senior Sales Engineer - UK](https://haszno.com/hu/allasok/kulso/776549) – United Kingdom · remote · **80**
 - [Staff Engineer - Telematics](https://haszno.com/hu/allasok/kulso/706250) – United Kingdom · remote · **78**
-- [Program Manager, Finance – Order-to-Cash Escalations](https://haszno.com/hu/allasok/kulso/696080) – United Kingdom · remote · **80**
+- [Program Manager, Finance – Order-to-Cash Escalations](https://haszno.com/hu/allasok/kulso/696080) – United Kingdom · remote · **78**
 - [Senior Early Talent &amp; G&amp;A Recruiter](https://haszno.com/hu/allasok/kulso/680147) – United Kingdom · **70**
 - [Senior Sales Engineer - UK](https://haszno.com/hu/allasok/kulso/679994) – United Kingdom · **70**
 - [Senior Sales Engineer - Enterprise UK&amp;I](https://haszno.com/hu/allasok/kulso/679986) – United Kingdom · **70**
@@ -1209,12 +1209,11 @@ Haszno Score: **70**/100
 - [Social Travel Promoter](https://haszno.com/hu/allasok/kulso/662024) – United Kingdom · **70**
 - [Global Itinerary Specialist](https://haszno.com/hu/allasok/kulso/657516) – United Kingdom · **70**
 
-## Swoogo (2)
+## Swoogo (1)
 
-Haszno Score: **70**/100
+Haszno Score: **71**/100
 
 - [Sales Development Representative - EMEA](https://haszno.com/hu/allasok/kulso/665662) – United Kingdom · remote · **71**
-- [Sales Development Representative - EMEA](https://haszno.com/hu/allasok/kulso/631312) – United Kingdom · **68**
 
 ## Sygnia Consulting Ltd. (3)
 
@@ -1371,12 +1370,6 @@ Haszno Score: **72**/100
 - [Power BI developer (Manchester)](https://haszno.com/hu/allasok/kulso/554826) – Manchester · **71**
 - [Data engineer (Fabric) Birmingham](https://haszno.com/hu/allasok/kulso/554816) – Birmingham · **67**
 
-## Terac (1)
-
-Haszno Score: **70**/100
-
-- [Power Grid Operators\: Review A Fictional Texas Grid Scenario](https://haszno.com/hu/allasok/kulso/631241) – United Kingdom · **70**
-
 ## Terry Parris Associates Ltd (1)
 
 Haszno Score: **81**/100
@@ -1476,12 +1469,6 @@ Haszno Score: **75**/100
 
 - [Graduate opportunity in sports industry - Product &amp; Licensing Executive](https://haszno.com/hu/allasok/kulso/620103) – Dunstable · **74**
 - [Graduate Marketing Executive](https://haszno.com/hu/allasok/kulso/617422) – Northamptonshire · **76**
-
-## The Growth Foundation (1)
-
-Haszno Score: **65**/100
-
-- [Lead Creative Strategist](https://haszno.com/hu/allasok/kulso/631186) – United Kingdom · **65**
 
 ## The Hex Group (2)
 
@@ -2389,10 +2376,10 @@ Haszno Score: **72**/100
 
 ## Wolseley (3)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Technical Sales Assistant](https://haszno.com/hu/allasok/kulso/616494) – Derby · **69**
-- [Driver LCV B](https://haszno.com/hu/allasok/kulso/608658) – Milton Keynes · **74**
+- [Driver LCV B](https://haszno.com/hu/allasok/kulso/608658) – Milton Keynes · **69**
 - [Sales Assistant](https://haszno.com/hu/allasok/kulso/608650) – Southend-on-Sea · **71**
 
 ## Womens Aid (1)

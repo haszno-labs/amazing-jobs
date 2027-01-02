@@ -1,18 +1,16 @@
 # China – Kína
 
-109 open jobs · 56 companies · Haszno Score 72/100 · 🆕 7 new in 24 h
+107 open jobs · 55 companies · Haszno Score 72/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [Technical Product Manager - AI Neobank](https://haszno.com/hu/allasok/kulso/840477) – Bjak – China · **80** · 🆕
 - [CEO - AI Neobank](https://haszno.com/hu/allasok/kulso/840544) – Bjak – China · **80** · 🆕
 - [District Manager](https://haszno.com/hu/allasok/kulso/836313) – AbbVie – China · **77** · 🆕
 - [Content Manager](https://haszno.com/hu/allasok/kulso/831833) – VT Markets – China · **70** · 🆕
 - [Senior MSL (Home Office, CN)](https://haszno.com/hu/allasok/kulso/827318) – Grifols – China · **73** · 🆕
-- [Lead Engineer (China)](https://haszno.com/hu/allasok/kulso/828999) – Bjak – China · remote · **76** · 🆕
-- [Gas Power China Resource Manager](https://haszno.com/hu/allasok/kulso/827421) – GE Vernova – China · **80** · 🆕
 
 ## ABB (1)
 
@@ -20,12 +18,11 @@ Haszno Score: **72**/100
 
 - [Sales Specialist](https://haszno.com/hu/allasok/kulso/747605) – China · **72**
 
-## Abbott (2)
+## Abbott (1)
 
-Haszno Score: **74**/100
+Haszno Score: **77**/100
 
 - [Sr. Technical Service Specialist](https://haszno.com/hu/allasok/kulso/793673) – China · **77**
-- [District Manager - Pharmacy](https://haszno.com/hu/allasok/kulso/631345) – China · **70**
 
 ## AbbVie (5)
 
@@ -105,7 +102,7 @@ Haszno Score: **75**/100
 - [Chief of Staff - AI Neobank App](https://haszno.com/hu/allasok/kulso/829040) – China · remote · **76**
 - [Special Officer](https://haszno.com/hu/allasok/kulso/829037) – China · remote · **76**
 - [Lead Engineer - Wealth Management Apps](https://haszno.com/hu/allasok/kulso/829018) – China · remote · **76**
-- [Lead Engineer (China)](https://haszno.com/hu/allasok/kulso/828999) – China · remote · **76** · 🆕
+- [Lead Engineer (China)](https://haszno.com/hu/allasok/kulso/828999) – China · remote · **76**
 - [Technical Product Manager - AI Finance](https://haszno.com/hu/allasok/kulso/822696) – China · **80**
 - [Product Manager - AI Finance](https://haszno.com/hu/allasok/kulso/822682) – China · **80**
 - [Product Engineer - AI Investing](https://haszno.com/hu/allasok/kulso/822664) – China · **80**
@@ -140,9 +137,9 @@ Haszno Score: **70**/100
 
 ## Bracco (1)
 
-Haszno Score: **60**/100
+Haszno Score: **55**/100
 
-- [STRAGTEGIC KEY ACCOUNT MANAGER](https://haszno.com/hu/allasok/kulso/771721) – China · **60**
+- [STRAGTEGIC KEY ACCOUNT MANAGER](https://haszno.com/hu/allasok/kulso/771721) – China · **55**
 
 ## Canonical (1)
 
@@ -241,7 +238,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **80**/100
 
-- [Gas Power China Resource Manager](https://haszno.com/hu/allasok/kulso/827421) – China · **80** · 🆕
+- [Gas Power China Resource Manager](https://haszno.com/hu/allasok/kulso/827421) – China · **80**
 - [Lead Supplier Quality Engineer – Small Parts and Raw Materials](https://haszno.com/hu/allasok/kulso/782902) – China · **80**
 
 ## Gilead Sciences (1)
@@ -298,12 +295,6 @@ Haszno Score: **71**/100
 Haszno Score: **69**/100
 
 - [西门子数字化工业集团 Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/687504) – Chengdu, Sichuan, China · **69**
-
-## STEMCELL Technologies Inc. (1)
-
-Haszno Score: **73**/100
-
-- [Account Manager](https://haszno.com/hu/allasok/kulso/631265) – China · **73**
 
 ## Syneos Health India Private Limited (2)
 

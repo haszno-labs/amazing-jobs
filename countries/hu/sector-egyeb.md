@@ -396,7 +396,7 @@ Haszno Score: **76**/100
 
 - [Gépkiszolgáló](https://haszno.com/hu/allasok/kulso/687687) – Miskolc · **76**
 
-## Kardex (1)
+## KARDEX (1)
 
 Haszno Score: **70**/100
 

@@ -1,6 +1,6 @@
 # South Korea – Dél-Korea
 
-40 open jobs · 21 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
+35 open jobs · 21 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -22,9 +22,9 @@ Haszno Score: **69**/100
 
 - [Generative AI Systems Developer](https://haszno.com/hu/allasok/kulso/815579) – Seoul, South Korea · **69**
 
-## Bjak (14)
+## Bjak (9)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
 - [Technical Product Manager - AI Investing](https://haszno.com/hu/allasok/kulso/840566) – South Korea · **80** · 🆕
 - [Technical Product Manager - AI Neobank](https://haszno.com/hu/allasok/kulso/840517) – South Korea · **80** · 🆕
@@ -35,11 +35,6 @@ Haszno Score: **76**/100
 - [Product Owner, Technical - AI Finance](https://haszno.com/hu/allasok/kulso/822604) – South Korea · **80**
 - [Product Manager - AI Investing](https://haszno.com/hu/allasok/kulso/822532) – South Korea · **80**
 - [Mobile UI Designer](https://haszno.com/hu/allasok/kulso/684014) – South Korea · remote · **69**
-- [Engineering Manager](https://haszno.com/hu/allasok/kulso/631337) – South Korea · **73**
-- [Lead Engineer - AI Payments App](https://haszno.com/hu/allasok/kulso/631333) – South Korea · **73**
-- [Lead Engineer - Wealth Management App](https://haszno.com/hu/allasok/kulso/631330) – South Korea · **73**
-- [Lead Engineer - AI-Native Email App](https://haszno.com/hu/allasok/kulso/631289) – South Korea · **73**
-- [Engineering Manager - Stock Trading App](https://haszno.com/hu/allasok/kulso/631266) – South Korea · **73**
 
 ## Blendbee Executive Search &amp; Talent Development (1)
 

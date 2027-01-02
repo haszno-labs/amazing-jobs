@@ -1,14 +1,13 @@
 # Malaysia – Malajzia
 
-30 open jobs · 22 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
+29 open jobs · 22 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Technical Manager (Kuala Lumpur, Malaysia)](https://haszno.com/hu/allasok/kulso/842236) – Ajax Systems – Malaysia · remote · **82** · 🆕
 - [Customer Success Manager - SEA (Malaysia)](https://haszno.com/hu/allasok/kulso/836398) – Uplift People Consulting – Malaysia · **73** · 🆕
-- [Application Architect](https://haszno.com/hu/allasok/kulso/827386) – Vectra Search Pte. Ltd. – Malaysia · **78** · 🆕
 
 ## Ajax Systems (1)
 
@@ -28,9 +27,9 @@ Haszno Score: **84**/100
 
 - [Customer Service Representative (Arabic &amp; English)](https://haszno.com/hu/allasok/kulso/766374) – Malaysia · remote · **84**
 
-## Bjak (8)
+## Bjak (7)
 
-Haszno Score: **79**/100
+Haszno Score: **80**/100
 
 - [Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822668) – Malaysia · **80**
 - [Technical Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822646) – Malaysia · **80**
@@ -39,7 +38,6 @@ Haszno Score: **79**/100
 - [Technical Lead](https://haszno.com/hu/allasok/kulso/822576) – Malaysia · **80**
 - [Technical Product Lead - AI Investing](https://haszno.com/hu/allasok/kulso/822568) – Malaysia · **80**
 - [Technical Product Manager](https://haszno.com/hu/allasok/kulso/822547) – Malaysia · **80**
-- [Creative Brand Strategist](https://haszno.com/hu/allasok/kulso/631203) – Malaysia · **73**
 
 ## CoinGecko (1)
 
@@ -73,9 +71,9 @@ Haszno Score: **65**/100
 
 ## Jonas Software (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Senior Manager, Security Engineering and Operations](https://haszno.com/hu/allasok/kulso/771733) – Malaysia · **80**
+- [Senior Manager, Security Engineering and Operations](https://haszno.com/hu/allasok/kulso/771733) – Malaysia · **75**
 
 ## Lyra Health (1)
 
@@ -136,7 +134,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **78**/100
 
-- [Application Architect](https://haszno.com/hu/allasok/kulso/827386) – Malaysia · **78** · 🆕
+- [Application Architect](https://haszno.com/hu/allasok/kulso/827386) – Malaysia · **78**
 
 ## Welo Global (1)
 

@@ -1,15 +1,14 @@
 # Vietnam – Vietnám
 
-26 open jobs · 16 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
+26 open jobs · 16 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Korean Consecutive Interpreter](https://haszno.com/hu/allasok/kulso/836261) – Reviver Global – Vietnam · **73** · 🆕
 - [UX Designer (HCMC)](https://haszno.com/hu/allasok/kulso/831828) – Second Talent – Vietnam · **70** · 🆕
 - [Experienced Hmong Interpreter](https://haszno.com/hu/allasok/kulso/831871) – AsiaLocalize – Vietnam · **77** · 🆕
-- [Lead Engineer (Vietnam)](https://haszno.com/hu/allasok/kulso/828997) – Bjak – Vietnam · remote · **76** · 🆕
 
 ## Aghanim (1)
 
@@ -46,7 +45,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **76**/100
 
-- [Lead Engineer (Vietnam)](https://haszno.com/hu/allasok/kulso/828997) – Vietnam · remote · **76** · 🆕
+- [Lead Engineer (Vietnam)](https://haszno.com/hu/allasok/kulso/828997) – Vietnam · remote · **76**
 - [Engineering Lead](https://haszno.com/hu/allasok/kulso/822680) – Vietnam · **80**
 - [Product Engineer - AI Finance](https://haszno.com/hu/allasok/kulso/822656) – Vietnam · **80**
 - [Product Lead - AI Finance](https://haszno.com/hu/allasok/kulso/822645) – Vietnam · **80**

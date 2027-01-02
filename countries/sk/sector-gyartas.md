@@ -498,10 +498,10 @@ Haszno Score: **60**/100
 
 ## Generali Poisťovňa, pobočka poisťovne z iného členského štátu (2)
 
-Haszno Score: **59**/100
+Haszno Score: **56**/100
 
 - [OPERÁTOR/KA KONTAKTNÉHO CENTRA](https://haszno.com/hu/allasok/kulso/774107) – Bratislavský kraj · **56**
-- [Operátor/ka kontaktného centra](https://haszno.com/hu/allasok/kulso/566017) – Bratislavský kraj · **61**
+- [Operátor/ka kontaktného centra](https://haszno.com/hu/allasok/kulso/566017) – Bratislavský kraj · **56**
 
 ## GERGONNE SLOVENSKO s.r.o. (1)
 

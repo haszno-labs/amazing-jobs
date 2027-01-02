@@ -1276,9 +1276,9 @@ Haszno Score: **67**/100
 
 ## Powerprozesse (2)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Vertriebsmitarbeiter/in im Innendienst (m/w/d) – 100% Remote](https://haszno.com/hu/allasok/kulso/771797) – Budapest · remote · **76**
+- [Vertriebsmitarbeiter/in im Innendienst (m/w/d) – 100% Remote](https://haszno.com/hu/allasok/kulso/771797) – Budapest · remote · **71**
 - [Vertriebsassistenz (m/w/d) – 100% Remote](https://haszno.com/hu/allasok/kulso/771796) – Budapest · remote · **76**
 
 ## Predor Systems Kft. (1)
@@ -1316,9 +1316,9 @@ Haszno Score: **73**/100
 
 ## Pro Futuro Consulting (1)
 
-Haszno Score: **65**/100
+Haszno Score: **68**/100
 
-- [Telesales Hungary](https://haszno.com/hu/allasok/kulso/256395) – Hungary · remote · **65**
+- [Telesales Hungary](https://haszno.com/hu/allasok/kulso/256395) – Hungary · remote · **68**
 
 ## Procter &amp; Gamble (1)
 

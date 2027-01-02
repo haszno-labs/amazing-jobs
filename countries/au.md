@@ -1,16 +1,15 @@
 # Australia – Ausztrália
 
-111 open jobs · 61 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
+110 open jobs · 60 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [Technical Product Manager - AI Investing](https://haszno.com/hu/allasok/kulso/840476) – Bjak – Australia · **80** · 🆕
 - [VIP &amp; Institutional Sales](https://haszno.com/hu/allasok/kulso/842235) – Binance – Australia · remote · **80** · 🆕
 - [Sales Development Representative - Australia](https://haszno.com/hu/allasok/kulso/836314) – MATTR – Australia · **70** · 🆕
 - [Become a Vendor](https://haszno.com/hu/allasok/kulso/836343) – clockOn.io – Australia · **70** · 🆕
-- [Executive Assistant](https://haszno.com/hu/allasok/kulso/828986) – Ping Identity – Australia · remote · **78** · 🆕
 
 ## ActiveCampaign (1)
 
@@ -280,12 +279,6 @@ Haszno Score: **70**/100
 
 - [Project Engineer – Electrical](https://haszno.com/hu/allasok/kulso/802570) – Australia · **70**
 
-## LINC Education (1)
-
-Haszno Score: **68**/100
-
-- [Nursing Informatics- Online Facilitation](https://haszno.com/hu/allasok/kulso/631195) – Australia · **68**
-
 ## MATTR (1)
 
 Haszno Score: **70**/100
@@ -327,7 +320,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **78**/100
 
-- [Executive Assistant](https://haszno.com/hu/allasok/kulso/828986) – Australia · remote · **78** · 🆕
+- [Executive Assistant](https://haszno.com/hu/allasok/kulso/828986) – Australia · remote · **78**
 
 ## Pont3 Pty Ltd (1)
 

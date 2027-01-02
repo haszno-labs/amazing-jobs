@@ -426,7 +426,7 @@ Haszno Score: **78**/100
 
 - [Mid Market Account Executive - Benelux](https://haszno.com/hu/allasok/kulso/840588) – Netherlands · **77** · 🆕
 - [Outbound Account Development Representative - BeNeLux](https://haszno.com/hu/allasok/kulso/824054) – Netherlands · remote · **80**
-- [Mid Market Account Executive - Benelux](https://haszno.com/hu/allasok/kulso/696082) – Netherlands · remote · **78**
+- [Mid Market Account Executive - Benelux](https://haszno.com/hu/allasok/kulso/696082) – Netherlands · remote · **76**
 
 ## Sopra Steria (2)
 

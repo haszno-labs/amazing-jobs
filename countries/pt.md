@@ -1,10 +1,10 @@
 # Portugal – Portugália
 
-79 open jobs · 49 companies · Haszno Score 73/100 · 🆕 10 new in 24 h
+79 open jobs · 49 companies · Haszno Score 73/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
 - [Senior Security Engineer - Cloud Security](https://haszno.com/hu/allasok/kulso/840653) – OutSystems – Portugal · **70** · 🆕
 - [Customer Success Engineer with Portuguese](https://haszno.com/hu/allasok/kulso/840657) – Infotree Global Solutions – Portugal · **73** · 🆕
@@ -15,7 +15,6 @@
 - [Payroll Portugal, Senior Associate (with SAP)](https://haszno.com/hu/allasok/kulso/831807) – Strada – Portugal · **80** · 🆕
 - [Art Producer](https://haszno.com/hu/allasok/kulso/831819) – Pole To Win International – Portugal · **80** · 🆕
 - [Sales Development Representative – UK Market – Remote within Northern Portugal](https://haszno.com/hu/allasok/kulso/827375) – Ayming – Portugal · **70** · 🆕
-- [(fluent Ukrainian) DevOps Engineer (Portugal, remote)](https://haszno.com/hu/allasok/kulso/827396) – SupportYourApp – Portugal · **77** · 🆕
 
 ## act digital (1)
 
@@ -164,9 +163,9 @@ Haszno Score: **70**/100
 
 ## Fusion Consulting (2)
 
-Haszno Score: **74**/100
+Haszno Score: **71**/100
 
-- [IT Project Manager – OT Security in Pharma (m/f/d)](https://haszno.com/hu/allasok/kulso/771770) – Portugal · **77**
+- [IT Project Manager – OT Security in Pharma (m/f/d)](https://haszno.com/hu/allasok/kulso/771770) – Portugal · **72**
 - [Senior MES SME Consultant - German Speaking](https://haszno.com/hu/allasok/kulso/638113) – Portugal · **70**
 
 ## Fyld (1)
@@ -310,7 +309,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **77**/100
 
-- [(fluent Ukrainian) DevOps Engineer (Portugal, remote)](https://haszno.com/hu/allasok/kulso/827396) – Portugal · **77** · 🆕
+- [(fluent Ukrainian) DevOps Engineer (Portugal, remote)](https://haszno.com/hu/allasok/kulso/827396) – Portugal · **77**
 
 ## TAP Air Portugal (4)
 

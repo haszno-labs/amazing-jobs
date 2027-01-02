@@ -69,10 +69,10 @@ Haszno Score: **66**/100
 
 ## Lifted (an Upwork Company) (2)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
 - [Market Associate](https://haszno.com/hu/allasok/kulso/782904) – Greece · **77**
-- [Account Executive – Services (Greece)](https://haszno.com/hu/allasok/kulso/767323) – Greece · **77**
+- [Account Executive – Services (Greece)](https://haszno.com/hu/allasok/kulso/767323) – Greece · **72**
 
 ## Mindrift (3)
 
