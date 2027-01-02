@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-11,000 open jobs · 7,804 companies · Haszno Score 71/100 · 🆕 456 new in 24 h
+10,998 open jobs · 7,804 companies · Haszno Score 71/100 · 🆕 447 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -172,9 +172,9 @@ Haszno Score: **71**/100
 
 - [Agricultural Equipment Operator](https://haszno.com/hu/allasok/kulso/805196) – Itta Bena, MS · **71**
 
-## Deloitte (10)
+## Deloitte (8)
 
-Haszno Score: **73**/100
+Haszno Score: **74**/100
 
 - [Software Engineer II - Full-stack Developer with Anthropic Experience](https://haszno.com/hu/allasok/kulso/819915) – New York, NY · **80**
 - [Agentic AI Engineer, Senior - Anthropic/Claude](https://haszno.com/hu/allasok/kulso/819913) – Los Angeles, CA · **80**
@@ -184,8 +184,6 @@ Haszno Score: **73**/100
 - [Agentic Delivery Software Engineer III](https://haszno.com/hu/allasok/kulso/734651) – Austin, TX · **71**
 - [Agentic Delivery Software Engineer III](https://haszno.com/hu/allasok/kulso/702967) – Los Angeles, CA · **71**
 - [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/659866) – Austin, TX · **73**
-- [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/641206) – New York, NY · **68**
-- [Anthropic Forward Deployed Engineer - GPS](https://haszno.com/hu/allasok/kulso/641201) – Chicago, IL · **68**
 
 ## Delta City Planting Co. (1)
 
@@ -1858,9 +1856,9 @@ Haszno Score: **79**/100
 
 ## Ecolab Inc. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [Manager, Key Accounts Team](https://haszno.com/hu/allasok/kulso/707429) – United States · **83**
+- [Manager, Key Accounts Team](https://haszno.com/hu/allasok/kulso/707429) – United States · **81**
 
 ## Econ One Research, Inc. (1)
 
@@ -2489,7 +2487,7 @@ Haszno Score: **76**/100
 
 ## Ensemble Health Partners (8)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Supervisor, Patient Access &amp; Pre-Access](https://haszno.com/hu/allasok/kulso/836395) – United States · **77** · 🆕
 - [Customer Service Associate Specialist](https://haszno.com/hu/allasok/kulso/831884) – United States · **77**
@@ -2497,7 +2495,7 @@ Haszno Score: **76**/100
 - [Manager, Client Coding Integration](https://haszno.com/hu/allasok/kulso/827387) – United States · **77**
 - [Senior Executive Assistant](https://haszno.com/hu/allasok/kulso/817608) – United States · **77**
 - [Lead Program Manager, HR Compliance](https://haszno.com/hu/allasok/kulso/813062) – United States · **77**
-- [Utilization Review RN](https://haszno.com/hu/allasok/kulso/707436) – United States · **72**
+- [Utilization Review RN](https://haszno.com/hu/allasok/kulso/707436) – United States · **70**
 - [VP, Strategy](https://haszno.com/hu/allasok/kulso/671095) – United States · **70**
 
 ## enterprisedb (1)
@@ -4175,9 +4173,9 @@ Haszno Score: **79**/100
 
 ## Flosum (2)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
-- [VP of Sales, North America](https://haszno.com/hu/allasok/kulso/707440) – United States · **72**
+- [VP of Sales, North America](https://haszno.com/hu/allasok/kulso/707440) – United States · **70**
 - [Vice President of Federal Sales](https://haszno.com/hu/allasok/kulso/671086) – United States · **70**
 
 ## Flowerland Garden Center Of Cleveland, Inc. (4)
@@ -6918,9 +6916,9 @@ Haszno Score: **74**/100
 
 Haszno Score: **76**/100
 
-- [Project Manager](https://haszno.com/hu/allasok/kulso/837870) – United States · remote · **80** · 🆕
-- [Senior Cloud Engineer](https://haszno.com/hu/allasok/kulso/837865) – United States · remote · **78** · 🆕
-- [Senior Power System Engineer – AI Grid Studies](https://haszno.com/hu/allasok/kulso/837862) – United States · remote · **78** · 🆕
+- [Project Manager](https://haszno.com/hu/allasok/kulso/837870) – United States · remote · **80**
+- [Senior Cloud Engineer](https://haszno.com/hu/allasok/kulso/837865) – United States · remote · **78**
+- [Senior Power System Engineer – AI Grid Studies](https://haszno.com/hu/allasok/kulso/837862) – United States · remote · **78**
 - [Technical Solution Analyst](https://haszno.com/hu/allasok/kulso/737430) – United States · remote · **73**
 - [Program Manager, DIGITAL Project](https://haszno.com/hu/allasok/kulso/737427) – United States · remote · **73**
 
@@ -9206,15 +9204,15 @@ Haszno Score: **62**/100
 
 ## Howden Group Holdings (7)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
 - [Sr. Casualty Examiner Construction](https://haszno.com/hu/allasok/kulso/707522) – United States · **68**
-- [Project Manager](https://haszno.com/hu/allasok/kulso/707513) – United States · **70**
-- [Process Design and Governance Specialist](https://haszno.com/hu/allasok/kulso/707470) – United States · **70**
-- [Private Equity &amp; Real Estate Client Manager](https://haszno.com/hu/allasok/kulso/707450) – United States · **70**
-- [Regulatory Operations Business Analyst](https://haszno.com/hu/allasok/kulso/707449) – United States · **70**
-- [Business Services Support Team Leader](https://haszno.com/hu/allasok/kulso/707446) – United States · **70**
-- [US Service Operations Leader](https://haszno.com/hu/allasok/kulso/707445) – United States · **70**
+- [Project Manager](https://haszno.com/hu/allasok/kulso/707513) – United States · **68**
+- [Process Design and Governance Specialist](https://haszno.com/hu/allasok/kulso/707470) – United States · **68**
+- [Private Equity &amp; Real Estate Client Manager](https://haszno.com/hu/allasok/kulso/707450) – United States · **68**
+- [Regulatory Operations Business Analyst](https://haszno.com/hu/allasok/kulso/707449) – United States · **68**
+- [Business Services Support Team Leader](https://haszno.com/hu/allasok/kulso/707446) – United States · **68**
+- [US Service Operations Leader](https://haszno.com/hu/allasok/kulso/707445) – United States · **68**
 
 ## Howell Farming Company, Inc. (1)
 
@@ -9917,9 +9915,9 @@ Haszno Score: **63**/100
 
 ## Infinx (2)
 
-Haszno Score: **67**/100
+Haszno Score: **66**/100
 
-- [Director, Revenue Cycle Management](https://haszno.com/hu/allasok/kulso/707443) – United States · **68**
+- [Director, Revenue Cycle Management](https://haszno.com/hu/allasok/kulso/707443) – United States · **66**
 - [Coding Manager](https://haszno.com/hu/allasok/kulso/697427) – United States · **66**
 
 ## infisical (2)
@@ -12641,3 +12639,15 @@ Haszno Score: **77**/100
 Haszno Score: **67**/100
 
 - [Agricultural Equipment Operator](https://haszno.com/hu/allasok/kulso/699076) – Langdon, ND · **67**
+
+## Kal-Mac Farms (1)
+
+Haszno Score: **71**/100
+
+- [Farm Worker](https://haszno.com/hu/allasok/kulso/774090) – Lake Cormorant, MS · **71**
+
+## Kalir Enterprises Inc (1)
+
+Haszno Score: **74**/100
+
+- [Farmworkers (45-2092)](https://haszno.com/hu/allasok/kulso/701010) – Brockport, NY · **74**

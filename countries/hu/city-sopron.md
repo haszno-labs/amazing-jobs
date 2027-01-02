@@ -24,9 +24,9 @@ Haszno Score: **91**/100
 
 ## Eventus Sopron Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Kútkezelő-Shop eladó](https://haszno.com/hu/allasok/kulso/641772) – Sopron · **73**
+- [Kútkezelő-Shop eladó](https://haszno.com/hu/allasok/kulso/641772) – Sopron · **68**
 
 ## Győri Tankerületi Központ (1)
 

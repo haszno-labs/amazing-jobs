@@ -199,9 +199,9 @@ Haszno Score: **85**/100
 
 ## Pepco Hungary Kft. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **78**/100
 
-- [Eladó-pénztáros (Miskolc)](https://haszno.com/hu/allasok/kulso/276570) – Miskolc · **75**
+- [Eladó-pénztáros (Miskolc)](https://haszno.com/hu/allasok/kulso/276570) – Miskolc · **78**
 
 ## POSTAAUTÓ DUNA ZRT. (1)
 

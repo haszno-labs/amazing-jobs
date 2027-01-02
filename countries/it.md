@@ -2060,9 +2060,9 @@ Haszno Score: **70**/100
 
 ## Deloitte (1)
 
-Haszno Score: **82**/100
+Haszno Score: **77**/100
 
-- [Experienced - AI Developer - NextHub Bari](https://haszno.com/hu/allasok/kulso/780583) – Bari, Apulia, Italy · **82**
+- [Experienced - AI Developer - NextHub Bari](https://haszno.com/hu/allasok/kulso/780583) – Bari, Apulia, Italy · **77**
 
 ## Dinamica Jobs - Agenzia per il Lavoro 7 (1)
 

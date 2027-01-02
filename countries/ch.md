@@ -1,6 +1,6 @@
 # Switzerland – Svájc
 
-260 open jobs · 35 companies · Haszno Score 73/100 · 🆕 9 new in 24 h
+261 open jobs · 35 companies · Haszno Score 73/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -49,13 +49,13 @@ Haszno Score: **74**/100
 
 ## adesso Schweiz AG (5)
 
-Haszno Score: **84**/100
+Haszno Score: **83**/100
 
 - [Software Engineer BSI CRM/CX (all genders)](https://haszno.com/hu/allasok/kulso/819909) – St Gallen, Switzerland · **84**
 - [Fullstack Software Engineer (Java &amp; Spring, Angular) (all genders)](https://haszno.com/hu/allasok/kulso/819908) – Zurich, Switzerland · **84**
 - [Fullstack Software Engineer (Java &amp; Spring, Angular) (all genders)](https://haszno.com/hu/allasok/kulso/793349) – Basel, Switzerland · **84**
 - [Software Engineer BSI CRM/CX (all genders)](https://haszno.com/hu/allasok/kulso/786533) – Basel, Switzerland · **84**
-- [Software Engineer Java (all genders)](https://haszno.com/hu/allasok/kulso/780584) – Basel, Switzerland · **84**
+- [Software Engineer Java (all genders)](https://haszno.com/hu/allasok/kulso/780584) – Basel, Switzerland · **79**
 
 ## ANGEHEUERT (1)
 
@@ -117,10 +117,11 @@ Haszno Score: **78**/100
 
 - [Account Manager Switzerland Remote](https://haszno.com/hu/allasok/kulso/684552) – Switzerland · **78**
 
-## Eth (8)
+## Eth (9)
 
 Haszno Score: **75**/100
 
+- [Collaboration Manager – HPC and AI for Industry](https://haszno.com/hu/allasok/kulso/850951) – Zurich · **75**
 - [Bioinformatician Spatial Transcriptomics and Single-Cell Analysis](https://haszno.com/hu/allasok/kulso/841328) – Zurich · **75**
 - [Doctoral Student in Environmental Bioengineering](https://haszno.com/hu/allasok/kulso/823350) – Zurich · **75**
 - [Observatory Systems Engineer for LIFE Space Mission](https://haszno.com/hu/allasok/kulso/823349) – Zurich · **75**

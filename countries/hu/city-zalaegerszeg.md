@@ -57,15 +57,15 @@ Haszno Score: **75**/100
 
 ## Horvath Jozsef (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Online marketinges munkatárs](https://haszno.com/hu/allasok/kulso/650709) – Zalaegerszeg · **70**
+- [Online marketinges munkatárs](https://haszno.com/hu/allasok/kulso/650709) – Zalaegerszeg · **65**
 
 ## Inter Cars Hungaria Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Kiszállító munkatárs](https://haszno.com/hu/allasok/kulso/491058) – Zalaegerszeg · **73**
+- [Kiszállító munkatárs](https://haszno.com/hu/allasok/kulso/491058) – Zalaegerszeg · **68**
 
 ## Jobcapital Kft. (1)
 
@@ -94,9 +94,9 @@ Haszno Score: **92**/100
 
 ## Media Markt Magyarország Kft. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [Raktáros (Zalaegerszeg)](https://haszno.com/hu/allasok/kulso/781733) – Zalaegerszeg · **81**
+- [Raktáros (Zalaegerszeg)](https://haszno.com/hu/allasok/kulso/781733) – Zalaegerszeg · **76**
 
 ## POSTAAUTÓ DUNA ZRT. (1)
 
@@ -106,15 +106,15 @@ Haszno Score: **88**/100
 
 ## Rheinmetall (8)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
-- [Rendszerbiztonsági Menedzser](https://haszno.com/hu/allasok/kulso/781738) – Zalaegerszeg · **77**
+- [Rendszerbiztonsági Menedzser](https://haszno.com/hu/allasok/kulso/781738) – Zalaegerszeg · **72**
 - [Felületkezelő](https://haszno.com/hu/allasok/kulso/671751) – Zalaegerszeg · **77**
 - [Ipari burkoló / ragasztó munkatárs](https://haszno.com/hu/allasok/kulso/671744) – Zalaegerszeg · **77**
 - [Szerelő technikus IBN](https://haszno.com/hu/allasok/kulso/650776) – Zalaegerszeg · **70**
-- [Ipari burkoló / ragasztó munkatárs](https://haszno.com/hu/allasok/kulso/641912) – Zalaegerszeg · **75**
+- [Ipari burkoló / ragasztó munkatárs](https://haszno.com/hu/allasok/kulso/641912) – Zalaegerszeg · **70**
 - [Ipari fényező / felület-előkészítő munkatárs](https://haszno.com/hu/allasok/kulso/641911) – Zalaegerszeg · **75**
-- [Preparator](https://haszno.com/hu/allasok/kulso/491051) – Zalaegerszeg · **72**
+- [Preparator](https://haszno.com/hu/allasok/kulso/491051) – Zalaegerszeg · **67**
 - [Safety Compliance Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/341259) – Zalaegerszeg · **72**
 
 ## WHC Diák Iskolaszövetkezet (3)

@@ -1,6 +1,6 @@
 # Szigetszentmiklós · Hungary – Magyarország
 
-17 open jobs · 13 companies · Haszno Score 76/100
+16 open jobs · 12 companies · Haszno Score 77/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -30,9 +30,9 @@ Haszno Score: **62**/100
 
 ## Filtrona Filters Kft. (2)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Senior Production Planner](https://haszno.com/hu/allasok/kulso/741122) – Szigetszentmiklós · **78**
+- [Senior Production Planner](https://haszno.com/hu/allasok/kulso/741122) – Szigetszentmiklós · **83**
 - [Vevői kapcsolattartó](https://haszno.com/hu/allasok/kulso/467468) – Szigetszentmiklós · **73**
 
 ## Kfc (1)
@@ -73,12 +73,6 @@ Haszno Score: **73**/100
 Haszno Score: **69**/100
 
 - [Raktáros-logisztikus](https://haszno.com/hu/allasok/kulso/218778) – Szigetszentmiklós · **69**
-
-## Szigetszentmiklósi Tankerületi Központ (1)
-
-Haszno Score: **65**/100
-
-- [Karbantartó](https://haszno.com/hu/allasok/kulso/595969) – Szigetszentmiklós · **65**
 
 ## TR, part of the Trifast plc group (1)
 

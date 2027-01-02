@@ -131,11 +131,11 @@ Haszno Score: **77**/100
 
 ## Datacom (3)
 
-Haszno Score: **73**/100
+Haszno Score: **69**/100
 
 - [Customer Service Representative](https://haszno.com/hu/allasok/kulso/794287) – Golden Grove, South Australia, Australia · **76**
-- [Director - AI and Product Engineering](https://haszno.com/hu/allasok/kulso/641749) – Brisbane, Queensland, Australia · **71**
-- [Director - AI and Product Engineering](https://haszno.com/hu/allasok/kulso/641748) – Melbourne, Victoria, Australia · **71**
+- [Director - AI and Product Engineering](https://haszno.com/hu/allasok/kulso/641749) – Brisbane, Queensland, Australia · **66**
+- [Director - AI and Product Engineering](https://haszno.com/hu/allasok/kulso/641748) – Melbourne, Victoria, Australia · **66**
 
 ## Deccan AI (2)
 

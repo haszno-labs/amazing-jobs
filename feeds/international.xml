@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/international.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2027-01-02T17:11:23.492Z</updated>
+  <updated>2027-01-02T18:11:24.443Z</updated>
   <entry>
     <title>Engineering Manager - Bank Accounts – Mercury</title>
     <id>https://haszno.com/hu/allasok/kulso/847404</id>
@@ -143,6 +143,14 @@
     <summary>remote · Haszno Score 80/100</summary>
   </entry>
   <entry>
+    <title>Director of Product Design – Kevel</title>
+    <id>https://haszno.com/hu/allasok/kulso/850568</id>
+    <link href="https://haszno.com/hu/allasok/kulso/850568"/>
+    <published>2027-01-01T21:35:16.000Z</published>
+    <updated>2027-01-01T21:35:16.000Z</updated>
+    <summary>remote · Haszno Score 83/100</summary>
+  </entry>
+  <entry>
     <title>Chief Technology Officer (High-Speed Analog) – Analogue Insight</title>
     <id>https://haszno.com/hu/allasok/kulso/848716</id>
     <link href="https://haszno.com/hu/allasok/kulso/848716"/>
@@ -181,6 +189,14 @@
     <published>2027-01-01T19:31:28.000Z</published>
     <updated>2027-01-01T19:31:28.000Z</updated>
     <summary>remote · Haszno Score 79/100</summary>
+  </entry>
+  <entry>
+    <title>Site Reliability Engineer in Network Infrastructure – Nebius</title>
+    <id>https://haszno.com/hu/allasok/kulso/850707</id>
+    <link href="https://haszno.com/hu/allasok/kulso/850707"/>
+    <published>2027-01-01T19:31:26.000Z</published>
+    <updated>2027-01-01T19:31:26.000Z</updated>
+    <summary>remote · Haszno Score 85/100</summary>
   </entry>
   <entry>
     <title>RWE Health Economist Europe (remote, part-time) – P95</title>
@@ -389,21 +405,5 @@
     <published>2027-01-01T03:25:21.000Z</published>
     <updated>2027-01-02T07:11:41.806Z</updated>
     <summary>remote · Haszno Score 80/100</summary>
-  </entry>
-  <entry>
-    <title>Senior Fire Safety Engineer – e-STORAGE</title>
-    <id>https://haszno.com/hu/allasok/kulso/822726</id>
-    <link href="https://haszno.com/hu/allasok/kulso/822726"/>
-    <published>2027-01-01T02:32:57.000Z</published>
-    <updated>2027-01-01T02:32:57.000Z</updated>
-    <summary>remote · Haszno Score 83/100</summary>
-  </entry>
-  <entry>
-    <title>Senior Data Engineer – Keyrock</title>
-    <id>https://haszno.com/hu/allasok/kulso/822727</id>
-    <link href="https://haszno.com/hu/allasok/kulso/822727"/>
-    <published>2027-01-01T02:23:39.000Z</published>
-    <updated>2027-01-01T02:23:39.000Z</updated>
-    <summary>remote · Haszno Score 71/100</summary>
   </entry>
 </feed>

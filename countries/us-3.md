@@ -1,22 +1,10 @@
 # United States – Egyesült Államok
 
-11,000 open jobs · 7,804 companies · Haszno Score 71/100 · 🆕 456 new in 24 h
+10,998 open jobs · 7,804 companies · Haszno Score 71/100 · 🆕 447 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [#–D](us.md) · [D–K](us-2.md) · **K–R** · [R–W](us-4.md) · [W–Z](us-5.md)
-
-## Kal-Mac Farms (1)
-
-Haszno Score: **71**/100
-
-- [Farm Worker](https://haszno.com/hu/allasok/kulso/774090) – Lake Cormorant, MS · **71**
-
-## Kalir Enterprises Inc (1)
-
-Haszno Score: **74**/100
-
-- [Farmworkers (45-2092)](https://haszno.com/hu/allasok/kulso/701010) – Brockport, NY · **74**
 
 ## Kalshi (2)
 
@@ -2654,7 +2642,7 @@ Haszno Score: **61**/100
 
 Haszno Score: **77**/100
 
-- [Product Manager](https://haszno.com/hu/allasok/kulso/837868) – United States · remote · **78** · 🆕
+- [Product Manager](https://haszno.com/hu/allasok/kulso/837868) – United States · remote · **78**
 - [Supervising Psychotherapist](https://haszno.com/hu/allasok/kulso/837831) – United States · remote · **76** · 🆕
 
 ## Limble (1)
@@ -6241,8 +6229,8 @@ Haszno Score: **77**/100
 
 Haszno Score: **77**/100
 
-- [Staff Engineer Team Lead, Autonomy Actions Sustaining](https://haszno.com/hu/allasok/kulso/837867) – United States · remote · **78** · 🆕
-- [Staff Motion Planning Engineer](https://haszno.com/hu/allasok/kulso/837863) – United States · remote · **80** · 🆕
+- [Staff Engineer Team Lead, Autonomy Actions Sustaining](https://haszno.com/hu/allasok/kulso/837867) – United States · remote · **78**
+- [Staff Motion Planning Engineer](https://haszno.com/hu/allasok/kulso/837863) – United States · remote · **80**
 - [Perception Engineer](https://haszno.com/hu/allasok/kulso/783701) – United States · **77**
 - [Senior Engineer](https://haszno.com/hu/allasok/kulso/776781) – United States · remote · **75**
 - [Senior Motion Planning Engineer](https://haszno.com/hu/allasok/kulso/776779) – United States · remote · **77**
@@ -11254,10 +11242,10 @@ Haszno Score: **65**/100
 
 ## Primergy (2)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Senior Manager, Preconstruction](https://haszno.com/hu/allasok/kulso/707514) – United States · **68**
-- [Manager, Operations Technology](https://haszno.com/hu/allasok/kulso/707472) – United States · **68**
+- [Senior Manager, Preconstruction](https://haszno.com/hu/allasok/kulso/707514) – United States · **66**
+- [Manager, Operations Technology](https://haszno.com/hu/allasok/kulso/707472) – United States · **66**
 
 ## Primerica (1)
 
@@ -11315,9 +11303,9 @@ Haszno Score: **69**/100
 
 ## Procare HR (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Product Marketing Manager](https://haszno.com/hu/allasok/kulso/707430) – United States · **65**
+- [Product Marketing Manager](https://haszno.com/hu/allasok/kulso/707430) – United States · **63**
 
 ## ProcessUnity (1)
 

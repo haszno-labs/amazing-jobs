@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,982 open jobs · 1,092 companies · Haszno Score 76/100 · 🆕 28 new in 24 h
+4,981 open jobs · 1,091 companies · Haszno Score 76/100 · 🆕 28 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -28,7 +28,7 @@
 - [VAT Manager](https://haszno.com/hu/allasok/kulso/844855) – Marks Sattin – Leeds · **82** · 🆕
 - [Tax Accountant](https://haszno.com/hu/allasok/kulso/844856) – Marks Sattin – Sheffield · **80** · 🆕
 - [VP, Product &amp; Engineering Coda &amp; FP&amp;A](https://haszno.com/hu/allasok/kulso/840629) – Unit4 – United Kingdom · **73** · 🆕
-- [Client Operations &amp; Yield Manager](https://haszno.com/hu/allasok/kulso/840665) – Kevel – United Kingdom · **78** · 🆕
+- [Client Operations &amp; Yield Manager](https://haszno.com/hu/allasok/kulso/840665) – Kevel – United Kingdom · **80** · 🆕
 - [Senior Health and Safety Advisor](https://haszno.com/hu/allasok/kulso/844857) – Digital Appointments – Northampton · **71** · 🆕
 - [Observability Engineer - Macquarie Group](https://haszno.com/hu/allasok/kulso/844858) – eFinancialCareers – London · **76** · 🆕
 - [Software Engineer](https://haszno.com/hu/allasok/kulso/844859) – Appcastenterprise – Leominster · **78** · 🆕
@@ -2194,7 +2194,7 @@ Haszno Score: **76**/100
 - [Barista](https://haszno.com/hu/allasok/kulso/543850) – Epping · **75**
 - [Barista - 8 hour](https://haszno.com/hu/allasok/kulso/543394) – Carlisle · **75**
 - [Barista Maestro](https://haszno.com/hu/allasok/kulso/543393) – Sheffield · **77**
-- [Barista](https://haszno.com/hu/allasok/kulso/541688) – Borehamwood · **78**
+- [Barista](https://haszno.com/hu/allasok/kulso/541688) – Borehamwood · **75**
 - [Barista](https://haszno.com/hu/allasok/kulso/541684) – St. Albans · **73**
 
 ## CoStar (1)
@@ -2449,12 +2449,6 @@ Haszno Score: **74**/100
 Haszno Score: **71**/100
 
 - [Director, Text-to-Speech Synthesis Research](https://haszno.com/hu/allasok/kulso/602152) – United Kingdom · remote · **71**
-
-## Deloitte (1)
-
-Haszno Score: **68**/100
-
-- [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/641208) – Birmingham, AL · **68**
 
 ## Dennis and Robinson T/A Paula Rosa Manhattan (1)
 
@@ -2935,7 +2929,7 @@ Haszno Score: **83**/100
 - [Temp Service Admin (Hybrid)](https://haszno.com/hu/allasok/kulso/844769) – Loughborough · **79**
 - [Temporary Service Admin (Immediate Start)](https://haszno.com/hu/allasok/kulso/844761) – Loughborough · **77**
 - [Temporary Service Admin (Immediate Start)](https://haszno.com/hu/allasok/kulso/844753) – Leicester · **77**
-- [Revit Technician (Structural / Temporary Works)](https://haszno.com/hu/allasok/kulso/843907) – London · **81**
+- [Revit Technician (Structural / Temporary Works)](https://haszno.com/hu/allasok/kulso/843907) – London · **77**
 - [Special Process Engineer (AS9100)](https://haszno.com/hu/allasok/kulso/621988) – Nottingham · **86**
 - [Design Engineer (Heat Pumps / Mechanical)](https://haszno.com/hu/allasok/kulso/621943) – Rugby · **86**
 - [Electronics Engineer (Quality / Manufacture)](https://haszno.com/hu/allasok/kulso/621881) – Cambridgeshire · **86**
@@ -4874,9 +4868,9 @@ Haszno Score: **71**/100
 
 ## Kevel (1)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Client Operations &amp; Yield Manager](https://haszno.com/hu/allasok/kulso/840665) – United Kingdom · **78** · 🆕
+- [Client Operations &amp; Yield Manager](https://haszno.com/hu/allasok/kulso/840665) – United Kingdom · **80** · 🆕
 
 ## Kevin Theobald Recruitment Agency (1)
 
@@ -5202,7 +5196,7 @@ Haszno Score: **70**/100
 - [Temporary Membership Administrator](https://haszno.com/hu/allasok/kulso/844027) – North London · **69**
 - [Temporary Marketing Administrator](https://haszno.com/hu/allasok/kulso/844018) – South West London · **67**
 - [Temporary Customer Service Representative- Bristol](https://haszno.com/hu/allasok/kulso/844012) – Bristol · **67**
-- [Temporary Operations Coordinator](https://haszno.com/hu/allasok/kulso/843908) – London · **73**
+- [Temporary Operations Coordinator](https://haszno.com/hu/allasok/kulso/843908) – London · **69**
 - [Temporary Visa Document Agent](https://haszno.com/hu/allasok/kulso/843640) – South West London · **73**
 - [Temporary Customer Service Representative - Glasgow](https://haszno.com/hu/allasok/kulso/843630) – Glasgow · **71**
 - [Temporary HR Administrator](https://haszno.com/hu/allasok/kulso/843627) – South West London · **73**

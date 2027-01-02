@@ -1,6 +1,6 @@
 # France – Franciaország
 
-753 open jobs · 75 companies · Haszno Score 75/100 · 🆕 10 new in 24 h
+755 open jobs · 75 companies · Haszno Score 75/100 · 🆕 10 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -149,11 +149,13 @@ Haszno Score: **76**/100
 
 - [Sales Manager - France](https://haszno.com/hu/allasok/kulso/790118) – France · remote · **76**
 
-## Coexya (1)
+## Coexya (3)
 
-Haszno Score: **66**/100
+Haszno Score: **73**/100
 
-- [Concepteur éditique F/H](https://haszno.com/hu/allasok/kulso/715334) – Paris, Île-de-France, France · **66**
+- [Chef de projet F/H](https://haszno.com/hu/allasok/kulso/850862) – Lyon, Auvergne-Rhône-Alpes, France · **74**
+- [Chef de projet informatique ECM GED F/H](https://haszno.com/hu/allasok/kulso/850861) – Lyon, Auvergne-Rhône-Alpes, France · **76**
+- [Concepteur éditique F/H](https://haszno.com/hu/allasok/kulso/715334) – Paris, Île-de-France, France · **69**
 
 ## Comextrans, s.r.o. (1)
 
@@ -230,9 +232,9 @@ Haszno Score: **64**/100
 
 ## Genesys (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Senior AI Architect – Journey Management &amp; AI](https://haszno.com/hu/allasok/kulso/707433) – France · **68**
+- [Senior AI Architect – Journey Management &amp; AI](https://haszno.com/hu/allasok/kulso/707433) – France · **66**
 
 ## Getaway Travel Agency (1)
 
@@ -1014,11 +1016,11 @@ Haszno Score: **74**/100
 
 ## SEIDOR (4)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Systems Administrator](https://haszno.com/hu/allasok/kulso/788458) – France · **77**
 - [Cybersecurity Specialist](https://haszno.com/hu/allasok/kulso/738450) – France · **72**
-- [Service Support – Junior (Service Desk)](https://haszno.com/hu/allasok/kulso/707444) – France · **72**
+- [Service Support – Junior (Service Desk)](https://haszno.com/hu/allasok/kulso/707444) – France · **70**
 - [Service Manager](https://haszno.com/hu/allasok/kulso/697263) – France · **70**
 
 ## Semperis (2)
@@ -1030,10 +1032,10 @@ Haszno Score: **69**/100
 
 ## Skiill (2)
 
-Haszno Score: **67**/100
+Haszno Score: **66**/100
 
 - [Consultant en recrutement H/F](https://haszno.com/hu/allasok/kulso/707528) – France · **66**
-- [Mandataire en assurance H/F](https://haszno.com/hu/allasok/kulso/707517) – France · **68**
+- [Mandataire en assurance H/F](https://haszno.com/hu/allasok/kulso/707517) – France · **66**
 
 ## Skillbourg (9)
 

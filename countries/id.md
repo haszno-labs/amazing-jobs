@@ -27,9 +27,9 @@ Haszno Score: **80**/100
 
 ## ClinicOS - Powered by NoscAi (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [AI Engineer](https://haszno.com/hu/allasok/kulso/780581) – Indonesia · remote · **73**
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/780581) – Indonesia · remote · **68**
 
 ## Lifted (an Upwork Company) (1)
 

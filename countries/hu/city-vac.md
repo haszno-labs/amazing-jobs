@@ -38,9 +38,9 @@ Haszno Score: **69**/100
 
 ## Maslen Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Raktáros](https://haszno.com/hu/allasok/kulso/781663) – Vác · **78**
+- [Raktáros](https://haszno.com/hu/allasok/kulso/781663) – Vác · **73**
 
 ## Mbh Bank Nyrt. (1)
 

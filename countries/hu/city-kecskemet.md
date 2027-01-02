@@ -53,9 +53,9 @@ Haszno Score: **79**/100
 
 ## Elelmiszerlanc Biztonsagi Centrum Nonprofit Kft. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **72**/100
 
-- [Laboratóriumi referens](https://haszno.com/hu/allasok/kulso/261325) – Kecskemét · **69**
+- [Laboratóriumi referens](https://haszno.com/hu/allasok/kulso/261325) – Kecskemét · **72**
 
 ## Enloyd Kft. (1)
 
@@ -96,11 +96,10 @@ Haszno Score: **81**/100
 - [Maintenance Technician (F/M/D)](https://haszno.com/hu/allasok/kulso/810171) – Kecskemét · **80**
 - [Supplier quality engineer (F/M/D)](https://haszno.com/hu/allasok/kulso/678519) – Kecskemét · **81**
 
-## Fuyao Glass Eastern Europe Kft. (2)
+## Fuyao Glass Eastern Europe Kft. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **83**/100
 
-- [Karbantartó technikus](https://haszno.com/hu/allasok/kulso/623729) – Kecskemét · **78**
 - [Gyártósori operátor (bővítés miatt)](https://haszno.com/hu/allasok/kulso/589217) – Kecskemét · **83**
 
 ## Graboplast Zrt. (1)
@@ -135,11 +134,12 @@ Haszno Score: **83**/100
 - [Villamosmérnök](https://haszno.com/hu/allasok/kulso/813632) – Kecskemét · **83**
 - [Épületgépész mérnök](https://haszno.com/hu/allasok/kulso/813631) – Kecskemét · **83**
 
-## Lipoti Pekseg Kft. (1)
+## Lipoti Pekseg Kft. (2)
 
-Haszno Score: **73**/100
+Haszno Score: **80**/100
 
-- [Tehergépjármű vezető (Kecskemét)](https://haszno.com/hu/allasok/kulso/687678) – Kecskemét · **73**
+- [Irodavezető](https://haszno.com/hu/allasok/kulso/850950) – Kecskemét · **83**
+- [Tehergépjármű vezető (Kecskemét)](https://haszno.com/hu/allasok/kulso/687678) – Kecskemét · **76**
 
 ## Lpp Hungary Kft. (1)
 

@@ -1,11 +1,12 @@
 # China – Kína
 
-101 open jobs · 53 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
+102 open jobs · 53 companies · Haszno Score 72/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [C++开发工程师（校招）](https://haszno.com/hu/allasok/kulso/850870) – CAXA – Beijing, China · **60** · 🆕
 - [Technical Product Manager - AI Neobank](https://haszno.com/hu/allasok/kulso/840477) – Bjak – China · **80** · 🆕
 - [CEO - AI Neobank](https://haszno.com/hu/allasok/kulso/840544) – Bjak – China · **80** · 🆕
 - [District Manager](https://haszno.com/hu/allasok/kulso/836313) – AbbVie – China · **77** · 🆕
@@ -143,14 +144,15 @@ Haszno Score: **76**/100
 
 - [IoT Field Engineer - China &amp; Region](https://haszno.com/hu/allasok/kulso/706477) – China · remote · **76**
 
-## CAXA (4)
+## CAXA (5)
 
-Haszno Score: **64**/100
+Haszno Score: **65**/100
 
-- [证券事务代表](https://haszno.com/hu/allasok/kulso/747797) – Beijing, China · **67**
-- [HRBP](https://haszno.com/hu/allasok/kulso/703502) – Beijing, China · **63**
-- [区域总监](https://haszno.com/hu/allasok/kulso/703501) – Ningbo, Zhejiang, China · **63**
-- [宁波区域](https://haszno.com/hu/allasok/kulso/703499) – Ningbo, Zhejiang, China · **63**
+- [C++开发工程师（校招）](https://haszno.com/hu/allasok/kulso/850870) – Beijing, China · **60** · 🆕
+- [证券事务代表](https://haszno.com/hu/allasok/kulso/747797) – Beijing, China · **69**
+- [HRBP](https://haszno.com/hu/allasok/kulso/703502) – Beijing, China · **65**
+- [区域总监](https://haszno.com/hu/allasok/kulso/703501) – Ningbo, Zhejiang, China · **65**
+- [宁波区域](https://haszno.com/hu/allasok/kulso/703499) – Ningbo, Zhejiang, China · **65**
 
 ## CENTRIC SOFTWARE INC (1)
 
@@ -360,9 +362,9 @@ Haszno Score: **64**/100
 
 ## 纬创软件有限公司 (1)
 
-Haszno Score: **60**/100
+Haszno Score: **55**/100
 
-- [高级测试Leader](https://haszno.com/hu/allasok/kulso/641754) – Dalian, Liaoning, China · **60**
+- [高级测试Leader](https://haszno.com/hu/allasok/kulso/641754) – Dalian, Liaoning, China · **55**
 
 ## 联创科技集团 (1)
 

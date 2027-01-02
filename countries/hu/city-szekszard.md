@@ -1,20 +1,20 @@
 # Szekszárd · Hungary – Magyarország
 
-17 open jobs · 15 companies · Haszno Score 77/100
+17 open jobs · 15 companies · Haszno Score 76/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## Adval Tech Hungary Kft. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Vevői kapcsolattartó](https://haszno.com/hu/allasok/kulso/392421) – Szekszárd · **75**
+- [Vevői kapcsolattartó](https://haszno.com/hu/allasok/kulso/392421) – Szekszárd · **70**
 
 ## B Braun Avitum Hungary Zrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Dializáló orvos - Szekszárd](https://haszno.com/hu/allasok/kulso/641888) – Szekszárd · **78**
+- [Dializáló orvos - Szekszárd](https://haszno.com/hu/allasok/kulso/641888) – Szekszárd · **73**
 
 ## Bhg Asz Kft. (2)
 
@@ -31,9 +31,9 @@ Haszno Score: **65**/100
 
 ## Kek Madar Alapítvány (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Támogató szolgálatvezető](https://haszno.com/hu/allasok/kulso/589065) – Szekszárd · **73**
+- [Támogató szolgálatvezető](https://haszno.com/hu/allasok/kulso/589065) – Szekszárd · **68**
 
 ## Mads Marton Aron Iskolaszövetkezet (1)
 
@@ -43,9 +43,9 @@ Haszno Score: **85**/100
 
 ## Magyar Posta Zrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Körzeti helyettes kézbesítő](https://haszno.com/hu/allasok/kulso/641886) – Szekszárd · **78**
+- [Körzeti helyettes kézbesítő](https://haszno.com/hu/allasok/kulso/641886) – Szekszárd · **73**
 
 ## Mbh Bank Nyrt. (1)
 
@@ -61,9 +61,9 @@ Haszno Score: **73**/100
 
 ## Obi Hungary Retail Kft. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [Adminisztrátor - Vevőkontaktáló - Szekszárd](https://haszno.com/hu/allasok/kulso/781704) – Szekszárd · **81**
+- [Adminisztrátor - Vevőkontaktáló - Szekszárd](https://haszno.com/hu/allasok/kulso/781704) – Szekszárd · **76**
 
 ## Országos Gyermekvédelmi Szakszolgálat (1)
 
@@ -73,9 +73,9 @@ Haszno Score: **77**/100
 
 ## Pepco Hungary Kft. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **83**/100
 
-- [Csoportvezető (Szekszárd)](https://haszno.com/hu/allasok/kulso/442430) – Szekszárd · **80**
+- [Csoportvezető (Szekszárd)](https://haszno.com/hu/allasok/kulso/442430) – Szekszárd · **83**
 
 ## Raiffeisen Bank Zrt. (2)
 

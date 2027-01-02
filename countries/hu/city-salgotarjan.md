@@ -1,14 +1,14 @@
 # Salgótarján · Hungary – Magyarország
 
-26 open jobs · 13 companies · Haszno Score 80/100
+26 open jobs · 13 companies · Haszno Score 77/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## Adecco Kft. (1)
 
-Haszno Score: **85**/100
+Haszno Score: **80**/100
 
-- [Senior Ügyfélkapcsolati Specialista](https://haszno.com/hu/allasok/kulso/781637) – Salgótarján · **85**
+- [Senior Ügyfélkapcsolati Specialista](https://haszno.com/hu/allasok/kulso/781637) – Salgótarján · **80**
 
 ## Beck And Partners Kft. (1)
 
@@ -36,33 +36,33 @@ Haszno Score: **80**/100
 
 ## Meh Zrt. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Targoncavezető](https://haszno.com/hu/allasok/kulso/490964) – Salgótarján · **73**
+- [Targoncavezető](https://haszno.com/hu/allasok/kulso/490964) – Salgótarján · **68**
 
 ## Nograd Varmegyei Szent Lazar Kórház (13)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
 - [Szakorvos](https://haszno.com/hu/allasok/kulso/794449) – Salgótarján · **83**
-- [Csecsemő- és gyermekápoló](https://haszno.com/hu/allasok/kulso/781650) – Salgótarján · **83**
-- [Szakács](https://haszno.com/hu/allasok/kulso/781649) – Salgótarján · **83**
-- [Sugárterápiás asszisztens](https://haszno.com/hu/allasok/kulso/781648) – Salgótarján · **83**
-- [Nukleáris medicina szakasszisztens](https://haszno.com/hu/allasok/kulso/781647) – Salgótarján · **83**
-- [Perioperatív asszisztens](https://haszno.com/hu/allasok/kulso/781644) – Salgótarján · **83**
-- [Ápoló](https://haszno.com/hu/allasok/kulso/781643) – Salgótarján · **83**
-- [Orvosi diagnosztikai analitikus](https://haszno.com/hu/allasok/kulso/781642) – Salgótarján · **83**
-- [Intenzív terápiás szakasszisztens](https://haszno.com/hu/allasok/kulso/781641) – Salgótarján · **83**
-- [Általános orvos (rezidens)](https://haszno.com/hu/allasok/kulso/781639) – Salgótarján · **83**
-- [Műtéti szakasszisztens](https://haszno.com/hu/allasok/kulso/769680) – Salgótarján · **83**
-- [Szülésznő](https://haszno.com/hu/allasok/kulso/769678) – Salgótarján · **83**
-- [Gyermek intenzív szakápoló](https://haszno.com/hu/allasok/kulso/769673) – Salgótarján · **83**
+- [Csecsemő- és gyermekápoló](https://haszno.com/hu/allasok/kulso/781650) – Salgótarján · **78**
+- [Szakács](https://haszno.com/hu/allasok/kulso/781649) – Salgótarján · **78**
+- [Sugárterápiás asszisztens](https://haszno.com/hu/allasok/kulso/781648) – Salgótarján · **78**
+- [Nukleáris medicina szakasszisztens](https://haszno.com/hu/allasok/kulso/781647) – Salgótarján · **78**
+- [Perioperatív asszisztens](https://haszno.com/hu/allasok/kulso/781644) – Salgótarján · **78**
+- [Ápoló](https://haszno.com/hu/allasok/kulso/781643) – Salgótarján · **78**
+- [Orvosi diagnosztikai analitikus](https://haszno.com/hu/allasok/kulso/781642) – Salgótarján · **78**
+- [Intenzív terápiás szakasszisztens](https://haszno.com/hu/allasok/kulso/781641) – Salgótarján · **78**
+- [Általános orvos (rezidens)](https://haszno.com/hu/allasok/kulso/781639) – Salgótarján · **78**
+- [Műtéti szakasszisztens](https://haszno.com/hu/allasok/kulso/769680) – Salgótarján · **78**
+- [Szülésznő](https://haszno.com/hu/allasok/kulso/769678) – Salgótarján · **78**
+- [Gyermek intenzív szakápoló](https://haszno.com/hu/allasok/kulso/769673) – Salgótarján · **78**
 
 ## Nordic Systems Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Villanyszerelő](https://haszno.com/hu/allasok/kulso/641842) – Salgótarján · **78**
+- [Villanyszerelő](https://haszno.com/hu/allasok/kulso/641842) – Salgótarján · **73**
 
 ## Orszagos Rendor Fokapitanysag (1)
 
@@ -91,6 +91,6 @@ Haszno Score: **80**/100
 
 ## Trenkwalder (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Automation Engineer](https://haszno.com/hu/allasok/kulso/641836) – Salgótarján · **70**
+- [Automation Engineer](https://haszno.com/hu/allasok/kulso/641836) – Salgótarján · **65**

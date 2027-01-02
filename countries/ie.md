@@ -1,6 +1,6 @@
 # Ireland – Írország
 
-53 open jobs · 36 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+54 open jobs · 36 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -100,9 +100,9 @@ Haszno Score: **70**/100
 
 ## Ecolab Inc. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [Senior Account Manager](https://haszno.com/hu/allasok/kulso/707426) – Ireland · **83**
+- [Senior Account Manager](https://haszno.com/hu/allasok/kulso/707426) – Ireland · **81**
 
 ## EverAI (1)
 
@@ -191,10 +191,11 @@ Haszno Score: **78**/100
 
 - [Customer Success Manager](https://haszno.com/hu/allasok/kulso/804022) – Ireland · remote · **78**
 
-## The Clorox Company (2)
+## The Clorox Company (3)
 
-Haszno Score: **69**/100
+Haszno Score: **70**/100
 
+- [AI Platform DevOps Engineer](https://haszno.com/hu/allasok/kulso/850866) – Dublin, County Dublin, Ireland · **72**
 - [Integration &amp; HyperAutomation Engineer](https://haszno.com/hu/allasok/kulso/818339) – Dublin, County Dublin, Ireland · **72**
 - [Agent Platform Engineer](https://haszno.com/hu/allasok/kulso/739734) – Dublin, County Dublin, Ireland · **65**
 

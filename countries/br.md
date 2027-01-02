@@ -1062,9 +1062,9 @@ Haszno Score: **65**/100
 
 ## Starta (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Clone\: Desenvolvedor Clipper/PlSql Sênior](https://haszno.com/hu/allasok/kulso/707435) – Brazil · **65**
+- [Clone\: Desenvolvedor Clipper/PlSql Sênior](https://haszno.com/hu/allasok/kulso/707435) – Brazil · **63**
 
 ## Stefanini (2)
 
@@ -1247,9 +1247,9 @@ Haszno Score: **77**/100
 
 ## World Fuel Services (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Trip Support Advisor](https://haszno.com/hu/allasok/kulso/707425) – Brazil · **68**
+- [Trip Support Advisor](https://haszno.com/hu/allasok/kulso/707425) – Brazil · **66**
 
 ## Worldwide Clinical Trials (1)
 

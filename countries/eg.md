@@ -23,9 +23,9 @@ Haszno Score: **65**/100
 
 ## Cleopatra Hospitals Group (2)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/780579) – Cairo, Egypt · **78**
+- [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/780579) – Cairo, Egypt · **73**
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/763206) – Cairo, Egypt · **76**
 
 ## COGNNA (3)

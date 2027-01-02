@@ -1810,9 +1810,9 @@ Haszno Score: **70**/100
 
 ## FRACTION SRL (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Manager dezvoltare filtrare apa - FLUIDO](https://haszno.com/hu/allasok/kulso/710180) – București · **77**
+- [Manager dezvoltare filtrare apa - FLUIDO](https://haszno.com/hu/allasok/kulso/710180) – București · **75**
 
 ## Fressnapf Romania (2)
 

@@ -1,14 +1,14 @@
 # Hospitality – Vendéglátás · Hungary – Magyarország
 
-208 open jobs · 94 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
+209 open jobs · 95 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Pultos](https://haszno.com/hu/allasok/kulso/850904) – Zolma Bt. – Budapest · **78** · 🆕
 - [Reggelizető szakács](https://haszno.com/hu/allasok/kulso/841368) – Hotel Garam Kft. – Budapest · **78** · 🆕
 - [Vendéglátásból ingatlanba – ingatlantanácsadó a XVIII. kerületben](https://haszno.com/hu/allasok/kulso/845933) – JKMB Kft – Budapest XVIII. kerület · **86** · 🆕
-- [Konyhai kisegítő](https://haszno.com/hu/allasok/kulso/832583) – Lirego Kft. – Monor · **78** · 🆕
 
 ## Abacus Medicine Group (1)
 
@@ -100,9 +100,9 @@ Haszno Score: **68**/100
 
 ## Computacenter Services Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **83**/100
 
-- [Global Travel Manager](https://haszno.com/hu/allasok/kulso/589162) – Budapest · **78**
+- [Global Travel Manager](https://haszno.com/hu/allasok/kulso/589162) – Budapest · **83**
 
 ## Con Work Szolgáltató és Kereskedelmi Iskolaszövetkezet (1)
 
@@ -260,9 +260,9 @@ Haszno Score: **73**/100
 
 ## Jetwing Hungary Kft. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Utazásszervező munkatárs](https://haszno.com/hu/allasok/kulso/392397) – Kaposvár · **75**
+- [Utazásszervező munkatárs](https://haszno.com/hu/allasok/kulso/392397) – Kaposvár · **70**
 
 ## JKMB Kft (1)
 
@@ -290,7 +290,7 @@ Haszno Score: **78**/100
 
 ## Kfc (34)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Éttermi munkatárs - Corvin Pláza](https://haszno.com/hu/allasok/kulso/841379) – Budapest · **77**
 - [Éttermi munkatárs - Keleti Pályaudvar](https://haszno.com/hu/allasok/kulso/841378) – Budapest · **77**
@@ -308,24 +308,24 @@ Haszno Score: **74**/100
 - [Éttermi munkatárs - Szigethalom](https://haszno.com/hu/allasok/kulso/803297) – Tokol · **77**
 - [Éttermi munkatárs - Inárcs](https://haszno.com/hu/allasok/kulso/803296) – Inarcs · **77**
 - [Éttermi munkatárs - Bag](https://haszno.com/hu/allasok/kulso/803295) – Bag · **77**
-- [Éttermi munkatárs - Mosonmagyaróvár](https://haszno.com/hu/allasok/kulso/781580) – Mosonmagyaróvár · **77**
+- [Éttermi munkatárs - Mosonmagyaróvár](https://haszno.com/hu/allasok/kulso/781580) – Mosonmagyaróvár · **72**
 - [Éttermi munkatárs - Miskolc Pláza](https://haszno.com/hu/allasok/kulso/687691) – Miskolc · **75**
-- [Éttermi munkatárs - Komárom](https://haszno.com/hu/allasok/kulso/669353) – Komárom · **75**
+- [Éttermi munkatárs - Komárom](https://haszno.com/hu/allasok/kulso/669353) – Komárom · **70**
 - [Éttermi munkatárs - Sopron Tesco](https://haszno.com/hu/allasok/kulso/546174) – Sopron · **75**
 - [Éttermi munkatárs - Liszt Ferenc Repülőtér](https://haszno.com/hu/allasok/kulso/450802) – Budapest · **67**
 - [Éttermi munkatárs - Köki Terminál](https://haszno.com/hu/allasok/kulso/450801) – Budapest · **67**
 - [Éttermi munkatárs - Rákoskeresztúr](https://haszno.com/hu/allasok/kulso/450799) – Budapest · **67**
 - [Éttermi munkatárs - Shopmark](https://haszno.com/hu/allasok/kulso/450798) – Budapest · **67**
 - [Éttermi munkatárs - Lőrinc Center](https://haszno.com/hu/allasok/kulso/450797) – Budapest · **67**
-- [Éttermi munkatárs - Veszprém/Várpalota/Balatonfüred](https://haszno.com/hu/allasok/kulso/442453) – Veszprém · **72**
+- [Éttermi munkatárs - Veszprém/Várpalota/Balatonfüred](https://haszno.com/hu/allasok/kulso/442453) – Veszprém · **67**
 - [Éttermi munkatárs - Kaposvár](https://haszno.com/hu/allasok/kulso/442403) – Kaposvár · **72**
-- [Éttermi munkatárs - Érd](https://haszno.com/hu/allasok/kulso/442393) – Érd · **72**
-- [Éttermi munkatárs - Budaörs Auchan](https://haszno.com/hu/allasok/kulso/442392) – Budaörs · **72**
-- [Éttermi munkatárs - Budaörs Tesco Autós Étterem](https://haszno.com/hu/allasok/kulso/442391) – Budaörs · **72**
-- [Éttermi munkatárs - Vecsés Market Central](https://haszno.com/hu/allasok/kulso/442390) – Vecsés · **72**
-- [Éttermi munkatárs - Maglód Auchan](https://haszno.com/hu/allasok/kulso/442389) – Maglod · **72**
-- [Éttermi munkatárs - Győr](https://haszno.com/hu/allasok/kulso/442309) – Győr · **72**
-- [Éttermi munkatárs - Székesfehérvár](https://haszno.com/hu/allasok/kulso/442295) – Székesfehérvár · **72**
+- [Éttermi munkatárs - Érd](https://haszno.com/hu/allasok/kulso/442393) – Érd · **67**
+- [Éttermi munkatárs - Budaörs Auchan](https://haszno.com/hu/allasok/kulso/442392) – Budaörs · **67**
+- [Éttermi munkatárs - Budaörs Tesco Autós Étterem](https://haszno.com/hu/allasok/kulso/442391) – Budaörs · **67**
+- [Éttermi munkatárs - Vecsés Market Central](https://haszno.com/hu/allasok/kulso/442390) – Vecsés · **67**
+- [Éttermi munkatárs - Maglód Auchan](https://haszno.com/hu/allasok/kulso/442389) – Maglod · **67**
+- [Éttermi munkatárs - Győr](https://haszno.com/hu/allasok/kulso/442309) – Győr · **67**
+- [Éttermi munkatárs - Székesfehérvár](https://haszno.com/hu/allasok/kulso/442295) – Székesfehérvár · **67**
 
 ## Kobanyai Szivarvany Nonprofit Kft. (1)
 
@@ -343,7 +343,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **78**/100
 
-- [Konyhai kisegítő](https://haszno.com/hu/allasok/kulso/832583) – Monor · **78** · 🆕
+- [Konyhai kisegítő](https://haszno.com/hu/allasok/kulso/832583) – Monor · **78**
 
 ## Mads Marton Aron Iskolaszövetkezet (41)
 
@@ -417,16 +417,16 @@ Haszno Score: **62**/100
 
 ## Medicare Zrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **83**/100
 
-- [Magánklinikai Recepciós](https://haszno.com/hu/allasok/kulso/459107) – Budapest · **78**
+- [Magánklinikai Recepciós](https://haszno.com/hu/allasok/kulso/459107) – Budapest · **83**
 
 ## Mega Logistic Zrt. (2)
 
-Haszno Score: **80**/100
+Haszno Score: **77**/100
 
 - [Recepciós](https://haszno.com/hu/allasok/kulso/794403) – Kaposvár · **83**
-- [Felszolgáló](https://haszno.com/hu/allasok/kulso/641867) – Hajmas · **76**
+- [Felszolgáló](https://haszno.com/hu/allasok/kulso/641867) – Hajmas · **71**
 
 ## Meininger Hotels (1)
 
@@ -512,9 +512,9 @@ Haszno Score: **70**/100
 
 ## Nograd Varmegyei Szent Lazar Kórház (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [Szakács](https://haszno.com/hu/allasok/kulso/781649) – Salgótarján · **83**
+- [Szakács](https://haszno.com/hu/allasok/kulso/781649) – Salgótarján · **78**
 
 ## Old Eye Kft. (1)
 
@@ -593,9 +593,9 @@ Haszno Score: **70**/100
 
 ## Sapex Duett Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Szakács](https://haszno.com/hu/allasok/kulso/641785) – Hajdusamson · **78**
+- [Szakács](https://haszno.com/hu/allasok/kulso/641785) – Hajdusamson · **73**
 
 ## Sci Halozat Zrt. (1)
 
@@ -687,3 +687,9 @@ Haszno Score: **81**/100
 Haszno Score: **73**/100
 
 - [Pultos -felszolgáló](https://haszno.com/hu/allasok/kulso/769762) – Kecskemét · **73**
+
+## Zolma Bt. (1)
+
+Haszno Score: **78**/100
+
+- [Pultos](https://haszno.com/hu/allasok/kulso/850904) – Budapest · **78** · 🆕

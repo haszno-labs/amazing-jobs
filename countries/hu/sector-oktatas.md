@@ -148,9 +148,9 @@ Haszno Score: **63**/100
 
 ## Erfo Kozhasznu Nonprofit Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Rehabilitációs mentor](https://haszno.com/hu/allasok/kulso/491026) – Szombathely · **78**
+- [Rehabilitációs mentor](https://haszno.com/hu/allasok/kulso/491026) – Szombathely · **73**
 
 ## Fortes Education (1)
 
@@ -251,9 +251,9 @@ Haszno Score: **75**/100
 
 ## Petfurdoi Kolping Katolikus Szakkepzo Iskola Szakiskola Altalanos Iskola és Kollegium (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Kollégiumi nevelőtanár](https://haszno.com/hu/allasok/kulso/499367) – Petfurdo · **75**
+- [Kollégiumi nevelőtanár](https://haszno.com/hu/allasok/kulso/499367) – Petfurdo · **70**
 
 ## Raiffeisenlandesbank Niederösterreich-Wien AG (1)
 

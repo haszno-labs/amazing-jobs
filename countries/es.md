@@ -1,17 +1,16 @@
 # Spain – Spanyolország
 
-230 open jobs · 112 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
+230 open jobs · 112 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [Senior Mobile Engineer (Flutter / React Native)](https://haszno.com/hu/allasok/kulso/845741) – Space Dinosaurs – Spain · **70** · 🆕
 - [Senior Program Manager](https://haszno.com/hu/allasok/kulso/845829) – HSP Group – Spain · **80** · 🆕
 - [Senior Treasury Specialist](https://haszno.com/hu/allasok/kulso/840505) – BMAT – Spain · **73** · 🆕
 - [Senior Software Engineer (Mobile SDK, Android)](https://haszno.com/hu/allasok/kulso/840650) – Ookla – Spain · **75** · 🆕
 - [DevOps Engineer](https://haszno.com/hu/allasok/kulso/836234) – Allot – Spain · **70** · 🆕
-- [iOS Developer](https://haszno.com/hu/allasok/kulso/837596) – Airalo – Spain · remote · **85** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -21,9 +20,9 @@ Haszno Score: **88**/100
 
 ## Ad4screen (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Business Developer Senior - Marché Espagnol 🇪🇸](https://haszno.com/hu/allasok/kulso/707451) – Spain · **65**
+- [Business Developer Senior - Marché Espagnol 🇪🇸](https://haszno.com/hu/allasok/kulso/707451) – Spain · **63**
 
 ## Affirm (3)
 
@@ -44,7 +43,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **83**/100
 
-- [iOS Developer](https://haszno.com/hu/allasok/kulso/837596) – Spain · remote · **85** · 🆕
+- [iOS Developer](https://haszno.com/hu/allasok/kulso/837596) – Spain · remote · **85**
 - [iOS Developer](https://haszno.com/hu/allasok/kulso/788445) – Spain · **80**
 
 ## Allot (1)
@@ -356,9 +355,9 @@ Haszno Score: **70**/100
 
 ## JUNGLE 21, S.A. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Product Designer UX/UI \| Jungle Design Industries](https://haszno.com/hu/allasok/kulso/707453) – Spain · **65**
+- [Product Designer UX/UI \| Jungle Design Industries](https://haszno.com/hu/allasok/kulso/707453) – Spain · **63**
 
 ## Kerakoll (1)
 

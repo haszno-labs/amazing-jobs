@@ -1,15 +1,16 @@
 # International, several countries or worldwide – Nemzetközi, több országban vagy világszerte
 
-4,909 open jobs · 1,571 companies · Haszno Score 73/100 · 🆕 24 new in 24 h
+4,908 open jobs · 1,570 companies · Haszno Score 73/100 · 🆕 24 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](international.md) · **2**
 
-## Nebius (83)
+## Nebius (84)
 
 Haszno Score: **79**/100
 
+- [Site Reliability Engineer in Network Infrastructure](https://haszno.com/hu/allasok/kulso/850707) – remote · **85** · 🆕
 - [Software Engineer in Hardware Infrastructure](https://haszno.com/hu/allasok/kulso/847077) – remote · **85** · 🆕
 - [Supply Chain Manager](https://haszno.com/hu/allasok/kulso/833600) – remote · **85**
 - [Growth Marketing Manager, AI Inference](https://haszno.com/hu/allasok/kulso/829275) – remote · **85**
@@ -33,12 +34,12 @@ Haszno Score: **79**/100
 - [Project Development Manager- Data Centers, EMEA](https://haszno.com/hu/allasok/kulso/789954) – remote · **83**
 - [Senior Application Security Engineer](https://haszno.com/hu/allasok/kulso/789953) – remote · **83**
 - [Senior Hypervisor Engineer](https://haszno.com/hu/allasok/kulso/741671) – remote · **79**
-- [Senior/Staff Site Reliability Engineer (Server Infrastructure)](https://haszno.com/hu/allasok/kulso/737185) – remote · **81**
-- [Senior System Engineer (Virtual Private Cloud Team)](https://haszno.com/hu/allasok/kulso/737048) – remote · **81**
-- [Senior Technical Project Manager (Base Infra)](https://haszno.com/hu/allasok/kulso/737047) – remote · **79**
-- [Senior Technical Project Manager - Token Factory](https://haszno.com/hu/allasok/kulso/737046) – remote · **81**
-- [Senior Technical Project Manager - VPC](https://haszno.com/hu/allasok/kulso/737045) – remote · **79**
-- [Site Reliability Engineer in Network Infrastructure](https://haszno.com/hu/allasok/kulso/737043) – remote · **85**
+- [Senior/Staff Site Reliability Engineer (Server Infrastructure)](https://haszno.com/hu/allasok/kulso/737185) – remote · **79**
+- [Senior System Engineer (Virtual Private Cloud Team)](https://haszno.com/hu/allasok/kulso/737048) – remote · **79**
+- [Senior Technical Project Manager (Base Infra)](https://haszno.com/hu/allasok/kulso/737047) – remote · **77**
+- [Senior Technical Project Manager - Token Factory](https://haszno.com/hu/allasok/kulso/737046) – remote · **79**
+- [Senior Technical Project Manager - VPC](https://haszno.com/hu/allasok/kulso/737045) – remote · **77**
+- [Site Reliability Engineer in Network Infrastructure](https://haszno.com/hu/allasok/kulso/737043) – remote · **83**
 - [Software Engineer in Network Infrastructure](https://haszno.com/hu/allasok/kulso/737041) – remote · **85**
 - [System Engineer (Token Factory)](https://haszno.com/hu/allasok/kulso/737040) – remote · **85**
 - [Technical Program Manager, Data Centers](https://haszno.com/hu/allasok/kulso/737039) – remote · **81**
@@ -695,7 +696,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **71**/100
 
-- [RWE Health Economist Europe (remote, part-time)](https://haszno.com/hu/allasok/kulso/833930) – remote · **71** · 🆕
+- [RWE Health Economist Europe (remote, part-time)](https://haszno.com/hu/allasok/kulso/833930) – remote · **71**
 
 ## Pack.com (1)
 
@@ -772,7 +773,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **80**/100
 
-- [Principal Regulatory Affairs Consultant - Home based](https://haszno.com/hu/allasok/kulso/835506) – remote · **85** · 🆕
+- [Principal Regulatory Affairs Consultant - Home based](https://haszno.com/hu/allasok/kulso/835506) – remote · **85**
 - [Medical Director - Rheumatology](https://haszno.com/hu/allasok/kulso/802162) – Czechia, Hungary, Serbia · remote · **83**
 - [Associate Site Payment Lead/SPL - WRITTEN FRENCH FLUENCY](https://haszno.com/hu/allasok/kulso/706674) – Hungary, Poland, Serbia · remote · **83**
 - [Site Payment Lead - Clinical Research](https://haszno.com/hu/allasok/kulso/622537) – Hungary, Poland, Serbia · remote · **83**

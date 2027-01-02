@@ -1,8 +1,12 @@
 # Veszprém · Hungary – Magyarország
 
-46 open jobs · 35 companies · Haszno Score 76/100
+47 open jobs · 36 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Senior toborzási specialista](https://haszno.com/hu/allasok/kulso/851057) – Hrcv Kft. – Veszprém · **78** · 🆕
 
 ## AmRest Holdings SE (1)
 
@@ -54,9 +58,9 @@ Haszno Score: **81**/100
 
 ## Euronics Vorosko Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **83**/100
 
-- [HR BUSINESS PARTNER (VESZPRÉM)](https://haszno.com/hu/allasok/kulso/741137) – Veszprém · **78**
+- [HR BUSINESS PARTNER (VESZPRÉM)](https://haszno.com/hu/allasok/kulso/741137) – Veszprém · **83**
 
 ## Filmlogistics B V Magyarországi Fióktelepe (1)
 
@@ -76,6 +80,12 @@ Haszno Score: **71**/100
 
 - [Szakács](https://haszno.com/hu/allasok/kulso/703673) – Veszprém · **71**
 
+## Hrcv Kft. (1)
+
+Haszno Score: **78**/100
+
+- [Senior toborzási specialista](https://haszno.com/hu/allasok/kulso/851057) – Veszprém · **78** · 🆕
+
 ## Humán Centrum Kft. (2)
 
 Haszno Score: **82**/100
@@ -91,15 +101,15 @@ Haszno Score: **76**/100
 
 ## Kfc (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Éttermi munkatárs - Veszprém/Várpalota/Balatonfüred](https://haszno.com/hu/allasok/kulso/442453) – Veszprém · **72**
+- [Éttermi munkatárs - Veszprém/Várpalota/Balatonfüred](https://haszno.com/hu/allasok/kulso/442453) – Veszprém · **67**
 
 ## Komfort Bazis Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Szakeladó](https://haszno.com/hu/allasok/kulso/641909) – Veszprém · **73**
+- [Szakeladó](https://haszno.com/hu/allasok/kulso/641909) – Veszprém · **68**
 
 ## Krka Magyarország Kft. (1)
 
@@ -121,16 +131,16 @@ Haszno Score: **78**/100
 
 ## Magnum Icc Hungary Supply Kft. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **81**/100
 
 - [Gépoperátor / Technikai operátor](https://haszno.com/hu/allasok/kulso/794465) – Veszprém · **81**
-- [Junior SAP Projekt Támogató – Termelés &amp; Logisztika](https://haszno.com/hu/allasok/kulso/741000) – Veszprém · **76**
+- [Junior SAP Projekt Támogató – Termelés &amp; Logisztika](https://haszno.com/hu/allasok/kulso/741000) – Veszprém · **81**
 
 ## Medicare Zrt. (1)
 
-Haszno Score: **86**/100
+Haszno Score: **81**/100
 
-- [Egészségügyi asszisztens (Veszprém)](https://haszno.com/hu/allasok/kulso/641906) – Veszprém · **86**
+- [Egészségügyi asszisztens (Veszprém)](https://haszno.com/hu/allasok/kulso/641906) – Veszprém · **81**
 
 ## Menton Jobs Kft. (1)
 

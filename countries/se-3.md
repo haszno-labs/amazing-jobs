@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-8,577 open jobs · 2,206 companies · Haszno Score 76/100 · 🆕 131 new in 24 h
+8,577 open jobs · 2,206 companies · Haszno Score 76/100 · 🆕 127 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -681,9 +681,9 @@ Haszno Score: **70**/100
 
 ## Sandströms Mureri AB (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Erfarna fasadarbetare sökes till Gotland](https://haszno.com/hu/allasok/kulso/705611) – Gotland · **68**
+- [Erfarna fasadarbetare sökes till Gotland](https://haszno.com/hu/allasok/kulso/705611) – Gotland · **66**
 
 ## Sandvik Aktiebolag (4)
 
@@ -3428,7 +3428,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **77**/100
 
-- [SUSHI CHEF](https://haszno.com/hu/allasok/kulso/832693) – Mölndal · **77** · 🆕
+- [SUSHI CHEF](https://haszno.com/hu/allasok/kulso/832693) – Mölndal · **77**
 
 ## Thread AB (1)
 

@@ -1,13 +1,13 @@
 # Marketing · Hungary – Magyarország
 
-156 open jobs · 105 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
+158 open jobs · 106 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [prémium banki tanácsadó - Kisvárda](https://haszno.com/hu/allasok/kulso/850990) – K H Bank Zrt. – Kisvarda · **88** · 🆕
 - [Adminisztratív és kommunikációs munkatárs](https://haszno.com/hu/allasok/kulso/841174) – Szent Gyorgyi Albert Agora – Szeged · **70** · 🆕
-- [Belső kommunikációs gyakornok](https://haszno.com/hu/allasok/kulso/841304) – Furge Diak Iskolaszövetkezet – Budapest · **85** · 🆕
 
 ## 4flow (1)
 
@@ -35,10 +35,10 @@ Haszno Score: **78**/100
 
 ## Bardi Auto Zrt. (2)
 
-Haszno Score: **80**/100
+Haszno Score: **83**/100
 
 - [Marketing manager(Budapest)](https://haszno.com/hu/allasok/kulso/841308) – Budapest · **85**
-- [Marketing asszisztens(Budapest)](https://haszno.com/hu/allasok/kulso/459104) – Budapest · **75**
+- [Marketing asszisztens(Budapest)](https://haszno.com/hu/allasok/kulso/459104) – Budapest · **80**
 
 ## Bardon Bardon Kft. (1)
 
@@ -236,7 +236,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **85**/100
 
-- [Belső kommunikációs gyakornok](https://haszno.com/hu/allasok/kulso/841304) – Budapest · **85** · 🆕
+- [Belső kommunikációs gyakornok](https://haszno.com/hu/allasok/kulso/841304) – Budapest · **85**
 - [Digitális tananyag- és vizuális tartalomfejlesztő gyakornok](https://haszno.com/hu/allasok/kulso/803232) – Budapest · **85**
 
 ## Grafton Recruitment (1)
@@ -271,9 +271,9 @@ Haszno Score: **69**/100
 
 ## Horvath Jozsef (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Online marketinges munkatárs](https://haszno.com/hu/allasok/kulso/650709) – Zalaegerszeg · **70**
+- [Online marketinges munkatárs](https://haszno.com/hu/allasok/kulso/650709) – Zalaegerszeg · **65**
 
 ## Hungaropharma Zrt. (1)
 
@@ -307,22 +307,23 @@ Haszno Score: **76**/100
 
 ## Janus Henderson Investors (3)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Junior Proposal Writer](https://haszno.com/hu/allasok/kulso/753145) – Budapest · **73**
-- [Associate, Product Marketing Production](https://haszno.com/hu/allasok/kulso/703487) – Budapest · **75**
-- [Associate, Email Marketing Specialist](https://haszno.com/hu/allasok/kulso/703486) – Budapest · **75**
+- [Associate, Product Marketing Production](https://haszno.com/hu/allasok/kulso/703487) – Budapest · **73**
+- [Associate, Email Marketing Specialist](https://haszno.com/hu/allasok/kulso/703486) – Budapest · **73**
 
 ## Job Szemelyzeti Tanacsado Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Marketing&amp;Trade Marketing Assistant](https://haszno.com/hu/allasok/kulso/803231) – Hungary · **73**
+- [Marketing&amp;Trade Marketing Assistant](https://haszno.com/hu/allasok/kulso/803231) – Hungary · **75**
 
-## K H Bank Zrt. (1)
+## K H Bank Zrt. (2)
 
-Haszno Score: **74**/100
+Haszno Score: **81**/100
 
+- [prémium banki tanácsadó - Kisvárda](https://haszno.com/hu/allasok/kulso/850990) – Kisvarda · **88** · 🆕
 - [prémium banki tanácsadó - Tiszakécske](https://haszno.com/hu/allasok/kulso/254335) – Tiszakecske · **74**
 
 ## Keskeny és Tarsai Kft. (1)
@@ -434,6 +435,12 @@ Haszno Score: **80**/100
 - [Marketing koordinátor](https://haszno.com/hu/allasok/kulso/789135) – Budapest · **82**
 - [Own Brand Category Management Expert](https://haszno.com/hu/allasok/kulso/703488) – Budapest · **75**
 
+## Mol Nyrt. (1)
+
+Haszno Score: **85**/100
+
+- [Own Brand Category Management Expert](https://haszno.com/hu/allasok/kulso/850949) – Budapest · **85**
+
 ## MŰISZ Iskolaszövetkezet (4)
 
 Haszno Score: **80**/100
@@ -463,9 +470,9 @@ Haszno Score: **73**/100
 
 ## Nemzeti Media és Hirkozlesi Hatosag (2)
 
-Haszno Score: **78**/100
+Haszno Score: **81**/100
 
-- [Kommunikációs fókuszú projektmenedzsment szakértő](https://haszno.com/hu/allasok/kulso/741039) – Budapest · **78**
+- [Kommunikációs fókuszú projektmenedzsment szakértő](https://haszno.com/hu/allasok/kulso/741039) – Budapest · **83**
 - [Szövegíró munkatárs](https://haszno.com/hu/allasok/kulso/459055) – Budapest · **78**
 
 ## Norsk Hydro (1)
@@ -527,10 +534,10 @@ Haszno Score: **70**/100
 
 ## Raiffeisen Bank Zrt. (2)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
 - [SEO ÉS GEO FÓKUSZÚ DIGITÁLIS MARKETING MENEDZSER](https://haszno.com/hu/allasok/kulso/650823) – Budapest · **78**
-- [SENIOR PRÉMIUM TANÁCSADÓ - BOCSKAI ÚT](https://haszno.com/hu/allasok/kulso/459164) – Budapest · **75**
+- [SENIOR PRÉMIUM TANÁCSADÓ - BOCSKAI ÚT](https://haszno.com/hu/allasok/kulso/459164) – Budapest · **80**
 
 ## Rich Mind Universe Kft. (1)
 

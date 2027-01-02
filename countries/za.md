@@ -165,7 +165,7 @@ Haszno Score: **75**/100
 
 ## World Fuel Services (2)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
 - [Rewards Program Administrator](https://haszno.com/hu/allasok/kulso/763038) – South Africa · **68**
-- [Billing Coordinator \| Financial Operations](https://haszno.com/hu/allasok/kulso/707431) – South Africa · **68**
+- [Billing Coordinator \| Financial Operations](https://haszno.com/hu/allasok/kulso/707431) – South Africa · **66**

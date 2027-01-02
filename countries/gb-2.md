@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,982 open jobs · 1,092 companies · Haszno Score 76/100 · 🆕 28 new in 24 h
+4,981 open jobs · 1,091 companies · Haszno Score 76/100 · 🆕 28 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -2946,7 +2946,7 @@ Haszno Score: **73**/100
 - [Market Street Baker](https://haszno.com/hu/allasok/kulso/543633) – Newtown · **75**
 - [Driver - Home Delivery](https://haszno.com/hu/allasok/kulso/543632) – Seaham · **73**
 - [Online Team Leader](https://haszno.com/hu/allasok/kulso/543631) – Seaham · **71**
-- [Customer Assistant - Market Street &amp; Cafe](https://haszno.com/hu/allasok/kulso/541686) – Paisley · **76**
+- [Customer Assistant - Market Street &amp; Cafe](https://haszno.com/hu/allasok/kulso/541686) – Paisley · **73**
 
 ## WNS Global Services (1)
 

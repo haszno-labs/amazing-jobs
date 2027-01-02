@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-8,577 open jobs · 2,206 companies · Haszno Score 76/100 · 🆕 131 new in 24 h
+8,577 open jobs · 2,206 companies · Haszno Score 76/100 · 🆕 127 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -2947,7 +2947,7 @@ Haszno Score: **74**/100
 
 - [MAX Kalmar 1 - Gamla Polishuset söker restaurangbiträde](https://haszno.com/hu/allasok/kulso/847703) – Kalmar · **76** · 🆕
 - [MAX Umeå 3 Söderslätt söker biträdande restaurangchef](https://haszno.com/hu/allasok/kulso/843661) – Umeå · **76** · 🆕
-- [MAX Umeå City söker biträdande restaurangchefer](https://haszno.com/hu/allasok/kulso/832692) – Umeå · **76** · 🆕
+- [MAX Umeå City söker biträdande restaurangchefer](https://haszno.com/hu/allasok/kulso/832692) – Umeå · **76**
 - [MAX Länna söker restaurangbiträde](https://haszno.com/hu/allasok/kulso/828127) – Huddinge · **76**
 - [MAX Hörby söker restaurangbiträde](https://haszno.com/hu/allasok/kulso/828126) – Hörby · **76**
 - [MAX Falkenberg söker restaurangbiträde](https://haszno.com/hu/allasok/kulso/784841) – Falkenberg · **76**

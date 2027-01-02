@@ -1,8 +1,13 @@
 # Budaörs · Hungary – Magyarország
 
-52 open jobs · 35 companies · Haszno Score 78/100
+54 open jobs · 36 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+
+- [Épületgépészeti eladó (Budaörs)](https://haszno.com/hu/allasok/kulso/850876) – Szerelvenybolt Kft. – Budaörs · **78** · 🆕
+- [Diákmunka - Junior üzemeltetési mérnök](https://haszno.com/hu/allasok/kulso/850969) – MŰISZ Iskolaszövetkezet – Budaörs · **85** · 🆕
 
 ## Adok Kft. (1)
 
@@ -49,9 +54,9 @@ Haszno Score: **73**/100
 
 ## Extor Holding Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **78**/100
 
-- [Junior könyvelő](https://haszno.com/hu/allasok/kulso/741024) – Budaörs · **73**
+- [Junior könyvelő](https://haszno.com/hu/allasok/kulso/741024) – Budaörs · **78**
 
 ## Flaga Hungaria Kft. (1)
 
@@ -74,10 +79,10 @@ Haszno Score: **72**/100
 
 ## Kfc (2)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Éttermi munkatárs - Budaörs Auchan](https://haszno.com/hu/allasok/kulso/442392) – Budaörs · **72**
-- [Éttermi munkatárs - Budaörs Tesco Autós Étterem](https://haszno.com/hu/allasok/kulso/442391) – Budaörs · **72**
+- [Éttermi munkatárs - Budaörs Auchan](https://haszno.com/hu/allasok/kulso/442392) – Budaörs · **67**
+- [Éttermi munkatárs - Budaörs Tesco Autós Étterem](https://haszno.com/hu/allasok/kulso/442391) – Budaörs · **67**
 
 ## Kontron Hungary (1)
 
@@ -125,10 +130,10 @@ Haszno Score: **81**/100
 
 ## Mercarius Kft. (2)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
 - [Autószerelő](https://haszno.com/hu/allasok/kulso/750287) – Budaörs · **80**
-- [Használt autó értékesítő](https://haszno.com/hu/allasok/kulso/490975) – Budaörs · **80**
+- [Használt autó értékesítő](https://haszno.com/hu/allasok/kulso/490975) – Budaörs · **75**
 
 ## Metro Kereskedelmi Kft. (1)
 
@@ -149,17 +154,18 @@ Haszno Score: **82**/100
 - [Online magazin szerkesztő gyakornok – Budaörs](https://haszno.com/hu/allasok/kulso/709966) – Budaörs · **86**
 - [Bútorbolti értékesítő](https://haszno.com/hu/allasok/kulso/632458) – Budaörs · **78**
 
-## MŰISZ Iskolaszövetkezet (1)
+## MŰISZ Iskolaszövetkezet (2)
 
-Haszno Score: **78**/100
+Haszno Score: **82**/100
 
+- [Diákmunka - Junior üzemeltetési mérnök](https://haszno.com/hu/allasok/kulso/850969) – Budaörs · **85** · 🆕
 - [Diákmunka - Ügyfélkapcsolati CALL Centeres](https://haszno.com/hu/allasok/kulso/650879) – Budaörs · **78**
 
 ## New Work Offices Zartkoruen Mukodo Reszvenytarsasag (1)
 
-Haszno Score: **73**/100
+Haszno Score: **78**/100
 
-- [Ügyfélkapcsolati munkatárs](https://haszno.com/hu/allasok/kulso/741038) – Budaörs · **73**
+- [Ügyfélkapcsolati munkatárs](https://haszno.com/hu/allasok/kulso/741038) – Budaörs · **78**
 
 ## Obi Hungary Retail Kft. (1)
 
@@ -169,9 +175,15 @@ Haszno Score: **81**/100
 
 ## Pepco Hungary Kft. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **86**/100
 
-- [Eladó-pénztáros (Budaörs)](https://haszno.com/hu/allasok/kulso/703618) – Budaörs · **83**
+- [Eladó-pénztáros (Budaörs)](https://haszno.com/hu/allasok/kulso/703618) – Budaörs · **86**
+
+## Szerelvenybolt Kft. (1)
+
+Haszno Score: **78**/100
+
+- [Épületgépészeti eladó (Budaörs)](https://haszno.com/hu/allasok/kulso/850876) – Budaörs · **78** · 🆕
 
 ## Tchibo Budapest Kft. (1)
 

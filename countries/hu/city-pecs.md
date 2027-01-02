@@ -59,9 +59,9 @@ Haszno Score: **75**/100
 
 ## Elmu Halozati Eloszto Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **78**/100
 
-- [Hálózati tervezési szakértő](https://haszno.com/hu/allasok/kulso/459098) – Pécs · **73**
+- [Hálózati tervezési szakértő](https://haszno.com/hu/allasok/kulso/459098) – Pécs · **78**
 
 ## EUTALENTS (1)
 
@@ -78,15 +78,15 @@ Haszno Score: **78**/100
 
 ## Futar Hr Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Étel- és Csomagfutár (Pécs, Szeged)](https://haszno.com/hu/allasok/kulso/769784) – Pécs · **73**
+- [Étel- és Csomagfutár (Pécs, Szeged)](https://haszno.com/hu/allasok/kulso/769784) – Pécs · **68**
 
 ## Harman Becker Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **78**/100
 
-- [MES Support Engineer](https://haszno.com/hu/allasok/kulso/358120) – Pécs · **73**
+- [MES Support Engineer](https://haszno.com/hu/allasok/kulso/358120) – Pécs · **78**
 
 ## Harman Professional Kft. (1)
 
@@ -149,9 +149,9 @@ Haszno Score: **70**/100
 
 ## Multi Alarm Zrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **81**/100
 
-- [Vagyonvédelmi diszpécser](https://haszno.com/hu/allasok/kulso/669336) – Pécs · **78**
+- [Vagyonvédelmi diszpécser](https://haszno.com/hu/allasok/kulso/669336) – Pécs · **81**
 
 ## Novochem Agro Kft. (1)
 
@@ -167,9 +167,9 @@ Haszno Score: **74**/100
 
 ## Pepco Hungary Kft. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **83**/100
 
-- [Üzletvezető (Pécs)](https://haszno.com/hu/allasok/kulso/769781) – Pécs · **80**
+- [Üzletvezető (Pécs)](https://haszno.com/hu/allasok/kulso/769781) – Pécs · **83**
 
 ## Prodiák Iskolaszövetkezet (4)
 
@@ -225,9 +225,9 @@ Haszno Score: **72**/100
 
 ## Unicredit Bank Zrt. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **88**/100
 
-- [Lakossági tanácsadó - Pécs](https://haszno.com/hu/allasok/kulso/741075) – Pécs · **83**
+- [Lakossági tanácsadó - Pécs](https://haszno.com/hu/allasok/kulso/741075) – Pécs · **88**
 
 ## Veolia (1)
 

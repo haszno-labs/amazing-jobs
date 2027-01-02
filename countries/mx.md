@@ -242,9 +242,9 @@ Haszno Score: **70**/100
 
 ## Grupak (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Ejecutivo de Ventas](https://haszno.com/hu/allasok/kulso/707437) – Mexico · **65**
+- [Ejecutivo de Ventas](https://haszno.com/hu/allasok/kulso/707437) – Mexico · **63**
 
 ## Grupo Caliente (1)
 
@@ -367,14 +367,14 @@ Haszno Score: **67**/100
 
 - [Analista de Prevención de Fraude - Home Office](https://haszno.com/hu/allasok/kulso/738386) – Mexico · **68**
 - [Analista Sr. De BI - Home Office](https://haszno.com/hu/allasok/kulso/707579) – Mexico · **66**
-- [Product Analyst - Home Office](https://haszno.com/hu/allasok/kulso/707434) – Mexico · **68**
+- [Product Analyst - Home Office](https://haszno.com/hu/allasok/kulso/707434) – Mexico · **66**
 
 ## Mindrift (2)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/793671) – Mexico · **77**
-- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/707520) – Mexico · **72**
+- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/707520) – Mexico · **70**
 
 ## MindTech (1)
 

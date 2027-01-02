@@ -1,10 +1,10 @@
 # Germany – Németország
 
-2,190 open jobs · 765 companies · Haszno Score 75/100 · 🆕 125 new in 24 h
+2,191 open jobs · 765 companies · Haszno Score 75/100 · 🆕 93 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (125)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (93)
 
 - [GTM Associate](https://haszno.com/hu/allasok/kulso/849943) – comstruct ICT – Munich · **76** · 🆕
 - [Account Executive](https://haszno.com/hu/allasok/kulso/849942) – comstruct ICT – Munich · **76** · 🆕
@@ -46,7 +46,7 @@
 - [Senior Product Engineer (m/f/x)](https://haszno.com/hu/allasok/kulso/845540) – Makersite GmbH – Remote job, Remote · **88** · 🆕
 - [Strategic Account Manager Public Sector (m/w/d)](https://haszno.com/hu/allasok/kulso/845541) – virtual7 GmbH – Homeoffice, Remote · **84** · 🆕
 - [Account Executive Deutschland](https://haszno.com/hu/allasok/kulso/845542) – Innova Market Insights – Remote job, Remote · **71** · 🆕
-- … 85 more, marked 🆕 in the company list (all parts)
+- … 53 more, marked 🆕 in the company list (all parts)
 
 ## 0G (1)
 
@@ -1563,7 +1563,7 @@ Haszno Score: **83**/100
 - [IT-Administrator / Fachinformatiker Systemintegration m/w/d](https://haszno.com/hu/allasok/kulso/831539) – Aichach, Bayern, Deutschland · **84**
 - [Werkstudent/Praktikant/in – Digitalisierung, Projektmanagement &amp; kaufmännischer Bereich (m/w/d)](https://haszno.com/hu/allasok/kulso/831538) – Aichach, Bayern, Deutschland · **84**
 - [Junior Consultant Digitalisierung – für Berufseinsteiger &amp; Quereinsteiger (m/w/d)](https://haszno.com/hu/allasok/kulso/831537) – Aichach, Bayern, Deutschland · **84**
-- [Werkstudent/Praktikant/in – Digitalisierung, Projektmanagement &amp; kaufmännischer Bereich (m/w/d)](https://haszno.com/hu/allasok/kulso/643117) – Aichach, Bayern, Deutschland · **77**
+- [IT-Administrator / Fachinformatiker Systemintegration m/w/d](https://haszno.com/hu/allasok/kulso/643118) – Aichach, Bayern, Deutschland · **77**
 
 ## Distribusion Technologies (1)
 
@@ -3201,13 +3201,13 @@ Haszno Score: **73**/100
 
 ## Lionflence (6)
 
-Haszno Score: **72**/100
+Haszno Score: **73**/100
 
 - [Junior Artist Manager / Influencer Manager (m/w/d)](https://haszno.com/hu/allasok/kulso/845532) – Berlin · **74** · 🆕
 - [Artist Manager / Influencer Manager (m/w/d)](https://haszno.com/hu/allasok/kulso/845531) – Berlin · **74** · 🆕
 - [Senior Artist Manager / Influencer Manager (m/w/d)](https://haszno.com/hu/allasok/kulso/845530) – Berlin · **74** · 🆕
+- [Junior Artist Manager / Influencer Manager (m/w/d)](https://haszno.com/hu/allasok/kulso/812743) – Berlin · **74**
 - [Artist Manager / Influencer Manager (m/w/d)](https://haszno.com/hu/allasok/kulso/812742) – Berlin · **74**
-- [Junior Artist Manager / Influencer Manager (m/w/d)](https://haszno.com/hu/allasok/kulso/707196) – Berlin · **67**
 - [Senior Artist Manager / Influencer Manager (m/w/d)](https://haszno.com/hu/allasok/kulso/707194) – Berlin · **67**
 
 ## Lippe Personal GmbH (1)
@@ -3608,49 +3608,49 @@ Haszno Score: **69**/100
 
 Haszno Score: **84**/100
 
-- [IT Support Specialist 2nd Level (m/w/d)](https://haszno.com/hu/allasok/kulso/836070) – Munich · **86** · 🆕
-- [Konstrukteur Maschinenbau (m/w/d)](https://haszno.com/hu/allasok/kulso/836069) – Munich · **86** · 🆕
-- [Technischer Redakteur (m/w/d)](https://haszno.com/hu/allasok/kulso/836068) – Munich · **86** · 🆕
-- [Projektleiter Hochbau (m/w/d)](https://haszno.com/hu/allasok/kulso/836067) – Munich · **86** · 🆕
-- [Sales Manager im Außendienst (m/w/d) 100% Remote](https://haszno.com/hu/allasok/kulso/836065) – Stuttgart · **86** · 🆕
-- [HSE Manager (m/w/d)](https://haszno.com/hu/allasok/kulso/836063) – Munich · **86** · 🆕
-- [Softwareentwickler Automatisierungstechnik SPS (m/w/d)](https://haszno.com/hu/allasok/kulso/836062) – Munich · **86** · 🆕
-- [Sales Manager (m/w/d) - Technischer Vertrieb](https://haszno.com/hu/allasok/kulso/836061) – Munich · **86** · 🆕
-- [Personalreferent HR Administration &amp; Arbeitnehmerüberlassung (m/w/d)](https://haszno.com/hu/allasok/kulso/836060) – Munich · **86** · 🆕
-- [RAMS-Manager (m/w/d)](https://haszno.com/hu/allasok/kulso/836059) – Bonn · **86** · 🆕
-- [Customer Service Specialist (m/w/d)](https://haszno.com/hu/allasok/kulso/836058) – Munich · **86** · 🆕
-- [Elektrofachkraft - Elektroniker (m/w/d)](https://haszno.com/hu/allasok/kulso/836057) – Aachen · **86** · 🆕
-- [Controller (m/w/d)](https://haszno.com/hu/allasok/kulso/836056) – Munich · **88** · 🆕
-- [IT-Manager Vertrags- und Providermanagement (m/w/d)](https://haszno.com/hu/allasok/kulso/836054) – Cologne · **86** · 🆕
-- [Technischer Vertriebsmitarbeiter Außendienst (m/w/d)](https://haszno.com/hu/allasok/kulso/836053) – Munich · **88** · 🆕
-- [Nachhaltigkeitsmanager (m/w/d) Leipzig](https://haszno.com/hu/allasok/kulso/836052) – Leipzig · **86** · 🆕
-- [Geschäftskundenberater (m/w/d) in der Bank](https://haszno.com/hu/allasok/kulso/836050) – Munich · **88** · 🆕
-- [Softwareentwickler Embedded Systems (m/w/d)](https://haszno.com/hu/allasok/kulso/836049) – Dresden · **88** · 🆕
-- [Elektrokonstrukteur (m/w/d)](https://haszno.com/hu/allasok/kulso/836047) – Munich · **86** · 🆕
-- [3D-Konstrukteur (m/w/d)](https://haszno.com/hu/allasok/kulso/836046) – Munich · **86** · 🆕
-- [IT-Systemadministrator (m/w/d)](https://haszno.com/hu/allasok/kulso/836045) – Munich · **86** · 🆕
-- [Recruiter (m/w/d)](https://haszno.com/hu/allasok/kulso/836044) – Munich · **88** · 🆕
-- [Projektleiter Elektrotechnik (m/w/d)](https://haszno.com/hu/allasok/kulso/836043) – Munich · **86** · 🆕
-- [IT System Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/836042) – Augsburg · **88** · 🆕
-- [Servicetechniker Elektrotechnik (m/w/d) Aachen](https://haszno.com/hu/allasok/kulso/836041) – Aachen · **86** · 🆕
-- [Entwicklungsingenieur Konstruktion (m/w/d)](https://haszno.com/hu/allasok/kulso/836040) – Munich · **86** · 🆕
-- [SAP HCM Consultant (m/w/d)](https://haszno.com/hu/allasok/kulso/836039) – Munich · **88** · 🆕
-- [IT-Anforderungsanalyst (m/w/d)](https://haszno.com/hu/allasok/kulso/836038) – Bonn · **86** · 🆕
-- [SAP SuccessFactors Berater (m/w/d)](https://haszno.com/hu/allasok/kulso/836037) – Munich · **88** · 🆕
-- [Software Tester (m/w/d)](https://haszno.com/hu/allasok/kulso/836036) – Munich · **86** · 🆕
-- [Projektmanager Finanzwesen SAP (m/w/d)](https://haszno.com/hu/allasok/kulso/836035) – Munich · **88** · 🆕
-- [Prozessingenieur (m/w/d)](https://haszno.com/hu/allasok/kulso/836034) – Dresden · **86** · 🆕
-- [Konstrukteur Maschinenbau (m/w/d)](https://haszno.com/hu/allasok/kulso/679803) – Munich · **79**
+- [IT Support Specialist 2nd Level (m/w/d)](https://haszno.com/hu/allasok/kulso/836070) – Munich · **86**
+- [Konstrukteur Maschinenbau (m/w/d)](https://haszno.com/hu/allasok/kulso/836069) – Munich · **86**
+- [Technischer Redakteur (m/w/d)](https://haszno.com/hu/allasok/kulso/836068) – Munich · **86**
+- [Projektleiter Hochbau (m/w/d)](https://haszno.com/hu/allasok/kulso/836067) – Munich · **86**
+- [Sales Manager im Außendienst (m/w/d) 100% Remote](https://haszno.com/hu/allasok/kulso/836065) – Stuttgart · **86**
+- [HSE Manager (m/w/d)](https://haszno.com/hu/allasok/kulso/836063) – Munich · **86**
+- [Softwareentwickler Automatisierungstechnik SPS (m/w/d)](https://haszno.com/hu/allasok/kulso/836062) – Munich · **86**
+- [Sales Manager (m/w/d) - Technischer Vertrieb](https://haszno.com/hu/allasok/kulso/836061) – Munich · **86**
+- [Personalreferent HR Administration &amp; Arbeitnehmerüberlassung (m/w/d)](https://haszno.com/hu/allasok/kulso/836060) – Munich · **86**
+- [RAMS-Manager (m/w/d)](https://haszno.com/hu/allasok/kulso/836059) – Bonn · **86**
+- [Customer Service Specialist (m/w/d)](https://haszno.com/hu/allasok/kulso/836058) – Munich · **86**
+- [Elektrofachkraft - Elektroniker (m/w/d)](https://haszno.com/hu/allasok/kulso/836057) – Aachen · **86**
+- [Controller (m/w/d)](https://haszno.com/hu/allasok/kulso/836056) – Munich · **88**
+- [IT-Manager Vertrags- und Providermanagement (m/w/d)](https://haszno.com/hu/allasok/kulso/836054) – Cologne · **86**
+- [Technischer Vertriebsmitarbeiter Außendienst (m/w/d)](https://haszno.com/hu/allasok/kulso/836053) – Munich · **88**
+- [Nachhaltigkeitsmanager (m/w/d) Leipzig](https://haszno.com/hu/allasok/kulso/836052) – Leipzig · **86**
+- [Geschäftskundenberater (m/w/d) in der Bank](https://haszno.com/hu/allasok/kulso/836050) – Munich · **88**
+- [Softwareentwickler Embedded Systems (m/w/d)](https://haszno.com/hu/allasok/kulso/836049) – Dresden · **88**
+- [Elektrokonstrukteur (m/w/d)](https://haszno.com/hu/allasok/kulso/836047) – Munich · **86**
+- [3D-Konstrukteur (m/w/d)](https://haszno.com/hu/allasok/kulso/836046) – Munich · **86**
+- [IT-Systemadministrator (m/w/d)](https://haszno.com/hu/allasok/kulso/836045) – Munich · **86**
+- [Recruiter (m/w/d)](https://haszno.com/hu/allasok/kulso/836044) – Munich · **88**
+- [Projektleiter Elektrotechnik (m/w/d)](https://haszno.com/hu/allasok/kulso/836043) – Munich · **86**
+- [IT System Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/836042) – Augsburg · **88**
+- [Servicetechniker Elektrotechnik (m/w/d) Aachen](https://haszno.com/hu/allasok/kulso/836041) – Aachen · **86**
+- [Entwicklungsingenieur Konstruktion (m/w/d)](https://haszno.com/hu/allasok/kulso/836040) – Munich · **86**
+- [SAP HCM Consultant (m/w/d)](https://haszno.com/hu/allasok/kulso/836039) – Munich · **88**
+- [IT-Anforderungsanalyst (m/w/d)](https://haszno.com/hu/allasok/kulso/836038) – Bonn · **86**
+- [SAP SuccessFactors Berater (m/w/d)](https://haszno.com/hu/allasok/kulso/836037) – Munich · **88**
+- [Software Tester (m/w/d)](https://haszno.com/hu/allasok/kulso/836036) – Munich · **86**
+- [Projektmanager Finanzwesen SAP (m/w/d)](https://haszno.com/hu/allasok/kulso/836035) – Munich · **88**
+- [Prozessingenieur (m/w/d)](https://haszno.com/hu/allasok/kulso/836034) – Dresden · **86**
+- [IT Support Specialist 2nd Level (m/w/d)](https://haszno.com/hu/allasok/kulso/679804) – Munich · **79**
 - [Technischer Redakteur (m/w/d)](https://haszno.com/hu/allasok/kulso/679802) – Munich · **79**
-- [Sales Manager im Außendienst (m/w/d) 100% Remote](https://haszno.com/hu/allasok/kulso/679801) – Stuttgart · **79**
 - [HSE Manager (m/w/d)](https://haszno.com/hu/allasok/kulso/679799) – Munich · **79**
 - [Projektleiter Hochbau (m/w/d)](https://haszno.com/hu/allasok/kulso/679798) – Munich · **79**
-- [Customer Service Specialist (m/w/d)](https://haszno.com/hu/allasok/kulso/679792) – Munich · **79**
-- [Controller (m/w/d)](https://haszno.com/hu/allasok/kulso/679790) – Munich · **81**
-- [IT-Systemadministrator (m/w/d)](https://haszno.com/hu/allasok/kulso/679781) – Munich · **79**
-- [Elektrokonstrukteur (m/w/d)](https://haszno.com/hu/allasok/kulso/679780) – Munich · **79**
-- [3D-Konstrukteur (m/w/d)](https://haszno.com/hu/allasok/kulso/679779) – Munich · **79**
-- [Projektleiter Elektrotechnik (m/w/d)](https://haszno.com/hu/allasok/kulso/679776) – Munich · **79**
+- [Personalreferent HR Administration &amp; Arbeitnehmerüberlassung (m/w/d)](https://haszno.com/hu/allasok/kulso/679794) – Munich · **79**
+- [RAMS-Manager (m/w/d)](https://haszno.com/hu/allasok/kulso/679793) – Bonn · **79**
+- [IT-Manager Vertrags- und Providermanagement (m/w/d)](https://haszno.com/hu/allasok/kulso/679787) – Cologne · **79**
+- [Technischer Vertriebsmitarbeiter Außendienst (m/w/d)](https://haszno.com/hu/allasok/kulso/679786) – Munich · **81**
+- [Geschäftskundenberater (m/w/d) in der Bank](https://haszno.com/hu/allasok/kulso/679784) – Munich · **81**
+- [Recruiter (m/w/d)](https://haszno.com/hu/allasok/kulso/679778) – Munich · **81**
+- [IT System Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/679777) – Augsburg · **81**
 - [SAP HCM Consultant (m/w/d)](https://haszno.com/hu/allasok/kulso/679775) – Munich · **81**
 - [IT-Anforderungsanalyst (m/w/d)](https://haszno.com/hu/allasok/kulso/679772) – Bonn · **79**
 - [SAP SuccessFactors Berater (m/w/d)](https://haszno.com/hu/allasok/kulso/679771) – Munich · **81**
@@ -5710,7 +5710,7 @@ Haszno Score: **74**/100
 - [Manager of Data Science &amp; Analytics, Money Movement and Revenue Streams](https://haszno.com/hu/allasok/kulso/771387) – Berlin · **78**
 - [Engineering Manager, Buyer](https://haszno.com/hu/allasok/kulso/637838) – Berlin · **69**
 
-## virtual7 GmbH (23)
+## virtual7 GmbH (24)
 
 Haszno Score: **83**/100
 
@@ -5732,10 +5732,11 @@ Haszno Score: **83**/100
 - [Senior Oracle Data Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/788164) – Homeoffice, Remote · **84**
 - [AI Solution Architect (m/w/d)](https://haszno.com/hu/allasok/kulso/788163) – Homeoffice, Remote · **84**
 - [Senior DevSecOps Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/747411) – Nürnberg, Mittelfranken, Bayern, Deutschland · **79**
-- [Data Analytics Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/747410) – Homeoffice, Remote · **79**
 - [(Senior) Oracle Data Warehouse / BI-Developer (m/w/d)](https://haszno.com/hu/allasok/kulso/747409) – Karlsruhe, Baden-Württemberg, Deutschland · **79**
+- [Senior Java Fullstack Developer (m/w/d)](https://haszno.com/hu/allasok/kulso/747407) – Hamburg, Hamburg, Deutschland · **79**
 - [Cloud Platform Engineer - Betrieb (m/w/d)](https://haszno.com/hu/allasok/kulso/731952) – Homeoffice, Remote · **81**
 - [Senior GCA Infrastructure Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/643166) – Homeoffice, Remote · **79**
+- [Data Analytics Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/643164) – Homeoffice, Remote · **77**
 - [(Senior) Java Fullstack Developer (m/w/d)](https://haszno.com/hu/allasok/kulso/643162) – Hamburg, Hamburg, Deutschland · **77**
 
 ## virtualimmo (1)

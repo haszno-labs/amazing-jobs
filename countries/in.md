@@ -1,6 +1,6 @@
 # India
 
-337 open jobs · 228 companies · Haszno Score 72/100 · 🆕 20 new in 24 h
+338 open jobs · 228 companies · Haszno Score 72/100 · 🆕 20 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -303,11 +303,12 @@ Haszno Score: **73**/100
 
 - [Senior Full-Stack Engineer - 3-Months Contract](https://haszno.com/hu/allasok/kulso/831907) – India · **73**
 
-## CoinDCX (1)
+## CoinDCX (2)
 
-Haszno Score: **66**/100
+Haszno Score: **74**/100
 
-- [Senior Manager - Data Privacy &amp; Protection](https://haszno.com/hu/allasok/kulso/715333) – Bengaluru, Karnataka, India · **66**
+- [Executive - SEO/ASO](https://haszno.com/hu/allasok/kulso/850863) – Bengaluru, Karnataka, India · **78**
+- [Senior Manager - Data Privacy &amp; Protection](https://haszno.com/hu/allasok/kulso/715333) – Bengaluru, Karnataka, India · **69**
 
 ## Concentrix (1)
 
@@ -317,9 +318,9 @@ Haszno Score: **72**/100
 
 ## Concept Reply US (1)
 
-Haszno Score: **68**/100
+Haszno Score: **63**/100
 
-- [Senior .NET Full Stack Developer (React)](https://haszno.com/hu/allasok/kulso/641750) – Kochi, Kerala, India · **68**
+- [Senior .NET Full Stack Developer (React)](https://haszno.com/hu/allasok/kulso/641750) – Kochi, Kerala, India · **63**
 
 ## Conduent (2)
 
@@ -492,9 +493,9 @@ Haszno Score: **75**/100
 
 ## EXL (10)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
-- [Cat Modeler](https://haszno.com/hu/allasok/kulso/781548) – Gurugram, Haryana, India · **73**
+- [Cat Modeler](https://haszno.com/hu/allasok/kulso/781548) – Gurugram, Haryana, India · **68**
 - [Associate - Business Analyst-Application Development-Backend Development](https://haszno.com/hu/allasok/kulso/773653) – Noida, Uttar Pradesh, India · **71**
 - [4400294-Executives](https://haszno.com/hu/allasok/kulso/760807) – Pune Division, Maharashtra, India · **65**
 - [Java Full Stack Developer](https://haszno.com/hu/allasok/kulso/760802) – Bengaluru, Karnataka, India · **64**
@@ -579,10 +580,10 @@ Haszno Score: **65**/100
 
 ## Globex Digital (3)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
 - [Application Support Engineer - GXP, APP Support, IT Application Support Engineer](https://haszno.com/hu/allasok/kulso/787074) – Deori, Madhya Pradesh, India · **72**
-- [Application Support Engineer - GXP, APP Support, IT Application Support Engineer](https://haszno.com/hu/allasok/kulso/781556) – Hyderabad, Telangana, India · **72**
+- [Application Support Engineer - GXP, APP Support, IT Application Support Engineer](https://haszno.com/hu/allasok/kulso/781556) – Hyderabad, Telangana, India · **67**
 - [Application Support Analyst - GXP](https://haszno.com/hu/allasok/kulso/773659) – Hyderabad, Telangana, India · **67**
 
 ## GP Strategies Corporation (1)
@@ -821,9 +822,9 @@ Haszno Score: **75**/100
 
 ## Marriott International (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Finance Executive (Work from Home) - JW Marriott Bengaluru Prestige Golfshire Re](https://haszno.com/hu/allasok/kulso/707428) – India · **70**
+- [Finance Executive (Work from Home) - JW Marriott Bengaluru Prestige Golfshire Re](https://haszno.com/hu/allasok/kulso/707428) – India · **68**
 
 ## Masabi Jobs (1)
 
@@ -1163,9 +1164,9 @@ Haszno Score: **70**/100
 
 ## Seisiunanalytics (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Coupa Consultant](https://haszno.com/hu/allasok/kulso/707423) – India · **68**
+- [Coupa Consultant](https://haszno.com/hu/allasok/kulso/707423) – India · **66**
 
 ## Selector (1)
 
@@ -1476,9 +1477,9 @@ Haszno Score: **72**/100
 
 ## Xloud Technologies (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [Vice President of Engineering \: Cloud Platform (VP Engineering \: Cloud Platform)](https://haszno.com/hu/allasok/kulso/781555) – New Delhi, Delhi, India · **71**
+- [Vice President of Engineering \: Cloud Platform (VP Engineering \: Cloud Platform)](https://haszno.com/hu/allasok/kulso/781555) – New Delhi, Delhi, India · **66**
 
 ## YCP (1)
 

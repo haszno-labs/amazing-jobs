@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-11,000 open jobs · 7,804 companies · Haszno Score 71/100 · 🆕 456 new in 24 h
+10,998 open jobs · 7,804 companies · Haszno Score 71/100 · 🆕 447 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -3512,9 +3512,9 @@ Haszno Score: **67**/100
 
 ## Seisiunanalytics (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Senior UiPath RPA Developer - Provider - Epic United States](https://haszno.com/hu/allasok/kulso/707427) – United States · **68**
+- [Senior UiPath RPA Developer - Provider - Epic United States](https://haszno.com/hu/allasok/kulso/707427) – United States · **66**
 
 ## Select Event Group, Inc. (2)
 
@@ -7338,9 +7338,9 @@ Haszno Score: **73**/100
 
 ## Teradyne (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Strategic Account Manager / Sales Engineer (Defense &amp; Aerospace, MA or NH) (Remo](https://haszno.com/hu/allasok/kulso/707511) – United States · **70**
+- [Strategic Account Manager / Sales Engineer (Defense &amp; Aerospace, MA or NH) (Remo](https://haszno.com/hu/allasok/kulso/707511) – United States · **68**
 
 ## Terex Corporation (1)
 
@@ -11156,7 +11156,7 @@ Haszno Score: **74**/100
 - [Principal, Software Engineer, Marketplace Technology](https://haszno.com/hu/allasok/kulso/777914) – United States · **72**
 - [(USA) Distinguished, Data Scientist](https://haszno.com/hu/allasok/kulso/747722) – United States · **72**
 - [(USA) Principal, Data Scientist](https://haszno.com/hu/allasok/kulso/747712) – United States · **72**
-- [(USA) Staff, Data Scientist](https://haszno.com/hu/allasok/kulso/707432) – United States · **72**
+- [(USA) Staff, Data Scientist](https://haszno.com/hu/allasok/kulso/707432) – United States · **70**
 - [(USA) Senior Partner, Advertising Sales, Walmart Connect](https://haszno.com/hu/allasok/kulso/684435) – United States · **70**
 - [(USA) Senior Manager, Program Management](https://haszno.com/hu/allasok/kulso/671092) – United States · **70**
 - [(USA) Distinguished, Design Researcher](https://haszno.com/hu/allasok/kulso/661980) – United States · **70**

@@ -1,6 +1,6 @@
 # Hungary – Magyarország
 
-4,549 open jobs · 1,802 companies · Haszno Score 77/100 · 🆕 68 new in 24 h
+4,588 open jobs · 1,818 companies · Haszno Score 77/100 · 🆕 97 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/hu.xml)
 
@@ -11,28 +11,28 @@
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [Budapest](hu/city-budapest.md) | 1,691 | 18 |
-| [Debrecen](hu/city-debrecen.md) | 118 | 1 |
-| [Székesfehérvár](hu/city-szekesfehervar.md) | 93 | 1 |
+| [Budapest](hu/city-budapest.md) | 1,706 | 24 |
+| [Debrecen](hu/city-debrecen.md) | 120 | 3 |
+| [Székesfehérvár](hu/city-szekesfehervar.md) | 93 |  |
+| [Győr](hu/city-gyor.md) | 81 | 9 |
 | [Miskolc](hu/city-miskolc.md) | 81 | 1 |
-| [Győr](hu/city-gyor.md) | 78 | 6 |
 | [Kecskemét](hu/city-kecskemet.md) | 63 | 2 |
 | [Pécs](hu/city-pecs.md) | 59 |  |
-| [Budaörs](hu/city-budaors.md) | 52 |  |
-| [Veszprém](hu/city-veszprem.md) | 46 |  |
+| [Budaörs](hu/city-budaors.md) | 54 | 2 |
+| [Veszprém](hu/city-veszprem.md) | 47 | 1 |
 | [Szeged](hu/city-szeged.md) | 45 | 2 |
 | [Szombathely](hu/city-szombathely.md) | 40 |  |
+| [Nyíregyháza](hu/city-nyiregyhaza.md) | 38 | 2 |
 | [Zalaegerszeg](hu/city-zalaegerszeg.md) | 38 | 1 |
-| [Nyíregyháza](hu/city-nyiregyhaza.md) | 37 | 1 |
 | [Szolnok](hu/city-szolnok.md) | 32 |  |
 | [Hatvan](hu/city-hatvan.md) | 31 |  |
 | [Tatabánya](hu/city-tatabanya.md) | 29 |  |
-| [Vecsés](hu/city-vecses.md) | 27 |  |
+| [Vecsés](hu/city-vecses.md) | 29 | 2 |
 | [Salgótarján](hu/city-salgotarjan.md) | 26 |  |
 | [Veresegyház](hu/city-veresegyhaz.md) | 25 |  |
 | [Üllő](hu/city-ullo.md) | 22 |  |
+| [Kaposvár](hu/city-kaposvar.md) | 21 | 1 |
 | [Komárom](hu/city-komarom.md) | 21 |  |
-| [Kaposvár](hu/city-kaposvar.md) | 20 |  |
 | [Maklár](hu/city-maklar.md) | 20 |  |
 | [Oroszlány](hu/city-oroszlany.md) | 20 |  |
 | [Törökbálint](hu/city-torokbalint.md) | 20 |  |
@@ -41,80 +41,80 @@
 | [Eger](hu/city-eger.md) | 18 |  |
 | [Békéscsaba](hu/city-bekescsaba.md) | 17 |  |
 | [Szekszárd](hu/city-szekszard.md) | 17 |  |
-| [Szigetszentmiklós](hu/city-szigetszentmiklos.md) | 17 |  |
 | [Érd](hu/city-erd.md) | 16 |  |
+| [Szigetszentmiklós](hu/city-szigetszentmiklos.md) | 16 |  |
 | [Lukacshaza](hu/city-lukacshaza.md) | 15 |  |
 | [Maďarsko](hu/city-madarsko.md) | 15 |  |
-| [Other places – Többi település](hu/city-other.md) | 1,031 | 17 |
-| [Place not given – Hely nincs megadva](hu/city-unknown.md) | 631 | 18 |
+| [Other places – Többi település](hu/city-other.md) | 1,037 | 24 |
+| [Place not given – Hely nincs megadva](hu/city-unknown.md) | 638 | 23 |
 
 ## By sector – Szakterület szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
 | [**Student and casual work – Diákmunka, alkalmi munka**](hu/student.md) | 618 | 6 |
-| [Management – Menedzsment](hu/sector-menedzsment.md) | 569 | 5 |
-| [Sales – Értékesítés](hu/sector-ertekesites.md) | 442 | 6 |
-| [Logistics – Logisztika](hu/sector-logisztika.md) | 376 | 2 |
+| [Management – Menedzsment](hu/sector-menedzsment.md) | 574 | 10 |
+| [Sales – Értékesítés](hu/sector-ertekesites.md) | 446 | 9 |
+| [Logistics – Logisztika](hu/sector-logisztika.md) | 379 | 5 |
 | [IT](hu/sector-it.md) | 370 | 4 |
-| [Finance – Pénzügy](hu/sector-penzugy.md) | 362 | 5 |
-| [Administration – Adminisztráció](hu/sector-adminisztracio.md) | 310 | 4 |
-| [Manufacturing – Gyártás](hu/sector-gyartas.md) | 310 | 9 |
-| [Construction – Építőipar](hu/sector-epitoipar.md) | 301 | 11 |
-| [Engineering – Mérnöki munka](hu/sector-mernok.md) | 261 | 6 |
-| [Hospitality – Vendéglátás](hu/sector-vendeglatas.md) | 208 | 3 |
-| [Other – Egyéb](hu/sector-egyeb.md) | 204 | 2 |
-| [Healthcare – Egészségügy](hu/sector-egeszsegugy.md) | 173 | 3 |
-| [Customer service – Ügyfélszolgálat](hu/sector-ugyfelszolgalat.md) | 167 | 3 |
-| [Marketing](hu/sector-marketing.md) | 156 | 2 |
+| [Finance – Pénzügy](hu/sector-penzugy.md) | 367 | 8 |
+| [Administration – Adminisztráció](hu/sector-adminisztracio.md) | 314 | 5 |
+| [Manufacturing – Gyártás](hu/sector-gyartas.md) | 313 | 12 |
+| [Construction – Építőipar](hu/sector-epitoipar.md) | 305 | 17 |
+| [Engineering – Mérnöki munka](hu/sector-mernok.md) | 264 | 8 |
+| [Hospitality – Vendéglátás](hu/sector-vendeglatas.md) | 209 | 3 |
+| [Other – Egyéb](hu/sector-egyeb.md) | 205 | 3 |
+| [Healthcare – Egészségügy](hu/sector-egeszsegugy.md) | 176 | 6 |
+| [Customer service – Ügyfélszolgálat](hu/sector-ugyfelszolgalat.md) | 167 | 2 |
+| [Marketing](hu/sector-marketing.md) | 158 | 2 |
 | [Education – Oktatás](hu/sector-oktatas.md) | 79 |  |
 | [Legal – Jog](hu/sector-jog.md) | 69 | 1 |
-| [Cleaning – Takarítás](hu/sector-takaritas.md) | 59 | 1 |
+| [Cleaning – Takarítás](hu/sector-takaritas.md) | 59 |  |
 | [AI – MI](hu/sector-ai.md) | 57 |  |
 | [Translation – Fordítás](hu/sector-forditas.md) | 44 |  |
-| [Agriculture – Mezőgazdaság](hu/sector-mezogazdasag.md) | 29 | 1 |
+| [Agriculture – Mezőgazdaság](hu/sector-mezogazdasag.md) | 30 | 2 |
 | [Beauty – Szépségipar](hu/sector-szepsegipar.md) | 3 |  |
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (68)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (97)
 
-- [Csomagoló](https://haszno.com/hu/allasok/kulso/841331) – Trenkwalder – Hungary · **69** · 🆕
-- [Elektromos karbantartó](https://haszno.com/hu/allasok/kulso/841243) – Trenkwalder – Kecskemét · **77** · 🆕
-- [Boltvezető (Somogy megye)](https://haszno.com/hu/allasok/kulso/841230) – Spar Magyarország Kft. – Bicske · **88** · 🆕
-- [Termelési technikus (FAM)](https://haszno.com/hu/allasok/kulso/841244) – Contemporary Amperex Technology Hungary Kft. Cath – Debrecen · **88** · 🆕
-- [HoReCa Értékesítési Képviselő - Budapest](https://haszno.com/hu/allasok/kulso/841231) – Culligan Hungary Kft. – Budapest · **83** · 🆕
-- [Risk Engineer](https://haszno.com/hu/allasok/kulso/841188) – Uniqa Biztosito Zartkoruen Mukodo Reszvenytarsasag – Budapest · **83** · 🆕
-- [Minőségbiztosítási mérnök](https://haszno.com/hu/allasok/kulso/841245) – Humanfield Kft. – Hungary · **80** · 🆕
-- [Gyártástámogató mérnök](https://haszno.com/hu/allasok/kulso/841246) – Humanfield Kft. – Hungary · **80** · 🆕
-- [Area Sales Manager (Nyugat-Magyarország)](https://haszno.com/hu/allasok/kulso/841232) – Humanfield Kft. – Hungary · **80** · 🆕
-- [Kontroller](https://haszno.com/hu/allasok/kulso/841343) – Humanfield Kft. – Hungary · **80** · 🆕
-- [Mechatronikai technikus(Budapest)](https://haszno.com/hu/allasok/kulso/841332) – Bardi Auto Zrt. – Budapest · **85** · 🆕
-- [Reggelizető szakács](https://haszno.com/hu/allasok/kulso/841368) – Hotel Garam Kft. – Budapest · **78** · 🆕
-- [Mezőgazdasági és zöldségipari feldolgozó gép értékesítőpozíció](https://haszno.com/hu/allasok/kulso/841233) – Krimzon Kereskedelmi és Szolgáltató Kft. – Deszk · **81** · 🆕
-- [Vegyésztechnikus](https://haszno.com/hu/allasok/kulso/841247) – Nnk Kornyezetgazdalkodasi Szamitastechnikai Kereskedelmi és Szolgáltató Kft. – Hungary · **70** · 🆕
-- [Servicenow Developer](https://haszno.com/hu/allasok/kulso/841273) – Pont Systems Zrt. – Hungary · **73** · 🆕
-- [Cloudera szakértő](https://haszno.com/hu/allasok/kulso/841274) – Pont Systems Zrt. – Hungary · **73** · 🆕
-- [Regional EHS Manager - Steel, EMEA/SEA](https://haszno.com/hu/allasok/kulso/841248) – Ipackchem Kft. – Hungary · **73** · 🆕
-- [Minőségellenőr munkatárs](https://haszno.com/hu/allasok/kulso/841249) – Komlo Habilitas Nonprofit Kozhasznu Kft. – Komlo · **81** · 🆕
-- [Adminisztratív és kommunikációs munkatárs](https://haszno.com/hu/allasok/kulso/841174) – Szent Gyorgyi Albert Agora – Szeged · **70** · 🆕
-- [Pénzügyi - számviteli osztály csoportvezető](https://haszno.com/hu/allasok/kulso/841344) – Papai Grof Esterhazy Kórház és Rendelointezeti Szakrendelo – Pápa · **78** · 🆕
-- [Salesforce Developer (m/f/d)](https://haszno.com/hu/allasok/kulso/841275) – Cws International Kereskedelmi és Szolgáltató Kft. – Hungary · **73** · 🆕
-- [Segédmunkás](https://haszno.com/hu/allasok/kulso/841333) – Eu Építő Építőipari Kft. – Nagykoros · **78** · 🆕
-- [Építőipari szakmunkások, segédmunkás](https://haszno.com/hu/allasok/kulso/841334) – Architect Dent Kereskedelmi és Szolgáltató Kft. – Zalaegerszeg · **78** · 🆕
-- [Business Analyst or Senior Business Analyst](https://haszno.com/hu/allasok/kulso/841276) – Mckinsey Magyarországi Fióktelepe – Hungary · **75** · 🆕
-- [Verification Engineer](https://haszno.com/hu/allasok/kulso/841277) – Arm Hungary Kft. – Hungary · **75** · 🆕
-- [Zöldség-gyümölcs értékesítőpozíció](https://haszno.com/hu/allasok/kulso/841234) – Krimzon Kereskedelmi és Szolgáltató Kft. – Deszk · **81** · 🆕
-- [Motorfűrész gépkezelő](https://haszno.com/hu/allasok/kulso/841335) – Beres Erdeszeti Szolgáltató Kft. – Karcag · **78** · 🆕
-- [Junior Lawyer / Legal Assistant](https://haszno.com/hu/allasok/kulso/841288) – Lg Electronics Magyar Kft. – Hungary · **75** · 🆕
-- [Kábelszerelő operátor](https://haszno.com/hu/allasok/kulso/841336) – Moowa Assembling Kft. – Tata · **78** · 🆕
-- [Autóbuszvezető](https://haszno.com/hu/allasok/kulso/841203) – Cser Roland Szallitasi Kereskedelmi és Szolgáltató Kft. – Hungary · **70** · 🆕
-- [Faipari forgácsoló, esztergályos munkatárs](https://haszno.com/hu/allasok/kulso/841337) – Komlo Habilitas Nonprofit Kozhasznu Kft. – Komlo · **81** · 🆕
-- [Radiográfus](https://haszno.com/hu/allasok/kulso/841216) – Nagyatadi Kórház – Nagyatad · **81** · 🆕
-- [Kontroller](https://haszno.com/hu/allasok/kulso/841345) – Varga Istvan – Budapest · **70** · 🆕
-- [Kismama munkalehetőség Győr-Moson-Sopron megyében! (WHC07745)](https://haszno.com/hu/allasok/kulso/848220) – WHC Senior – Győr · **80** · 🆕
-- [Gépészmérnök gyakornok (WHC02803)](https://haszno.com/hu/allasok/kulso/846549) – WHC Diák Iskolaszövetkezet – Győr · **86** · 🆕
-- [Ingatlantanácsadó Ráckevén – ne ingázz Pestre, keress jól helyben](https://haszno.com/hu/allasok/kulso/845936) – JKMB Kft – Ráckeve · **84** · 🆕
-- [Megtaláljuk a számodra megfelelő GYŐRI diákmunkát (WHC02275)](https://haszno.com/hu/allasok/kulso/845935) – WHC Diák Iskolaszövetkezet – Győr · **82** · 🆕
-- [Ingatlantanácsadó Szigethalmon – rugalmas munkaidő, helyben](https://haszno.com/hu/allasok/kulso/845934) – JKMB Kft – Szigethalom · **84** · 🆕
-- [Vendéglátásból ingatlanba – ingatlantanácsadó a XVIII. kerületben](https://haszno.com/hu/allasok/kulso/845933) – JKMB Kft – Budapest XVIII. kerület · **86** · 🆕
-- [Targoncavezető](https://haszno.com/hu/allasok/kulso/844969) – Humán Centrum Kft. – Miskolc · **82** · 🆕
-- … 28 more, marked 🆕 in [the company list](hu/companies.md)
+- [EHS Koordinátor](https://haszno.com/hu/allasok/kulso/851032) – Foster Electric Hungary Kft. – Mór · **78** · 🆕
+- [Pultos](https://haszno.com/hu/allasok/kulso/850904) – Zolma Bt. – Budapest · **78** · 🆕
+- [Export Sales Manager](https://haszno.com/hu/allasok/kulso/851027) – Job Szemelyzeti Tanacsado Kft. – Hungary · **75** · 🆕
+- [Sales asszisztens](https://haszno.com/hu/allasok/kulso/851029) – Orvostechnikai és Gyogyaszati Segedeszkoz Bolt Kft. – Debrecen · **78** · 🆕
+- [Csoportvezető (Kistarcsa)](https://haszno.com/hu/allasok/kulso/851030) – Pepco Hungary Kft. – Kistarcsa · **88** · 🆕
+- [Vezetői asszisztens - HR feladatokkal](https://haszno.com/hu/allasok/kulso/850973) – Beck And Partners Kft. – Győr · **85** · 🆕
+- [Értékesítő gyakornok - Diákmunka](https://haszno.com/hu/allasok/kulso/851031) – Tudatos Diak Iskolaszövetkezet – Hungary · **75** · 🆕
+- [Épületgépészeti eladó (Budaörs)](https://haszno.com/hu/allasok/kulso/850876) – Szerelvenybolt Kft. – Budaörs · **78** · 🆕
+- [Projektvezető mérnök (gépész- vagy villamosmérnök)](https://haszno.com/hu/allasok/kulso/850877) – Digital Technologies Holding Kft. – Budapest · **81** · 🆕
+- [Villanyszerelő segéd](https://haszno.com/hu/allasok/kulso/850910) – Digital Technologies Holding Kft. – Budapest · **81** · 🆕
+- [Automatizálási mérnök](https://haszno.com/hu/allasok/kulso/851043) – Kingspan Kft. – Ujhartyan · **78** · 🆕
+- [Diákmunka - Junior üzemeltetési mérnök](https://haszno.com/hu/allasok/kulso/850969) – MŰISZ Iskolaszövetkezet – Budaörs · **85** · 🆕
+- [Kivonuló járőr (Győr)](https://haszno.com/hu/allasok/kulso/850912) – Multi Alarm Zrt. – Győr · **83** · 🆕
+- [Lézergép kezelő](https://haszno.com/hu/allasok/kulso/850913) – Acs Holding Invest Kft. – Debrecen · **78** · 🆕
+- [Sportbolti értékesítő](https://haszno.com/hu/allasok/kulso/850914) – Marczi Skate Kft. – Budapest · **78** · 🆕
+- [Raktáros](https://haszno.com/hu/allasok/kulso/851007) – Horoszcoop Kft. – Vecsés · **78** · 🆕
+- [Portuguese speaking PTP specialist](https://haszno.com/hu/allasok/kulso/850962) – Adecco Kft. – Budapest · **85** · 🆕
+- [Raktári műszakvezető](https://haszno.com/hu/allasok/kulso/851008) – Masped Logisztika Kft. – Budapest · **78** · 🆕
+- [Targoncavezető raktáros](https://haszno.com/hu/allasok/kulso/851009) – Prohuman Zrt. – Gyál · **85** · 🆕
+- [Közbeszerzési szakértő](https://haszno.com/hu/allasok/kulso/850978) – Hungarocontrol Zrt. – Budapest · **88** · 🆕
+- [prémium banki tanácsadó - Kisvárda](https://haszno.com/hu/allasok/kulso/850990) – K H Bank Zrt. – Kisvarda · **88** · 🆕
+- [ügyfélponti tanácsadó - Kisvárda](https://haszno.com/hu/allasok/kulso/850991) – K H Bank Zrt. – Kisvarda · **88** · 🆕
+- [Irodavezető](https://haszno.com/hu/allasok/kulso/850979) – Sts Business Kft. – Budapest · **78** · 🆕
+- [Gépjármű átadási koordinátor (Üllői út)](https://haszno.com/hu/allasok/kulso/850980) – Petranyi Auto Kft. – Budapest · **83** · 🆕
+- [Szenior operációs szakértő - Trade finance](https://haszno.com/hu/allasok/kulso/850992) – Erste Bank Hungary Zrt. – Hungary · **77** · 🆕
+- [Lakossági tanácsadó - Kaposvár](https://haszno.com/hu/allasok/kulso/850995) – Unicredit Bank Zrt. – Kaposvár · **88** · 🆕
+- [Senior bérszámfejtő](https://haszno.com/hu/allasok/kulso/851052) – Ict Europa Finance Zrt. – Budapest · **81** · 🆕
+- [Alkalmazástámogató](https://haszno.com/hu/allasok/kulso/850920) – Groupama Biztosito Zrt. – Budapest · **88** · 🆕
+- [Ingatlangazdálkodási projektmenedzser](https://haszno.com/hu/allasok/kulso/850883) – Beck And Partners Kft. – Hungary · **77** · 🆕
+- [Faipari kalkulátor](https://haszno.com/hu/allasok/kulso/850882) – Beck And Partners Kft. – Hungary · **77** · 🆕
+- [Senior toborzási specialista](https://haszno.com/hu/allasok/kulso/851057) – Hrcv Kft. – Veszprém · **78** · 🆕
+- [Állattenyésztő mérnök](https://haszno.com/hu/allasok/kulso/850893) – Agroprodukt Zrt. – Marcalto · **78** · 🆕
+- [Karbantartó](https://haszno.com/hu/allasok/kulso/850884) – Ikk Nonprofit Zrt. – Budapest · **78** · 🆕
+- [Minőségellenőr munkatárs](https://haszno.com/hu/allasok/kulso/851019) – Geis Logistics Hungary Kft. – Vecsés · **78** · 🆕
+- [Belgyógyász szakorvos](https://haszno.com/hu/allasok/kulso/851020) – Fovarosi Önkormányzat Pesti Uti Idosek Otthona – Budapest · **78** · 🆕
+- [Főépítésvezető (magasépítés, FMV)](https://haszno.com/hu/allasok/kulso/850885) – Akm Metal Plusz Kft. – Nyíregyháza · **78** · 🆕
+- [Osztályvezető főorvos](https://haszno.com/hu/allasok/kulso/851022) – Visegradi Szent Kozma és Damjan Rehabilitacios Szakkorhaz és Gyogyfurdo – Visegrad · **78** · 🆕
+- [Műszaki üzemeltetési munkatárs](https://haszno.com/hu/allasok/kulso/850886) – Global Facility Service Kft. – Hungary · **70** · 🆕
+- [Kutatási labor gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/851023) – Mind-Diák Iskolaszövetkezet – Hungary · **77** · 🆕
+- [Minőségügyi vezető (Élelmiszeripar)](https://haszno.com/hu/allasok/kulso/850896) – Intersnack Magyarország Kft. – Győr · **83** · 🆕
+- … 57 more, marked 🆕 in [the company list](hu/companies.md)

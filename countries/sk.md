@@ -1,6 +1,6 @@
 # Slovakia – Szlovákia
 
-10,743 open jobs · 3,718 companies · Haszno Score 73/100 · 🆕 23 new in 24 h
+10,742 open jobs · 3,718 companies · Haszno Score 73/100 · 🆕 23 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/sk.xml)
 
@@ -65,10 +65,10 @@
 | [Lučenec](sk/city-lucenec.md) | 33 |  |
 | [Rimavská Sobota](sk/city-rimavska-sobota.md) | 33 |  |
 | [Dúbravka](sk/city-dubravka.md) | 32 |  |
-| [Vysoké Tatry](sk/city-vysoke-tatry.md) | 32 | 1 |
 | [Lozorno](sk/city-lozorno.md) | 31 |  |
 | [Šaľa](sk/city-sala.md) | 31 |  |
 | [Skalica](sk/city-skalica.md) | 31 |  |
+| [Vysoké Tatry](sk/city-vysoke-tatry.md) | 31 | 1 |
 | [Bardejov](sk/city-bardejov.md) | 29 |  |
 | [Demänovská Dolina](sk/city-demanovska-dolina.md) | 29 |  |
 | [Devínska Nová Ves](sk/city-devinska-nova-ves.md) | 29 |  |
@@ -123,7 +123,7 @@
 | [Finance – Pénzügy](sk/sector-penzugy.md) | 279 |  |
 | [Healthcare – Egészségügy](sk/sector-egeszsegugy.md) | 258 |  |
 | [Logistics – Logisztika](sk/sector-logisztika.md) | 151 |  |
-| [Hospitality – Vendéglátás](sk/sector-vendeglatas.md) | 143 | 2 |
+| [Hospitality – Vendéglátás](sk/sector-vendeglatas.md) | 142 | 2 |
 | [Construction – Építőipar](sk/sector-epitoipar.md) | 112 | 1 |
 | [AI – MI](sk/sector-ai.md) | 62 |  |
 | [Customer service – Ügyfélszolgálat](sk/sector-ugyfelszolgalat.md) | 47 |  |

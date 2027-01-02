@@ -1,12 +1,12 @@
 # Sweden – Svédország
 
-8,577 open jobs · 2,206 companies · Haszno Score 76/100 · 🆕 131 new in 24 h
+8,577 open jobs · 2,206 companies · Haszno Score 76/100 · 🆕 127 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **#–I** · [I–R](se-2.md) · [R–Z](se-3.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (131)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (127)
 
 - [Lagerarbetare med truckvana i Nässjöområdet](https://haszno.com/hu/allasok/kulso/849927) – Letsgig AB – Nässjö · **77** · 🆕
 - [SOMMARJOBB 2027 ÄR DET DIG VI SÖKER?](https://haszno.com/hu/allasok/kulso/849926) – My Camping Halen AB – Olofström · **75** · 🆕
@@ -48,7 +48,7 @@
 - [Interim avdelningschef stadsbyggnad, kommunal verksamhet i Kiruna](https://haszno.com/hu/allasok/kulso/847674) – VårdIX AB – Kiruna · **82** · 🆕
 - [Sommarjobb 2027 Skövde Bygg](https://haszno.com/hu/allasok/kulso/847693) – Peab Sverige AB – Skövde · **84** · 🆕
 - [Köksbiträde och kassapersonal](https://haszno.com/hu/allasok/kulso/847694) – Big Daddys AB – Perstorp · **70** · 🆕
-- … 91 more, marked 🆕 in the company list (all parts)
+- … 87 more, marked 🆕 in the company list (all parts)
 
 ## 2Complete AB (3)
 
@@ -2493,7 +2493,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **77**/100
 
-- [Köksmästare](https://haszno.com/hu/allasok/kulso/832690) – Östersund · **80** · 🆕
+- [Köksmästare](https://haszno.com/hu/allasok/kulso/832690) – Östersund · **80**
 - [Servitör/bartender](https://haszno.com/hu/allasok/kulso/741144) – Hässleholm · **73**
 
 ## Bjak (10)
@@ -2727,9 +2727,9 @@ Haszno Score: **79**/100
 
 ## Bostadstvättarna i Sverige AB (6)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
-- [Säljare med områdesansvar – Jönköping \| Fast lön + provision](https://haszno.com/hu/allasok/kulso/705610) – Jönköping · **77**
+- [Säljare med områdesansvar – Jönköping \| Fast lön + provision](https://haszno.com/hu/allasok/kulso/705610) – Jönköping · **75**
 - [Utförare tak- och fasadtvätt – Värmland \| Säsong 2027](https://haszno.com/hu/allasok/kulso/700921) – Karlstad · **75**
 - [Utförare tak- och fasadtvätt – Södra Stockholm \| Säsong 2027](https://haszno.com/hu/allasok/kulso/700920) – Huddinge · **75**
 - [Utförare tak- och fasadtvätt – Norra Stockholm \| Säsong 2027](https://haszno.com/hu/allasok/kulso/700919) – Sollentuna · **75**
@@ -3081,9 +3081,9 @@ Haszno Score: **77**/100
 
 ## Candeo Städservice AB (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Teamledare Lokalvård](https://haszno.com/hu/allasok/kulso/705612) – Kristianstad · **70**
+- [Teamledare Lokalvård](https://haszno.com/hu/allasok/kulso/705612) – Kristianstad · **68**
 
 ## Capgemini Sverige AB (3)
 
@@ -4433,9 +4433,9 @@ Haszno Score: **76**/100
 
 ## ER VETERINÄR I LINKÖPING AB (2)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
-- [Djurvårdare Nivå 3 eller Leg Djursjukskötare med intresse av exotiska adjur](https://haszno.com/hu/allasok/kulso/705613) – Linköping · **77**
+- [Djurvårdare Nivå 3 eller Leg Djursjukskötare med intresse av exotiska adjur](https://haszno.com/hu/allasok/kulso/705613) – Linköping · **75**
 - [Legitimerad Djursjukskötare eller Djurvårdare nivå 3](https://haszno.com/hu/allasok/kulso/650899) – Linköping · **73**
 
 ## Ericsson (1)
@@ -5512,9 +5512,9 @@ Haszno Score: **79**/100
 
 ## FramTransport Solutions AB (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Flytt &amp; Städ medarbetare till Teamet](https://haszno.com/hu/allasok/kulso/705603) – Norrköping · **77**
+- [Flytt &amp; Städ medarbetare till Teamet](https://haszno.com/hu/allasok/kulso/705603) – Norrköping · **75**
 
 ## Frank Projektpartner AB (2)
 
@@ -6305,7 +6305,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **75**/100
 
-- [Taxiförare](https://haszno.com/hu/allasok/kulso/832691) – Haninge · **75** · 🆕
+- [Taxiförare](https://haszno.com/hu/allasok/kulso/832691) – Haninge · **75**
 
 ## GT Sport &amp; Parts AB (2)
 

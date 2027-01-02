@@ -1,8 +1,13 @@
 # Vecsés · Hungary – Magyarország
 
-27 open jobs · 19 companies · Haszno Score 78/100
+29 open jobs · 21 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+
+- [Raktáros](https://haszno.com/hu/allasok/kulso/851007) – Horoszcoop Kft. – Vecsés · **78** · 🆕
+- [Minőségellenőr munkatárs](https://haszno.com/hu/allasok/kulso/851019) – Geis Logistics Hungary Kft. – Vecsés · **78** · 🆕
 
 ## Airmax Cargo Budapest Zrt. (1)
 
@@ -52,9 +57,9 @@ Haszno Score: **73**/100
 
 ## Dynamit Nobel Defence Hungary Zrt. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Minőségügyi technikus](https://haszno.com/hu/allasok/kulso/641854) – Vecsés · **73**
+- [Minőségügyi technikus](https://haszno.com/hu/allasok/kulso/641854) – Vecsés · **68**
 
 ## Fresh Corner Restaurants Kft. (2)
 
@@ -63,11 +68,23 @@ Haszno Score: **78**/100
 - [Szakács(nő), Konyhai munkatárs - Vecsés](https://haszno.com/hu/allasok/kulso/442395) – Vecsés · **78**
 - [Éttermi munkatárs - Vecsés](https://haszno.com/hu/allasok/kulso/442394) – Vecsés · **78**
 
+## Geis Logistics Hungary Kft. (1)
+
+Haszno Score: **78**/100
+
+- [Minőségellenőr munkatárs](https://haszno.com/hu/allasok/kulso/851019) – Vecsés · **78** · 🆕
+
+## Horoszcoop Kft. (1)
+
+Haszno Score: **78**/100
+
+- [Raktáros](https://haszno.com/hu/allasok/kulso/851007) – Vecsés · **78** · 🆕
+
 ## Kfc (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Éttermi munkatárs - Vecsés Market Central](https://haszno.com/hu/allasok/kulso/442390) – Vecsés · **72**
+- [Éttermi munkatárs - Vecsés Market Central](https://haszno.com/hu/allasok/kulso/442390) – Vecsés · **67**
 
 ## Lidl (1)
 
@@ -107,9 +124,9 @@ Haszno Score: **73**/100
 
 ## Prohuman Zrt. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Összeszerelő operátor](https://haszno.com/hu/allasok/kulso/400869) – Vecsés · **80**
+- [Összeszerelő operátor](https://haszno.com/hu/allasok/kulso/400869) – Vecsés · **75**
 
 ## UPS (3)
 

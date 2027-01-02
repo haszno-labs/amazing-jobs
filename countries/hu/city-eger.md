@@ -1,6 +1,6 @@
 # Eger · Hungary – Magyarország
 
-18 open jobs · 14 companies · Haszno Score 79/100
+18 open jobs · 14 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -50,9 +50,9 @@ Haszno Score: **84**/100
 
 ## Marshall Ablakgyar Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [HR referens](https://haszno.com/hu/allasok/kulso/781610) – Eger · **78**
+- [HR referens](https://haszno.com/hu/allasok/kulso/781610) – Eger · **73**
 
 ## Mind-Diák Iskolaszövetkezet (2)
 
@@ -63,9 +63,9 @@ Haszno Score: **77**/100
 
 ## Mubea Aerostructures Zrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Repülőgép műszerész](https://haszno.com/hu/allasok/kulso/781613) – Eger · **78**
+- [Repülőgép műszerész](https://haszno.com/hu/allasok/kulso/781613) – Eger · **73**
 
 ## Mvm Emasz Aramhalozati Kft. (2)
 
@@ -82,9 +82,9 @@ Haszno Score: **75**/100
 
 ## Rossmann Magyarország Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Eger - Boltvezető](https://haszno.com/hu/allasok/kulso/641806) – Eger · **78**
+- [Eger - Boltvezető](https://haszno.com/hu/allasok/kulso/641806) – Eger · **73**
 
 ## WHC Diák Iskolaszövetkezet (1)
 

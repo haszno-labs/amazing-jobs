@@ -32,9 +32,9 @@ Haszno Score: **70**/100
 
 ## Kfc (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Éttermi munkatárs - Érd](https://haszno.com/hu/allasok/kulso/442393) – Érd · **72**
+- [Éttermi munkatárs - Érd](https://haszno.com/hu/allasok/kulso/442393) – Érd · **67**
 
 ## Lidl (1)
 
@@ -44,11 +44,11 @@ Haszno Score: **84**/100
 
 ## Medi Radiopharma Kft. (3)
 
-Haszno Score: **76**/100
+Haszno Score: **79**/100
 
 - [HR generalista](https://haszno.com/hu/allasok/kulso/678607) – Érd · **76**
-- [Minőségügyi megfelelés osztályvezető](https://haszno.com/hu/allasok/kulso/589182) – Érd · **76**
-- [Felszabadítási és termeléstámogatási osztályvezető](https://haszno.com/hu/allasok/kulso/589181) – Érd · **76**
+- [Minőségügyi megfelelés osztályvezető](https://haszno.com/hu/allasok/kulso/589182) – Érd · **81**
+- [Felszabadítási és termeléstámogatási osztályvezető](https://haszno.com/hu/allasok/kulso/589181) – Érd · **81**
 
 ## Microse Kft (1)
 
@@ -58,9 +58,9 @@ Haszno Score: **80**/100
 
 ## Prohuman Zrt. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **85**/100
 
-- [Targoncavezető-raktáros](https://haszno.com/hu/allasok/kulso/741085) – Érd · **80**
+- [Targoncavezető-raktáros](https://haszno.com/hu/allasok/kulso/741085) – Érd · **85**
 
 ## Timar Vaskereskedelmi Kft. (1)
 

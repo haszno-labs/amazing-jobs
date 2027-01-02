@@ -1,12 +1,12 @@
 # United States – Egyesült Államok
 
-11,000 open jobs · 7,804 companies · Haszno Score 71/100 · 🆕 456 new in 24 h
+10,998 open jobs · 7,804 companies · Haszno Score 71/100 · 🆕 447 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **#–D** · [D–K](us-2.md) · [K–R](us-3.md) · [R–W](us-4.md) · [W–Z](us-5.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (456)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (447)
 
 - [Senior Customer Success Specialist](https://haszno.com/hu/allasok/kulso/850145) – InsCipher – United States · **70** · 🆕
 - [Remote Life Insurance Agent \| Cary](https://haszno.com/hu/allasok/kulso/850146) – Kimbrell Agency – United States · **77** · 🆕
@@ -48,7 +48,7 @@
 - [Project Assistant - PSBU Procurement](https://haszno.com/hu/allasok/kulso/845743) – Cummins – United States · **78** · 🆕
 - [RevOps Business Automation Manager (AI Workflows &amp; GTM Systems)](https://haszno.com/hu/allasok/kulso/847414) – Twilio – United States · remote · **80** · 🆕
 - [Field Support Specialist](https://haszno.com/hu/allasok/kulso/845745) – GE HealthCare – United States · **80** · 🆕
-- … 416 more, marked 🆕 in the company list (all parts)
+- … 407 more, marked 🆕 in the company list (all parts)
 
 ## 1M LLC (1)
 
@@ -1255,7 +1255,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **77**/100
 
-- [Client Success Support Specialist II](https://haszno.com/hu/allasok/kulso/837866) – United States · remote · **82** · 🆕
+- [Client Success Support Specialist II](https://haszno.com/hu/allasok/kulso/837866) – United States · remote · **82**
 - [Analytics Lead, Full Stack (Merchant Pricing)](https://haszno.com/hu/allasok/kulso/829031) – United States · remote · **82**
 - [Analytics Manager, Full Stack](https://haszno.com/hu/allasok/kulso/829027) – United States · remote · **78**
 - [BSA Compliance Manager - Affirm Bank](https://haszno.com/hu/allasok/kulso/829024) – United States · remote · **82**
@@ -2501,7 +2501,7 @@ Haszno Score: **70**/100
 - [Member Enrollment Specialist - Remote](https://haszno.com/hu/allasok/kulso/707565) – United States · **70**
 - [Remote Client Experience Manager](https://haszno.com/hu/allasok/kulso/707555) – United States · **70**
 - [Remote Client Services Specialist](https://haszno.com/hu/allasok/kulso/707551) – United States · **70**
-- [Insurance Service Representative - Work From Home](https://haszno.com/hu/allasok/kulso/707424) – United States · **72**
+- [Insurance Service Representative - Work From Home](https://haszno.com/hu/allasok/kulso/707424) – United States · **70**
 - [Remote Client Enrollment Advisor](https://haszno.com/hu/allasok/kulso/707420) – United States · **72**
 - [Part-Time Policy Enrollment Specialist - Work From Home](https://haszno.com/hu/allasok/kulso/707412) – United States · **72**
 - [Member Engagement Specialist - Work From Home](https://haszno.com/hu/allasok/kulso/697429) – United States · **70**
@@ -2973,8 +2973,8 @@ Haszno Score: **79**/100
 
 Haszno Score: **78**/100
 
-- [Engineering Manager - Americas](https://haszno.com/hu/allasok/kulso/837864) – United States · remote · **78** · 🆕
-- [Staff Design Engineer - Americas](https://haszno.com/hu/allasok/kulso/837861) – United States · remote · **78** · 🆕
+- [Engineering Manager - Americas](https://haszno.com/hu/allasok/kulso/837864) – United States · remote · **78**
+- [Staff Design Engineer - Americas](https://haszno.com/hu/allasok/kulso/837861) – United States · remote · **78**
 
 ## Ashley O'Donnell (1)
 

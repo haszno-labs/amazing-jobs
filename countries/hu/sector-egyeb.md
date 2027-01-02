@@ -1,11 +1,12 @@
 # Other – Egyéb · Hungary – Magyarország
 
-204 open jobs · 114 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
+205 open jobs · 114 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Portuguese speaking PTP specialist](https://haszno.com/hu/allasok/kulso/850962) – Adecco Kft. – Budapest · **85** · 🆕
 - [Kismama munkalehetőség Győr-Moson-Sopron megyében! (WHC07745)](https://haszno.com/hu/allasok/kulso/848220) – WHC Senior – Győr · **80** · 🆕
 - [Megtaláljuk a számodra megfelelő GYŐRI diákmunkát (WHC02275)](https://haszno.com/hu/allasok/kulso/845935) – WHC Diák Iskolaszövetkezet – Győr · **82** · 🆕
 
@@ -29,10 +30,11 @@ Haszno Score: **61**/100
 - [Aide-soignant / ASG pour EHPAD Le Val d'Evre 28/35 (H/F)](https://haszno.com/hu/allasok/kulso/710057) – Vác · **55**
 - [Agent de soins de jour CDD - EHPAD le Val d'Evre (H/F)](https://haszno.com/hu/allasok/kulso/671804) – Vác · **55**
 
-## Adecco Kft. (1)
+## Adecco Kft. (2)
 
-Haszno Score: **77**/100
+Haszno Score: **81**/100
 
+- [Portuguese speaking PTP specialist](https://haszno.com/hu/allasok/kulso/850962) – Budapest · **85** · 🆕
 - [Portuguese speaking PTP specialist](https://haszno.com/hu/allasok/kulso/644151) – Budapest · **77**
 
 ## Agromilk Co. ltd. (1)
@@ -113,9 +115,9 @@ Haszno Score: **86**/100
 
 ## Botok és Kovek Epites és Foldmunka Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Épületasztalos](https://haszno.com/hu/allasok/kulso/641914) – Szentgyorgyvolgy · **73**
+- [Épületasztalos](https://haszno.com/hu/allasok/kulso/641914) – Szentgyorgyvolgy · **68**
 
 ## Budapest Főváros XIV. Kerület Zuglói Polgármesteri Hivatal (1)
 
@@ -245,9 +247,9 @@ Haszno Score: **64**/100
 
 ## Dl Kft. (1)
 
-Haszno Score: **67**/100
+Haszno Score: **62**/100
 
-- [Mérőóra leolvasó](https://haszno.com/hu/allasok/kulso/490895) – Hungary · **67**
+- [Mérőóra leolvasó](https://haszno.com/hu/allasok/kulso/490895) – Hungary · **62**
 
 ## DŘEVO - PALETY - VLK s. r. o. (1)
 
@@ -324,9 +326,9 @@ Haszno Score: **73**/100
 
 ## Gyor Megyei Jogu Varos Utkezelo Szervezete (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Területgazda](https://haszno.com/hu/allasok/kulso/781584) – Győr · **73**
+- [Területgazda](https://haszno.com/hu/allasok/kulso/781584) – Győr · **68**
 
 ## Győr-Moson-Sopron Megyei Katasztrófavédelmi Igazgatóság (1)
 
@@ -342,9 +344,9 @@ Haszno Score: **75**/100
 
 ## Hotel Ozon Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Rendezvényértékesítési munkatárs](https://haszno.com/hu/allasok/kulso/781603) – Gyöngyös · **78**
+- [Rendezvényértékesítési munkatárs](https://haszno.com/hu/allasok/kulso/781603) – Gyöngyös · **73**
 
 ## Howmet Aerospace (2)
 
@@ -393,9 +395,9 @@ Haszno Score: **83**/100
 
 ## Komfort Bazis Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Szakeladó](https://haszno.com/hu/allasok/kulso/641909) – Veszprém · **73**
+- [Szakeladó](https://haszno.com/hu/allasok/kulso/641909) – Veszprém · **68**
 
 ## Körös-Vidéki Vízügyi Igazgatóság (1)
 
@@ -434,9 +436,9 @@ Haszno Score: **90**/100
 
 ## Mav Palyamukodtetesi Zrt. (4)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
-- [Forgalmi szolgálattevő](https://haszno.com/hu/allasok/kulso/781691) – Hungary · **80**
+- [Forgalmi szolgálattevő](https://haszno.com/hu/allasok/kulso/781691) – Hungary · **75**
 - [Forgalmi szolgálattevő](https://haszno.com/hu/allasok/kulso/703619) – Vacratot · **81**
 - [Forgalmi szolgálattevő](https://haszno.com/hu/allasok/kulso/703615) – Veroce · **81**
 - [Váltókezelő](https://haszno.com/hu/allasok/kulso/703578) – Tokod · **81**
@@ -536,9 +538,9 @@ Haszno Score: **77**/100
 
 ## Pannonjob Kft. (1)
 
-Haszno Score: **85**/100
+Haszno Score: **80**/100
 
-- [Elektromos gépkarbantaró - kiemelkedő juttatásokkal](https://haszno.com/hu/allasok/kulso/781558) – Székesfehérvár · **85**
+- [Elektromos gépkarbantaró - kiemelkedő juttatásokkal](https://haszno.com/hu/allasok/kulso/781558) – Székesfehérvár · **80**
 
 ## Photon Energy Group (1)
 
@@ -626,9 +628,9 @@ Haszno Score: **73**/100
 
 ## Schott Hungary Kft. (1)
 
-Haszno Score: **85**/100
+Haszno Score: **80**/100
 
-- [Supplier Development Specialist (m/f/d)\*](https://haszno.com/hu/allasok/kulso/781715) – Lukacshaza · **85**
+- [Supplier Development Specialist (m/f/d)\*](https://haszno.com/hu/allasok/kulso/781715) – Lukacshaza · **80**
 
 ## Semmelweis University (1)
 

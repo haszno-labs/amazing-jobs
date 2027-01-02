@@ -1,10 +1,10 @@
 # Canada – Kanada
 
-397 open jobs · 237 companies · Haszno Score 72/100 · 🆕 26 new in 24 h
+397 open jobs · 237 companies · Haszno Score 72/100 · 🆕 25 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (26)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (25)
 
 - [Security Engineer](https://haszno.com/hu/allasok/kulso/850149) – Kredete – Canada · **73** · 🆕
 - [Talent Acquisition Partner - Health (Pharmacy &amp; Optical)](https://haszno.com/hu/allasok/kulso/850181) – Walmart - Internal – Canada · **77** · 🆕
@@ -31,7 +31,6 @@
 - [Software Engineer (December 2026 Grads)](https://haszno.com/hu/allasok/kulso/836400) – DraftKings Inc. – Canada · **83** · 🆕
 - [Campus Team Leader Pool 2027-2028](https://haszno.com/hu/allasok/kulso/836415) – Catholic Christian Outreach – Canada · **70** · 🆕
 - [Product Designer](https://haszno.com/hu/allasok/kulso/836421) – Savi Security, Inc. – Anguilla, Antigua and Barbuda, Aruba, Bahamas, Barbados, Belize, Bermuda, Bonaire, Sint Eustatius and Saba, Canada, Cayman Islands, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, El Salvador · **78** · 🆕
-- [Engineering Manager - Canada](https://haszno.com/hu/allasok/kulso/837869) – Ashby – Canada · remote · **78** · 🆕
 
 ## 3Y Health (5)
 
@@ -134,7 +133,7 @@ Haszno Score: **70**/100
 - [Virtual Benefits Advisor](https://haszno.com/hu/allasok/kulso/738458) – Canada · **72**
 - [Home-Based Insurance Representative](https://haszno.com/hu/allasok/kulso/738436) – Canada · **72**
 - [Virtual Policyholder Support Representative](https://haszno.com/hu/allasok/kulso/707560) – Canada · **70**
-- [Remote Team Lead - Client Services](https://haszno.com/hu/allasok/kulso/707508) – Canada · **72**
+- [Remote Team Lead - Client Services](https://haszno.com/hu/allasok/kulso/707508) – Canada · **70**
 - [Remote Benefits Solutions Consultant](https://haszno.com/hu/allasok/kulso/707414) – Canada · **72**
 - [Part-Time Benefits Coordinator - Work From Home](https://haszno.com/hu/allasok/kulso/697276) – Canada · **70**
 - [Work From Home - Client Benefits Planner](https://haszno.com/hu/allasok/kulso/689758) – Canada · **70**
@@ -191,7 +190,7 @@ Haszno Score: **82**/100
 
 Haszno Score: **78**/100
 
-- [Engineering Manager - Canada](https://haszno.com/hu/allasok/kulso/837869) – Canada · remote · **78** · 🆕
+- [Engineering Manager - Canada](https://haszno.com/hu/allasok/kulso/837869) – Canada · remote · **78**
 
 ## AutoFi (1)
 
@@ -237,10 +236,10 @@ Haszno Score: **65**/100
 
 ## BMO (2)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Banquier Virtuel Senior- Mandatoire Certification RISR et expérience crédit](https://haszno.com/hu/allasok/kulso/845756) – Canada · **73** · 🆕
-- [Senior MPS Service Rep](https://haszno.com/hu/allasok/kulso/707441) – Canada · **68**
+- [Senior MPS Service Rep](https://haszno.com/hu/allasok/kulso/707441) – Canada · **66**
 
 ## Brafton (2)
 

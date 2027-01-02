@@ -1,6 +1,6 @@
 # Singapore – Szingapúr
 
-100 open jobs · 55 companies · Haszno Score 70/100 · 🆕 2 new in 24 h
+101 open jobs · 55 companies · Haszno Score 70/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -99,10 +99,11 @@ Haszno Score: **73**/100
 - [Forward Deployed AI Engineer, Singapore](https://haszno.com/hu/allasok/kulso/812691) – Singapore · remote · **76**
 - [Staff ML Inference Engineer](https://haszno.com/hu/allasok/kulso/677987) – Singapore · remote · **69**
 
-## Codex Solutions (7)
+## Codex Solutions (8)
 
 Haszno Score: **69**/100
 
+- [Senior Product Designer](https://haszno.com/hu/allasok/kulso/850867) – Singapore · **70**
 - [AI Software Engineer](https://haszno.com/hu/allasok/kulso/820450) – Singapore · **70**
 - [Product Designer](https://haszno.com/hu/allasok/kulso/820449) – Singapore · **70**
 - [Test Engineer](https://haszno.com/hu/allasok/kulso/820448) – Singapore · **72**
@@ -222,9 +223,9 @@ Haszno Score: **73**/100
 
 ## Nebius (2)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
-- [Service Desk Technician Tier 1](https://haszno.com/hu/allasok/kulso/737477) – Singapore · remote · **80**
+- [Service Desk Technician Tier 1](https://haszno.com/hu/allasok/kulso/737477) – Singapore · remote · **78**
 - [Senior Customer AI Engineer - Token Factory](https://haszno.com/hu/allasok/kulso/706478) – Singapore · remote · **78**
 
 ## Newbridge (1)

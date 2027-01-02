@@ -110,9 +110,9 @@ Haszno Score: **48**/100
 
 ## Conga (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Software Engineer I](https://haszno.com/hu/allasok/kulso/780580) – Sofia City, Bulgaria · **69**
+- [Software Engineer I](https://haszno.com/hu/allasok/kulso/780580) – Sofia City, Bulgaria · **64**
 
 ## Dekra Arbeit Bulgaria (3)
 

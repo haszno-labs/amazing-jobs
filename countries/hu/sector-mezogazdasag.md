@@ -1,11 +1,12 @@
 # Agriculture – Mezőgazdaság · Hungary – Magyarország
 
-29 open jobs · 24 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+30 open jobs · 25 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Állattenyésztő mérnök](https://haszno.com/hu/allasok/kulso/850893) – Agroprodukt Zrt. – Marcalto · **78** · 🆕
 - [Mezőgazdasági és zöldségipari feldolgozó gép értékesítőpozíció](https://haszno.com/hu/allasok/kulso/841233) – Krimzon Kereskedelmi és Szolgáltató Kft. – Deszk · **81** · 🆕
 
 ## Agrargep (1)
@@ -14,17 +15,23 @@ Haszno Score: **70**/100
 
 - [Agrárgép Szövetség igazgatói pozíció](https://haszno.com/hu/allasok/kulso/794311) – Szovetseg · **70**
 
+## Agroprodukt Zrt. (1)
+
+Haszno Score: **78**/100
+
+- [Állattenyésztő mérnök](https://haszno.com/hu/allasok/kulso/850893) – Marcalto · **78** · 🆕
+
 ## Axial Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Agrárinnovációs területi képviselő (Dél-Dunántúl)](https://haszno.com/hu/allasok/kulso/490988) – Hungary · **70**
+- [Agrárinnovációs területi képviselő (Dél-Dunántúl)](https://haszno.com/hu/allasok/kulso/490988) – Hungary · **65**
 
 ## Elelmiszerlanc Biztonsagi Centrum Nonprofit Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **76**/100
 
-- [Mezőgazdasági növényápoló](https://haszno.com/hu/allasok/kulso/375394) – Debrecen · **73**
+- [Mezőgazdasági növényápoló](https://haszno.com/hu/allasok/kulso/375394) – Debrecen · **76**
 
 ## Elso Agrarbiztositasi Portal Kft. (1)
 
@@ -46,9 +53,9 @@ Haszno Score: **76**/100
 
 ## Grano Invest Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Mezőgazdasági minőségellenőr](https://haszno.com/hu/allasok/kulso/781699) – Hungary · **70**
+- [Mezőgazdasági minőségellenőr](https://haszno.com/hu/allasok/kulso/781699) – Hungary · **65**
 
 ## Istroseed Zrt. (1)
 
@@ -76,17 +83,17 @@ Haszno Score: **65**/100
 
 ## Lidea Hungary Kft. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **73**/100
 
-- [Területi képviselő (agrár végzettséggel)](https://haszno.com/hu/allasok/kulso/434366) – Hungary · **65**
+- [Területi képviselő (agrár végzettséggel)](https://haszno.com/hu/allasok/kulso/434366) – Hungary · **73**
 
 ## Nemzeti Elelmiszerlanc Biztonsagi Hivatal (3)
 
-Haszno Score: **71**/100
+Haszno Score: **74**/100
 
-- [Laboratóriumi boncolói asszisztens (állategészségügy)](https://haszno.com/hu/allasok/kulso/261381) – Budapest · **71**
-- [Laboratóriumi állatorvos](https://haszno.com/hu/allasok/kulso/261238) – Debrecen · **71**
-- [Laboratóriumi állatorvos](https://haszno.com/hu/allasok/kulso/261237) – Budapest · **71**
+- [Laboratóriumi boncolói asszisztens (állategészségügy)](https://haszno.com/hu/allasok/kulso/261381) – Budapest · **74**
+- [Laboratóriumi állatorvos](https://haszno.com/hu/allasok/kulso/261238) – Debrecen · **74**
+- [Laboratóriumi állatorvos](https://haszno.com/hu/allasok/kulso/261237) – Budapest · **74**
 
 ## Nyirsegviz Zrt. (1)
 
@@ -122,9 +129,9 @@ Haszno Score: **78**/100
 
 ## Szoza Plusz Kft. (1)
 
-Haszno Score: **62**/100
+Haszno Score: **67**/100
 
-- [Kertészmérnök](https://haszno.com/hu/allasok/kulso/358166) – Hungary · **62**
+- [Kertészmérnök](https://haszno.com/hu/allasok/kulso/358166) – Hungary · **67**
 
 ## Tettye Forrásház Zrt. (1)
 

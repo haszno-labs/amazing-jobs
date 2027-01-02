@@ -201,7 +201,7 @@ Haszno Score: **70**/100
 - [Supply Chain and International Procurement Specialist - Full-Time Remote](https://haszno.com/hu/allasok/kulso/747708) – Philippines · **70**
 - [Marketing Director - Full Remote](https://haszno.com/hu/allasok/kulso/738470) – Philippines · **70**
 - [Property Manager - Full Remote](https://haszno.com/hu/allasok/kulso/707571) – Philippines · **68**
-- [Human Resources Generalist - Full Remote](https://haszno.com/hu/allasok/kulso/707489) – Philippines · **70**
+- [Human Resources Generalist - Full Remote](https://haszno.com/hu/allasok/kulso/707489) – Philippines · **68**
 - [Project Assistant - Full Remote](https://haszno.com/hu/allasok/kulso/697355) – Philippines · **68**
 
 ## D2L (1)

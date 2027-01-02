@@ -1,6 +1,6 @@
 # Vysoké Tatry · Slovakia – Szlovákia
 
-32 open jobs · 18 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+31 open jobs · 18 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -117,12 +117,11 @@ Haszno Score: **77**/100
 - [Vedúci/vedúca dopravy](https://haszno.com/hu/allasok/kulso/633286) – Vysoké Tatry · **76**
 - [Elektrikár/elektrikárka](https://haszno.com/hu/allasok/kulso/584248) – Vysoké Tatry · **78**
 
-## ZAR, a.s. (2)
+## ZAR, a.s. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **86**/100
 
 - [Barman/ka pre Hotel Lomnica\*\*\*\*\*](https://haszno.com/hu/allasok/kulso/849914) – Hotel Lomnica, Tatranská Lomnica, Vysoké Tatry · **86** · 🆕
-- [Barman/ka pre Hotel Lomnica\*\*\*\*\*](https://haszno.com/hu/allasok/kulso/592805) – Hotel Lomnica, Tatranská Lomnica, Vysoké Tatry · **72**
 
 ## Zora Family s. r. o. (1)
 

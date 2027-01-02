@@ -1,8 +1,12 @@
 # Chile
 
-27 open jobs · 18 companies · Haszno Score 71/100
+28 open jobs · 19 companies · Haszno Score 70/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Software Backend Engineer](https://haszno.com/hu/allasok/kulso/850869) – GlobalConexus – Providencia, Santiago Metropolitan Region, Chile · **69** · 🆕
 
 ## Anyone AI (1)
 
@@ -48,6 +52,12 @@ Haszno Score: **70**/100
 Haszno Score: **70**/100
 
 - [Asesor de ventas / Trabaja desde casa/ Turno Mañana/ Gana hasta s/2500 - Postula](https://haszno.com/hu/allasok/kulso/675626) – Chile · **70**
+
+## GlobalConexus (1)
+
+Haszno Score: **69**/100
+
+- [Software Backend Engineer](https://haszno.com/hu/allasok/kulso/850869) – Providencia, Santiago Metropolitan Region, Chile · **69** · 🆕
 
 ## Imagemaker (3)
 

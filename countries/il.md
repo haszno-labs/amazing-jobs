@@ -54,9 +54,9 @@ Haszno Score: **77**/100
 
 ## Papaya Global (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Business Analyst - Temporary for 3 months](https://haszno.com/hu/allasok/kulso/707469) – Israel · **65**
+- [Business Analyst - Temporary for 3 months](https://haszno.com/hu/allasok/kulso/707469) – Israel · **63**
 
 ## Quantum Machines (1)
 

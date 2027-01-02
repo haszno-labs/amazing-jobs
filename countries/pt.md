@@ -71,9 +71,9 @@ Haszno Score: **78**/100
 
 ## Canonical (1)
 
-Haszno Score: **79**/100
+Haszno Score: **74**/100
 
-- [General Counsel (remote)](https://haszno.com/hu/allasok/kulso/740945) – Lisbon, Portugal · remote · **79**
+- [General Counsel (remote)](https://haszno.com/hu/allasok/kulso/740945) – Lisbon, Portugal · remote · **74**
 
 ## Closer Consulting (2)
 
@@ -84,9 +84,9 @@ Haszno Score: **75**/100
 
 ## Codit (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Senior Azure Developer (.NET &amp; C\#)](https://haszno.com/hu/allasok/kulso/641747) – Lisbon, Portugal · **72**
+- [Senior Azure Developer (.NET &amp; C\#)](https://haszno.com/hu/allasok/kulso/641747) – Lisbon, Portugal · **67**
 
 ## Critical Software (2)
 

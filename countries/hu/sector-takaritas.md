@@ -1,12 +1,8 @@
 # Cleaning – Takarítás · Hungary – Magyarország
 
-59 open jobs · 40 companies · Haszno Score 79/100 · 🆕 1 new in 24 h
+59 open jobs · 40 companies · Haszno Score 79/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Létesítés támogató munkatárs (Dél-Pest)](https://haszno.com/hu/allasok/kulso/841178) – Elmu Halozati Eloszto Kft. – Budapest · **83** · 🆕
 
 ## Accor (1)
 
@@ -22,10 +18,10 @@ Haszno Score: **65**/100
 
 ## B N Magyarország Kft. (2)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
 - [Takarítási területi vezető](https://haszno.com/hu/allasok/kulso/678675) – Hungary · **68**
-- [Takarító (Nagykanizsa)](https://haszno.com/hu/allasok/kulso/641916) – Nagykanizsa · **76**
+- [Takarító (Nagykanizsa)](https://haszno.com/hu/allasok/kulso/641916) – Nagykanizsa · **71**
 
 ## B+N Referencia Zrt. (2)
 
@@ -42,9 +38,9 @@ Haszno Score: **73**/100
 
 ## Budapest Fovaros Vi Kerulet Terezvarosi Polgarmesteri Hivatal (1)
 
-Haszno Score: **71**/100
+Haszno Score: **74**/100
 
-- [Önkormányzati rendész (közterület-felügyelő)](https://haszno.com/hu/allasok/kulso/741016) – Budapest · **71**
+- [Önkormányzati rendész (közterület-felügyelő)](https://haszno.com/hu/allasok/kulso/741016) – Budapest · **74**
 
 ## Budapest Gyógyfürdői és Hévizei Zrt. (2)
 
@@ -55,9 +51,9 @@ Haszno Score: **88**/100
 
 ## Budapesti Gazdasagtudomanyi Egyetem (1)
 
-Haszno Score: **76**/100
+Haszno Score: **81**/100
 
-- [Gondnok](https://haszno.com/hu/allasok/kulso/760985) – Budapest · **76**
+- [Gondnok](https://haszno.com/hu/allasok/kulso/760985) – Budapest · **81**
 
 ## Cégcsoport\: Bonafarm Csoport (1)
 
@@ -102,7 +98,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **83**/100
 
-- [Létesítés támogató munkatárs (Dél-Pest)](https://haszno.com/hu/allasok/kulso/841178) – Budapest · **83** · 🆕
+- [Létesítés támogató munkatárs (Dél-Pest)](https://haszno.com/hu/allasok/kulso/841178) – Budapest · **83**
 
 ## Festo (1)
 
@@ -144,9 +140,9 @@ Haszno Score: **85**/100
 
 ## Mav Palyamukodtetesi Zrt. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [Fegyveres biztonsági őr](https://haszno.com/hu/allasok/kulso/641763) – Székesfehérvár · **81**
+- [Fegyveres biztonsági őr](https://haszno.com/hu/allasok/kulso/641763) – Székesfehérvár · **76**
 
 ## Mind-Diák Iskolaszövetkezet (1)
 
@@ -156,9 +152,9 @@ Haszno Score: **75**/100
 
 ## Nemzeti Elelmiszerlanc Biztonsagi Hivatal (1)
 
-Haszno Score: **75**/100
+Haszno Score: **78**/100
 
-- [Inspektor](https://haszno.com/hu/allasok/kulso/284217) – Budapest · **75**
+- [Inspektor](https://haszno.com/hu/allasok/kulso/284217) – Budapest · **78**
 
 ## Nyergesújfalu Város Önkormányzata (1)
 
@@ -187,9 +183,9 @@ Haszno Score: **81**/100
 
 ## Samsung Sdi Magyarország Zrt. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **78**/100
 
-- [Létesítményi tűzoltó](https://haszno.com/hu/allasok/kulso/434364) – Göd · **73**
+- [Létesítményi tűzoltó](https://haszno.com/hu/allasok/kulso/434364) – Göd · **78**
 
 ## Securitas (5)
 
@@ -241,9 +237,9 @@ Haszno Score: **85**/100
 
 ## Vm Car Mobility Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Autómosó](https://haszno.com/hu/allasok/kulso/641757) – Székesfehérvár · **73**
+- [Autómosó](https://haszno.com/hu/allasok/kulso/641757) – Székesfehérvár · **68**
 
 ## WHC Diák Iskolaszövetkezet (1)
 

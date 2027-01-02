@@ -86,9 +86,9 @@ Haszno Score: **68**/100
 
 ## Colt Technology Services (2)
 
-Haszno Score: **79**/100
+Haszno Score: **76**/100
 
-- [Customer Solution Team (CST) Manager](https://haszno.com/hu/allasok/kulso/781547) – Roppongi, Tokyo, Japan · remote · **82**
+- [Customer Solution Team (CST) Manager](https://haszno.com/hu/allasok/kulso/781547) – Roppongi, Tokyo, Japan · remote · **77**
 - [Project Manager](https://haszno.com/hu/allasok/kulso/753716) – Tokyo, Japan · remote · **75**
 
 ## Comet Plasma Control Technologies (1)
