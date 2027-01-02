@@ -1,6 +1,6 @@
 # Szigetszentmiklós · Hungary – Magyarország
 
-18 open jobs · 14 companies · Haszno Score 77/100
+18 open jobs · 14 companies · Haszno Score 76/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -55,11 +55,11 @@ Haszno Score: **75**/100
 
 ## MŰISZ Iskolaszövetkezet (4)
 
-Haszno Score: **87**/100
+Haszno Score: **84**/100
 
-- [Digitalization Intern](https://haszno.com/hu/allasok/kulso/707617) – Szigetszentmiklós · **88**
-- [Supply Chain Intern](https://haszno.com/hu/allasok/kulso/707615) – Szigetszentmiklós · **90**
-- [Project Management Intern](https://haszno.com/hu/allasok/kulso/707614) – Szigetszentmiklós · **90**
+- [Digitalization Intern](https://haszno.com/hu/allasok/kulso/707617) – Szigetszentmiklós · **85**
+- [Supply Chain Intern](https://haszno.com/hu/allasok/kulso/707615) – Szigetszentmiklós · **87**
+- [Project Management Intern](https://haszno.com/hu/allasok/kulso/707614) – Szigetszentmiklós · **87**
 - [Diákmunka - Logistics Intern](https://haszno.com/hu/allasok/kulso/650742) – Szigetszentmiklós · **78**
 
 ## Pex Automotive Systems Kft. (1)

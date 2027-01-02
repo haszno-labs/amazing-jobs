@@ -15,7 +15,7 @@ Haszno Score: **86**/100
 Haszno Score: **81**/100
 
 - [Junior Method Engineer/Technológ v strojárskej výrobe (m/ž)](https://haszno.com/hu/allasok/kulso/756889) – Humenné · **86**
-- [Zvárač CO2/TIG (m/ž)](https://haszno.com/hu/allasok/kulso/697578) – Humenné · **86**
+- [Zvárač CO2/TIG (m/ž)](https://haszno.com/hu/allasok/kulso/697578) – Humenné · **84**
 - [Junior Method Engineer/Technológ v strojárskej výrobe (m/ž)](https://haszno.com/hu/allasok/kulso/582449) – Humenné · **72**
 - [Senior Method Engineer/Technológ (m/ž)](https://haszno.com/hu/allasok/kulso/582238) – Humenné · **81**
 - [Skladník (m/ž)](https://haszno.com/hu/allasok/kulso/582211) – Humenné · **81**

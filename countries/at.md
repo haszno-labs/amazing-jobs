@@ -1,10 +1,10 @@
 # Austria – Ausztria
 
-368 open jobs · 53 companies · Haszno Score 75/100 · 🆕 21 new in 24 h
+368 open jobs · 53 companies · Haszno Score 75/100 · 🆕 19 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (21)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (19)
 
 - [Microsoft Security &amp; AI Governance Specialist](https://haszno.com/hu/allasok/kulso/836405) – Experts Inside AG – Austria · **88** · 🆕
 - [Product Owner, Technical - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822531) – Bjak – Austria · **80** · 🆕
@@ -25,8 +25,6 @@
 - [Werkstudent\:in Customer Experience – mit Schwerpunkt…](https://haszno.com/hu/allasok/kulso/820581) – ÖBB – Austria · **76** · 🆕
 - [Ferialjobs Produktion Saison 2027](https://haszno.com/hu/allasok/kulso/820650) – Voestalpine – Austria · **76** · 🆕
 - [Spieltagsmitarbeiter/in Bullstore](https://haszno.com/hu/allasok/kulso/820651) – Red Bull GmbH – Austria · **84** · 🆕
-- [Ponuka práce pre hotelový personál ako chyžná/chyžný/čašník/čašníčka/kuchár/pomocník s nemčinou](https://haszno.com/hu/allasok/kulso/829914) – Ing. Petra Hugecová – Rakúsko · **65** · 🆕
-- [Mitarbeiter Verkauf Lebensmittel/Getränkeabteilung (m/w/d)…](https://haszno.com/hu/allasok/kulso/818683) – SPAR Österreich – Austria · **76** · 🆕
 
 ## A1 Telekom Austria (11)
 
@@ -243,7 +241,7 @@ Haszno Score: **62**/100
 
 Haszno Score: **65**/100
 
-- [Ponuka práce pre hotelový personál ako chyžná/chyžný/čašník/čašníčka/kuchár/pomocník s nemčinou](https://haszno.com/hu/allasok/kulso/829914) – Rakúsko · **65** · 🆕
+- [Ponuka práce pre hotelový personál ako chyžná/chyžný/čašník/čašníčka/kuchár/pomocník s nemčinou](https://haszno.com/hu/allasok/kulso/829914) – Rakúsko · **65**
 
 ## JuiceFactory - JuiceBars GmbH (1)
 
@@ -445,7 +443,7 @@ Haszno Score: **75**/100
 - [Mitarbeiter Lager/Leergut 38,5 Stunden](https://haszno.com/hu/allasok/kulso/818749) – Austria · **78**
 - [Verkäufer\:in im Wurstbereich](https://haszno.com/hu/allasok/kulso/818746) – Austria · **78**
 - [Mitarbeiter Kassa (m/w/d) 20-30 Std./Wo - Mitterdorf](https://haszno.com/hu/allasok/kulso/818691) – Austria · **78**
-- [Mitarbeiter Verkauf Lebensmittel/Getränkeabteilung (m/w/d)…](https://haszno.com/hu/allasok/kulso/818683) – Austria · **76** · 🆕
+- [Mitarbeiter Verkauf Lebensmittel/Getränkeabteilung (m/w/d)…](https://haszno.com/hu/allasok/kulso/818683) – Austria · **76**
 - [Mitarbeiter Verkauf Backstube 20-38,5 Wochenstunden](https://haszno.com/hu/allasok/kulso/805894) – Austria · **78**
 - [Büromitarbeiter (m/w/d) - Verkaufsservice INTERSPAR](https://haszno.com/hu/allasok/kulso/805855) – Austria · **76**
 - [Assistenz Einkauf (m/w/d) - Basic Textilien](https://haszno.com/hu/allasok/kulso/805845) – Austria · **80**

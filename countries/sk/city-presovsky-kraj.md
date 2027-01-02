@@ -83,20 +83,20 @@ Haszno Score: **76**/100
 
 ## ManpowerGroup Slovensko s.r.o. (4)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Industrial &amp; Tech Supervisor](https://haszno.com/hu/allasok/kulso/594916) – Prešovský kraj · **72**
 - [Farmaceut/ka Po-Pi](https://haszno.com/hu/allasok/kulso/587859) – Bratislavský kraj, Žilinský kraj, Prešovský kraj · **72**
 - [Technik kvality](https://haszno.com/hu/allasok/kulso/587162) – Prešovský kraj · **73**
-- [Konštruktér/ka](https://haszno.com/hu/allasok/kulso/585490) – Prešovský kraj · **81**
+- [Konštruktér/ka](https://haszno.com/hu/allasok/kulso/585490) – Prešovský kraj · **77**
 
 ## Manuvia, a. s. (3)
 
-Haszno Score: **72**/100
+Haszno Score: **69**/100
 
 - [Zmenový majster (m/ž) - pozícia vhodná aj pre absolventov !](https://haszno.com/hu/allasok/kulso/619799) – Prešovský kraj · **74**
-- [Operátor výroby (m,ž) výroba turbodúchadiel – Prešov \| ukončená stredná škola + prax podmienkou!](https://haszno.com/hu/allasok/kulso/585498) – Prešovský kraj · **71**
-- [Nová ponuka\: Operátor/ka výroby - Prešov a okolie!](https://haszno.com/hu/allasok/kulso/585483) – Prešovský kraj · **71**
+- [Operátor výroby (m,ž) výroba turbodúchadiel – Prešov \| ukončená stredná škola + prax podmienkou!](https://haszno.com/hu/allasok/kulso/585498) – Prešovský kraj · **67**
+- [Nová ponuka\: Operátor/ka výroby - Prešov a okolie!](https://haszno.com/hu/allasok/kulso/585483) – Prešovský kraj · **67**
 
 ## MG Zákaznícky servis, s. r. o. (1)
 

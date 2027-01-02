@@ -1,6 +1,6 @@
 # Bulgaria – Bulgária
 
-956 open jobs · 380 companies · Haszno Score 59/100 · 🆕 2 new in 24 h
+955 open jobs · 379 companies · Haszno Score 59/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -2473,12 +2473,6 @@ Haszno Score: **46**/100
 Haszno Score: **56**/100
 
 - [Шофьор на камион с кат. C+E (пътува само в България)](https://haszno.com/hu/allasok/kulso/545931) – София · **56**
-
-## София директ комерс ЕООД (1)
-
-Haszno Score: **56**/100
-
-- [Персонал за заведение за бързо хранене](https://haszno.com/hu/allasok/kulso/554279) – София · **56**
 
 ## Спектър АД (2)
 

@@ -348,9 +348,9 @@ Haszno Score: **79**/100
 
 ## HEADSCOUT s.r.o. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **77**/100
 
-- [Group AI Engineer](https://haszno.com/hu/allasok/kulso/585707) – Poľsko · **81**
+- [Group AI Engineer](https://haszno.com/hu/allasok/kulso/585707) – Poľsko · **77**
 
 ## Horizon3.ai (1)
 

@@ -276,9 +276,9 @@ Haszno Score: **73**/100
 
 ## ClickUp (1)
 
-Haszno Score: **67**/100
+Haszno Score: **65**/100
 
-- [Staff Frontend Engineer](https://haszno.com/hu/allasok/kulso/757448) – Hungary · **67**
+- [Staff Frontend Engineer](https://haszno.com/hu/allasok/kulso/757448) – Hungary · **65**
 
 ## Cloud Network Technology Kft. (1)
 
@@ -354,9 +354,9 @@ Haszno Score: **81**/100
 
 ## DEKRA Technology &amp; Services (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Senior Enterprise Architect](https://haszno.com/hu/allasok/kulso/755438) – Budapest · **71**
+- [Senior Enterprise Architect](https://haszno.com/hu/allasok/kulso/755438) – Budapest · **69**
 
 ## Deloitte AG (3)
 
@@ -726,9 +726,9 @@ Haszno Score: **70**/100
 
 ## JLR (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Test Engineer-Vehicle Charging](https://haszno.com/hu/allasok/kulso/739189) – Budapest · **70**
+- [Test Engineer-Vehicle Charging](https://haszno.com/hu/allasok/kulso/739189) – Budapest · **68**
 
 ## Jobgether (1)
 
@@ -763,9 +763,9 @@ Haszno Score: **72**/100
 
 ## KOSTAL Group (3)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
-- [SAP SD Specialist](https://haszno.com/hu/allasok/kulso/773090) – Budapest · remote · **83**
+- [SAP SD Specialist](https://haszno.com/hu/allasok/kulso/773090) – Budapest · remote · **81**
 - [Senior IT PLM Master Data Specialist](https://haszno.com/hu/allasok/kulso/717670) – Budapest · remote · **78**
 - [Senior Solution Architect - E-Mobility (m/f/d)](https://haszno.com/hu/allasok/kulso/411927) – Hungary · remote · **78**
 
@@ -960,10 +960,10 @@ Haszno Score: **70**/100
 
 ## MŰISZ Iskolaszövetkezet (3)
 
-Haszno Score: **87**/100
+Haszno Score: **86**/100
 
 - [Frontend Developer Trainee (Angular / TypeScript)](https://haszno.com/hu/allasok/kulso/707620) – Budapest XI. kerület · **87**
-- [Junior IT Support munkatárs (L1) – Domain migrációs projekt (Miskolc)](https://haszno.com/hu/allasok/kulso/707616) – Miskolc · **86**
+- [Junior IT Support munkatárs (L1) – Domain migrációs projekt (Miskolc)](https://haszno.com/hu/allasok/kulso/707616) – Miskolc · **83**
 - [Test Engineer Trainee for Industrial Automation (532363)](https://haszno.com/hu/allasok/kulso/471666) – Budapest XI. kerület · **87**
 
 ## MVM (1)
@@ -1500,9 +1500,9 @@ Haszno Score: **80**/100
 
 ## x1F (2)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
-- [Senior Data Engineer Managed Services (m/f/d) Data Platform Operations – German speaking](https://haszno.com/hu/allasok/kulso/696506) – Budapest · remote · **73**
+- [Senior Data Engineer Managed Services (m/f/d) Data Platform Operations – German speaking](https://haszno.com/hu/allasok/kulso/696506) – Budapest · remote · **71**
 - [Business Architect SAP Business Technology Platform (BTP) (m/f/d)](https://haszno.com/hu/allasok/kulso/693671) – Budapest · remote · **71**
 
 ## Yettel Hungary (1)

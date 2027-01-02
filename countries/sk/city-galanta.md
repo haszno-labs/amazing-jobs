@@ -1,6 +1,6 @@
 # Galanta · Slovakia – Szlovákia
 
-46 open jobs · 37 companies · Haszno Score 72/100
+46 open jobs · 37 companies · Haszno Score 71/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -109,9 +109,9 @@ Haszno Score: **66**/100
 
 ## KOCUR, s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **70**/100
 
-- [Hľadáme skúseného manažéra/ku vzdelávania v oblasti chladiacej techniky](https://haszno.com/hu/allasok/kulso/585408) – Zoltána Kodálya, Galanta · **74**
+- [Hľadáme skúseného manažéra/ku vzdelávania v oblasti chladiacej techniky](https://haszno.com/hu/allasok/kulso/585408) – Zoltána Kodálya, Galanta · **70**
 
 ## LAMA SK a. s. (1)
 
@@ -181,10 +181,10 @@ Haszno Score: **62**/100
 
 ## Saporis, s. r. o. (2)
 
-Haszno Score: **71**/100
+Haszno Score: **67**/100
 
-- [Čašník/Čašníčka/Barman/Barmanka v novootvorenej reštaurácii TULUM](https://haszno.com/hu/allasok/kulso/585718) – Mierové námestie 1, Galanta · **71**
-- [Kuchár/Kuchárka do novootvorenej reštaurácie TULUM](https://haszno.com/hu/allasok/kulso/585717) – Mierové námestie, Galanta · **71**
+- [Čašník/Čašníčka/Barman/Barmanka v novootvorenej reštaurácii TULUM](https://haszno.com/hu/allasok/kulso/585718) – Mierové námestie 1, Galanta · **67**
+- [Kuchár/Kuchárka do novootvorenej reštaurácie TULUM](https://haszno.com/hu/allasok/kulso/585717) – Mierové námestie, Galanta · **67**
 
 ## Senior Care Galanta, n.o. (2)
 

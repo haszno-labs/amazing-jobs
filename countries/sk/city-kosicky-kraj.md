@@ -56,10 +56,10 @@ Haszno Score: **65**/100
 
 ## BENA-SERVIS, s.r.o. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **75**/100
 
-- [Zámočník / Zvárač](https://haszno.com/hu/allasok/kulso/585788) – Košický kraj · **79**
-- [Servisný technik technológií ČS PL](https://haszno.com/hu/allasok/kulso/585750) – Banskobystrický kraj, Košický kraj · **79**
+- [Zámočník / Zvárač](https://haszno.com/hu/allasok/kulso/585788) – Košický kraj · **75**
+- [Servisný technik technológií ČS PL](https://haszno.com/hu/allasok/kulso/585750) – Banskobystrický kraj, Košický kraj · **75**
 
 ## Chateau GRAND BARI s.r.o. (1)
 
@@ -75,9 +75,9 @@ Haszno Score: **79**/100
 
 ## CRIF - Slovak Credit Bureau, s. r. o. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **64**/100
 
-- [Sales Manager](https://haszno.com/hu/allasok/kulso/585611) – Banskobystrický kraj, Prešovský kraj, Košický kraj · **68**
+- [Sales Manager](https://haszno.com/hu/allasok/kulso/585611) – Banskobystrický kraj, Prešovský kraj, Košický kraj · **64**
 
 ## ČSOB Finančná skupina (4)
 
@@ -199,11 +199,11 @@ Haszno Score: **77**/100
 
 ## GoodWill Recruitment, s.r.o. (3)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
 - [HR asistent/ka](https://haszno.com/hu/allasok/kulso/723782) – Košický kraj · **86**
 - [Customs &amp; Logistic Trade Compliance Manager (EMEA)](https://haszno.com/hu/allasok/kulso/587782) – Košický kraj, Košice region · **79**
-- [Business Development Manager – FMCG (B2B)](https://haszno.com/hu/allasok/kulso/584465) – Prešovský kraj, Košický kraj · **81**
+- [Business Development Manager – FMCG (B2B)](https://haszno.com/hu/allasok/kulso/584465) – Prešovský kraj, Košický kraj · **77**
 
 ## HANT BA, a.s. (1)
 
@@ -465,9 +465,9 @@ Haszno Score: **76**/100
 
 ## SAMUI, s. r. o. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **64**/100
 
-- [Práca vodiča Bolt taxi s možnosťou flexibilného rozvrhu v meste Košice](https://haszno.com/hu/allasok/kulso/585743) – Košický kraj · **68**
+- [Práca vodiča Bolt taxi s možnosťou flexibilného rozvrhu v meste Košice](https://haszno.com/hu/allasok/kulso/585743) – Košický kraj · **64**
 
 ## SANAS, a.s. (1)
 
@@ -483,9 +483,9 @@ Haszno Score: **73**/100
 
 ## SOLIDWAY, s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **73**/100
 
-- [Obchodný zástupca pre východné Slovensko – podlahy](https://haszno.com/hu/allasok/kulso/585709) – Prešovský kraj, Košický kraj · **77**
+- [Obchodný zástupca pre východné Slovensko – podlahy](https://haszno.com/hu/allasok/kulso/585709) – Prešovský kraj, Košický kraj · **73**
 
 ## Stores inSPORTline SK, s. r. o. (1)
 

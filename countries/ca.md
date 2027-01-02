@@ -1,10 +1,10 @@
 # Canada – Kanada
 
-400 open jobs · 240 companies · Haszno Score 72/100 · 🆕 33 new in 24 h
+400 open jobs · 240 companies · Haszno Score 72/100 · 🆕 31 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (33)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (31)
 
 - [Sales Representative Agent - Remote](https://haszno.com/hu/allasok/kulso/836242) – American Income Life Insurance Company – Canada · **75** · 🆕
 - [Senior Sales Engineer (Canada)](https://haszno.com/hu/allasok/kulso/836315) – D3 Security – Canada · **70** · 🆕
@@ -37,8 +37,6 @@
 - [Quebecois French Bilingual Customer Support Specialist](https://haszno.com/hu/allasok/kulso/822639) – Resolv.Global – Canada · **70** · 🆕
 - [Infirmier(ère) praticien(ne) Spécialisé(e) (IPS) bilingue - télésanté](https://haszno.com/hu/allasok/kulso/822654) – Phoenix – Canada · **70** · 🆕
 - [ERP Implementation Consultant, SAP Business One (Bilingual)](https://haszno.com/hu/allasok/kulso/822674) – Vision33 – Canada · **70** · 🆕
-- [Software Engineering Manager, Insurance (Hands-On) - Canada](https://haszno.com/hu/allasok/kulso/824316) – NerdWallet – Canada · remote · **76** · 🆕
-- [Spécialiste IA et automatisation de processus](https://haszno.com/hu/allasok/kulso/818342) – EXFO – Québec, Quebec, Canada · **71** · 🆕
 
 ## 3Y Health (3)
 
@@ -357,9 +355,9 @@ Haszno Score: **65**/100
 
 ## Cogeco Connexion (2)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
-- [Manager, Privacy](https://haszno.com/hu/allasok/kulso/735210) – Montreal, Quebec, Canada · **73**
+- [Manager, Privacy](https://haszno.com/hu/allasok/kulso/735210) – Montreal, Quebec, Canada · **71**
 - [Chapter Lead, Business Support Systems](https://haszno.com/hu/allasok/kulso/703493) – Burlington, Ontario, Canada · **65**
 
 ## Commvault (1)
@@ -423,9 +421,9 @@ Haszno Score: **70**/100
 
 ## Deloitte (2)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
-- [Consultant or Senior Consultant](https://haszno.com/hu/allasok/kulso/746853) – Toronto, Ontario, Canada · **75**
+- [Consultant or Senior Consultant](https://haszno.com/hu/allasok/kulso/746853) – Toronto, Ontario, Canada · **73**
 - [Senior Consultant / Consultant, SAP AI &amp; BTP Full-Stack Engineer](https://haszno.com/hu/allasok/kulso/662690) – Calgary, Alberta, Canada · **73**
 
 ## Dot Compliance (2)
@@ -529,7 +527,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **71**/100
 
-- [Spécialiste IA et automatisation de processus](https://haszno.com/hu/allasok/kulso/818342) – Québec, Quebec, Canada · **71** · 🆕
+- [Spécialiste IA et automatisation de processus](https://haszno.com/hu/allasok/kulso/818342) – Québec, Quebec, Canada · **71**
 
 ## EY (1)
 
@@ -1056,7 +1054,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **72**/100
 
-- [Software Engineering Manager, Insurance (Hands-On) - Canada](https://haszno.com/hu/allasok/kulso/824316) – Canada · remote · **76** · 🆕
+- [Software Engineering Manager, Insurance (Hands-On) - Canada](https://haszno.com/hu/allasok/kulso/824316) – Canada · remote · **76**
 - [Senior Data Scientist (Applied ML) - Canada](https://haszno.com/hu/allasok/kulso/602385) – Canada · remote · **69**
 - [Staff Data Product Manager (Machine Learning) - Canada](https://haszno.com/hu/allasok/kulso/602377) – Canada · remote · **71**
 
@@ -1117,9 +1115,9 @@ Haszno Score: **65**/100
 
 ## OpenLoop (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Senior Staff Applied AI Engineer](https://haszno.com/hu/allasok/kulso/743115) – Greater Toronto Area, Canada · **68**
+- [Senior Staff Applied AI Engineer](https://haszno.com/hu/allasok/kulso/743115) – Greater Toronto Area, Canada · **66**
 
 ## OpenText (1)
 
@@ -1415,7 +1413,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **73**/100
 
-- [Staff Software Engineer – AI Platform](https://haszno.com/hu/allasok/kulso/749078) – Toronto, Ontario, Canada · **73**
+- [Staff Software Engineer – AI Platform](https://haszno.com/hu/allasok/kulso/749078) – Toronto, Ontario, Canada · **71**
 - [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/674139) – Toronto, Ontario, Canada · **73**
 - [Software Engineer](https://haszno.com/hu/allasok/kulso/663830) – Toronto, Ontario, Canada · **73**
 - [Staff Software Engineer - AI](https://haszno.com/hu/allasok/kulso/663826) – Toronto, Ontario, Canada · **73**

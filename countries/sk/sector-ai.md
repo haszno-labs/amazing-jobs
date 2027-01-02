@@ -82,7 +82,7 @@ Haszno Score: **81**/100
 - [AI SERVICES-Senior Software Engineer AI applications - KE](https://haszno.com/hu/allasok/kulso/545054) – Košice · **81**
 - [AI Product Manager – Intelligent Learning Experiences- BA](https://haszno.com/hu/allasok/kulso/544832) – Bratislava · **81**
 - [AI Product Manager – Intelligent Learning Experiences- KE](https://haszno.com/hu/allasok/kulso/544831) – Košice · **81**
-- [AI SERVICES - Principal Python Engineer for Agentic AI /BA/](https://haszno.com/hu/allasok/kulso/544614) – Bratislava · **84**
+- [AI SERVICES - Principal Python Engineer for Agentic AI /BA/](https://haszno.com/hu/allasok/kulso/544614) – Bratislava · **81**
 
 ## Enitech s. r. o. (1)
 
@@ -163,12 +163,12 @@ Haszno Score: **61**/100
 
 ## Pro HR (4)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
 - [Python AI Engineer](https://haszno.com/hu/allasok/kulso/594475) – Bratislava · **68**
 - [AI integration / Software Engineer Lead](https://haszno.com/hu/allasok/kulso/588392) – Bratislava · **69**
 - [Data Scientist (AI &amp; Machine Learning) Medior/Senior](https://haszno.com/hu/allasok/kulso/585724) – Bratislava · **64**
-- [GenAI &amp; Analytics Engineer / Scientist](https://haszno.com/hu/allasok/kulso/585568) – Bratislava · **73**
+- [GenAI &amp; Analytics Engineer / Scientist](https://haszno.com/hu/allasok/kulso/585568) – Bratislava · **69**
 
 ## PwC (1)
 

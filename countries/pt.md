@@ -106,10 +106,10 @@ Haszno Score: **71**/100
 
 ## Crossjoin Solutions (2)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Junior Software Engineer](https://haszno.com/hu/allasok/kulso/794290) – Almada, Setúbal, Portugal · **74**
-- [Junior Software Engineer](https://haszno.com/hu/allasok/kulso/760806) – Aveiro, Portugal · **69**
+- [Junior Software Engineer](https://haszno.com/hu/allasok/kulso/760806) – Aveiro, Portugal · **67**
 
 ## Deloitte (1)
 

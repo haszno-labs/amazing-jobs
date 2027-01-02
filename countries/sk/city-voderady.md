@@ -52,7 +52,7 @@ Haszno Score: **68**/100
 - [Skladník/ Skladníčka](https://haszno.com/hu/allasok/kulso/592380) – Voderady · **64**
 - [Process Engineer](https://haszno.com/hu/allasok/kulso/592105) – Voderady pri Trnave, Voderady · **64**
 - [Warehouse Supervisor](https://haszno.com/hu/allasok/kulso/587137) – Voderady pri Trnave, Voderady · **71**
-- [Process Engineer Module and Pack](https://haszno.com/hu/allasok/kulso/585463) – Voderady pri Trnave, Voderady · **73**
+- [Process Engineer Module and Pack](https://haszno.com/hu/allasok/kulso/585463) – Voderady pri Trnave, Voderady · **69**
 
 ## KNP s.r.o. (1)
 

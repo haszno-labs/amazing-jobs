@@ -87,9 +87,9 @@ Haszno Score: **75**/100
 - [Technical Product Lead - AI Neobank](https://haszno.com/hu/allasok/kulso/737443) – Australia · remote · **73**
 - [Technical Product Lead - AI Investing](https://haszno.com/hu/allasok/kulso/737442) – Australia · remote · **73**
 - [Technical Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/737441) – Australia · remote · **73**
-- [Product Engineer - AI Investing](https://haszno.com/hu/allasok/kulso/688767) – Australia · remote · **71**
-- [Principal Software Engineer](https://haszno.com/hu/allasok/kulso/688766) – Australia · remote · **71**
-- [Product Engineer - AI Neobank](https://haszno.com/hu/allasok/kulso/688765) – Australia · remote · **71**
+- [Product Engineer - AI Investing](https://haszno.com/hu/allasok/kulso/688767) – Australia · remote · **69**
+- [Principal Software Engineer](https://haszno.com/hu/allasok/kulso/688766) – Australia · remote · **69**
+- [Product Engineer - AI Neobank](https://haszno.com/hu/allasok/kulso/688765) – Australia · remote · **69**
 - [Product Engineer - AI Finance](https://haszno.com/hu/allasok/kulso/684019) – Australia · remote · **69**
 - [Staff Software Engineer](https://haszno.com/hu/allasok/kulso/684018) – Australia · remote · **69**
 

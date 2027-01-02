@@ -91,9 +91,9 @@ Haszno Score: **70**/100
 
 ## Mind-Diák Iskolaszövetkezet (2)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
-- [HR gyakornok – Nyíregyháza](https://haszno.com/hu/allasok/kulso/709961) – Nyíregyháza · **88**
+- [HR gyakornok – Nyíregyháza](https://haszno.com/hu/allasok/kulso/709961) – Nyíregyháza · **86**
 - [HR gyakornok](https://haszno.com/hu/allasok/kulso/559956) – Nyíregyháza · **75**
 
 ## Mvm Ugyfelkapcsolati Kft. (1)

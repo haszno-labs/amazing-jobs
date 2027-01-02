@@ -34,8 +34,8 @@ Haszno Score: **73**/100
 - [Technik/technička logistiky - príležitosť pre absolventov naštartovať kariéru v svetovej firme](https://haszno.com/hu/allasok/kulso/778116) – Volvo Car Košice, Valaliky · **78**
 - [Industrial Engineer (Layouts)](https://haszno.com/hu/allasok/kulso/636606) – Volvo Car Kosice / Valaliky Industrial park, Valaliky · **76**
 - [Head of Plant Controlling (VCK)](https://haszno.com/hu/allasok/kulso/619795) – Volvo Car Kosice / Valaliky Industrial park, Valaliky · **76**
-- [Technik/technička štíhlej výroby - rozvíjajte zručnosti a štandardizujte výrobné procesy v novej automobilke](https://haszno.com/hu/allasok/kulso/585785) – Volvo Car Košice, Valaliky · **73**
-- [Procesný/á technik/technička spájania – príležitosť pre absolventov technických odborov!](https://haszno.com/hu/allasok/kulso/585768) – Volvo Car Košice, Valaliky · **73**
+- [Technik/technička štíhlej výroby - rozvíjajte zručnosti a štandardizujte výrobné procesy v novej automobilke](https://haszno.com/hu/allasok/kulso/585785) – Volvo Car Košice, Valaliky · **69**
+- [Procesný/á technik/technička spájania – príležitosť pre absolventov technických odborov!](https://haszno.com/hu/allasok/kulso/585768) – Volvo Car Košice, Valaliky · **69**
 - [Tím líder/ka logistiky - pripravte svoje tímy na rozbeh nového závodu](https://haszno.com/hu/allasok/kulso/584434) – Volvo Car Košice, Valaliky · **76**
 - [Operátor/ka výroby pre lakovňu - rozbehnite s nami nový závod v Košiciach](https://haszno.com/hu/allasok/kulso/582561) – Volvo Car Košice, Valaliky · **71**
 - [Technik/technička geometrie vozidiel – príležitosť pre absolventov technických odborov!](https://haszno.com/hu/allasok/kulso/582070) – Volvo Car Kosice / Valaliky Industrial park, Valaliky · **71**
@@ -51,7 +51,7 @@ Haszno Score: **73**/100
 - [Autoelektrikár/ka - diagnostika elektronických systémov vozidiel - príležitosť aj pre absolventov](https://haszno.com/hu/allasok/kulso/556328) – Volvo Car Košice, Valaliky · **73**
 - [Tím líder/ka technikov/techničiek lakovania – buďte súčasťou spustenia výroby vo svetovej automobilke!](https://haszno.com/hu/allasok/kulso/556189) – Volvo Car Košice, Valaliky · **71**
 - [Operátor/ka údržby - príležitosť pre absolventov naštartovať kariéru](https://haszno.com/hu/allasok/kulso/555735) – Volvo Car Košice, Valaliky · **73**
-- [Logistics Engineer (VCK)](https://haszno.com/hu/allasok/kulso/555329) – Volvo Car Kosice / Valaliky Industrial park, Valaliky · **73**
+- [Logistics Engineer (VCK)](https://haszno.com/hu/allasok/kulso/555329) – Volvo Car Kosice / Valaliky Industrial park, Valaliky · **69**
 - [Maintenance Supervisor](https://haszno.com/hu/allasok/kulso/555315) – Volvo Car Košice, Valaliky · **73**
 - [Production Supervisor - Propulsion (VCK)](https://haszno.com/hu/allasok/kulso/555193) – Volvo Car Košice, Valaliky · **75**
 - [Logistics Supervisor (VCK)](https://haszno.com/hu/allasok/kulso/555192) – Volvo Car Košice, Valaliky · **75**

@@ -188,9 +188,9 @@ Haszno Score: **81**/100
 
 ## H11 CENTER s. r. o. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **64**/100
 
-- [Barman/Barmanka – Čašník/Čašníčka \| HOTEL11 Nitra](https://haszno.com/hu/allasok/kulso/582414) – Ďurková, Nitra · **68**
+- [Barman/Barmanka – Čašník/Čašníčka \| HOTEL11 Nitra](https://haszno.com/hu/allasok/kulso/582414) – Ďurková, Nitra · **64**
 
 ## Hornonitrianske bane Prievidza, a.s. v skratke HBP, a.s. (1)
 
@@ -486,8 +486,8 @@ Haszno Score: **79**/100
 - [Brigáda – starostlivosť o hotel a izby Hotela Pošta v Jasnej](https://haszno.com/hu/allasok/kulso/592291) – Hotel Pošta \*\*\*\*, Demänovská Dolina · **72**
 - [Hotelový manažér/ka pre Grandhotel Praha Tatranská Lomnica](https://haszno.com/hu/allasok/kulso/590393) – Grandhotel Praha\*\*\*\* Tatranská Lomnica, Tatranská Lomnica, Vysoké Tatry-Tatranská Lomnica · **77**
 - [Zimná brigáda - Čašník/čka - Barman/ka Hotel Pošta Jasná](https://haszno.com/hu/allasok/kulso/588227) – Hotel Pošta \*\*\*\*, Demänovská Dolina · **73**
-- [Zástupca/zástupkyňa šéfkuchára - vedúci/a zmeny pre hotel FIS Štrbské Pleso](https://haszno.com/hu/allasok/kulso/585612) – Hotel FIS, K Vodopádom, Vysoké Tatry-Štrbské Pleso · **81**
-- [Hľadáme recepčnú / recepčného – výpomoc pre Hotel Pošta\|4\* v Jasnej](https://haszno.com/hu/allasok/kulso/585588) – Hotel Pošta, Demänovská Dolina · **79**
+- [Zástupca/zástupkyňa šéfkuchára - vedúci/a zmeny pre hotel FIS Štrbské Pleso](https://haszno.com/hu/allasok/kulso/585612) – Hotel FIS, K Vodopádom, Vysoké Tatry-Štrbské Pleso · **77**
+- [Hľadáme recepčnú / recepčného – výpomoc pre Hotel Pošta\|4\* v Jasnej](https://haszno.com/hu/allasok/kulso/585588) – Hotel Pošta, Demänovská Dolina · **75**
 - [Čašník / čašníčka - Vedúci / vedúca zmeny pre hotel FIS Štrbské Pleso](https://haszno.com/hu/allasok/kulso/585130) – Hotel FIS, K Vodopádom, Vysoké Tatry-Štrbské Pleso · **81**
 - [Chyžný/chyžná Hotel FIS Štrbské Pleso](https://haszno.com/hu/allasok/kulso/585129) – Hotel FIS, K Vodopádom, Vysoké Tatry-Štrbské Pleso · **79**
 - [Zimná Brigáda\: Masér/ka – horský Hotel SRDIEČKO](https://haszno.com/hu/allasok/kulso/575364) – Brezno · **79**
@@ -550,11 +550,11 @@ Haszno Score: **71**/100
 
 ## ZAR, a.s. (5)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Barman/ka pre Hotel Lomnica\*\*\*\*\*](https://haszno.com/hu/allasok/kulso/592805) – Hotel Lomnica, Tatranská Lomnica, Vysoké Tatry · **72**
 - [Manažér/ka reštaurácie pre Hotel Lomnica \*\*\*\*\*](https://haszno.com/hu/allasok/kulso/592804) – Hotel Lomnica, Tatranská Lomnica, Vysoké Tatry-Tatranská Lomnica · **72**
-- [Pomocný kuchár/ ka - Demi Chef v PaB Donau](https://haszno.com/hu/allasok/kulso/585465) – Eurovea, Pribinova, Ružinov · **81**
+- [Pomocný kuchár/ ka - Demi Chef v PaB Donau](https://haszno.com/hu/allasok/kulso/585465) – Eurovea, Pribinova, Ružinov · **77**
 - [Interný školiteľ / Lektor pre gastro a hospitality](https://haszno.com/hu/allasok/kulso/574687) – Hotel Lomnica, Tatranská Lomnica, Vysoké Tatry-Tatranská Lomnica · **79**
 - [Chef de Partie - Kuchár pre Hotel Lomnica \*\*\*\*\*](https://haszno.com/hu/allasok/kulso/557162) – Hotel Lomnica, Tatranská Lomnica, Vysoké Tatry-Tatranská Lomnica · **81**
 

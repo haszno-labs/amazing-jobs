@@ -498,9 +498,9 @@ Haszno Score: **70**/100
 
 ## GE HealthCare (1)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [HR Manager - Fixed term contract](https://haszno.com/hu/allasok/kulso/774545) – Budapest · **83**
+- [HR Manager - Fixed term contract](https://haszno.com/hu/allasok/kulso/774545) – Budapest · **81**
 
 ## GE Vernova (1)
 
@@ -883,20 +883,20 @@ Haszno Score: **81**/100
 - [Adminisztratív asszisztens](https://haszno.com/hu/allasok/kulso/755394) – Budapest VI. · **79**
 - [Pártfogó toborzó](https://haszno.com/hu/allasok/kulso/753832) – Békéscsaba · **84**
 - [Adminisztrátor](https://haszno.com/hu/allasok/kulso/753829) – Magyarország · **77**
-- [Adminisztrátor könyvelési területen – Budapest XIII.](https://haszno.com/hu/allasok/kulso/709971) – Budapest XIII. kerület · **85**
-- [Recruitment Intern – Budapest XI.](https://haszno.com/hu/allasok/kulso/709968) – Budapest XI. kerület · **88**
-- [Műszaki ügyintéző – Győr](https://haszno.com/hu/allasok/kulso/709967) – Győr · **88**
-- [HR gyakornok – Nyíregyháza](https://haszno.com/hu/allasok/kulso/709961) – Nyíregyháza · **88**
-- [HR gyakornok – Budapest XII. kerület](https://haszno.com/hu/allasok/kulso/709957) – Budapest XII. kerület · **88**
-- [Adminisztrációs gyakornok – Budapest XII. kerület](https://haszno.com/hu/allasok/kulso/707626) – Budapest XII. kerület · **88**
-- [HR Advisor gyakornok](https://haszno.com/hu/allasok/kulso/707624) – Budapest · **88**
+- [Adminisztrátor könyvelési területen – Budapest XIII.](https://haszno.com/hu/allasok/kulso/709971) – Budapest XIII. kerület · **83**
+- [Recruitment Intern – Budapest XI.](https://haszno.com/hu/allasok/kulso/709968) – Budapest XI. kerület · **86**
+- [Műszaki ügyintéző – Győr](https://haszno.com/hu/allasok/kulso/709967) – Győr · **86**
+- [HR gyakornok – Nyíregyháza](https://haszno.com/hu/allasok/kulso/709961) – Nyíregyháza · **86**
+- [HR gyakornok – Budapest XII. kerület](https://haszno.com/hu/allasok/kulso/709957) – Budapest XII. kerület · **86**
+- [Adminisztrációs gyakornok – Budapest XII. kerület](https://haszno.com/hu/allasok/kulso/707626) – Budapest XII. kerület · **86**
+- [HR Advisor gyakornok](https://haszno.com/hu/allasok/kulso/707624) – Budapest · **86**
 - [Titkársági asszisztens](https://haszno.com/hu/allasok/kulso/579992) – Budapest V. · **80**
 - [HR gyakornok román nyelvtudással](https://haszno.com/hu/allasok/kulso/577480) – Budapest · **84**
 - [Adminisztrációs gyakornok](https://haszno.com/hu/allasok/kulso/575467) – Budapest XII. kerület · **80**
 - [French speaking HR Trainee](https://haszno.com/hu/allasok/kulso/565137) – Budapest XIV. · **79**
 - [French Speaking HR Learning Solutions Trainee](https://haszno.com/hu/allasok/kulso/565135) – Budapest XIV. · **79**
 - [HR gyakornok](https://haszno.com/hu/allasok/kulso/565133) – Budapest XII. kerület · **81**
-- [HR Advisor gyakornok](https://haszno.com/hu/allasok/kulso/564026) – Budapest · **79**
+- [HR Advisor gyakornok](https://haszno.com/hu/allasok/kulso/564026) – Budapest · **75**
 - [Adminisztrátor könyvelési területen](https://haszno.com/hu/allasok/kulso/564012) – Budapest XIII. · **74**
 - [Pártfogó toborzó](https://haszno.com/hu/allasok/kulso/564004) – Debrecen · **77**
 - [Kárügyintéző gyakornok](https://haszno.com/hu/allasok/kulso/562058) – Budapest XIII. · **77**

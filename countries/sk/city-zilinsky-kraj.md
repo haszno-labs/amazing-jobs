@@ -1,14 +1,14 @@
 # Žilinský kraj · Slovakia – Szlovákia
 
-68 open jobs · 50 companies · Haszno Score 74/100
+68 open jobs · 50 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 21 Consult Group s.r.o. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **72**/100
 
-- [Rozvážaj nákupy pre Tesco v Žiline na IČO - 90 € denne, sprepitné a nástupný bonus!](https://haszno.com/hu/allasok/kulso/582411) – Žilinský kraj · **76**
+- [Rozvážaj nákupy pre Tesco v Žiline na IČO - 90 € denne, sprepitné a nástupný bonus!](https://haszno.com/hu/allasok/kulso/582411) – Žilinský kraj · **72**
 
 ## ALEX PETERSON s.r.o. (2)
 
@@ -95,9 +95,9 @@ Haszno Score: **69**/100
 
 ## Förch Slovensko s.r.o. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **77**/100
 
-- [Obchodný manažér / manažérka pre silnú nemeckú značku FÖRCH - Liptovský Mikuláš, Ružomberok, Dolný Kubín, Námestovo, Trstená](https://haszno.com/hu/allasok/kulso/585634) – Žilinský kraj · **81**
+- [Obchodný manažér / manažérka pre silnú nemeckú značku FÖRCH - Liptovský Mikuláš, Ružomberok, Dolný Kubín, Námestovo, Trstená](https://haszno.com/hu/allasok/kulso/585634) – Žilinský kraj · **77**
 
 ## Generali Poisťovňa, pobočka poisťovne z iného členského štátu (1)
 
@@ -139,9 +139,9 @@ Haszno Score: **76**/100
 
 ## INDEX NOSLUŠ s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **75**/100
 
-- [Industrialisation Engineer \| Rozbeh veľkosériovej výroby](https://haszno.com/hu/allasok/kulso/549151) – Žilinský kraj · **79**
+- [Industrialisation Engineer \| Rozbeh veľkosériovej výroby](https://haszno.com/hu/allasok/kulso/549151) – Žilinský kraj · **75**
 
 ## Inter Cars Slovenská republika s.r.o. (1)
 
@@ -300,9 +300,9 @@ Haszno Score: **75**/100
 
 ## Vereš Roman - ROVER (1)
 
-Haszno Score: **65**/100
+Haszno Score: **61**/100
 
-- [Obchodný zástupca/zástupkyňa pre veľkoobchod s potravinami](https://haszno.com/hu/allasok/kulso/585448) – Žilinský kraj · **65**
+- [Obchodný zástupca/zástupkyňa pre veľkoobchod s potravinami](https://haszno.com/hu/allasok/kulso/585448) – Žilinský kraj · **61**
 
 ## Viessmann, s.r.o. (1)
 

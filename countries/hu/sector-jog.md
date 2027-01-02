@@ -101,10 +101,10 @@ Haszno Score: **78**/100
 
 ## GE Vernova (2)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
 - [Commercial Counsel — GE Vernova Legal Center of Efficiency](https://haszno.com/hu/allasok/kulso/795731) – Budapest · **83**
-- [Compliance Project Engineer](https://haszno.com/hu/allasok/kulso/762271) – Veresegyház · **80**
+- [Compliance Project Engineer](https://haszno.com/hu/allasok/kulso/762271) – Veresegyház · **78**
 
 ## Givaudan (1)
 

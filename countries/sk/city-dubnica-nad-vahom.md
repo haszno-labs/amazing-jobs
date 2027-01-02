@@ -104,9 +104,9 @@ Haszno Score: **70**/100
 
 ## HAINBUCH Slovakia s. r. o. (1)
 
-Haszno Score: **68**/100
+Haszno Score: **64**/100
 
-- [Špecialista / špecialistka na automatizáciu a robotizáciu výrobných procesov](https://haszno.com/hu/allasok/kulso/585488) – Dubnica nad Váhom · **68**
+- [Špecialista / špecialistka na automatizáciu a robotizáciu výrobných procesov](https://haszno.com/hu/allasok/kulso/585488) – Dubnica nad Váhom · **64**
 
 ## Hellmann Worldwide Logistics s.r.o. (1)
 
@@ -234,11 +234,11 @@ Haszno Score: **65**/100
 
 ## STV Machinery a. s. (9)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Ustavovač na zvarovni](https://haszno.com/hu/allasok/kulso/609080) – Továrenská 1, Dubnica nad Váhom · **76**
-- [IT špecialista / IT administrátor (m/ž) junior v stabilnej strojárenskej spoločnosti](https://haszno.com/hu/allasok/kulso/585458) – Továrenská 1, Dubnica nad Váhom · **73**
-- [Senior IT špecialista / IT administrátor (m/ž) v stabilnej strojárenskej spoločnosti](https://haszno.com/hu/allasok/kulso/585457) – Továrenská 1, Dubnica nad Váhom · **73**
+- [IT špecialista / IT administrátor (m/ž) junior v stabilnej strojárenskej spoločnosti](https://haszno.com/hu/allasok/kulso/585458) – Továrenská 1, Dubnica nad Váhom · **69**
+- [Senior IT špecialista / IT administrátor (m/ž) v stabilnej strojárenskej spoločnosti](https://haszno.com/hu/allasok/kulso/585457) – Továrenská 1, Dubnica nad Váhom · **69**
 - [Viazač bremien / viazačka bremien (obslužné činnosti)](https://haszno.com/hu/allasok/kulso/575096) – Továrenská 1, Dubnica nad Váhom · **73**
 - [Zámočník - montážnik](https://haszno.com/hu/allasok/kulso/574717) – Továrenská, Dubnica nad Váhom · **73**
 - [CNC frézar/frézarka - 5 osé frézy (nástupný bonus 1000 Eur)](https://haszno.com/hu/allasok/kulso/565288) – Továrenská 1, Dubnica nad Váhom · **73**

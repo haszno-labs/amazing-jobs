@@ -79,9 +79,9 @@ Haszno Score: **82**/100
 
 ## PwC Ukraine (1)
 
-Haszno Score: **66**/100
+Haszno Score: **64**/100
 
-- [Senior AI Agent Engineer](https://haszno.com/hu/allasok/kulso/696518) – Lviv, Ukraine · **66**
+- [Senior AI Agent Engineer](https://haszno.com/hu/allasok/kulso/696518) – Lviv, Ukraine · **64**
 
 ## Reface (1)
 

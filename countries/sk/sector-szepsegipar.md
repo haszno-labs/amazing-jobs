@@ -1,6 +1,6 @@
 # Beauty – Szépségipar · Slovakia – Szlovákia
 
-8 open jobs · 7 companies · Haszno Score 70/100
+8 open jobs · 7 companies · Haszno Score 69/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -25,9 +25,9 @@ Haszno Score: **80**/100
 
 ## L´ORÉAL Slovensko s. r. o. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **62**/100
 
-- [Beauty &amp; Fragrance Expert](https://haszno.com/hu/allasok/kulso/585472) – Bratislava · **66**
+- [Beauty &amp; Fragrance Expert](https://haszno.com/hu/allasok/kulso/585472) – Bratislava · **62**
 
 ## SKI&amp;WELLNESS RESIDENCE DRUŽBA \*\*\*\*, Demänovská Dolina - Jasná (1)
 

@@ -24,9 +24,9 @@ Haszno Score: **76**/100
 
 ## EKS CONSULT, s. r. o. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **62**/100
 
-- [Senior účtovník](https://haszno.com/hu/allasok/kulso/585286) – Púchov · **66**
+- [Senior účtovník](https://haszno.com/hu/allasok/kulso/585286) – Púchov · **62**
 
 ## FAnn-parfumérie, s.r.o. (1)
 

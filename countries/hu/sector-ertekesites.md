@@ -1,6 +1,6 @@
 # Sales – Értékesítés · Hungary – Magyarország
 
-448 open jobs · 262 companies · Haszno Score 77/100 · 🆕 19 new in 24 h
+446 open jobs · 260 companies · Haszno Score 77/100 · 🆕 19 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -28,9 +28,9 @@
 
 ## Abacus Medicine Group (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Sales Order Assistant](https://haszno.com/hu/allasok/kulso/774544) – Budapest · **80**
+- [Sales Order Assistant](https://haszno.com/hu/allasok/kulso/774544) – Budapest · **78**
 
 ## ABB (1)
 
@@ -385,9 +385,9 @@ Haszno Score: **72**/100
 
 ## DEKRA Technology &amp; Services (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Senior Salesforce Developer / IT Architect (B2B Commerce)](https://haszno.com/hu/allasok/kulso/747371) – Budapest · **71**
+- [Senior Salesforce Developer / IT Architect (B2B Commerce)](https://haszno.com/hu/allasok/kulso/747371) – Budapest · **69**
 
 ## Delivery Hero (6)
 
@@ -687,9 +687,9 @@ Haszno Score: **65**/100
 
 ## Hoya Vision Care (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Area Sales Manager](https://haszno.com/hu/allasok/kulso/743662) – Budapest · **71**
+- [Area Sales Manager](https://haszno.com/hu/allasok/kulso/743662) – Budapest · **69**
 
 ## HR Energy Recruitment Agency (1)
 
@@ -857,12 +857,6 @@ Haszno Score: **73**/100
 Haszno Score: **53**/100
 
 - [Eladó - részmunkaidő (Kiskunhalas)](https://haszno.com/hu/allasok/kulso/629849) – Kiskunhalas · **53**
-
-## Knauf (1)
-
-Haszno Score: **71**/100
-
-- [Application Engineer (Building Systems)](https://haszno.com/hu/allasok/kulso/2284) – Hungary · remote · **71**
 
 ## Kodano Optyk Sp Z O (1)
 
@@ -1130,12 +1124,6 @@ Haszno Score: **72**/100
 Haszno Score: **81**/100
 
 - [Eladó-pénztáros drogéria részlegen (Gödöllő)](https://haszno.com/hu/allasok/kulso/794329) – Gödöllő · **81**
-
-## MŰISZ Iskolaszövetkezet (1)
-
-Haszno Score: **81**/100
-
-- [Mérnök Értékesítő Gyakornok](https://haszno.com/hu/allasok/kulso/360403) – Budapest 9. ker. · **81**
 
 ## MVM (1)
 
@@ -1584,10 +1572,10 @@ Haszno Score: **80**/100
 
 ## Teya (6)
 
-Haszno Score: **86**/100
+Haszno Score: **85**/100
 
 - [Területi Értékesítő - Budapest](https://haszno.com/hu/allasok/kulso/782094) – Budapest · **81**
-- [Területi Értékesítő - Székesfehérvár](https://haszno.com/hu/allasok/kulso/727289) – Székesfehérvár · **76**
+- [Területi Értékesítő - Székesfehérvár](https://haszno.com/hu/allasok/kulso/727289) – Székesfehérvár · **74**
 - [Területi Értékesítő - Budapest](https://haszno.com/hu/allasok/kulso/583566) – Budapest · remote · **96**
 - [Területi Értékesítő - Tatabánya](https://haszno.com/hu/allasok/kulso/183932) – Győr · **89**
 - [Területi Értékesítő - Székesfehérvár](https://haszno.com/hu/allasok/kulso/44077) – Székesfehérvár · **86**
@@ -1665,9 +1653,9 @@ Haszno Score: **70**/100
 
 ## Varga Akku Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
-- [Eladó](https://haszno.com/hu/allasok/kulso/516033) – Lakitelek · **73**
+- [Eladó](https://haszno.com/hu/allasok/kulso/516033) – Lakitelek · **70**
 
 ## Veeva Systems (4)
 

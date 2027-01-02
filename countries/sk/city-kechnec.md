@@ -57,16 +57,16 @@ Haszno Score: **71**/100
 Haszno Score: **80**/100
 
 - [Začni nový rok s top benefitmi! Operátor/ka výroby v Kechneci – nástup od januára!](https://haszno.com/hu/allasok/kulso/752466) – Kechnec · **84**
-- [Naštartuj kariéru pri moderných strojoch\: Junior mechanik/čka v Kechneci.](https://haszno.com/hu/allasok/kulso/694342) – Kechnec · **84**
+- [Naštartuj kariéru pri moderných strojoch\: Junior mechanik/čka v Kechneci.](https://haszno.com/hu/allasok/kulso/694342) – Kechnec · **82**
 - [Skladník / VZV-čkár\: 4 dni robíš, 4 dni máš voľno! Nástup priamo pod kmeň (m,ž).](https://haszno.com/hu/allasok/kulso/673028) – Kechnec · **82**
 - [Bavia ťa stroje a automatizácia? Naštartuj kariéru ako Junior mechanik/čka! Nástup priamo pod kmeň.](https://haszno.com/hu/allasok/kulso/576668) – Kechnec · **76**
 - [Uži si Vianoce v pokoji. Nová práca na teba počká v januári! Operátor/ka výroby v Kechneci s top benefitmi!](https://haszno.com/hu/allasok/kulso/566299) – Kechnec · **74**
 
 ## LEGRO Slovakia s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **70**/100
 
-- [Pracovník/-čka technickej prípravy výroby (M/Ž)](https://haszno.com/hu/allasok/kulso/585698) – Kechnec · **74**
+- [Pracovník/-čka technickej prípravy výroby (M/Ž)](https://haszno.com/hu/allasok/kulso/585698) – Kechnec · **70**
 
 ## LUTO Group SK, s.r.o. (1)
 

@@ -1,6 +1,6 @@
 # Ružomberok · Slovakia – Szlovákia
 
-44 open jobs · 39 companies · Haszno Score 71/100
+44 open jobs · 39 companies · Haszno Score 70/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -116,10 +116,10 @@ Haszno Score: **64**/100
 
 ## Lekárne Dr.Max (2)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
 - [Farmaceutický/á laborant/ka - Ružomberok](https://haszno.com/hu/allasok/kulso/588354) – Ružomberok · **69**
-- [Farmaceut/ka - Ružomberok](https://haszno.com/hu/allasok/kulso/585777) – Ružomberok · **73**
+- [Farmaceut/ka - Ružomberok](https://haszno.com/hu/allasok/kulso/585777) – Ružomberok · **69**
 
 ## Lugera &amp; Maklér spol.s r.o. (1)
 
@@ -135,16 +135,16 @@ Haszno Score: **69**/100
 
 ## Mondi SCP, a.s. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
-- [Strojný špecialista/tka pre Centrálnu údržbu v Mondi SCP](https://haszno.com/hu/allasok/kulso/585570) – Tatranská cesta 3, Priemyselný obvod, Ružomberok · **79**
+- [Strojný špecialista/tka pre Centrálnu údržbu v Mondi SCP](https://haszno.com/hu/allasok/kulso/585570) – Tatranská cesta 3, Priemyselný obvod, Ružomberok · **75**
 - [Špecialista/tka pre Výrobu celulózy\_Dispečer/ka](https://haszno.com/hu/allasok/kulso/552742) – Tatranská cesta 3, Priemyselný obvod, Ružomberok · **79**
 
 ## Motajka Grill &amp;Bar (1)
 
-Haszno Score: **69**/100
+Haszno Score: **66**/100
 
-- [Kuchár / Kuchárka](https://haszno.com/hu/allasok/kulso/545787) – Ružomberok · **69**
+- [Kuchár / Kuchárka](https://haszno.com/hu/allasok/kulso/545787) – Ružomberok · **66**
 
 ## Newport Group, a.s. (1)
 
@@ -160,9 +160,9 @@ Haszno Score: **76**/100
 
 ## NORTHON s.r.o. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **72**/100
 
-- [Projektová asistentka / asistent – práca vhodná aj na skrátený úväzok alebo počas MD](https://haszno.com/hu/allasok/kulso/585623) – Ružomberok · **76**
+- [Projektová asistentka / asistent – práca vhodná aj na skrátený úväzok alebo počas MD](https://haszno.com/hu/allasok/kulso/585623) – Ružomberok · **72**
 
 ## NPAworldwide (1)
 
@@ -232,10 +232,10 @@ Haszno Score: **69**/100
 
 ## YELL cuisine, s.r.o. (2)
 
-Haszno Score: **78**/100
+Haszno Score: **74**/100
 
-- [Kuchár / kuchárka YELL CUISINE rozširuje tím!](https://haszno.com/hu/allasok/kulso/585720) – Bystrická cesta, Ružomberok · **77**
-- [Čašník/čašníčka hľadáme tvár našej reštaurácie](https://haszno.com/hu/allasok/kulso/585719) – Bystrická cesta, Ružomberok · **79**
+- [Kuchár / kuchárka YELL CUISINE rozširuje tím!](https://haszno.com/hu/allasok/kulso/585720) – Bystrická cesta, Ružomberok · **73**
+- [Čašník/čašníčka hľadáme tvár našej reštaurácie](https://haszno.com/hu/allasok/kulso/585719) – Bystrická cesta, Ružomberok · **75**
 
 ## Žilinský samosprávny kraj (1)
 

@@ -96,15 +96,15 @@ Haszno Score: **73**/100
 
 ## Lyreco CE, SE (1)
 
-Haszno Score: **64**/100
+Haszno Score: **60**/100
 
-- [Práca v sklade - Lyreco - jednozmenná prevádzka](https://haszno.com/hu/allasok/kulso/585542) – Pezinok · **64**
+- [Práca v sklade - Lyreco - jednozmenná prevádzka](https://haszno.com/hu/allasok/kulso/585542) – Pezinok · **60**
 
 ## M-TEQ, s.r.o. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **72**/100
 
-- [Servisný technik - elektrikár , chladiar](https://haszno.com/hu/allasok/kulso/575755) – Moyzesova 4, Pezinok · **76**
+- [Servisný technik - elektrikár , chladiar](https://haszno.com/hu/allasok/kulso/575755) – Moyzesova 4, Pezinok · **72**
 
 ## Magda Zámečníková (1)
 
@@ -138,9 +138,9 @@ Haszno Score: **70**/100
 
 ## Pernoud Mold CE, s.r.o. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
-- [CNC Frézar/frézarka](https://haszno.com/hu/allasok/kulso/585496) – Pezinok · **79**
+- [CNC Frézar/frézarka](https://haszno.com/hu/allasok/kulso/585496) – Pezinok · **75**
 - [Výrobno-technický manažér / Technical &amp; Production Manager (m/ž)](https://haszno.com/hu/allasok/kulso/546736) – Viničianska Cesta, Pezinok · **79**
 
 ## Personálna agentúra WORK s.r.o. (1)
@@ -158,9 +158,9 @@ Haszno Score: **78**/100
 
 ## PROPLUSCO spol. s r. o. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **65**/100
 
-- [Výpomoc v obchode s oblečením Pezinok. 17. - 18. 12. 2026](https://haszno.com/hu/allasok/kulso/557770) – Pezinok · **69**
+- [Výpomoc v obchode s oblečením Pezinok. 17. - 18. 12. 2026](https://haszno.com/hu/allasok/kulso/557770) – Pezinok · **65**
 
 ## Psychiatrická nemocnica Philippa Pinela Pezinok (2)
 

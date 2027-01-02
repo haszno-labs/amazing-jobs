@@ -1,12 +1,8 @@
 # Nové Zámky · Slovakia – Szlovákia
 
-63 open jobs · 50 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+63 open jobs · 50 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Staňte sa Rušňovodičom/Rušňovodičkou pre Nové Zámky s náborovým príspevkom 2400€](https://haszno.com/hu/allasok/kulso/835479) – Železničná spoločnosť Slovensko, a.s. – Nové Zámky · **86** · 🆕
 
 ## A&amp;V design, s.r.o. (1)
 
@@ -146,9 +142,9 @@ Haszno Score: **64**/100
 
 ## MAN Truck &amp; Bus Slovakia s.r.o. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **77**/100
 
-- [Automechanik (m/ž) nákladných vozidiel MAN - Nové Zámky - Získaj náborový príspevok vo výške 2000€](https://haszno.com/hu/allasok/kulso/585544) – Nové Zámky · **81**
+- [Automechanik (m/ž) nákladných vozidiel MAN - Nové Zámky - Získaj náborový príspevok vo výške 2000€](https://haszno.com/hu/allasok/kulso/585544) – Nové Zámky · **77**
 
 ## ManpowerGroup Slovensko s.r.o. (1)
 
@@ -222,9 +218,9 @@ Haszno Score: **67**/100
 
 ## OSRAM, a.s. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
-- [CNC Frézar / Frézarka](https://haszno.com/hu/allasok/kulso/585728) – Nové Zámky · **79**
+- [CNC Frézar / Frézarka](https://haszno.com/hu/allasok/kulso/585728) – Nové Zámky · **75**
 - [Mechanik/mechanička strojov a zariadení – zriaďovač/zriaďovačka](https://haszno.com/hu/allasok/kulso/576860) – Nové Zámky · **79**
 
 ## PEKAREŇ JURAJ OREMUS spol. s r.o. (1)
@@ -273,16 +269,16 @@ Haszno Score: **72**/100
 
 ## T a M trans spedition, s.r.o. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **68**/100
 
-- [Obsluha čerpacej stanice](https://haszno.com/hu/allasok/kulso/585501) – Nové Zámky · **72**
+- [Obsluha čerpacej stanice](https://haszno.com/hu/allasok/kulso/585501) – Nové Zámky · **68**
 
 ## Talent Solutions, s.r.o. (3)
 
-Haszno Score: **81**/100
+Haszno Score: **78**/100
 
-- [Špecialista / Špecialistka kvality a systémového manažmentu](https://haszno.com/hu/allasok/kulso/585535) – Nové Zámky · **81**
-- [Obchodný zástupca / Obchodná zástupkyňa](https://haszno.com/hu/allasok/kulso/585525) – Nové Zámky · **81**
+- [Špecialista / Špecialistka kvality a systémového manažmentu](https://haszno.com/hu/allasok/kulso/585535) – Nové Zámky · **77**
+- [Obchodný zástupca / Obchodná zástupkyňa](https://haszno.com/hu/allasok/kulso/585525) – Nové Zámky · **77**
 - [Účtovníčka / účtovník pre medzinárodnú spoločnosť v Nových Zámkoch](https://haszno.com/hu/allasok/kulso/576564) – Nové Zámky · **81**
 
 ## TEDi Betriebs s.r.o. (1)
@@ -319,4 +315,4 @@ Haszno Score: **73**/100
 
 Haszno Score: **86**/100
 
-- [Staňte sa Rušňovodičom/Rušňovodičkou pre Nové Zámky s náborovým príspevkom 2400€](https://haszno.com/hu/allasok/kulso/835479) – Nové Zámky · **86** · 🆕
+- [Staňte sa Rušňovodičom/Rušňovodičkou pre Nové Zámky s náborovým príspevkom 2400€](https://haszno.com/hu/allasok/kulso/835479) – Nové Zámky · **86**

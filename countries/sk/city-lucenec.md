@@ -129,9 +129,9 @@ Haszno Score: **69**/100
 
 ## Partneri Slovak Telekom – Telekom Doma a Telekom Centrum (1)
 
-Haszno Score: **61**/100
+Haszno Score: **57**/100
 
-- [Špecialista / Špecialistka starostlivosti o zákazníka - Partnerské Telekom centrum Lučenec](https://haszno.com/hu/allasok/kulso/585726) – Lučenec · **61**
+- [Špecialista / Špecialistka starostlivosti o zákazníka - Partnerské Telekom centrum Lučenec](https://haszno.com/hu/allasok/kulso/585726) – Lučenec · **57**
 
 ## PLANEO (1)
 

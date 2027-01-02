@@ -185,9 +185,9 @@ Haszno Score: **70**/100
 
 ## Rakuten (1)
 
-Haszno Score: **66**/100
+Haszno Score: **64**/100
 
-- [Senior AI Agent Engineer - AI Agent Development Section, Business Support Development Department (BSD)](https://haszno.com/hu/allasok/kulso/694921) – Tokyo, Japan · **66**
+- [Senior AI Agent Engineer - AI Agent Development Section, Business Support Development Department (BSD)](https://haszno.com/hu/allasok/kulso/694921) – Tokyo, Japan · **64**
 
 ## StackAdapt (1)
 

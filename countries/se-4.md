@@ -1,102 +1,18 @@
 # Sweden – Svédország
 
-9,774 open jobs · 2,379 companies · Haszno Score 76/100 · 🆕 231 new in 24 h
+9,732 open jobs · 2,376 companies · Haszno Score 76/100 · 🆕 90 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](se.md) · [2](se-2.md) · [3](se-3.md) · **4**
 
-## Värnamo kommun (8)
-
-Haszno Score: **73**/100
-
-- [Timvikarier till måltidsservice](https://haszno.com/hu/allasok/kulso/818531) – Värnamo · **74** · 🆕
-- [Timvikare till Borbacka, Gällaryd och Tånnö skola](https://haszno.com/hu/allasok/kulso/789257) – Värnamo · **74**
-- [Aktivitetssamordnare till omsorgsförvaltningen](https://haszno.com/hu/allasok/kulso/772237) – Värnamo · **74**
-- [Brandmästare med inriktning Kompetenssamordning](https://haszno.com/hu/allasok/kulso/764539) – Värnamo · **74**
-- [Brandingenjör/Brandmästare](https://haszno.com/hu/allasok/kulso/764538) – Värnamo · **74**
-- [Socialsekreterare vuxensektionen](https://haszno.com/hu/allasok/kulso/752582) – Värnamo · **74**
-- [Undersköterska till hemsjukvården sommaren 2027](https://haszno.com/hu/allasok/kulso/701033) – Värnamo · **69**
-- [Sjuksköterskor till hemsjukvården sommaren 2027](https://haszno.com/hu/allasok/kulso/700939) – Värnamo · **69**
-
-## Varner Brand Stores AB (1)
-
-Haszno Score: **77**/100
-
-- [Butikssäljare deltid ca 8h/veckan - Levi's Uppsala Gränbystaden](https://haszno.com/hu/allasok/kulso/755689) – Uppsala · **77**
-
-## VAROPreem SunPine AB (7)
-
-Haszno Score: **76**/100
-
-- [Sommarvikariat Skiftgående processoperatör](https://haszno.com/hu/allasok/kulso/701032) – Piteå · **75**
-- [Sommarvikariat Dagtidsgående operatör](https://haszno.com/hu/allasok/kulso/701031) – Piteå · **75**
-- [Sommarvikariat Tekniker](https://haszno.com/hu/allasok/kulso/701030) – Piteå · **77**
-- [Sommarvikariat Ekonomiassistent](https://haszno.com/hu/allasok/kulso/701029) – Piteå · **77**
-- [Sommarvikariat Laboratorietekniker](https://haszno.com/hu/allasok/kulso/701028) – Piteå · **75**
-- [Sommarvikariat Logistiker](https://haszno.com/hu/allasok/kulso/701027) – Piteå · **75**
-- [Sommarvikariat Mekaniker](https://haszno.com/hu/allasok/kulso/701026) – Piteå · **75**
-
-## Varsamma AB (1)
-
-Haszno Score: **72**/100
-
-- [Försäkringsrådgivare Varsam Försäkring](https://haszno.com/hu/allasok/kulso/638839) – Piteå · **72**
-
-## Västerås kommun (7)
-
-Haszno Score: **75**/100
-
-- [Museibonde till Vallby friluftsmuseum](https://haszno.com/hu/allasok/kulso/787514) – Västerås · **76**
-- [Museiintendent till Vallby friluftsmuseum](https://haszno.com/hu/allasok/kulso/787493) – Västerås · **76**
-- [Familjebehandlare till stödinsatsteam](https://haszno.com/hu/allasok/kulso/745692) – Västerås · **76**
-- [Ekonom till Teknik- och fastighetsförvaltningen](https://haszno.com/hu/allasok/kulso/745673) – Västerås · **76**
-- [Förstelärare till Grytaskolans anpassade grundskola](https://haszno.com/hu/allasok/kulso/745662) – Västerås · **76**
-- [Sjukhuslärare till Centrala elevhälsan](https://haszno.com/hu/allasok/kulso/710099) – Västerås · **76**
-- [Samordnare för bokning och båtplatser](https://haszno.com/hu/allasok/kulso/634511) – Västerås · **69**
-
-## Västerås Pastorat (1)
-
-Haszno Score: **64**/100
-
-- [Diakon till Svenska kyrkan Västerås](https://haszno.com/hu/allasok/kulso/632593) – Västerås · **64**
-
-## Västerbergslagens Energi Aktiebolag (3)
-
-Haszno Score: **67**/100
-
-- [Fjärrvärmechef](https://haszno.com/hu/allasok/kulso/615767) – Ludvika · **67**
-- [Tekniskt kundansvarig](https://haszno.com/hu/allasok/kulso/615711) – Ludvika · **67**
-- [Affärsekonom](https://haszno.com/hu/allasok/kulso/615694) – Ludvika · **67**
-
-## Västerhaninge Montessoriskola Ekonomisk förening (1)
-
-Haszno Score: **77**/100
-
-- [Rektor till låg- och mellanstadieskola](https://haszno.com/hu/allasok/kulso/779887) – Haninge · **77**
-
-## Västerviks kommun (3)
-
-Haszno Score: **68**/100
-
-- [Undersköterska](https://haszno.com/hu/allasok/kulso/636265) – Västervik · **67**
-- [Välkommen att söka viktigaste sommarjobbet 2027!](https://haszno.com/hu/allasok/kulso/615927) – Västervik · **69**
-- [Vi söker semestervikarier till Funktionsstöd för sommaren 2027!](https://haszno.com/hu/allasok/kulso/615919) – Västervik · **69**
-
-## Västerviks Stormarknad AB (2)
-
-Haszno Score: **75**/100
-
-- [Driftledare till Kök/Deli till ICA Maxi Västervik](https://haszno.com/hu/allasok/kulso/610483) – Västervik · **75**
-- [Driftledare Bageri/Konditori till ICA Maxi Västervik](https://haszno.com/hu/allasok/kulso/610475) – Västervik · **75**
-
 ## VÄSTRA GÖTALANDSREGIONEN (145)
 
 Haszno Score: **74**/100
 
-- [Servicearbetare - semestervikariat](https://haszno.com/hu/allasok/kulso/818578) – Uddevalla · **76** · 🆕
-- [Klinikkoordinator, Rörstrand, Lidköping](https://haszno.com/hu/allasok/kulso/818576) – Lidköping · **76** · 🆕
-- [Servicearbetare - semestervikariat](https://haszno.com/hu/allasok/kulso/818551) – Trollhättan · **76** · 🆕
+- [Servicearbetare - semestervikariat](https://haszno.com/hu/allasok/kulso/818578) – Uddevalla · **76**
+- [Klinikkoordinator, Rörstrand, Lidköping](https://haszno.com/hu/allasok/kulso/818576) – Lidköping · **76**
+- [Servicearbetare - semestervikariat](https://haszno.com/hu/allasok/kulso/818551) – Trollhättan · **76**
 - [Undersköterska till slutenvårdsavdelning 141](https://haszno.com/hu/allasok/kulso/792720) – Göteborg · **76**
 - [Undersköterska sökes till Stroke Forum](https://haszno.com/hu/allasok/kulso/792700) – Göteborg · **76**
 - [Museipedagog till Vitlycke museum](https://haszno.com/hu/allasok/kulso/791399) – Tanum · **76**
@@ -1133,9 +1049,9 @@ Haszno Score: **67**/100
 
 - [Taxiförare sökes Uber, Bolt och WeRide](https://haszno.com/hu/allasok/kulso/805532) – Sollentuna · **67**
 
-## YCLA AB (57)
+## YCLA AB (51)
 
-Haszno Score: **82**/100
+Haszno Score: **83**/100
 
 - [myNanny barnvakt Västra Frölunda, nanny / barnpassning 1-2 dagar/vecka](https://haszno.com/hu/allasok/kulso/792672) – Göteborg · **84**
 - [myNanny barnvakt Bonässund, nanny/barnpassning 3 gånger/vecka](https://haszno.com/hu/allasok/kulso/792671) – Örnsköldsvik · **84**
@@ -1163,9 +1079,6 @@ Haszno Score: **82**/100
 - [myNanny barnvakt Skärhamn, nanny/barnpassning Heltid/dagtid](https://haszno.com/hu/allasok/kulso/759528) – Stenungsund · **84**
 - [myNanny barnvakt Spånga, nanny / barnpassning, Heltid/dagtid](https://haszno.com/hu/allasok/kulso/759527) – Stockholm · **84**
 - [myNanny barnvakt Sundsvall, nanny / barnpassning Heltid/dagtid](https://haszno.com/hu/allasok/kulso/759519) – Sundsvall · **84**
-- [myNanny barnvakt Veberöd nanny / barnpassning 1-2 gånger/vecka](https://haszno.com/hu/allasok/kulso/700273) – Lund · **74**
-- [myNanny barnvakt Ervalla, barnpassning 1-2 gånger/vecka](https://haszno.com/hu/allasok/kulso/700270) – Lindesberg · **74**
-- [myNanny barnvakt Vellinge, nanny / barnpassning 1 gång/vecka](https://haszno.com/hu/allasok/kulso/700169) – Vellinge · **74**
 - [myNanny barnvakt Falköping, nanny / barnpassning 1-2 gånger/månad](https://haszno.com/hu/allasok/kulso/639068) – Falköping · **82**
 - [myNanny barnvakt Vimmerby, nanny/barnpassning 2 gånger/vecka](https://haszno.com/hu/allasok/kulso/636212) – Vimmerby · **82**
 - [myNanny barnvakt Habo nanny / barnpassning 1-2 gånger/vecka](https://haszno.com/hu/allasok/kulso/634574) – Sweden · **74**
@@ -1191,9 +1104,6 @@ Haszno Score: **82**/100
 - [myNanny barnvakt Hökerum, nanny/barnpassning 1-2 gånger/vecka](https://haszno.com/hu/allasok/kulso/577782) – Ulricehamn · **82**
 - [myNanny barnvakt Kiruna, nanny/barnpassning 1 gång/ varannan vecka](https://haszno.com/hu/allasok/kulso/577778) – Kiruna · **82**
 - [myNanny barnvakt Spånga, nanny / barnpassning, 1-2 gånger/veckan](https://haszno.com/hu/allasok/kulso/577776) – Stockholm · **82**
-- [myNanny barnvakt Umeå, nanny/barnpassning 1 gång/vecka](https://haszno.com/hu/allasok/kulso/543165) – Umeå · **74**
-- [myNanny barnvakt Linköping nanny / barnpassning 2 gånger/vecka](https://haszno.com/hu/allasok/kulso/542663) – Linköping · **74**
-- [myNanny barnvakt, Stockholm, nanny / barnpassning 2 gång/vecka](https://haszno.com/hu/allasok/kulso/541790) – Stockholm · **74**
 
 ## Your Talent AB (5)
 

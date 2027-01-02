@@ -1,12 +1,8 @@
 # Malacky · Slovakia – Szlovákia
 
-69 open jobs · 43 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
+69 open jobs · 43 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Práca pre kuchára v Malackách! 2000€ v čistom, bez ubytovania - Pridajte sa k tímu Plzeňka!](https://haszno.com/hu/allasok/kulso/835483) – KUKLOVSKÝ s. r. o. – Malacky · **69** · 🆕
 
 ## A-Centrum (1)
 
@@ -119,11 +115,11 @@ Haszno Score: **79**/100
 
 ## IDEAL Automotive Malacky, s. r. o. (5)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Leader disponentov](https://haszno.com/hu/allasok/kulso/608948) – Malacky · **76**
 - [Kontrolór/ka vstupnej kvality v 2.zmennej prevádzke](https://haszno.com/hu/allasok/kulso/594938) – Malacky · **64**
-- [Hľadáme skúseného vodiča / vodičku VZV - retrák + VNA, mzda 1.330 eur](https://haszno.com/hu/allasok/kulso/585545) – Malacky · **73**
+- [Hľadáme skúseného vodiča / vodičku VZV - retrák + VNA, mzda 1.330 eur](https://haszno.com/hu/allasok/kulso/585545) – Malacky · **69**
 - [Teamleader na oddelení logistiky](https://haszno.com/hu/allasok/kulso/567274) – Malacky · **73**
 - [Hľadáme skúseného nástrojára / nástrojárku foriem a prípravkov](https://haszno.com/hu/allasok/kulso/565788) – Malacky · **73**
 
@@ -143,7 +139,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **69**/100
 
-- [Práca pre kuchára v Malackách! 2000€ v čistom, bez ubytovania - Pridajte sa k tímu Plzeňka!](https://haszno.com/hu/allasok/kulso/835483) – Malacky · **69** · 🆕
+- [Práca pre kuchára v Malackách! 2000€ v čistom, bez ubytovania - Pridajte sa k tímu Plzeňka!](https://haszno.com/hu/allasok/kulso/835483) – Malacky · **69**
 
 ## Lepšia Práca (1)
 
@@ -153,9 +149,9 @@ Haszno Score: **71**/100
 
 ## LKpoint s.r.o. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **65**/100
 
-- [Kuchár/kuchárka - Zámocká Reštaurácia](https://haszno.com/hu/allasok/kulso/585740) – Zámocká 10, Malacky · **69**
+- [Kuchár/kuchárka - Zámocká Reštaurácia](https://haszno.com/hu/allasok/kulso/585740) – Zámocká 10, Malacky · **65**
 
 ## M&amp;M Personal s. r. o. (2)
 
@@ -179,9 +175,9 @@ Haszno Score: **86**/100
 
 ## Manuvia, a. s. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **65**/100
 
-- [Balič/ka v Malackách! Doprava zo smerov - Skalica, Holíč, Senica, Gbely, Vysoká pri Morave...! Ref.č.\: (8763\*5.001)](https://haszno.com/hu/allasok/kulso/585284) – Malacky · **69**
+- [Balič/ka v Malackách! Doprava zo smerov - Skalica, Holíč, Senica, Gbely, Vysoká pri Morave...! Ref.č.\: (8763\*5.001)](https://haszno.com/hu/allasok/kulso/585284) – Malacky · **65**
 
 ## Maplan s. r. o. (9)
 

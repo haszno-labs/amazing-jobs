@@ -30,9 +30,9 @@ Haszno Score: **69**/100
 
 ## Aureola s.r.o. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **77**/100
 
-- [Obsluha baru a výherných prístrojov](https://haszno.com/hu/allasok/kulso/585511) – Komárno · **81**
+- [Obsluha baru a výherných prístrojov](https://haszno.com/hu/allasok/kulso/585511) – Komárno · **77**
 
 ## BILLA s.r.o. (1)
 
@@ -107,9 +107,9 @@ Haszno Score: **71**/100
 
 ## McLLOYD´S s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **70**/100
 
-- [Quality Specialist &amp; Operations Support – Špecialista/ka kvality a prevádzkovej podpory](https://haszno.com/hu/allasok/kulso/585569) – Komárno · **74**
+- [Quality Specialist &amp; Operations Support – Špecialista/ka kvality a prevádzkovej podpory](https://haszno.com/hu/allasok/kulso/585569) – Komárno · **70**
 
 ## MERKURY SHOP s.r.o. (3)
 
@@ -197,9 +197,9 @@ Haszno Score: **59**/100
 
 ## ZaMED, s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **70**/100
 
-- [Vedúci/vedúca ekonomicko-personálneho oddelenia](https://haszno.com/hu/allasok/kulso/585769) – Komárno · **74**
+- [Vedúci/vedúca ekonomicko-personálneho oddelenia](https://haszno.com/hu/allasok/kulso/585769) – Komárno · **70**
 
 ## Západoslovenská energetika, a.s. (1)
 

@@ -191,9 +191,9 @@ Haszno Score: **84**/100
 
 ## PARADIGMA, s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **75**/100
 
-- [Telefonický predajca / predajkyňa - Prievidza](https://haszno.com/hu/allasok/kulso/585287) – Prievidza · **79**
+- [Telefonický predajca / predajkyňa - Prievidza](https://haszno.com/hu/allasok/kulso/585287) – Prievidza · **75**
 
 ## Penta Bank, a. s. (1)
 

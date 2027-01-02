@@ -97,20 +97,20 @@ Haszno Score: **68**/100
 
 ## IMAO electric, s. r. o. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **65**/100
 
-- [Hľadáme do tímu nového kolegu\: skladník - predajca](https://haszno.com/hu/allasok/kulso/585771) – Považská Bystrica · **69**
+- [Hľadáme do tímu nového kolegu\: skladník - predajca](https://haszno.com/hu/allasok/kulso/585771) – Považská Bystrica · **65**
 
 ## IMC Slovakia s.r.o. (7)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Práca pre skúseného operátora/operátorku CNC frézovania alebo sústruženia v stabilnej firme, možnosť ubytovania alebo príspevku na dopravu](https://haszno.com/hu/allasok/kulso/710079) – Šebešťanová 255, Považská Bystrica · **84**
-- [Zvárač/zváračka s ubytovaním alebo príspevkom na dopravu!](https://haszno.com/hu/allasok/kulso/710078) – Šebešťanová 255, Považská Bystrica · **84**
+- [Práca pre skúseného operátora/operátorku CNC frézovania alebo sústruženia v stabilnej firme, možnosť ubytovania alebo príspevku na dopravu](https://haszno.com/hu/allasok/kulso/710079) – Šebešťanová 255, Považská Bystrica · **82**
+- [Zvárač/zváračka s ubytovaním alebo príspevkom na dopravu!](https://haszno.com/hu/allasok/kulso/710078) – Šebešťanová 255, Považská Bystrica · **82**
 - [Hľadáme CNC sústružníka](https://haszno.com/hu/allasok/kulso/595319) – Šebešťanová 255, Považská Bystrica · **70**
 - [Skúsený CNC alebo klasický frézar/frézarka - stabilná práca](https://haszno.com/hu/allasok/kulso/595314) – Šebešťanová 255, Považská Bystrica · **70**
-- [Konštruktér/konštruktérka strojárstvo](https://haszno.com/hu/allasok/kulso/585596) – Šebešťanová 255, Považská Bystrica · **79**
-- [Práca pre skúseného operátora/operátorku CNC frézovania v stabilnej firme, možnosť ubytovania alebo príspevku na dopravu](https://haszno.com/hu/allasok/kulso/585585) – Šebešťanová 255, Považská Bystrica · **79**
+- [Konštruktér/konštruktérka strojárstvo](https://haszno.com/hu/allasok/kulso/585596) – Šebešťanová 255, Považská Bystrica · **75**
+- [Práca pre skúseného operátora/operátorku CNC frézovania v stabilnej firme, možnosť ubytovania alebo príspevku na dopravu](https://haszno.com/hu/allasok/kulso/585585) – Šebešťanová 255, Považská Bystrica · **75**
 - [Obsluha ohraňovacieho lisu – stabilná práca bez nočných zmien !](https://haszno.com/hu/allasok/kulso/576614) – Šebešťanová 255, Považská Bystrica · **74**
 
 ## J. Kuruc - DYNAX, s.r.o. (1)
@@ -239,7 +239,7 @@ Haszno Score: **73**/100
 - [Manažér pre opravy strojných zariadení (m/ž)](https://haszno.com/hu/allasok/kulso/651044) – Šoltésovej 420/2, Považská Bystrica · **74**
 - [Vodič s hydraulickou rukou (skupina C+E) s nástupným bonusom až do výšky 2000 Eur (m/ž)](https://haszno.com/hu/allasok/kulso/639175) – Považská Bystrica · **76**
 - [Koordinátor administratívnych činností (m/ž)](https://haszno.com/hu/allasok/kulso/590414) – Šoltésovej 420/2, Považská Bystrica · **69**
-- [Pracovník ohybárne betonárskej ocele - operátor s nástupným bonusom až do výšky 1000 Eur (m/ž)](https://haszno.com/hu/allasok/kulso/585613) – Robotnícka 1, Považská Bystrica · **71**
+- [Pracovník ohybárne betonárskej ocele - operátor s nástupným bonusom až do výšky 1000 Eur (m/ž)](https://haszno.com/hu/allasok/kulso/585613) – Robotnícka 1, Považská Bystrica · **67**
 - [Autolakýrnik pre nákladné autá (m/ž)](https://haszno.com/hu/allasok/kulso/581825) – Robotnícka 1, Považská Bystrica · **71**
 - [Autoklampiar (m/ž)](https://haszno.com/hu/allasok/kulso/581824) – Robotnícka 1, Považská Bystrica · **71**
 - [Automechanik pre osobné a nákladné vozidlá s nástupným bonusom až do výšky 2000 Eur (m/ž)](https://haszno.com/hu/allasok/kulso/581823) – Robotnícka 1, Považská Bystrica · **71**
@@ -291,8 +291,8 @@ Haszno Score: **73**/100
 - [Technik BOZP a OPP v strojárskej výrobe (m/ž)](https://haszno.com/hu/allasok/kulso/582261) – Robotnícka 4352, Považská Bystrica · **73**
 - [Montážnik (m/ž) v zákazkovej strojárskej výrobe. Ak ťa napĺňa manuálna práca a čítanie technických výkresov máš v malíčku, pridaj sa k nám!](https://haszno.com/hu/allasok/kulso/578938) – Robotnícka 4352, Považská Bystrica · **73**
 - [Je nakupovanie tvojou vášňou? Tak poď pracovať k nám. Hľadáme šikovnú kolegyňu/kolegu na pozíciu Operatívneho nákupu](https://haszno.com/hu/allasok/kulso/576444) – Robotnícka 4352, Považská Bystrica · **73**
-- [Lakovač/ka v strojárskej výrobe - posúvame lakovanie na vyšší level. Poď rásť spolu s nami!](https://haszno.com/hu/allasok/kulso/545793) – Robotnícka 4352, Považská Bystrica · **76**
-- [Prípravár výroby - povrchová úprava dielov (m/ž)](https://haszno.com/hu/allasok/kulso/545790) – Robotnícka 4352, Považská Bystrica · **76**
+- [Lakovač/ka v strojárskej výrobe - posúvame lakovanie na vyšší level. Poď rásť spolu s nami!](https://haszno.com/hu/allasok/kulso/545793) – Robotnícka 4352, Považská Bystrica · **73**
+- [Prípravár výroby - povrchová úprava dielov (m/ž)](https://haszno.com/hu/allasok/kulso/545790) – Robotnícka 4352, Považská Bystrica · **73**
 
 ## Talent Solutions, s.r.o. (3)
 
@@ -316,11 +316,11 @@ Haszno Score: **69**/100
 
 ## ÚSMEV s. r. o. (3)
 
-Haszno Score: **70**/100
+Haszno Score: **67**/100
 
-- [Zubný lekár / Zubná lekárka](https://haszno.com/hu/allasok/kulso/585710) – Jána Amosa Komenského 110/6, Považská Bystrica · **69**
+- [Zubný lekár / Zubná lekárka](https://haszno.com/hu/allasok/kulso/585710) – Jána Amosa Komenského 110/6, Považská Bystrica · **65**
 - [Zdravotná sestra/Zdravotná asistentka](https://haszno.com/hu/allasok/kulso/556176) – Považská Bystrica · **71**
-- [Zubný lekár / Zubná lekárka](https://haszno.com/hu/allasok/kulso/548401) – Jána Amosa Komenského 110/6, Považská Bystrica · **69**
+- [Zubný lekár / Zubná lekárka](https://haszno.com/hu/allasok/kulso/548401) – Jána Amosa Komenského 110/6, Považská Bystrica · **65**
 
 ## Všeobecná úverová banka, a.s., Intesa Sanpaolo (1)
 

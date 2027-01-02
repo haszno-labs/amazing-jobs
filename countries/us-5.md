@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-11,010 open jobs · 7,831 companies · Haszno Score 71/100 · 🆕 489 new in 24 h
+11,010 open jobs · 7,831 companies · Haszno Score 71/100 · 🆕 478 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -92,9 +92,9 @@ Haszno Score: **70**/100
 
 ## Wright Farms (1)
 
-Haszno Score: **71**/100
+Haszno Score: **68**/100
 
-- [Agricultural Equipment Operator](https://haszno.com/hu/allasok/kulso/699861) – Farmersville, TX · **71**
+- [Agricultural Equipment Operator](https://haszno.com/hu/allasok/kulso/699861) – Farmersville, TX · **68**
 
 ## Wright Turf Farms Inc (1)
 

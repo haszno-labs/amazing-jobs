@@ -69,9 +69,9 @@ Haszno Score: **67**/100
 
 ## MIDESTA s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **70**/100
 
-- [Obchodný zástupca / obchodná zástupkyňa pre KEUNE Hair Academy Bratislava – profesionálna vlasová kozmetika](https://haszno.com/hu/allasok/kulso/585271) – Bratislavský kraj, Trnavský kraj · **74**
+- [Obchodný zástupca / obchodná zástupkyňa pre KEUNE Hair Academy Bratislava – profesionálna vlasová kozmetika](https://haszno.com/hu/allasok/kulso/585271) – Bratislavský kraj, Trnavský kraj · **70**
 
 ## MQM stavebno obchodná spoločnosť s.r.o. (1)
 

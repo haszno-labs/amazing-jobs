@@ -121,9 +121,9 @@ Haszno Score: **73**/100
 
 ## Bain &amp; Company (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Lead, AI Engineering (m/f/d)](https://haszno.com/hu/allasok/kulso/755377) – Paris, Île-de-France, France · **75**
+- [Lead, AI Engineering (m/f/d)](https://haszno.com/hu/allasok/kulso/755377) – Paris, Île-de-France, France · **73**
 
 ## BIOCODEX (2)
 
@@ -146,9 +146,9 @@ Haszno Score: **76**/100
 
 ## Coexya (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Concepteur éditique F/H](https://haszno.com/hu/allasok/kulso/715334) – Paris, Île-de-France, France · **68**
+- [Concepteur éditique F/H](https://haszno.com/hu/allasok/kulso/715334) – Paris, Île-de-France, France · **66**
 
 ## Comextrans, s.r.o. (1)
 
@@ -161,14 +161,14 @@ Haszno Score: **81**/100
 Haszno Score: **73**/100
 
 - [Manager AI Expert F/H](https://haszno.com/hu/allasok/kulso/806642) – Grenoble, Auvergne-Rhône-Alpes, France · **76**
-- [AI Engineer / Scientist confirmé F/H](https://haszno.com/hu/allasok/kulso/760270) – Lyon, Auvergne-Rhône-Alpes, France · **71**
+- [AI Engineer / Scientist confirmé F/H](https://haszno.com/hu/allasok/kulso/760270) – Lyon, Auvergne-Rhône-Alpes, France · **69**
 - [AI Engineer / Scientist confirmé F/H](https://haszno.com/hu/allasok/kulso/702970) – Grenoble, Auvergne-Rhône-Alpes, France · **73**
 
 ## Doctolib (1)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
-- [Senior AI Engineer (x/f/m)](https://haszno.com/hu/allasok/kulso/753162) – Nantes, Pays de la Loire, France · remote · **82**
+- [Senior AI Engineer (x/f/m)](https://haszno.com/hu/allasok/kulso/753162) – Nantes, Pays de la Loire, France · remote · **80**
 
 ## Dougs (1)
 
@@ -263,9 +263,9 @@ Haszno Score: **65**/100
 
 ## Groupe SII (1)
 
-Haszno Score: **64**/100
+Haszno Score: **62**/100
 
-- [Forward Deployed AI Engineer (FDE)](https://haszno.com/hu/allasok/kulso/752425) – Aix-en-Provence, Provence-Alpes-Côte d'Azur, France · **64**
+- [Forward Deployed AI Engineer (FDE)](https://haszno.com/hu/allasok/kulso/752425) – Aix-en-Provence, Provence-Alpes-Côte d'Azur, France · **62**
 
 ## Harmattan AI (1)
 
@@ -447,10 +447,10 @@ Haszno Score: **82**/100
 - [Head of Marketing EMEA](https://haszno.com/hu/allasok/kulso/683098) – Franta · **84**
 - [Stage – Assistant.e Chef.fe de Produit Joaillerie (F/H) –…](https://haszno.com/hu/allasok/kulso/683079) – Franta · **82**
 - [Stage Assistant.e Merchandising EMEA - Joaillerie &amp;…](https://haszno.com/hu/allasok/kulso/683078) – Franta · **82**
-- [Stage – Assistant(e) Développement PAP Broderie(F/H) Mars…](https://haszno.com/hu/allasok/kulso/683058) – Franta · **86**
-- [INTERNSHIP – IMAGE ASSISTANT (F/H/X) - APRIL 2027](https://haszno.com/hu/allasok/kulso/683057) – Franta · **88**
-- [Stage - Assistant.e Approvisionnements (F/H)](https://haszno.com/hu/allasok/kulso/683056) – Franta · **86**
-- [Chef de projet évènementiel stagiaire F/H](https://haszno.com/hu/allasok/kulso/683055) – Franta · **86**
+- [Stage – Assistant(e) Développement PAP Broderie(F/H) Mars…](https://haszno.com/hu/allasok/kulso/683058) – Franta · **84**
+- [INTERNSHIP – IMAGE ASSISTANT (F/H/X) - APRIL 2027](https://haszno.com/hu/allasok/kulso/683057) – Franta · **86**
+- [Stage - Assistant.e Approvisionnements (F/H)](https://haszno.com/hu/allasok/kulso/683056) – Franta · **84**
+- [Chef de projet évènementiel stagiaire F/H](https://haszno.com/hu/allasok/kulso/683055) – Franta · **84**
 - [Global retail Talent Development Manager (F/H)](https://haszno.com/hu/allasok/kulso/621463) – Franta · **81**
 - [Conseiller(e) de vente (F/H) - Clermont Ferrand Nacarat -…](https://haszno.com/hu/allasok/kulso/621412) – Franta · **79**
 - [CDI - DIRECTEUR/DIRECTRICE SECURITE &amp; SURETE - FRANCE, UK,…](https://haszno.com/hu/allasok/kulso/621411) – Franta · **79**
@@ -594,7 +594,7 @@ Haszno Score: **82**/100
 - [Technicien polyvalent (H/F)](https://haszno.com/hu/allasok/kulso/546085) – Franta · **81**
 - [CDI CENTRAL SUPPLY CHAIN PROJECT MANAGER (F/H)](https://haszno.com/hu/allasok/kulso/546084) – Franta · **81**
 - [Chef de Marque – La Collection Privée (Marketing…](https://haszno.com/hu/allasok/kulso/546081) – Franta · **79**
-- [Lead Digital Designer – Expériences transactionnelles &amp;…](https://haszno.com/hu/allasok/kulso/544984) – Franta · **82**
+- [Lead Digital Designer – Expériences transactionnelles &amp;…](https://haszno.com/hu/allasok/kulso/544984) – Franta · **79**
 - [Stage - Assistant.e Business Analyst EMEA (F/H) - Juillet…](https://haszno.com/hu/allasok/kulso/544221) – Franta · **79**
 - [CDI - BRAND PARTNERSHIPS MANAGER (F/H/X)](https://haszno.com/hu/allasok/kulso/544220) – Franta · **82**
 - [Chef de projets (H/F)](https://haszno.com/hu/allasok/kulso/544018) – Franta · **84**

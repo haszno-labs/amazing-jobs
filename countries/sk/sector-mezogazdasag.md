@@ -1,6 +1,6 @@
 # Agriculture – Mezőgazdaság · Slovakia – Szlovákia
 
-15 open jobs · 12 companies · Haszno Score 74/100
+15 open jobs · 12 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -20,9 +20,9 @@ Haszno Score: **81**/100
 
 ## FARMA INVEST, s. r. o. (1)
 
-Haszno Score: **63**/100
+Haszno Score: **59**/100
 
-- [Hľadáme hlavného zootechnika v skupine Slovenské farmárske, a. s.](https://haszno.com/hu/allasok/kulso/585716) – Slovakia · **63**
+- [Hľadáme hlavného zootechnika v skupine Slovenské farmárske, a. s.](https://haszno.com/hu/allasok/kulso/585716) – Slovakia · **59**
 
 ## HardWood VetCare j. s. a. (1)
 

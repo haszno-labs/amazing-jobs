@@ -1,40 +1,12 @@
 # Remote work open from here – Innen is végezhető távmunka · Hungary – Magyarország
 
-3,476 open jobs · 1,266 companies · Haszno Score 73/100 · 🆕 19 new in 24 h
+3,468 open jobs · 1,266 companies · Haszno Score 73/100 · 🆕 18 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
-
-## Toptal (4)
-
-Haszno Score: **70**/100
-
-- [Chief Technology Officer](https://haszno.com/hu/allasok/kulso/499931) – remote · **67**
-- [SVP, Product](https://haszno.com/hu/allasok/kulso/499930) – remote · **67**
-- [SVP, Product](https://haszno.com/hu/allasok/kulso/67245) – remote · **72**
-- [Chief Technology Officer](https://haszno.com/hu/allasok/kulso/67174) – remote · **72**
-
-## TraceLink (2)
-
-Haszno Score: **70**/100
-
-- [Senior Solutions Consultant (Supply Chain Business Process Architect)](https://haszno.com/hu/allasok/kulso/385766) – remote · **66**
-- [Sales Executive, Senior](https://haszno.com/hu/allasok/kulso/351664) – remote · **73**
-
-## Tracklings (1)
-
-Haszno Score: **64**/100
-
-- [Remote Full-Stack Django/React Developer (Non-US/Non-EU Position) - FULLY REMOTE](https://haszno.com/hu/allasok/kulso/807153) – remote · **64**
-
-## TrackMan (1)
-
-Haszno Score: **74**/100
-
-- [Junior B&amp;P sales representative](https://haszno.com/hu/allasok/kulso/493243) – remote · **74**
 
 ## TrafficGuard (1)
 
@@ -195,7 +167,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **80**/100
 
-- [Junior Team Lead (AV) - EMEA market](https://haszno.com/hu/allasok/kulso/821279) – remote · **83** · 🆕
+- [Junior Team Lead (AV) - EMEA market](https://haszno.com/hu/allasok/kulso/821279) – remote · **83**
 - [Content Moderator with French language](https://haszno.com/hu/allasok/kulso/319245) – remote · **80**
 - [Operations (Ops) Team Lead](https://haszno.com/hu/allasok/kulso/94238) – remote · **76**
 
@@ -787,7 +759,7 @@ Haszno Score: **71**/100
 
 ## Welo Global (27)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [English to Uzbek (Cyrillic) Review Lead for UI, Marketing &amp; Product Content](https://haszno.com/hu/allasok/kulso/792369) – remote · **81**
 - [German to Swiss French - Life Sciences Linguist](https://haszno.com/hu/allasok/kulso/789961) – remote · **83**
@@ -815,7 +787,7 @@ Haszno Score: **78**/100
 - [Shape the Future of AI — Hungarian Talent Hub](https://haszno.com/hu/allasok/kulso/243449) – Hungary, Romania · remote · **72**
 - [Shape the Future of AI — Czech Talent Hub](https://haszno.com/hu/allasok/kulso/228317) – remote · **72**
 - [English to Serbian (Cyrillic) Review Lead for UI, Marketing &amp; Product Content](https://haszno.com/hu/allasok/kulso/178062) – remote · **72**
-- [English to Belarusian Review Lead for UI, Marketing &amp; Product Content](https://haszno.com/hu/allasok/kulso/99878) – remote · **72**
+- [English to Belarusian Review Lead for UI, Marketing &amp; Product Content](https://haszno.com/hu/allasok/kulso/99878) – remote · **67**
 
 ## Welocalize (1)
 

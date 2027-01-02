@@ -2335,10 +2335,10 @@ Haszno Score: **77**/100
 
 ## Lenovo (2)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [Senior AI Developer](https://haszno.com/hu/allasok/kulso/791075) – Bucharest, Romania · **82**
-- [Senior AI Developer](https://haszno.com/hu/allasok/kulso/750141) – Bucharest, Romania · **75**
+- [Senior AI Developer](https://haszno.com/hu/allasok/kulso/750141) – Bucharest, Romania · **73**
 
 ## LEONI (9)
 
@@ -3189,9 +3189,9 @@ Haszno Score: **79**/100
 
 ## PwC Romania (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Intelligent Automation Developer](https://haszno.com/hu/allasok/kulso/739727) – Bucharest, Romania · **68**
+- [Intelligent Automation Developer](https://haszno.com/hu/allasok/kulso/739727) – Bucharest, Romania · **66**
 
 ## Qfort (1)
 

@@ -1,6 +1,6 @@
 # Pécs · Hungary – Magyarország
 
-66 open jobs · 43 companies · Haszno Score 79/100 · 🆕 7 new in 24 h
+65 open jobs · 43 companies · Haszno Score 79/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -65,13 +65,12 @@ Haszno Score: **81**/100
 - [Épületgépész tervező](https://haszno.com/hu/allasok/kulso/823246) – Pécs · **81** · 🆕
 - [Tartószerkezeti vezető tervező](https://haszno.com/hu/allasok/kulso/803306) – Pécs · **81**
 
-## Decathlon (4)
+## Decathlon (3)
 
-Haszno Score: **75**/100
+Haszno Score: **76**/100
 
 - [Sporttanácsadó - Pécs](https://haszno.com/hu/allasok/kulso/769786) – Pécs · **77**
 - [Vevőszolgálati munkatárs - Pécs](https://haszno.com/hu/allasok/kulso/644016) – Pécs · **75**
-- [Sporttanácsadó - Pécs (részmunkaidő)](https://haszno.com/hu/allasok/kulso/594501) – Pécs · **72**
 - [Sporttanácsadó - Pécs (részmunkaidő)](https://haszno.com/hu/allasok/kulso/593752) – Pécs · **77**
 
 ## Elmu Halozati Eloszto Kft. (1)

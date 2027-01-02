@@ -1,10 +1,10 @@
 # Ireland – Írország
 
-54 open jobs · 38 companies · Haszno Score 74/100 · 🆕 8 new in 24 h
+54 open jobs · 38 companies · Haszno Score 74/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
 - [Technical Program Manager](https://haszno.com/hu/allasok/kulso/831763) – Guidewire Software – Ireland · **70** · 🆕
 - [Technical Lead](https://haszno.com/hu/allasok/kulso/822530) – Bjak – Ireland · **80** · 🆕
@@ -13,7 +13,6 @@
 - [Technical Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822634) – Bjak – Ireland · **80** · 🆕
 - [Product Lead - AI Finance](https://haszno.com/hu/allasok/kulso/822712) – Bjak – Ireland · **80** · 🆕
 - [Technical Product Lead - AI Finance](https://haszno.com/hu/allasok/kulso/822715) – Bjak – Ireland · **80** · 🆕
-- [Integration &amp; HyperAutomation Engineer](https://haszno.com/hu/allasok/kulso/818339) – The Clorox Company – Dublin, County Dublin, Ireland · **72** · 🆕
 
 ## 8 West Consulting (1)
 
@@ -199,16 +198,16 @@ Haszno Score: **78**/100
 
 ## SMBC Group (1)
 
-Haszno Score: **66**/100
+Haszno Score: **61**/100
 
-- [AI &amp; Software Delivery Automation Engineer](https://haszno.com/hu/allasok/kulso/625549) – Tralee, County Kerry, Ireland · remote · **66**
+- [AI &amp; Software Delivery Automation Engineer](https://haszno.com/hu/allasok/kulso/625549) – Tralee, County Kerry, Ireland · remote · **61**
 
 ## The Clorox Company (2)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
-- [Integration &amp; HyperAutomation Engineer](https://haszno.com/hu/allasok/kulso/818339) – Dublin, County Dublin, Ireland · **72** · 🆕
-- [Agent Platform Engineer](https://haszno.com/hu/allasok/kulso/739734) – Dublin, County Dublin, Ireland · **67**
+- [Integration &amp; HyperAutomation Engineer](https://haszno.com/hu/allasok/kulso/818339) – Dublin, County Dublin, Ireland · **72**
+- [Agent Platform Engineer](https://haszno.com/hu/allasok/kulso/739734) – Dublin, County Dublin, Ireland · **65**
 
 ## The Portfolio Group (1)
 

@@ -1,6 +1,6 @@
 # Karlova Ves · Slovakia – Szlovákia
 
-34 open jobs · 24 companies · Haszno Score 70/100
+34 open jobs · 24 companies · Haszno Score 69/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -19,9 +19,9 @@ Haszno Score: **66**/100
 
 ## Centrum spoločných činností Slovenskej akadémie vied (2)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Projektová asistentka / Projektový asistent v CSČ SAV (na dohodu)](https://haszno.com/hu/allasok/kulso/585300) – Dúbravská cesta, Karlova Ves · **69**
+- [Projektová asistentka / Projektový asistent v CSČ SAV (na dohodu)](https://haszno.com/hu/allasok/kulso/585300) – Dúbravská cesta, Karlova Ves · **65**
 - [Rozpočtár/ka v CSČ SAV](https://haszno.com/hu/allasok/kulso/566463) – Dúbravská cesta 9, Karlova Ves · **71**
 
 ## Chemický ústav Slovenskej akadémie vied, verejná výskumná inštitúcia (1)
@@ -32,10 +32,10 @@ Haszno Score: **68**/100
 
 ## CVTI SR (3)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
-- [Štatistik / Štatistička](https://haszno.com/hu/allasok/kulso/585526) – Staré Grunty, Karlova Ves · **71**
-- [Rezortný štatistik / rezortná štatistička](https://haszno.com/hu/allasok/kulso/585502) – Staré Grunty, Karlova Ves · **73**
+- [Štatistik / Štatistička](https://haszno.com/hu/allasok/kulso/585526) – Staré Grunty, Karlova Ves · **67**
+- [Rezortný štatistik / rezortná štatistička](https://haszno.com/hu/allasok/kulso/585502) – Staré Grunty, Karlova Ves · **69**
 - [Zamestnanec / Zamestnankyňa registratúrneho strediska](https://haszno.com/hu/allasok/kulso/566317) – Staré Grunty, Karlova Ves · **75**
 
 ## DELTA med, spol. s r.o. (1)
@@ -110,16 +110,16 @@ Haszno Score: **66**/100
 
 ## Slovenská televízia a rozhlas (2)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Ekonóm/Ekonómka – investície](https://haszno.com/hu/allasok/kulso/585416) – Slovenská televízia a rozhlas nova vratnica, Mlynská dolina, Karlova Ves · **69**
+- [Ekonóm/Ekonómka – investície](https://haszno.com/hu/allasok/kulso/585416) – Slovenská televízia a rozhlas nova vratnica, Mlynská dolina, Karlova Ves · **65**
 - [Technik/technička servisu STV – televízne a broadcast technológie](https://haszno.com/hu/allasok/kulso/575153) – Slovenská televízia a rozhlas nova vratnica, Mlynská dolina, Karlova Ves · **69**
 
 ## SPIRIT s.r.o. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **77**/100
 
-- [Bratislava Patrónka - Čiperný/á predavač/ka zábavnej pyrotechniky\: decembrová odmena od 1400 € bonus až 320 €](https://haszno.com/hu/allasok/kulso/585533) – Kaufland Bratislava-Patronka, Mlynská dolina, Karlova Ves · **81**
+- [Bratislava Patrónka - Čiperný/á predavač/ka zábavnej pyrotechniky\: decembrová odmena od 1400 € bonus až 320 €](https://haszno.com/hu/allasok/kulso/585533) – Kaufland Bratislava-Patronka, Mlynská dolina, Karlova Ves · **77**
 
 ## Spojená škola s organizačnými zložkami\: ZÁKLADNÁ ŠKOLA a Gymnázium (1)
 
@@ -135,9 +135,9 @@ Haszno Score: **68**/100
 
 ## The Dots s. r. o. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Nul Nul hľadá čašníka - čašníčku](https://haszno.com/hu/allasok/kulso/697579) – Borská 1, Karlova Ves · **71**
+- [Nul Nul hľadá čašníka - čašníčku](https://haszno.com/hu/allasok/kulso/697579) – Borská 1, Karlova Ves · **69**
 
 ## TIMAC-AGRO SLOVAKIA s.r.o. (1)
 

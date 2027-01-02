@@ -12,10 +12,10 @@ Haszno Score: **73**/100
 
 ## Auria Solutions Slovakia s. r. o. (3)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
 - [Staňte sa súčasťou nášho tímu ako technik údržby (m/ž) na 4 zmeny](https://haszno.com/hu/allasok/kulso/596089) – Vráble · **62**
-- [Inžinier kvality (automotive)](https://haszno.com/hu/allasok/kulso/585459) – Hlavná, Vráble · **71**
+- [Inžinier kvality (automotive)](https://haszno.com/hu/allasok/kulso/585459) – Hlavná, Vráble · **67**
 - [Senior Procesný Inžinier (m/ž)](https://haszno.com/hu/allasok/kulso/585156) – Hlavná 1792, Vráble · **71**
 
 ## CESAM, s.r.o. (2)
@@ -33,9 +33,9 @@ Haszno Score: **73**/100
 
 ## D.C.G. DELTA Consulting Group s.r.o. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **72**/100
 
-- [Lead Regional Commodity Buyer – Metal Surface Treatment &amp; Chemicals Commodities](https://haszno.com/hu/allasok/kulso/585538) – Vráble · **76**
+- [Lead Regional Commodity Buyer – Metal Surface Treatment &amp; Chemicals Commodities](https://haszno.com/hu/allasok/kulso/585538) – Vráble · **72**
 
 ## DEXIS SLOVAKIA s.r.o. (2)
 
@@ -118,9 +118,9 @@ Haszno Score: **76**/100
 
 ## QLF Slovakia s. r. o. (1)
 
-Haszno Score: **69**/100
+Haszno Score: **65**/100
 
-- [Hľadáme vodičov VZV/operátor výroby](https://haszno.com/hu/allasok/kulso/585573) – Vráble · **69**
+- [Hľadáme vodičov VZV/operátor výroby](https://haszno.com/hu/allasok/kulso/585573) – Vráble · **65**
 
 ## ŠVEC a SPOL s.r.o. (1)
 
@@ -130,6 +130,6 @@ Haszno Score: **65**/100
 
 ## VM PROJEKT, s.r.o. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **77**/100
 
-- [Hľadáme projektanta pozemných stavieb do tímu vo Vrábľoch](https://haszno.com/hu/allasok/kulso/585515) – Vráble · **81**
+- [Hľadáme projektanta pozemných stavieb do tímu vo Vrábľoch](https://haszno.com/hu/allasok/kulso/585515) – Vráble · **77**

@@ -38,10 +38,10 @@ Haszno Score: **81**/100
 
 ## GPV Slovakia (Nova) s. r. o. (2)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
 - [Vývojový test inžinier](https://haszno.com/hu/allasok/kulso/588273) – Trenčianska 19, Nová Dubnica · **63**
-- [Test inžinier / Test inžinierka](https://haszno.com/hu/allasok/kulso/585484) – Trenčianska 19, Nová Dubnica · **67**
+- [Test inžinier / Test inžinierka](https://haszno.com/hu/allasok/kulso/585484) – Trenčianska 19, Nová Dubnica · **63**
 
 ## Kaufland Slovenská republika v.o.s. (2)
 

@@ -1,41 +1,12 @@
 # Remote work open from here – Innen is végezhető távmunka · Slovakia – Szlovákia
 
-3,262 open jobs · 1,232 companies · Haszno Score 73/100 · 🆕 16 new in 24 h
+3,254 open jobs · 1,232 companies · Haszno Score 73/100 · 🆕 15 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
-
-## Viatris (2)
-
-Haszno Score: **75**/100
-
-- [Director – Identity and Access Management (Anywhere in Europe)](https://haszno.com/hu/allasok/kulso/394056) – remote · **78**
-- [Senior Director – HR COEs, Global Talent Management (Anywhere in Europe)](https://haszno.com/hu/allasok/kulso/1940) – remote · **72**
-
-## Vicarius (1)
-
-Haszno Score: **74**/100
-
-- [Account Executive – EMEA (EU-Based)](https://haszno.com/hu/allasok/kulso/774801) – remote · **74**
-
-## Victoria Metrics Inc (5)
-
-Haszno Score: **84**/100
-
-- [Senior Solution Engineer (Observability &amp; Linux, EMEA, Remote)](https://haszno.com/hu/allasok/kulso/677181) – remote · **86**
-- [Senior Solution Engineer (Observability, EMEA, Remote)](https://haszno.com/hu/allasok/kulso/639672) – remote · **91**
-- [Cloud &amp; Strategic Partnerships Manager (EMEA, Remote)](https://haszno.com/hu/allasok/kulso/423490) – remote · **84**
-- [Software Engineer - VictoriaTraces Team (Remote, EMEA/APAC)](https://haszno.com/hu/allasok/kulso/243452) – remote · **80**
-- [Revenue Operations Lead (EMEA, Remote)](https://haszno.com/hu/allasok/kulso/191208) – remote · **78**
-
-## vidIQ (1)
-
-Haszno Score: **76**/100
-
-- [Security Engineer](https://haszno.com/hu/allasok/kulso/519707) – remote · **76**
 
 ## Vimachem (2)
 

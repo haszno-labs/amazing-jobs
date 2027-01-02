@@ -81,9 +81,9 @@ Haszno Score: **81**/100
 
 ## FORNETTI GROUP (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Termelési munkatárs](https://haszno.com/hu/allasok/kulso/708708) – Kecskemét · **73**
+- [Termelési munkatárs](https://haszno.com/hu/allasok/kulso/708708) – Kecskemét · **71**
 
 ## Fornetti Kft. (1)
 

@@ -71,15 +71,15 @@ Haszno Score: **75**/100
 
 ## OPmobility (8)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Supply Chain &amp; Packaging Engineer](https://haszno.com/hu/allasok/kulso/752015) – Lozorno · remote · **79**
 - [Process Paint Engineer](https://haszno.com/hu/allasok/kulso/694930) – Lozorno · remote · **77**
 - [Geometry Engineer (all genders)](https://haszno.com/hu/allasok/kulso/608890) – Plastic Omnium Technical Center, Lozorno · **80**
 - [Process Paint Engineer (m/ž)](https://haszno.com/hu/allasok/kulso/587935) – Lozorno · **69**
 - [Junior Paint Process Engineer (Suitable for Graduates) (m/ž)](https://haszno.com/hu/allasok/kulso/587924) – Lozorno · **71**
-- [Vedúci / vedúca skladu a internej logistiky](https://haszno.com/hu/allasok/kulso/585424) – Lozorno · **71**
-- [Skladník/skladníčka](https://haszno.com/hu/allasok/kulso/585418) – Plastic Omnium Auto Exteriors, Lozorno · **73**
+- [Vedúci / vedúca skladu a internej logistiky](https://haszno.com/hu/allasok/kulso/585424) – Lozorno · **67**
+- [Skladník/skladníčka](https://haszno.com/hu/allasok/kulso/585418) – Plastic Omnium Auto Exteriors, Lozorno · **69**
 - [Nástrojár - Toolshop technician M/Ž](https://haszno.com/hu/allasok/kulso/553573) – Lozorno · **73**
 
 ## OPmobility C-Power Slovakia s.r.o. (2)
@@ -98,9 +98,9 @@ Haszno Score: **79**/100
 
 ## Potraviny Zlatica Murániová (1)
 
-Haszno Score: **62**/100
+Haszno Score: **58**/100
 
-- [Predavačka](https://haszno.com/hu/allasok/kulso/575010) – Lozorno · **62**
+- [Predavačka](https://haszno.com/hu/allasok/kulso/575010) – Lozorno · **58**
 
 ## PROPLUSCO spol. s r. o. (1)
 

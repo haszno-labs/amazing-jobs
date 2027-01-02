@@ -142,10 +142,10 @@ Haszno Score: **52**/100
 
 ## DTW, s.r.o. (2)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
 - [Servisný/á technik/čka. Záložné zdroje UPS.](https://haszno.com/hu/allasok/kulso/595341) – Gogoľova, Petržalka · **70**
-- [Servisný/á technik/čka. Záložné zdroje a UPS.](https://haszno.com/hu/allasok/kulso/585514) – Gogoľova, Petržalka · **79**
+- [Servisný/á technik/čka. Záložné zdroje a UPS.](https://haszno.com/hu/allasok/kulso/585514) – Gogoľova, Petržalka · **75**
 
 ## EHOSS s. r. o. (4)
 
@@ -312,7 +312,7 @@ Haszno Score: **81**/100
 Haszno Score: **77**/100
 
 - [Telefonista - Sales !](https://haszno.com/hu/allasok/kulso/772549) – Krasovského 13, Petržalka · **78**
-- [Chceš pracovať vo finančnom svete? Si obchodník? Staň sa maklérom na kapitálovom trhu!](https://haszno.com/hu/allasok/kulso/710077) – Krasovského 13, Petržalka · **78**
+- [Chceš pracovať vo finančnom svete? Si obchodník? Staň sa maklérom na kapitálovom trhu!](https://haszno.com/hu/allasok/kulso/710077) – Krasovského 13, Petržalka · **76**
 - [Telefonista - Call centrum !](https://haszno.com/hu/allasok/kulso/683036) – Krasovského 13, Petržalka · **76**
 - [Prijímame nových ambicióznych obchodníkov na obchodné oddelenie!](https://haszno.com/hu/allasok/kulso/651142) – Krasovského 13, Petržalka · **76**
 
@@ -362,9 +362,9 @@ Haszno Score: **73**/100
 
 ## Oxalis Slovakia, spol. s.r.o. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **72**/100
 
-- [Brigádník/ce pre predajne OXALIS čaj &amp; káva v Bratislavě](https://haszno.com/hu/allasok/kulso/585521) – Aupark, Einsteinova, Petržalka · **76**
+- [Brigádník/ce pre predajne OXALIS čaj &amp; káva v Bratislavě](https://haszno.com/hu/allasok/kulso/585521) – Aupark, Einsteinova, Petržalka · **72**
 
 ## Panta Rhei, s.r.o. (1)
 

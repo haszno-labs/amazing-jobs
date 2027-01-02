@@ -321,9 +321,9 @@ Haszno Score: **76**/100
 
 ## Janus Henderson Investors (3)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
-- [Junior Proposal Writer](https://haszno.com/hu/allasok/kulso/753145) – Budapest · **79**
+- [Junior Proposal Writer](https://haszno.com/hu/allasok/kulso/753145) – Budapest · **77**
 - [Associate, Product Marketing Production](https://haszno.com/hu/allasok/kulso/703487) – Budapest · **79**
 - [Associate, Email Marketing Specialist](https://haszno.com/hu/allasok/kulso/703486) – Budapest · **79**
 
@@ -419,7 +419,7 @@ Haszno Score: **77**/100
 Haszno Score: **81**/100
 
 - [Marketing gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/813693) – Hungary · **77**
-- [Online magazin szerkesztő gyakornok – Budaörs](https://haszno.com/hu/allasok/kulso/709966) – Budaörs · **88**
+- [Online magazin szerkesztő gyakornok – Budaörs](https://haszno.com/hu/allasok/kulso/709966) – Budaörs · **86**
 - [Marketing gyakornok](https://haszno.com/hu/allasok/kulso/559952) – Budapest XI. · **79**
 
 ## MOBILFOX (1)
@@ -452,7 +452,7 @@ Haszno Score: **80**/100
 
 - [Marketing koordinátor](https://haszno.com/hu/allasok/kulso/829782) – Budapest · **82**
 - [Marketing koordinátor](https://haszno.com/hu/allasok/kulso/789135) – Budapest · **82**
-- [Own Brand Category Management Expert](https://haszno.com/hu/allasok/kulso/703488) – Budapest · **77**
+- [Own Brand Category Management Expert](https://haszno.com/hu/allasok/kulso/703488) – Budapest · **75**
 
 ## MŰISZ Iskolaszövetkezet (4)
 

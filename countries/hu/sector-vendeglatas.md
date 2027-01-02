@@ -1,6 +1,6 @@
 # Hospitality – Vendéglátás · Hungary – Magyarország
 
-210 open jobs · 98 companies · Haszno Score 77/100 · 🆕 27 new in 24 h
+209 open jobs · 97 companies · Haszno Score 77/100 · 🆕 27 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -485,9 +485,9 @@ Haszno Score: **77**/100
 
 ## Mind-Diák Iskolaszövetkezet (5)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
-- [Recepciós és iroda koordinátor – Budapest XI.](https://haszno.com/hu/allasok/kulso/707625) – Budapest XI. kerület · **88**
+- [Recepciós és iroda koordinátor – Budapest XI.](https://haszno.com/hu/allasok/kulso/707625) – Budapest XI. kerület · **86**
 - [Recepciós munkatárs](https://haszno.com/hu/allasok/kulso/575468) – Budapest VII. · **78**
 - [Recepciós munkatárs](https://haszno.com/hu/allasok/kulso/575465) – Budapest III. · **77**
 - [Recepciós](https://haszno.com/hu/allasok/kulso/562053) – Budapest IX. · **79**
@@ -660,12 +660,6 @@ Haszno Score: **71**/100
 Haszno Score: **73**/100
 
 - [Üzletvezető - Repülőtéri vendéglátás](https://haszno.com/hu/allasok/kulso/750252) – Budapest · **73**
-
-## St Trinity Property Group (1)
-
-Haszno Score: **64**/100
-
-- [Media Products &amp; Monetisation Manager \| Wedded Wonderland &amp; Travel in Wonderland](https://haszno.com/hu/allasok/kulso/624981) – Hungary · remote · **64**
 
 ## Swiss Medical Services Kft. (1)
 

@@ -91,9 +91,9 @@ Haszno Score: **58**/100
 
 ## BENA-SERVIS, s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **75**/100
 
-- [Servisný technik technológií ČS PL](https://haszno.com/hu/allasok/kulso/585750) – Banskobystrický kraj, Košický kraj · **79**
+- [Servisný technik technológií ČS PL](https://haszno.com/hu/allasok/kulso/585750) – Banskobystrický kraj, Košický kraj · **75**
 
 ## BENTELER Automotive SK s.r.o. (1)
 
@@ -287,15 +287,15 @@ Haszno Score: **68**/100
 
 ## M-TEC, s.r.o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [Servisný technik / servisná technička – Zámočník/ Zámočníčka -](https://haszno.com/hu/allasok/kulso/544613) – Langsfeldova 1, Martin · **75**
+- [Servisný technik / servisná technička – Zámočník/ Zámočníčka -](https://haszno.com/hu/allasok/kulso/544613) – Langsfeldova 1, Martin · **72**
 
 ## M-TEQ, s.r.o. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **72**/100
 
-- [Servisný technik - elektrikár , chladiar](https://haszno.com/hu/allasok/kulso/575755) – Moyzesova 4, Pezinok · **76**
+- [Servisný technik - elektrikár , chladiar](https://haszno.com/hu/allasok/kulso/575755) – Moyzesova 4, Pezinok · **72**
 
 ## Magic Print s.r.o. (1)
 
@@ -398,9 +398,9 @@ Haszno Score: **59**/100
 
 ## RAVEN a. s. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **67**/100
 
-- [Pracovník ohybárne betonárskej ocele - operátor s nástupným bonusom až do výšky 1000 Eur (m/ž)](https://haszno.com/hu/allasok/kulso/585613) – Robotnícka 1, Považská Bystrica · **71**
+- [Pracovník ohybárne betonárskej ocele - operátor s nástupným bonusom až do výšky 1000 Eur (m/ž)](https://haszno.com/hu/allasok/kulso/585613) – Robotnícka 1, Považská Bystrica · **67**
 
 ## REWA-TECH, s.r.o. (2)
 
@@ -450,9 +450,9 @@ Haszno Score: **79**/100
 
 ## Siemens (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Servisný technik (ž/m)](https://haszno.com/hu/allasok/kulso/775526) – Bratislava · **78**
+- [Servisný technik (ž/m)](https://haszno.com/hu/allasok/kulso/775526) – Bratislava · **76**
 
 ## Siemens Slovensko (1)
 

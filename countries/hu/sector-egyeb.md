@@ -1,10 +1,10 @@
 # Other – Egyéb · Hungary – Magyarország
 
-210 open jobs · 118 companies · Haszno Score 75/100 · 🆕 7 new in 24 h
+209 open jobs · 118 companies · Haszno Score 75/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [Vasútforgalmi munkatárs](https://haszno.com/hu/allasok/kulso/832584) – Szabadteri Neprajzi Muzeum – Szentendre · **73** · 🆕
 - [Készletgazda - Gyál](https://haszno.com/hu/allasok/kulso/832595) – Dhl Supply Chain Magyarország Kft. – Gyál · **85** · 🆕
@@ -12,7 +12,6 @@
 - [Patikalátogató (Fejér/Somogy/Veszprém/Pest vármegyék)](https://haszno.com/hu/allasok/kulso/832606) – Krka Magyarország Kft. – Veszprém · **70** · 🆕
 - [Spontaneous Application](https://haszno.com/hu/allasok/kulso/823331) – Swibeco SA – Hungary · **73** · 🆕
 - [Reworker](https://haszno.com/hu/allasok/kulso/820435) – BMW Group – Debrecen · **80** · 🆕
-- [Csatlakozz a Popeyes® csapatához!](https://haszno.com/hu/allasok/kulso/827478) – Prodiák Iskolaszövetkezet – Budapest XVIII. kerület · **92** · 🆕
 
 ## ABACUS MEDICINE (1)
 
@@ -60,9 +59,9 @@ Haszno Score: **73**/100
 
 ## Autoliv (1)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Biztonsági öv készítő](https://haszno.com/hu/allasok/kulso/773642) – Sopronkövesd · **69**
+- [Biztonsági öv készítő](https://haszno.com/hu/allasok/kulso/773642) – Sopronkövesd · **67**
 
 ## BABY DIREKT s.r.o. (2)
 
@@ -205,9 +204,9 @@ Haszno Score: **78**/100
 
 - [Kiválasztási szakember](https://haszno.com/hu/allasok/kulso/755444) – Debrecen Metropolitan Area · **78**
 
-## Decathlon (8)
+## Decathlon (7)
 
-Haszno Score: **79**/100
+Haszno Score: **80**/100
 
 - [Sporttanácsadó - Dunakeszi](https://haszno.com/hu/allasok/kulso/780983) – Dunakeszi · **80**
 - [Sporttanácsadó - Maglód](https://haszno.com/hu/allasok/kulso/780982) – Eger · **80**
@@ -215,7 +214,6 @@ Haszno Score: **79**/100
 - [Sporttanácsadó - Corvin](https://haszno.com/hu/allasok/kulso/780977) – Budapest · **82**
 - [Futás Sporttanácsadó - Budaörs](https://haszno.com/hu/allasok/kulso/780974) – Budaörs · **82**
 - [Sporttanácsadó - Pécs](https://haszno.com/hu/allasok/kulso/769786) – Pécs · **77**
-- [Sporttanácsadó - Pécs (részmunkaidő)](https://haszno.com/hu/allasok/kulso/594501) – Pécs · **72**
 - [Sporttanácsadó - Pécs (részmunkaidő)](https://haszno.com/hu/allasok/kulso/593752) – Pécs · **77**
 
 ## Deutsche Telekom (1)
@@ -255,7 +253,7 @@ Haszno Score: **69**/100
 - [CSATLAKOZZ A GINGER &amp; PARIS CSAPATÁHOZ, AKÁR AZONNALI KEZDÉSSEL!](https://haszno.com/hu/allasok/kulso/639153) – Budapest · **69**
 - [H&amp;M MŰSZAKOK ADVENT ELŐTT - KARÁCSONY ELŐTTI KIFIZETÉSSEL!](https://haszno.com/hu/allasok/kulso/639152) – Budapest · **71**
 - [Dolgozz ez Euronics üzletében kasszásként Kazincbarcikán!](https://haszno.com/hu/allasok/kulso/639149) – Borsod-Abaúj-Zemplén · **65**
-- [FOGADJ A JÓ HANGULATRA, LÉGY TERMINÁLKEZELŐ AZ ÜGETŐSZILVESZTEREN!](https://haszno.com/hu/allasok/kulso/639148) – Budapest · **69**
+- [FOGADJ A JÓ HANGULATRA, LÉGY TERMINÁLKEZELŐ AZ ÜGETŐSZILVESZTEREN!](https://haszno.com/hu/allasok/kulso/639148) – Budapest · **65**
 - [KASSZÁZZ KIEMELT ÓRABÉREN A LIDL-BEN](https://haszno.com/hu/allasok/kulso/639147) – Budapest · **69**
 - [Világmárka épül a KÖKI-ben – Légy az MR.DIY csapat tagja!](https://haszno.com/hu/allasok/kulso/639146) – Budapest · **69**
 - [Éld meg másképp a munkát a Dunakeszi, Nádas utcai dm üzletben!](https://haszno.com/hu/allasok/kulso/639144) – Pest · **69**
@@ -299,19 +297,19 @@ Haszno Score: **68**/100
 
 ## Egis Pharmaceuticals PLC (2)
 
-Haszno Score: **85**/100
+Haszno Score: **84**/100
 
-- [Üzletfejlesztési gyakornok](https://haszno.com/hu/allasok/kulso/743661) – Budapest · **85**
+- [Üzletfejlesztési gyakornok](https://haszno.com/hu/allasok/kulso/743661) – Budapest · **83**
 - [Junior törzskönyvező dokumentátor](https://haszno.com/hu/allasok/kulso/696502) – Budapest · **85**
 
 ## EPTA GROUP (5)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Croatian/Serbian Speaking Future Opportunities](https://haszno.com/hu/allasok/kulso/754769) – Budapest · **71**
-- [German Speaking Opportunities](https://haszno.com/hu/allasok/kulso/754764) – Budapest · **76**
-- [Spanish/Portuguese Speaking Future Opportunities](https://haszno.com/hu/allasok/kulso/738166) – Budapest · **76**
-- [Scandinavian (Swedish, Norwegian, Danish, Finnish) Speaking Future Opportunities](https://haszno.com/hu/allasok/kulso/734136) – Budapest · **71**
+- [German Speaking Opportunities](https://haszno.com/hu/allasok/kulso/754764) – Budapest · **74**
+- [Spanish/Portuguese Speaking Future Opportunities](https://haszno.com/hu/allasok/kulso/738166) – Budapest · **74**
+- [Scandinavian (Swedish, Norwegian, Danish, Finnish) Speaking Future Opportunities](https://haszno.com/hu/allasok/kulso/734136) – Budapest · **69**
 - [Internship Future Opportunities](https://haszno.com/hu/allasok/kulso/734135) – Budapest · **71**
 
 ## Everbridge (1)
@@ -540,9 +538,9 @@ Haszno Score: **75**/100
 
 ## MŰISZ Iskolaszövetkezet (2)
 
-Haszno Score: **89**/100
+Haszno Score: **88**/100
 
-- [Digitalization Intern](https://haszno.com/hu/allasok/kulso/707617) – Szigetszentmiklós · **88**
+- [Digitalization Intern](https://haszno.com/hu/allasok/kulso/707617) – Szigetszentmiklós · **85**
 - [Client Delivery Intern](https://haszno.com/hu/allasok/kulso/707612) – Budapest XIII. kerület · **90**
 
 ## Nestlé (1)
@@ -578,9 +576,9 @@ Haszno Score: **85**/100
 
 ## Photon Energy Group (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Senior Power Originator](https://haszno.com/hu/allasok/kulso/760252) – Budapest · **70**
+- [Senior Power Originator](https://haszno.com/hu/allasok/kulso/760252) – Budapest · **68**
 
 ## Pokorny industries s.r.o. (2)
 
@@ -593,7 +591,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **91**/100
 
-- [Csatlakozz a Popeyes® csapatához!](https://haszno.com/hu/allasok/kulso/827478) – Budapest XVIII. kerület · **92** · 🆕
+- [Csatlakozz a Popeyes® csapatához!](https://haszno.com/hu/allasok/kulso/827478) – Budapest XVIII. kerület · **92**
 - [Diákmunka több városban – Bónuszokkal és kedvezményekkel](https://haszno.com/hu/allasok/kulso/808876) – Szombathely · **90**
 
 ## Puppetworks Budapest Produkcios Kft. (2)
@@ -643,9 +641,9 @@ Haszno Score: **80**/100
 
 ## Schaeffler (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [PMT Intern](https://haszno.com/hu/allasok/kulso/698105) – Debrecen · **75**
+- [PMT Intern](https://haszno.com/hu/allasok/kulso/698105) – Debrecen · **73**
 
 ## Schmitt + Meissner GmbH (2)
 
@@ -729,9 +727,9 @@ Haszno Score: **67**/100
 
 ## Thermo Fisher Scientific (1)
 
-Haszno Score: **67**/100
+Haszno Score: **65**/100
 
-- [Qualified Person - PV, EU](https://haszno.com/hu/allasok/kulso/696533) – Hungary · **67**
+- [Qualified Person - PV, EU](https://haszno.com/hu/allasok/kulso/696533) – Hungary · **65**
 
 ## Tiszamenti Regionális Vízművek (1)
 

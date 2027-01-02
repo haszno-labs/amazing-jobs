@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-11,010 open jobs · 7,831 companies · Haszno Score 71/100 · 🆕 489 new in 24 h
+11,010 open jobs · 7,831 companies · Haszno Score 71/100 · 🆕 478 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -168,9 +168,9 @@ Haszno Score: **79**/100
 
 ## Del Sol Farms Inc (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Farmworkers &amp; Laborers, Crop, Nursery, Greenhouse](https://haszno.com/hu/allasok/kulso/739777) – Calipatria, CA · **77**
+- [Farmworkers &amp; Laborers, Crop, Nursery, Greenhouse](https://haszno.com/hu/allasok/kulso/739777) – Calipatria, CA · **75**
 
 ## Del Vacchio Landscapes, Inc. (1)
 
@@ -233,7 +233,7 @@ Haszno Score: **74**/100
 - [Agentic AI Engineer, Senior - Anthropic/Claude](https://haszno.com/hu/allasok/kulso/819913) – Los Angeles, CA · **80** · 🆕
 - [Cyber Manager\: Full Stack](https://haszno.com/hu/allasok/kulso/753167) – Austin, TX · **78**
 - [Agentic Delivery Software Engineer III](https://haszno.com/hu/allasok/kulso/740340) – San Francisco, CA · **71**
-- [Agentic Delivery Software Engineer III](https://haszno.com/hu/allasok/kulso/740337) – Seattle, WA · **73**
+- [Agentic Delivery Software Engineer III](https://haszno.com/hu/allasok/kulso/740337) – Seattle, WA · **71**
 - [Agentic Delivery Software Engineer III](https://haszno.com/hu/allasok/kulso/734651) – Austin, TX · **71**
 - [Agentic Delivery Software Engineer III](https://haszno.com/hu/allasok/kulso/702967) – Los Angeles, CA · **71**
 - [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/659866) – Austin, TX · **73**
@@ -254,9 +254,9 @@ Haszno Score: **65**/100
 
 ## Delta Crawfish Farm, Inc. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **68**/100
 
-- [Ag Equipment Operator](https://haszno.com/hu/allasok/kulso/699865) – Paragould, AR · **71**
+- [Ag Equipment Operator](https://haszno.com/hu/allasok/kulso/699865) – Paragould, AR · **68**
 
 ## Delta Grass Masters (1)
 
@@ -811,9 +811,9 @@ Haszno Score: **65**/100
 
 ## Diversified Services Lawn and Garden Center, Inc. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [Nursery Worker](https://haszno.com/hu/allasok/kulso/699864) – El Dorado, AR · **75**
+- [Nursery Worker](https://haszno.com/hu/allasok/kulso/699864) – El Dorado, AR · **72**
 
 ## Divine Honey, Inc. (1)
 
@@ -1203,9 +1203,9 @@ Haszno Score: **67**/100
 
 ## Doug Crabtree (2)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
-- [General Farm and Ranch](https://haszno.com/hu/allasok/kulso/739779) – Havre, MT · **74**
+- [General Farm and Ranch](https://haszno.com/hu/allasok/kulso/739779) – Havre, MT · **72**
 - [Farm Equipment Mechanic](https://haszno.com/hu/allasok/kulso/698812) – Havre, MT · **70**
 
 ## Doug Dunaway (1)
@@ -1812,9 +1812,9 @@ Haszno Score: **63**/100
 
 ## East Half Farms, LLC (1)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [Farmworkers &amp; Laborers, Crop, Nursery, Greenhouse](https://haszno.com/hu/allasok/kulso/699884) – Marianna, AR · **75**
+- [Farmworkers &amp; Laborers, Crop, Nursery, Greenhouse](https://haszno.com/hu/allasok/kulso/699884) – Marianna, AR · **72**
 
 ## East Idaho Farmers Association (1)
 
@@ -2414,9 +2414,9 @@ Haszno Score: **79**/100
 
 ## Empire State Realty Trust (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Applied AI Engineer](https://haszno.com/hu/allasok/kulso/697454) – New York, NY · remote · **71**
+- [Applied AI Engineer](https://haszno.com/hu/allasok/kulso/697454) – New York, NY · remote · **69**
 
 ## Empiric Earth (1)
 
@@ -4293,9 +4293,9 @@ Haszno Score: **66**/100
 
 ## Flying H Farms, Partnership (1)
 
-Haszno Score: **67**/100
+Haszno Score: **65**/100
 
-- [General Farm/Irrigation Worker](https://haszno.com/hu/allasok/kulso/739753) – Mountain Home, ID · **67**
+- [General Farm/Irrigation Worker](https://haszno.com/hu/allasok/kulso/739753) – Mountain Home, ID · **65**
 
 ## Flying J Land and Livestock LLC (1)
 
@@ -4478,9 +4478,9 @@ Haszno Score: **77**/100
 
 ## Forman Family Farms (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [General Farm and Ranch Hand](https://haszno.com/hu/allasok/kulso/739763) – Miles City, MT · **71**
+- [General Farm and Ranch Hand](https://haszno.com/hu/allasok/kulso/739763) – Miles City, MT · **69**
 
 ## Formic (1)
 
@@ -5667,9 +5667,9 @@ Haszno Score: **76**/100
 
 ## Gene Melton &amp; Sons (1)
 
-Haszno Score: **69**/100
+Haszno Score: **66**/100
 
-- [Farmworkers &amp; Laborers, Crop, Nursery, Greenhouse](https://haszno.com/hu/allasok/kulso/699874) – Cord, AR · **69**
+- [Farmworkers &amp; Laborers, Crop, Nursery, Greenhouse](https://haszno.com/hu/allasok/kulso/699874) – Cord, AR · **66**
 
 ## Gene Parker Farms LLC (1)
 
@@ -6605,9 +6605,9 @@ Haszno Score: **78**/100
 
 ## Grasshopper Gardens, Inc. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [Nursery Grower](https://haszno.com/hu/allasok/kulso/699872) – Gansevoort, NY · **75**
+- [Nursery Grower](https://haszno.com/hu/allasok/kulso/699872) – Gansevoort, NY · **72**
 
 ## Grassland Farms LLC (1)
 
@@ -6981,9 +6981,9 @@ Haszno Score: **67**/100
 
 ## Gregg Dunlap (1)
 
-Haszno Score: **64**/100
+Haszno Score: **62**/100
 
-- [Poultry Farm Worker](https://haszno.com/hu/allasok/kulso/739769) – Caldwell, ID · **64**
+- [Poultry Farm Worker](https://haszno.com/hu/allasok/kulso/739769) – Caldwell, ID · **62**
 
 ## Gregory C Gasaway (1)
 
@@ -7446,9 +7446,9 @@ Haszno Score: **77**/100
 
 ## H R Farms Partnership (1)
 
-Haszno Score: **69**/100
+Haszno Score: **66**/100
 
-- [Agricultural Equipment Operator](https://haszno.com/hu/allasok/kulso/699863) – Paragould, AR · **69**
+- [Agricultural Equipment Operator](https://haszno.com/hu/allasok/kulso/699863) – Paragould, AR · **66**
 
 ## H. B. Equipment, Inc. (1)
 
@@ -7635,9 +7635,9 @@ Haszno Score: **72**/100
 
 ## Halka Nurseries, Inc. - Millstone (1)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
-- [Nursery Worker](https://haszno.com/hu/allasok/kulso/699886) – Millstone Township, NJ · **77**
+- [Nursery Worker](https://haszno.com/hu/allasok/kulso/699886) – Millstone Township, NJ · **74**
 
 ## Hall Farms (1)
 
@@ -7822,9 +7822,9 @@ Haszno Score: **59**/100
 
 ## HARBES AGRICULTURAL ENTERPRISES (1)
 
-Haszno Score: **63**/100
+Haszno Score: **60**/100
 
-- [Field worker](https://haszno.com/hu/allasok/kulso/699885) – Mattituck, NY · **63**
+- [Field worker](https://haszno.com/hu/allasok/kulso/699885) – Mattituck, NY · **60**
 
 ## Harbor (2)
 
@@ -7892,10 +7892,10 @@ Haszno Score: **79**/100
 
 ## Harmony Grove Dairy Farm, LLC (2)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
 - [Agricultural Equipment Operator](https://haszno.com/hu/allasok/kulso/699922) – Waynesboro, GA · **77**
-- [Mechanic](https://haszno.com/hu/allasok/kulso/699869) – Waynesboro, GA · **80**
+- [Mechanic](https://haszno.com/hu/allasok/kulso/699869) – Waynesboro, GA · **77**
 
 ## Harmony Hill Nursery LLC (1)
 
@@ -8357,9 +8357,9 @@ Haszno Score: **71**/100
 
 ## Henderson Ag Service Inc. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
-- [Farmworkers &amp; Laborers, Crop, Nursery, Greenhouse](https://haszno.com/hu/allasok/kulso/739765) – Osceola, AR · **79**
+- [Farmworkers &amp; Laborers, Crop, Nursery, Greenhouse](https://haszno.com/hu/allasok/kulso/739765) – Osceola, AR · **77**
 
 ## Henderson Concrete, Inc. (1)
 
@@ -8753,9 +8753,9 @@ Haszno Score: **67**/100
 
 ## Hill Seed &amp; Elevator, Inc. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Farm Worker](https://haszno.com/hu/allasok/kulso/739773) – Dumas, AR · **77**
+- [Farm Worker](https://haszno.com/hu/allasok/kulso/739773) – Dumas, AR · **75**
 
 ## Hill Top Farms, Inc. (1)
 
@@ -9410,9 +9410,9 @@ Haszno Score: **70**/100
 
 ## Huckabay Family Farms GP (1)
 
-Haszno Score: **65**/100
+Haszno Score: **62**/100
 
-- [Ag Equipment Operator](https://haszno.com/hu/allasok/kulso/699888) – Lafe, AR · **65**
+- [Ag Equipment Operator](https://haszno.com/hu/allasok/kulso/699888) – Lafe, AR · **62**
 
 ## Huddleston Planting Company (1)
 
@@ -9558,8 +9558,8 @@ Haszno Score: **76**/100
 
 Haszno Score: **79**/100
 
-- [Associate Account Manager, Service Providers](https://haszno.com/hu/allasok/kulso/824323) – United States · remote · **78** · 🆕
-- [HRIS Analyst](https://haszno.com/hu/allasok/kulso/824317) – United States · remote · **82** · 🆕
+- [Associate Account Manager, Service Providers](https://haszno.com/hu/allasok/kulso/824323) – United States · remote · **78**
+- [HRIS Analyst](https://haszno.com/hu/allasok/kulso/824317) – United States · remote · **82**
 - [Channel Sales Engineer II](https://haszno.com/hu/allasok/kulso/756632) – United States · remote · **80**
 - [Contracts Administrator](https://haszno.com/hu/allasok/kulso/756627) – United States · remote · **82**
 - [Corporate Recruiter, Fixed-term Contract](https://haszno.com/hu/allasok/kulso/756625) – United States · remote · **82**
@@ -9728,9 +9728,9 @@ Haszno Score: **75**/100
 
 ## Idaho Fresh Farms, LLC (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [General Farm/Irrigation Worker](https://haszno.com/hu/allasok/kulso/739755) – Shelley, ID · **72**
+- [General Farm/Irrigation Worker](https://haszno.com/hu/allasok/kulso/739755) – Shelley, ID · **70**
 
 ## Idaho Landcare Company Inc. (2)
 
@@ -10224,9 +10224,9 @@ Haszno Score: **63**/100
 
 ## InterSystems (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Senior AI Application Engineer](https://haszno.com/hu/allasok/kulso/745498) – Boston, MA · **68**
+- [Senior AI Application Engineer](https://haszno.com/hu/allasok/kulso/745498) – Boston, MA · **66**
 
 ## Interwater Farms Inc. (2)
 
@@ -11456,9 +11456,9 @@ Haszno Score: **67**/100
 
 ## Jeffrey Davon Wells (1)
 
-Haszno Score: **65**/100
+Haszno Score: **62**/100
 
-- [Ag Equipment Operator](https://haszno.com/hu/allasok/kulso/699873) – Paragould, AR · **65**
+- [Ag Equipment Operator](https://haszno.com/hu/allasok/kulso/699873) – Paragould, AR · **62**
 
 ## Jeffrey Hamilton (1)
 
@@ -11787,10 +11787,10 @@ Haszno Score: **73**/100
 
 ## Jobgether (2)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [AI Automation Engineer II](https://haszno.com/hu/allasok/kulso/625557) – Idaho, United States · remote · **73**
-- [AI Automation Engineer II](https://haszno.com/hu/allasok/kulso/625554) – Oregon, United States · remote · **73**
+- [AI Automation Engineer II](https://haszno.com/hu/allasok/kulso/625557) – Idaho, United States · remote · **68**
+- [AI Automation Engineer II](https://haszno.com/hu/allasok/kulso/625554) – Oregon, United States · remote · **68**
 
 ## Joe and Susan Haynie (1)
 
@@ -12278,9 +12278,9 @@ Haszno Score: **71**/100
 
 ## Josh Grantham Farms (1)
 
-Haszno Score: **67**/100
+Haszno Score: **64**/100
 
-- [Agricultural Equipment Operator](https://haszno.com/hu/allasok/kulso/699867) – Doerun, GA · **67**
+- [Agricultural Equipment Operator](https://haszno.com/hu/allasok/kulso/699867) – Doerun, GA · **64**
 
 ## Josh Krohn (1)
 

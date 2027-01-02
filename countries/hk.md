@@ -1,6 +1,6 @@
 # Hong Kong SAR China – Hongkong KKT
 
-45 open jobs · 12 companies · Haszno Score 74/100 · 🆕 13 new in 24 h
+45 open jobs · 12 companies · Haszno Score 73/100 · 🆕 13 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -77,9 +77,9 @@ Haszno Score: **70**/100
 
 ## Lalamove (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Workplace Automation Engineer](https://haszno.com/hu/allasok/kulso/739728) – Hong Kong, Hong Kong SAR · **73**
+- [Workplace Automation Engineer](https://haszno.com/hu/allasok/kulso/739728) – Hong Kong, Hong Kong SAR · **71**
 
 ## Madison Pearl (1)
 
@@ -95,13 +95,13 @@ Haszno Score: **65**/100
 
 ## OKX (8)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
-- [Head of Communications and PR, APAC](https://haszno.com/hu/allasok/kulso/773657) – Hong Kong, Hong Kong SAR · **79**
+- [Head of Communications and PR, APAC](https://haszno.com/hu/allasok/kulso/773657) – Hong Kong, Hong Kong SAR · **77**
 - [Principal / Staff Engineer - Compliance](https://haszno.com/hu/allasok/kulso/753714) – Hong Kong, Hong Kong SAR · **74**
 - [Principal/Senior Software Engineer, Mobile, CEX](https://haszno.com/hu/allasok/kulso/747799) – Hong Kong, Hong Kong SAR · **76**
 - [Product Manager / Director, Structured Products](https://haszno.com/hu/allasok/kulso/747798) – Hong Kong, Hong Kong SAR · **74**
-- [Administration Expert, Global Strategic &amp; Digitalization COE](https://haszno.com/hu/allasok/kulso/715332) – Hong Kong, Hong Kong SAR · **78**
+- [Administration Expert, Global Strategic &amp; Digitalization COE](https://haszno.com/hu/allasok/kulso/715332) – Hong Kong, Hong Kong SAR · **76**
 - [Senior Staff Software Engineer, Trading Service (C++)](https://haszno.com/hu/allasok/kulso/715331) – Hong Kong, Hong Kong SAR · **72**
 - [Senior Software Engineer, Trading Services](https://haszno.com/hu/allasok/kulso/660444) – Hong Kong, Hong Kong SAR · **72**
 - [Senior Staff Software Engineer, Trading Services](https://haszno.com/hu/allasok/kulso/641753) – Hong Kong, Hong Kong SAR · **72**

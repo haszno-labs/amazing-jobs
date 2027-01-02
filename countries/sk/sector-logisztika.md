@@ -1,13 +1,8 @@
 # Logistics – Logisztika · Slovakia – Szlovákia
 
-151 open jobs · 109 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
+151 open jobs · 109 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
-
-- [Fleet Services Specialist s nemeckým jazykom](https://haszno.com/hu/allasok/kulso/834856) – Talent Solutions, s.r.o. – Bratislava · **86** · 🆕
-- [Warehouse Worker / Forklift Operator with a valid forklift licence – salary 1685€ Brutto](https://haszno.com/hu/allasok/kulso/834850) – WHC Slovakia s.r.o. – Trnava · **88** · 🆕
 
 ## 108 REAL ESTATE Slovakia s. r. o. (2)
 
@@ -24,9 +19,9 @@ Haszno Score: **74**/100
 
 ## All Nations Wholesale, s. r. o. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **66**/100
 
-- [Skladník/Skladníčka / Warehouse Worker](https://haszno.com/hu/allasok/kulso/585618) – Stupava · **70**
+- [Skladník/Skladníčka / Warehouse Worker](https://haszno.com/hu/allasok/kulso/585618) – Stupava · **66**
 
 ## ANJ Nutrition Group s. r. o. (1)
 
@@ -118,9 +113,9 @@ Haszno Score: **68**/100
 
 ## D.C.G. DELTA Consulting Group s.r.o. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **72**/100
 
-- [Lead Regional Commodity Buyer – Metal Surface Treatment &amp; Chemicals Commodities](https://haszno.com/hu/allasok/kulso/585538) – Vráble · **76**
+- [Lead Regional Commodity Buyer – Metal Surface Treatment &amp; Chemicals Commodities](https://haszno.com/hu/allasok/kulso/585538) – Vráble · **72**
 
 ## DACHSER Slovakia a. s. (1)
 
@@ -243,12 +238,12 @@ Haszno Score: **84**/100
 
 ## GoodWill Recruitment, s.r.o. (4)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [From Production to Customer. We look for a talented Logistics Specialist – Customer &amp; Outbound Logistics](https://haszno.com/hu/allasok/kulso/591610) – Košice region · **76**
 - [Customs &amp; Logistic Trade Compliance Manager (EMEA)](https://haszno.com/hu/allasok/kulso/587782) – Košický kraj, Košice region · **79**
 - [Warehouse &amp; Logistics Manager](https://haszno.com/hu/allasok/kulso/587142) – Považská Bystrica · **79**
-- [Purchasing System buyer](https://haszno.com/hu/allasok/kulso/585620) – Košice · **83**
+- [Purchasing System buyer](https://haszno.com/hu/allasok/kulso/585620) – Košice · **79**
 
 ## GreenChem SK, s.r.o. (1)
 
@@ -258,9 +253,9 @@ Haszno Score: **83**/100
 
 ## Hanon Systems Slovakia s.r.o. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **74**/100
 
-- [Buyer](https://haszno.com/hu/allasok/kulso/585766) – Ilava · **78**
+- [Buyer](https://haszno.com/hu/allasok/kulso/585766) – Ilava · **74**
 
 ## HEADSCOUT s.r.o. (1)
 
@@ -367,11 +362,11 @@ Haszno Score: **73**/100
 
 ## Lugera &amp; Maklér spol.s r.o. (3)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Supply Chain Manager](https://haszno.com/hu/allasok/kulso/544595) – Banskobystrický kraj · **73**
 - [Logistický inžinier/inžinierka](https://haszno.com/hu/allasok/kulso/543941) – Topolčany · **67**
-- [Supply Chain Specialist](https://haszno.com/hu/allasok/kulso/543922) – Bratislavský kraj · **73**
+- [Supply Chain Specialist](https://haszno.com/hu/allasok/kulso/543922) – Bratislavský kraj · **69**
 
 ## Lunys, s.r.o. (1)
 
@@ -425,9 +420,9 @@ Haszno Score: **78**/100
 
 ## NEEDLE RECRUITMENT s.r.o. (1)
 
-Haszno Score: **84**/100
+Haszno Score: **82**/100
 
-- [Logistics &amp; Operations Coordinator (non - automotive)](https://haszno.com/hu/allasok/kulso/698714) – Nitra · **84**
+- [Logistics &amp; Operations Coordinator (non - automotive)](https://haszno.com/hu/allasok/kulso/698714) – Nitra · **82**
 
 ## O.K. SHOOTING Security, s.r.o. (1)
 
@@ -527,9 +522,9 @@ Haszno Score: **75**/100
 
 ## Segula Slovensko s.r.o. (3)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
-- [Logistics Project Manager](https://haszno.com/hu/allasok/kulso/585410) – Piešťany · **79**
+- [Logistics Project Manager](https://haszno.com/hu/allasok/kulso/585410) – Piešťany · **75**
 - [Material Flow &amp; Industrial Logistics Engineer](https://haszno.com/hu/allasok/kulso/584524) – Bratislava · **81**
 - [Senior Logistics Project Engineer – Warehouse Design &amp; Automation](https://haszno.com/hu/allasok/kulso/544821) – Horná Streda · **81**
 
@@ -576,13 +571,13 @@ Haszno Score: **55**/100
 
 Haszno Score: **86**/100
 
-- [Fleet Services Specialist s nemeckým jazykom](https://haszno.com/hu/allasok/kulso/834856) – Bratislava · **86** · 🆕
+- [Fleet Services Specialist s nemeckým jazykom](https://haszno.com/hu/allasok/kulso/834856) – Bratislava · **86**
 
 ## TB transport s.r.o. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **72**/100
 
-- [Transport Operations Specialist / Dispečer medzinárodnej dopravy (Диспетчер МДП)](https://haszno.com/hu/allasok/kulso/585270) – Košice · **76**
+- [Transport Operations Specialist / Dispečer medzinárodnej dopravy (Диспетчер МДП)](https://haszno.com/hu/allasok/kulso/585270) – Košice · **72**
 
 ## TE Connectivity Slovakia s.r.o (1)
 
@@ -618,9 +613,9 @@ Haszno Score: **79**/100
 
 ## Unomedical s.r.o. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **77**/100
 
-- [Warehouse Operator II](https://haszno.com/hu/allasok/kulso/585591) – Priemyselný park 3, Michalovce · **81**
+- [Warehouse Operator II](https://haszno.com/hu/allasok/kulso/585591) – Priemyselný park 3, Michalovce · **77**
 
 ## VAILLANT GROUP Heat Pump Production s.r.o. (1)
 
@@ -651,9 +646,9 @@ Haszno Score: **71**/100
 
 ## Volvo Car Slovakia s. r. o. (2)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [Logistics Engineer (VCK)](https://haszno.com/hu/allasok/kulso/555329) – Volvo Car Kosice / Valaliky Industrial park, Valaliky · **73**
+- [Logistics Engineer (VCK)](https://haszno.com/hu/allasok/kulso/555329) – Volvo Car Kosice / Valaliky Industrial park, Valaliky · **69**
 - [Logistics Supervisor (VCK)](https://haszno.com/hu/allasok/kulso/555192) – Volvo Car Košice, Valaliky · **75**
 
 ## Webasto Convertibles Slovakia s.r.o. (1)
@@ -672,7 +667,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **85**/100
 
-- [Warehouse Worker / Forklift Operator with a valid forklift licence – salary 1685€ Brutto](https://haszno.com/hu/allasok/kulso/834850) – Trnava · **88** · 🆕
+- [Warehouse Worker / Forklift Operator with a valid forklift licence – salary 1685€ Brutto](https://haszno.com/hu/allasok/kulso/834850) – Trnava · **88**
 - [Asset manager -industriálne a logistické nehnuteľnosti](https://haszno.com/hu/allasok/kulso/566293) – Bratislava · **81**
 
 ## WINFER spol. s r.o. (1)
@@ -689,9 +684,9 @@ Haszno Score: **75**/100
 
 ## ZF (1)
 
-Haszno Score: **77**/100
+Haszno Score: **73**/100
 
-- [Logistics Coordinator (m/f/d)](https://haszno.com/hu/allasok/kulso/585621) – Levice · **77**
+- [Logistics Coordinator (m/f/d)](https://haszno.com/hu/allasok/kulso/585621) – Levice · **73**
 
 ## ZF Active Safety Slovakia s.r.o. (1)
 

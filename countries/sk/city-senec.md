@@ -19,9 +19,9 @@ Haszno Score: **64**/100
 
 ## Arthur WELTER SK s. r. o. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **62**/100
 
-- [Dispečer](https://haszno.com/hu/allasok/kulso/585415) – Diaľničná cesta, Senec · **66**
+- [Dispečer](https://haszno.com/hu/allasok/kulso/585415) – Diaľničná cesta, Senec · **62**
 
 ## BENU / PHOENIX (1)
 
@@ -198,10 +198,10 @@ Haszno Score: **64**/100
 
 ## Lepšia Práca (2)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
 - [Špecialista pre predaj a kontakt so zákazníkmi - Senec (REGIONPRESS, s.r.o.)](https://haszno.com/hu/allasok/kulso/774113) – Trnavská 11, Senec · **78**
-- [Opatrovateľka (Dom Seniorov n.o.)](https://haszno.com/hu/allasok/kulso/585574) – Bratislavská 67, Senec · **69**
+- [Opatrovateľka (Dom Seniorov n.o.)](https://haszno.com/hu/allasok/kulso/585574) – Bratislavská 67, Senec · **65**
 
 ## Logiscool Senec (1)
 
@@ -211,10 +211,10 @@ Haszno Score: **69**/100
 
 ## LOGISTEED Slovakia s. r. o. (4)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [Obchodník pre logistiku](https://haszno.com/hu/allasok/kulso/580613) – Diaľničná cesta 12, Senec · **75**
-- [Key Account Manager](https://haszno.com/hu/allasok/kulso/580612) – Diaľničná cesta 12, Senec · **75**
+- [Obchodník pre logistiku](https://haszno.com/hu/allasok/kulso/580613) – Diaľničná cesta 12, Senec · **71**
+- [Key Account Manager](https://haszno.com/hu/allasok/kulso/580612) – Diaľničná cesta 12, Senec · **71**
 - [Expedient/Expedientka](https://haszno.com/hu/allasok/kulso/580611) – Diaľničná cesta 12, Senec · **73**
 - [Pracovník/Pracovníčka skladovej administratívy a zákazníckeho servisu](https://haszno.com/hu/allasok/kulso/576810) – Diaľničná cesta 12, Senec · **73**
 

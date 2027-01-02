@@ -1,6 +1,6 @@
 # Spain – Spanyolország
 
-239 open jobs · 114 companies · Haszno Score 73/100 · 🆕 13 new in 24 h
+238 open jobs · 113 companies · Haszno Score 73/100 · 🆕 13 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -79,9 +79,9 @@ Haszno Score: **65**/100
 
 ## AXA (1)
 
-Haszno Score: **64**/100
+Haszno Score: **62**/100
 
-- [Ingeniero/a Soluciones IA\_Madrid](https://haszno.com/hu/allasok/kulso/739200) – Madrid, Community of Madrid, Spain · **64**
+- [Ingeniero/a Soluciones IA\_Madrid](https://haszno.com/hu/allasok/kulso/739200) – Madrid, Community of Madrid, Spain · **62**
 
 ## Baufest (1)
 
@@ -564,12 +564,6 @@ Haszno Score: **66**/100
 Haszno Score: **69**/100
 
 - [Ingeniero/a de IA (LLM, RAG y agentes)](https://haszno.com/hu/allasok/kulso/762285) – Alicante, Valencian Community, Spain · **69**
-
-## Santander (1)
-
-Haszno Score: **66**/100
-
-- [Santander AI Lab - Frontier Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/585433) – Madrid, Community of Madrid, Spain · remote · **66**
 
 ## SCI Serviclients (2)
 

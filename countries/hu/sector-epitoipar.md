@@ -1,6 +1,6 @@
 # Construction – Építőipar · Hungary – Magyarország
 
-305 open jobs · 206 companies · Haszno Score 77/100 · 🆕 20 new in 24 h
+304 open jobs · 206 companies · Haszno Score 77/100 · 🆕 20 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -97,9 +97,9 @@ Haszno Score: **78**/100
 
 ## ASSA ABLOY Group (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Elektronikai műszerész](https://haszno.com/hu/allasok/kulso/696534) – Székesfehérvár · **75**
+- [Elektronikai műszerész](https://haszno.com/hu/allasok/kulso/696534) – Székesfehérvár · **73**
 
 ## Ats Biztonsagtechnika Kft. (1)
 
@@ -471,9 +471,9 @@ Haszno Score: **61**/100
 
 ## GSK (1)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
-- [Kalibrációs &amp; Karbantartó Manager](https://haszno.com/hu/allasok/kulso/753148) – Gödöllő · **79**
+- [Kalibrációs &amp; Karbantartó Manager](https://haszno.com/hu/allasok/kulso/753148) – Gödöllő · **77**
 
 ## gumimax (1)
 
@@ -835,9 +835,9 @@ Haszno Score: **70**/100
 
 ## MOL Group (4)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
-- [Karbantartás tervező mérnök (forgógépes terület)](https://haszno.com/hu/allasok/kulso/748516) – Tiszaújváros · **75**
+- [Karbantartás tervező mérnök (forgógépes terület)](https://haszno.com/hu/allasok/kulso/748516) – Tiszaújváros · **73**
 - [Tartószerkezet tervező, statikus tervező](https://haszno.com/hu/allasok/kulso/682447) – Budapest · **77**
 - [Szenior Gépész Tervező](https://haszno.com/hu/allasok/kulso/681784) – Százhalombatta · **77**
 - [Lánctalpas darukezelő és / vagy Lánctalpas földmunkagép kezelő](https://haszno.com/hu/allasok/kulso/659362) – Siófok · **77**
@@ -868,14 +868,13 @@ Haszno Score: **78**/100
 
 - [Repülőgép műszerész](https://haszno.com/hu/allasok/kulso/781613) – Eger · **78**
 
-## MŰISZ Iskolaszövetkezet (6)
+## MŰISZ Iskolaszövetkezet (5)
 
 Haszno Score: **84**/100
 
 - [Diákmunka - Villamosmérnök gyakornok (Napelemes területen)](https://haszno.com/hu/allasok/kulso/781657) – Szodliget · **85**
 - [Diákmunka - Villamosmérnök gyakornok](https://haszno.com/hu/allasok/kulso/660542) – Budapest · **78**
 - [Villamosmérnök gyakornok](https://haszno.com/hu/allasok/kulso/371025) – Budapest 2. ker. · **87**
-- [Gépészmérnök gyakornok](https://haszno.com/hu/allasok/kulso/360407) – Szentendre · **83**
 - [Mérnök Gyakornok / Gépészet](https://haszno.com/hu/allasok/kulso/353873) – Budapest 11. ker. · **83**
 - [Karbantartó mérnök gyakornok](https://haszno.com/hu/allasok/kulso/353869) – Budapest X. kerület · **87**
 
@@ -957,10 +956,10 @@ Haszno Score: **73**/100
 
 ## Processhunt Kft. (2)
 
-Haszno Score: **89**/100
+Haszno Score: **87**/100
 
-- [Karbantartási csoportvezető](https://haszno.com/hu/allasok/kulso/739197) – Pest · **88**
-- [Karbantartási csoportvezető](https://haszno.com/hu/allasok/kulso/709976) – Budapest · **90**
+- [Karbantartási csoportvezető](https://haszno.com/hu/allasok/kulso/739197) – Pest · **86**
+- [Karbantartási csoportvezető](https://haszno.com/hu/allasok/kulso/709976) – Budapest · **88**
 
 ## Prodiák Iskolaszövetkezet (1)
 

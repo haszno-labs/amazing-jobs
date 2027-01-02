@@ -1,6 +1,6 @@
 # Brazil – Brazília
 
-321 open jobs · 201 companies · Haszno Score 71/100 · 🆕 8 new in 24 h
+320 open jobs · 201 companies · Haszno Score 71/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -112,9 +112,9 @@ Haszno Score: **63**/100
 
 ## Alimentiv (2)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
-- [Sr. Clinical Research Associate (Brazil)](https://haszno.com/hu/allasok/kulso/688769) – Brazil · remote · **78**
+- [Sr. Clinical Research Associate (Brazil)](https://haszno.com/hu/allasok/kulso/688769) – Brazil · remote · **76**
 - [HR Business Partner (HRBP) (1 year limited term)](https://haszno.com/hu/allasok/kulso/630780) – Brazil · remote · **78**
 
 ## ALTAS NETWORKS &amp; TELECOM LTDA (1)
@@ -515,9 +515,9 @@ Haszno Score: **73**/100
 
 ## FullStack (2)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
-- [Forward Deployed Engineer (TypeScript + AI) - Remote - Latin America](https://haszno.com/hu/allasok/kulso/743116) – Manaus, Amazonas, Brazil · remote · **73**
+- [Forward Deployed Engineer (TypeScript + AI) - Remote - Latin America](https://haszno.com/hu/allasok/kulso/743116) – Manaus, Amazonas, Brazil · remote · **71**
 - [Forward Deployed Engineer (TypeScript + AI) - Remote - Latin America](https://haszno.com/hu/allasok/kulso/680692) – Belo Horizonte, Minas Gerais, Brazil · remote · **71**
 
 ## GAUSSFLEET S.A. (1)
@@ -935,12 +935,11 @@ Haszno Score: **70**/100
 
 - [Senior Full Stack Software Engineer (Brazil)](https://haszno.com/hu/allasok/kulso/836338) – Brazil · **70** · 🆕
 
-## Perform (2)
+## Perform (1)
 
-Haszno Score: **68**/100
+Haszno Score: **71**/100
 
 - [AI/ML Engineer](https://haszno.com/hu/allasok/kulso/639774) – São Paulo, Brazil · remote · **71**
-- [AI/ML Engineer](https://haszno.com/hu/allasok/kulso/585434) – São Paulo, Brazil · remote · **64**
 
 ## PERSEUS TECNOLOGIA DA INFORMACAO S.A. (1)
 
@@ -1167,9 +1166,9 @@ Haszno Score: **65**/100
 
 ## TRM Labs (2)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
-- [Senior Software Engineer, AI Engineer (Brazil)](https://haszno.com/hu/allasok/kulso/707609) – São Paulo, Brazil · **78**
+- [Senior Software Engineer, AI Engineer (Brazil)](https://haszno.com/hu/allasok/kulso/707609) – São Paulo, Brazil · **76**
 - [Software Engineer, Marketing AI &amp; Automation](https://haszno.com/hu/allasok/kulso/659227) – São Paulo, Brazil · **69**
 
 ## Truelogic (2)

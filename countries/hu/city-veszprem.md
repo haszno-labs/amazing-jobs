@@ -193,7 +193,7 @@ Haszno Score: **74**/100
 
 - [Project Buyer](https://haszno.com/hu/allasok/kulso/735381) – Veszprém · **75**
 - [Projekt logisztikus (Supply Chain PTM)](https://haszno.com/hu/allasok/kulso/706653) – Veszprém · **75**
-- [Projekt logisztikus (Supply Chain PTM)](https://haszno.com/hu/allasok/kulso/706652) – Veszprém · **75**
+- [Projekt logisztikus (Supply Chain PTM)](https://haszno.com/hu/allasok/kulso/706652) – Veszprém · **73**
 - [Tesztmérnök](https://haszno.com/hu/allasok/kulso/706648) – Veszprém · **75**
 - [Project Launch Manager](https://haszno.com/hu/allasok/kulso/702950) – Veszprém · **73**
 - [VIE Finance Controller](https://haszno.com/hu/allasok/kulso/635304) – Veszprém · **71**

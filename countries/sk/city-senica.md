@@ -55,9 +55,9 @@ Haszno Score: **63**/100
 
 ## FaxCopy a.s. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **77**/100
 
-- [Odborný predajca / Zástupca vedúceho predajne (ž/m)](https://haszno.com/hu/allasok/kulso/585417) – Senica · **81**
+- [Odborný predajca / Zástupca vedúceho predajne (ž/m)](https://haszno.com/hu/allasok/kulso/585417) – Senica · **77**
 
 ## HÍLEK a spol. a.s. Senica (2)
 
@@ -102,9 +102,9 @@ Haszno Score: **73**/100
 
 ## MAML trade s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **75**/100
 
-- [Obsluha čerpacej stanice Slovnaft Senica](https://haszno.com/hu/allasok/kulso/582050) – Senica · **79**
+- [Obsluha čerpacej stanice Slovnaft Senica](https://haszno.com/hu/allasok/kulso/582050) – Senica · **75**
 
 ## MARRS, s.r.o. (1)
 
@@ -134,9 +134,9 @@ Haszno Score: **74**/100
 
 ## Travelon, s. r. o. (1)
 
-Haszno Score: **64**/100
+Haszno Score: **60**/100
 
-- [Mechanik autobusov (BUS)](https://haszno.com/hu/allasok/kulso/585609) – Senica · **64**
+- [Mechanik autobusov (BUS)](https://haszno.com/hu/allasok/kulso/585609) – Senica · **60**
 
 ## UNIEKO s.r.o. (1)
 
@@ -149,7 +149,7 @@ Haszno Score: **74**/100
 Haszno Score: **84**/100
 
 - [Inžinier vstupnej kvality](https://haszno.com/hu/allasok/kulso/806077) – Senica · **86**
-- [Fire Safety Specialist](https://haszno.com/hu/allasok/kulso/694344) – Senica · **81**
+- [Fire Safety Specialist](https://haszno.com/hu/allasok/kulso/694344) – Senica · **79**
 - [Group Heat Pump Coordinator for Supply Chain](https://haszno.com/hu/allasok/kulso/608903) – Senica · **88**
 - [Skladník, navážač](https://haszno.com/hu/allasok/kulso/582027) – Senica · **81**
 - [Group Supplier Quality Engineer](https://haszno.com/hu/allasok/kulso/566391) – Senica · **85**

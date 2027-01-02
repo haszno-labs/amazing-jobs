@@ -1,6 +1,6 @@
 # Myjava · Slovakia – Szlovákia
 
-26 open jobs · 18 companies · Haszno Score 72/100
+26 open jobs · 18 companies · Haszno Score 71/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -31,10 +31,10 @@ Haszno Score: **59**/100
 
 ## Kaufland Slovenská republika v.o.s. (2)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
 - [Pracovník prevádzky na skrátený úväzok (m/ž) - obchodný dom v Myjave](https://haszno.com/hu/allasok/kulso/545394) – Myjava · **69**
-- [Pracovník prevádzky (m/ž) - obchodný dom v Myjave](https://haszno.com/hu/allasok/kulso/545380) – Myjava · **73**
+- [Pracovník prevádzky (m/ž) - obchodný dom v Myjave](https://haszno.com/hu/allasok/kulso/545380) – Myjava · **69**
 
 ## LAMA SK a. s. (1)
 
@@ -44,10 +44,10 @@ Haszno Score: **62**/100
 
 ## Lekárne Dr.Max (2)
 
-Haszno Score: **73**/100
+Haszno Score: **69**/100
 
-- [Farmaceut/ka - Myjava](https://haszno.com/hu/allasok/kulso/585473) – Myjava · **73**
-- [Zodpovedný/á farmaceut/ka - Myjava](https://haszno.com/hu/allasok/kulso/585471) – Myjava · **73**
+- [Farmaceut/ka - Myjava](https://haszno.com/hu/allasok/kulso/585473) – Myjava · **69**
+- [Zodpovedný/á farmaceut/ka - Myjava](https://haszno.com/hu/allasok/kulso/585471) – Myjava · **69**
 
 ## ML Produktion s.r.o. (1)
 

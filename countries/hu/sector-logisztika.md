@@ -1,6 +1,6 @@
 # Logistics – Logisztika · Hungary – Magyarország
 
-365 open jobs · 231 companies · Haszno Score 78/100 · 🆕 14 new in 24 h
+364 open jobs · 230 companies · Haszno Score 78/100 · 🆕 14 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -97,9 +97,9 @@ Haszno Score: **75**/100
 
 ## Arrow Electronics (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Forklift Driver](https://haszno.com/hu/allasok/kulso/723945) – Budapest · **73**
+- [Forklift Driver](https://haszno.com/hu/allasok/kulso/723945) – Budapest · **71**
 
 ## autamarocchi (1)
 
@@ -184,9 +184,9 @@ Haszno Score: **72**/100
 
 ## Bonafarm Csoport (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Anyagmozgató](https://haszno.com/hu/allasok/kulso/740924) – Szeged · **77**
+- [Anyagmozgató](https://haszno.com/hu/allasok/kulso/740924) – Szeged · **75**
 
 ## Bosch (13)
 
@@ -246,9 +246,9 @@ Haszno Score: **83**/100
 
 ## CATL Debrecen (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Warehouse cost management technician](https://haszno.com/hu/allasok/kulso/708150) – Debrecen · **73**
+- [Warehouse cost management technician](https://haszno.com/hu/allasok/kulso/708150) – Debrecen · **71**
 
 ## CEVA Logistics (3)
 
@@ -361,9 +361,9 @@ Haszno Score: **74**/100
 
 ## DS Smith (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Üzemi targoncás](https://haszno.com/hu/allasok/kulso/708713) – Győr · **80**
+- [Üzemi targoncás](https://haszno.com/hu/allasok/kulso/708713) – Győr · **78**
 
 ## Ds Smith Packaging Hungary Kft. (1)
 
@@ -528,9 +528,9 @@ Haszno Score: **80**/100
 
 ## Givaudan (2)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
-- [Raktáros](https://haszno.com/hu/allasok/kulso/702959) – Makó · **77**
+- [Raktáros](https://haszno.com/hu/allasok/kulso/702959) – Makó · **75**
 - [IM&amp;S R&amp;F Operational Buyer (German-Speaking)](https://haszno.com/hu/allasok/kulso/658072) – Budapest · **71**
 
 ## Global Meat Kft. (1)
@@ -717,12 +717,6 @@ Haszno Score: **69**/100
 Haszno Score: **72**/100
 
 - [Futár - Gödöllő](https://haszno.com/hu/allasok/kulso/750255) – Gödöllő · **72**
-
-## Kifli.hu (1)
-
-Haszno Score: **59**/100
-
-- [Supply Chain Intern](https://haszno.com/hu/allasok/kulso/624983) – Budapest · **59**
 
 ## knuspr (1)
 
@@ -915,7 +909,7 @@ Haszno Score: **79**/100
 - [Beszerzési gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/813679) – Miskolc · **85**
 - [Árufeltöltő - diákmunka](https://haszno.com/hu/allasok/kulso/769775) – Kecskemét · **85**
 - [Árufeltöltő](https://haszno.com/hu/allasok/kulso/753830) – Kecskemét · **77**
-- [Logisztikai adminisztrációs gyakornok – Budapest I.](https://haszno.com/hu/allasok/kulso/709960) – Budapest I. kerület · **88**
+- [Logisztikai adminisztrációs gyakornok – Budapest I.](https://haszno.com/hu/allasok/kulso/709960) – Budapest I. kerület · **86**
 - [Árufeltöltő](https://haszno.com/hu/allasok/kulso/632460) – Budapest XVII. · **80**
 - [Procurement gyakornok](https://haszno.com/hu/allasok/kulso/577479) – Budapest IX. · **82**
 - [Áruszállító segéd](https://haszno.com/hu/allasok/kulso/575466) – Budapest XIII. · **80**
@@ -964,7 +958,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **83**/100
 
-- [Supply Chain Intern](https://haszno.com/hu/allasok/kulso/707615) – Szigetszentmiklós · **90**
+- [Supply Chain Intern](https://haszno.com/hu/allasok/kulso/707615) – Szigetszentmiklós · **87**
 - [Diákmunka - FLEET &amp; MOBILITY INTERN](https://haszno.com/hu/allasok/kulso/678527) – Debrecen · **78**
 - [Diákmunka - Légi szállítmányozási gyakornok](https://haszno.com/hu/allasok/kulso/669337) – Gyál · **78**
 - [Diákmunka - Logistics Intern](https://haszno.com/hu/allasok/kulso/650742) – Szigetszentmiklós · **78**
@@ -1411,11 +1405,11 @@ Haszno Score: **86**/100
 
 ## Valeo (3)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Project Buyer](https://haszno.com/hu/allasok/kulso/735381) – Veszprém · **75**
 - [Projekt logisztikus (Supply Chain PTM)](https://haszno.com/hu/allasok/kulso/706653) – Veszprém · **75**
-- [Projekt logisztikus (Supply Chain PTM)](https://haszno.com/hu/allasok/kulso/706652) – Veszprém · **75**
+- [Projekt logisztikus (Supply Chain PTM)](https://haszno.com/hu/allasok/kulso/706652) – Veszprém · **73**
 
 ## Varda Garden Kereskedelmi és Szolgáltató Kft. (1)
 
@@ -1462,7 +1456,7 @@ Haszno Score: **69**/100
 
 ## WHC Diák Iskolaszövetkezet (10)
 
-Haszno Score: **88**/100
+Haszno Score: **87**/100
 
 - [Raktári kisegítő diákmunka (WHC024174)](https://haszno.com/hu/allasok/kulso/821254) – Zalaegerszeg · **90**
 - [Áruösszekészítő (WHC024053)](https://haszno.com/hu/allasok/kulso/821250) – Debrecen · **92**
@@ -1471,7 +1465,7 @@ Haszno Score: **88**/100
 - [Kasszás/áruösszekészítő diákmunka a győri Tescoban! (WHC024106)](https://haszno.com/hu/allasok/kulso/821241) – Győr · **90**
 - [Eger árufeltöltő diákmunka (WHC024098)](https://haszno.com/hu/allasok/kulso/814971) – Eger · **90**
 - [Pénztáros, árufeltöltő (WHC021432)](https://haszno.com/hu/allasok/kulso/814964) – Szombathely · **90**
-- [Pakoló diákmunka Győrben! (WHC02140)](https://haszno.com/hu/allasok/kulso/812685) – Győr · **83**
+- [Pakoló diákmunka Győrben! (WHC02140)](https://haszno.com/hu/allasok/kulso/812685) – Győr · **79**
 - [Pénztáros, árufeltöltő (WHC023971)](https://haszno.com/hu/allasok/kulso/811586) – Sopron · **85**
 - [Adminisztrációs logisztikai gyakornok (WHC023966)](https://haszno.com/hu/allasok/kulso/686436) – Budapest · **75**
 

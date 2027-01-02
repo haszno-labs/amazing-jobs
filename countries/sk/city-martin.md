@@ -52,9 +52,9 @@ Haszno Score: **71**/100
 
 ## Café Strojár, s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **76**/100
 
-- [Čašníci/baristi](https://haszno.com/hu/allasok/kulso/544609) – Námestie Svetozára Hurbana Vajanského, Martin · **79**
+- [Čašníci/baristi](https://haszno.com/hu/allasok/kulso/544609) – Námestie Svetozára Hurbana Vajanského, Martin · **76**
 
 ## Centrum sociálnych služieb Ľadoveň (1)
 
@@ -152,9 +152,9 @@ Haszno Score: **78**/100
 
 ## J.M.MARTIN, spol. s r.o. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **62**/100
 
-- [Ekonomicko-administratívny pracovník](https://haszno.com/hu/allasok/kulso/566423) – Kollárova, Martin · **66**
+- [Ekonomicko-administratívny pracovník](https://haszno.com/hu/allasok/kulso/566423) – Kollárova, Martin · **62**
 
 ## KŘÍŽ DENTAL CLINIC, s.r.o. (1)
 
@@ -188,9 +188,9 @@ Haszno Score: **73**/100
 
 ## M-TEC, s.r.o. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [Servisný technik / servisná technička – Zámočník/ Zámočníčka -](https://haszno.com/hu/allasok/kulso/544613) – Langsfeldova 1, Martin · **75**
+- [Servisný technik / servisná technička – Zámočník/ Zámočníčka -](https://haszno.com/hu/allasok/kulso/544613) – Langsfeldova 1, Martin · **72**
 
 ## MAN Components s.r.o. (1)
 
@@ -250,9 +250,9 @@ Haszno Score: **69**/100
 
 ## ProAct People Slovensko, s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **73**/100
 
-- [Operátor/ka výroby - plasty, montáž](https://haszno.com/hu/allasok/kulso/585789) – Martin · **77**
+- [Operátor/ka výroby - plasty, montáž](https://haszno.com/hu/allasok/kulso/585789) – Martin · **73**
 
 ## PROPLUSCO spol. s r. o. (4)
 

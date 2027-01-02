@@ -335,10 +335,10 @@ Haszno Score: **78**/100
 
 ## Eaton (3)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Plant Finance Leader](https://haszno.com/hu/allasok/kulso/754792) – Győr · **80**
-- [HR Services Payroll Analyst - French speaker](https://haszno.com/hu/allasok/kulso/747372) – Budapest · **75**
+- [HR Services Payroll Analyst - French speaker](https://haszno.com/hu/allasok/kulso/747372) – Budapest · **73**
 - [EMEA Projects Document Controller](https://haszno.com/hu/allasok/kulso/708144) – Budapest · **73**
 
 ## Eatrend Kft. (1)
@@ -434,9 +434,9 @@ Haszno Score: **76**/100
 
 ## Finalta by McKinsey (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Associate Analyst - Finalta Banking](https://haszno.com/hu/allasok/kulso/702958) – Budapest · **68**
+- [Associate Analyst - Finalta Banking](https://haszno.com/hu/allasok/kulso/702958) – Budapest · **66**
 
 ## Finance And More Kft. (1)
 
@@ -465,10 +465,10 @@ Haszno Score: **83**/100
 
 ## Ford Magyarország (2)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
 - [Aftersales Finance Analyst](https://haszno.com/hu/allasok/kulso/820440) – Szentendre · **84** · 🆕
-- [Finance Analyst - France](https://haszno.com/hu/allasok/kulso/749098) – Szentendre · **79**
+- [Finance Analyst - France](https://haszno.com/hu/allasok/kulso/749098) – Szentendre · **77**
 
 ## Ford Petrányi (1)
 
@@ -526,9 +526,9 @@ Haszno Score: **70**/100
 
 ## Gentherm (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [ACCOUNTANT](https://haszno.com/hu/allasok/kulso/753146) – Pilisszentiván · **70**
+- [ACCOUNTANT](https://haszno.com/hu/allasok/kulso/753146) – Pilisszentiván · **68**
 
 ## Gr Ka Financial Kft. (2)
 
@@ -701,9 +701,9 @@ Haszno Score: **78**/100
 
 ## KOSTAL Global Business Services Center (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Global Compensation &amp; Benefits Specialist](https://haszno.com/hu/allasok/kulso/760250) – Budapest · **73**
+- [Global Compensation &amp; Benefits Specialist](https://haszno.com/hu/allasok/kulso/760250) – Budapest · **71**
 
 ## KOSTAL Group (2)
 
@@ -874,11 +874,11 @@ Haszno Score: **83**/100
 
 ## Mind-Diák Iskolaszövetkezet (16)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
-- [Könyvelő gyakornok – Budapest](https://haszno.com/hu/allasok/kulso/709970) – Budapest · **88**
-- [Sustainable Investing Research and Analytics Intern – Budapest XIII.](https://haszno.com/hu/allasok/kulso/709963) – Budapest XIII. kerület · **90**
-- [Üzleti kontrolling gyakornok – Budapest I.](https://haszno.com/hu/allasok/kulso/709958) – Budapest I. kerület · **88**
+- [Könyvelő gyakornok – Budapest](https://haszno.com/hu/allasok/kulso/709970) – Budapest · **86**
+- [Sustainable Investing Research and Analytics Intern – Budapest XIII.](https://haszno.com/hu/allasok/kulso/709963) – Budapest XIII. kerület · **88**
+- [Üzleti kontrolling gyakornok – Budapest I.](https://haszno.com/hu/allasok/kulso/709958) – Budapest I. kerület · **86**
 - [Transzferár gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/678691) – Hungary · **70**
 - [Pénzügyi adminisztátor - diákmunka](https://haszno.com/hu/allasok/kulso/678524) – Kisber · **78**
 - [Könyvelő gyakornok](https://haszno.com/hu/allasok/kulso/670536) – Budapest · **80**
@@ -914,12 +914,12 @@ Haszno Score: **78**/100
 
 ## MOL Group (6)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [CES Szenior kontrolling szakértő](https://haszno.com/hu/allasok/kulso/829779) – Budapest · **84**
 - [Finance Business Partner (Controlling expert)](https://haszno.com/hu/allasok/kulso/748522) – Budapest · **75**
-- [International Mobility Data and Finance Specialist](https://haszno.com/hu/allasok/kulso/744885) – Budapest · **79**
-- [Finance Business Partner](https://haszno.com/hu/allasok/kulso/735373) – Budapest · **75**
+- [International Mobility Data and Finance Specialist](https://haszno.com/hu/allasok/kulso/744885) – Budapest · **77**
+- [Finance Business Partner](https://haszno.com/hu/allasok/kulso/735373) – Budapest · **73**
 - [Personal Assistant to Group DS Asset and Investment Management VP](https://haszno.com/hu/allasok/kulso/734134) – Budapest · **77**
 - [Banki könyvelő munkatárs](https://haszno.com/hu/allasok/kulso/663951) – Budapest · **75**
 
@@ -973,9 +973,9 @@ Haszno Score: **79**/100
 
 ## Nemzeti Kommunikációs Hivatal (1)
 
-Haszno Score: **85**/100
+Haszno Score: **83**/100
 
-- [Számviteli referens](https://haszno.com/hu/allasok/kulso/716448) – Budapest · **85**
+- [Számviteli referens](https://haszno.com/hu/allasok/kulso/716448) – Budapest · **83**
 
 ## Norsk Hydro (1)
 
@@ -1071,9 +1071,9 @@ Haszno Score: **81**/100
 
 ## Processhunt Kft. (1)
 
-Haszno Score: **86**/100
+Haszno Score: **84**/100
 
-- [Kontroller](https://haszno.com/hu/allasok/kulso/698106) – Budapest · **86**
+- [Kontroller](https://haszno.com/hu/allasok/kulso/698106) – Budapest · **84**
 
 ## Prodiák Iskolaszövetkezet (1)
 
@@ -1152,9 +1152,9 @@ Haszno Score: **73**/100
 
 ## Sanofi (1)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
-- [Controlling Operations CF Senior Financial Analyst](https://haszno.com/hu/allasok/kulso/740925) – Budapest · **79**
+- [Controlling Operations CF Senior Financial Analyst](https://haszno.com/hu/allasok/kulso/740925) – Budapest · **77**
 
 ## SAP (3)
 
@@ -1179,9 +1179,9 @@ Haszno Score: **90**/100
 
 ## Shapr3D (2)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
-- [Finance Manager – Accounting, Statutory &amp; Consolidated Reporting](https://haszno.com/hu/allasok/kulso/735382) – Budapest · **72**
+- [Finance Manager – Accounting, Statutory &amp; Consolidated Reporting](https://haszno.com/hu/allasok/kulso/735382) – Budapest · **70**
 - [Finance Manager – Accounting, Statutory &amp; Consolidated Reporting](https://haszno.com/hu/allasok/kulso/221814) – Budapest, Hungary · **85**
 
 ## Sherry Tavasz Kft. (1)
@@ -1250,9 +1250,9 @@ Haszno Score: **68**/100
 
 ## Tesco Magyarország (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Czech or Slovak Speaking Mall Finance Associate](https://haszno.com/hu/allasok/kulso/749095) – Budapest · remote · **73**
+- [Czech or Slovak Speaking Mall Finance Associate](https://haszno.com/hu/allasok/kulso/749095) – Budapest · remote · **71**
 
 ## TESCO STORES SR, a.s. (3)
 

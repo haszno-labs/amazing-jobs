@@ -62,9 +62,9 @@ Haszno Score: **82**/100
 
 ## Schwarzwasser Medica, s.r.o. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
-- [Zdravotná sestra vo všeobecnej ambulancii](https://haszno.com/hu/allasok/kulso/544606) – Bernolákovo · **77**
+- [Zdravotná sestra vo všeobecnej ambulancii](https://haszno.com/hu/allasok/kulso/544606) – Bernolákovo · **74**
 
 ## SEW-EURODRIVE SK s.r.o. (2)
 

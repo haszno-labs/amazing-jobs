@@ -1,10 +1,10 @@
 # India
 
-347 open jobs · 234 companies · Haszno Score 72/100 · 🆕 29 new in 24 h
+346 open jobs · 233 companies · Haszno Score 72/100 · 🆕 28 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (29)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (28)
 
 - [Temporary Accounts Payable Executive](https://haszno.com/hu/allasok/kulso/836240) – adm Group – India · **75** · 🆕
 - [L1 Customer Support Specialist- Night shift (EMEA and US hours)](https://haszno.com/hu/allasok/kulso/836272) – Freightos – India · **75** · 🆕
@@ -34,7 +34,6 @@
 - [QC/Sr Investigator](https://haszno.com/hu/allasok/kulso/822672) – Matrix Global – India · **77** · 🆕
 - [Systems Engineer (Remote - Contractor)](https://haszno.com/hu/allasok/kulso/822688) – Masabi Jobs – India · **70** · 🆕
 - [SDE3 - Quality (Enterprise Products)](https://haszno.com/hu/allasok/kulso/822717) – Sun King – India · **73** · 🆕
-- [Sr. AI &amp; Automation Developer](https://haszno.com/hu/allasok/kulso/818341) – GRUNDFOS – Chennai, Tamil Nadu, India · **78** · 🆕
 
 ## A10 Networks (2)
 
@@ -322,9 +321,9 @@ Haszno Score: **73**/100
 
 ## CoinDCX (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Senior Manager - Data Privacy &amp; Protection](https://haszno.com/hu/allasok/kulso/715333) – Bengaluru, Karnataka, India · **68**
+- [Senior Manager - Data Privacy &amp; Protection](https://haszno.com/hu/allasok/kulso/715333) – Bengaluru, Karnataka, India · **66**
 
 ## Concentrix (1)
 
@@ -528,16 +527,16 @@ Haszno Score: **75**/100
 
 ## EXL (10)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
 - [Cat Modeler](https://haszno.com/hu/allasok/kulso/781548) – Gurugram, Haryana, India · **71**
 - [Associate - Business Analyst-Application Development-Backend Development](https://haszno.com/hu/allasok/kulso/773653) – Noida, Uttar Pradesh, India · **74**
-- [4400294-Executives](https://haszno.com/hu/allasok/kulso/760807) – Pune Division, Maharashtra, India · **65**
+- [4400294-Executives](https://haszno.com/hu/allasok/kulso/760807) – Pune Division, Maharashtra, India · **63**
 - [Java Full Stack Developer](https://haszno.com/hu/allasok/kulso/760802) – Bengaluru, Karnataka, India · **62**
 - [Assistant Manager](https://haszno.com/hu/allasok/kulso/757694) – India · **70**
 - [Application Engineer](https://haszno.com/hu/allasok/kulso/753717) – Bengaluru, Karnataka, India · **66**
 - [Agentic/AI engineers with Claude/code/LLM skills1](https://haszno.com/hu/allasok/kulso/737577) – Noida, Uttar Pradesh, India · **76**
-- [Associate - LCNC Engineer](https://haszno.com/hu/allasok/kulso/735212) – Noida, Uttar Pradesh, India · **69**
+- [Associate - LCNC Engineer](https://haszno.com/hu/allasok/kulso/735212) – Noida, Uttar Pradesh, India · **67**
 - [3628804-Executives](https://haszno.com/hu/allasok/kulso/715328) – Kochi, Kerala, India · **67**
 - [1984776-Manager](https://haszno.com/hu/allasok/kulso/685109) – Gurugram, Haryana, India · **65**
 
@@ -650,7 +649,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **78**/100
 
-- [Sr. AI &amp; Automation Developer](https://haszno.com/hu/allasok/kulso/818341) – Chennai, Tamil Nadu, India · **78** · 🆕
+- [Sr. AI &amp; Automation Developer](https://haszno.com/hu/allasok/kulso/818341) – Chennai, Tamil Nadu, India · **78**
 
 ## Gusti Leder GmbH (1)
 
@@ -931,12 +930,6 @@ Haszno Score: **73**/100
 Haszno Score: **68**/100
 
 - [Customer Care Tech Analyst](https://haszno.com/hu/allasok/kulso/626819) – India · **68**
-
-## Morgan Stanley (1)
-
-Haszno Score: **68**/100
-
-- [Senior Software Engineer (GenAI) - Parametric](https://haszno.com/hu/allasok/kulso/536147) – Mumbai, Maharashtra, India · remote · **68**
 
 ## MSD (1)
 

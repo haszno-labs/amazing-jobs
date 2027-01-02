@@ -1,6 +1,6 @@
 # Trenčín · Slovakia – Szlovákia
 
-150 open jobs · 97 companies · Haszno Score 72/100
+150 open jobs · 97 companies · Haszno Score 71/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -43,11 +43,11 @@ Haszno Score: **73**/100
 
 ## BILLA s.r.o. (3)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Obchodný pracovník (ž/m) - Trenčín, Vinohrady](https://haszno.com/hu/allasok/kulso/592701) – Trenčín · **70**
 - [Obchodný pracovník (ž/m) - skrátený úväzok (práca počas víkendov) - Trenčín](https://haszno.com/hu/allasok/kulso/592196) – Trenčín · **70**
-- [Brigádnik (ž/m)- Trenčín, Vinohrady - práca vhodná pre študenta](https://haszno.com/hu/allasok/kulso/585530) – Trenčín · **79**
+- [Brigádnik (ž/m)- Trenčín, Vinohrady - práca vhodná pre študenta](https://haszno.com/hu/allasok/kulso/585530) – Trenčín · **75**
 
 ## BizLink System Integration Solutions s.r.o. (1)
 
@@ -462,9 +462,9 @@ Haszno Score: **77**/100
 
 ## Správa ciest Trenčianskeho samosprávneho kraja (1)
 
-Haszno Score: **68**/100
+Haszno Score: **64**/100
 
-- [Účtovník/Účtovníčka v príspevkovej organizácii](https://haszno.com/hu/allasok/kulso/585639) – Brnianska 3, Zlatovce, Trenčín · **68**
+- [Účtovník/Účtovníčka v príspevkovej organizácii](https://haszno.com/hu/allasok/kulso/585639) – Brnianska 3, Zlatovce, Trenčín · **64**
 
 ## Stabar SPOL sk s.r.o. (1)
 
@@ -530,9 +530,9 @@ Haszno Score: **71**/100
 
 ## TRYES, a.s. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **68**/100
 
-- [Pracovníčka upratovacieho servisu](https://haszno.com/hu/allasok/kulso/585756) – Trenčín · **72**
+- [Pracovníčka upratovacieho servisu](https://haszno.com/hu/allasok/kulso/585756) – Trenčín · **68**
 
 ## TSC Slovakia s. r. o. (1)
 

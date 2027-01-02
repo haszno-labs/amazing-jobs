@@ -1,6 +1,6 @@
 # Debrecen · Hungary – Magyarország
 
-120 open jobs · 80 companies · Haszno Score 76/100 · 🆕 11 new in 24 h
+119 open jobs · 80 companies · Haszno Score 77/100 · 🆕 11 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -85,13 +85,12 @@ Haszno Score: **80**/100
 - [Reworker](https://haszno.com/hu/allasok/kulso/820435) – Debrecen · **80** · 🆕
 - [Car mechanic](https://haszno.com/hu/allasok/kulso/783365) – Debrecen · **80**
 
-## CATL Debrecen (3)
+## CATL Debrecen (2)
 
-Haszno Score: **70**/100
+Haszno Score: **71**/100
 
-- [Warehouse cost management technician](https://haszno.com/hu/allasok/kulso/708150) – Debrecen · **73**
+- [Warehouse cost management technician](https://haszno.com/hu/allasok/kulso/708150) – Debrecen · **71**
 - [Laboratory Test Technician](https://haszno.com/hu/allasok/kulso/688919) – Debrecen · **71**
-- [Logistics Trainer](https://haszno.com/hu/allasok/kulso/624988) – Debrecen · **66**
 
 ## CEE Chamber (2)
 
@@ -456,7 +455,7 @@ Haszno Score: **78**/100
 Haszno Score: **76**/100
 
 - [Folyamattechnikus](https://haszno.com/hu/allasok/kulso/708711) – Debrecen · **79**
-- [PMT Intern](https://haszno.com/hu/allasok/kulso/698105) – Debrecen · **75**
+- [PMT Intern](https://haszno.com/hu/allasok/kulso/698105) – Debrecen · **73**
 - [Villamos karbantartó - Karbantartás területen](https://haszno.com/hu/allasok/kulso/696504) – Debrecen · **75**
 - [Business Controlling Professional](https://haszno.com/hu/allasok/kulso/654666) – Debrecen · **75**
 

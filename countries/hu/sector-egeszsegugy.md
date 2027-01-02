@@ -392,9 +392,9 @@ Haszno Score: **75**/100
 
 ## Mozgássérültek Budapesti Egyesülete / Budapest Association of People with Disabilities (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Felnőtt SZAKÁPOLÓ / ÁPOLÓ](https://haszno.com/hu/allasok/kulso/710611) – Budapest · **80**
+- [Felnőtt SZAKÁPOLÓ / ÁPOLÓ](https://haszno.com/hu/allasok/kulso/710611) – Budapest · **78**
 
 ## Nagyatadi Kórház (2)
 

@@ -116,7 +116,7 @@ Haszno Score: **83**/100
 
 ## Bjak (12)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822718) – Philippines · **80** · 🆕
 - [Product Lead - AI Investing](https://haszno.com/hu/allasok/kulso/822679) – Philippines · **80** · 🆕
@@ -125,7 +125,7 @@ Haszno Score: **77**/100
 - [Lead Software Engineer](https://haszno.com/hu/allasok/kulso/822589) – Philippines · **80** · 🆕
 - [Technical Product Lead - AI Investing](https://haszno.com/hu/allasok/kulso/822572) – Philippines · **80** · 🆕
 - [Product Manager - AI Finance](https://haszno.com/hu/allasok/kulso/822540) – Philippines · **80** · 🆕
-- [Lead Engineer (Philippines)](https://haszno.com/hu/allasok/kulso/688764) – Philippines · remote · **71**
+- [Lead Engineer (Philippines)](https://haszno.com/hu/allasok/kulso/688764) – Philippines · remote · **69**
 - [Mobile Engineer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/684016) – Philippines · remote · **69**
 - [Engineering Manager](https://haszno.com/hu/allasok/kulso/631252) – Philippines · **73**
 - [Lead Engineer - AI-Native Email App](https://haszno.com/hu/allasok/kulso/631222) – Philippines · **73**

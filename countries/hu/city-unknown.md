@@ -436,9 +436,9 @@ Haszno Score: **71**/100
 
 ## ClickUp (1)
 
-Haszno Score: **67**/100
+Haszno Score: **65**/100
 
-- [Staff Frontend Engineer](https://haszno.com/hu/allasok/kulso/757448) – Hungary · **67**
+- [Staff Frontend Engineer](https://haszno.com/hu/allasok/kulso/757448) – Hungary · **65**
 
 ## Coface (2)
 
@@ -482,9 +482,9 @@ Haszno Score: **75**/100
 
 ## Concentrix (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [100% Home office - Német nyelvű ügyfélszolgálati és értékesítési munkatárs (m/w/d)](https://haszno.com/hu/allasok/kulso/754765) – Hungary · **76**
+- [100% Home office - Német nyelvű ügyfélszolgálati és értékesítési munkatárs (m/w/d)](https://haszno.com/hu/allasok/kulso/754765) – Hungary · **74**
 
 ## Coplanet AG (1)
 
@@ -1134,12 +1134,6 @@ Haszno Score: **75**/100
 Haszno Score: **71**/100
 
 - [Full Stack Software Engineer](https://haszno.com/hu/allasok/kulso/189291) – Hungary · remote · **71**
-
-## Knauf (1)
-
-Haszno Score: **71**/100
-
-- [Application Engineer (Building Systems)](https://haszno.com/hu/allasok/kulso/2284) – Hungary · remote · **71**
 
 ## Komandor Lux Kereskedelmi és Szolgáltató Kft. (1)
 
@@ -1909,10 +1903,10 @@ Haszno Score: **61**/100
 
 ## SME Careers (2)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
 - [Hungarian Team Lead](https://haszno.com/hu/allasok/kulso/264396) – Hungary · remote · **77**
-- [Hungarian Language Expert](https://haszno.com/hu/allasok/kulso/264034) – Hungary · remote · **77**
+- [Hungarian Language Expert](https://haszno.com/hu/allasok/kulso/264034) – Hungary · remote · **73**
 
 ## Sobi (1)
 
@@ -1949,13 +1943,6 @@ Haszno Score: **65**/100
 Haszno Score: **73**/100
 
 - [Sales Development Representative (SDR)](https://haszno.com/hu/allasok/kulso/786269) – Hungary · remote · **73**
-
-## St Trinity Property Group (2)
-
-Haszno Score: **65**/100
-
-- [Media Products &amp; Monetisation Manager \| Wedded Wonderland &amp; Travel in Wonderland](https://haszno.com/hu/allasok/kulso/624981) – Hungary · remote · **64**
-- [Partnership Delivery Manager, Media &amp; Campaigns \| Wonder Group](https://haszno.com/hu/allasok/kulso/594496) – Hungary · remote · **66**
 
 ## Stanley Black &amp; Decker (1)
 
@@ -2124,9 +2111,9 @@ Haszno Score: **70**/100
 
 ## Thermo Fisher Scientific (2)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
-- [Qualified Person - PV, EU](https://haszno.com/hu/allasok/kulso/696533) – Hungary · **67**
+- [Qualified Person - PV, EU](https://haszno.com/hu/allasok/kulso/696533) – Hungary · **65**
 - [Global Study Manager/Lead - FSP - EMEA](https://haszno.com/hu/allasok/kulso/696508) – Hungary · **69**
 
 ## Third-Party Job Posts (1)
@@ -2209,12 +2196,6 @@ Haszno Score: **79**/100
 Haszno Score: **62**/100
 
 - [Területi képviselő](https://haszno.com/hu/allasok/kulso/499291) – Hungary · **62**
-
-## Utopia Design (1)
-
-Haszno Score: **55**/100
-
-- [HVAC Design Engineer](https://haszno.com/hu/allasok/kulso/624982) – Hungary · **55**
 
 ## Varda Drink Zrt. (1)
 

@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-11,010 open jobs · 7,831 companies · Haszno Score 71/100 · 🆕 489 new in 24 h
+11,010 open jobs · 7,831 companies · Haszno Score 71/100 · 🆕 478 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -895,9 +895,9 @@ Haszno Score: **62**/100
 
 ## Reynolds Brothers, LLP (1)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Farm/Irrigation/Livestock Worker](https://haszno.com/hu/allasok/kulso/739762) – Ashton, ID · **69**
+- [Farm/Irrigation/Livestock Worker](https://haszno.com/hu/allasok/kulso/739762) – Ashton, ID · **67**
 
 ## Reynolds Property Management LLC (1)
 
@@ -1372,9 +1372,9 @@ Haszno Score: **81**/100
 
 ## Riverside Turf LLC (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Farmworker/Laborer](https://haszno.com/hu/allasok/kulso/739770) – Charles City, VA · **77**
+- [Farmworker/Laborer](https://haszno.com/hu/allasok/kulso/739770) – Charles City, VA · **75**
 
 ## RIVERVIEW COMPANIES NORTHEAST (2)
 
@@ -1413,9 +1413,9 @@ Haszno Score: **79**/100
 
 ## RJS Burke Partnership (1)
 
-Haszno Score: **67**/100
+Haszno Score: **64**/100
 
-- [Farmworkers &amp; Laborers, Crop, Nursery, Greenhouse](https://haszno.com/hu/allasok/kulso/699890) – Charleston, MO · **67**
+- [Farmworkers &amp; Laborers, Crop, Nursery, Greenhouse](https://haszno.com/hu/allasok/kulso/699890) – Charleston, MO · **64**
 
 ## RJS Planting Company (1)
 
@@ -2389,9 +2389,9 @@ Haszno Score: **74**/100
 
 ## Ryan Johnson Farms, LLC (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [General Farm/Irrigation/Livestock Worker](https://haszno.com/hu/allasok/kulso/739772) – Hammett, ID · **75**
+- [General Farm/Irrigation/Livestock Worker](https://haszno.com/hu/allasok/kulso/739772) – Hammett, ID · **73**
 
 ## Ryan Kadrmas (1)
 
@@ -3256,9 +3256,9 @@ Haszno Score: **74**/100
 
 ## Schroeder Hop, LLP (1)
 
-Haszno Score: **67**/100
+Haszno Score: **65**/100
 
-- [General Farm/Irrigation Worker](https://haszno.com/hu/allasok/kulso/739774) – Wilder, ID · **67**
+- [General Farm/Irrigation Worker](https://haszno.com/hu/allasok/kulso/739774) – Wilder, ID · **65**
 
 ## Schroeder Land and Cattle (1)
 
@@ -3640,8 +3640,8 @@ Haszno Score: **65**/100
 Haszno Score: **83**/100
 
 - [Senior Revenue Operations Manager](https://haszno.com/hu/allasok/kulso/833590) – United States · remote · **85** · 🆕
-- [Director, Deal Desk](https://haszno.com/hu/allasok/kulso/824319) – United States · remote · **83** · 🆕
-- [Vice President, Solutions Engineering &amp; Growth](https://haszno.com/hu/allasok/kulso/824314) – United States · remote · **81** · 🆕
+- [Director, Deal Desk](https://haszno.com/hu/allasok/kulso/824319) – United States · remote · **83**
+- [Vice President, Solutions Engineering &amp; Growth](https://haszno.com/hu/allasok/kulso/824314) – United States · remote · **81**
 
 ## Sequoia Maintenance Services LLC (1)
 
@@ -3676,9 +3676,9 @@ Haszno Score: **73**/100
 
 ## Service Co-Op Gin Co, Inc. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [Farmworkers &amp; Laborers, Crop, Nursery, Greenhouse](https://haszno.com/hu/allasok/kulso/699877) – Marvell, AR · **75**
+- [Farmworkers &amp; Laborers, Crop, Nursery, Greenhouse](https://haszno.com/hu/allasok/kulso/699877) – Marvell, AR · **72**
 
 ## SESTEK (1)
 
@@ -4747,7 +4747,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **78**/100
 
-- [Sales Development Representative](https://haszno.com/hu/allasok/kulso/824315) – United States · remote · **78** · 🆕
+- [Sales Development Representative](https://haszno.com/hu/allasok/kulso/824315) – United States · remote · **78**
 
 ## Socomec Group (1)
 
@@ -4847,9 +4847,9 @@ Haszno Score: **77**/100
 
 ## Solberg Livestock (1)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
-- [Ag Equipment Operator](https://haszno.com/hu/allasok/kulso/739780) – Westby, MT · **69**
+- [Ag Equipment Operator](https://haszno.com/hu/allasok/kulso/739780) – Westby, MT · **67**
 
 ## Solenis (1)
 
@@ -5682,9 +5682,9 @@ Haszno Score: **63**/100
 
 ## Stanley Isaac (1)
 
-Haszno Score: **67**/100
+Haszno Score: **65**/100
 
-- [General Farm/Irrigation Worker](https://haszno.com/hu/allasok/kulso/739782) – Bruneau, ID · **67**
+- [General Farm/Irrigation Worker](https://haszno.com/hu/allasok/kulso/739782) – Bruneau, ID · **65**
 
 ## Staples (1)
 
@@ -7171,8 +7171,8 @@ Haszno Score: **76**/100
 
 Haszno Score: **72**/100
 
-- [Product Success Manager II (Teamworks Football, Professional, North America)](https://haszno.com/hu/allasok/kulso/824318) – United States · remote · **76** · 🆕
-- [Senior Software Engineer (Applied AI)](https://haszno.com/hu/allasok/kulso/824313) – United States · remote · **80** · 🆕
+- [Product Success Manager II (Teamworks Football, Professional, North America)](https://haszno.com/hu/allasok/kulso/824318) – United States · remote · **76**
+- [Senior Software Engineer (Applied AI)](https://haszno.com/hu/allasok/kulso/824313) – United States · remote · **80**
 - [Senior Customer Success Manager I (Enterprise, North America)](https://haszno.com/hu/allasok/kulso/670318) – United States · remote · **71**
 - [Manager, Engineering (Football)](https://haszno.com/hu/allasok/kulso/670312) – United States · remote · **69**
 - [Head of Product Success (North America, GTM)](https://haszno.com/hu/allasok/kulso/602388) – United States · remote · **71**
@@ -10053,7 +10053,7 @@ Haszno Score: **79**/100
 
 Haszno Score: **71**/100
 
-- [Controller](https://haszno.com/hu/allasok/kulso/824311) – United States · remote · **71** · 🆕
+- [Controller](https://haszno.com/hu/allasok/kulso/824311) – United States · remote · **71**
 
 ## UpGuard (2)
 
@@ -10328,9 +10328,9 @@ Haszno Score: **64**/100
 
 ## Van Deusen Ranch, Inc. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Farm/Irrigation/Livestock Worker](https://haszno.com/hu/allasok/kulso/739754) – Emmett, ID · **75**
+- [Farm/Irrigation/Livestock Worker](https://haszno.com/hu/allasok/kulso/739754) – Emmett, ID · **73**
 
 ## Van Erkel Farms, Inc. (1)
 
@@ -10461,9 +10461,9 @@ Haszno Score: **74**/100
 
 ## Velasquez Farms LLC (1)
 
-Haszno Score: **71**/100
+Haszno Score: **68**/100
 
-- [Farm Laborer](https://haszno.com/hu/allasok/kulso/699880) – Mannington Twp, NJ · **71**
+- [Farm Laborer](https://haszno.com/hu/allasok/kulso/699880) – Mannington Twp, NJ · **68**
 
 ## Velera (2)
 
@@ -10814,9 +10814,9 @@ Haszno Score: **68**/100
 
 ## Vision Enterprises LLC (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Farm and Ranch](https://haszno.com/hu/allasok/kulso/739766) – Miles City, MT · **77**
+- [Farm and Ranch](https://haszno.com/hu/allasok/kulso/739766) – Miles City, MT · **75**
 
 ## Visser Custom Farming, LLC (1)
 
@@ -11088,9 +11088,9 @@ Haszno Score: **68**/100
 
 ## Wabby Farms (1)
 
-Haszno Score: **69**/100
+Haszno Score: **66**/100
 
-- [Agricultural Equipment Operator](https://haszno.com/hu/allasok/kulso/699881) – Wabbaseka, AR · **69**
+- [Agricultural Equipment Operator](https://haszno.com/hu/allasok/kulso/699881) – Wabbaseka, AR · **66**
 
 ## Wabtec (1)
 
@@ -11894,9 +11894,9 @@ Haszno Score: **73**/100
 
 ## Whitewater Farms (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [General Farm Laborer](https://haszno.com/hu/allasok/kulso/739760) – Elfrida, AZ · **71**
+- [General Farm Laborer](https://haszno.com/hu/allasok/kulso/739760) – Elfrida, AZ · **69**
 
 ## Whiting Drier Farms Inc (1)
 
@@ -12099,9 +12099,9 @@ Haszno Score: **67**/100
 
 ## William C. &amp; Gina M. Asay Farms Partnership (1)
 
-Haszno Score: **67**/100
+Haszno Score: **65**/100
 
-- [Farm/Irrigation/Livestock Worker](https://haszno.com/hu/allasok/kulso/739783) – Forsyth, MT · **67**
+- [Farm/Irrigation/Livestock Worker](https://haszno.com/hu/allasok/kulso/739783) – Forsyth, MT · **65**
 
 ## William E. Nichols IV Farms (1)
 

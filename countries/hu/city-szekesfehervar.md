@@ -59,9 +59,9 @@ Haszno Score: **75**/100
 
 ## ASSA ABLOY Group (2)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
-- [Elektronikai műszerész](https://haszno.com/hu/allasok/kulso/696534) – Székesfehérvár · **75**
+- [Elektronikai műszerész](https://haszno.com/hu/allasok/kulso/696534) – Székesfehérvár · **73**
 - [Irodavezető](https://haszno.com/hu/allasok/kulso/658690) – Székesfehérvár · **73**
 
 ## Axial Kft. (1)
@@ -355,9 +355,9 @@ Haszno Score: **76**/100
 
 ## Teya (2)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
-- [Területi Értékesítő - Székesfehérvár](https://haszno.com/hu/allasok/kulso/727289) – Székesfehérvár · **76**
+- [Területi Értékesítő - Székesfehérvár](https://haszno.com/hu/allasok/kulso/727289) – Székesfehérvár · **74**
 - [Területi Értékesítő - Székesfehérvár](https://haszno.com/hu/allasok/kulso/44077) – Székesfehérvár · **86**
 
 ## Teya Hungary Zrt. (1)

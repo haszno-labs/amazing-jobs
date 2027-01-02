@@ -129,8 +129,8 @@ Haszno Score: **75**/100
 - [CEO - AI Stockbroking](https://haszno.com/hu/allasok/kulso/737450) – China · remote · **71**
 - [Business Unit Head - Wealth Management App](https://haszno.com/hu/allasok/kulso/737438) – China · remote · **71**
 - [Business Unit Head - China](https://haszno.com/hu/allasok/kulso/737388) – China · remote · **71**
-- [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/688763) – China · remote · **73**
-- [Talent Acquisition Executive](https://haszno.com/hu/allasok/kulso/688762) – China · remote · **73**
+- [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/688763) – China · remote · **71**
+- [Talent Acquisition Executive](https://haszno.com/hu/allasok/kulso/688762) – China · remote · **71**
 - [Lead Recruiter (Commercial &amp; Corporate Hiring)](https://haszno.com/hu/allasok/kulso/684020) – China · remote · **73**
 - [Mobile Developer](https://haszno.com/hu/allasok/kulso/684017) – China · remote · **69**
 - [Lead Recruiter (Corporate Functions)](https://haszno.com/hu/allasok/kulso/675131) – China · remote · **73**
@@ -160,12 +160,12 @@ Haszno Score: **78**/100
 
 ## CAXA (4)
 
-Haszno Score: **66**/100
+Haszno Score: **64**/100
 
 - [证券事务代表](https://haszno.com/hu/allasok/kulso/747797) – Beijing, China · **67**
-- [HRBP](https://haszno.com/hu/allasok/kulso/703502) – Beijing, China · **65**
-- [区域总监](https://haszno.com/hu/allasok/kulso/703501) – Ningbo, Zhejiang, China · **65**
-- [宁波区域](https://haszno.com/hu/allasok/kulso/703499) – Ningbo, Zhejiang, China · **65**
+- [HRBP](https://haszno.com/hu/allasok/kulso/703502) – Beijing, China · **63**
+- [区域总监](https://haszno.com/hu/allasok/kulso/703501) – Ningbo, Zhejiang, China · **63**
+- [宁波区域](https://haszno.com/hu/allasok/kulso/703499) – Ningbo, Zhejiang, China · **63**
 
 ## CENTRIC SOFTWARE INC (1)
 
@@ -222,11 +222,11 @@ Haszno Score: **80**/100
 
 ## Deloitte (3)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Delivery Analyst / Consultant （GRC） - Cyber - Global Delivery Center - Chongqing](https://haszno.com/hu/allasok/kulso/806635) – Chongqing, China · **78**
-- [Analyst -Business Tax- Chongqing GDC (107540)](https://haszno.com/hu/allasok/kulso/753163) – Chongqing, China · **75**
-- [Analyst （Payroll） - Business Process Solution-GDC -Guangzhou(107296)](https://haszno.com/hu/allasok/kulso/753161) – Guangzhou, Guangdong, China · **73**
+- [Analyst -Business Tax- Chongqing GDC (107540)](https://haszno.com/hu/allasok/kulso/753163) – Chongqing, China · **73**
+- [Analyst （Payroll） - Business Process Solution-GDC -Guangzhou(107296)](https://haszno.com/hu/allasok/kulso/753161) – Guangzhou, Guangdong, China · **71**
 
 ## Ergomed (1)
 
@@ -297,10 +297,10 @@ Haszno Score: **78**/100
 
 ## Qualcomm (2)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [GenAI Software Engineer](https://haszno.com/hu/allasok/kulso/757862) – Beijing, China · **73**
-- [GenAI Software Engineer](https://haszno.com/hu/allasok/kulso/738517) – Shanghai, China · **73**
+- [GenAI Software Engineer](https://haszno.com/hu/allasok/kulso/738517) – Shanghai, China · **71**
 
 ## RMG Talent (1)
 
@@ -341,9 +341,9 @@ Haszno Score: **73**/100
 
 ## Valeo (1)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [Artificial Intelligence Engineer](https://haszno.com/hu/allasok/kulso/744243) – Wuhan, Hubei, China · **74**
+- [Artificial Intelligence Engineer](https://haszno.com/hu/allasok/kulso/744243) – Wuhan, Hubei, China · **72**
 
 ## VT Markets (1)
 
@@ -414,9 +414,9 @@ Haszno Score: **60**/100
 
 ## 联创科技集团 (1)
 
-Haszno Score: **62**/100
+Haszno Score: **60**/100
 
-- [嵌入式软件开发工程师](https://haszno.com/hu/allasok/kulso/753712) – Shanghai, China · **62**
+- [嵌入式软件开发工程师](https://haszno.com/hu/allasok/kulso/753712) – Shanghai, China · **60**
 
 ## 阿尔特 (1)
 

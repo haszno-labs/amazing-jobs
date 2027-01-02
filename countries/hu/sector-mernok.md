@@ -1,6 +1,6 @@
 # Engineering – Mérnöki munka · Hungary – Magyarország
 
-262 open jobs · 178 companies · Haszno Score 77/100 · 🆕 19 new in 24 h
+260 open jobs · 176 companies · Haszno Score 77/100 · 🆕 19 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -214,10 +214,10 @@ Haszno Score: **73**/100
 
 ## Dauch (2)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Lean Industrial Engineer](https://haszno.com/hu/allasok/kulso/778926) – Miskolc · **76**
-- [Metrológiai technikus](https://haszno.com/hu/allasok/kulso/760792) – Miskolc · **75**
+- [Metrológiai technikus](https://haszno.com/hu/allasok/kulso/760792) – Miskolc · **73**
 
 ## De Dietrich Hungary Kft. (1)
 
@@ -347,9 +347,9 @@ Haszno Score: **78**/100
 
 ## Ford Magyarország (1)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
-- [Service Publications Engineer – Ford Alliances (Geely &amp; Renault)](https://haszno.com/hu/allasok/kulso/740326) – Szentendre · **79**
+- [Service Publications Engineer – Ford Alliances (Geely &amp; Renault)](https://haszno.com/hu/allasok/kulso/740326) – Szentendre · **77**
 
 ## Formlabs (1)
 
@@ -670,7 +670,7 @@ Haszno Score: **82**/100
 - [EHS gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/823276) – Fuzesgyarmat · **85** · 🆕
 - [Környezetvédelmi gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/823266) – Veresegyhaz · **85**
 - [EHS gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/769670) – Taksony · **85**
-- [EHS gyakornok – Taksony](https://haszno.com/hu/allasok/kulso/707621) – Taksony · **90**
+- [EHS gyakornok – Taksony](https://haszno.com/hu/allasok/kulso/707621) – Taksony · **88**
 - [EHS gyakornok](https://haszno.com/hu/allasok/kulso/565143) – Füzesgyarmat · **79**
 - [EHS gyakornok](https://haszno.com/hu/allasok/kulso/565138) – Taksony · **79**
 - [K+F gyakornok](https://haszno.com/hu/allasok/kulso/564006) – Oroszlány · **81**
@@ -686,11 +686,11 @@ Haszno Score: **81**/100
 
 ## MOL Group (7)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Polckép tervező gyakornok](https://haszno.com/hu/allasok/kulso/778927) – Budapest · **80**
 - [Drilling and Workover Engineer](https://haszno.com/hu/allasok/kulso/748521) – Budapest · **75**
-- [LTE projekt szakmérnök](https://haszno.com/hu/allasok/kulso/748518) – Százhalombatta · **79**
+- [LTE projekt szakmérnök](https://haszno.com/hu/allasok/kulso/748518) – Százhalombatta · **77**
 - [Megbízhatósági mérnök gyakornok](https://haszno.com/hu/allasok/kulso/681790) – Tiszaújváros · **73**
 - [Üzemtervező mérnök](https://haszno.com/hu/allasok/kulso/681786) – Budapest · **77**
 - [Senior Production Technology Engineer](https://haszno.com/hu/allasok/kulso/681785) – Budapest · **75**
@@ -722,9 +722,9 @@ Haszno Score: **73**/100
 
 ## MŰISZ Iskolaszövetkezet (5)
 
-Haszno Score: **85**/100
+Haszno Score: **84**/100
 
-- [Junior üzemeltetési mérnök](https://haszno.com/hu/allasok/kulso/707619) – Budapest 11. ker. · **90**
+- [Junior üzemeltetési mérnök](https://haszno.com/hu/allasok/kulso/707619) – Budapest 11. ker. · **87**
 - [Diákmunka - Energetikus Gyakornokk](https://haszno.com/hu/allasok/kulso/660449) – Budapest · **78**
 - [Energy Cost Forecasting Intern](https://haszno.com/hu/allasok/kulso/471667) – Budapest XIII. kerület · **87**
 - [Energetikus Gyakornokk](https://haszno.com/hu/allasok/kulso/371030) – Budapest 9. ker. · **83**
@@ -744,9 +744,9 @@ Haszno Score: **72**/100
 
 ## Nilfisk (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [NPI Engineering Supervisor](https://haszno.com/hu/allasok/kulso/744234) – Nagykanizsa District · **71**
+- [NPI Engineering Supervisor](https://haszno.com/hu/allasok/kulso/744234) – Nagykanizsa District · **69**
 
 ## Nof Nonprofit Kft. (1)
 
@@ -840,12 +840,6 @@ Haszno Score: **73**/100
 Haszno Score: **66**/100
 
 - [Termékfejlesztő-konstruktor mérnök](https://haszno.com/hu/allasok/kulso/248686) – Sárvár · **66**
-
-## Quantum Machines (1)
-
-Haszno Score: **65**/100
-
-- [Product Solution Physicist - Remote](https://haszno.com/hu/allasok/kulso/624989) – Budapest · remote · **65**
 
 ## Rába Automotive Holding Plc. (1)
 
@@ -1081,12 +1075,6 @@ Haszno Score: **85**/100
 
 - [Elektrotechnikus - Kutatási és Fejlesztési területre](https://haszno.com/hu/allasok/kulso/794473) – Budapest · **85**
 
-## Utopia Design (1)
-
-Haszno Score: **55**/100
-
-- [HVAC Design Engineer](https://haszno.com/hu/allasok/kulso/624982) – Hungary · **55**
-
 ## Vat Vakuumventile AG (6)
 
 Haszno Score: **76**/100
@@ -1154,10 +1142,10 @@ Haszno Score: **77**/100
 
 ## Wizz Air (2)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Talent Pool - Operations - Aviation Safety and Security](https://haszno.com/hu/allasok/kulso/783361) – Budapest · **78**
-- [Talent Pool - Operations - Engineering in Aviation](https://haszno.com/hu/allasok/kulso/760253) – Budapest · **73**
+- [Talent Pool - Operations - Engineering in Aviation](https://haszno.com/hu/allasok/kulso/760253) – Budapest · **71**
 
 ## Xeronext Kft. (1)
 

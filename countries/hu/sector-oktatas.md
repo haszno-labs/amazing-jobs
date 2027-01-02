@@ -1,6 +1,6 @@
 # Education – Oktatás · Hungary – Magyarország
 
-72 open jobs · 52 companies · Haszno Score 73/100
+71 open jobs · 51 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -72,12 +72,6 @@ Haszno Score: **70**/100
 Haszno Score: **61**/100
 
 - [Nyelvtanár](https://haszno.com/hu/allasok/kulso/226425) – Hungary · **61**
-
-## CATL Debrecen (1)
-
-Haszno Score: **66**/100
-
-- [Logistics Trainer](https://haszno.com/hu/allasok/kulso/624988) – Debrecen · **66**
 
 ## Cloudbeds (1)
 
@@ -249,9 +243,9 @@ Haszno Score: **70**/100
 
 ## RETAILORS (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Nike - Coach Budapest](https://haszno.com/hu/allasok/kulso/739190) – Budapest · **71**
+- [Nike - Coach Budapest](https://haszno.com/hu/allasok/kulso/739190) – Budapest · **69**
 
 ## Sárospataki Tankerületi Központ (2)
 

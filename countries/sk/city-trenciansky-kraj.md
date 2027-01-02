@@ -195,9 +195,9 @@ Haszno Score: **84**/100
 
 ## Manuvia, a. s. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **67**/100
 
-- [Pracuj ako operátor/operátorka v Čachticiach!](https://haszno.com/hu/allasok/kulso/585745) – Trenčiansky kraj · **71**
+- [Pracuj ako operátor/operátorka v Čachticiach!](https://haszno.com/hu/allasok/kulso/585745) – Trenčiansky kraj · **67**
 
 ## MM Job družstvo (1)
 
@@ -324,9 +324,9 @@ Haszno Score: **79**/100
 
 ## Veríme v Zábavu, s.r.o. (1)
 
-Haszno Score: **79**/100
+Haszno Score: **75**/100
 
-- [Montážnik/montér Trenčín - živnosť](https://haszno.com/hu/allasok/kulso/585770) – Trenčiansky kraj · **79**
+- [Montážnik/montér Trenčín - živnosť](https://haszno.com/hu/allasok/kulso/585770) – Trenčiansky kraj · **75**
 
 ## Vertiv Slovakia, a. s. (2)
 

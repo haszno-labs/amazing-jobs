@@ -89,10 +89,10 @@ Haszno Score: **73**/100
 
 ## Dauch (3)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Lean Industrial Engineer](https://haszno.com/hu/allasok/kulso/778926) – Miskolc · **76**
-- [Metrológiai technikus](https://haszno.com/hu/allasok/kulso/760792) – Miskolc · **75**
+- [Metrológiai technikus](https://haszno.com/hu/allasok/kulso/760792) – Miskolc · **73**
 - [Finance Coordinator](https://haszno.com/hu/allasok/kulso/744892) – Miskolc · **71**
 
 ## Deichmann (1)
@@ -197,9 +197,9 @@ Haszno Score: **76**/100
 
 ## MŰISZ Iskolaszövetkezet (1)
 
-Haszno Score: **86**/100
+Haszno Score: **83**/100
 
-- [Junior IT Support munkatárs (L1) – Domain migrációs projekt (Miskolc)](https://haszno.com/hu/allasok/kulso/707616) – Miskolc · **86**
+- [Junior IT Support munkatárs (L1) – Domain migrációs projekt (Miskolc)](https://haszno.com/hu/allasok/kulso/707616) – Miskolc · **83**
 
 ## Optesz Opus Zrt. (1)
 

@@ -1,6 +1,6 @@
 # Győr · Hungary – Magyarország
 
-73 open jobs · 49 companies · Haszno Score 78/100 · 🆕 3 new in 24 h
+73 open jobs · 49 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -74,10 +74,10 @@ Haszno Score: **72**/100
 
 ## DS Smith (2)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [Gépbeállító](https://haszno.com/hu/allasok/kulso/783362) – Győr · **78**
-- [Üzemi targoncás](https://haszno.com/hu/allasok/kulso/708713) – Győr · **80**
+- [Üzemi targoncás](https://haszno.com/hu/allasok/kulso/708713) – Győr · **78**
 
 ## E On Eszak Dunantuli Aramhalozati Zrt. (3)
 
@@ -235,9 +235,9 @@ Haszno Score: **75**/100
 
 ## Mind-Diák Iskolaszövetkezet (1)
 
-Haszno Score: **88**/100
+Haszno Score: **86**/100
 
-- [Műszaki ügyintéző – Győr](https://haszno.com/hu/allasok/kulso/709967) – Győr · **88**
+- [Műszaki ügyintéző – Győr](https://haszno.com/hu/allasok/kulso/709967) – Győr · **86**
 
 ## Off Highway Hungary Kft. (2)
 
@@ -317,7 +317,7 @@ Haszno Score: **87**/100
 - [Szobalány diákmunka Győr (WHC023217)](https://haszno.com/hu/allasok/kulso/821237) – Győr · **88**
 - [Karbantrató gyakornoki diákmunka (WHC024142)](https://haszno.com/hu/allasok/kulso/819921) – Győr · **85**
 - [Portás diákmunka (WHC022387)](https://haszno.com/hu/allasok/kulso/814961) – Győr · **88**
-- [Pakoló diákmunka Győrben! (WHC02140)](https://haszno.com/hu/allasok/kulso/812685) – Győr · **83**
+- [Pakoló diákmunka Győrben! (WHC02140)](https://haszno.com/hu/allasok/kulso/812685) – Győr · **79**
 - [Alkalmi diákmunkák Győrben és környékén (WHC023184)](https://haszno.com/hu/allasok/kulso/812682) – Győr · **90**
 
 ## WHC Senior (3)

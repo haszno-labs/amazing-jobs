@@ -26,9 +26,9 @@ Haszno Score: **77**/100
 
 ## GASTRO INTERNATIONAL, s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **70**/100
 
-- [Čašníčka / čašník](https://haszno.com/hu/allasok/kulso/585587) – Tatranská Lomnica, Vysoké Tatry · **74**
+- [Čašníčka / čašník](https://haszno.com/hu/allasok/kulso/585587) – Tatranská Lomnica, Vysoké Tatry · **70**
 
 ## Grand Hotel Kempinski High Tatras (1)
 

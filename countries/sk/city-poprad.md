@@ -1,13 +1,8 @@
 # Poprad · Slovakia – Szlovákia
 
-104 open jobs · 75 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+104 open jobs · 75 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
-
-- [Chladiar/chladiarka, Elektrikár/elektrikárka](https://haszno.com/hu/allasok/kulso/828111) – Thea Slovakia, s. r. o. – Poprad · **74** · 🆕
-- [Obchodný/á manažér/manažérka](https://haszno.com/hu/allasok/kulso/828110) – Thea Slovakia, s. r. o. – Poprad · **74** · 🆕
 
 ## AmiNet s.r.o. (1)
 
@@ -17,9 +12,9 @@ Haszno Score: **77**/100
 
 ## Aureola s.r.o. (2)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
-- [Čašník - čašníčka výpomoc](https://haszno.com/hu/allasok/kulso/585629) – Poprad · **79**
+- [Čašník - čašníčka výpomoc](https://haszno.com/hu/allasok/kulso/585629) – Poprad · **75**
 - [Junior operátor/operátorka callcentra](https://haszno.com/hu/allasok/kulso/547895) – Poprad · **79**
 
 ## AUTO VICTOR, s.r.o. (1)
@@ -42,10 +37,10 @@ Haszno Score: **76**/100
 
 ## BILLA s.r.o. (3)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
 - [Obchodný pracovník (ž/m) - Poprad](https://haszno.com/hu/allasok/kulso/588130) – Poprad · **75**
-- [Obchodný pracovník (ž/m) - Poprad, OC Max](https://haszno.com/hu/allasok/kulso/585598) – Poprad · **79**
+- [Obchodný pracovník (ž/m) - Poprad, OC Max](https://haszno.com/hu/allasok/kulso/585598) – Poprad · **75**
 - [Špecialista oddelenia (ž/m) - Poprad](https://haszno.com/hu/allasok/kulso/585109) – Poprad · **79**
 
 ## CBG MR, spol. s r.o. (1)
@@ -118,9 +113,9 @@ Haszno Score: **73**/100
 
 ## HeyPay s.r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **70**/100
 
-- [Pracovník call centra](https://haszno.com/hu/allasok/kulso/585522) – Poprad · **74**
+- [Pracovník call centra](https://haszno.com/hu/allasok/kulso/585522) – Poprad · **70**
 
 ## Hossa family, s. r. o. (1)
 
@@ -345,9 +340,9 @@ Haszno Score: **69**/100
 
 ## Ptáček - veľkoobchod, a. s. (1)
 
-Haszno Score: **61**/100
+Haszno Score: **57**/100
 
-- [Obchodno-technický zástupca - Poprad](https://haszno.com/hu/allasok/kulso/585423) – Poprad · **61**
+- [Obchodno-technický zástupca - Poprad](https://haszno.com/hu/allasok/kulso/585423) – Poprad · **57**
 
 ## RENUVION Quality s. r. o. (1)
 
@@ -411,8 +406,8 @@ Haszno Score: **76**/100
 
 Haszno Score: **74**/100
 
-- [Chladiar/chladiarka, Elektrikár/elektrikárka](https://haszno.com/hu/allasok/kulso/828111) – Poprad · **74** · 🆕
-- [Obchodný/á manažér/manažérka](https://haszno.com/hu/allasok/kulso/828110) – Poprad · **74** · 🆕
+- [Chladiar/chladiarka, Elektrikár/elektrikárka](https://haszno.com/hu/allasok/kulso/828111) – Poprad · **74**
+- [Obchodný/á manažér/manažérka](https://haszno.com/hu/allasok/kulso/828110) – Poprad · **74**
 
 ## TRANSFER \| Personálna agentúra (3)
 

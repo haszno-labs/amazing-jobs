@@ -1,12 +1,12 @@
 # United Kingdom – Egyesült Királyság
 
-4,655 open jobs · 1,090 companies · Haszno Score 77/100 · 🆕 46 new in 24 h
+4,655 open jobs · 1,090 companies · Haszno Score 77/100 · 🆕 45 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **#–R** · [R–Z](gb-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (46)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (45)
 
 - [Senior Program Manager](https://haszno.com/hu/allasok/kulso/836273) – HSP Group – United Kingdom · **80** · 🆕
 - [Strategic Account Manager Buying Groups – Electrical Products](https://haszno.com/hu/allasok/kulso/836292) – Honeywell International Inc. – United Kingdom · **81** · 🆕
@@ -48,7 +48,7 @@
 - [Manager, Recruiting Operations](https://haszno.com/hu/allasok/kulso/822636) – Kong Inc. – United Kingdom · **75** · 🆕
 - [Product Engineer - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822647) – Bjak – United Kingdom · **80** · 🆕
 - [Communications &amp; PR Manager](https://haszno.com/hu/allasok/kulso/822663) – Corilus – United Kingdom · **70** · 🆕
-- … 6 more, marked 🆕 in the company list (all parts)
+- … 5 more, marked 🆕 in the company list (all parts)
 
 ## 1Password (1)
 
@@ -482,13 +482,13 @@ Haszno Score: **75**/100
 
 ## ALDI (5)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [Selector Nights](https://haszno.com/hu/allasok/kulso/617730) – Swindon · **82**
 - [Selector Twilight](https://haszno.com/hu/allasok/kulso/617728) – Swindon · **82**
 - [Store Manager](https://haszno.com/hu/allasok/kulso/606226) – Eastleigh · **78**
 - [Store Assistant](https://haszno.com/hu/allasok/kulso/562719) – Bristol · **77**
-- [Store Cleaner](https://haszno.com/hu/allasok/kulso/549119) – Wakefield · **80**
+- [Store Cleaner](https://haszno.com/hu/allasok/kulso/549119) – Wakefield · **77**
 
 ## Aldridge Education (1)
 
@@ -2181,9 +2181,9 @@ Haszno Score: **77**/100
 
 ## CoStar (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [AI Engineer I - Zonda - Glasgow, Scotland, United Kingdom](https://haszno.com/hu/allasok/kulso/709412) – Glasgow, Scotland, UK · **68**
+- [AI Engineer I - Zonda - Glasgow, Scotland, United Kingdom](https://haszno.com/hu/allasok/kulso/709412) – Glasgow, Scotland, UK · **66**
 
 ## Cotswolds National Landscape (1)
 
@@ -2356,10 +2356,10 @@ Haszno Score: **68**/100
 
 ## Davenham Switchgear Ltd (2)
 
-Haszno Score: **83**/100
+Haszno Score: **80**/100
 
-- [Technical Training Team Leader](https://haszno.com/hu/allasok/kulso/549128) – Nottingham · **84**
-- [Technical Training Team Specialist](https://haszno.com/hu/allasok/kulso/549126) – Nottingham · **82**
+- [Technical Training Team Leader](https://haszno.com/hu/allasok/kulso/549128) – Nottingham · **81**
+- [Technical Training Team Specialist](https://haszno.com/hu/allasok/kulso/549126) – Nottingham · **79**
 
 ## David Clulow Opticians (4)
 
@@ -2702,7 +2702,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **71**/100
 
-- [AI &amp; Automation Engineer](https://haszno.com/hu/allasok/kulso/818340) – London, England, UK · **71** · 🆕
+- [AI &amp; Automation Engineer](https://haszno.com/hu/allasok/kulso/818340) – London, England, UK · **71**
 
 ## Elbrus Partners Limited (1)
 
@@ -3264,9 +3264,9 @@ Haszno Score: **74**/100
 
 ## Forward Role Recruitment (1)
 
-Haszno Score: **66**/100
+Haszno Score: **61**/100
 
-- [AI Engineer](https://haszno.com/hu/allasok/kulso/625548) – Lancashire, England, UK · **66**
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/625548) – Lancashire, England, UK · **61**
 
 ## Fote (3)
 
@@ -4064,10 +4064,10 @@ Haszno Score: **71**/100
 
 ## Hiredonline (2)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [IT Technician (2nd Line Looking to Progress)](https://haszno.com/hu/allasok/kulso/549127) – Greater Manchester · **74**
-- [Infrastructure Engineer](https://haszno.com/hu/allasok/kulso/549125) – Greater Manchester · **76**
+- [IT Technician (2nd Line Looking to Progress)](https://haszno.com/hu/allasok/kulso/549127) – Greater Manchester · **71**
+- [Infrastructure Engineer](https://haszno.com/hu/allasok/kulso/549125) – Greater Manchester · **73**
 
 ## hireful. (1)
 
@@ -4669,9 +4669,9 @@ Haszno Score: **73**/100
 
 ## JPMorganChase (2)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
-- [Sr. Lead Software Engineer - Python, AWS, AI](https://haszno.com/hu/allasok/kulso/738515) – Glasgow, Scotland, UK · **75**
+- [Sr. Lead Software Engineer - Python, AWS, AI](https://haszno.com/hu/allasok/kulso/738515) – Glasgow, Scotland, UK · **73**
 - [AIML Python Developer - Software Engineer III](https://haszno.com/hu/allasok/kulso/728438) – Glasgow, Scotland, UK · **73**
 
 ## Jubilee Hospitality (2)
@@ -5920,13 +5920,13 @@ Haszno Score: **73**/100
 
 ## My VA business (8)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Virtual Assistant (Remote, UK- Based)](https://haszno.com/hu/allasok/kulso/549124) – West London · remote · **75**
-- [Administrative Assistant (Work from Home, UK)](https://haszno.com/hu/allasok/kulso/549123) – South London · remote · **69**
-- [Remote Executive Assistant (UK-Based)](https://haszno.com/hu/allasok/kulso/549122) – East London · remote · **69**
-- [Administrative Assistant (Work from Home, UK)](https://haszno.com/hu/allasok/kulso/549121) – Birmingham · remote · **69**
-- [Operations &amp; Admin Assistant (Remote, UK-Based)](https://haszno.com/hu/allasok/kulso/549120) – North London · remote · **75**
+- [Virtual Assistant (Remote, UK- Based)](https://haszno.com/hu/allasok/kulso/549124) – West London · remote · **72**
+- [Administrative Assistant (Work from Home, UK)](https://haszno.com/hu/allasok/kulso/549123) – South London · remote · **66**
+- [Remote Executive Assistant (UK-Based)](https://haszno.com/hu/allasok/kulso/549122) – East London · remote · **66**
+- [Administrative Assistant (Work from Home, UK)](https://haszno.com/hu/allasok/kulso/549121) – Birmingham · remote · **66**
+- [Operations &amp; Admin Assistant (Remote, UK-Based)](https://haszno.com/hu/allasok/kulso/549120) – North London · remote · **72**
 - [Administrative Assistant (Work from Home, UK)](https://haszno.com/hu/allasok/kulso/549118) – Manchester · remote · **75**
 - [Operations &amp; Admin Assistant (Remote, UK-Based)](https://haszno.com/hu/allasok/kulso/549117) – Leicester · remote · **75**
 - [Operations &amp; Admin Assistant (Remote, UK-Based)](https://haszno.com/hu/allasok/kulso/549116) – Maidstone · remote · **69**
@@ -7037,9 +7037,9 @@ Haszno Score: **77**/100
 
 ## Protective Life (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [JR and SR AI Developer](https://haszno.com/hu/allasok/kulso/694920) – Greater Birmingham, Alabama Area · **73**
+- [JR and SR AI Developer](https://haszno.com/hu/allasok/kulso/694920) – Greater Birmingham, Alabama Area · **71**
 
 ## Provit Recruitment (2)
 

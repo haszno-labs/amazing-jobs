@@ -126,9 +126,9 @@ Haszno Score: **78**/100
 
 ## SME Careers (1)
 
-Haszno Score: **77**/100
+Haszno Score: **73**/100
 
-- [Hungarian Language Expert](https://haszno.com/hu/allasok/kulso/264034) – Hungary · remote · **77**
+- [Hungarian Language Expert](https://haszno.com/hu/allasok/kulso/264034) – Hungary · remote · **73**
 
 ## Teya (2)
 

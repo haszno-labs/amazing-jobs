@@ -68,7 +68,7 @@ Haszno Score: **75**/100
 - [Product Manager - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822544) – Singapore · **80** · 🆕
 - [HR Operations Executive](https://haszno.com/hu/allasok/kulso/742039) – Singapore · remote · **75**
 - [Business Unit Head, Singapore](https://haszno.com/hu/allasok/kulso/737390) – Singapore · remote · **71**
-- [Creative Brand Strategist](https://haszno.com/hu/allasok/kulso/688761) – Singapore · remote · **73**
+- [Creative Brand Strategist](https://haszno.com/hu/allasok/kulso/688761) – Singapore · remote · **71**
 - [Product Owner, Technical - AI Finance](https://haszno.com/hu/allasok/kulso/684015) – Singapore · remote · **69**
 - [Performance Marketing Lead (User Acquisition)](https://haszno.com/hu/allasok/kulso/675132) – Singapore · remote · **71**
 - [Head of Strategy and Product](https://haszno.com/hu/allasok/kulso/630777) – Singapore · remote · **69**
@@ -218,9 +218,9 @@ Haszno Score: **61**/100
 
 ## Microsoft (1)
 
-Haszno Score: **67**/100
+Haszno Score: **65**/100
 
-- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/743118) – Singapore · **67**
+- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/743118) – Singapore · **65**
 
 ## Neat (1)
 
@@ -243,10 +243,10 @@ Haszno Score: **73**/100
 
 ## OKX (2)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Head of Communications and PR, APAC](https://haszno.com/hu/allasok/kulso/773656) – Singapore · **71**
-- [Senior/Staff Engineer - Trading Exchange Middle Platform- Market Analysis](https://haszno.com/hu/allasok/kulso/753711) – Singapore · **68**
+- [Head of Communications and PR, APAC](https://haszno.com/hu/allasok/kulso/773656) – Singapore · **69**
+- [Senior/Staff Engineer - Trading Exchange Middle Platform- Market Analysis](https://haszno.com/hu/allasok/kulso/753711) – Singapore · **66**
 
 ## Paddle (1)
 
@@ -348,9 +348,9 @@ Haszno Score: **82**/100
 
 ## TikTok (4)
 
-Haszno Score: **64**/100
+Haszno Score: **63**/100
 
-- [Machine Learning Engineer, Monetization Data Alignment](https://haszno.com/hu/allasok/kulso/744245) – Singapore · **65**
+- [Machine Learning Engineer, Monetization Data Alignment](https://haszno.com/hu/allasok/kulso/744245) – Singapore · **63**
 - [Machine Learning Engineer Graduate (Global E-Commerce) - 2027 Start](https://haszno.com/hu/allasok/kulso/658704) – Singapore · **63**
 - [AI Agent Algorithm Engineer Graduate (Global E-Commerce, Conversational AI) - 2027 Start](https://haszno.com/hu/allasok/kulso/658093) – Singapore · **63**
 - [AI Agent Engineer Graduate (TikTok Shop - SEA) - 2027 Start](https://haszno.com/hu/allasok/kulso/645279) – Singapore · **63**
@@ -369,9 +369,9 @@ Haszno Score: **68**/100
 
 ## Vitol (1)
 
-Haszno Score: **60**/100
+Haszno Score: **58**/100
 
-- [GenAI Engineer](https://haszno.com/hu/allasok/kulso/706670) – Singapore · **60**
+- [GenAI Engineer](https://haszno.com/hu/allasok/kulso/706670) – Singapore · **58**
 
 ## WGT EHR Pte Ltd (1)
 
