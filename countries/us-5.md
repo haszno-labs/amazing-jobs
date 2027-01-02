@@ -1,16 +1,10 @@
 # United States – Egyesült Államok
 
-10,907 open jobs · 7,776 companies · Haszno Score 71/100 · 🆕 531 new in 24 h
+10,907 open jobs · 7,776 companies · Haszno Score 71/100 · 🆕 521 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [#–D](us.md) · [D–K](us-2.md) · [K–R](us-3.md) · [R–Z](us-4.md) · **Z**
-
-## Zachary's Lawn and Landscaping (1)
-
-Haszno Score: **60**/100
-
-- [Landscaping Laborer](https://haszno.com/hu/allasok/kulso/702056) – Wadsworth, OH · **60**
 
 ## Zack Brown Farms LLC (1)
 

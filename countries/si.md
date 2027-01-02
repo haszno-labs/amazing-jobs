@@ -1540,9 +1540,9 @@ Haszno Score: **56**/100
 
 ## Welo Global (1)
 
-Haszno Score: **56**/100
+Haszno Score: **53**/100
 
-- [Ads Quality Rater - Slovenian (Slovenia)](https://haszno.com/hu/allasok/kulso/516731) – Slovenia · remote · **56**
+- [Ads Quality Rater - Slovenian (Slovenia)](https://haszno.com/hu/allasok/kulso/516731) – Slovenia · remote · **53**
 
 ## WHC d.o.o. (8)
 

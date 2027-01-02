@@ -1,10 +1,10 @@
 # Germany – Németország
 
-2,264 open jobs · 816 companies · Haszno Score 75/100 · 🆕 105 new in 24 h
+2,264 open jobs · 816 companies · Haszno Score 75/100 · 🆕 103 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (105)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (103)
 
 - [Account Executive DACH](https://haszno.com/hu/allasok/kulso/836024) – Aikido Security – Remote job, Remote · **73** · 🆕
 - [Senior Business Development Specialist](https://haszno.com/hu/allasok/kulso/836025) – Exotec – Munich, Germany · **82** · 🆕
@@ -46,7 +46,7 @@
 - [IT Support Specialist 2nd Level (m/w/d)](https://haszno.com/hu/allasok/kulso/836070) – MY Humancapital GmbH – Munich · **86** · 🆕
 - [Konstrukteur Maschinenbau (m/w/d)](https://haszno.com/hu/allasok/kulso/836069) – MY Humancapital GmbH – Munich · **86** · 🆕
 - [Technischer Redakteur (m/w/d)](https://haszno.com/hu/allasok/kulso/836068) – MY Humancapital GmbH – Munich · **86** · 🆕
-- … 65 more, marked 🆕 in the company list (all parts)
+- … 63 more, marked 🆕 in the company list (all parts)
 
 ## 0G (1)
 
@@ -717,7 +717,7 @@ Haszno Score: **67**/100
 
 ## Beiersdorf (16)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Mitarbeiter Herstellung (w/m/d)](https://haszno.com/hu/allasok/kulso/827002) – Germania · **76** · 🆕
 - [Finance Controller (all genders)](https://haszno.com/hu/allasok/kulso/827000) – Germania · **78** · 🆕
@@ -725,8 +725,8 @@ Haszno Score: **71**/100
 - [Werkstudent Human Resources \| HR Services (w/m/d)](https://haszno.com/hu/allasok/kulso/772326) – Germania · **76**
 - [Ausbildung Mechatroniker (w/m/d) 2027](https://haszno.com/hu/allasok/kulso/618031) – Germania · **66**
 - [Payroll Specialist (w/m/d)](https://haszno.com/hu/allasok/kulso/616144) – Germania · **66**
-- [Pharmareferent Dermatologie - Region Hamburg /…](https://haszno.com/hu/allasok/kulso/612849) – Germania · **69**
-- [Pharmareferent Dermatologie - Region Jena / Thüringen /…](https://haszno.com/hu/allasok/kulso/612848) – Germania · **69**
+- [Pharmareferent Dermatologie - Region Hamburg /…](https://haszno.com/hu/allasok/kulso/612849) – Germania · **66**
+- [Pharmareferent Dermatologie - Region Jena / Thüringen /…](https://haszno.com/hu/allasok/kulso/612848) – Germania · **66**
 - [Mitarbeiter/-in Logistik (m/w/d)](https://haszno.com/hu/allasok/kulso/610964) – Germania · **72**
 - [Projektingenieur Verfahrenstechnik (w/m/d) - 1 Jahr…](https://haszno.com/hu/allasok/kulso/608997) – Germania · **74**
 - [Werkstudent Product &amp; e-Shop (w/m/d)](https://haszno.com/hu/allasok/kulso/608995) – Germania · **69**
@@ -1157,8 +1157,8 @@ Haszno Score: **77**/100
 
 Haszno Score: **78**/100
 
-- [Director of Human Resources](https://haszno.com/hu/allasok/kulso/822321) – Munich, Germany · **78** · 🆕
-- [Senior Embedded Software Engineer](https://haszno.com/hu/allasok/kulso/822320) – Munich, Germany · **78** · 🆕
+- [Director of Human Resources](https://haszno.com/hu/allasok/kulso/822321) – Munich, Germany · **78**
+- [Senior Embedded Software Engineer](https://haszno.com/hu/allasok/kulso/822320) – Munich, Germany · **78**
 
 ## Chainguard (2)
 
@@ -1698,8 +1698,8 @@ Haszno Score: **72**/100
 - [Werkstudent (m/w/d) Einkauf Anlagenbau](https://haszno.com/hu/allasok/kulso/710121) – Germania · **71**
 - [Studentische Aushilfe (m/w/d) im Bereich Lean…](https://haszno.com/hu/allasok/kulso/710120) – Germania · **71**
 - [Werkstudent (m/w/d) im Projektmanagement R&amp;D](https://haszno.com/hu/allasok/kulso/616146) – Germania · **71**
-- [Chief Product Security Officer (m/w/d) - Medical Products](https://haszno.com/hu/allasok/kulso/612851) – Germania · **74**
-- [IT Consultant Automation (m/w/d)](https://haszno.com/hu/allasok/kulso/612850) – Germania · **76**
+- [Chief Product Security Officer (m/w/d) - Medical Products](https://haszno.com/hu/allasok/kulso/612851) – Germania · **71**
+- [IT Consultant Automation (m/w/d)](https://haszno.com/hu/allasok/kulso/612850) – Germania · **73**
 - [Teamleiter Elektrotechnik (m/w/d)](https://haszno.com/hu/allasok/kulso/610965) – Germania · **74**
 - [Einrichter (m/w/d) im Bereich Atemkalkfertigung](https://haszno.com/hu/allasok/kulso/608996) – Germania · **74**
 - [Mechanical Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/608994) – Germania · **74**
@@ -2150,7 +2150,7 @@ Haszno Score: **78**/100
 
 - [Werkstudent Fahrzeugpflege &amp; Aufbereitung – FINN Station München (m/w/d)](https://haszno.com/hu/allasok/kulso/827083) – Munich · **79** · 🆕
 - [Account Executive (m/w/d)](https://haszno.com/hu/allasok/kulso/798098) – Munich · **81**
-- [Senior Decision Scientist - Pricing (m/f/x)](https://haszno.com/hu/allasok/kulso/689049) – Germany · **80**
+- [Senior Decision Scientist - Pricing (m/f/x)](https://haszno.com/hu/allasok/kulso/689049) – Germany · **78**
 - [Senior Decision Scientist - Pricing (m/f/x)](https://haszno.com/hu/allasok/kulso/671073) – Germany · **73**
 - [Business Development Intern to the Senior Growth Leadership (m/w/d)](https://haszno.com/hu/allasok/kulso/630999) – Munich · **78**
 - [Intern – CTO Office (m/f/x)](https://haszno.com/hu/allasok/kulso/630998) – Munich · **78**
@@ -3308,9 +3308,9 @@ Haszno Score: **77**/100
 
 ## Lightspeed Commerce (1)
 
-Haszno Score: **69**/100
+Haszno Score: **66**/100
 
-- [Head of Field Sales, München (w/m/d)](https://haszno.com/hu/allasok/kulso/516739) – Germany · remote · **69**
+- [Head of Field Sales, München (w/m/d)](https://haszno.com/hu/allasok/kulso/516739) – Germany · remote · **66**
 
 ## LILT (Production) (1)
 
@@ -6385,9 +6385,9 @@ Haszno Score: **79**/100
 
 ## Zscaler (4)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Sales Engineer - Germany](https://haszno.com/hu/allasok/kulso/665664) – Germany · remote · **76**
 - [Commercial Account Executive - Berlin](https://haszno.com/hu/allasok/kulso/630527) – Germany · remote · **76**
-- [Account Executive, Majors](https://haszno.com/hu/allasok/kulso/516735) – Germany · remote · **76**
+- [Account Executive, Majors](https://haszno.com/hu/allasok/kulso/516735) – Germany · remote · **73**
 - [Account Executive - Enterprise](https://haszno.com/hu/allasok/kulso/512521) – Germany · remote · **75**

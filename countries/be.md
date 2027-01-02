@@ -30,7 +30,7 @@ Haszno Score: **80**/100
 - [Global Y&amp;F Specialist](https://haszno.com/hu/allasok/kulso/552602) – Belgia · **79**
 - [Electro Mechanic - Hoegaarden](https://haszno.com/hu/allasok/kulso/548705) – Belgia · **77**
 - [Process Automation Analyst](https://haszno.com/hu/allasok/kulso/548703) – Belgia · **79**
-- [Internship\: Trade Marketing Off Trade](https://haszno.com/hu/allasok/kulso/544978) – Belgia · **82**
+- [Internship\: Trade Marketing Off Trade](https://haszno.com/hu/allasok/kulso/544978) – Belgia · **79**
 
 ## Alan (1)
 
@@ -127,12 +127,12 @@ Haszno Score: **73**/100
 
 ## Elia Group (16)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Senior Project Engineer / Project Leader](https://haszno.com/hu/allasok/kulso/805760) – Belgia · **80**
 - [Technical Product Owner](https://haszno.com/hu/allasok/kulso/729607) – Belgia · **78**
 - [Product Manager - Customer and System Technical Compliance](https://haszno.com/hu/allasok/kulso/723829) – Belgia · **78**
-- [Product Manager Grid Flexibility](https://haszno.com/hu/allasok/kulso/686448) – Belgia · **78**
+- [Product Manager Grid Flexibility](https://haszno.com/hu/allasok/kulso/686448) – Belgia · **76**
 - [Demand &amp; Configuration Expert](https://haszno.com/hu/allasok/kulso/683095) – Belgia · **76**
 - [Product Manager Grid Connection Methodology](https://haszno.com/hu/allasok/kulso/683082) – Belgia · **76**
 - [Expert GIS / AIS](https://haszno.com/hu/allasok/kulso/618093) – Belgia · **75**
@@ -267,9 +267,9 @@ Haszno Score: **73**/100
 
 ## Ping Identity (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Strategic Account Executive (Belgium)](https://haszno.com/hu/allasok/kulso/688504) – Belgium · remote · **80**
+- [Strategic Account Executive (Belgium)](https://haszno.com/hu/allasok/kulso/688504) – Belgium · remote · **78**
 
 ## Plasmidsaurus (1)
 

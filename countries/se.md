@@ -1,12 +1,12 @@
 # Sweden – Svédország
 
-9,731 open jobs · 2,376 companies · Haszno Score 76/100 · 🆕 70 new in 24 h
+9,731 open jobs · 2,376 companies · Haszno Score 76/100 · 🆕 67 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](se-2.md) · [3](se-3.md) · [4](se-4.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (70)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (67)
 
 - [Konsult Sjuksköterska, tandläkare, läkare Sökes till Skönhetsklinik](https://haszno.com/hu/allasok/kulso/835484) – Skönhetsgruppen of Sweden AB – Sundbyberg · **77** · 🆕
 - [Befälhavare klass VI &amp; eller VII, inre fart 2027](https://haszno.com/hu/allasok/kulso/835486) – Rederi Mälarstaden AB – Västerås · **78** · 🆕
@@ -48,7 +48,7 @@
 - [Enhetschef till Falcks Ambulansverksamhet i Skåne](https://haszno.com/hu/allasok/kulso/828122) – Falck Ambulans AB – Lund · **77** · 🆕
 - [Restaurangbiträde, Burger King Borlänge](https://haszno.com/hu/allasok/kulso/828121) – B.King Group AB – Borlänge · **78** · 🆕
 - [Självständig Säljkonsult – Distans \| Independent Sales Consultant](https://haszno.com/hu/allasok/kulso/828120) – Global Crowdproject AB – Sweden · **72** · 🆕
-- … 30 more, marked 🆕 in the company list (all parts)
+- … 27 more, marked 🆕 in the company list (all parts)
 
 ## ¦nyt pilsnercafé AB (1)
 
@@ -6318,8 +6318,8 @@ Haszno Score: **77**/100
 - [Jobba Som Kundrådgivare](https://haszno.com/hu/allasok/kulso/826971) – Malmö · **80** · 🆕
 - [Jobba Som Innesäljare](https://haszno.com/hu/allasok/kulso/826970) – Stockholm · **80** · 🆕
 - [Jobba Som Innesäljare](https://haszno.com/hu/allasok/kulso/820571) – Örebro · **80**
-- [Jobba Som Innesäljare](https://haszno.com/hu/allasok/kulso/820570) – Uppsala · **80** · 🆕
-- [Tjäna 40 000 SEK/M](https://haszno.com/hu/allasok/kulso/820569) – Malmö · **80** · 🆕
+- [Jobba Som Innesäljare](https://haszno.com/hu/allasok/kulso/820570) – Uppsala · **80**
+- [Tjäna 40 000 SEK/M](https://haszno.com/hu/allasok/kulso/820569) – Malmö · **80**
 - [Jobba Som Kundrådgivare](https://haszno.com/hu/allasok/kulso/807916) – Malmö · **80**
 - [Tjäna 40 000 SEK/M](https://haszno.com/hu/allasok/kulso/807913) – Stockholm · **80**
 - [Jobba Som Utesäljare](https://haszno.com/hu/allasok/kulso/807911) – Stockholm · **80**

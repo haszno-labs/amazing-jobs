@@ -469,10 +469,10 @@ Haszno Score: **73**/100
 
 ## Alpha Financial Markets Consulting (2)
 
-Haszno Score: **83**/100
+Haszno Score: **80**/100
 
 - [Tax Manager](https://haszno.com/hu/allasok/kulso/599770) – Budapest · **86**
-- [Business Support &amp; Analysis Assistant](https://haszno.com/hu/allasok/kulso/599769) – Budapest · **79**
+- [Business Support &amp; Analysis Assistant](https://haszno.com/hu/allasok/kulso/599769) – Budapest · **74**
 
 ## Alphaset Ker Kft. (1)
 
@@ -4119,7 +4119,7 @@ Haszno Score: **70**/100
 Haszno Score: **72**/100
 
 - [Product Analysis Specialist](https://haszno.com/hu/allasok/kulso/829932) – Budapest · **64**
-- [Plant NPI Project Manager](https://haszno.com/hu/allasok/kulso/685797) – Budapest · **77**
+- [Plant NPI Project Manager](https://haszno.com/hu/allasok/kulso/685797) – Budapest · **75**
 - [Létesítménygazdálkodási munkatárs](https://haszno.com/hu/allasok/kulso/663238) – Budapest · **73**
 - [Termelési csoportvezető](https://haszno.com/hu/allasok/kulso/654664) – Budapest · **75**
 
@@ -6613,7 +6613,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **80**/100
 
-- [Senior Software Engineer, Metering &amp; Billing](https://haszno.com/hu/allasok/kulso/822725) – Hungary · remote · **80** · 🆕
+- [Senior Software Engineer, Metering &amp; Billing](https://haszno.com/hu/allasok/kulso/822725) – Hungary · remote · **80**
 - [Staff Software Engineer, Metering and Billing](https://haszno.com/hu/allasok/kulso/821278) – Hungary · remote · **80**
 
 ## Kontron Hungary (1)

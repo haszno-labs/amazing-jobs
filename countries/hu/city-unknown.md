@@ -1138,7 +1138,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **80**/100
 
-- [Senior Software Engineer, Metering &amp; Billing](https://haszno.com/hu/allasok/kulso/822725) – Hungary · remote · **80** · 🆕
+- [Senior Software Engineer, Metering &amp; Billing](https://haszno.com/hu/allasok/kulso/822725) – Hungary · remote · **80**
 - [Staff Software Engineer, Metering and Billing](https://haszno.com/hu/allasok/kulso/821278) – Hungary · remote · **80**
 
 ## KOSTAL Group (2)

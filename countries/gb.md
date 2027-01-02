@@ -1058,8 +1058,8 @@ Haszno Score: **75**/100
 - [Registered Nurse RMN/RNLD - Hospital/Complex Care](https://haszno.com/hu/allasok/kulso/555123) – Hull · **35**
 - [Senior Care Assistant - Care Home](https://haszno.com/hu/allasok/kulso/555122) – Oxted · **75**
 - [Night Care Assistant - Bank](https://haszno.com/hu/allasok/kulso/555121) – York · **73**
-- [Peripatetic Nurse RGN](https://haszno.com/hu/allasok/kulso/548827) – Northallerton · **82**
-- [Senior Care Assistant - Care Home - Bank](https://haszno.com/hu/allasok/kulso/548826) – Lancaster · **76**
+- [Peripatetic Nurse RGN](https://haszno.com/hu/allasok/kulso/548827) – Northallerton · **79**
+- [Senior Care Assistant - Care Home - Bank](https://haszno.com/hu/allasok/kulso/548826) – Lancaster · **73**
 
 ## Barclays (1)
 
@@ -4025,9 +4025,9 @@ Haszno Score: **78**/100
 
 ## hims &amp;\#038; hers (1)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [Sr. Manager, Data Science](https://haszno.com/hu/allasok/kulso/516728) – United Kingdom · remote · **75**
+- [Sr. Manager, Data Science](https://haszno.com/hu/allasok/kulso/516728) – United Kingdom · remote · **72**
 
 ## Hire Digital (1)
 
@@ -4123,9 +4123,9 @@ Haszno Score: **81**/100
 
 ## Horizon3.ai (1)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
-- [Senior Technical Support Engineer, EMEA](https://haszno.com/hu/allasok/kulso/688509) – United Kingdom · remote · **82**
+- [Senior Technical Support Engineer, EMEA](https://haszno.com/hu/allasok/kulso/688509) – United Kingdom · remote · **80**
 
 ## Host &amp; Stay (1)
 
@@ -5037,9 +5037,9 @@ Haszno Score: **65**/100
 
 ## Lightspeed Commerce (1)
 
-Haszno Score: **71**/100
+Haszno Score: **68**/100
 
-- [Strategic Account Executive](https://haszno.com/hu/allasok/kulso/516740) – United Kingdom · remote · **71**
+- [Strategic Account Executive](https://haszno.com/hu/allasok/kulso/516740) – United Kingdom · remote · **68**
 
 ## Limbic (1)
 
@@ -6729,10 +6729,10 @@ Haszno Score: **70**/100
 
 ## Ping Identity (2)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Incident Escalations Manager](https://haszno.com/hu/allasok/kulso/737160) – United Kingdom · remote · **76**
-- [Sr Professional Services Engagement Manager](https://haszno.com/hu/allasok/kulso/688505) – United Kingdom · remote · **80**
+- [Sr Professional Services Engagement Manager](https://haszno.com/hu/allasok/kulso/688505) – United Kingdom · remote · **78**
 
 ## Pioneer Selection Ltd (15)
 

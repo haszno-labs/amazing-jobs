@@ -1275,9 +1275,9 @@ Haszno Score: **77**/100
 
 ## Welo Global (2)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
-- [MSR Project - Portuguese (Brazil) Quality Control](https://haszno.com/hu/allasok/kulso/688741) – Brazil · remote · **76**
+- [MSR Project - Portuguese (Brazil) Quality Control](https://haszno.com/hu/allasok/kulso/688741) – Brazil · remote · **74**
 - [\*Scout Junior Quality Coordinator - Portuguese (Brazil)](https://haszno.com/hu/allasok/kulso/670291) – Brazil · remote · **76**
 
 ## Wise (1)

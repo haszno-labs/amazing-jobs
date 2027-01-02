@@ -96,9 +96,9 @@ Haszno Score: **70**/100
 
 ## Alpha Financial Markets Consulting (1)
 
-Haszno Score: **79**/100
+Haszno Score: **74**/100
 
-- [Business Support &amp; Analysis Assistant](https://haszno.com/hu/allasok/kulso/599769) – Budapest · **79**
+- [Business Support &amp; Analysis Assistant](https://haszno.com/hu/allasok/kulso/599769) – Budapest · **74**
 
 ## Alstom Hungary Kft. (1)
 
@@ -678,10 +678,10 @@ Haszno Score: **72**/100
 
 ## Festo (2)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Product Analysis Specialist](https://haszno.com/hu/allasok/kulso/829932) – Budapest · **64**
-- [Plant NPI Project Manager](https://haszno.com/hu/allasok/kulso/685797) – Budapest · **77**
+- [Plant NPI Project Manager](https://haszno.com/hu/allasok/kulso/685797) – Budapest · **75**
 
 ## Fgsz Foldgazszallito Zrt. (1)
 

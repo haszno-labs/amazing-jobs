@@ -101,7 +101,7 @@ Haszno Score: **78**/100
 - [Product Manager - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822648) – Spain · **80** · 🆕
 - [Product Manager - AI Investing](https://haszno.com/hu/allasok/kulso/822591) – Spain · **80** · 🆕
 - [Technical Lead](https://haszno.com/hu/allasok/kulso/822566) – Spain · **80** · 🆕
-- [Full Stack Engineer](https://haszno.com/hu/allasok/kulso/516715) – Spain · remote · **69**
+- [Full Stack Engineer](https://haszno.com/hu/allasok/kulso/516715) – Spain · remote · **66**
 
 ## BMAT (1)
 
@@ -153,9 +153,9 @@ Haszno Score: **82**/100
 
 ## Cross River (1)
 
-Haszno Score: **68**/100
+Haszno Score: **65**/100
 
-- [Senior QA Engineer](https://haszno.com/hu/allasok/kulso/516719) – Spain · remote · **68**
+- [Senior QA Engineer](https://haszno.com/hu/allasok/kulso/516719) – Spain · remote · **65**
 
 ## Crowdstrike (1)
 
@@ -195,14 +195,14 @@ Haszno Score: **70**/100
 
 ## Docplanner (6)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Senior Product Designer (100% Remote within Spain)](https://haszno.com/hu/allasok/kulso/790117) – Spain · remote · **78**
 - [Staff Platform Security Engineer (100% Remote within Spain)](https://haszno.com/hu/allasok/kulso/776540) – Spain · remote · **76**
 - [Staff Engineer (100% Remote within Spain)](https://haszno.com/hu/allasok/kulso/770438) – Spain · remote · **78**
 - [Senior Data Analyst (Customer Success Operations)](https://haszno.com/hu/allasok/kulso/737179) – Spain · remote · **80**
 - [Senior Detection &amp; Response Engineer (SecOps) (100% Remote within Spain)](https://haszno.com/hu/allasok/kulso/642612) – Spain · remote · **71**
-- [Global Senior Sales Operations Growth Specialist](https://haszno.com/hu/allasok/kulso/516720) – Spain · remote · **71**
+- [Global Senior Sales Operations Growth Specialist](https://haszno.com/hu/allasok/kulso/516720) – Spain · remote · **68**
 
 ## Domingo Alonso Group (1)
 

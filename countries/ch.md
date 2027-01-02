@@ -241,7 +241,7 @@ Haszno Score: **72**/100
 
 - [Insurance Operations &amp; Clinical Trials Specialist (temp.…](https://haszno.com/hu/allasok/kulso/717445) – Elvetia · **76**
 - [Administrative Business Partner (Temporary for 2 years)](https://haszno.com/hu/allasok/kulso/710117) – Elvetia · **71**
-- [Packaging &amp; Distribution Engineer (temporary, Digital…](https://haszno.com/hu/allasok/kulso/708873) – Elvetia · **78**
+- [Packaging &amp; Distribution Engineer (temporary, Digital…](https://haszno.com/hu/allasok/kulso/708873) – Elvetia · **75**
 - [Bioassay Laboratory Associate (2-Year Temporary Contract,…](https://haszno.com/hu/allasok/kulso/708871) – Elvetia · **76**
 - [Head Chef – Restaurant Panorama (m/w/d), 100%](https://haszno.com/hu/allasok/kulso/670614) – Elvetia · **74**
 - [Global Insights Solution Manager - Account Insights](https://haszno.com/hu/allasok/kulso/633522) – Elvetia · **76**
@@ -270,7 +270,7 @@ Haszno Score: **72**/100
 - [Head of Insights &amp; Analytics Products, Pharma Commercial](https://haszno.com/hu/allasok/kulso/614325) – Elvetia · **71**
 - [Head of Customer Engagement Products, Pharma Commercial](https://haszno.com/hu/allasok/kulso/614323) – Elvetia · **71**
 - [Qualification and CSV Project Lead](https://haszno.com/hu/allasok/kulso/614322) – Elvetia · **68**
-- [Global Insights Solution Manager - Marketing Performance…](https://haszno.com/hu/allasok/kulso/612845) – Elvetia · **76**
+- [Global Insights Solution Manager - Marketing Performance…](https://haszno.com/hu/allasok/kulso/612845) – Elvetia · **73**
 - [Mechaniker/ Mechatroniker (unbefristet, Kaiseraugst)](https://haszno.com/hu/allasok/kulso/608968) – Elvetia · **74**
 - [Allrounder\:in Office (Abwaschküche) (w/m/d), 100% -…](https://haszno.com/hu/allasok/kulso/608967) – Elvetia · **74**
 - [Quality Systems Specialist – ITOT BSL Quality Equipment &amp;…](https://haszno.com/hu/allasok/kulso/608966) – Elvetia · **74**
@@ -356,8 +356,8 @@ Haszno Score: **72**/100
 - [Projektleiter\:in Infrastruktur 80–100 % in Stansstad](https://haszno.com/hu/allasok/kulso/616084) – Elvetia · **71**
 - [Monteur\:in Fahrleitung B100 und Triebfahrzeugführer\:in](https://haszno.com/hu/allasok/kulso/616083) – Elvetia · **71**
 - [Automatiker\:in oder Elektroinstallateur\:in Bahnstrom](https://haszno.com/hu/allasok/kulso/614331) – Elvetia · **69**
-- [Montatore\:trice specialista linea di contatto (m/f/d)](https://haszno.com/hu/allasok/kulso/612847) – Elvetia · **72**
-- [Quereinstieg Lokführer\:in Rangier](https://haszno.com/hu/allasok/kulso/612846) – Elvetia · **76**
+- [Montatore\:trice specialista linea di contatto (m/f/d)](https://haszno.com/hu/allasok/kulso/612847) – Elvetia · **69**
+- [Quereinstieg Lokführer\:in Rangier](https://haszno.com/hu/allasok/kulso/612846) – Elvetia · **73**
 - [Responsable du management de la qualité](https://haszno.com/hu/allasok/kulso/608973) – Elvetia · **74**
 - [Leiter\:in Qualitätsmanagement](https://haszno.com/hu/allasok/kulso/608972) – Elvetia · **74**
 - [Responsabile del management della qualità](https://haszno.com/hu/allasok/kulso/608971) – Elvetia · **74**

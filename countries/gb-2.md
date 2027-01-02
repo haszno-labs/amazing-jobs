@@ -1003,22 +1003,22 @@ Haszno Score: **71**/100
 
 ## Specsavers (14)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
 - [Optical Assistant](https://haszno.com/hu/allasok/kulso/613752) – Hexham · **76**
 - [Optical Assistant Apprentice](https://haszno.com/hu/allasok/kulso/613750) – Coventry · **78**
 - [Optical Assistant](https://haszno.com/hu/allasok/kulso/613697) – Coventry · **76**
 - [Senior Legal Counsel](https://haszno.com/hu/allasok/kulso/613694) – Nottingham · **78**
 - [Senior Legal Counsel](https://haszno.com/hu/allasok/kulso/613692) – Whiteley · **78**
-- [Optometrist](https://haszno.com/hu/allasok/kulso/549106) – Edinburgh · **66**
-- [Optometrist](https://haszno.com/hu/allasok/kulso/549105) – Basingstoke · **76**
-- [Optometrist](https://haszno.com/hu/allasok/kulso/549104) – Dalkeith · **74**
-- [Newly Qualified Optometrist](https://haszno.com/hu/allasok/kulso/548833) – Elgin · **64**
-- [Optometrist](https://haszno.com/hu/allasok/kulso/548832) – Coatbridge · **76**
-- [Dispensing Optician](https://haszno.com/hu/allasok/kulso/548831) – Dumbarton · **76**
-- [Optometrist](https://haszno.com/hu/allasok/kulso/548830) – Glenrothes · **64**
-- [Optometrist](https://haszno.com/hu/allasok/kulso/548829) – Kirkintilloch · **68**
-- [Dispensing Optician](https://haszno.com/hu/allasok/kulso/548828) – Honiton · **76**
+- [Optometrist](https://haszno.com/hu/allasok/kulso/549106) – Edinburgh · **63**
+- [Optometrist](https://haszno.com/hu/allasok/kulso/549105) – Basingstoke · **73**
+- [Optometrist](https://haszno.com/hu/allasok/kulso/549104) – Dalkeith · **71**
+- [Newly Qualified Optometrist](https://haszno.com/hu/allasok/kulso/548833) – Elgin · **61**
+- [Optometrist](https://haszno.com/hu/allasok/kulso/548832) – Coatbridge · **73**
+- [Dispensing Optician](https://haszno.com/hu/allasok/kulso/548831) – Dumbarton · **73**
+- [Optometrist](https://haszno.com/hu/allasok/kulso/548830) – Glenrothes · **61**
+- [Optometrist](https://haszno.com/hu/allasok/kulso/548829) – Kirkintilloch · **65**
+- [Dispensing Optician](https://haszno.com/hu/allasok/kulso/548828) – Honiton · **73**
 
 ## Spencer Clarke Group (1)
 
@@ -1277,10 +1277,10 @@ Haszno Score: **75**/100
 
 ## Tailscale (4)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
-- [FDE](https://haszno.com/hu/allasok/kulso/688508) – United Kingdom · remote · **80**
-- [Senior Solutions Engineer, Enterprise](https://haszno.com/hu/allasok/kulso/688507) – United Kingdom · remote · **82**
+- [FDE](https://haszno.com/hu/allasok/kulso/688508) – United Kingdom · remote · **78**
+- [Senior Solutions Engineer, Enterprise](https://haszno.com/hu/allasok/kulso/688507) – United Kingdom · remote · **80**
 - [Commercial New Business Account Executive (EMEA)](https://haszno.com/hu/allasok/kulso/620928) – United Kingdom · remote · **75**
 - [Enterprise Account Executive (EMEA)](https://haszno.com/hu/allasok/kulso/620922) – United Kingdom · remote · **73**
 

@@ -150,8 +150,8 @@ Haszno Score: **70**/100
 
 ## Welo Global (3)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Project Sceptrum - Multilingual AI Coding Evaluation Specialist - Korean](https://haszno.com/hu/allasok/kulso/814711) – South Korea · remote · **81**
 - [Ads Quality Rater - Korean](https://haszno.com/hu/allasok/kulso/809978) – South Korea · remote · **61**
-- [MSR Project - Korean Quality Control](https://haszno.com/hu/allasok/kulso/688742) – South Korea · remote · **76**
+- [MSR Project - Korean Quality Control](https://haszno.com/hu/allasok/kulso/688742) – South Korea · remote · **74**

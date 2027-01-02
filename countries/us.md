@@ -1,12 +1,12 @@
 # United States – Egyesült Államok
 
-10,907 open jobs · 7,776 companies · Haszno Score 71/100 · 🆕 531 new in 24 h
+10,907 open jobs · 7,776 companies · Haszno Score 71/100 · 🆕 521 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **#–D** · [D–K](us-2.md) · [K–R](us-3.md) · [R–Z](us-4.md) · [Z](us-5.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (531)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (521)
 
 - [Senior Accounts Payable Specialist](https://haszno.com/hu/allasok/kulso/836233) – VSP Vision – United States · **73** · 🆕
 - [Re-Entry Admissions Representative](https://haszno.com/hu/allasok/kulso/836235) – South University – United States · **73** · 🆕
@@ -48,7 +48,7 @@
 - [Program Manager](https://haszno.com/hu/allasok/kulso/837841) – Fieldguide – United States · remote · **80** · 🆕
 - [Strategic Account Manager, Contract Services - CRO &amp; CDMO (US EST based)](https://haszno.com/hu/allasok/kulso/837842) – Sapio Sciences – United States · remote · **79** · 🆕
 - [Senior Fullstack Engineer, FanX AI](https://haszno.com/hu/allasok/kulso/837843) – SeatGeek – United States · remote · **84** · 🆕
-- … 491 more, marked 🆕 in the company list (all parts)
+- … 481 more, marked 🆕 in the company list (all parts)
 
 ## 1M LLC (1)
 

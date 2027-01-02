@@ -163,12 +163,12 @@ Haszno Score: **80**/100
 
 ## Bjak (4)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Product Manager - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822638) – Poland · **80** · 🆕
 - [Technical Product Lead - AI Finance](https://haszno.com/hu/allasok/kulso/822609) – Poland · **80** · 🆕
 - [Product Engineer - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822561) – Poland · **80** · 🆕
-- [Backend Developer](https://haszno.com/hu/allasok/kulso/516714) – Poland · remote · **71**
+- [Backend Developer](https://haszno.com/hu/allasok/kulso/516714) – Poland · remote · **68**
 
 ## BOLD (1)
 
@@ -349,9 +349,9 @@ Haszno Score: **82**/100
 
 ## Housecall Pro (1)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
-- [Software Engineer II - Poland](https://haszno.com/hu/allasok/kulso/516737) – Poland · remote · **73**
+- [Software Engineer II - Poland](https://haszno.com/hu/allasok/kulso/516737) – Poland · remote · **70**
 
 ## Infotree Global Solutions (1)
 
@@ -391,7 +391,7 @@ Haszno Score: **77**/100
 
 ## KGHM Polska Miedz (19)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Projektant Konstruktor](https://haszno.com/hu/allasok/kulso/820588) – Polonia · **78**
 - [Kontroler Jakości](https://haszno.com/hu/allasok/kulso/784942) – Polonia · **78**
@@ -409,9 +409,9 @@ Haszno Score: **73**/100
 - [Elektromonter urządzeń telekomunikacyjnych](https://haszno.com/hu/allasok/kulso/548911) – Polonia · **68**
 - [Elektromechanik pod ziemią](https://haszno.com/hu/allasok/kulso/548910) – Polonia · **68**
 - [Kierowca autobusu](https://haszno.com/hu/allasok/kulso/544985) – Polonia · **73**
-- [Elektrolizerowy metali nieżelaznych - umowa na zastępstwo](https://haszno.com/hu/allasok/kulso/544981) – Polonia · **76**
-- [Aparatowy oczyszczalni elektrolitu - umowa na zastępstwo](https://haszno.com/hu/allasok/kulso/544980) – Polonia · **74**
-- [Ślusarz remontowy urządzeń energetycznych](https://haszno.com/hu/allasok/kulso/544979) – Polonia · **76**
+- [Elektrolizerowy metali nieżelaznych - umowa na zastępstwo](https://haszno.com/hu/allasok/kulso/544981) – Polonia · **73**
+- [Aparatowy oczyszczalni elektrolitu - umowa na zastępstwo](https://haszno.com/hu/allasok/kulso/544980) – Polonia · **71**
+- [Ślusarz remontowy urządzeń energetycznych](https://haszno.com/hu/allasok/kulso/544979) – Polonia · **73**
 
 ## Knowit Group (4)
 
@@ -1161,10 +1161,10 @@ Haszno Score: **77**/100
 
 ## Welo Global (2)
 
-Haszno Score: **63**/100
+Haszno Score: **62**/100
 
 - [Alpheratz Project - Polish (Poland) Translation Quality Rater](https://haszno.com/hu/allasok/kulso/572728) – Poland · remote · **74**
-- [Ads Quality Rater – Język polski (Polska)](https://haszno.com/hu/allasok/kulso/516729) – Poland · remote · **52**
+- [Ads Quality Rater – Język polski (Polska)](https://haszno.com/hu/allasok/kulso/516729) – Poland · remote · **49**
 
 ## Welocalize (1)
 

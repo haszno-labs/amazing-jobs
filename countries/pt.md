@@ -76,7 +76,7 @@ Haszno Score: **78**/100
 - [Product Engineer - AI Investing](https://haszno.com/hu/allasok/kulso/822598) – Portugal · **80** · 🆕
 - [Product Manager - AI Finance](https://haszno.com/hu/allasok/kulso/822580) – Portugal · **80** · 🆕
 - [Technical Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822546) – Portugal · **80** · 🆕
-- [Product Lead - AI Investing](https://haszno.com/hu/allasok/kulso/516722) – Portugal · remote · **69**
+- [Product Lead - AI Investing](https://haszno.com/hu/allasok/kulso/516722) – Portugal · remote · **66**
 
 ## Canonical (1)
 
@@ -276,9 +276,9 @@ Haszno Score: **71**/100
 
 ## SingleStore (1)
 
-Haszno Score: **68**/100
+Haszno Score: **65**/100
 
-- [Software Engineer](https://haszno.com/hu/allasok/kulso/516725) – Portugal · remote · **68**
+- [Software Engineer](https://haszno.com/hu/allasok/kulso/516725) – Portugal · remote · **65**
 
 ## SIXT (1)
 

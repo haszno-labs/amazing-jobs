@@ -1,16 +1,10 @@
 # United States – Egyesült Államok
 
-10,907 open jobs · 7,776 companies · Haszno Score 71/100 · 🆕 531 new in 24 h
+10,907 open jobs · 7,776 companies · Haszno Score 71/100 · 🆕 521 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [#–D](us.md) · [D–K](us-2.md) · [K–R](us-3.md) · **R–Z** · [Z](us-5.md)
-
-## Reconomy (1)
-
-Haszno Score: **70**/100
-
-- [Key Account Executive](https://haszno.com/hu/allasok/kulso/784093) – United States · **70**
 
 ## Recorded Future, Inc. (2)
 
@@ -12624,3 +12618,9 @@ Haszno Score: **64**/100
 Haszno Score: **67**/100
 
 - [Agricultural Equipment Operator](https://haszno.com/hu/allasok/kulso/805292) – Orient, SD · **67**
+
+## Zachary's Lawn and Landscaping (1)
+
+Haszno Score: **60**/100
+
+- [Landscaping Laborer](https://haszno.com/hu/allasok/kulso/702056) – Wadsworth, OH · **60**

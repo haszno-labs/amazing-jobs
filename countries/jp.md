@@ -207,10 +207,10 @@ Haszno Score: **71**/100
 
 ## Welo Global (2)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [Project Sceptrum - Multilingual AI Coding Evaluation Specialist - Japanese](https://haszno.com/hu/allasok/kulso/814712) – Japan · remote · **81**
-- [MSR Project - Japanese Quality Control](https://haszno.com/hu/allasok/kulso/688743) – Japan · remote · **76**
+- [MSR Project - Japanese Quality Control](https://haszno.com/hu/allasok/kulso/688743) – Japan · remote · **74**
 
 ## Worldwide Clinical Trials (1)
 

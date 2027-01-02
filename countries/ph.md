@@ -358,12 +358,12 @@ Haszno Score: **70**/100
 
 ## LevelUp (6)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
 - [Sales Development Representative](https://haszno.com/hu/allasok/kulso/809991) – Philippines · remote · **84**
 - [Customer Success Specialist](https://haszno.com/hu/allasok/kulso/804257) – Philippines · remote · **84**
 - [Senior Order Processing Tech Support Specialist](https://haszno.com/hu/allasok/kulso/790487) – Philippines · remote · **84**
-- [Salesforce Order Processing Specialist](https://haszno.com/hu/allasok/kulso/688744) – Philippines · remote · **79**
+- [Salesforce Order Processing Specialist](https://haszno.com/hu/allasok/kulso/688744) – Philippines · remote · **77**
 - [Data Analytics &amp; Revenue Reporting Specialist](https://haszno.com/hu/allasok/kulso/630784) – Philippines · remote · **75**
 - [Senior Salesforce (Sales Cloud) Administrator](https://haszno.com/hu/allasok/kulso/630779) – Philippines · remote · **77**
 

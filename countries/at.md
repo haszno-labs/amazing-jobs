@@ -96,9 +96,9 @@ Haszno Score: **70**/100
 
 ## ecosio (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Senior Cloud Security Engineer (f/m/d)](https://haszno.com/hu/allasok/kulso/516713) – Austria · remote · **78**
+- [Senior Cloud Security Engineer (f/m/d)](https://haszno.com/hu/allasok/kulso/516713) – Austria · remote · **75**
 
 ## ENGEL Österreich - Wir sind ENGEL (1)
 
@@ -593,7 +593,7 @@ Haszno Score: **64**/100
 
 ## Voestalpine (25)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Ferialjobs Produktion Saison 2027](https://haszno.com/hu/allasok/kulso/820650) – Austria · **76**
 - [Ferialjobs Produktion Saison 2027](https://haszno.com/hu/allasok/kulso/820645) – Austria · **76**
@@ -614,18 +614,18 @@ Haszno Score: **74**/100
 - [Mitarbeiter\:in Verpackungsfertigung/Instandhaltung](https://haszno.com/hu/allasok/kulso/548909) – Austria · **71**
 - [Study &amp; Work\: Junior Consultant mit AI-Affinität](https://haszno.com/hu/allasok/kulso/548704) – Austria · **66**
 - [Metalltechniker\:in / Servicetechniker\:in](https://haszno.com/hu/allasok/kulso/548702) – Austria · **71**
-- [Arbeitsmediziner\:in](https://haszno.com/hu/allasok/kulso/544977) – Austria · **74**
-- [SAP Inhouse MM Consultant &amp; Developer (m/w/d)](https://haszno.com/hu/allasok/kulso/544976) – Austria · **78**
-- [SAP Inhouse Consultant TM – Application Support (m/w/d)](https://haszno.com/hu/allasok/kulso/544975) – Austria · **78**
-- [Junior SAP Inhouse Consultant &amp; Developer EAM (m/w/d)](https://haszno.com/hu/allasok/kulso/544974) – Austria · **74**
+- [Arbeitsmediziner\:in](https://haszno.com/hu/allasok/kulso/544977) – Austria · **71**
+- [SAP Inhouse MM Consultant &amp; Developer (m/w/d)](https://haszno.com/hu/allasok/kulso/544976) – Austria · **75**
+- [SAP Inhouse Consultant TM – Application Support (m/w/d)](https://haszno.com/hu/allasok/kulso/544975) – Austria · **75**
+- [Junior SAP Inhouse Consultant &amp; Developer EAM (m/w/d)](https://haszno.com/hu/allasok/kulso/544974) – Austria · **71**
 - [Leiter\:in Produktionsplanung &amp; Fertigungssteuerung…](https://haszno.com/hu/allasok/kulso/544973) – Austria · **74**
 - [Cyber Security Operations Expert - SOC (m/w/d)](https://haszno.com/hu/allasok/kulso/544972) – Austria · **74**
 
 ## Welo Global (1)
 
-Haszno Score: **52**/100
+Haszno Score: **49**/100
 
-- [Ads Quality Rater – German (Austria)](https://haszno.com/hu/allasok/kulso/516730) – Austria · remote · **52**
+- [Ads Quality Rater – German (Austria)](https://haszno.com/hu/allasok/kulso/516730) – Austria · remote · **49**
 
 ## Wesconi s.r.o. (1)
 

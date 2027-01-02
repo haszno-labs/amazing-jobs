@@ -1,11 +1,11 @@
 # Hungary – Magyarország
 
-4,529 open jobs · 1,805 companies · Haszno Score 77/100 · 🆕 164 new in 24 h
+4,529 open jobs · 1,805 companies · Haszno Score 77/100 · 🆕 163 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/hu.xml)
 
 - [All jobs by company (A–Z) – Minden állás cégek szerint (A–Z)](hu/companies.md) ([#–O](hu/companies.md) · [O–Z](hu/companies-2.md))
-- [Remote work open from here – Innen is végezhető távmunka](hu/remote.md) (3,451)
+- [Remote work open from here – Innen is végezhető távmunka](hu/remote.md) (3,452)
 
 ## By city – Települések szerint
 
@@ -46,7 +46,7 @@
 | [Lukacshaza](hu/city-lukacshaza.md) | 15 |  |
 | [Maďarsko](hu/city-madarsko.md) | 15 |  |
 | [Other places – Többi település](hu/city-other.md) | 1,037 | 49 |
-| [Place not given – Hely nincs megadva](hu/city-unknown.md) | 632 | 36 |
+| [Place not given – Hely nincs megadva](hu/city-unknown.md) | 632 | 35 |
 
 ## By sector – Szakterület szerint
 
@@ -55,7 +55,7 @@
 | [**Student and casual work – Diákmunka, alkalmi munka**](hu/student.md) | 607 | 35 |
 | [Management – Menedzsment](hu/sector-menedzsment.md) | 571 | 17 |
 | [Sales – Értékesítés](hu/sector-ertekesites.md) | 446 | 17 |
-| [IT](hu/sector-it.md) | 369 | 9 |
+| [IT](hu/sector-it.md) | 369 | 8 |
 | [Logistics – Logisztika](hu/sector-logisztika.md) | 364 | 13 |
 | [Finance – Pénzügy](hu/sector-penzugy.md) | 354 | 6 |
 | [Manufacturing – Gyártás](hu/sector-gyartas.md) | 317 | 16 |
@@ -75,7 +75,7 @@
 | [Agriculture – Mezőgazdaság](hu/sector-mezogazdasag.md) | 30 |  |
 | [Beauty – Szépségipar](hu/sector-szepsegipar.md) | 3 |  |
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (164)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (163)
 
 - [Konyhai kisegítő](https://haszno.com/hu/allasok/kulso/832583) – Lirego Kft. – Monor · **78** · 🆕
 - [Vasútforgalmi munkatárs](https://haszno.com/hu/allasok/kulso/832584) – Szabadteri Neprajzi Muzeum – Szentendre · **73** · 🆕
@@ -117,4 +117,4 @@
 - [Operátor](https://haszno.com/hu/allasok/kulso/832642) – Faerch Hungary Kft. – Szombathely · **85** · 🆕
 - [Targoncavezető, raktáros](https://haszno.com/hu/allasok/kulso/832496) – Alba Zochling Kft. – Székesfehérvár · **78** · 🆕
 - [Szállítási munkatárs](https://haszno.com/hu/allasok/kulso/832561) – Tatabanya Eromu Kft. – Tatabánya · **81** · 🆕
-- … 124 more, marked 🆕 in [the company list](hu/companies.md)
+- … 123 more, marked 🆕 in [the company list](hu/companies.md)

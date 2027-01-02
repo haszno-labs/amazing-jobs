@@ -1176,12 +1176,12 @@ Haszno Score: **60**/100
 
 ## Ajax Systems (4)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [Pre-Sales Engineer (Emilia Romagna Region)](https://haszno.com/hu/allasok/kulso/679332) – Italy · remote · **80**
 - [Pre-Sales Engineer (Lombardia)](https://haszno.com/hu/allasok/kulso/679331) – Italy · remote · **80**
 - [Pre-Sales Engineer (Sicilia)](https://haszno.com/hu/allasok/kulso/679330) – Italy · remote · **80**
-- [Area Sales Manager Central Italy (Lazio and Abruzzo)](https://haszno.com/hu/allasok/kulso/516741) – Italy · remote · **75**
+- [Area Sales Manager Central Italy (Lazio and Abruzzo)](https://haszno.com/hu/allasok/kulso/516741) – Italy · remote · **72**
 
 ## Ali Spa - Filiale di Bologna (9)
 

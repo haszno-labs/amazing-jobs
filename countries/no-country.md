@@ -1,10 +1,10 @@
 # Country not given – Ország nincs megadva
 
-1,615 open jobs · 651 companies · Haszno Score 73/100 · 🆕 78 new in 24 h
+1,612 open jobs · 651 companies · Haszno Score 73/100 · 🆕 76 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (78)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (76)
 
 - [Remote Interpreters Offshore](https://haszno.com/hu/allasok/kulso/836239) – Simplified Group BPO – Micronesia, Federated States of · **70** · 🆕
 - [Project Lead Data- en Control Centers (IPM)](https://haszno.com/hu/allasok/kulso/834865) – TenneT · **68** · 🆕
@@ -46,7 +46,7 @@
 - [Senior Project Manager - Life Sciences](https://haszno.com/hu/allasok/kulso/831917) – Welo Global – Argentina, Mexico · **80** · 🆕
 - [VIP Coordinator](https://haszno.com/hu/allasok/kulso/831919) – NEO GROUP – Uzbekistan · **70** · 🆕
 - [Co-Ladenleitung (W/M/D) (Teilzeit oder Vollzeit)](https://haszno.com/hu/allasok/kulso/831558) – Biobauernmarkt Hoffmeier – Versmold · **67** · 🆕
-- … 38 more, marked 🆕 in the company list (all parts)
+- … 36 more, marked 🆕 in the company list (all parts)
 
 ## 2innovate (1)
 
@@ -1673,9 +1673,9 @@ Haszno Score: **78**/100
 
 ## Form3 (via Otta) (1)
 
-Haszno Score: **74**/100
+Haszno Score: **69**/100
 
-- [Senior Platform Engineer - AI Resilience &amp; Security Enhancements (Contract)](https://haszno.com/hu/allasok/kulso/628164) – 100% Remote (Europe\*) · **74**
+- [Senior Platform Engineer - AI Resilience &amp; Security Enhancements (Contract)](https://haszno.com/hu/allasok/kulso/628164) – 100% Remote (Europe\*) · **69**
 
 ## Fortrea (2)
 
@@ -2259,11 +2259,10 @@ Haszno Score: **70**/100
 - [Lead AI Engineer - Workday Products](https://haszno.com/hu/allasok/kulso/680111) – Poland, United Kingdom · **70**
 - [Workday PTA Forward Deployed Engineer (HCM Consultant)](https://haszno.com/hu/allasok/kulso/670960) – Poland, United Kingdom · **70**
 
-## Kayzen (3)
+## Kayzen (2)
 
-Haszno Score: **82**/100
+Haszno Score: **87**/100
 
-- [(Senior) Product Marketing Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/599249) – Remote EMEA · **73**
 - [Demand Generation Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/599248) – Remote EMEA · **83**
 - [Customer Success Manager- Apps (m/f/d)](https://haszno.com/hu/allasok/kulso/599247) – Remote EMEA · **91**
 
@@ -3703,7 +3702,7 @@ Haszno Score: **78**/100
 
 - [Account Manager - Email Marketing &amp; Klaviyo](https://haszno.com/hu/allasok/kulso/783671) – American Samoa, Australia, Bangladesh, Bhutan, British Indian Ocean Territory, Brunei Darussalam, Cambodia, China, Christmas Island, Cocos (Keeling) Islands, Fiji, French Polynesia, Guam, Hong Kong, I · **78**
 
-## saas.group (8)
+## saas.group (6)
 
 Haszno Score: **86**/100
 
@@ -3712,9 +3711,7 @@ Haszno Score: **86**/100
 - [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/599257) – Remote, Europe · **85**
 - [Senior Accounting Manager (M&amp;A or PMI experiences)](https://haszno.com/hu/allasok/kulso/599256) – Remote, Europe · **85**
 - [Senior Accountant](https://haszno.com/hu/allasok/kulso/599255) – Remote, Europe · **83**
-- [Sales Development Representative (SDR)](https://haszno.com/hu/allasok/kulso/599254) – Remote, EMEA · **82**
 - [Marketing Manager (Maternity Cover)](https://haszno.com/hu/allasok/kulso/599253) – Remote, Europe · **83**
-- [Junior Enterprise Account Manager](https://haszno.com/hu/allasok/kulso/599252) – Remote, Europe · **84**
 
 ## Salescode.ai (1)
 
@@ -3971,9 +3968,9 @@ Haszno Score: **70**/100
 
 ## Sonarsource (1)
 
-Haszno Score: **64**/100
+Haszno Score: **62**/100
 
-- [AI Engineer (f/m/d)](https://haszno.com/hu/allasok/kulso/689048) – Bochum · **64**
+- [AI Engineer (f/m/d)](https://haszno.com/hu/allasok/kulso/689048) – Bochum · **62**
 
 ## Sonatafy Technology (1)
 
@@ -4592,8 +4589,8 @@ Haszno Score: **70**/100
 
 Haszno Score: **82**/100
 
-- [Senior DevOps Engineer &amp; AI Lead (m/w/d)](https://haszno.com/hu/allasok/kulso/822337) – Darmstadt · **82** · 🆕
-- [AI Automation Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/822336) – Darmstadt · **82** · 🆕
+- [Senior DevOps Engineer &amp; AI Lead (m/w/d)](https://haszno.com/hu/allasok/kulso/822337) – Darmstadt · **82**
+- [AI Automation Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/822336) – Darmstadt · **82**
 - [Junior AI Automation Engineer (m/w/d) Vollzeit oder Teilzeit](https://haszno.com/hu/allasok/kulso/822335) – Darmstadt · **82**
 
 ## Venice.ai (1)

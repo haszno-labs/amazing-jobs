@@ -65,6 +65,6 @@ Haszno Score: **67**/100
 
 ## Welo Global (1)
 
-Haszno Score: **56**/100
+Haszno Score: **53**/100
 
-- [Ads Quality Rater - Norwegian (Norway)](https://haszno.com/hu/allasok/kulso/516733) – Norway · remote · **56**
+- [Ads Quality Rater - Norwegian (Norway)](https://haszno.com/hu/allasok/kulso/516733) – Norway · remote · **53**

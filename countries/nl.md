@@ -74,7 +74,7 @@ Haszno Score: **70**/100
 
 ## Bjak (8)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Product Engineer - AI Neobank](https://haszno.com/hu/allasok/kulso/822708) – Netherlands · **80** · 🆕
 - [Product Engineer - AI Investing](https://haszno.com/hu/allasok/kulso/822707) – Netherlands · **80** · 🆕
@@ -83,7 +83,7 @@ Haszno Score: **78**/100
 - [Product Engineer - AI Finance](https://haszno.com/hu/allasok/kulso/822612) – Netherlands · **80** · 🆕
 - [Technical Product Lead - AI Finance](https://haszno.com/hu/allasok/kulso/822536) – Netherlands · **80** · 🆕
 - [Full Stack Software Engineer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/533173) – Netherlands · remote · **71**
-- [Applied AI Engineer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/516717) – Netherlands · remote · **69**
+- [Applied AI Engineer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/516717) – Netherlands · remote · **66**
 
 ## Chainguard (1)
 
@@ -188,12 +188,12 @@ Haszno Score: **74**/100
 
 ## Grafana Labs (4)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Commercial Account Executive, Acquisition \| Remote \| Netherlands](https://haszno.com/hu/allasok/kulso/814482) – Netherlands · remote · **80**
 - [Major Account Executive \| Remote \| Netherlands](https://haszno.com/hu/allasok/kulso/706244) – Netherlands · remote · **80**
 - [Senior Observability Architect \| Netherlands \| Remote](https://haszno.com/hu/allasok/kulso/591151) – Netherlands · remote · **71**
-- [Manager, Solutions Engineering \| NorBen \| Remote](https://haszno.com/hu/allasok/kulso/516721) – Netherlands · remote · **73**
+- [Manager, Solutions Engineering \| NorBen \| Remote](https://haszno.com/hu/allasok/kulso/516721) – Netherlands · remote · **70**
 
 ## Heineken (1)
 

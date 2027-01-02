@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-10,907 open jobs · 7,776 companies · Haszno Score 71/100 · 🆕 531 new in 24 h
+10,907 open jobs · 7,776 companies · Haszno Score 71/100 · 🆕 521 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -3534,9 +3534,9 @@ Haszno Score: **61**/100
 
 Haszno Score: **83**/100
 
-- [Field Flex Agent - 1099 Independent Contractor (Tuscon, Arizona)](https://haszno.com/hu/allasok/kulso/824293) – United States · remote · **84** · 🆕
-- [Field Flex Agent - 1099 Independent Contractor - Southern California (Riverside and San Bernardino)](https://haszno.com/hu/allasok/kulso/824290) – United States · remote · **84** · 🆕
-- [Senior Institutional Brokerage Sales](https://haszno.com/hu/allasok/kulso/824287) – United States · remote · **82** · 🆕
+- [Field Flex Agent - 1099 Independent Contractor (Tuscon, Arizona)](https://haszno.com/hu/allasok/kulso/824293) – United States · remote · **84**
+- [Field Flex Agent - 1099 Independent Contractor - Southern California (Riverside and San Bernardino)](https://haszno.com/hu/allasok/kulso/824290) – United States · remote · **84**
+- [Senior Institutional Brokerage Sales](https://haszno.com/hu/allasok/kulso/824287) – United States · remote · **82**
 
 ## MaintainX (2)
 
@@ -5683,8 +5683,8 @@ Haszno Score: **70**/100
 
 Haszno Score: **80**/100
 
-- [Metadata/Data Governance Analyst](https://haszno.com/hu/allasok/kulso/824296) – United States · remote · **82** · 🆕
-- [Test Engineer (Cloud &amp; Data Systems)](https://haszno.com/hu/allasok/kulso/824289) – United States · remote · **82** · 🆕
+- [Metadata/Data Governance Analyst](https://haszno.com/hu/allasok/kulso/824296) – United States · remote · **82**
+- [Test Engineer (Cloud &amp; Data Systems)](https://haszno.com/hu/allasok/kulso/824289) – United States · remote · **82**
 - [Database Administrator (Snowflake)](https://haszno.com/hu/allasok/kulso/804282) – United States · remote · **82**
 - [Data Engineer](https://haszno.com/hu/allasok/kulso/804280) – United States · remote · **84**
 - [Data Ops Engineer](https://haszno.com/hu/allasok/kulso/804276) – United States · remote · **82**
@@ -6033,8 +6033,8 @@ Haszno Score: **76**/100
 
 Haszno Score: **76**/100
 
-- [Account Executive, Enterprise - Texas](https://haszno.com/hu/allasok/kulso/824295) – United States · remote · **80** · 🆕
-- [Category Manager, Travel &amp; Events](https://haszno.com/hu/allasok/kulso/824292) – United States · remote · **82** · 🆕
+- [Account Executive, Enterprise - Texas](https://haszno.com/hu/allasok/kulso/824295) – United States · remote · **80**
+- [Category Manager, Travel &amp; Events](https://haszno.com/hu/allasok/kulso/824292) – United States · remote · **82**
 - [Strategic Accounts CSM (IC)](https://haszno.com/hu/allasok/kulso/798378) – United States · **77**
 - [Category Manager, Travel &amp; Events](https://haszno.com/hu/allasok/kulso/777838) – United States · **77**
 - [GTM AI Engineer](https://haszno.com/hu/allasok/kulso/771727) – United States · **77**
@@ -11814,9 +11814,9 @@ Haszno Score: **55**/100
 
 Haszno Score: **77**/100
 
-- [Account Provisioning Lead - Federal Health IT](https://haszno.com/hu/allasok/kulso/824294) – United States · remote · **82** · 🆕
-- [AI Engineer — Federal Health IT](https://haszno.com/hu/allasok/kulso/824291) – United States · remote · **80** · 🆕
-- [Backend Software Engineer — Secure Mission Systems](https://haszno.com/hu/allasok/kulso/824288) – United States · remote · **76** · 🆕
+- [Account Provisioning Lead - Federal Health IT](https://haszno.com/hu/allasok/kulso/824294) – United States · remote · **82**
+- [AI Engineer — Federal Health IT](https://haszno.com/hu/allasok/kulso/824291) – United States · remote · **80**
+- [Backend Software Engineer — Secure Mission Systems](https://haszno.com/hu/allasok/kulso/824288) – United States · remote · **76**
 - [FDA - Platform Engineer](https://haszno.com/hu/allasok/kulso/666527) – United States · **68**
 
 ## Radiology Partners (24)
@@ -12211,3 +12211,9 @@ Haszno Score: **70**/100
 Haszno Score: **65**/100
 
 - [Landscape Laborer](https://haszno.com/hu/allasok/kulso/704616) – Newtown, PA · **65**
+
+## Reconomy (1)
+
+Haszno Score: **70**/100
+
+- [Key Account Executive](https://haszno.com/hu/allasok/kulso/784093) – United States · **70**

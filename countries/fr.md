@@ -630,13 +630,13 @@ Haszno Score: **76**/100
 
 ## Mozilla (5)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Senior Software Engineer, Windows/Enterprise](https://haszno.com/hu/allasok/kulso/824058) – France · remote · **82**
 - [Strategic Account Manager, Firefox Enterprise](https://haszno.com/hu/allasok/kulso/809730) – France · remote · **82**
 - [Contract Senior Software Engineer, Firefox](https://haszno.com/hu/allasok/kulso/696093) – France · remote · **78**
 - [Firefox Enterprise Partnership Lead (France)](https://haszno.com/hu/allasok/kulso/665665) – France · remote · **71**
-- [Staff Performance Engineer, JavaScript Engine (SpiderMonkey)](https://haszno.com/hu/allasok/kulso/516723) – France · remote · **71**
+- [Staff Performance Engineer, JavaScript Engine (SpiderMonkey)](https://haszno.com/hu/allasok/kulso/516723) – France · remote · **68**
 
 ## Nabla (6)
 
