@@ -1,10 +1,10 @@
 # Japan – Japán
 
-51 open jobs · 31 companies · Haszno Score 76/100 · 🆕 11 new in 24 h
+51 open jobs · 31 companies · Haszno Score 76/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
 - [Account Manager, Japan](https://haszno.com/hu/allasok/kulso/833598) – StackAdapt – Japan · remote · **78** · 🆕
 - [Principal Solutions Architect, Japan](https://haszno.com/hu/allasok/kulso/833601) – Nebius – Japan · remote · **83** · 🆕
@@ -13,10 +13,6 @@
 - [Product Owner, Technical - AI Investing](https://haszno.com/hu/allasok/kulso/822535) – Bjak – Japan · **80** · 🆕
 - [Technical Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822537) – Bjak – Japan · **80** · 🆕
 - [Product Owner, Technical - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822551) – Bjak – Japan · **80** · 🆕
-- [Product Manager - AI Finance](https://haszno.com/hu/allasok/kulso/822660) – Bjak – Japan · **80** · 🆕
-- [Technical Lead](https://haszno.com/hu/allasok/kulso/822661) – Bjak – Japan · **80** · 🆕
-- [Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822702) – Bjak – Japan · **80** · 🆕
-- [Product Engineer - AI Finance](https://haszno.com/hu/allasok/kulso/822719) – Bjak – Japan · **80** · 🆕
 
 ## Acquia, Inc. (1)
 
@@ -66,10 +62,10 @@ Haszno Score: **81**/100
 
 Haszno Score: **79**/100
 
-- [Product Engineer - AI Finance](https://haszno.com/hu/allasok/kulso/822719) – Japan · **80** · 🆕
-- [Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822702) – Japan · **80** · 🆕
-- [Technical Lead](https://haszno.com/hu/allasok/kulso/822661) – Japan · **80** · 🆕
-- [Product Manager - AI Finance](https://haszno.com/hu/allasok/kulso/822660) – Japan · **80** · 🆕
+- [Product Engineer - AI Finance](https://haszno.com/hu/allasok/kulso/822719) – Japan · **80**
+- [Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822702) – Japan · **80**
+- [Technical Lead](https://haszno.com/hu/allasok/kulso/822661) – Japan · **80**
+- [Product Manager - AI Finance](https://haszno.com/hu/allasok/kulso/822660) – Japan · **80**
 - [Product Owner, Technical - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822551) – Japan · **80** · 🆕
 - [Technical Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822537) – Japan · **80** · 🆕
 - [Product Owner, Technical - AI Investing](https://haszno.com/hu/allasok/kulso/822535) – Japan · **80** · 🆕

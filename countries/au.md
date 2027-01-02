@@ -1,10 +1,10 @@
 # Australia – Ausztrália
 
-109 open jobs · 60 companies · Haszno Score 73/100 · 🆕 14 new in 24 h
+109 open jobs · 60 companies · Haszno Score 73/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
 - [Sales Development Representative - Australia](https://haszno.com/hu/allasok/kulso/836314) – MATTR – Australia · **70** · 🆕
 - [Become a Vendor](https://haszno.com/hu/allasok/kulso/836343) – clockOn.io – Australia · **70** · 🆕
@@ -13,13 +13,6 @@
 - [Technical Product Lead - AI Neobank](https://haszno.com/hu/allasok/kulso/822545) – Bjak – Australia · **80** · 🆕
 - [Product Engineer - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822550) – Bjak – Australia · **80** · 🆕
 - [Product Engineer - AI Finance](https://haszno.com/hu/allasok/kulso/822592) – Bjak – Australia · **80** · 🆕
-- [Product Manager - AI Investing](https://haszno.com/hu/allasok/kulso/822595) – Bjak – Australia · **80** · 🆕
-- [Technical Product Lead - AI Finance](https://haszno.com/hu/allasok/kulso/822624) – Bjak – Australia · **80** · 🆕
-- [Technical Product Manager - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822625) – Bjak – Australia · **80** · 🆕
-- [Product Manager - AI Finance](https://haszno.com/hu/allasok/kulso/822649) – Bjak – Australia · **80** · 🆕
-- [Technical Product Manager - AI Finance](https://haszno.com/hu/allasok/kulso/822658) – Bjak – Australia · **80** · 🆕
-- [Product Lead - AI Finance](https://haszno.com/hu/allasok/kulso/822705) – Bjak – Australia · **80** · 🆕
-- [Product Owner, Technical - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822709) – Bjak – Australia · **80** · 🆕
 
 ## ActiveCampaign (1)
 
@@ -68,13 +61,13 @@ Haszno Score: **70**/100
 
 Haszno Score: **75**/100
 
-- [Product Owner, Technical - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822709) – Australia · **80** · 🆕
-- [Product Lead - AI Finance](https://haszno.com/hu/allasok/kulso/822705) – Australia · **80** · 🆕
-- [Technical Product Manager - AI Finance](https://haszno.com/hu/allasok/kulso/822658) – Australia · **80** · 🆕
-- [Product Manager - AI Finance](https://haszno.com/hu/allasok/kulso/822649) – Australia · **80** · 🆕
-- [Technical Product Manager - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822625) – Australia · **80** · 🆕
-- [Technical Product Lead - AI Finance](https://haszno.com/hu/allasok/kulso/822624) – Australia · **80** · 🆕
-- [Product Manager - AI Investing](https://haszno.com/hu/allasok/kulso/822595) – Australia · **80** · 🆕
+- [Product Owner, Technical - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822709) – Australia · **80**
+- [Product Lead - AI Finance](https://haszno.com/hu/allasok/kulso/822705) – Australia · **80**
+- [Technical Product Manager - AI Finance](https://haszno.com/hu/allasok/kulso/822658) – Australia · **80**
+- [Product Manager - AI Finance](https://haszno.com/hu/allasok/kulso/822649) – Australia · **80**
+- [Technical Product Manager - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822625) – Australia · **80**
+- [Technical Product Lead - AI Finance](https://haszno.com/hu/allasok/kulso/822624) – Australia · **80**
+- [Product Manager - AI Investing](https://haszno.com/hu/allasok/kulso/822595) – Australia · **80**
 - [Product Engineer - AI Finance](https://haszno.com/hu/allasok/kulso/822592) – Australia · **80** · 🆕
 - [Product Engineer - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822550) – Australia · **80** · 🆕
 - [Technical Product Lead - AI Neobank](https://haszno.com/hu/allasok/kulso/822545) – Australia · **80** · 🆕

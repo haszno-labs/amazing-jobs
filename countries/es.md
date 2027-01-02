@@ -1,10 +1,10 @@
 # Spain – Spanyolország
 
-238 open jobs · 113 companies · Haszno Score 73/100 · 🆕 14 new in 24 h
+238 open jobs · 113 companies · Haszno Score 73/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
 - [DevOps Engineer](https://haszno.com/hu/allasok/kulso/836234) – Allot – Spain · **70** · 🆕
 - [iOS Developer](https://haszno.com/hu/allasok/kulso/837596) – Airalo – Spain · remote · **85** · 🆕
@@ -15,11 +15,6 @@
 - [Quant Finance Expert (Spain)](https://haszno.com/hu/allasok/kulso/827470) – Anyone AI – Spain · **80** · 🆕
 - [Technical Lead](https://haszno.com/hu/allasok/kulso/822566) – Bjak – Spain · **80** · 🆕
 - [Product Manager - AI Investing](https://haszno.com/hu/allasok/kulso/822591) – Bjak – Spain · **80** · 🆕
-- [Backend / Software Engineer sénior (IC) en Python, Django y AWS Serverless](https://haszno.com/hu/allasok/kulso/822632) – TECDATA ENGINEERING – Spain · **80** · 🆕
-- [Product Manager - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822648) – Bjak – Spain · **80** · 🆕
-- [Technical Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822651) – Bjak – Spain · **80** · 🆕
-- [Product Lead - AI Investing](https://haszno.com/hu/allasok/kulso/822689) – Bjak – Spain · **80** · 🆕
-- [Product Engineer - AI Neobank](https://haszno.com/hu/allasok/kulso/822710) – Bjak – Spain · **80** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -95,10 +90,10 @@ Haszno Score: **73**/100
 
 Haszno Score: **78**/100
 
-- [Product Engineer - AI Neobank](https://haszno.com/hu/allasok/kulso/822710) – Spain · **80** · 🆕
-- [Product Lead - AI Investing](https://haszno.com/hu/allasok/kulso/822689) – Spain · **80** · 🆕
-- [Technical Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822651) – Spain · **80** · 🆕
-- [Product Manager - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822648) – Spain · **80** · 🆕
+- [Product Engineer - AI Neobank](https://haszno.com/hu/allasok/kulso/822710) – Spain · **80**
+- [Product Lead - AI Investing](https://haszno.com/hu/allasok/kulso/822689) – Spain · **80**
+- [Technical Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822651) – Spain · **80**
+- [Product Manager - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822648) – Spain · **80**
 - [Product Manager - AI Investing](https://haszno.com/hu/allasok/kulso/822591) – Spain · **80** · 🆕
 - [Technical Lead](https://haszno.com/hu/allasok/kulso/822566) – Spain · **80** · 🆕
 - [Full Stack Engineer](https://haszno.com/hu/allasok/kulso/516715) – Spain · remote · **66**
@@ -689,7 +684,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **80**/100
 
-- [Backend / Software Engineer sénior (IC) en Python, Django y AWS Serverless](https://haszno.com/hu/allasok/kulso/822632) – Spain · **80** · 🆕
+- [Backend / Software Engineer sénior (IC) en Python, Django y AWS Serverless](https://haszno.com/hu/allasok/kulso/822632) – Spain · **80**
 - [Data Engineer - Palantir Foundry](https://haszno.com/hu/allasok/kulso/808344) – Spain · **80**
 - [Consultor/a Natural Adabas](https://haszno.com/hu/allasok/kulso/808331) – Spain · **80**
 - [Arquitecto/a de IA – Arquitectura, Plataforma y Gobierno Técnico](https://haszno.com/hu/allasok/kulso/808216) – Spain · **80**

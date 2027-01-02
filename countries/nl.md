@@ -1,17 +1,12 @@
 # Netherlands – Hollandia
 
-181 open jobs · 67 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
+181 open jobs · 67 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Technical Product Lead - AI Finance](https://haszno.com/hu/allasok/kulso/822536) – Bjak – Netherlands · **80** · 🆕
-- [Product Engineer - AI Finance](https://haszno.com/hu/allasok/kulso/822612) – Bjak – Netherlands · **80** · 🆕
-- [Product Manager - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822657) – Bjak – Netherlands · **80** · 🆕
-- [Product Lead - AI Finance](https://haszno.com/hu/allasok/kulso/822684) – Bjak – Netherlands · **80** · 🆕
-- [Product Engineer - AI Investing](https://haszno.com/hu/allasok/kulso/822707) – Bjak – Netherlands · **80** · 🆕
-- [Product Engineer - AI Neobank](https://haszno.com/hu/allasok/kulso/822708) – Bjak – Netherlands · **80** · 🆕
 
 ## ABN AMRO Bank N.V. (1)
 
@@ -76,11 +71,11 @@ Haszno Score: **70**/100
 
 Haszno Score: **77**/100
 
-- [Product Engineer - AI Neobank](https://haszno.com/hu/allasok/kulso/822708) – Netherlands · **80** · 🆕
-- [Product Engineer - AI Investing](https://haszno.com/hu/allasok/kulso/822707) – Netherlands · **80** · 🆕
-- [Product Lead - AI Finance](https://haszno.com/hu/allasok/kulso/822684) – Netherlands · **80** · 🆕
-- [Product Manager - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822657) – Netherlands · **80** · 🆕
-- [Product Engineer - AI Finance](https://haszno.com/hu/allasok/kulso/822612) – Netherlands · **80** · 🆕
+- [Product Engineer - AI Neobank](https://haszno.com/hu/allasok/kulso/822708) – Netherlands · **80**
+- [Product Engineer - AI Investing](https://haszno.com/hu/allasok/kulso/822707) – Netherlands · **80**
+- [Product Lead - AI Finance](https://haszno.com/hu/allasok/kulso/822684) – Netherlands · **80**
+- [Product Manager - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822657) – Netherlands · **80**
+- [Product Engineer - AI Finance](https://haszno.com/hu/allasok/kulso/822612) – Netherlands · **80**
 - [Technical Product Lead - AI Finance](https://haszno.com/hu/allasok/kulso/822536) – Netherlands · **80** · 🆕
 - [Full Stack Software Engineer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/533173) – Netherlands · remote · **71**
 - [Applied AI Engineer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/516717) – Netherlands · remote · **66**

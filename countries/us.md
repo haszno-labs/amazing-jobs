@@ -1,12 +1,12 @@
 # United States – Egyesült Államok
 
-10,907 open jobs · 7,776 companies · Haszno Score 71/100 · 🆕 521 new in 24 h
+10,907 open jobs · 7,776 companies · Haszno Score 71/100 · 🆕 501 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **#–D** · [D–K](us-2.md) · [K–R](us-3.md) · [R–Z](us-4.md) · [Z](us-5.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (521)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (501)
 
 - [Senior Accounts Payable Specialist](https://haszno.com/hu/allasok/kulso/836233) – VSP Vision – United States · **73** · 🆕
 - [Re-Entry Admissions Representative](https://haszno.com/hu/allasok/kulso/836235) – South University – United States · **73** · 🆕
@@ -48,7 +48,7 @@
 - [Program Manager](https://haszno.com/hu/allasok/kulso/837841) – Fieldguide – United States · remote · **80** · 🆕
 - [Strategic Account Manager, Contract Services - CRO &amp; CDMO (US EST based)](https://haszno.com/hu/allasok/kulso/837842) – Sapio Sciences – United States · remote · **79** · 🆕
 - [Senior Fullstack Engineer, FanX AI](https://haszno.com/hu/allasok/kulso/837843) – SeatGeek – United States · remote · **84** · 🆕
-- … 481 more, marked 🆕 in the company list (all parts)
+- … 461 more, marked 🆕 in the company list (all parts)
 
 ## 1M LLC (1)
 
@@ -2221,10 +2221,10 @@ Haszno Score: **76**/100
 
 ## Amplify (2)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Virtual Tutor - Maryland](https://haszno.com/hu/allasok/kulso/688736) – United States · remote · **71**
-- [Senior Full-Stack Software Engineer](https://haszno.com/hu/allasok/kulso/688730) – United States · remote · **73**
+- [Virtual Tutor - Maryland](https://haszno.com/hu/allasok/kulso/688736) – United States · remote · **69**
+- [Senior Full-Stack Software Engineer](https://haszno.com/hu/allasok/kulso/688730) – United States · remote · **71**
 
 ## Amplitude (1)
 
@@ -3389,7 +3389,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **70**/100
 
-- [Account Manager](https://haszno.com/hu/allasok/kulso/822686) – United States · **70** · 🆕
+- [Account Manager](https://haszno.com/hu/allasok/kulso/822686) – United States · **70**
 
 ## Aviso Edge, Inc. (1)
 
@@ -5054,10 +5054,10 @@ Haszno Score: **76**/100
 
 Haszno Score: **76**/100
 
-- [Technical Product Manager - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822703) – United States · **80** · 🆕
-- [Product Lead - AI Investing](https://haszno.com/hu/allasok/kulso/822637) – United States · **80** · 🆕
-- [Technical Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822630) – United States · **80** · 🆕
-- [Technical Product Lead - AI Finance](https://haszno.com/hu/allasok/kulso/822594) – United States · **80** · 🆕
+- [Technical Product Manager - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822703) – United States · **80**
+- [Product Lead - AI Investing](https://haszno.com/hu/allasok/kulso/822637) – United States · **80**
+- [Technical Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822630) – United States · **80**
+- [Technical Product Lead - AI Finance](https://haszno.com/hu/allasok/kulso/822594) – United States · **80**
 - [Lead Engineer (US)](https://haszno.com/hu/allasok/kulso/742048) – United States · remote · **71**
 - [Engineering Manager](https://haszno.com/hu/allasok/kulso/631303) – United States · **73**
 - [Lead Engineer - AI-Native Email App](https://haszno.com/hu/allasok/kulso/631287) – United States · **73**
@@ -5111,7 +5111,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **70**/100
 
-- [SkillBridge Extern - Security](https://haszno.com/hu/allasok/kulso/822600) – United States · **70** · 🆕
+- [SkillBridge Extern - Security](https://haszno.com/hu/allasok/kulso/822600) – United States · **70**
 
 ## Blackbaud (2)
 
@@ -7758,7 +7758,7 @@ Haszno Score: **87**/100
 Haszno Score: **72**/100
 
 - [Workforce Modernization Architect](https://haszno.com/hu/allasok/kulso/696328) – United States · remote · **73**
-- [Senior Project Manager](https://haszno.com/hu/allasok/kulso/688734) – United States · remote · **71**
+- [Senior Project Manager](https://haszno.com/hu/allasok/kulso/688734) – United States · remote · **69**
 - [Accounting Supervisor (west coast)](https://haszno.com/hu/allasok/kulso/675111) – United States · remote · **73**
 - [Business Analyst - Workforce Development Software](https://haszno.com/hu/allasok/kulso/675106) – United States · remote · **73**
 - [Director of Workforce Transformation](https://haszno.com/hu/allasok/kulso/675102) – United States · remote · **71**
@@ -9449,9 +9449,9 @@ Haszno Score: **71**/100
 
 Haszno Score: **73**/100
 
-- [Member of Technical Staff, Agents](https://haszno.com/hu/allasok/kulso/822642) – United States · **77** · 🆕
-- [Data Scientist](https://haszno.com/hu/allasok/kulso/822626) – United States · **77** · 🆕
-- [Founding B2B Sales Representative, AI Infrastructure](https://haszno.com/hu/allasok/kulso/822593) – United States · **77** · 🆕
+- [Member of Technical Staff, Agents](https://haszno.com/hu/allasok/kulso/822642) – United States · **77**
+- [Data Scientist](https://haszno.com/hu/allasok/kulso/822626) – United States · **77**
+- [Founding B2B Sales Representative, AI Infrastructure](https://haszno.com/hu/allasok/kulso/822593) – United States · **77**
 - [Senior Agent Engineer](https://haszno.com/hu/allasok/kulso/752386) – United States · **72**
 - [Member of Technical Staff](https://haszno.com/hu/allasok/kulso/752385) – United States · **72**
 - [AI Forward Deployed Strategist](https://haszno.com/hu/allasok/kulso/752382) – United States · **72**
@@ -10715,9 +10715,9 @@ Haszno Score: **70**/100
 
 ## CoVar (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [General Manager, AI Test &amp; Evaluation Products](https://haszno.com/hu/allasok/kulso/688740) – United States · remote · **70**
+- [General Manager, AI Test &amp; Evaluation Products](https://haszno.com/hu/allasok/kulso/688740) – United States · remote · **68**
 
 ## CoverMyMeds (2)
 
@@ -11318,7 +11318,7 @@ Haszno Score: **79**/100
 
 Haszno Score: **70**/100
 
-- [Account Executive - West](https://haszno.com/hu/allasok/kulso/822667) – United States · **70** · 🆕
+- [Account Executive - West](https://haszno.com/hu/allasok/kulso/822667) – United States · **70**
 
 ## Cyera (3)
 

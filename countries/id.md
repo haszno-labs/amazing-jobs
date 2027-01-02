@@ -1,15 +1,13 @@
 # Indonesia – Indonézia
 
-19 open jobs · 12 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
+19 open jobs · 12 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Product Engineer - AI Finance](https://haszno.com/hu/allasok/kulso/822526) – Bjak – Indonesia · **80** · 🆕
 - [Product Manager - AI Investing](https://haszno.com/hu/allasok/kulso/822573) – Bjak – Indonesia · **80** · 🆕
-- [Lead Software Engineer](https://haszno.com/hu/allasok/kulso/822635) – Bjak – Indonesia · **80** · 🆕
-- [Product Manager - AI Finance](https://haszno.com/hu/allasok/kulso/822681) – Bjak – Indonesia · **80** · 🆕
 
 ## AccorHotel (1)
 
@@ -27,8 +25,8 @@ Haszno Score: **68**/100
 
 Haszno Score: **79**/100
 
-- [Product Manager - AI Finance](https://haszno.com/hu/allasok/kulso/822681) – Indonesia · **80** · 🆕
-- [Lead Software Engineer](https://haszno.com/hu/allasok/kulso/822635) – Indonesia · **80** · 🆕
+- [Product Manager - AI Finance](https://haszno.com/hu/allasok/kulso/822681) – Indonesia · **80**
+- [Lead Software Engineer](https://haszno.com/hu/allasok/kulso/822635) – Indonesia · **80**
 - [Product Manager - AI Investing](https://haszno.com/hu/allasok/kulso/822573) – Indonesia · **80** · 🆕
 - [Product Engineer - AI Finance](https://haszno.com/hu/allasok/kulso/822526) – Indonesia · **80** · 🆕
 - [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/631216) – Indonesia · **73**

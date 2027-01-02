@@ -1,10 +1,10 @@
 # Management – Menedzsment · Hungary – Magyarország
 
-571 open jobs · 357 companies · Haszno Score 76/100 · 🆕 17 new in 24 h
+570 open jobs · 356 companies · Haszno Score 76/100 · 🆕 16 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
 
 - [Piaci Elemző](https://haszno.com/hu/allasok/kulso/832517) – Beck And Partners Kft. – Debrecen · **85** · 🆕
 - [Project and Product Cost Analyst](https://haszno.com/hu/allasok/kulso/829934) – KUKA – Taksony · **77** · 🆕
@@ -22,7 +22,6 @@
 - [Cyber Detect &amp; Respond Advisor](https://haszno.com/hu/allasok/kulso/823296) – Deloitte AG – Hungary · **75** · 🆕
 - [Senior Product Manager - all genders](https://haszno.com/hu/allasok/kulso/823336) – Cembra Money Bank AG – Hungary · **75** · 🆕
 - [Consultant / Senior Consultant - Microsoft - PMO](https://haszno.com/hu/allasok/kulso/823337) – KPMG – Hungary · **69** · 🆕
-- [Osztályvezető (kert osztály) - Budaörs](https://haszno.com/hu/allasok/kulso/823286) – Obi Hungary Retail Kft. – Budaörs · **81** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -93,12 +92,6 @@ Haszno Score: **71**/100
 Haszno Score: **70**/100
 
 - [Ügyfélkommunikáció és Küldeménykezelés vezető](https://haszno.com/hu/allasok/kulso/375373) – Budapest · **70**
-
-## Alpha Financial Markets Consulting (1)
-
-Haszno Score: **74**/100
-
-- [Business Support &amp; Analysis Assistant](https://haszno.com/hu/allasok/kulso/599769) – Budapest · **74**
 
 ## Alstom Hungary Kft. (1)
 
@@ -1581,7 +1574,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **81**/100
 
-- [Osztályvezető (kert osztály) - Budaörs](https://haszno.com/hu/allasok/kulso/823286) – Budaörs · **81** · 🆕
+- [Osztályvezető (kert osztály) - Budaörs](https://haszno.com/hu/allasok/kulso/823286) – Budaörs · **81**
 
 ## OEC Clinical Research Sites (1)
 

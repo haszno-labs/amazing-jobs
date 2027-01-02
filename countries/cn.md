@@ -1,10 +1,10 @@
 # China – Kína
 
-107 open jobs · 56 companies · Haszno Score 72/100 · 🆕 17 new in 24 h
+107 open jobs · 56 companies · Haszno Score 72/100 · 🆕 10 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
 - [District Manager](https://haszno.com/hu/allasok/kulso/836313) – AbbVie – China · **77** · 🆕
 - [Content Manager](https://haszno.com/hu/allasok/kulso/831833) – VT Markets – China · **70** · 🆕
@@ -16,13 +16,6 @@
 - [Technical Product Manager - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822528) – Bjak – China · **80** · 🆕
 - [Business Unit Head - AI Native Email App](https://haszno.com/hu/allasok/kulso/822553) – Bjak – China · **80** · 🆕
 - [Technical Product Lead - AI Neobank](https://haszno.com/hu/allasok/kulso/822567) – Bjak – China · **80** · 🆕
-- [Product Engineer - AI Investing](https://haszno.com/hu/allasok/kulso/822664) – Bjak – China · **80** · 🆕
-- [Product Manager - AI Finance](https://haszno.com/hu/allasok/kulso/822682) – Bjak – China · **80** · 🆕
-- [Technical Product Manager - AI Finance](https://haszno.com/hu/allasok/kulso/822696) – Bjak – China · **80** · 🆕
-- [Special Officer](https://haszno.com/hu/allasok/kulso/829037) – Bjak – China · remote · **76** · 🆕
-- [Chief of Staff - AI Neobank App](https://haszno.com/hu/allasok/kulso/829040) – Bjak – China · remote · **76** · 🆕
-- [Founder's Office](https://haszno.com/hu/allasok/kulso/829042) – Bjak – China · remote · **78** · 🆕
-- [Strategy &amp; Operations Lead](https://haszno.com/hu/allasok/kulso/829043) – Bjak – China · remote · **76** · 🆕
 
 ## ABB (1)
 
@@ -108,15 +101,15 @@ Haszno Score: **68**/100
 
 Haszno Score: **75**/100
 
-- [Strategy &amp; Operations Lead](https://haszno.com/hu/allasok/kulso/829043) – China · remote · **76** · 🆕
-- [Founder's Office](https://haszno.com/hu/allasok/kulso/829042) – China · remote · **78** · 🆕
-- [Chief of Staff - AI Neobank App](https://haszno.com/hu/allasok/kulso/829040) – China · remote · **76** · 🆕
-- [Special Officer](https://haszno.com/hu/allasok/kulso/829037) – China · remote · **76** · 🆕
+- [Strategy &amp; Operations Lead](https://haszno.com/hu/allasok/kulso/829043) – China · remote · **76**
+- [Founder's Office](https://haszno.com/hu/allasok/kulso/829042) – China · remote · **78**
+- [Chief of Staff - AI Neobank App](https://haszno.com/hu/allasok/kulso/829040) – China · remote · **76**
+- [Special Officer](https://haszno.com/hu/allasok/kulso/829037) – China · remote · **76**
 - [Lead Engineer - Wealth Management Apps](https://haszno.com/hu/allasok/kulso/829018) – China · remote · **76** · 🆕
 - [Lead Engineer (China)](https://haszno.com/hu/allasok/kulso/828999) – China · remote · **76** · 🆕
-- [Technical Product Manager - AI Finance](https://haszno.com/hu/allasok/kulso/822696) – China · **80** · 🆕
-- [Product Manager - AI Finance](https://haszno.com/hu/allasok/kulso/822682) – China · **80** · 🆕
-- [Product Engineer - AI Investing](https://haszno.com/hu/allasok/kulso/822664) – China · **80** · 🆕
+- [Technical Product Manager - AI Finance](https://haszno.com/hu/allasok/kulso/822696) – China · **80**
+- [Product Manager - AI Finance](https://haszno.com/hu/allasok/kulso/822682) – China · **80**
+- [Product Engineer - AI Investing](https://haszno.com/hu/allasok/kulso/822664) – China · **80**
 - [Technical Product Lead - AI Neobank](https://haszno.com/hu/allasok/kulso/822567) – China · **80** · 🆕
 - [Business Unit Head - AI Native Email App](https://haszno.com/hu/allasok/kulso/822553) – China · **80** · 🆕
 - [Technical Product Manager - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822528) – China · **80** · 🆕

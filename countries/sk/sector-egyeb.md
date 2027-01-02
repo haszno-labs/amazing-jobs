@@ -1,14 +1,10 @@
 # Other – Egyéb · Slovakia – Szlovákia
 
-4,761 open jobs · 2,207 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
+4,761 open jobs · 2,207 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](sector-egyeb-2.md)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [PREDAVAČ/KA V ODDELENÍ ZÁHRADY A ZOO, BRATISLAVA, RUŽINOV](https://haszno.com/hu/allasok/kulso/821785) – HORNBACH BAUMARKT CS – Ružinov · **68** · 🆕
 
 ## "BORINKA - ALZHEIMERCENTRUM", Zariadenie sociálnych služieb Nitra (1)
 
@@ -5762,7 +5758,7 @@ Haszno Score: **67**/100
 
 Haszno Score: **68**/100
 
-- [PREDAVAČ/KA V ODDELENÍ ZÁHRADY A ZOO, BRATISLAVA, RUŽINOV](https://haszno.com/hu/allasok/kulso/821785) – Ružinov · **68** · 🆕
+- [PREDAVAČ/KA V ODDELENÍ ZÁHRADY A ZOO, BRATISLAVA, RUŽINOV](https://haszno.com/hu/allasok/kulso/821785) – Ružinov · **68**
 
 ## Hornonitrianske bane Prievidza, a.s. v skratke HBP, a.s. (1)
 
@@ -8397,3 +8393,11 @@ Haszno Score: **74**/100
 
 - [Obchodno-technický zástupca/obchodno -technická zástupkyňa pre Nitriansky región](https://haszno.com/hu/allasok/kulso/636665) – Nitriansky kraj · **82**
 - [Produktový manažér/manažérka – produkty pre hydroizoláciu](https://haszno.com/hu/allasok/kulso/595173) – Slovakia · **65**
+
+## Maplan s. r. o. (3)
+
+Haszno Score: **73**/100
+
+- [Zámočník / Zvárač](https://haszno.com/hu/allasok/kulso/576394) – Priemyselná, Malacky · **73**
+- [Vedúci/a zmeny](https://haszno.com/hu/allasok/kulso/576312) – Priemyselná 6000, Malacky · **73**
+- [Montážny pracovník/čka pre nástrojáreň](https://haszno.com/hu/allasok/kulso/576309) – Priemyselná 6000, Malacky · **73**

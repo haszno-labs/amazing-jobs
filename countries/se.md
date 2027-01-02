@@ -1,12 +1,12 @@
 # Sweden – Svédország
 
-9,731 open jobs · 2,376 companies · Haszno Score 76/100 · 🆕 67 new in 24 h
+9,731 open jobs · 2,376 companies · Haszno Score 76/100 · 🆕 63 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](se-2.md) · [3](se-3.md) · [4](se-4.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (67)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (63)
 
 - [Konsult Sjuksköterska, tandläkare, läkare Sökes till Skönhetsklinik](https://haszno.com/hu/allasok/kulso/835484) – Skönhetsgruppen of Sweden AB – Sundbyberg · **77** · 🆕
 - [Befälhavare klass VI &amp; eller VII, inre fart 2027](https://haszno.com/hu/allasok/kulso/835486) – Rederi Mälarstaden AB – Västerås · **78** · 🆕
@@ -48,7 +48,7 @@
 - [Enhetschef till Falcks Ambulansverksamhet i Skåne](https://haszno.com/hu/allasok/kulso/828122) – Falck Ambulans AB – Lund · **77** · 🆕
 - [Restaurangbiträde, Burger King Borlänge](https://haszno.com/hu/allasok/kulso/828121) – B.King Group AB – Borlänge · **78** · 🆕
 - [Självständig Säljkonsult – Distans \| Independent Sales Consultant](https://haszno.com/hu/allasok/kulso/828120) – Global Crowdproject AB – Sweden · **72** · 🆕
-- … 27 more, marked 🆕 in the company list (all parts)
+- … 23 more, marked 🆕 in the company list (all parts)
 
 ## ¦nyt pilsnercafé AB (1)
 
@@ -2685,10 +2685,10 @@ Haszno Score: **77**/100
 
 Haszno Score: **77**/100
 
-- [Product Lead - AI Finance](https://haszno.com/hu/allasok/kulso/822653) – Sweden · **80** · 🆕
-- [Technical Product Manager - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822650) – Sweden · **80** · 🆕
-- [Product Manager - AI Finance](https://haszno.com/hu/allasok/kulso/822619) – Sweden · **80** · 🆕
-- [Principal Software Engineer](https://haszno.com/hu/allasok/kulso/822613) – Sweden · **80** · 🆕
+- [Product Lead - AI Finance](https://haszno.com/hu/allasok/kulso/822653) – Sweden · **80**
+- [Technical Product Manager - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822650) – Sweden · **80**
+- [Product Manager - AI Finance](https://haszno.com/hu/allasok/kulso/822619) – Sweden · **80**
+- [Principal Software Engineer](https://haszno.com/hu/allasok/kulso/822613) – Sweden · **80**
 - [Product Owner, Technical - AI Finance](https://haszno.com/hu/allasok/kulso/822555) – Sweden · **80** · 🆕
 - [Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822529) – Sweden · **80** · 🆕
 - [Technical Lead](https://haszno.com/hu/allasok/kulso/822524) – Sweden · **80** · 🆕

@@ -1,6 +1,6 @@
 # International, several countries or worldwide – Nemzetközi, több országban vagy világszerte
 
-4,959 open jobs · 1,580 companies · Haszno Score 73/100 · 🆕 27 new in 24 h
+4,956 open jobs · 1,580 companies · Haszno Score 73/100 · 🆕 24 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1098,9 +1098,9 @@ Haszno Score: **65**/100
 
 ## POSEIDON (6)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
-- [Brand Partnerships Intern (Commercial &amp; Sales)](https://haszno.com/hu/allasok/kulso/519267) – remote · **76**
+- [Brand Partnerships Intern (Commercial &amp; Sales)](https://haszno.com/hu/allasok/kulso/519267) – remote · **73**
 - [Influencer Management &amp; Influencer Marketing Coordinator](https://haszno.com/hu/allasok/kulso/519263) – remote · **78**
 - [Influencer Management &amp; PR Intern](https://haszno.com/hu/allasok/kulso/510113) – remote · **75**
 - [Communications &amp; Social Media Intern](https://haszno.com/hu/allasok/kulso/495441) – remote · **73**
@@ -2538,7 +2538,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **78**/100
 
-- [Account Executive, EMEA](https://haszno.com/hu/allasok/kulso/828758) – Denmark, Portugal, United Kingdom · remote · **78** · 🆕
+- [Account Executive, EMEA](https://haszno.com/hu/allasok/kulso/828758) – Denmark, Portugal, United Kingdom · remote · **78**
 - [Customer Success Engineer](https://haszno.com/hu/allasok/kulso/824320) – Canada, United States · remote · **76**
 - [Sales Engineer, EMEA](https://haszno.com/hu/allasok/kulso/737170) – Denmark, Portugal, United Kingdom · remote · **80**
 - [Manager, Technical Account Teams (Europe)](https://haszno.com/hu/allasok/kulso/688399) – remote · **76**
@@ -3717,7 +3717,7 @@ Haszno Score: **75**/100
 - [Freelance Full-Time English into Simplified Chinese (China) CTD Module Language](https://haszno.com/hu/allasok/kulso/650381) – remote · **81**
 - [Freelance Translator - Thai (Thailand) - Medical Benefits](https://haszno.com/hu/allasok/kulso/600795) – remote · **81**
 - [Player Support Agent (Korean)](https://haszno.com/hu/allasok/kulso/516104) – remote · **80**
-- [TransPerfect \| Spanish into Latvian Freelance Linguist](https://haszno.com/hu/allasok/kulso/516096) – remote · **73**
+- [TransPerfect \| Spanish into Latvian Freelance Linguist](https://haszno.com/hu/allasok/kulso/516096) – remote · **70**
 - [Freelance English into Tajik - Technical](https://haszno.com/hu/allasok/kulso/416151) – remote · **73**
 - [Freelance English into Irish Translator - Legal and/or Technical](https://haszno.com/hu/allasok/kulso/307774) – remote · **76**
 - [Player Support Agent (German) - Remote](https://haszno.com/hu/allasok/kulso/297858) – remote · **80**
@@ -4726,7 +4726,7 @@ Haszno Score: **77**/100
 - [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/773231) – remote · **83**
 - [Piping and Instrumentation Diagram (P&amp;ID) Specialist](https://haszno.com/hu/allasok/kulso/214248) – remote · **65**
 
-## WIRE IT (19)
+## WIRE IT (18)
 
 Haszno Score: **77**/100
 
@@ -4736,7 +4736,6 @@ Haszno Score: **77**/100
 - [Network Deployment &amp; Integration Engineer](https://haszno.com/hu/allasok/kulso/567840) – remote · **79**
 - [Connectivity &amp; Network Engineer](https://haszno.com/hu/allasok/kulso/551694) – remote · **79**
 - [Market Services Customer Technical Project Manager](https://haszno.com/hu/allasok/kulso/538196) – remote · **81**
-- [Senior PHP Symfony Developer](https://haszno.com/hu/allasok/kulso/531870) – remote · **76**
 - [Enterprise Architect](https://haszno.com/hu/allasok/kulso/403577) – remote · **78**
 - [Subscriber Management - Integration Engineer](https://haszno.com/hu/allasok/kulso/394059) – remote · **78**
 - [Project Manager (French Speaker)](https://haszno.com/hu/allasok/kulso/335430) – remote · **78**

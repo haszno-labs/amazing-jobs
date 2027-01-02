@@ -3531,8 +3531,8 @@ Haszno Score: **69**/100
 
 Haszno Score: **68**/100
 
-- [ASISTENT/-KA OBLASTNÉHO RIADITEĽA](https://haszno.com/hu/allasok/kulso/821788) – Ružinov · **68** · 🆕
-- [PREDAVAČ/KA V ODDELENÍ ZÁHRADY A ZOO, BRATISLAVA, RUŽINOV](https://haszno.com/hu/allasok/kulso/821785) – Ružinov · **68** · 🆕
+- [ASISTENT/-KA OBLASTNÉHO RIADITEĽA](https://haszno.com/hu/allasok/kulso/821788) – Ružinov · **68**
+- [PREDAVAČ/KA V ODDELENÍ ZÁHRADY A ZOO, BRATISLAVA, RUŽINOV](https://haszno.com/hu/allasok/kulso/821785) – Ružinov · **68**
 
 ## Hornonitrianske bane Prievidza, a.s. v skratke HBP, a.s. (2)
 

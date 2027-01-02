@@ -510,7 +510,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **78**/100
 
-- [Customer Quality Engineer](https://haszno.com/hu/allasok/kulso/821786) – Kechnec · **78** · 🆕
+- [Customer Quality Engineer](https://haszno.com/hu/allasok/kulso/821786) – Kechnec · **78**
 
 ## MAGNA, občianske združenie (2)
 
@@ -5336,7 +5336,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **82**/100
 
-- [IT Operations Engineer](https://haszno.com/hu/allasok/kulso/821789) – Bratislava · remote · **82** · 🆕
+- [IT Operations Engineer](https://haszno.com/hu/allasok/kulso/821789) – Bratislava · remote · **82**
 
 ## PLAYSYSTEM SPORT s. r. o. (1)
 

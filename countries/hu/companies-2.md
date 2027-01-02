@@ -6,12 +6,6 @@ All jobs by company – Minden állás cégek szerint · Hungary – Magyarorsz�
 
 [#–O](companies.md) · **O–Z**
 
-## Obudai Egyetem (1)
-
-Haszno Score: **78**/100
-
-- [Projekt pénzügyi menedzser](https://haszno.com/hu/allasok/kulso/813802) – Budapest · **78**
-
 ## OEC Clinical Research Sites (1)
 
 Haszno Score: **72**/100
@@ -3503,9 +3497,9 @@ Haszno Score: **70**/100
 
 ## Varosi Ingatlaniroda Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Ingatlanértékesítő](https://haszno.com/hu/allasok/kulso/687525) – Budapest · **78**
+- [Ingatlanértékesítő](https://haszno.com/hu/allasok/kulso/687525) – Budapest · **76**
 
 ## Varosliget Zrt. (2)
 

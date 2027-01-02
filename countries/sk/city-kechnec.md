@@ -1,12 +1,8 @@
 # Kechnec · Slovakia – Szlovákia
 
-45 open jobs · 17 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
+45 open jobs · 17 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Customer Quality Engineer](https://haszno.com/hu/allasok/kulso/821786) – Magna International – Kechnec · **78** · 🆕
 
 ## Clean space s. r. o. (3)
 
@@ -95,7 +91,7 @@ Haszno Score: **67**/100
 
 Haszno Score: **78**/100
 
-- [Customer Quality Engineer](https://haszno.com/hu/allasok/kulso/821786) – Kechnec · **78** · 🆕
+- [Customer Quality Engineer](https://haszno.com/hu/allasok/kulso/821786) – Kechnec · **78**
 
 ## ManpowerGroup Slovensko s.r.o. (1)
 

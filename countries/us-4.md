@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-10,907 open jobs · 7,776 companies · Haszno Score 71/100 · 🆕 521 new in 24 h
+10,907 open jobs · 7,776 companies · Haszno Score 71/100 · 🆕 501 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -7914,13 +7914,13 @@ Haszno Score: **67**/100
 
 ## Tines (5)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [Regional Vice President of Sales - Commercial West](https://haszno.com/hu/allasok/kulso/814750) – United States · remote · **74**
 - [Strategic Account Executive - Chicago](https://haszno.com/hu/allasok/kulso/814747) – United States · remote · **74**
 - [Senior Partner Marketing Manager](https://haszno.com/hu/allasok/kulso/751243) – United States · remote · **69**
 - [Staff GRC Analyst](https://haszno.com/hu/allasok/kulso/751237) – United States · remote · **73**
-- [Senior Manager, Pricing](https://haszno.com/hu/allasok/kulso/688732) – United States · remote · **69**
+- [Senior Manager, Pricing](https://haszno.com/hu/allasok/kulso/688732) – United States · remote · **67**
 
 ## Tipton Farms Inc (1)
 
@@ -9436,7 +9436,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **74**/100
 
-- [COBOL Programmer, zOS Mainframe](https://haszno.com/hu/allasok/kulso/822700) – United States · **77** · 🆕
+- [COBOL Programmer, zOS Mainframe](https://haszno.com/hu/allasok/kulso/822700) – United States · **77**
 - [Associate Systems Admin](https://haszno.com/hu/allasok/kulso/680003) – United States · **70**
 
 ## Unite Us (2)
@@ -12343,8 +12343,8 @@ Haszno Score: **81**/100
 
 - [Regional Business Director, South Central](https://haszno.com/hu/allasok/kulso/837858) – United States · remote · **86** · 🆕
 - [Regional Business Director, Southeast](https://haszno.com/hu/allasok/kulso/837852) – United States · remote · **86** · 🆕
-- [Regional Business Director, Mid-Atlantic South](https://haszno.com/hu/allasok/kulso/688738) – United States · remote · **81**
-- [Regional Business Director, Midwest](https://haszno.com/hu/allasok/kulso/688733) – United States · remote · **81**
+- [Regional Business Director, Mid-Atlantic South](https://haszno.com/hu/allasok/kulso/688738) – United States · remote · **79**
+- [Regional Business Director, Midwest](https://haszno.com/hu/allasok/kulso/688733) – United States · remote · **79**
 - [Regional Business Director, Northwest](https://haszno.com/hu/allasok/kulso/665907) – United States · remote · **79**
 - [Regional Business Director, Northeast](https://haszno.com/hu/allasok/kulso/665904) – United States · remote · **79**
 - [Regional Business Director, Great Lakes](https://haszno.com/hu/allasok/kulso/665902) – United States · remote · **79**

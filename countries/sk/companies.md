@@ -6972,7 +6972,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **72**/100
 
-- [Senior Mainframe Support Engineer](https://haszno.com/hu/allasok/kulso/821787) – Banská Bystrica · **82** · 🆕
+- [Senior Mainframe Support Engineer](https://haszno.com/hu/allasok/kulso/821787) – Banská Bystrica · **82**
 - [Cutover Manager – SCM Deployment](https://haszno.com/hu/allasok/kulso/707184) – Banská Bystrica · **75**
 - [Senior SAP ETD Consultant](https://haszno.com/hu/allasok/kulso/680680) – Banská Bystrica · **75**
 - [Senior SAP S/4HANA Logistics Consultant / Lead](https://haszno.com/hu/allasok/kulso/677433) – Banská Bystrica · **75**

@@ -1,10 +1,10 @@
 # Philippines – Fülöp-szigetek
 
-205 open jobs · 106 companies · Haszno Score 74/100 · 🆕 15 new in 24 h
+205 open jobs · 106 companies · Haszno Score 74/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
 - [Medical Billing Specialist, Workers' Compensation and No-Fault (ModMed, Neurosur](https://haszno.com/hu/allasok/kulso/836236) – RCM Staff LLC – Philippines · **78** · 🆕
 - [Website Developer](https://haszno.com/hu/allasok/kulso/836241) – Mira Staffing – Philippines · **70** · 🆕
@@ -17,10 +17,6 @@
 - [Product Manager - AI Finance](https://haszno.com/hu/allasok/kulso/822540) – Bjak – Philippines · **80** · 🆕
 - [Technical Product Lead - AI Investing](https://haszno.com/hu/allasok/kulso/822572) – Bjak – Philippines · **80** · 🆕
 - [Lead Software Engineer](https://haszno.com/hu/allasok/kulso/822589) – Bjak – Philippines · **80** · 🆕
-- [Product Owner, Technical - AI Investing](https://haszno.com/hu/allasok/kulso/822627) – Bjak – Philippines · **80** · 🆕
-- [Technical Product Manager - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822670) – Bjak – Philippines · **80** · 🆕
-- [Product Lead - AI Investing](https://haszno.com/hu/allasok/kulso/822679) – Bjak – Philippines · **80** · 🆕
-- [Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822718) – Bjak – Philippines · **80** · 🆕
 
 ## 8x8 (1)
 
@@ -117,10 +113,10 @@ Haszno Score: **83**/100
 
 Haszno Score: **77**/100
 
-- [Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822718) – Philippines · **80** · 🆕
-- [Product Lead - AI Investing](https://haszno.com/hu/allasok/kulso/822679) – Philippines · **80** · 🆕
-- [Technical Product Manager - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822670) – Philippines · **80** · 🆕
-- [Product Owner, Technical - AI Investing](https://haszno.com/hu/allasok/kulso/822627) – Philippines · **80** · 🆕
+- [Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822718) – Philippines · **80**
+- [Product Lead - AI Investing](https://haszno.com/hu/allasok/kulso/822679) – Philippines · **80**
+- [Technical Product Manager - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822670) – Philippines · **80**
+- [Product Owner, Technical - AI Investing](https://haszno.com/hu/allasok/kulso/822627) – Philippines · **80**
 - [Lead Software Engineer](https://haszno.com/hu/allasok/kulso/822589) – Philippines · **80** · 🆕
 - [Technical Product Lead - AI Investing](https://haszno.com/hu/allasok/kulso/822572) – Philippines · **80** · 🆕
 - [Product Manager - AI Finance](https://haszno.com/hu/allasok/kulso/822540) – Philippines · **80** · 🆕

@@ -1,10 +1,10 @@
 # Portugal – Portugália
 
-77 open jobs · 47 companies · Haszno Score 73/100 · 🆕 14 new in 24 h
+77 open jobs · 47 companies · Haszno Score 73/100 · 🆕 10 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
 - [Digital Operations Center Engineer](https://haszno.com/hu/allasok/kulso/834859) – EDP S.A. – Portugalia · **76** · 🆕
 - [Networks Planning &amp; Projects Electrician (Santa Maria da…](https://haszno.com/hu/allasok/kulso/834860) – EDP S.A. – Portugalia · **76** · 🆕
@@ -16,10 +16,6 @@
 - [(fluent Ukrainian) DevOps Engineer (Portugal, remote)](https://haszno.com/hu/allasok/kulso/827396) – SupportYourApp – Portugal · **77** · 🆕
 - [Technical Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822546) – Bjak – Portugal · **80** · 🆕
 - [Product Manager - AI Finance](https://haszno.com/hu/allasok/kulso/822580) – Bjak – Portugal · **80** · 🆕
-- [Product Engineer - AI Investing](https://haszno.com/hu/allasok/kulso/822598) – Bjak – Portugal · **80** · 🆕
-- [Product Engineer - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822599) – Bjak – Portugal · **80** · 🆕
-- [Product Owner, Technical - AI Investing](https://haszno.com/hu/allasok/kulso/822615) – Bjak – Portugal · **80** · 🆕
-- [Technical Product Lead - AI Finance](https://haszno.com/hu/allasok/kulso/822644) – Bjak – Portugal · **80** · 🆕
 
 ## act digital (1)
 
@@ -70,10 +66,10 @@ Haszno Score: **75**/100
 
 Haszno Score: **78**/100
 
-- [Technical Product Lead - AI Finance](https://haszno.com/hu/allasok/kulso/822644) – Portugal · **80** · 🆕
-- [Product Owner, Technical - AI Investing](https://haszno.com/hu/allasok/kulso/822615) – Portugal · **80** · 🆕
-- [Product Engineer - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822599) – Portugal · **80** · 🆕
-- [Product Engineer - AI Investing](https://haszno.com/hu/allasok/kulso/822598) – Portugal · **80** · 🆕
+- [Technical Product Lead - AI Finance](https://haszno.com/hu/allasok/kulso/822644) – Portugal · **80**
+- [Product Owner, Technical - AI Investing](https://haszno.com/hu/allasok/kulso/822615) – Portugal · **80**
+- [Product Engineer - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822599) – Portugal · **80**
+- [Product Engineer - AI Investing](https://haszno.com/hu/allasok/kulso/822598) – Portugal · **80**
 - [Product Manager - AI Finance](https://haszno.com/hu/allasok/kulso/822580) – Portugal · **80** · 🆕
 - [Technical Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822546) – Portugal · **80** · 🆕
 - [Product Lead - AI Investing](https://haszno.com/hu/allasok/kulso/516722) – Portugal · remote · **66**

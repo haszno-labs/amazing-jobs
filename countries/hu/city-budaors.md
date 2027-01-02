@@ -1,12 +1,8 @@
 # Budaörs · Hungary – Magyarország
 
-49 open jobs · 32 companies · Haszno Score 79/100 · 🆕 1 new in 24 h
+49 open jobs · 32 companies · Haszno Score 79/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Osztályvezető (kert osztály) - Budaörs](https://haszno.com/hu/allasok/kulso/823286) – Obi Hungary Retail Kft. – Budaörs · **81** · 🆕
 
 ## Adok Kft. (1)
 
@@ -97,9 +93,9 @@ Haszno Score: **70**/100
 
 ## Mads Marton Aron Iskolaszövetkezet (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Pizza Hut Budaörs Auchan – pörgős csapat, rugalmas beosztás! - Diákmunka](https://haszno.com/hu/allasok/kulso/687518) – Budaörs · **80**
+- [Pizza Hut Budaörs Auchan – pörgős csapat, rugalmas beosztás! - Diákmunka](https://haszno.com/hu/allasok/kulso/687518) – Budaörs · **78**
 
 ## Medi Radiopharma Kft. (1)
 
@@ -157,7 +153,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **81**/100
 
-- [Osztályvezető (kert osztály) - Budaörs](https://haszno.com/hu/allasok/kulso/823286) – Budaörs · **81** · 🆕
+- [Osztályvezető (kert osztály) - Budaörs](https://haszno.com/hu/allasok/kulso/823286) – Budaörs · **81**
 
 ## Pepco Hungary Kft. (1)
 

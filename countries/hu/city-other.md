@@ -1392,7 +1392,7 @@
 - [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/769674) – Shell Hungary Kereskedelmi Zrt. – Mosonmagyaróvár · **85**
 - [Értékesítési csoportvezető](https://haszno.com/hu/allasok/kulso/779477) – UNION Vienna Insurance Group Biztosító Zrt. Szombathelyi Igazgatóság – Mosonmagyaróvár · **88**
 - [Pénzügyi tanácsadó](https://haszno.com/hu/allasok/kulso/779476) – UNION Vienna Insurance Group Biztosító Zrt. Szombathelyi Igazgatóság – Mosonmagyaróvár · **86**
-- [Gyorséttermi diákmunka a KFC-ben - Mosonmagyaróvár DT](https://haszno.com/hu/allasok/kulso/687512) – Mads Marton Aron Iskolaszövetkezet – Mosonmagyaróvár · **80**
+- [Gyorséttermi diákmunka a KFC-ben - Mosonmagyaróvár DT](https://haszno.com/hu/allasok/kulso/687512) – Mads Marton Aron Iskolaszövetkezet – Mosonmagyaróvár · **78**
 - [Falugazdász tanácsadó (Mosonmagyaróvár)](https://haszno.com/hu/allasok/kulso/507614) – Magyar Agrar Elelmiszergazdasagi és Videkfejlesztesi Kamara – Mosonmagyaróvár · **73**
 - [Éttermi munkatárs - Mosonmagyaróvár](https://haszno.com/hu/allasok/kulso/442312) – Fresh Corner Restaurants Kft. – Mosonmagyaróvár · **78**
 

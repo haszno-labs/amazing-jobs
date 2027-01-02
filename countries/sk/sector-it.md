@@ -1,12 +1,8 @@
 # IT · Slovakia – Szlovákia
 
-539 open jobs · 250 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
+539 open jobs · 250 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [IT Operations Engineer](https://haszno.com/hu/allasok/kulso/821789) – Playson – Bratislava · remote · **82** · 🆕
 
 ## 91 s.r.o. (1)
 
@@ -1215,7 +1211,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **82**/100
 
-- [IT Operations Engineer](https://haszno.com/hu/allasok/kulso/821789) – Bratislava · remote · **82** · 🆕
+- [IT Operations Engineer](https://haszno.com/hu/allasok/kulso/821789) – Bratislava · remote · **82**
 
 ## Porsche Werkzeugbau s. r. o. (2)
 

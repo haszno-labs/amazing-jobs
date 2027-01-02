@@ -1301,10 +1301,10 @@ Haszno Score: **73**/100
 
 ## Mads Marton Aron Iskolaszövetkezet (2)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Csatlakozz a legújabb KFC csapatához - Bag - Diákmunka](https://haszno.com/hu/allasok/kulso/687514) – Hungary · **72**
-- [Gyorséttermi diákmunka a KFC-ben - Szigethalom](https://haszno.com/hu/allasok/kulso/687513) – Hungary · **80**
+- [Csatlakozz a legújabb KFC csapatához - Bag - Diákmunka](https://haszno.com/hu/allasok/kulso/687514) – Hungary · **70**
+- [Gyorséttermi diákmunka a KFC-ben - Szigethalom](https://haszno.com/hu/allasok/kulso/687513) – Hungary · **78**
 
 ## Makro Energy Kft. (1)
 

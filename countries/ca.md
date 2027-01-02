@@ -1,10 +1,10 @@
 # Canada – Kanada
 
-391 open jobs · 237 companies · Haszno Score 72/100 · 🆕 33 new in 24 h
+391 open jobs · 237 companies · Haszno Score 72/100 · 🆕 29 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (33)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (29)
 
 - [Sales Representative Agent - Remote](https://haszno.com/hu/allasok/kulso/836242) – American Income Life Insurance Company – Canada · **75** · 🆕
 - [Senior AI/ML Engineer](https://haszno.com/hu/allasok/kulso/837832) – Limbic – Canada · remote · **78** · 🆕
@@ -35,10 +35,6 @@
 - [Lead AI Back-End Engineer](https://haszno.com/hu/allasok/kulso/827400) – Newfold Digital – Canada · **77** · 🆕
 - [Sr. Product Manager, IT Digital &amp; eCommerce](https://haszno.com/hu/allasok/kulso/827447) – Envista – Canada · **73** · 🆕
 - [Accountant](https://haszno.com/hu/allasok/kulso/829015) – Launchpad Technologies – Canada · remote · **71** · 🆕
-- [Client Service Representative - Remote](https://haszno.com/hu/allasok/kulso/822610) – American Income Life Insurance Company – Canada · **75** · 🆕
-- [Quebecois French Bilingual Customer Support Specialist](https://haszno.com/hu/allasok/kulso/822639) – Resolv.Global – Canada · **70** · 🆕
-- [Infirmier(ère) praticien(ne) Spécialisé(e) (IPS) bilingue - télésanté](https://haszno.com/hu/allasok/kulso/822654) – Phoenix – Canada · **70** · 🆕
-- [ERP Implementation Consultant, SAP Business One (Bilingual)](https://haszno.com/hu/allasok/kulso/822674) – Vision33 – Canada · **70** · 🆕
 
 ## 3Y Health (3)
 
@@ -115,7 +111,7 @@ Haszno Score: **75**/100
 
 - [Sales Representative Agent - Remote](https://haszno.com/hu/allasok/kulso/836242) – Canada · **75** · 🆕
 - [Work From Home - Sales Representative](https://haszno.com/hu/allasok/kulso/831861) – Canada · **75** · 🆕
-- [Client Service Representative - Remote](https://haszno.com/hu/allasok/kulso/822610) – Canada · **75** · 🆕
+- [Client Service Representative - Remote](https://haszno.com/hu/allasok/kulso/822610) – Canada · **75**
 
 ## AmerisourceBergen (3)
 
@@ -1126,7 +1122,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **70**/100
 
-- [Infirmier(ère) praticien(ne) Spécialisé(e) (IPS) bilingue - télésanté](https://haszno.com/hu/allasok/kulso/822654) – Canada · **70** · 🆕
+- [Infirmier(ère) praticien(ne) Spécialisé(e) (IPS) bilingue - télésanté](https://haszno.com/hu/allasok/kulso/822654) – Canada · **70**
 
 ## PLATO (1)
 
@@ -1194,7 +1190,7 @@ Haszno Score: **82**/100
 
 Haszno Score: **70**/100
 
-- [Quebecois French Bilingual Customer Support Specialist](https://haszno.com/hu/allasok/kulso/822639) – Canada · **70** · 🆕
+- [Quebecois French Bilingual Customer Support Specialist](https://haszno.com/hu/allasok/kulso/822639) – Canada · **70**
 
 ## Resource Environmental Solutions LLC (1)
 
@@ -1518,7 +1514,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **70**/100
 
-- [ERP Implementation Consultant, SAP Business One (Bilingual)](https://haszno.com/hu/allasok/kulso/822674) – Canada · **70** · 🆕
+- [ERP Implementation Consultant, SAP Business One (Bilingual)](https://haszno.com/hu/allasok/kulso/822674) – Canada · **70**
 
 ## Voltera Power (1)
 

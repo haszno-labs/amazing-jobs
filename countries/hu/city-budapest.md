@@ -1,6 +1,6 @@
 # Budapest · Hungary – Magyarország
 
-1,665 open jobs · 691 companies · Haszno Score 77/100 · 🆕 30 new in 24 h
+1,664 open jobs · 691 companies · Haszno Score 77/100 · 🆕 30 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -234,12 +234,11 @@ Haszno Score: **68**/100
 
 - [Site Contract &amp; Budget Manager (Europe)](https://haszno.com/hu/allasok/kulso/740333) – Budapest · remote · **68**
 
-## Alpha Financial Markets Consulting (2)
+## Alpha Financial Markets Consulting (1)
 
-Haszno Score: **80**/100
+Haszno Score: **86**/100
 
 - [Tax Manager](https://haszno.com/hu/allasok/kulso/599770) – Budapest · **86**
-- [Business Support &amp; Analysis Assistant](https://haszno.com/hu/allasok/kulso/599769) – Budapest · **74**
 
 ## Alphaset Ker Kft. (1)
 
@@ -2756,7 +2755,7 @@ Haszno Score: **62**/100
 
 ## Mads Marton Aron Iskolaszövetkezet (31)
 
-Haszno Score: **83**/100
+Haszno Score: **82**/100
 
 - [HR &amp; People Development Intern - Eaton - Diákmunka](https://haszno.com/hu/allasok/kulso/823362) – Budapest · **85** · 🆕
 - [Concierge diákmunka városligeti gyógyfürdőben](https://haszno.com/hu/allasok/kulso/823361) – Budapest · **85** · 🆕
@@ -2777,11 +2776,11 @@ Haszno Score: **83**/100
 - [Dolgozz a Subway-ben! Szendvicskészítő diákmunka](https://haszno.com/hu/allasok/kulso/823236) – Budapest · **85** · 🆕
 - [Éttermi diákmunka a Mesopotamiában (Etele Pláza)](https://haszno.com/hu/allasok/kulso/823235) – Budapest · **85** · 🆕
 - [Éttermi diákmunka a Mesopotamiában (Westend)](https://haszno.com/hu/allasok/kulso/823234) – Budapest · **85** · 🆕
-- [Diákmunka a Széna téri Starbucks-ban - légy te a kávézók lelke!](https://haszno.com/hu/allasok/kulso/687556) – Budapest · **80**
-- [Kávé, jófej csapat, laza hangulat - barista diákmunka a Mammut Starbucks-ban](https://haszno.com/hu/allasok/kulso/687555) – Budapest · **80**
-- [Gyorséttermi diákmunka a KFC-ben - Aréna Mall](https://haszno.com/hu/allasok/kulso/687517) – Budapest · **80**
-- [Pizza Hut diákmunka – suli mellé, rugalmasan! - Köki Terminál](https://haszno.com/hu/allasok/kulso/687516) – Budapest · **80**
-- [Diákmunka a Pizza Hut-ban – tapasztalat, csapat, fejlődés! - XIX. kerület, Üllői út](https://haszno.com/hu/allasok/kulso/687510) – Budapest · **80**
+- [Diákmunka a Széna téri Starbucks-ban - légy te a kávézók lelke!](https://haszno.com/hu/allasok/kulso/687556) – Budapest · **78**
+- [Kávé, jófej csapat, laza hangulat - barista diákmunka a Mammut Starbucks-ban](https://haszno.com/hu/allasok/kulso/687555) – Budapest · **78**
+- [Gyorséttermi diákmunka a KFC-ben - Aréna Mall](https://haszno.com/hu/allasok/kulso/687517) – Budapest · **78**
+- [Pizza Hut diákmunka – suli mellé, rugalmasan! - Köki Terminál](https://haszno.com/hu/allasok/kulso/687516) – Budapest · **78**
+- [Diákmunka a Pizza Hut-ban – tapasztalat, csapat, fejlődés! - XIX. kerület, Üllői út](https://haszno.com/hu/allasok/kulso/687510) – Budapest · **78**
 - [Gyorséttermi diákmunka a KFC-ben - Allee](https://haszno.com/hu/allasok/kulso/669339) – Budapest · **78**
 - [Csatlakozz a Pizza Hut csapatához - Duna Pláza - Diákmunka](https://haszno.com/hu/allasok/kulso/650886) – Budapest · **78**
 - [Gyorséttermi diákmunka a KFC-ben - Váci úti Tesco](https://haszno.com/hu/allasok/kulso/650880) – Budapest · **78**
@@ -4890,9 +4889,9 @@ Haszno Score: **70**/100
 
 ## Varosi Ingatlaniroda Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Ingatlanértékesítő](https://haszno.com/hu/allasok/kulso/687525) – Budapest · **78**
+- [Ingatlanértékesítő](https://haszno.com/hu/allasok/kulso/687525) – Budapest · **76**
 
 ## Varosliget Zrt. (2)
 

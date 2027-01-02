@@ -151,10 +151,10 @@ Haszno Score: **85**/100
 
 ## Mads Marton Aron Iskolaszövetkezet (2)
 
-Haszno Score: **83**/100
+Haszno Score: **82**/100
 
 - [Gyorséttermi munkatárs - Kecskemét Izsáki DT - Diákmunka](https://haszno.com/hu/allasok/kulso/823364) – Kecskemét · **85** · 🆕
-- [Gyorséttermi munkatárs - Kecskemét Malom - Diákmunka](https://haszno.com/hu/allasok/kulso/687515) – Kecskemét · **80**
+- [Gyorséttermi munkatárs - Kecskemét Malom - Diákmunka](https://haszno.com/hu/allasok/kulso/687515) – Kecskemét · **78**
 
 ## Magyar Allamkincstar (1)
 

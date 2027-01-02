@@ -1,13 +1,12 @@
 # Türkiye – Törökország
 
-26 open jobs · 18 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
+26 open jobs · 18 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Sales Manager (m/w/d) 100 % Remote \| Fixum + Top-Provision](https://haszno.com/hu/allasok/kulso/831745) – Simplyright GmbH – Turkey · **85** · 🆕
-- [SENIOR AI ENGINEER / SENIOR AI AGENT DEVELOPER](https://haszno.com/hu/allasok/kulso/821797) – QNB Türkiye – Istanbul, Türkiye · **61** · 🆕
 
 ## AZURREO (1)
 
@@ -82,7 +81,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **61**/100
 
-- [SENIOR AI ENGINEER / SENIOR AI AGENT DEVELOPER](https://haszno.com/hu/allasok/kulso/821797) – Istanbul, Türkiye · **61** · 🆕
+- [SENIOR AI ENGINEER / SENIOR AI AGENT DEVELOPER](https://haszno.com/hu/allasok/kulso/821797) – Istanbul, Türkiye · **61**
 
 ## Sezzle (1)
 

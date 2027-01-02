@@ -1,17 +1,13 @@
 # South Korea – Dél-Korea
 
-38 open jobs · 21 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
+38 open jobs · 21 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Lead Engineer (South Korea)](https://haszno.com/hu/allasok/kulso/833599) – Bjak – South Korea · remote · **76** · 🆕
 - [Product Manager - AI Investing](https://haszno.com/hu/allasok/kulso/822532) – Bjak – South Korea · **80** · 🆕
-- [Product Owner, Technical - AI Finance](https://haszno.com/hu/allasok/kulso/822604) – Bjak – South Korea · **80** · 🆕
-- [Technical Product Lead - AI Finance](https://haszno.com/hu/allasok/kulso/822608) – Bjak – South Korea · **80** · 🆕
-- [Product Owner, Technical - AI Neobank](https://haszno.com/hu/allasok/kulso/822614) – Bjak – South Korea · **80** · 🆕
-- [Technical Product Lead - AI Investing](https://haszno.com/hu/allasok/kulso/822655) – Bjak – South Korea · **80** · 🆕
 
 ## Aghanim (1)
 
@@ -30,10 +26,10 @@ Haszno Score: **69**/100
 Haszno Score: **76**/100
 
 - [Lead Engineer (South Korea)](https://haszno.com/hu/allasok/kulso/833599) – South Korea · remote · **76** · 🆕
-- [Technical Product Lead - AI Investing](https://haszno.com/hu/allasok/kulso/822655) – South Korea · **80** · 🆕
-- [Product Owner, Technical - AI Neobank](https://haszno.com/hu/allasok/kulso/822614) – South Korea · **80** · 🆕
-- [Technical Product Lead - AI Finance](https://haszno.com/hu/allasok/kulso/822608) – South Korea · **80** · 🆕
-- [Product Owner, Technical - AI Finance](https://haszno.com/hu/allasok/kulso/822604) – South Korea · **80** · 🆕
+- [Technical Product Lead - AI Investing](https://haszno.com/hu/allasok/kulso/822655) – South Korea · **80**
+- [Product Owner, Technical - AI Neobank](https://haszno.com/hu/allasok/kulso/822614) – South Korea · **80**
+- [Technical Product Lead - AI Finance](https://haszno.com/hu/allasok/kulso/822608) – South Korea · **80**
+- [Product Owner, Technical - AI Finance](https://haszno.com/hu/allasok/kulso/822604) – South Korea · **80**
 - [Product Manager - AI Investing](https://haszno.com/hu/allasok/kulso/822532) – South Korea · **80** · 🆕
 - [Mobile UI Designer](https://haszno.com/hu/allasok/kulso/684014) – South Korea · remote · **69**
 - [Engineering Manager](https://haszno.com/hu/allasok/kulso/631337) – South Korea · **73**

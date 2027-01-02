@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,647 open jobs · 1,086 companies · Haszno Score 76/100 · 🆕 44 new in 24 h
+4,636 open jobs · 1,081 companies · Haszno Score 76/100 · 🆕 34 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -989,12 +989,6 @@ Haszno Score: **74**/100
 - [Head of Campaigns](https://haszno.com/hu/allasok/kulso/617718) – London · **74**
 - [Head of Chief Executive’s Office](https://haszno.com/hu/allasok/kulso/612896) – London · **74**
 
-## Space NK (1)
-
-Haszno Score: **71**/100
-
-- [Operations Supervisor](https://haszno.com/hu/allasok/kulso/548818) – Kingston Upon Thames · **71**
-
 ## Spectrum IT Recruitment (1)
 
 Haszno Score: **71**/100
@@ -1259,7 +1253,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **70**/100
 
-- [Evening Sales Advisor](https://haszno.com/hu/allasok/kulso/822678) – United Kingdom · **70** · 🆕
+- [Evening Sales Advisor](https://haszno.com/hu/allasok/kulso/822678) – United Kingdom · **70**
 
 ## Sytner Group (9)
 
@@ -1344,12 +1338,6 @@ Haszno Score: **79**/100
 
 - [Account Director - Public Sector](https://haszno.com/hu/allasok/kulso/555497) – Leicester · remote · **79**
 - [Account Director - Public Sector Account](https://haszno.com/hu/allasok/kulso/554981) – London · remote · **79**
-
-## Tees, Esk and Wear Valleys NHS Foundation Trust (1)
-
-Haszno Score: **71**/100
-
-- [Consultant Psychologist](https://haszno.com/hu/allasok/kulso/548630) – Newton Aycliffe · **71**
 
 ## Teleperformance Ltd (1)
 
@@ -1854,14 +1842,6 @@ Haszno Score: **81**/100
 
 - [Trainee Production Engineer](https://haszno.com/hu/allasok/kulso/614166) – Gillingham · **81**
 
-## Travelodge (3)
-
-Haszno Score: **73**/100
-
-- [Night Reception Team Member - Part Time](https://haszno.com/hu/allasok/kulso/548625) – Hitchin · **74**
-- [Housekeeping Team Member - Part time](https://haszno.com/hu/allasok/kulso/548622) – Preston · **72**
-- [Night Reception Team Member - Part Time](https://haszno.com/hu/allasok/kulso/548619) – Romford · **74**
-
 ## Trescal Limited (2)
 
 Haszno Score: **83**/100
@@ -1944,7 +1924,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **78**/100
 
-- [Tutor and Community Management (UK)](https://haszno.com/hu/allasok/kulso/822602) – United Kingdom · **78** · 🆕
+- [Tutor and Community Management (UK)](https://haszno.com/hu/allasok/kulso/822602) – United Kingdom · **78**
 
 ## Twilio (4)
 

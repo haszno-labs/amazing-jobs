@@ -1,18 +1,14 @@
 # Ireland – Írország
 
-53 open jobs · 37 companies · Haszno Score 74/100 · 🆕 7 new in 24 h
+53 open jobs · 37 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Technical Program Manager](https://haszno.com/hu/allasok/kulso/831763) – Guidewire Software – Ireland · **70** · 🆕
 - [Technical Lead](https://haszno.com/hu/allasok/kulso/822530) – Bjak – Ireland · **80** · 🆕
 - [Product Engineer - AI Neobank](https://haszno.com/hu/allasok/kulso/822583) – Bjak – Ireland · **80** · 🆕
-- [Product Lead - AI Investing](https://haszno.com/hu/allasok/kulso/822631) – Bjak – Ireland · **80** · 🆕
-- [Technical Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822634) – Bjak – Ireland · **80** · 🆕
-- [Product Lead - AI Finance](https://haszno.com/hu/allasok/kulso/822712) – Bjak – Ireland · **80** · 🆕
-- [Technical Product Lead - AI Finance](https://haszno.com/hu/allasok/kulso/822715) – Bjak – Ireland · **80** · 🆕
 
 ## 8 West Consulting (1)
 
@@ -61,10 +57,10 @@ Haszno Score: **71**/100
 
 Haszno Score: **78**/100
 
-- [Technical Product Lead - AI Finance](https://haszno.com/hu/allasok/kulso/822715) – Ireland · **80** · 🆕
-- [Product Lead - AI Finance](https://haszno.com/hu/allasok/kulso/822712) – Ireland · **80** · 🆕
-- [Technical Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822634) – Ireland · **80** · 🆕
-- [Product Lead - AI Investing](https://haszno.com/hu/allasok/kulso/822631) – Ireland · **80** · 🆕
+- [Technical Product Lead - AI Finance](https://haszno.com/hu/allasok/kulso/822715) – Ireland · **80**
+- [Product Lead - AI Finance](https://haszno.com/hu/allasok/kulso/822712) – Ireland · **80**
+- [Technical Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822634) – Ireland · **80**
+- [Product Lead - AI Investing](https://haszno.com/hu/allasok/kulso/822631) – Ireland · **80**
 - [Product Engineer - AI Neobank](https://haszno.com/hu/allasok/kulso/822583) – Ireland · **80** · 🆕
 - [Technical Lead](https://haszno.com/hu/allasok/kulso/822530) – Ireland · **80** · 🆕
 - [Product Owner, Technical - AI Stockbroking](https://haszno.com/hu/allasok/kulso/737188) – Ireland · remote · **76**

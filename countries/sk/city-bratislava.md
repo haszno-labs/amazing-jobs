@@ -1,10 +1,10 @@
 # Bratislava · Slovakia – Szlovákia
 
-2,552 open jobs · 990 companies · Haszno Score 72/100 · 🆕 8 new in 24 h
+2,552 open jobs · 990 companies · Haszno Score 72/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
 - [ELT Consultant](https://haszno.com/hu/allasok/kulso/830973) – Macmillan Education – Bratislava · remote · **73** · 🆕
 - [Manager, Service Solutions Marketing](https://haszno.com/hu/allasok/kulso/830971) – Johnson Controls – Bratislava · **83** · 🆕
@@ -13,7 +13,6 @@
 - [Digital Marketing Manager](https://haszno.com/hu/allasok/kulso/830967) – The Flex – Bratislava · **80** · 🆕
 - [Marketing Manager - Combustible Products Portfolio](https://haszno.com/hu/allasok/kulso/830966) – Philip Morris International – Bratislava · **80** · 🆕
 - [Marketing Specialist - Combustible Products Portfolio](https://haszno.com/hu/allasok/kulso/830965) – Philip Morris International – Bratislava · **80** · 🆕
-- [IT Operations Engineer](https://haszno.com/hu/allasok/kulso/821789) – Playson – Bratislava · remote · **82** · 🆕
 
 ## 1 Click, s. r. o. (1)
 
@@ -5045,7 +5044,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **82**/100
 
-- [IT Operations Engineer](https://haszno.com/hu/allasok/kulso/821789) – Bratislava · remote · **82** · 🆕
+- [IT Operations Engineer](https://haszno.com/hu/allasok/kulso/821789) – Bratislava · remote · **82**
 
 ## Pôdohospodárska Platobná Agentúra (2)
 

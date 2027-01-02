@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-10,907 open jobs · 7,776 companies · Haszno Score 71/100 · 🆕 521 new in 24 h
+10,907 open jobs · 7,776 companies · Haszno Score 71/100 · 🆕 501 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1163,7 +1163,7 @@ Haszno Score: **64**/100
 
 Haszno Score: **76**/100
 
-- [Account Director, Sports &amp; Entertainment (US, Fully Remote, ET Hours)](https://haszno.com/hu/allasok/kulso/822675) – United States · **77** · 🆕
+- [Account Director, Sports &amp; Entertainment (US, Fully Remote, ET Hours)](https://haszno.com/hu/allasok/kulso/822675) – United States · **77**
 - [Freelance Senior Campaign Manager, Sportswear &amp; Fashion (US)](https://haszno.com/hu/allasok/kulso/804256) – United States · remote · **78**
 - [Campaign Manager, Sports &amp; Entertainment (US EST)](https://haszno.com/hu/allasok/kulso/804252) – United States · remote · **78**
 - [Senior Strategist (Lifestyle, Sports &amp; Entertainment), US East Coast Based](https://haszno.com/hu/allasok/kulso/642875) – United States · remote · **73**
@@ -4969,7 +4969,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **70**/100
 
-- [Services Pre-Sales Consultant](https://haszno.com/hu/allasok/kulso/822659) – United States · **70** · 🆕
+- [Services Pre-Sales Consultant](https://haszno.com/hu/allasok/kulso/822659) – United States · **70**
 
 ## Mewes Farms, Inc. (1)
 
@@ -5523,8 +5523,8 @@ Haszno Score: **67**/100
 
 Haszno Score: **73**/100
 
-- [Territory Manager - Port Charlotte, FL](https://haszno.com/hu/allasok/kulso/688737) – United States · remote · **75**
-- [Territory Manager - Tacoma, WA](https://haszno.com/hu/allasok/kulso/688731) – United States · remote · **75**
+- [Territory Manager - Port Charlotte, FL](https://haszno.com/hu/allasok/kulso/688737) – United States · remote · **73**
+- [Territory Manager - Tacoma, WA](https://haszno.com/hu/allasok/kulso/688731) – United States · remote · **73**
 - [Manager, Internal Controls](https://haszno.com/hu/allasok/kulso/621153) – United States · remote · **73**
 - [Sr. Medical Science Liaisons (MSL) -Cardiovascular, Central CA](https://haszno.com/hu/allasok/kulso/621149) – United States · remote · **71**
 - [Sr. Medical Science Liaisons (MSL) -Cardiovascular, North Plains](https://haszno.com/hu/allasok/kulso/621142) – United States · remote · **71**
@@ -7045,7 +7045,7 @@ Haszno Score: **70**/100
 Haszno Score: **73**/100
 
 - [Field Engineering Supervisor](https://haszno.com/hu/allasok/kulso/831926) – United States · **73** · 🆕
-- [Field Engineering Manager](https://haszno.com/hu/allasok/kulso/822716) – United States · **73** · 🆕
+- [Field Engineering Manager](https://haszno.com/hu/allasok/kulso/822716) – United States · **73**
 
 ## Neufeld Ag LLC (1)
 
@@ -8513,7 +8513,7 @@ Haszno Score: **83**/100
 
 Haszno Score: **70**/100
 
-- [Sr. Sales Engineer](https://haszno.com/hu/allasok/kulso/822622) – United States · **70** · 🆕
+- [Sr. Sales Engineer](https://haszno.com/hu/allasok/kulso/822622) – United States · **70**
 
 ## Oregon Trail Honey Farm (1)
 
@@ -11202,8 +11202,8 @@ Haszno Score: **55**/100
 
 Haszno Score: **73**/100
 
-- [Financial Planning Analyst (Hybrid - Jacksonville, FL, USA)](https://haszno.com/hu/allasok/kulso/822695) – United States · **73** · 🆕
-- [Executive Assistant](https://haszno.com/hu/allasok/kulso/822640) – United States · **73** · 🆕
+- [Financial Planning Analyst (Hybrid - Jacksonville, FL, USA)](https://haszno.com/hu/allasok/kulso/822695) – United States · **73**
+- [Executive Assistant](https://haszno.com/hu/allasok/kulso/822640) – United States · **73**
 
 ## Property Maintenance Services, Inc. (1)
 

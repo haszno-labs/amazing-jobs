@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-10,907 open jobs · 7,776 companies · Haszno Score 71/100 · 🆕 521 new in 24 h
+10,907 open jobs · 7,776 companies · Haszno Score 71/100 · 🆕 501 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -598,7 +598,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **73**/100
 
-- [Key Account Manager - US Federal](https://haszno.com/hu/allasok/kulso/822720) – United States · **73** · 🆕
+- [Key Account Manager - US Federal](https://haszno.com/hu/allasok/kulso/822720) – United States · **73**
 
 ## Digital Scorpion Interactive (1)
 
@@ -4119,11 +4119,11 @@ Haszno Score: **75**/100
 
 ## FloSports, Inc. (3)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Staff Site Reliability Engineer](https://haszno.com/hu/allasok/kulso/737412) – United States · remote · **77**
-- [Staff Native Apps Engineer](https://haszno.com/hu/allasok/kulso/688739) – United States · remote · **79**
-- [Content Creator, FloElite](https://haszno.com/hu/allasok/kulso/688735) – United States · remote · **79**
+- [Staff Native Apps Engineer](https://haszno.com/hu/allasok/kulso/688739) – United States · remote · **77**
+- [Content Creator, FloElite](https://haszno.com/hu/allasok/kulso/688735) – United States · remote · **77**
 
 ## Flosum (2)
 
@@ -6135,7 +6135,7 @@ Haszno Score: **83**/100
 
 Haszno Score: **75**/100
 
-- [Senior Systems Analyst, SaaS Solutions](https://haszno.com/hu/allasok/kulso/822601) – United States · **75** · 🆕
+- [Senior Systems Analyst, SaaS Solutions](https://haszno.com/hu/allasok/kulso/822601) – United States · **75**
 
 ## Golden Construction Services, Inc. (1)
 
@@ -11387,7 +11387,7 @@ Haszno Score: **66**/100
 
 Haszno Score: **75**/100
 
-- [Manager of Product Partnerships](https://haszno.com/hu/allasok/kulso/822662) – United States · **75** · 🆕
+- [Manager of Product Partnerships](https://haszno.com/hu/allasok/kulso/822662) – United States · **75**
 
 ## Jerry E Jones III Farms (1)
 

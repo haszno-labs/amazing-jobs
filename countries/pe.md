@@ -1,10 +1,10 @@
 # Peru
 
-98 open jobs · 20 companies · Haszno Score 75/100 · 🆕 8 new in 24 h
+98 open jobs · 20 companies · Haszno Score 75/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
 - [R.E.M.O.T.O. Asesor Telefónico/Horario Fijo/Descanso Fijo Domingos - Pagos Puntu](https://haszno.com/hu/allasok/kulso/836247) – MDY – Peru · **75** · 🆕
 - [Oportunidad Laboral Remota/Atención al Cliente /Full Time - Ingreso inmediato](https://haszno.com/hu/allasok/kulso/836283) – MDY – Peru · **75** · 🆕
@@ -13,7 +13,6 @@
 - [¡Trabaja desde CASA! Atención al Cliente / FIJO S/ 1300/ Turno PM /Te Damos LA P](https://haszno.com/hu/allasok/kulso/827431) – Konecta Brasil – Peru · **77** · 🆕
 - [Chemistry Expert (Peru)](https://haszno.com/hu/allasok/kulso/827477) – Anyone AI – Peru · **80** · 🆕
 - [Call Center/ Home Office/ Con o Sin experiencia/ Solo ATC Claro - Full Time / Pa](https://haszno.com/hu/allasok/kulso/822588) – MDY – Peru · **75** · 🆕
-- [Ejecutivo de Contact Center / Part time (Remoto)](https://haszno.com/hu/allasok/kulso/822618) – Clinicainternacional – Peru · **70** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -78,7 +77,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **70**/100
 
-- [Ejecutivo de Contact Center / Part time (Remoto)](https://haszno.com/hu/allasok/kulso/822618) – Peru · **70** · 🆕
+- [Ejecutivo de Contact Center / Part time (Remoto)](https://haszno.com/hu/allasok/kulso/822618) – Peru · **70**
 
 ## Ferco Medical SAC (1)
 

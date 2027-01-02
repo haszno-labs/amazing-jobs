@@ -1,15 +1,14 @@
 # Marketing · Hungary – Magyarország
 
-158 open jobs · 107 companies · Haszno Score 77/100 · 🆕 4 new in 24 h
+158 open jobs · 107 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Brand Manager](https://haszno.com/hu/allasok/kulso/832518) – Beck And Partners Kft. – Debrecen · **85** · 🆕
 - [Senior Paid Social Consultant](https://haszno.com/hu/allasok/kulso/829260) – DEPT® – Budapest · **82** · 🆕
 - [Prés folyamatirányító](https://haszno.com/hu/allasok/kulso/827055) – Norsk Hydro – Székesfehérvár · **85** · 🆕
-- [Prémium bankár - Nyíregyháza](https://haszno.com/hu/allasok/kulso/832622) – Erste Bank Hungary Zrt. – Nyíregyháza · **85** · 🆕
 
 ## 4flow (1)
 
@@ -184,7 +183,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **85**/100
 
-- [Prémium bankár - Nyíregyháza](https://haszno.com/hu/allasok/kulso/832622) – Nyíregyháza · **85** · 🆕
+- [Prémium bankár - Nyíregyháza](https://haszno.com/hu/allasok/kulso/832622) – Nyíregyháza · **85**
 
 ## Etyeki Tuzep Kft. (1)
 

@@ -1,12 +1,12 @@
 # United Kingdom – Egyesült Királyság
 
-4,647 open jobs · 1,086 companies · Haszno Score 76/100 · 🆕 44 new in 24 h
+4,636 open jobs · 1,081 companies · Haszno Score 76/100 · 🆕 34 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **#–R** · [R–Z](gb-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (44)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (34)
 
 - [Senior Program Manager](https://haszno.com/hu/allasok/kulso/836273) – HSP Group – United Kingdom · **80** · 🆕
 - [Strategic Account Manager Buying Groups – Electrical Products](https://haszno.com/hu/allasok/kulso/836292) – Honeywell International Inc. – United Kingdom · **81** · 🆕
@@ -42,13 +42,6 @@
 - [Engineering Lead](https://haszno.com/hu/allasok/kulso/822581) – Bjak – United Kingdom · **80** · 🆕
 - [Lead Content Licensing Specialist](https://haszno.com/hu/allasok/kulso/822582) – Clio – United Kingdom · **73** · 🆕
 - [Lead Software Engineer](https://haszno.com/hu/allasok/kulso/822586) – Bjak – United Kingdom · **80** · 🆕
-- [Tutor and Community Management (UK)](https://haszno.com/hu/allasok/kulso/822602) – TutorSpace GmbH – United Kingdom · **78** · 🆕
-- [Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822607) – Bjak – United Kingdom · **80** · 🆕
-- [Product Owner, Technical - AI Investing](https://haszno.com/hu/allasok/kulso/822616) – Bjak – United Kingdom · **80** · 🆕
-- [Manager, Recruiting Operations](https://haszno.com/hu/allasok/kulso/822636) – Kong Inc. – United Kingdom · **75** · 🆕
-- [Product Engineer - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822647) – Bjak – United Kingdom · **80** · 🆕
-- [Communications &amp; PR Manager](https://haszno.com/hu/allasok/kulso/822663) – Corilus – United Kingdom · **70** · 🆕
-- … 4 more, marked 🆕 in the company list (all parts)
 
 ## 1Password (1)
 
@@ -897,7 +890,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **77**/100
 
-- [Consulting Industry Partner - Public Services (UK Wide, GB)](https://haszno.com/hu/allasok/kulso/822676) – United Kingdom · **77** · 🆕
+- [Consulting Industry Partner - Public Services (UK Wide, GB)](https://haszno.com/hu/allasok/kulso/822676) – United Kingdom · **77**
 - [Lead Software Developer (UK Wide, GB)](https://haszno.com/hu/allasok/kulso/793590) – United Kingdom · **77**
 
 ## Australasian Recruitment Company (5)
@@ -1147,10 +1140,10 @@ Haszno Score: **71**/100
 
 Haszno Score: **80**/100
 
-- [Applied AI Engineer](https://haszno.com/hu/allasok/kulso/822690) – United Kingdom · **80** · 🆕
-- [Product Engineer - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822647) – United Kingdom · **80** · 🆕
-- [Product Owner, Technical - AI Investing](https://haszno.com/hu/allasok/kulso/822616) – United Kingdom · **80** · 🆕
-- [Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822607) – United Kingdom · **80** · 🆕
+- [Applied AI Engineer](https://haszno.com/hu/allasok/kulso/822690) – United Kingdom · **80**
+- [Product Engineer - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822647) – United Kingdom · **80**
+- [Product Owner, Technical - AI Investing](https://haszno.com/hu/allasok/kulso/822616) – United Kingdom · **80**
+- [Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822607) – United Kingdom · **80**
 - [Lead Software Engineer](https://haszno.com/hu/allasok/kulso/822586) – United Kingdom · **80** · 🆕
 - [Engineering Lead](https://haszno.com/hu/allasok/kulso/822581) – United Kingdom · **80** · 🆕
 - [Technical Product Lead - AI Neobank](https://haszno.com/hu/allasok/kulso/822564) – United Kingdom · **80** · 🆕
@@ -1899,9 +1892,9 @@ Haszno Score: **72**/100
 
 ## ClickHouse (2)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
-- [Strategic Account Executive - United Kingdom](https://haszno.com/hu/allasok/kulso/535037) – UK Only · remote · **73**
+- [Strategic Account Executive - United Kingdom](https://haszno.com/hu/allasok/kulso/535037) – UK Only · remote · **70**
 - [Enterprise Account Executive - United Kingdom](https://haszno.com/hu/allasok/kulso/535036) – UK Only · remote · **73**
 
 ## Clio (1)
@@ -2126,7 +2119,7 @@ Haszno Score: **84**/100
 
 Haszno Score: **70**/100
 
-- [Communications &amp; PR Manager](https://haszno.com/hu/allasok/kulso/822663) – United Kingdom · **70** · 🆕
+- [Communications &amp; PR Manager](https://haszno.com/hu/allasok/kulso/822663) – United Kingdom · **70**
 
 ## Corriculo Ltd (1)
 
@@ -2398,13 +2391,13 @@ Haszno Score: **77**/100
 
 ## Dee Set (5)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Retail Merchandiser PT Netherfield, Nottingham](https://haszno.com/hu/allasok/kulso/621660) – Nottingham · **78**
 - [Retail Merchandiser PT Birkenhead](https://haszno.com/hu/allasok/kulso/613807) – Birkenhead · **76**
 - [Retail Merchandiser PT Burnely](https://haszno.com/hu/allasok/kulso/565963) – Burnley · **73**
-- [Retail Merchandiser PT Chorley](https://haszno.com/hu/allasok/kulso/548825) – Chorley · **74**
-- [Retail Merchandiser PT Fox Valley, Sheffield](https://haszno.com/hu/allasok/kulso/548824) – Sheffield · **74**
+- [Retail Merchandiser PT Chorley](https://haszno.com/hu/allasok/kulso/548825) – Chorley · **71**
+- [Retail Merchandiser PT Fox Valley, Sheffield](https://haszno.com/hu/allasok/kulso/548824) – Sheffield · **71**
 
 ## Deepgram (1)
 
@@ -3027,12 +3020,6 @@ Haszno Score: **68**/100
 - [Business Development Consultant](https://haszno.com/hu/allasok/kulso/697385) – United Kingdom · **68**
 - [School Relationships &amp; Operations Manager – Pamoja Education](https://haszno.com/hu/allasok/kulso/697361) – United Kingdom · **68**
 
-## Farmfoods (1)
-
-Haszno Score: **75**/100
-
-- [Retail Supervisor - Full Time](https://haszno.com/hu/allasok/kulso/548626) – Bury · **75**
-
 ## Farrer Barnes Limited (1)
 
 Haszno Score: **78**/100
@@ -3355,7 +3342,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **70**/100
 
-- [Market Operations Manager (UK)](https://haszno.com/hu/allasok/kulso/822692) – United Kingdom · **70** · 🆕
+- [Market Operations Manager (UK)](https://haszno.com/hu/allasok/kulso/822692) – United Kingdom · **70**
 
 ## Gap Technical (1)
 
@@ -4792,15 +4779,12 @@ Haszno Score: **73**/100
 - [Female Support Worker](https://haszno.com/hu/allasok/kulso/555505) – Mansfield · **73**
 - [Support Worker](https://haszno.com/hu/allasok/kulso/555342) – Sutton-in-Ashfield · **73**
 
-## Kfc (5)
+## Kfc (2)
 
 Haszno Score: **74**/100
 
 - [Restaurant General Manager](https://haszno.com/hu/allasok/kulso/651125) – Truro · **74**
 - [Assistant Restaurant General Manager](https://haszno.com/hu/allasok/kulso/608659) – Andover · **74**
-- [Team Member](https://haszno.com/hu/allasok/kulso/548815) – Lisburn · **74**
-- [Team Member](https://haszno.com/hu/allasok/kulso/548813) – Dundee · **74**
-- [Team Member](https://haszno.com/hu/allasok/kulso/548811) – Basildon · **76**
 
 ## KFC UK (13)
 
@@ -4869,7 +4853,7 @@ Haszno Score: **84**/100
 
 Haszno Score: **82**/100
 
-- [Manager, Recruiting Operations](https://haszno.com/hu/allasok/kulso/822636) – United Kingdom · **75** · 🆕
+- [Manager, Recruiting Operations](https://haszno.com/hu/allasok/kulso/822636) – United Kingdom · **75**
 - [Manager, Recruiting Operations](https://haszno.com/hu/allasok/kulso/790102) – United Kingdom · remote · **88**
 
 ## Kooth (1)
@@ -5074,12 +5058,11 @@ Haszno Score: **80**/100
 - [Customer Service Advisor](https://haszno.com/hu/allasok/kulso/557039) – Leatherhead · **79**
 - [Customer Advisors](https://haszno.com/hu/allasok/kulso/555988) – Redhill · **79**
 
-## Lloyds Banking Group (2)
+## Lloyds Banking Group (1)
 
-Haszno Score: **82**/100
+Haszno Score: **77**/100
 
 - [ML/AI Engineer](https://haszno.com/hu/allasok/kulso/646000) – Manchester, England, UK · **77**
-- [Advice Outcome Testing Assistant Manager](https://haszno.com/hu/allasok/kulso/548362) – Edinburgh · **86**
 
 ## LMA Recruitment (1)
 
@@ -5379,12 +5362,6 @@ Haszno Score: **78**/100
 Haszno Score: **71**/100
 
 - [Marketing Executive](https://haszno.com/hu/allasok/kulso/610987) – London · **71**
-
-## Marston's (1)
-
-Haszno Score: **73**/100
-
-- [Sous Chef](https://haszno.com/hu/allasok/kulso/548633) – Burton-on-Trent · **73**
 
 ## Masabi (4)
 

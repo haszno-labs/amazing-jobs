@@ -1,22 +1,21 @@
 # Pakistan – Pakisztán
 
-32 open jobs · 20 companies · Haszno Score 71/100 · 🆕 5 new in 24 h
+32 open jobs · 20 companies · Haszno Score 71/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/836307) – Leading Edge – Pakistan · **70** · 🆕
 - [Director Marketing](https://haszno.com/hu/allasok/kulso/836418) – Kamayi – Pakistan · **73** · 🆕
 - [Accountant](https://haszno.com/hu/allasok/kulso/836424) – Kamayi – Pakistan · **73** · 🆕
 - [Admin Officer](https://haszno.com/hu/allasok/kulso/836420) – Kamayi – Pakistan · **73** · 🆕
-- [Lead DevOps Engineer](https://haszno.com/hu/allasok/kulso/822694) – Abyss Solutions – Pakistan · **70** · 🆕
 
 ## Abyss Solutions (1)
 
 Haszno Score: **70**/100
 
-- [Lead DevOps Engineer](https://haszno.com/hu/allasok/kulso/822694) – Pakistan · **70** · 🆕
+- [Lead DevOps Engineer](https://haszno.com/hu/allasok/kulso/822694) – Pakistan · **70**
 
 ## AceCPAs (1)
 

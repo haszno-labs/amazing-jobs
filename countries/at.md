@@ -1,16 +1,15 @@
 # Austria – Ausztria
 
-367 open jobs · 52 companies · Haszno Score 75/100 · 🆕 5 new in 24 h
+367 open jobs · 52 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [Microsoft Security &amp; AI Governance Specialist](https://haszno.com/hu/allasok/kulso/836405) – Experts Inside AG – Austria · **85** · 🆕
 - [Product Owner, Technical - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822531) – Bjak – Austria · **80** · 🆕
 - [Technical Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822542) – Bjak – Austria · **80** · 🆕
 - [Product Engineer - AI Finance](https://haszno.com/hu/allasok/kulso/822548) – Bjak – Austria · **80** · 🆕
-- [Product Manager - AI Finance](https://haszno.com/hu/allasok/kulso/822671) – Bjak – Austria · **80** · 🆕
 
 ## A1 Telekom Austria (11)
 
@@ -64,7 +63,7 @@ Haszno Score: **86**/100
 
 Haszno Score: **75**/100
 
-- [Product Manager - AI Finance](https://haszno.com/hu/allasok/kulso/822671) – Austria · **80** · 🆕
+- [Product Manager - AI Finance](https://haszno.com/hu/allasok/kulso/822671) – Austria · **80**
 - [Product Engineer - AI Finance](https://haszno.com/hu/allasok/kulso/822548) – Austria · **80** · 🆕
 - [Technical Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822542) – Austria · **80** · 🆕
 - [Product Owner, Technical - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822531) – Austria · **80** · 🆕
@@ -108,7 +107,7 @@ Haszno Score: **64**/100
 
 ## Erste Group (35)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Facility Manager\:in (m/w/d)](https://haszno.com/hu/allasok/kulso/763345) – Austria · **76**
 - [Leitung Marketing und Kommunikation (w \| m \| d)](https://haszno.com/hu/allasok/kulso/763344) – Austria · **76**
@@ -138,11 +137,11 @@ Haszno Score: **73**/100
 - [Internship Group Retail Transformation (all genders)](https://haszno.com/hu/allasok/kulso/548303) – Austria · **70**
 - [Privatkundenbetreuer\:in Wohnbau](https://haszno.com/hu/allasok/kulso/548287) – Austria · **71**
 - [Kommerzkundenberater\:in Junior](https://haszno.com/hu/allasok/kulso/545888) – Austria · **68**
-- [Junior-Kundenbetreuer\:in (mit erster Bankerfahrung)](https://haszno.com/hu/allasok/kulso/544544) – Austria · **74**
-- [Department Head Leasing and Factoring Solutions (all humans)](https://haszno.com/hu/allasok/kulso/544542) – Austria · **76**
-- [Senior-Privatkundenbetreuer\:in](https://haszno.com/hu/allasok/kulso/544540) – Austria · **74**
-- [Reporting Engineer](https://haszno.com/hu/allasok/kulso/544539) – Austria · **74**
-- [Vorstandsassistenz Privatstiftung Kärntner Sparkasse](https://haszno.com/hu/allasok/kulso/544538) – Austria · **74**
+- [Junior-Kundenbetreuer\:in (mit erster Bankerfahrung)](https://haszno.com/hu/allasok/kulso/544544) – Austria · **71**
+- [Department Head Leasing and Factoring Solutions (all humans)](https://haszno.com/hu/allasok/kulso/544542) – Austria · **73**
+- [Senior-Privatkundenbetreuer\:in](https://haszno.com/hu/allasok/kulso/544540) – Austria · **71**
+- [Reporting Engineer](https://haszno.com/hu/allasok/kulso/544539) – Austria · **71**
+- [Vorstandsassistenz Privatstiftung Kärntner Sparkasse](https://haszno.com/hu/allasok/kulso/544538) – Austria · **71**
 - [Private Banker\:in](https://haszno.com/hu/allasok/kulso/543790) – Austria · **76**
 - [Mitarbeiter\:in Strategie &amp; Nachhaltigkeit - Karenzvertretung](https://haszno.com/hu/allasok/kulso/543360) – Austria · **74**
 
@@ -618,8 +617,8 @@ Haszno Score: **73**/100
 - [SAP Inhouse MM Consultant &amp; Developer (m/w/d)](https://haszno.com/hu/allasok/kulso/544976) – Austria · **75**
 - [SAP Inhouse Consultant TM – Application Support (m/w/d)](https://haszno.com/hu/allasok/kulso/544975) – Austria · **75**
 - [Junior SAP Inhouse Consultant &amp; Developer EAM (m/w/d)](https://haszno.com/hu/allasok/kulso/544974) – Austria · **71**
-- [Leiter\:in Produktionsplanung &amp; Fertigungssteuerung…](https://haszno.com/hu/allasok/kulso/544973) – Austria · **74**
-- [Cyber Security Operations Expert - SOC (m/w/d)](https://haszno.com/hu/allasok/kulso/544972) – Austria · **74**
+- [Leiter\:in Produktionsplanung &amp; Fertigungssteuerung…](https://haszno.com/hu/allasok/kulso/544973) – Austria · **71**
+- [Cyber Security Operations Expert - SOC (m/w/d)](https://haszno.com/hu/allasok/kulso/544972) – Austria · **71**
 
 ## Welo Global (1)
 

@@ -1286,9 +1286,9 @@ Haszno Score: **69**/100
 
 ## Varosi Ingatlaniroda Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Ingatlanértékesítő](https://haszno.com/hu/allasok/kulso/687525) – Budapest · **78**
+- [Ingatlanértékesítő](https://haszno.com/hu/allasok/kulso/687525) – Budapest · **76**
 
 ## Veolia (3)
 

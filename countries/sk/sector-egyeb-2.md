@@ -1,18 +1,10 @@
 # Other – Egyéb · Slovakia – Szlovákia
 
-4,761 open jobs · 2,207 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
+4,761 open jobs · 2,207 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](sector-egyeb.md) · **2**
-
-## Maplan s. r. o. (3)
-
-Haszno Score: **73**/100
-
-- [Zámočník / Zvárač](https://haszno.com/hu/allasok/kulso/576394) – Priemyselná, Malacky · **73**
-- [Vedúci/a zmeny](https://haszno.com/hu/allasok/kulso/576312) – Priemyselná 6000, Malacky · **73**
-- [Montážny pracovník/čka pre nástrojáreň](https://haszno.com/hu/allasok/kulso/576309) – Priemyselná 6000, Malacky · **73**
 
 ## Marelli Kechnec Slovakia s.r.o. (2)
 

@@ -1,14 +1,12 @@
 # Colombia – Kolumbia
 
-98 open jobs · 52 companies · Haszno Score 71/100 · 🆕 3 new in 24 h
+98 open jobs · 52 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Senior Product Manager (Part-Time)](https://haszno.com/hu/allasok/kulso/822579) – Applaudo – Colombia · **77** · 🆕
-- [Community Manager](https://haszno.com/hu/allasok/kulso/822652) – Hook + Ladder Digital – Colombia · **70** · 🆕
-- [Country Manager, North LATAM, Central America, Caribbean](https://haszno.com/hu/allasok/kulso/822697) – Check Point Software – Colombia · **77** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -47,7 +45,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **74**/100
 
-- [Country Manager, North LATAM, Central America, Caribbean](https://haszno.com/hu/allasok/kulso/822697) – Colombia · **77** · 🆕
+- [Country Manager, North LATAM, Central America, Caribbean](https://haszno.com/hu/allasok/kulso/822697) – Colombia · **77**
 - [Country Manager, North LATAM, Central America, Caribbean](https://haszno.com/hu/allasok/kulso/631278) – Colombia · **70**
 
 ## Codekeeper (1)
@@ -137,7 +135,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **70**/100
 
-- [Community Manager](https://haszno.com/hu/allasok/kulso/822652) – Colombia · **70** · 🆕
+- [Community Manager](https://haszno.com/hu/allasok/kulso/822652) – Colombia · **70**
 
 ## HOTELES DECAMERON COLOMBIA S. A. S. (1)
 

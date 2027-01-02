@@ -1,10 +1,10 @@
 # Poland – Lengyelország
 
-659 open jobs · 102 companies · Haszno Score 74/100 · 🆕 9 new in 24 h
+659 open jobs · 102 companies · Haszno Score 74/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
 - [AIS ISC Digital &amp; AI Capabilities, Director](https://haszno.com/hu/allasok/kulso/836378) – GE HealthCare – Poland · **80** · 🆕
 - [Field Application Engineer IP&amp;E](https://haszno.com/hu/allasok/kulso/836423) – Arrow Electronics, Inc. – Poland · **88** · 🆕
@@ -13,8 +13,6 @@
 - [Senior Sales Manager](https://haszno.com/hu/allasok/kulso/831865) – Ocado Group – Poland · **70** · 🆕
 - [Senior Technical Support Engineer - Cortex XDR](https://haszno.com/hu/allasok/kulso/831916) – Palo Alto Networks – Poland · **80** · 🆕
 - [Product Engineer - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822561) – Bjak – Poland · **80** · 🆕
-- [Technical Product Lead - AI Finance](https://haszno.com/hu/allasok/kulso/822609) – Bjak – Poland · **80** · 🆕
-- [Product Manager - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822638) – Bjak – Poland · **80** · 🆕
 
 ## 360dialog (3)
 
@@ -118,9 +116,9 @@ Haszno Score: **74**/100
 - [Talent Acquisition Specialist (Technology)](https://haszno.com/hu/allasok/kulso/548695) – Polonia · **71**
 - [Payments Specialist](https://haszno.com/hu/allasok/kulso/548694) – Polonia · **71**
 - [Vertical Performance Partner (Senior Performance Marketing…](https://haszno.com/hu/allasok/kulso/548691) – Polonia · **71**
-- [Senior Cybersecurity Engineer](https://haszno.com/hu/allasok/kulso/544739) – Polonia · **78**
-- [Manager, Data (Advertising Data &amp; AI)](https://haszno.com/hu/allasok/kulso/544737) – Polonia · **80**
-- [Front-end Software Engineer 2 (React)](https://haszno.com/hu/allasok/kulso/544736) – Polonia · **76**
+- [Senior Cybersecurity Engineer](https://haszno.com/hu/allasok/kulso/544739) – Polonia · **75**
+- [Manager, Data (Advertising Data &amp; AI)](https://haszno.com/hu/allasok/kulso/544737) – Polonia · **77**
+- [Front-end Software Engineer 2 (React)](https://haszno.com/hu/allasok/kulso/544736) – Polonia · **73**
 - [Brand &amp; Display Advertising Solutions - Senior Manager](https://haszno.com/hu/allasok/kulso/543995) – Polonia · **74**
 - [Senior Manager, Product &amp; Engineering](https://haszno.com/hu/allasok/kulso/543781) – Polonia · **78**
 - [Executive Assistant](https://haszno.com/hu/allasok/kulso/543576) – Polonia · **71**
@@ -165,8 +163,8 @@ Haszno Score: **80**/100
 
 Haszno Score: **77**/100
 
-- [Product Manager - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822638) – Poland · **80** · 🆕
-- [Technical Product Lead - AI Finance](https://haszno.com/hu/allasok/kulso/822609) – Poland · **80** · 🆕
+- [Product Manager - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822638) – Poland · **80**
+- [Technical Product Lead - AI Finance](https://haszno.com/hu/allasok/kulso/822609) – Poland · **80**
 - [Product Engineer - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822561) – Poland · **80** · 🆕
 - [Backend Developer](https://haszno.com/hu/allasok/kulso/516714) – Poland · remote · **68**
 

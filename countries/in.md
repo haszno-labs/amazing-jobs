@@ -1,10 +1,10 @@
 # India
 
-342 open jobs · 230 companies · Haszno Score 72/100 · 🆕 28 new in 24 h
+342 open jobs · 230 companies · Haszno Score 72/100 · 🆕 25 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (28)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (25)
 
 - [Temporary Accounts Payable Executive](https://haszno.com/hu/allasok/kulso/836240) – adm Group – India · **75** · 🆕
 - [L1 Customer Support Specialist- Night shift (EMEA and US hours)](https://haszno.com/hu/allasok/kulso/836272) – Freightos – India · **75** · 🆕
@@ -31,9 +31,6 @@
 - [Tax Analyst II](https://haszno.com/hu/allasok/kulso/827395) – Conduent – India · **77** · 🆕
 - [R&amp;D Engineer, Mechanical Design](https://haszno.com/hu/allasok/kulso/827433) – Energy Recovery, Inc. – India · **78** · 🆕
 - [Sr. Interoperability &amp; Integration Solutions Advisor](https://haszno.com/hu/allasok/kulso/827446) – NextGen Healthcare – India · **73** · 🆕
-- [QC/Sr Investigator](https://haszno.com/hu/allasok/kulso/822672) – Matrix Global – India · **77** · 🆕
-- [Systems Engineer (Remote - Contractor)](https://haszno.com/hu/allasok/kulso/822688) – Masabi Jobs – India · **70** · 🆕
-- [SDE3 - Quality (Enterprise Products)](https://haszno.com/hu/allasok/kulso/822717) – Sun King – India · **73** · 🆕
 
 ## A10 Networks (2)
 
@@ -870,13 +867,13 @@ Haszno Score: **70**/100
 
 Haszno Score: **70**/100
 
-- [Systems Engineer (Remote - Contractor)](https://haszno.com/hu/allasok/kulso/822688) – India · **70** · 🆕
+- [Systems Engineer (Remote - Contractor)](https://haszno.com/hu/allasok/kulso/822688) – India · **70**
 
 ## Matrix Global (3)
 
 Haszno Score: **75**/100
 
-- [QC/Sr Investigator](https://haszno.com/hu/allasok/kulso/822672) – India · **77** · 🆕
+- [QC/Sr Investigator](https://haszno.com/hu/allasok/kulso/822672) – India · **77**
 - [Solution Engineer](https://haszno.com/hu/allasok/kulso/777863) – India · **77**
 - [Business Analyst](https://haszno.com/hu/allasok/kulso/671057) – India · **70**
 
@@ -1297,7 +1294,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **73**/100
 
-- [SDE3 - Quality (Enterprise Products)](https://haszno.com/hu/allasok/kulso/822717) – India · **73** · 🆕
+- [SDE3 - Quality (Enterprise Products)](https://haszno.com/hu/allasok/kulso/822717) – India · **73**
 - [SDE III - Backend](https://haszno.com/hu/allasok/kulso/788430) – India · **73**
 - [Senior Product Manager - Enterprise Products](https://haszno.com/hu/allasok/kulso/784110) – India · **73**
 - [Data Engineer](https://haszno.com/hu/allasok/kulso/784077) – India · **73**

@@ -1,18 +1,8 @@
 # Belgium
 
-241 open jobs · 39 companies · Haszno Score 73/100 · 🆕 7 new in 24 h
+241 open jobs · 39 companies · Haszno Score 73/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
-
-- [VAS Business Process Senior Manager](https://haszno.com/hu/allasok/kulso/826993) – Janssen Pharmaceutica – Belgia · **78** · 🆕
-- [Summer Intern - Statistics &amp; Decision Sciences](https://haszno.com/hu/allasok/kulso/826994) – Janssen Pharmaceutica – Belgia · remote · **76** · 🆕
-- [Self-Driving Labs Engineer - Mechanical &amp; Mechatronic…](https://haszno.com/hu/allasok/kulso/826995) – Janssen Pharmaceutica – Belgia · **76** · 🆕
-- [Sr. Mgr. Clin. Data Acquisition Leader](https://haszno.com/hu/allasok/kulso/826996) – Janssen Pharmaceutica – Belgia · **78** · 🆕
-- [Senior Director, Global Development Business Platforms](https://haszno.com/hu/allasok/kulso/826999) – Janssen Pharmaceutica – Belgia · **78** · 🆕
-- [IT Lead - Product Analyst - Legal](https://haszno.com/hu/allasok/kulso/827001) – Janssen Pharmaceutica – Belgia · **78** · 🆕
-- [EMEA IBP RD&amp;S Lead](https://haszno.com/hu/allasok/kulso/827003) – Janssen Pharmaceutica – Belgia · **78** · 🆕
 
 ## AB InBev (13)
 
@@ -207,13 +197,13 @@ Haszno Score: **75**/100
 
 Haszno Score: **73**/100
 
-- [EMEA IBP RD&amp;S Lead](https://haszno.com/hu/allasok/kulso/827003) – Belgia · **78** · 🆕
-- [IT Lead - Product Analyst - Legal](https://haszno.com/hu/allasok/kulso/827001) – Belgia · **78** · 🆕
-- [Senior Director, Global Development Business Platforms](https://haszno.com/hu/allasok/kulso/826999) – Belgia · **78** · 🆕
-- [Sr. Mgr. Clin. Data Acquisition Leader](https://haszno.com/hu/allasok/kulso/826996) – Belgia · **78** · 🆕
-- [Self-Driving Labs Engineer - Mechanical &amp; Mechatronic…](https://haszno.com/hu/allasok/kulso/826995) – Belgia · **76** · 🆕
-- [Summer Intern - Statistics &amp; Decision Sciences](https://haszno.com/hu/allasok/kulso/826994) – Belgia · remote · **76** · 🆕
-- [VAS Business Process Senior Manager](https://haszno.com/hu/allasok/kulso/826993) – Belgia · **78** · 🆕
+- [EMEA IBP RD&amp;S Lead](https://haszno.com/hu/allasok/kulso/827003) – Belgia · **78**
+- [IT Lead - Product Analyst - Legal](https://haszno.com/hu/allasok/kulso/827001) – Belgia · **78**
+- [Senior Director, Global Development Business Platforms](https://haszno.com/hu/allasok/kulso/826999) – Belgia · **78**
+- [Sr. Mgr. Clin. Data Acquisition Leader](https://haszno.com/hu/allasok/kulso/826996) – Belgia · **78**
+- [Self-Driving Labs Engineer - Mechanical &amp; Mechatronic…](https://haszno.com/hu/allasok/kulso/826995) – Belgia · **76**
+- [Summer Intern - Statistics &amp; Decision Sciences](https://haszno.com/hu/allasok/kulso/826994) – Belgia · remote · **76**
+- [VAS Business Process Senior Manager](https://haszno.com/hu/allasok/kulso/826993) – Belgia · **78**
 - [Quality Manager Drug Product Intermediates](https://haszno.com/hu/allasok/kulso/670661) – Belgia · **76**
 - [EM/Logistic analyst (2 Shifts)](https://haszno.com/hu/allasok/kulso/670660) – Belgia · **76**
 - [Site Aseptic and Contamination Control Lead](https://haszno.com/hu/allasok/kulso/670659) – Belgia · **74**
@@ -389,7 +379,7 @@ Haszno Score: **66**/100
 
 ## Umicore (26)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Environment, Health and Safety Senior Director](https://haszno.com/hu/allasok/kulso/749094) – Belgia · **76**
 - [O&amp;O Project Chemist Tech&amp;Techn MW Proces](https://haszno.com/hu/allasok/kulso/747921) – Belgia · **76**
@@ -409,11 +399,11 @@ Haszno Score: **73**/100
 - [Reliability Engineer](https://haszno.com/hu/allasok/kulso/548701) – Belgia · **71**
 - [Operational Maintenance Manager](https://haszno.com/hu/allasok/kulso/545896) – Belgia · **71**
 - [EHS security coordinator](https://haszno.com/hu/allasok/kulso/545889) – Belgia · **71**
-- [Mechanisch Ontwerper](https://haszno.com/hu/allasok/kulso/544971) – Belgia · **74**
-- [Beheerder automatisatie](https://haszno.com/hu/allasok/kulso/544970) – Belgia · **74**
-- [Technisch Medewerker Installaties](https://haszno.com/hu/allasok/kulso/544744) – Belgia · **74**
-- [Bewakingsagent Onthaal + IVP](https://haszno.com/hu/allasok/kulso/544743) – Belgia · **74**
-- [Coördinator Projectondersteuning](https://haszno.com/hu/allasok/kulso/544742) – Belgia · **74**
+- [Mechanisch Ontwerper](https://haszno.com/hu/allasok/kulso/544971) – Belgia · **71**
+- [Beheerder automatisatie](https://haszno.com/hu/allasok/kulso/544970) – Belgia · **71**
+- [Technisch Medewerker Installaties](https://haszno.com/hu/allasok/kulso/544744) – Belgia · **71**
+- [Bewakingsagent Onthaal + IVP](https://haszno.com/hu/allasok/kulso/544743) – Belgia · **71**
+- [Coördinator Projectondersteuning](https://haszno.com/hu/allasok/kulso/544742) – Belgia · **71**
 - [Project chemist Pb-Cu](https://haszno.com/hu/allasok/kulso/544004) – Belgia · **74**
 - [Procesingenieur Recycling Technologies](https://haszno.com/hu/allasok/kulso/543347) – Belgia · **74**
 - [Werkvoorbereider Piping](https://haszno.com/hu/allasok/kulso/543032) – Belgia · **74**

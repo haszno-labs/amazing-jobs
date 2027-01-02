@@ -1,20 +1,16 @@
 # Malaysia – Malajzia
 
-29 open jobs · 21 companies · Haszno Score 73/100 · 🆕 9 new in 24 h
+29 open jobs · 21 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [Customer Success Manager - SEA (Malaysia)](https://haszno.com/hu/allasok/kulso/836398) – Uplift People Consulting – Malaysia · **73** · 🆕
 - [Application Architect](https://haszno.com/hu/allasok/kulso/827386) – Vectra Search Pte. Ltd. – Malaysia · **78** · 🆕
 - [Technical Product Manager](https://haszno.com/hu/allasok/kulso/822547) – Bjak – Malaysia · **80** · 🆕
 - [Technical Product Lead - AI Investing](https://haszno.com/hu/allasok/kulso/822568) – Bjak – Malaysia · **80** · 🆕
 - [Technical Lead](https://haszno.com/hu/allasok/kulso/822576) – Bjak – Malaysia · **80** · 🆕
-- [Technical Product Manager - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822597) – Bjak – Malaysia · **80** · 🆕
-- [Staff Software Engineer](https://haszno.com/hu/allasok/kulso/822623) – Bjak – Malaysia · **80** · 🆕
-- [Technical Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822646) – Bjak – Malaysia · **80** · 🆕
-- [Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822668) – Bjak – Malaysia · **80** · 🆕
 
 ## AML RightSource (1)
 
@@ -32,10 +28,10 @@ Haszno Score: **84**/100
 
 Haszno Score: **79**/100
 
-- [Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822668) – Malaysia · **80** · 🆕
-- [Technical Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822646) – Malaysia · **80** · 🆕
-- [Staff Software Engineer](https://haszno.com/hu/allasok/kulso/822623) – Malaysia · **80** · 🆕
-- [Technical Product Manager - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822597) – Malaysia · **80** · 🆕
+- [Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822668) – Malaysia · **80**
+- [Technical Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822646) – Malaysia · **80**
+- [Staff Software Engineer](https://haszno.com/hu/allasok/kulso/822623) – Malaysia · **80**
+- [Technical Product Manager - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822597) – Malaysia · **80**
 - [Technical Lead](https://haszno.com/hu/allasok/kulso/822576) – Malaysia · **80** · 🆕
 - [Technical Product Lead - AI Investing](https://haszno.com/hu/allasok/kulso/822568) – Malaysia · **80** · 🆕
 - [Technical Product Manager](https://haszno.com/hu/allasok/kulso/822547) – Malaysia · **80** · 🆕

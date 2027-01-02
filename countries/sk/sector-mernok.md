@@ -1,13 +1,8 @@
 # Engineering – Mérnöki munka · Slovakia – Szlovákia
 
-724 open jobs · 378 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+724 open jobs · 378 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
-
-- [Senior Mainframe Support Engineer](https://haszno.com/hu/allasok/kulso/821787) – DXC Technology – Banská Bystrica · **82** · 🆕
-- [Customer Quality Engineer](https://haszno.com/hu/allasok/kulso/821786) – Magna International – Kechnec · **78** · 🆕
 
 ## 3 Energy SK, s.r.o. (1)
 
@@ -565,7 +560,7 @@ Haszno Score: **79**/100
 
 Haszno Score: **82**/100
 
-- [Senior Mainframe Support Engineer](https://haszno.com/hu/allasok/kulso/821787) – Banská Bystrica · **82** · 🆕
+- [Senior Mainframe Support Engineer](https://haszno.com/hu/allasok/kulso/821787) – Banská Bystrica · **82**
 
 ## Easy Check, s.r.o. (1)
 
@@ -1296,7 +1291,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **78**/100
 
-- [Customer Quality Engineer](https://haszno.com/hu/allasok/kulso/821786) – Kechnec · **78** · 🆕
+- [Customer Quality Engineer](https://haszno.com/hu/allasok/kulso/821786) – Kechnec · **78**
 
 ## MAHLE Thermal and Fluid Systems Senica s. r. o. (2)
 

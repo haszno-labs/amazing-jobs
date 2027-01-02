@@ -146,9 +146,9 @@ Haszno Score: **75**/100
 - [North America Light Convergence Project Manager](https://haszno.com/hu/allasok/kulso/548308) – Luxemburg · **73**
 - [INTERNSHIP Business Intelligence &amp; Data Analyst (Starting…](https://haszno.com/hu/allasok/kulso/548307) – Luxemburg · **73**
 - [Tax Senior Coordinator](https://haszno.com/hu/allasok/kulso/548302) – Luxemburg · **75**
-- [Technical SEO/GEO Specialist](https://haszno.com/hu/allasok/kulso/544543) – Luxemburg · **76**
-- [INTERNSHIP Digital HR Transformation &amp; Project Management…](https://haszno.com/hu/allasok/kulso/544541) – Luxemburg · **76**
-- [Internal Auditor](https://haszno.com/hu/allasok/kulso/544537) – Luxemburg · **73**
+- [Technical SEO/GEO Specialist](https://haszno.com/hu/allasok/kulso/544543) – Luxemburg · **73**
+- [INTERNSHIP Digital HR Transformation &amp; Project Management…](https://haszno.com/hu/allasok/kulso/544541) – Luxemburg · **73**
+- [Internal Auditor](https://haszno.com/hu/allasok/kulso/544537) – Luxemburg · **70**
 
 ## Global Jet Luxembourg (1)
 
