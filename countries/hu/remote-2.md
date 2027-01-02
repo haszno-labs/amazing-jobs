@@ -1,6 +1,6 @@
 # Remote work open from here – Innen is végezhető távmunka · Hungary – Magyarország
 
-3,451 open jobs · 1,263 companies · Haszno Score 73/100 · 🆕 16 new in 24 h
+3,451 open jobs · 1,263 companies · Haszno Score 73/100 · 🆕 15 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
@@ -39,9 +39,9 @@ Haszno Score: **66**/100
 
 ## Trax (1)
 
-Haszno Score: **70**/100
+Haszno Score: **66**/100
 
-- [Product Support / Implementation Specialist - Aviation IT](https://haszno.com/hu/allasok/kulso/264414) – remote · **70**
+- [Product Support / Implementation Specialist - Aviation IT](https://haszno.com/hu/allasok/kulso/264414) – remote · **66**
 
 ## Trax Technologies (3)
 

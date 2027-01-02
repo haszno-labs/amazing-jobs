@@ -1,6 +1,6 @@
 # International, several countries or worldwide – Nemzetközi, több országban vagy világszerte
 
-4,964 open jobs · 1,584 companies · Haszno Score 73/100 · 🆕 30 new in 24 h
+4,963 open jobs · 1,583 companies · Haszno Score 73/100 · 🆕 29 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -756,7 +756,7 @@ Haszno Score: **71**/100
 Haszno Score: **75**/100
 
 - [AI Native Product Manager (PM) - EdTech - French fluent 🇫🇷](https://haszno.com/hu/allasok/kulso/821275) – remote · **79**
-- [AI Native Head of Product - EdTech - French fluent 🇫🇷](https://haszno.com/hu/allasok/kulso/821274) – remote · **79** · 🆕
+- [AI Native Head of Product - EdTech - French fluent 🇫🇷](https://haszno.com/hu/allasok/kulso/821274) – remote · **79**
 - [AI Native Right Hand of the CEO - EdTech (French fluent 🇫🇷)](https://haszno.com/hu/allasok/kulso/134419) – remote · **74**
 - [AI Native Creative Director - EdTech (French fluent 🇫🇷)](https://haszno.com/hu/allasok/kulso/49327) – remote · **72**
 - [AI Native Creative Strategist - EdTech (French fluent 🇫🇷)](https://haszno.com/hu/allasok/kulso/49321) – remote · **72**
@@ -2496,11 +2496,11 @@ Haszno Score: **73**/100
 
 ## SME Careers (6)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [CBRN Specialist](https://haszno.com/hu/allasok/kulso/264922) – remote · **75**
 - [Ubuntu/Linux User for AI Data Training](https://haszno.com/hu/allasok/kulso/264915) – remote · **75**
-- [Chemical Safety Expert for AI Model Safety Audit](https://haszno.com/hu/allasok/kulso/264413) – remote · **75**
+- [Chemical Safety Expert for AI Model Safety Audit](https://haszno.com/hu/allasok/kulso/264413) – remote · **71**
 - [Nuclear &amp; Radiological Safety Expert for AI Model Audit](https://haszno.com/hu/allasok/kulso/264405) – remote · **71**
 - [Senior Video Editor](https://haszno.com/hu/allasok/kulso/264398) – remote · **75**
 - [Explosives &amp; Energetic Materials Expert for AI Safety Audit](https://haszno.com/hu/allasok/kulso/264044) – remote · **71**
@@ -3655,7 +3655,7 @@ Haszno Score: **72**/100
 Haszno Score: **79**/100
 
 - [Enterprise Sales Executive, Healthcare and Life Sciences](https://haszno.com/hu/allasok/kulso/663905) – Anywhere · remote · **96**
-- [SMB Sales Development Representative](https://haszno.com/hu/allasok/kulso/648599) – Anywhere · remote · **87**
+- [SMB Sales Development Representative](https://haszno.com/hu/allasok/kulso/648599) – Anywhere · remote · **82**
 - [Practice Director, Cloud Services](https://haszno.com/hu/allasok/kulso/648598) – Anywhere · remote · **87**
 - [General Manager, Communication, Media, Entertainment and Technology](https://haszno.com/hu/allasok/kulso/648597) – Anywhere · remote · **85**
 - [Chief Technology Officer](https://haszno.com/hu/allasok/kulso/499931) – remote · **67**
@@ -3746,9 +3746,9 @@ Haszno Score: **66**/100
 
 ## Trax (1)
 
-Haszno Score: **70**/100
+Haszno Score: **66**/100
 
-- [Product Support / Implementation Specialist - Aviation IT](https://haszno.com/hu/allasok/kulso/264414) – remote · **70**
+- [Product Support / Implementation Specialist - Aviation IT](https://haszno.com/hu/allasok/kulso/264414) – remote · **66**
 
 ## Trax Technologies (3)
 
@@ -4779,12 +4779,6 @@ Haszno Score: **74**/100
 Haszno Score: **72**/100
 
 - [International Operations Manager](https://haszno.com/hu/allasok/kulso/518783) – remote · **72**
-
-## Wolt (1)
-
-Haszno Score: **87**/100
-
-- [People Associate](https://haszno.com/hu/allasok/kulso/44022) – Budapest, Hungary · **87**
 
 ## Wolters Kluwer (3)
 

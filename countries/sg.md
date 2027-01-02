@@ -1,10 +1,10 @@
 # Singapore – Szingapúr
 
-99 open jobs · 54 companies · Haszno Score 71/100 · 🆕 14 new in 24 h
+99 open jobs · 54 companies · Haszno Score 71/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
 - [Sales Manager (Marine, India Market)](https://haszno.com/hu/allasok/kulso/836305) – Talent Titans Pte Ltd – Singapore · **78** · 🆕
 - [Practice Lead / Capability Lead (Modernisation / Cloud / AI Ops) - APAC](https://haszno.com/hu/allasok/kulso/827406) – FPT Asia Pacific Pte Ltd – Singapore · **81** · 🆕
@@ -15,11 +15,6 @@
 - [Product Lead - AI Investing](https://haszno.com/hu/allasok/kulso/822683) – Bjak – Singapore · **80** · 🆕
 - [Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822706) – Bjak – Singapore · **80** · 🆕
 - [Business Operations Associate](https://haszno.com/hu/allasok/kulso/829039) – Bjak – Singapore · remote · **76** · 🆕
-- [Product Designer](https://haszno.com/hu/allasok/kulso/820449) – Codex Solutions – Singapore · **70** · 🆕
-- [Test Engineer](https://haszno.com/hu/allasok/kulso/820448) – Codex Solutions – Singapore · **72** · 🆕
-- [Software Lead](https://haszno.com/hu/allasok/kulso/820447) – Codex Solutions – Singapore · **70** · 🆕
-- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/820446) – Codex Solutions – Singapore · **70** · 🆕
-- [Software Engineer](https://haszno.com/hu/allasok/kulso/820445) – Codex Solutions – Singapore · **70** · 🆕
 
 ## A\*STAR - Agency for Science, Technology and Research (1)
 
@@ -116,11 +111,11 @@ Haszno Score: **71**/100
 Haszno Score: **69**/100
 
 - [AI Software Engineer](https://haszno.com/hu/allasok/kulso/820450) – Singapore · **70**
-- [Product Designer](https://haszno.com/hu/allasok/kulso/820449) – Singapore · **70** · 🆕
-- [Test Engineer](https://haszno.com/hu/allasok/kulso/820448) – Singapore · **72** · 🆕
-- [Software Lead](https://haszno.com/hu/allasok/kulso/820447) – Singapore · **70** · 🆕
-- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/820446) – Singapore · **70** · 🆕
-- [Software Engineer](https://haszno.com/hu/allasok/kulso/820445) – Singapore · **70** · 🆕
+- [Product Designer](https://haszno.com/hu/allasok/kulso/820449) – Singapore · **70**
+- [Test Engineer](https://haszno.com/hu/allasok/kulso/820448) – Singapore · **72**
+- [Software Lead](https://haszno.com/hu/allasok/kulso/820447) – Singapore · **70**
+- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/820446) – Singapore · **70**
+- [Software Engineer](https://haszno.com/hu/allasok/kulso/820445) – Singapore · **70**
 - [Senior Business Analyst](https://haszno.com/hu/allasok/kulso/735206) – Singapore · **63**
 
 ## Crowdstrike (3)

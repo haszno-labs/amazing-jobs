@@ -1,12 +1,12 @@
 # Sweden – Svédország
 
-9,731 open jobs · 2,376 companies · Haszno Score 76/100 · 🆕 72 new in 24 h
+9,731 open jobs · 2,376 companies · Haszno Score 76/100 · 🆕 70 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](se-2.md) · [3](se-3.md) · [4](se-4.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (72)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (70)
 
 - [Konsult Sjuksköterska, tandläkare, läkare Sökes till Skönhetsklinik](https://haszno.com/hu/allasok/kulso/835484) – Skönhetsgruppen of Sweden AB – Sundbyberg · **77** · 🆕
 - [Befälhavare klass VI &amp; eller VII, inre fart 2027](https://haszno.com/hu/allasok/kulso/835486) – Rederi Mälarstaden AB – Västerås · **78** · 🆕
@@ -48,7 +48,7 @@
 - [Enhetschef till Falcks Ambulansverksamhet i Skåne](https://haszno.com/hu/allasok/kulso/828122) – Falck Ambulans AB – Lund · **77** · 🆕
 - [Restaurangbiträde, Burger King Borlänge](https://haszno.com/hu/allasok/kulso/828121) – B.King Group AB – Borlänge · **78** · 🆕
 - [Självständig Säljkonsult – Distans \| Independent Sales Consultant](https://haszno.com/hu/allasok/kulso/828120) – Global Crowdproject AB – Sweden · **72** · 🆕
-- … 32 more, marked 🆕 in the company list (all parts)
+- … 30 more, marked 🆕 in the company list (all parts)
 
 ## ¦nyt pilsnercafé AB (1)
 
@@ -2203,10 +2203,10 @@ Haszno Score: **75**/100
 
 ## Bahusia Personalförmedling AB (3)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
-- [CAM Engineer till UFAB](https://haszno.com/hu/allasok/kulso/685271) – Uddevalla · **77**
-- [Svetsare till Starke Arvid](https://haszno.com/hu/allasok/kulso/685270) – Uddevalla · **77**
+- [CAM Engineer till UFAB](https://haszno.com/hu/allasok/kulso/685271) – Uddevalla · **75**
+- [Svetsare till Starke Arvid](https://haszno.com/hu/allasok/kulso/685270) – Uddevalla · **75**
 - [Butiksansvarig till Jaco Maskinservice](https://haszno.com/hu/allasok/kulso/633009) – Säffle · **75**
 
 ## Bälingebygdens församling (1)
@@ -6317,7 +6317,7 @@ Haszno Score: **77**/100
 
 - [Jobba Som Kundrådgivare](https://haszno.com/hu/allasok/kulso/826971) – Malmö · **80** · 🆕
 - [Jobba Som Innesäljare](https://haszno.com/hu/allasok/kulso/826970) – Stockholm · **80** · 🆕
-- [Jobba Som Innesäljare](https://haszno.com/hu/allasok/kulso/820571) – Örebro · **80** · 🆕
+- [Jobba Som Innesäljare](https://haszno.com/hu/allasok/kulso/820571) – Örebro · **80**
 - [Jobba Som Innesäljare](https://haszno.com/hu/allasok/kulso/820570) – Uppsala · **80** · 🆕
 - [Tjäna 40 000 SEK/M](https://haszno.com/hu/allasok/kulso/820569) – Malmö · **80** · 🆕
 - [Jobba Som Kundrådgivare](https://haszno.com/hu/allasok/kulso/807916) – Malmö · **80**

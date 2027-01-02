@@ -1409,9 +1409,9 @@ Haszno Score: **70**/100
 
 ## SaaS Global (1)
 
-Haszno Score: **83**/100
+Haszno Score: **85**/100
 
-- [Fullstack Developer (f/m/d)](https://haszno.com/hu/allasok/kulso/676347) – Budapest, Hungary · **83**
+- [Fullstack Developer (f/m/d)](https://haszno.com/hu/allasok/kulso/676347) – Budapest, Hungary · **85**
 
 ## Safran és Társa Kft. (1)
 
@@ -4121,7 +4121,7 @@ Haszno Score: **73**/100
 - [Ékszerüzlet-vezető - Alba Plaza](https://haszno.com/hu/allasok/kulso/392294) – Székesfehérvár · **73**
 - [Eladó/ Ékszertanácsadó - Alba Plaza](https://haszno.com/hu/allasok/kulso/392293) – Székesfehérvár · **73**
 
-## Wolt (4)
+## Wolt (5)
 
 Haszno Score: **85**/100
 
@@ -4129,6 +4129,7 @@ Haszno Score: **85**/100
 - [Associate, DashOS](https://haszno.com/hu/allasok/kulso/456916) – Budapest, Hungary · **89**
 - [Sales Manager, DashOS](https://haszno.com/hu/allasok/kulso/191148) – Budapest, Hungary · **85**
 - [Team lead, People Services](https://haszno.com/hu/allasok/kulso/44023) – Budapest, Hungary · **77**
+- [People Associate](https://haszno.com/hu/allasok/kulso/44022) – Budapest, Hungary · **87**
 
 ## Worknow Kft. (3)
 

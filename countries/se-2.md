@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-9,731 open jobs · 2,376 companies · Haszno Score 76/100 · 🆕 72 new in 24 h
+9,731 open jobs · 2,376 companies · Haszno Score 76/100 · 🆕 70 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -6715,7 +6715,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **82**/100
 
-- [Vi söker personliga assistenter till kvinna strax utanför Helsingborg!](https://haszno.com/hu/allasok/kulso/820567) – Åstorp · **82** · 🆕
+- [Vi söker personliga assistenter till kvinna strax utanför Helsingborg!](https://haszno.com/hu/allasok/kulso/820567) – Åstorp · **82**
 - [Assistent sökes till en glad yngre kvinna](https://haszno.com/hu/allasok/kulso/755614) – Lund · **80**
 - [Yngre kvinna söker pigga och glada assistenter.](https://haszno.com/hu/allasok/kulso/755613) – Staffanstorp · **82**
 - [Personlig assistent](https://haszno.com/hu/allasok/kulso/755600) – Helsingborg · **82**

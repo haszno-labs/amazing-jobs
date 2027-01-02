@@ -370,10 +370,10 @@ Haszno Score: **62**/100
 
 ## 成都创信信息技术有限公司 (2)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
 - [Machine Learning AI 工程师](https://haszno.com/hu/allasok/kulso/694241) – Qingdao, Shandong, China · **63**
-- [投标协调员](https://haszno.com/hu/allasok/kulso/685112) – Qingdao, Shandong, China · **73**
+- [投标协调员](https://haszno.com/hu/allasok/kulso/685112) – Qingdao, Shandong, China · **71**
 
 ## 泰康养老保险股份有限公司 (1)
 

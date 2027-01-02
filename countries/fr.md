@@ -35,9 +35,9 @@ Haszno Score: **81**/100
 
 ## Advanced Machine Intelligence (3)
 
-Haszno Score: **87**/100
+Haszno Score: **86**/100
 
-- [Group Financial Controller](https://haszno.com/hu/allasok/kulso/518821) – Paris · **88**
+- [Group Financial Controller](https://haszno.com/hu/allasok/kulso/518821) – Paris · **85**
 - [Legal Counsel, AI, Data &amp; IP](https://haszno.com/hu/allasok/kulso/310824) – Paris · **89**
 - [AMI Scientist - Geometry and 3D Vision](https://haszno.com/hu/allasok/kulso/162164) – Paris · **83**
 

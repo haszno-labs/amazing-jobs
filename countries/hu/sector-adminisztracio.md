@@ -1,6 +1,6 @@
 # Administration – Adminisztráció · Hungary – Magyarország
 
-310 open jobs · 230 companies · Haszno Score 76/100 · 🆕 5 new in 24 h
+311 open jobs · 230 companies · Haszno Score 76/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1435,11 +1435,12 @@ Haszno Score: **83**/100
 
 - [Global People Operations Lead](https://haszno.com/hu/allasok/kulso/577457) – Budapest · **83**
 
-## Wolt (1)
+## Wolt (2)
 
-Haszno Score: **77**/100
+Haszno Score: **82**/100
 
 - [Team lead, People Services](https://haszno.com/hu/allasok/kulso/44023) – Budapest, Hungary · **77**
+- [People Associate](https://haszno.com/hu/allasok/kulso/44022) – Budapest, Hungary · **87**
 
 ## Worknow Kft. (1)
 

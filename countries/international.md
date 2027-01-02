@@ -1,12 +1,12 @@
 # International, several countries or worldwide – Nemzetközi, több országban vagy világszerte
 
-4,964 open jobs · 1,584 companies · Haszno Score 73/100 · 🆕 30 new in 24 h
+4,963 open jobs · 1,583 companies · Haszno Score 73/100 · 🆕 29 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](international-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (30)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (29)
 
 - [Security Engineer](https://haszno.com/hu/allasok/kulso/835504) – Yousign – remote · **76** · 🆕
 - [RWE Health Economist Europe (remote, part-time)](https://haszno.com/hu/allasok/kulso/833930) – P95 – remote · **71** · 🆕
@@ -37,7 +37,6 @@
 - [Senior Fire Safety Engineer](https://haszno.com/hu/allasok/kulso/822726) – e-STORAGE – remote · **83** · 🆕
 - [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/822727) – Keyrock – remote · **71** · 🆕
 - [Commercial Account Manager](https://haszno.com/hu/allasok/kulso/824286) – Motive – remote · **78** · 🆕
-- [AI Native Head of Product - EdTech - French fluent 🇫🇷](https://haszno.com/hu/allasok/kulso/821274) – Paradox – remote · **79** · 🆕
 
 ## 1Password (13)
 
@@ -2139,7 +2138,7 @@ Haszno Score: **74**/100
 - [Senior User Acquisition Manager](https://haszno.com/hu/allasok/kulso/687096) – remote · **82**
 - [Founding Harness Engineer](https://haszno.com/hu/allasok/kulso/687095) – remote · **80**
 - [Founding Head of Product](https://haszno.com/hu/allasok/kulso/685834) – remote · **78**
-- [Senior Revenue Accountant](https://haszno.com/hu/allasok/kulso/685833) – remote · **75**
+- [Senior Revenue Accountant](https://haszno.com/hu/allasok/kulso/685833) – remote · **73**
 - [Junior Finance Manager](https://haszno.com/hu/allasok/kulso/635817) – remote · **76**
 - [Senior Mobile Engineer](https://haszno.com/hu/allasok/kulso/595872) – remote · **76**
 - [Core Systems Engineer](https://haszno.com/hu/allasok/kulso/595870) – remote · **71**
@@ -2548,9 +2547,9 @@ Haszno Score: **71**/100
 
 ## CROZ DACH GmbH (1)
 
-Haszno Score: **79**/100
+Haszno Score: **76**/100
 
-- [Db2 for z/OS Systems Programmer / DBA (w/m/d) in Voll- oder Teilzeit](https://haszno.com/hu/allasok/kulso/513888) – remote · **79**
+- [Db2 for z/OS Systems Programmer / DBA (w/m/d) in Voll- oder Teilzeit](https://haszno.com/hu/allasok/kulso/513888) – remote · **76**
 
 ## Crystal Intelligence (1)
 
@@ -3737,9 +3736,9 @@ Haszno Score: **80**/100
 
 ## Evora IT Solutions (1)
 
-Haszno Score: **70**/100
+Haszno Score: **66**/100
 
-- [ServiceNow Sales Manager EMEA (m/w/d)](https://haszno.com/hu/allasok/kulso/264416) – remote · **70**
+- [ServiceNow Sales Manager EMEA (m/w/d)](https://haszno.com/hu/allasok/kulso/264416) – remote · **66**
 
 ## EW Nutrition GmbH (1)
 
@@ -6000,13 +5999,13 @@ Haszno Score: **75**/100
 
 ## KITRO (5)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Food Waste Consultant](https://haszno.com/hu/allasok/kulso/353881) – remote · **79**
 - [Sales Associate Germany - KITRO, AI Food Waste Solution](https://haszno.com/hu/allasok/kulso/266771) – remote · **75**
 - [Account Executive Austria - KITRO, AI Food Waste Solution](https://haszno.com/hu/allasok/kulso/264905) – remote · **75**
 - [Account Executive Germany - KITRO, AI Food Waste Solution](https://haszno.com/hu/allasok/kulso/264904) – remote · **75**
-- [Sales Associate Austria - KITRO, AI Food Waste Solution](https://haszno.com/hu/allasok/kulso/264411) – remote · **75**
+- [Sales Associate Austria - KITRO, AI Food Waste Solution](https://haszno.com/hu/allasok/kulso/264411) – remote · **71**
 
 ## KMC Solutions Inc (1)
 
@@ -7322,9 +7321,9 @@ Haszno Score: **74**/100
 - [Senior Book Editor](https://haszno.com/hu/allasok/kulso/266758) – remote · **76**
 - [Protective Coatings Inspector](https://haszno.com/hu/allasok/kulso/266748) – remote · **76**
 - [Freight Damage Claims Examiner](https://haszno.com/hu/allasok/kulso/266747) – remote · **76**
-- [Software Engineering Expert](https://haszno.com/hu/allasok/kulso/264419) – remote · **76**
-- [Data Scientist](https://haszno.com/hu/allasok/kulso/264418) – remote · **76**
-- [Communications &amp; Design Expert](https://haszno.com/hu/allasok/kulso/264415) – remote · **78**
+- [Software Engineering Expert](https://haszno.com/hu/allasok/kulso/264419) – remote · **72**
+- [Data Scientist](https://haszno.com/hu/allasok/kulso/264418) – remote · **72**
+- [Communications &amp; Design Expert](https://haszno.com/hu/allasok/kulso/264415) – remote · **74**
 - [Clinical / Health Domain Expert](https://haszno.com/hu/allasok/kulso/264408) – remote · **76**
 - [Critical Care Physician (Intensivist)](https://haszno.com/hu/allasok/kulso/264407) – remote · **76**
 - [General Surgeon](https://haszno.com/hu/allasok/kulso/264406) – remote · **76**

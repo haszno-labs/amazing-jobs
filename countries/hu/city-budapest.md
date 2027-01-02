@@ -1,6 +1,6 @@
 # Budapest · Hungary – Magyarország
 
-1,664 open jobs · 691 companies · Haszno Score 77/100 · 🆕 30 new in 24 h
+1,665 open jobs · 691 companies · Haszno Score 77/100 · 🆕 30 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1079,7 +1079,7 @@ Haszno Score: **88**/100
 - [Manager, Vendor Onboarding Design](https://haszno.com/hu/allasok/kulso/563882) – Budapest · **90**
 - [Virtual Account Executive (German speaking)](https://haszno.com/hu/allasok/kulso/563877) – Budapest · **86**
 - [Senior Workforce Management Analyst](https://haszno.com/hu/allasok/kulso/563861) – Budapest · **76**
-- [Service Operations Coordinator - Swedish speaker](https://haszno.com/hu/allasok/kulso/563860) – Budapest · **92**
+- [Service Operations Coordinator - Swedish speaker](https://haszno.com/hu/allasok/kulso/563860) – Budapest · **87**
 - [Senior POS Integration Specialist](https://haszno.com/hu/allasok/kulso/563859) – Budapest · **88**
 - [Service Operations Coordinator - German speaker](https://haszno.com/hu/allasok/kulso/563858) – Budapest · **92**
 - [Quick Commerce Marketplace Experience Lead](https://haszno.com/hu/allasok/kulso/563857) – Budapest · **84**
@@ -4078,9 +4078,9 @@ Haszno Score: **68**/100
 
 ## SaaS Global (1)
 
-Haszno Score: **83**/100
+Haszno Score: **85**/100
 
-- [Fullstack Developer (f/m/d)](https://haszno.com/hu/allasok/kulso/676347) – Budapest, Hungary · **83**
+- [Fullstack Developer (f/m/d)](https://haszno.com/hu/allasok/kulso/676347) – Budapest, Hungary · **85**
 
 ## Saic Motor Central And Eastern Europe Kft. (1)
 
@@ -5064,7 +5064,7 @@ Haszno Score: **75**/100
 - [Talent Pool - Operations - Engineering in Aviation](https://haszno.com/hu/allasok/kulso/760253) – Budapest · **71**
 - [Indirect Procurement Manager - Aircraft Maintenance](https://haszno.com/hu/allasok/kulso/620216) – Budapest · **75**
 
-## Wolt (4)
+## Wolt (5)
 
 Haszno Score: **85**/100
 
@@ -5072,6 +5072,7 @@ Haszno Score: **85**/100
 - [Associate, DashOS](https://haszno.com/hu/allasok/kulso/456916) – Budapest, Hungary · **89**
 - [Sales Manager, DashOS](https://haszno.com/hu/allasok/kulso/191148) – Budapest, Hungary · **85**
 - [Team lead, People Services](https://haszno.com/hu/allasok/kulso/44023) – Budapest, Hungary · **77**
+- [People Associate](https://haszno.com/hu/allasok/kulso/44022) – Budapest, Hungary · **87**
 
 ## Worknow Kft. (3)
 

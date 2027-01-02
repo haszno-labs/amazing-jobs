@@ -32,8 +32,8 @@ Haszno Score: **75**/100
 - [Sr. Solutions Architect – Site Infrastructure &amp; Automation,…](https://haszno.com/hu/allasok/kulso/618096) – Luxemburg · **75**
 - [Senior Early Life Cycle Project Manager, Early Life Cycle…](https://haszno.com/hu/allasok/kulso/612937) – Luxemburg · **75**
 - [Value Engineering Manager, Value Engineering](https://haszno.com/hu/allasok/kulso/612936) – Luxemburg · **68**
-- [AI Accelerate Program Manager, WW AI Value Enablement](https://haszno.com/hu/allasok/kulso/612854) – Luxemburg · **74**
-- [Analyst, EU STEP FO, EU STEP Fulfillment Optimization](https://haszno.com/hu/allasok/kulso/612852) – Luxemburg · **78**
+- [AI Accelerate Program Manager, WW AI Value Enablement](https://haszno.com/hu/allasok/kulso/612854) – Luxemburg · **71**
+- [Analyst, EU STEP FO, EU STEP Fulfillment Optimization](https://haszno.com/hu/allasok/kulso/612852) – Luxemburg · **75**
 - [Process Improvement Specialist, Reporting &amp; Analytics, EU…](https://haszno.com/hu/allasok/kulso/611048) – Luxemburg · **74**
 - [Supply Chain Manager, Global Procurement Launch and…](https://haszno.com/hu/allasok/kulso/611046) – Luxemburg · **78**
 - [Risk Manager, EU Air &amp; Energy, EAP](https://haszno.com/hu/allasok/kulso/611045) – Luxemburg · **76**

@@ -1134,9 +1134,9 @@ Haszno Score: **81**/100
 
 ## SaaS Global (1)
 
-Haszno Score: **83**/100
+Haszno Score: **85**/100
 
-- [Fullstack Developer (f/m/d)](https://haszno.com/hu/allasok/kulso/676347) – Budapest, Hungary · **83**
+- [Fullstack Developer (f/m/d)](https://haszno.com/hu/allasok/kulso/676347) – Budapest, Hungary · **85**
 
 ## SAP (1)
 

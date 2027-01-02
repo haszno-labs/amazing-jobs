@@ -1,6 +1,6 @@
 # Hungary – Magyarország
 
-4,528 open jobs · 1,805 companies · Haszno Score 77/100 · 🆕 164 new in 24 h
+4,529 open jobs · 1,805 companies · Haszno Score 77/100 · 🆕 164 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/hu.xml)
 
@@ -11,7 +11,7 @@
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [Budapest](hu/city-budapest.md) | 1,664 | 30 |
+| [Budapest](hu/city-budapest.md) | 1,665 | 30 |
 | [Debrecen](hu/city-debrecen.md) | 119 | 10 |
 | [Székesfehérvár](hu/city-szekesfehervar.md) | 91 | 7 |
 | [Miskolc](hu/city-miskolc.md) | 83 | 1 |
@@ -59,7 +59,7 @@
 | [Logistics – Logisztika](hu/sector-logisztika.md) | 364 | 13 |
 | [Finance – Pénzügy](hu/sector-penzugy.md) | 354 | 6 |
 | [Manufacturing – Gyártás](hu/sector-gyartas.md) | 317 | 16 |
-| [Administration – Adminisztráció](hu/sector-adminisztracio.md) | 310 | 5 |
+| [Administration – Adminisztráció](hu/sector-adminisztracio.md) | 311 | 5 |
 | [Construction – Építőipar](hu/sector-epitoipar.md) | 304 | 14 |
 | [Engineering – Mérnöki munka](hu/sector-mernok.md) | 260 | 19 |
 | [Other – Egyéb](hu/sector-egyeb.md) | 209 | 5 |
