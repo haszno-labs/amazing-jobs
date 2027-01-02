@@ -1,32 +1,32 @@
 # Hungary – Magyarország
 
-4,584 open jobs · 1,812 companies · Haszno Score 77/100 · 🆕 220 new in 24 h
+4,575 open jobs · 1,810 companies · Haszno Score 77/100 · 🆕 209 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/hu.xml)
 
 - [All jobs by company (A–Z) – Minden állás cégek szerint (A–Z)](hu/companies.md) ([#–N](hu/companies.md) · [N–Z](hu/companies-2.md))
-- [Remote work open from here – Innen is végezhető távmunka](hu/remote.md) (3,424)
+- [Remote work open from here – Innen is végezhető távmunka](hu/remote.md) (3,421)
 
 ## By city – Települések szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [Budapest](hu/city-budapest.md) | 1,711 | 63 |
+| [Budapest](hu/city-budapest.md) | 1,704 | 61 |
 | [Debrecen](hu/city-debrecen.md) | 119 | 9 |
 | [Székesfehérvár](hu/city-szekesfehervar.md) | 93 | 8 |
 | [Miskolc](hu/city-miskolc.md) | 82 | 2 |
-| [Győr](hu/city-gyor.md) | 75 | 6 |
+| [Győr](hu/city-gyor.md) | 75 | 4 |
 | [Kecskemét](hu/city-kecskemet.md) | 64 | 4 |
 | [Pécs](hu/city-pecs.md) | 59 |  |
 | [Budaörs](hu/city-budaors.md) | 51 | 2 |
 | [Veszprém](hu/city-veszprem.md) | 46 |  |
-| [Szeged](hu/city-szeged.md) | 45 | 4 |
+| [Szeged](hu/city-szeged.md) | 45 | 3 |
 | [Szombathely](hu/city-szombathely.md) | 40 | 5 |
 | [Zalaegerszeg](hu/city-zalaegerszeg.md) | 39 | 2 |
 | [Nyíregyháza](hu/city-nyiregyhaza.md) | 37 | 2 |
 | [Szolnok](hu/city-szolnok.md) | 32 | 1 |
 | [Hatvan](hu/city-hatvan.md) | 31 | 1 |
-| [Tatabánya](hu/city-tatabanya.md) | 29 | 5 |
+| [Tatabánya](hu/city-tatabanya.md) | 29 | 4 |
 | [Vecsés](hu/city-vecses.md) | 27 |  |
 | [Salgótarján](hu/city-salgotarjan.md) | 26 |  |
 | [Veresegyház](hu/city-veresegyhaz.md) | 24 | 2 |
@@ -45,37 +45,37 @@
 | [Érd](hu/city-erd.md) | 16 |  |
 | [Lukacshaza](hu/city-lukacshaza.md) | 15 |  |
 | [Maďarsko](hu/city-madarsko.md) | 15 |  |
-| [Other places – Többi település](hu/city-other.md) | 1,040 | 66 |
-| [Place not given – Hely nincs megadva](hu/city-unknown.md) | 633 | 32 |
+| [Other places – Többi település](hu/city-other.md) | 1,038 | 62 |
+| [Place not given – Hely nincs megadva](hu/city-unknown.md) | 633 | 31 |
 
 ## By sector – Szakterület szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [**Student and casual work – Diákmunka, alkalmi munka**](hu/student.md) | 619 | 11 |
-| [Management – Menedzsment](hu/sector-menedzsment.md) | 576 | 19 |
-| [Sales – Értékesítés](hu/sector-ertekesites.md) | 452 | 23 |
-| [Logistics – Logisztika](hu/sector-logisztika.md) | 372 | 20 |
+| [**Student and casual work – Diákmunka, alkalmi munka**](hu/student.md) | 615 | 10 |
+| [Management – Menedzsment](hu/sector-menedzsment.md) | 575 | 18 |
+| [Sales – Értékesítés](hu/sector-ertekesites.md) | 450 | 23 |
 | [IT](hu/sector-it.md) | 371 | 11 |
+| [Logistics – Logisztika](hu/sector-logisztika.md) | 371 | 20 |
 | [Finance – Pénzügy](hu/sector-penzugy.md) | 365 | 22 |
-| [Administration – Adminisztráció](hu/sector-adminisztracio.md) | 319 | 13 |
-| [Manufacturing – Gyártás](hu/sector-gyartas.md) | 313 | 27 |
-| [Construction – Építőipar](hu/sector-epitoipar.md) | 300 | 22 |
+| [Administration – Adminisztráció](hu/sector-adminisztracio.md) | 318 | 12 |
+| [Manufacturing – Gyártás](hu/sector-gyartas.md) | 314 | 24 |
+| [Construction – Építőipar](hu/sector-epitoipar.md) | 300 | 21 |
 | [Engineering – Mérnöki munka](hu/sector-mernok.md) | 263 | 15 |
-| [Hospitality – Vendéglátás](hu/sector-vendeglatas.md) | 212 | 12 |
-| [Other – Egyéb](hu/sector-egyeb.md) | 200 | 1 |
+| [Hospitality – Vendéglátás](hu/sector-vendeglatas.md) | 212 | 11 |
+| [Other – Egyéb](hu/sector-egyeb.md) | 200 |  |
 | [Healthcare – Egészségügy](hu/sector-egeszsegugy.md) | 174 | 9 |
-| [Customer service – Ügyfélszolgálat](hu/sector-ugyfelszolgalat.md) | 169 | 9 |
-| [Marketing](hu/sector-marketing.md) | 162 | 8 |
-| [Education – Oktatás](hu/sector-oktatas.md) | 77 | 2 |
-| [Legal – Jog](hu/sector-jog.md) | 69 | 3 |
+| [Customer service – Ügyfélszolgálat](hu/sector-ugyfelszolgalat.md) | 168 | 9 |
+| [Marketing](hu/sector-marketing.md) | 158 | 8 |
+| [Education – Oktatás](hu/sector-oktatas.md) | 77 | 1 |
+| [Legal – Jog](hu/sector-jog.md) | 69 | 2 |
 | [Cleaning – Takarítás](hu/sector-takaritas.md) | 58 | 1 |
 | [AI – MI](hu/sector-ai.md) | 56 | 1 |
-| [Translation – Fordítás](hu/sector-forditas.md) | 44 | 1 |
+| [Translation – Fordítás](hu/sector-forditas.md) | 44 |  |
 | [Agriculture – Mezőgazdaság](hu/sector-mezogazdasag.md) | 29 | 1 |
 | [Beauty – Szépségipar](hu/sector-szepsegipar.md) | 3 |  |
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (220)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (209)
 
 - [Csomagoló](https://haszno.com/hu/allasok/kulso/841331) – Trenkwalder – Hungary · **69** · 🆕
 - [Elektromos karbantartó](https://haszno.com/hu/allasok/kulso/841243) – Trenkwalder – Kecskemét · **77** · 🆕
@@ -117,4 +117,4 @@
 - [Bőrgyógyász szakorvos](https://haszno.com/hu/allasok/kulso/841217) – Ferencvarosi Egeszsegugyi Szolgalat – Budapest · **73** · 🆕
 - [Rehabilitációs orvosszakértő](https://haszno.com/hu/allasok/kulso/841218) – Budapest Fovaros Kormanyhivatala – Budapest · **85** · 🆕
 - [Irodavezető](https://haszno.com/hu/allasok/kulso/841175) – Mania Fitness Kft. – Mogyorod · **78** · 🆕
-- … 180 more, marked 🆕 in [the company list](hu/companies.md)
+- … 169 more, marked 🆕 in [the company list](hu/companies.md)

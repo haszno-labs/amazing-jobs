@@ -1,15 +1,14 @@
 # Szeged · Hungary – Magyarország
 
-45 open jobs · 37 companies · Haszno Score 78/100 · 🆕 4 new in 24 h
+45 open jobs · 37 companies · Haszno Score 78/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Adminisztratív és kommunikációs munkatárs](https://haszno.com/hu/allasok/kulso/841174) – Szent Gyorgyi Albert Agora – Szeged · **70** · 🆕
 - [Pártfogó toborzó](https://haszno.com/hu/allasok/kulso/843571) – Mind-Diák Iskolaszövetkezet – Szeged · **84** · 🆕
 - [Senior ügyfélkapcsolati szakértő](https://haszno.com/hu/allasok/kulso/841363) – E Hungary Zrt. – Szeged · **83** · 🆕
-- [Kínai tolmács diákmunka](https://haszno.com/hu/allasok/kulso/841321) – Furge Diak Iskolaszövetkezet – Szeged · **85** · 🆕
 
 ## Alarm Trade Kft. (1)
 
@@ -95,7 +94,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **85**/100
 
-- [Kínai tolmács diákmunka](https://haszno.com/hu/allasok/kulso/841321) – Szeged · **85** · 🆕
+- [Kínai tolmács diákmunka](https://haszno.com/hu/allasok/kulso/841321) – Szeged · **85**
 
 ## Gaszmann Autoszerviz Kereskedelmi és Szolgáltató Kft. (1)
 

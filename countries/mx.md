@@ -1,10 +1,10 @@
 # Mexico – Mexikó
 
-164 open jobs · 102 companies · Haszno Score 73/100 · 🆕 15 new in 24 h
+164 open jobs · 102 companies · Haszno Score 73/100 · 🆕 13 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
 
 - [Sr. Sales Operations Analyst](https://haszno.com/hu/allasok/kulso/842238) – Samsara – Mexico · remote · **78** · 🆕
 - [Sales Recovery Specialist - Pet Supplements](https://haszno.com/hu/allasok/kulso/840512) – Tribe Wellness Sales, Inc. – Mexico · **78** · 🆕
@@ -19,8 +19,6 @@
 - [Exchange Security Customer Engineer (Bilingual English)](https://haszno.com/hu/allasok/kulso/831851) – Concentrix – Costa Rica, Mexico, Nicaragua · **77** · 🆕
 - [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/831853) – Infios – Mexico · **75** · 🆕
 - [Consultor Senior de Ventas Educativas](https://haszno.com/hu/allasok/kulso/831915) – TripleTen – Mexico · **75** · 🆕
-- [Senior Security Engineer](https://haszno.com/hu/allasok/kulso/827320) – Salesloft – Mexico · **75** · 🆕
-- [Mid-Market Account Executive - Mexico](https://haszno.com/hu/allasok/kulso/827325) – Samsara – Mexico · **77** · 🆕
 
 ## Acceleration Partners (1)
 
@@ -131,9 +129,9 @@ Haszno Score: **70**/100
 
 ## CommandLink (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Principal Software Engineer](https://haszno.com/hu/allasok/kulso/773658) – Mexico · remote · **76**
+- [Principal Software Engineer](https://haszno.com/hu/allasok/kulso/773658) – Mexico · remote · **71**
 
 ## CommIT (1)
 
@@ -490,7 +488,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **75**/100
 
-- [Senior Security Engineer](https://haszno.com/hu/allasok/kulso/827320) – Mexico · **75** · 🆕
+- [Senior Security Engineer](https://haszno.com/hu/allasok/kulso/827320) – Mexico · **75**
 
 ## Samsara (15)
 
@@ -499,13 +497,13 @@ Haszno Score: **74**/100
 - [Sr. Sales Operations Analyst](https://haszno.com/hu/allasok/kulso/842238) – Mexico · remote · **78** · 🆕
 - [Associate Sales Engineer, SE Desk- Mexico](https://haszno.com/hu/allasok/kulso/840587) – Mexico · **77** · 🆕
 - [Regional Sales Director, Enterprise Select](https://haszno.com/hu/allasok/kulso/840550) – Mexico · **77** · 🆕
-- [Mid-Market Account Executive - Mexico](https://haszno.com/hu/allasok/kulso/827325) – Mexico · **77** · 🆕
+- [Mid-Market Account Executive - Mexico](https://haszno.com/hu/allasok/kulso/827325) – Mexico · **77**
 - [Sr. Sales Operations Analyst](https://haszno.com/hu/allasok/kulso/817611) – Mexico · **77**
 - [Account Executive, Commercial - Mexico](https://haszno.com/hu/allasok/kulso/817605) – Mexico · **77**
 - [Mid-Market Account Executive - Mexico](https://haszno.com/hu/allasok/kulso/776790) – Mexico · remote · **80**
 - [Order Management Specialist](https://haszno.com/hu/allasok/kulso/767359) – Mexico · **72**
-- [Sales Engineer, SE Desk- Mexico](https://haszno.com/hu/allasok/kulso/706494) – Mexico · remote · **75**
-- [Technical Account Manager (Mexico)](https://haszno.com/hu/allasok/kulso/706493) – Mexico · remote · **71**
+- [Sales Engineer, SE Desk- Mexico](https://haszno.com/hu/allasok/kulso/706494) – Mexico · remote · **73**
+- [Technical Account Manager (Mexico)](https://haszno.com/hu/allasok/kulso/706493) – Mexico · remote · **69**
 - [Order Management Specialist](https://haszno.com/hu/allasok/kulso/696321) – Mexico · remote · **69**
 - [Regional Sales Director, Enterprise Select](https://haszno.com/hu/allasok/kulso/696320) – Mexico · remote · **73**
 - [Collections Analyst I](https://haszno.com/hu/allasok/kulso/688746) – Mexico · remote · **71**

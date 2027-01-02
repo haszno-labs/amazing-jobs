@@ -1,6 +1,6 @@
 # Other – Egyéb · Slovakia – Szlovákia
 
-4,768 open jobs · 2,211 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
+4,763 open jobs · 2,211 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -2856,9 +2856,9 @@ Haszno Score: **74**/100
 
 - [Hľadáme skladového manipulanta do stabilnej spoločnosti](https://haszno.com/hu/allasok/kulso/805413) – Nitra · **74**
 
-## PROPLUSCO spol. s r. o. (28)
+## PROPLUSCO spol. s r. o. (27)
 
-Haszno Score: **71**/100
+Haszno Score: **72**/100
 
 - [Hľadáme vodičov VZV do skladu \| Manipulácia s tovarom\| Nástup ihneď](https://haszno.com/hu/allasok/kulso/812149) – Martin · **76**
 - [Jednodňová brigáda v Trnave \| Skenovanie štítkov na oblečení \| 8. 1. 2027](https://haszno.com/hu/allasok/kulso/787249) – Trnava · **74**
@@ -2873,7 +2873,6 @@ Haszno Score: **71**/100
 - [Senior účtovník/ účtovníčka](https://haszno.com/hu/allasok/kulso/636618) – Bratislava · **74**
 - [Chceš sa podieľať sa na tvorbe, ktorá poteší zberateľov po celom svete? Hľadáme rezača zberateľských kariet!](https://haszno.com/hu/allasok/kulso/608455) – Bratislava · **74**
 - [Dokladanie tovaru v známom potravinovom reťazci \| nástup ihneď!](https://haszno.com/hu/allasok/kulso/595213) – Bratislava · **60**
-- [Obchodný zástupca pre akvizíciu](https://haszno.com/hu/allasok/kulso/587192) – Bratislava · **57**
 - [Montážny pracovník/čka s nástupným bonusom 200 EUR](https://haszno.com/hu/allasok/kulso/587056) – Trávniky 2573, Stará Turá-Súš · **74**
 - [Zvárač/Zváračka - Zámočník/Zámočníčka s nástupným bonusom 500 EUR - s ubytovaním pri Nitre](https://haszno.com/hu/allasok/kulso/585584) – Čab · **69**
 - [Hľadáme brigádnikov na január \| Počítanie tovaru \| Bratislava a okolie](https://haszno.com/hu/allasok/kulso/584392) – Bratislava · **69**
@@ -5202,7 +5201,7 @@ Haszno Score: **72**/100
 - [Architekt/ka – medior](https://haszno.com/hu/allasok/kulso/608962) – Vajnorská 21a, Nové Mesto · **72**
 - [Finančný analytik junior / Finančná analytička junior](https://haszno.com/hu/allasok/kulso/554201) – Vajnorská 21, Bratislava · **71**
 
-## SYNERGIE (22)
+## SYNERGIE (21)
 
 Haszno Score: **74**/100
 
@@ -5224,7 +5223,6 @@ Haszno Score: **74**/100
 - [Balič a kontrólor kvality výrobkov v Bratislave, priemerná mzda až 1600 € mesačne, vhodné pre ženy](https://haszno.com/hu/allasok/kulso/584451) – Bratislava · **71**
 - [Skladník s VZV v Lozorne na jednu zmenu so mzdou 1668 € mesačne + skvelé bonusy](https://haszno.com/hu/allasok/kulso/580603) – Lozorno · **76**
 - [Nastavovač výrobnej linky \| Mzda od 1 550 € + zabezpečené ubytovanie](https://haszno.com/hu/allasok/kulso/580591) – Bratislava · **74**
-- [Lakovač v Dubnici nad Váhom s priemernou mzdou 1450€ mesačne](https://haszno.com/hu/allasok/kulso/579172) – Dubnica nad Váhom · **63**
 - [Potrubár SZČO - 20 EUR/hod.](https://haszno.com/hu/allasok/kulso/578311) – Banskobystrický kraj · **72**
 - [Zarob si až 1 780 € mesačne + získaj náborový bonus 1 500 €! Staň sa zriaďovačom lisovacích strojov v Nitre](https://haszno.com/hu/allasok/kulso/566291) – Nitra · **73**
 - [Získaj 1000 € náborový bonus a pracuj ako Zriaďovač na lisovanie s platom od 1 710 € mesačne!](https://haszno.com/hu/allasok/kulso/566286) – Nitra · **73**
@@ -7342,7 +7340,7 @@ Haszno Score: **78**/100
 - [Chyžná chyžný s praxou](https://haszno.com/hu/allasok/kulso/829913) – Látky Zerrenpach, Látky · **82**
 - [Kuchár,Kuchárka](https://haszno.com/hu/allasok/kulso/588316) – Látky · **73**
 
-## ZF (14)
+## ZF (13)
 
 Haszno Score: **72**/100
 
@@ -7357,7 +7355,6 @@ Haszno Score: **72**/100
 - [Technológ (m/f/d)](https://haszno.com/hu/allasok/kulso/594248) – Trnava · **64**
 - [ZF Lean Expert (m/f/d)](https://haszno.com/hu/allasok/kulso/585747) – Levice · **71**
 - [Manipulant pre VO lisovňa (2-zmenná prevádzka) s nástupným bonusom 500 €](https://haszno.com/hu/allasok/kulso/585705) – Strojárenská 2, Trnava · **62**
-- [Vedúci údržby (m./ž.)](https://haszno.com/hu/allasok/kulso/579260) – Levice-Géňa · **69**
 - [Obrábač kovov bez skúseností - s nástupným bonusom 500 € (m.ž.](https://haszno.com/hu/allasok/kulso/566421) – Levice · **67**
 - [Obrábač kovov bez skúseností - s nástupným bonusom 500 € (m.ž.](https://haszno.com/hu/allasok/kulso/566420) – Levice · **67**
 

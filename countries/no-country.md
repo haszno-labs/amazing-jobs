@@ -1,10 +1,10 @@
 # Country not given – Ország nincs megadva
 
-1,589 open jobs · 639 companies · Haszno Score 73/100 · 🆕 62 new in 24 h
+1,589 open jobs · 639 companies · Haszno Score 73/100 · 🆕 57 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (62)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (57)
 
 - [Copywriter](https://haszno.com/hu/allasok/kulso/840261) – Pergolux – Berlin \| Global Team · **80** · 🆕
 - [Unsolicited Application / Initiativbewerbung (all genders)](https://haszno.com/hu/allasok/kulso/840268) – væridion – Munich HQ · **80** · 🆕
@@ -46,7 +46,7 @@
 - [Prozessingenieur (m/w/d)](https://haszno.com/hu/allasok/kulso/836051) – MY Humancapital GmbH – Pfaffenhofen an der Ilm · **86** · 🆕
 - [Teamleiter Technischer Vertrieb (m/w/d)](https://haszno.com/hu/allasok/kulso/836055) – MY Humancapital GmbH – Ulm · **88** · 🆕
 - [Personalreferent HR Administration (m/w/d)](https://haszno.com/hu/allasok/kulso/836064) – MY Humancapital GmbH – Kassel · **86** · 🆕
-- … 22 more, marked 🆕 in the company list (all parts)
+- … 17 more, marked 🆕 in the company list (all parts)
 
 ## 2innovate (1)
 
@@ -1315,9 +1315,9 @@ Haszno Score: **73**/100
 
 ## Digicel Group (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Head of Business Sales ABC](https://haszno.com/hu/allasok/kulso/694250) – Willemstad, Curacao · **70**
+- [Head of Business Sales ABC](https://haszno.com/hu/allasok/kulso/694250) – Willemstad, Curacao · **68**
 
 ## Digineox (1)
 
@@ -2128,7 +2128,7 @@ Haszno Score: **74**/100
 
 - [V104- Intake and Customer Service Coordinator I](https://haszno.com/hu/allasok/kulso/836382) – Argentina, Chile, Colombia, El Salvador, Honduras, Mexico, Peru, United States · **77** · 🆕
 - [V102 Receptionist- Bilingual Legal Receptionist](https://haszno.com/hu/allasok/kulso/836376) – Argentina, Chile, Colombia, El Salvador, Honduras, Mexico, Peru, United States · **77** · 🆕
-- [V101- Legal Executive Assistant](https://haszno.com/hu/allasok/kulso/827326) – Brazil, South Africa, United States · **77** · 🆕
+- [V101- Legal Executive Assistant](https://haszno.com/hu/allasok/kulso/827326) – Brazil, South Africa, United States · **77**
 - [V105- Bilingual Pre-Litigation Legal Assistant](https://haszno.com/hu/allasok/kulso/817618) – Argentina, Colombia, El Salvador, Honduras, Mexico, Peru, United States · **77**
 - [V105 - Immigration Legal Assistant](https://haszno.com/hu/allasok/kulso/812956) – Argentina, Chile, Colombia, El Salvador, Honduras, Mexico, Peru, United States · **77**
 - [V101 - Legal Executive Assistant](https://haszno.com/hu/allasok/kulso/680051) – Brazil, South Africa, United States · **70**
@@ -3336,8 +3336,8 @@ Haszno Score: **78**/100
 
 Haszno Score: **75**/100
 
-- [Versicherungsmanager (m/w/d)](https://haszno.com/hu/allasok/kulso/827071) – Berlin HQ · **78** · 🆕
-- [Hauswart (m/w/d) - Berlin-Lichtenrade](https://haszno.com/hu/allasok/kulso/827070) – Berlin HQ · **76** · 🆕
+- [Versicherungsmanager (m/w/d)](https://haszno.com/hu/allasok/kulso/827071) – Berlin HQ · **78**
+- [Hauswart (m/w/d) - Berlin-Lichtenrade](https://haszno.com/hu/allasok/kulso/827070) – Berlin HQ · **76**
 - [Versicherungskaufmann / Versicherungskauffrau (m/w/d)](https://haszno.com/hu/allasok/kulso/793359) – Berlin HQ · **78**
 - [(Senior) Projektmanager\:in Onboarding &amp; Integration (m/w/d)](https://haszno.com/hu/allasok/kulso/643114) – Berlin HQ · **69**
 
@@ -3875,7 +3875,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **70**/100
 
-- [AI UX/UI Designer](https://haszno.com/hu/allasok/kulso/827330) – Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Canada, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Curaç · **70** · 🆕
+- [AI UX/UI Designer](https://haszno.com/hu/allasok/kulso/827330) – Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Canada, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Curaç · **70**
 
 ## Sonarsource (1)
 
@@ -4320,7 +4320,7 @@ Haszno Score: **65**/100
 Haszno Score: **80**/100
 
 - [French–English Customer Support Specialist (Remote, Contract-Based)](https://haszno.com/hu/allasok/kulso/836332) – Morocco · **80** · 🆕
-- [Freelancer \| Simplified Chinese into English for MTPE and Proofreading in Techni](https://haszno.com/hu/allasok/kulso/827328) – China, United Kingdom · **80** · 🆕
+- [Freelancer \| Simplified Chinese into English for MTPE and Proofreading in Techni](https://haszno.com/hu/allasok/kulso/827328) – China, United Kingdom · **80**
 - [English to Laos Automotive &amp; IT Specialist](https://haszno.com/hu/allasok/kulso/813002) – Lao People's Democratic Republic · **80**
 - [German into Simplified and Traditional Chinese Automotive freelance linguists](https://haszno.com/hu/allasok/kulso/808157) – China, Germany, Hong Kong, Taiwan · **80**
 

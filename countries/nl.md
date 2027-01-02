@@ -1,6 +1,6 @@
 # Netherlands – Hollandia
 
-183 open jobs · 67 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+184 open jobs · 68 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -427,6 +427,12 @@ Haszno Score: **78**/100
 - [Mid Market Account Executive - Benelux](https://haszno.com/hu/allasok/kulso/840588) – Netherlands · **77** · 🆕
 - [Outbound Account Development Representative - BeNeLux](https://haszno.com/hu/allasok/kulso/824054) – Netherlands · remote · **80**
 - [Mid Market Account Executive - Benelux](https://haszno.com/hu/allasok/kulso/696082) – Netherlands · remote · **76**
+
+## SKILLFRAME (1)
+
+Haszno Score: **61**/100
+
+- [Ad hoc, Temporary Warehouse Workers Required \| Rotterdam, Holland](https://haszno.com/hu/allasok/kulso/844224) – Rotterdam · **61**
 
 ## Sopra Steria (2)
 

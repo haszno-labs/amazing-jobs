@@ -1,12 +1,8 @@
 # Translation – Fordítás · Hungary – Magyarország
 
-44 open jobs · 27 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+44 open jobs · 27 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Kínai tolmács diákmunka](https://haszno.com/hu/allasok/kulso/841321) – Furge Diak Iskolaszövetkezet – Szeged · **85** · 🆕
 
 ## ABACUS MEDICINE (1)
 
@@ -54,7 +50,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **85**/100
 
-- [Kínai tolmács diákmunka](https://haszno.com/hu/allasok/kulso/841321) – Szeged · **85** · 🆕
+- [Kínai tolmács diákmunka](https://haszno.com/hu/allasok/kulso/841321) – Szeged · **85**
 
 ## GE HealthCare (1)
 

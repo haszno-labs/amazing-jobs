@@ -1,6 +1,6 @@
 # Other – Egyéb · Slovakia – Szlovákia
 
-4,768 open jobs · 2,211 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
+4,763 open jobs · 2,211 companies · Haszno Score 72/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -2890,7 +2890,7 @@ Haszno Score: **70**/100
 
 - [AUTOELEKTRIKÁŘ – UHERSKÝ BROD Ubytování zdarma \| Uherské Hradiště](https://haszno.com/hu/allasok/kulso/592734) – Uherský Brod · **70**
 
-## ČSOB Finančná skupina (36)
+## ČSOB Finančná skupina (35)
 
 Haszno Score: **75**/100
 
@@ -2919,7 +2919,6 @@ Haszno Score: **75**/100
 - [Reprezentant ČSOB Poisťovne pre Košice (M/Ž)](https://haszno.com/hu/allasok/kulso/639162) – Košice · **76**
 - [Brigádnik pre divíziu viazaných finančných agentov ČSOB Poisťovňa (M/Ž)](https://haszno.com/hu/allasok/kulso/636628) – Bratislava · **74**
 - [Obchodník pre Trnavu - ČSOB Leasing (M/Ž)](https://haszno.com/hu/allasok/kulso/608737) – Trnava · **69**
-- [Pracovník infolinky pre ČSOB (M/Ž)](https://haszno.com/hu/allasok/kulso/587765) – Bratislava · **69**
 - [Senior metodik účtovníctva pre ČSOB (M/Ž)](https://haszno.com/hu/allasok/kulso/585128) – Bratislava · **71**
 - [Obchodník pre Poprad - ČSOB Leasing (M/Ž)](https://haszno.com/hu/allasok/kulso/584498) – Poprad · **66**
 - [Analytik zákazníckych kampaní (M/Ž)](https://haszno.com/hu/allasok/kulso/582264) – Bratislava · **71**
@@ -7758,13 +7757,12 @@ Haszno Score: **82**/100
 
 - [Montážnik/montážnička – montáže, rozvoz a sklad (zamestnanec alebo externá firma)](https://haszno.com/hu/allasok/kulso/755464) – Bardejov · **82**
 
-## Lidl Slovenská republika, s.r.o. (3)
+## Lidl Slovenská republika, s.r.o. (2)
 
-Haszno Score: **67**/100
+Haszno Score: **72**/100
 
 - [Nákupca (m/ž)](https://haszno.com/hu/allasok/kulso/826886) – Bratislava · **74**
 - [Senior nákupca (m/ž)](https://haszno.com/hu/allasok/kulso/543528) – Bratislava · **69**
-- [Predavač - pokladník (m/ž), Karlova Ves a okolie, Bratislava](https://haszno.com/hu/allasok/kulso/543525) – Bratislava · **59**
 
 ## Liečebňa pre dlhodobo chorých Štiavnička (2)
 

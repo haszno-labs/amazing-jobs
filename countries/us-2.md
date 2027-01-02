@@ -1,25 +1,10 @@
 # United States – Egyesült Államok
 
-10,956 open jobs · 7,791 companies · Haszno Score 71/100 · 🆕 544 new in 24 h
+10,956 open jobs · 7,791 companies · Haszno Score 71/100 · 🆕 509 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [#–D](us.md) · **D–K** · [K–R](us-3.md) · [R–Y](us-4.md) · [Y–Z](us-5.md)
-
-## DecisionPoint Corporation (10)
-
-Haszno Score: **74**/100
-
-- [Senior Records Information Management (RIM) Specialist](https://haszno.com/hu/allasok/kulso/840606) – United States · **75** · 🆕
-- [AI/ML Engineer](https://haszno.com/hu/allasok/kulso/836237) – United States · **75** · 🆕
-- [Technical SEO Specialist](https://haszno.com/hu/allasok/kulso/831783) – United States · **75** · 🆕
-- [Senior SEO Specialist](https://haszno.com/hu/allasok/kulso/831746) – United States · **75** · 🆕
-- [Knowledge Base Manager](https://haszno.com/hu/allasok/kulso/827414) – United States · **75**
-- [Vulnerability Management Analyst](https://haszno.com/hu/allasok/kulso/827385) – United States · **75**
-- [Senior Security Engineer](https://haszno.com/hu/allasok/kulso/827377) – United States · **75**
-- [Tier 2 Customer Support Specialist](https://haszno.com/hu/allasok/kulso/822554) – United States · **75**
-- [Network Engineer (Journeyman)](https://haszno.com/hu/allasok/kulso/747692) – United States · **70**
-- [Active Directory / Identity Engineer (Senior)](https://haszno.com/hu/allasok/kulso/747691) – United States · **70**
 
 ## Decterra Inc (1)
 
@@ -866,7 +851,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **75**/100
 
-- [Director, Property Tax](https://haszno.com/hu/allasok/kulso/827300) – United States · **75** · 🆕
+- [Director, Property Tax](https://haszno.com/hu/allasok/kulso/827300) – United States · **75**
 - [Senior Tax Consultant, Property Tax](https://haszno.com/hu/allasok/kulso/783026) – United States · **75**
 
 ## DMC Farms, Inc. (1)
@@ -3000,7 +2985,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **75**/100
 
-- [EverHealth - Staff Software Engineer (Remote, US)](https://haszno.com/hu/allasok/kulso/827302) – United States · **77** · 🆕
+- [EverHealth - Staff Software Engineer (Remote, US)](https://haszno.com/hu/allasok/kulso/827302) – United States · **77**
 - [GM, Insights Products](https://haszno.com/hu/allasok/kulso/793706) – United States · **77**
 - [EverPro - Senior Software Developer](https://haszno.com/hu/allasok/kulso/793666) – United States · **77**
 - [EverHealth - Senior Product Marketing Manager (Remote, US)](https://haszno.com/hu/allasok/kulso/767348) – United States · **72**
@@ -5340,7 +5325,7 @@ Haszno Score: **64**/100
 
 Haszno Score: **77**/100
 
-- [Senior Principal Analyst, AI Cybersecurity, Remote United States](https://haszno.com/hu/allasok/kulso/827304) – United States · **80** · 🆕
+- [Senior Principal Analyst, AI Cybersecurity, Remote United States](https://haszno.com/hu/allasok/kulso/827304) – United States · **80**
 - [Director Analyst – AI Economics and Cost Structure Transformation - Remote, US](https://haszno.com/hu/allasok/kulso/661979) – United States · **73**
 
 ## Garu (1)
@@ -6361,7 +6346,7 @@ Haszno Score: **79**/100
 
 Haszno Score: **70**/100
 
-- [Manager, Account Management](https://haszno.com/hu/allasok/kulso/827308) – United States · **70** · 🆕
+- [Manager, Account Management](https://haszno.com/hu/allasok/kulso/827308) – United States · **70**
 
 ## Graceful Landscapes LLC (1)
 
@@ -8595,7 +8580,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **76**/100
 
-- [Financial Analyst-AHN](https://haszno.com/hu/allasok/kulso/827314) – United States · **77** · 🆕
+- [Financial Analyst-AHN](https://haszno.com/hu/allasok/kulso/827314) – United States · **77**
 - [Associate Customer Service Representative](https://haszno.com/hu/allasok/kulso/822584) – United States · **77**
 - [Associate Technical Engineer](https://haszno.com/hu/allasok/kulso/808228) – United States · **77**
 - [Laboratory Quality Specialist](https://haszno.com/hu/allasok/kulso/793638) – United States · **77**
@@ -10191,7 +10176,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **70**/100
 
-- [General Clinical Interest Application – Therapists (LCSWs, LPCs, LMFTs)](https://haszno.com/hu/allasok/kulso/827319) – United States · **70** · 🆕
+- [General Clinical Interest Application – Therapists (LCSWs, LPCs, LMFTs)](https://haszno.com/hu/allasok/kulso/827319) – United States · **70**
 
 ## Irlbeck Holdings LLC (1)
 
@@ -10675,7 +10660,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **73**/100
 
-- [Sr Replenishment Manager](https://haszno.com/hu/allasok/kulso/827329) – United States · **73** · 🆕
+- [Sr Replenishment Manager](https://haszno.com/hu/allasok/kulso/827329) – United States · **73**
 - [Vice President International Growth Miami](https://haszno.com/hu/allasok/kulso/808205) – United States · **73**
 - [Vice President International Growth](https://haszno.com/hu/allasok/kulso/802528) – United States · **73**
 
@@ -12632,3 +12617,46 @@ Haszno Score: **70**/100
 Haszno Score: **69**/100
 
 - [Agricultural Equipment Operators](https://haszno.com/hu/allasok/kulso/699426) – Minto, ND · **69**
+
+## Kamp Ranch (1)
+
+Haszno Score: **62**/100
+
+- [Ag Equipment Operator](https://haszno.com/hu/allasok/kulso/700215) – Laverne, OK · **62**
+
+## Kane Landscapes, Inc. (1)
+
+Haszno Score: **73**/100
+
+- [Landscape Laborer](https://haszno.com/hu/allasok/kulso/773846) – Sterling, VA · **73**
+
+## Kanrad Technologies Inc. (1)
+
+Haszno Score: **73**/100
+
+- [Self Direction Program Specialist](https://haszno.com/hu/allasok/kulso/697407) – United States · **73**
+
+## Kanten Farms, Inc. (1)
+
+Haszno Score: **81**/100
+
+- [Farm Worker](https://haszno.com/hu/allasok/kulso/826812) – Milan, MN · **81**
+
+## Kaos Sheep Outfit (1)
+
+Haszno Score: **71**/100
+
+- [Range lamber](https://haszno.com/hu/allasok/kulso/699632) – Clearlake Oaks, CA · **71**
+
+## Kaplan (2)
+
+Haszno Score: **66**/100
+
+- [Executive Director, University Partnerships](https://haszno.com/hu/allasok/kulso/680168) – United States · **66**
+- [Regional Health Programs Sales Director](https://haszno.com/hu/allasok/kulso/680037) – United States · **66**
+
+## KAREN LESTA HALE YOUNG (1)
+
+Haszno Score: **60**/100
+
+- [Groom/farmworker](https://haszno.com/hu/allasok/kulso/700014) – Williston, FL · **60**

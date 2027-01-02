@@ -1,42 +1,10 @@
 # Czechia – Csehország
 
-7,805 open jobs · 4,612 companies · Haszno Score 67/100 · 🆕 10 new in 24 h
+7,784 open jobs · 4,606 companies · Haszno Score 67/100 · 🆕 10 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](cz.md) · **2** · [3](cz-3.md)
-
-## Hotello s.r.o. (2)
-
-Haszno Score: **70**/100
-
-- [Pokojská / pokojský](https://haszno.com/hu/allasok/kulso/559213) – Praha · **70**
-- [Vedoucí hotelového úklidu (m/ž)](https://haszno.com/hu/allasok/kulso/559212) – Praha · **70**
-
-## Howden ČKD Compressors s.r.o. (1)
-
-Haszno Score: **60**/100
-
-- [Konstruktér/ka](https://haszno.com/hu/allasok/kulso/563915) – Nehvizdy · **60**
-
-## HÖDLMAYR Logistics Czech Republic a.s. (1)
-
-Haszno Score: **64**/100
-
-- [Řidič (m/ž)](https://haszno.com/hu/allasok/kulso/561401) – Jeneč · **64**
-
-## HP Autoservis s.r.o. (2)
-
-Haszno Score: **62**/100
-
-- [DĚLNÍK (m/ž) v oblasti výstavby budov](https://haszno.com/hu/allasok/kulso/560121) – Czechia · **62**
-- [KVALIFIKOVANÝ STAVEBNÍ DĚLNÍK (m/ž) hlavní stavební výroby](https://haszno.com/hu/allasok/kulso/560119) – Czechia · **62**
-
-## HP TRONIC, s.r.o. (1)
-
-Haszno Score: **59**/100
-
-- [Maséři (kromě odborných masérů ve zdravotnictví)](https://haszno.com/hu/allasok/kulso/560696) – Czechia · **59**
 
 ## HPM Solution s.r.o. (1)
 
@@ -4916,7 +4884,7 @@ Haszno Score: **60**/100
 
 - [kuchaři (m+ž)](https://haszno.com/hu/allasok/kulso/564039) – Dobřichovice · **60**
 
-## ManpowerGroup s.r.o. (299)
+## ManpowerGroup s.r.o. (295)
 
 Haszno Score: **79**/100
 
@@ -5025,10 +4993,6 @@ Haszno Score: **79**/100
 - [Projektant mostních konstrukcí](https://haszno.com/hu/allasok/kulso/544368) – Jihomoravský kraj · **77**
 - [Finanční manažer](https://haszno.com/hu/allasok/kulso/544367) – Kraj Vysočina · **77**
 - [Operátor/ka výroby \| 2 směny \| Brno](https://haszno.com/hu/allasok/kulso/544366) – Jihomoravský kraj · **77**
-- [Rozpočtář/ka staveb – hydroizolace a tepelné izolace.](https://haszno.com/hu/allasok/kulso/544365) – Pardubický kraj · **77**
-- [Stavbyvedoucí](https://haszno.com/hu/allasok/kulso/544364) – Pardubický kraj · **75**
-- [Stavební Přípravář](https://haszno.com/hu/allasok/kulso/544363) – Královéhradecký kraj · **75**
-- [Vedoucí montáže regálových systému - Německo, Španělsko](https://haszno.com/hu/allasok/kulso/544362) – Kraj Vysočina · **75**
 - [Projektový technolog CNC](https://haszno.com/hu/allasok/kulso/544361) – Středočeský kraj · **77**
 - [Hutník neželezných kovů](https://haszno.com/hu/allasok/kulso/544360) – Ústecký kraj · **73**
 - [Facility Manager \| rozvoj areálu, správa budov, investice](https://haszno.com/hu/allasok/kulso/544359) – Moravskoslezský kraj · **75**
@@ -8050,12 +8014,6 @@ Haszno Score: **63**/100
 
 - [pomocní kuchaři](https://haszno.com/hu/allasok/kulso/564613) – Žatec · **63**
 
-## NICEBOY s.r.o. (1)
-
-Haszno Score: **60**/100
-
-- [Marketing product designer pro NICEBOY 💛](https://haszno.com/hu/allasok/kulso/545233) – Praha · **60**
-
 ## Niehoff Nábytek k.s. (1)
 
 Haszno Score: **64**/100
@@ -10584,3 +10542,21 @@ Haszno Score: **64**/100
 Haszno Score: **67**/100
 
 - [Provozní údržbář/manipulant (ž/m)](https://haszno.com/hu/allasok/kulso/561728) – Dobruška · **67**
+
+## PROHYBRIDWELDING s.r.o. (1)
+
+Haszno Score: **60**/100
+
+- [strojírenský kovodělník/kovodělnice](https://haszno.com/hu/allasok/kulso/563485) – Dolní Benešov · **60**
+
+## Projekce Guňka s.r.o. (1)
+
+Haszno Score: **70**/100
+
+- [Inženýr/Inženýrka projektant/projektantka inženýrských děl](https://haszno.com/hu/allasok/kulso/564946) – Ostrava · **70**
+
+## Proks Plastic, s.r.o. (1)
+
+Haszno Score: **67**/100
+
+- [obslužný personál](https://haszno.com/hu/allasok/kulso/558748) – Obříství · **67**

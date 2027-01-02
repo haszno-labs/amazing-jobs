@@ -1,14 +1,13 @@
 # South Korea – Dél-Korea
 
-35 open jobs · 21 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
+35 open jobs · 21 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Technical Product Manager - AI Neobank](https://haszno.com/hu/allasok/kulso/840517) – Bjak – South Korea · **80** · 🆕
 - [Technical Product Manager - AI Investing](https://haszno.com/hu/allasok/kulso/840566) – Bjak – South Korea · **80** · 🆕
-- [Lead Engineer (South Korea)](https://haszno.com/hu/allasok/kulso/833599) – Bjak – South Korea · remote · **76** · 🆕
 
 ## Aghanim (1)
 
@@ -28,7 +27,7 @@ Haszno Score: **78**/100
 
 - [Technical Product Manager - AI Investing](https://haszno.com/hu/allasok/kulso/840566) – South Korea · **80** · 🆕
 - [Technical Product Manager - AI Neobank](https://haszno.com/hu/allasok/kulso/840517) – South Korea · **80** · 🆕
-- [Lead Engineer (South Korea)](https://haszno.com/hu/allasok/kulso/833599) – South Korea · remote · **76** · 🆕
+- [Lead Engineer (South Korea)](https://haszno.com/hu/allasok/kulso/833599) – South Korea · remote · **76**
 - [Technical Product Lead - AI Investing](https://haszno.com/hu/allasok/kulso/822655) – South Korea · **80**
 - [Product Owner, Technical - AI Neobank](https://haszno.com/hu/allasok/kulso/822614) – South Korea · **80**
 - [Technical Product Lead - AI Finance](https://haszno.com/hu/allasok/kulso/822608) – South Korea · **80**

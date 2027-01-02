@@ -1,10 +1,10 @@
 # Hospitality – Vendéglátás · Hungary – Magyarország
 
-212 open jobs · 96 companies · Haszno Score 77/100 · 🆕 12 new in 24 h
+212 open jobs · 96 companies · Haszno Score 77/100 · 🆕 11 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
 - [Reggelizető szakács](https://haszno.com/hu/allasok/kulso/841368) – Hotel Garam Kft. – Budapest · **78** · 🆕
 - [Konyhai kisegítő](https://haszno.com/hu/allasok/kulso/832583) – Lirego Kft. – Monor · **78** · 🆕
@@ -17,7 +17,6 @@
 - [Éttermi munkatárs - Corvin Pláza](https://haszno.com/hu/allasok/kulso/841379) – Kfc – Budapest · **77** · 🆕
 - [Éttermi kisegítő - Szilveszter éjszakára](https://haszno.com/hu/allasok/kulso/832599) – Munka Mindenkinek Szocialis Szövetkezet – Zalakaros · **78** · 🆕
 - [Szakács](https://haszno.com/hu/allasok/kulso/832670) – Kapernaum Szeretetotthon – Gyenesdias · **70** · 🆕
-- [Felszolgáló](https://haszno.com/hu/allasok/kulso/832604) – Nemzetbiztonsagi Szakszolgalat – Balatonfoldvar · **70** · 🆕
 
 ## Abacus Medicine Group (1)
 
@@ -519,7 +518,7 @@ Haszno Score: **85**/100
 
 Haszno Score: **70**/100
 
-- [Felszolgáló](https://haszno.com/hu/allasok/kulso/832604) – Balatonfoldvar · **70** · 🆕
+- [Felszolgáló](https://haszno.com/hu/allasok/kulso/832604) – Balatonfoldvar · **70**
 
 ## Népjóléti Szolgálat (1)
 

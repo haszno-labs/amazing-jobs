@@ -137,9 +137,9 @@ Haszno Score: **80**/100
 
 ## Metro Kereskedelmi Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **66**/100
 
-- [Jogi vezető (határozott idejű)](https://haszno.com/hu/allasok/kulso/268293) – Budaörs · **70**
+- [Jogi vezető (határozott idejű)](https://haszno.com/hu/allasok/kulso/268293) – Budaörs · **66**
 
 ## METRO Magyarország (1)
 

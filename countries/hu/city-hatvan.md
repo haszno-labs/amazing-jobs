@@ -23,7 +23,7 @@ Haszno Score: **87**/100
 - [Folyamatmérnök (Marás) \| Process Engineer (Depaneling)](https://haszno.com/hu/allasok/kulso/599207) – Hatvan · **86**
 - [Szoftverfejlesztő \| Software Developer](https://haszno.com/hu/allasok/kulso/599206) – Hatvan · **88**
 - [Akvizíciós projektvezető I Acquisition Project Leader](https://haszno.com/hu/allasok/kulso/599202) – Hatvan · **88**
-- [Logisztikai gyakornok - ügyfélkapcsolati iroda](https://haszno.com/hu/allasok/kulso/599196) – Hatvan · **86**
+- [Logisztikai gyakornok - ügyfélkapcsolati iroda](https://haszno.com/hu/allasok/kulso/599196) – Hatvan · **82**
 - [Termékmérnök \| Product Planner](https://haszno.com/hu/allasok/kulso/599169) – Hatvan · **90**
 - [PLC programozó \| PLC Programmer](https://haszno.com/hu/allasok/kulso/599163) – Hatvan · **90**
 - [Folyamatmérnök \| Process Engineer](https://haszno.com/hu/allasok/kulso/599161) – Hatvan · **90**

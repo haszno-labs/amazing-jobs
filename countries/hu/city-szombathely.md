@@ -129,9 +129,9 @@ Haszno Score: **73**/100
 
 ## Trenkwalder (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Szerviztechnikus](https://haszno.com/hu/allasok/kulso/703671) – Szombathely · **72**
+- [Szerviztechnikus](https://haszno.com/hu/allasok/kulso/703671) – Szombathely · **70**
 
 ## Truck Repair Kft. (1)
 

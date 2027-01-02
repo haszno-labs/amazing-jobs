@@ -1,10 +1,10 @@
 # Student and casual work – Diákmunka, alkalmi munka · Hungary – Magyarország
 
-619 open jobs · 137 companies · Haszno Score 79/100 · 🆕 11 new in 24 h
+615 open jobs · 137 companies · Haszno Score 79/100 · 🆕 10 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
 - [Pártfogó toborzó](https://haszno.com/hu/allasok/kulso/843571) – Mind-Diák Iskolaszövetkezet – Szeged · **84** · 🆕
 - [HR toborzási gyakornok](https://haszno.com/hu/allasok/kulso/841259) – Furge Diak Iskolaszövetkezet – Budapest · **85** · 🆕
@@ -16,7 +16,6 @@
 - [QC labor támogató gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/841222) – Mind-Diák Iskolaszövetkezet – Hungary · **77** · 🆕
 - [HR gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/841271) – Mind-Diák Iskolaszövetkezet – Miskolc · **85** · 🆕
 - [QA gyakornok - Termékellenőrzés - diákmunka](https://haszno.com/hu/allasok/kulso/841229) – Mind-Diák Iskolaszövetkezet – Veresegyhaz · **85** · 🆕
-- [Kínai tolmács diákmunka](https://haszno.com/hu/allasok/kulso/841321) – Furge Diak Iskolaszövetkezet – Szeged · **85** · 🆕
 
 ## Abai Fórum Étterem (1)
 
@@ -334,7 +333,7 @@ Haszno Score: **83**/100
 
 Haszno Score: **82**/100
 
-- [Kínai tolmács diákmunka](https://haszno.com/hu/allasok/kulso/841321) – Szeged · **85** · 🆕
+- [Kínai tolmács diákmunka](https://haszno.com/hu/allasok/kulso/841321) – Szeged · **85**
 - [Belső kommunikációs gyakornok](https://haszno.com/hu/allasok/kulso/841304) – Budapest · **85** · 🆕
 - [HR gyakornok](https://haszno.com/hu/allasok/kulso/841260) – Budapest · **85** · 🆕
 - [HR toborzási gyakornok](https://haszno.com/hu/allasok/kulso/841259) – Budapest · **85** · 🆕
@@ -701,7 +700,7 @@ Haszno Score: **75**/100
 
 - [nappali ellátás szakmai vezető](https://haszno.com/hu/allasok/kulso/754809) – Mezőcsát · **75**
 
-## Mind-Diák Iskolaszövetkezet (157)
+## Mind-Diák Iskolaszövetkezet (153)
 
 Haszno Score: **80**/100
 
@@ -806,10 +805,8 @@ Haszno Score: **80**/100
 - [Telefonos operátor román nyelvtudással](https://haszno.com/hu/allasok/kulso/564014) – Országos · **72**
 - [Gyártásfejlesztő mérnök gyakornok](https://haszno.com/hu/allasok/kulso/564013) – Budapest XXII. · **81**
 - [Adminisztrátor könyvelési területen](https://haszno.com/hu/allasok/kulso/564012) – Budapest XIII. · **74**
-- [Üzemeltetési koordinátor gyakornok](https://haszno.com/hu/allasok/kulso/564011) – Budapest XIII. · **67**
 - [Data Analytics Intern](https://haszno.com/hu/allasok/kulso/564010) – Budapest XIII. · **81**
 - [Üzleti folyamatokat támogató gyakornok](https://haszno.com/hu/allasok/kulso/564009) – Taksony · **79**
-- [Host/ Hostess](https://haszno.com/hu/allasok/kulso/564008) – Budapest XVIII. · **67**
 - [K+F gyakornok](https://haszno.com/hu/allasok/kulso/564006) – Oroszlány · **81**
 - [Pénztáros](https://haszno.com/hu/allasok/kulso/564005) – Budapest IX. · **77**
 - [Pártfogó toborzó](https://haszno.com/hu/allasok/kulso/564004) – Debrecen · **77**
@@ -849,8 +846,6 @@ Haszno Score: **80**/100
 - [Business Support gyakornok](https://haszno.com/hu/allasok/kulso/559942) – Budapest XI. · **79**
 - [Termék-összekészítés](https://haszno.com/hu/allasok/kulso/559941) – Szigetszentmiklós · **75**
 - [Recepciós](https://haszno.com/hu/allasok/kulso/559940) – Budapest VI. · **77**
-- [Piackutatási és ügyfélélmény gyakornok](https://haszno.com/hu/allasok/kulso/559938) – Budapest V. · **67**
-- [Adminisztrációs gyakornok](https://haszno.com/hu/allasok/kulso/559937) – Budapest · **69**
 - [German Speaking Real Estate &amp; Finance Intern](https://haszno.com/hu/allasok/kulso/559936) – Budapest · **77**
 - [Logisztikai adminisztrátor](https://haszno.com/hu/allasok/kulso/405090) – Budapest IX. kerület · **83**
 - [Üzleti folyamatokat támogató gyakornok](https://haszno.com/hu/allasok/kulso/405089) – Taksony · **85**

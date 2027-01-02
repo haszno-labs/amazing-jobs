@@ -1,17 +1,15 @@
 # Győr · Hungary – Magyarország
 
-75 open jobs · 50 companies · Haszno Score 77/100 · 🆕 6 new in 24 h
+75 open jobs · 50 companies · Haszno Score 77/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [Customer Service Representative (EMEA)](https://haszno.com/hu/allasok/kulso/841237) – Apex Tool Group Hungaria Kft. – Győr · **78** · 🆕
 - [Befektetési tanácsadó](https://haszno.com/hu/allasok/kulso/841189) – Borondy Zsuzsanna Erzsebet – Győr · **73** · 🆕
 - [Biztosítási szaktanácsadó](https://haszno.com/hu/allasok/kulso/841238) – Borondy Zsuzsanna Erzsebet – Győr · **73** · 🆕
 - [Festő operátor](https://haszno.com/hu/allasok/kulso/832510) – Off Highway Hungary Kft. – Győr · **83** · 🆕
-- [Alállomási villanyszerelő](https://haszno.com/hu/allasok/kulso/832512) – E On Eszak Dunantuli Aramhalozati Zrt. – Győr · **83** · 🆕
-- [ÜIK csoportvezető](https://haszno.com/hu/allasok/kulso/832513) – E On Eszak Dunantuli Aramhalozati Zrt. – Győr · **83** · 🆕
 
 ## Apex Tool Group Hungaria Kft. (1)
 
@@ -99,8 +97,8 @@ Haszno Score: **78**/100
 
 Haszno Score: **80**/100
 
-- [ÜIK csoportvezető](https://haszno.com/hu/allasok/kulso/832513) – Győr · **83** · 🆕
-- [Alállomási villanyszerelő](https://haszno.com/hu/allasok/kulso/832512) – Győr · **83** · 🆕
+- [ÜIK csoportvezető](https://haszno.com/hu/allasok/kulso/832513) – Győr · **83**
+- [Alállomási villanyszerelő](https://haszno.com/hu/allasok/kulso/832512) – Győr · **83**
 - [Hálózati ügyfélkapcsolati szakértő](https://haszno.com/hu/allasok/kulso/475766) – Győr · **73**
 
 ## Eaton (1)

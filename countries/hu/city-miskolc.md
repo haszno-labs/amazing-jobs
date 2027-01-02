@@ -48,12 +48,12 @@ Haszno Score: **78**/100
 
 ## Bosch (19)
 
-Haszno Score: **87**/100
+Haszno Score: **86**/100
 
 - [Targoncavezető képzési program /McP - kéziszerszám gyár/](https://haszno.com/hu/allasok/kulso/599232) – Miskolc · **55**
-- [Logistics Coordinator / McP - kéziszerszám gyár/](https://haszno.com/hu/allasok/kulso/599231) – Miskolc · **85**
+- [Logistics Coordinator / McP - kéziszerszám gyár/](https://haszno.com/hu/allasok/kulso/599231) – Miskolc · **80**
 - [Junior Automatizálási Mérnök /McP kéziszerszámgyár/](https://haszno.com/hu/allasok/kulso/599229) – Miskolc · **83**
-- [Karbantartó mérnök - Épületvillamossági terület](https://haszno.com/hu/allasok/kulso/599227) – Miskolc · **88**
+- [Karbantartó mérnök - Épületvillamossági terület](https://haszno.com/hu/allasok/kulso/599227) – Miskolc · **85**
 - [SAP Key User - eBike terület (Fizikai Logisztikai terület)](https://haszno.com/hu/allasok/kulso/599220) – Miskolc · **88**
 - [Projektmenedzsment gyakornok /Kéziszerszámgyár - McP/](https://haszno.com/hu/allasok/kulso/599219) – Miskolc · **86**
 - [Value Stream Engineer /McP - kéziszerszámgyár/](https://haszno.com/hu/allasok/kulso/599216) – Miskolc · **88**

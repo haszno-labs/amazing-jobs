@@ -1,6 +1,6 @@
 # Finance – Pénzügy · Slovakia – Szlovákia
 
-282 open jobs · 127 companies · Haszno Score 74/100
+280 open jobs · 127 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -142,9 +142,9 @@ Haszno Score: **58**/100
 - [Accountant at Accounts Payable (Maternity Leave Replacement)](https://haszno.com/hu/allasok/kulso/581852) – Bratislava · **61**
 - [Asset Accounting Intern (excellent opportunity for University students)](https://haszno.com/hu/allasok/kulso/555083) – Bratislava · **56**
 
-## ČSOB Finančná skupina (19)
+## ČSOB Finančná skupina (17)
 
-Haszno Score: **72**/100
+Haszno Score: **73**/100
 
 - [Manažér tímu Controlling a reporting pre ČSOB Leasing (M/Ž)](https://haszno.com/hu/allasok/kulso/723778) – Bratislava · **76**
 - [Klientsky pracovník pre Poštovú banku - Dolný Kubín (M/Ž)](https://haszno.com/hu/allasok/kulso/607500) – Dolný Kubín · **76**
@@ -155,8 +155,6 @@ Haszno Score: **72**/100
 - [Vzťahový manažér pre Poštovú banku - región západ (M/Ž)](https://haszno.com/hu/allasok/kulso/585163) – Bratislavský kraj, Trnavský kraj · **71**
 - [Vzťahový manažér pre Poštovú banku - región juh (M/Ž)](https://haszno.com/hu/allasok/kulso/585161) – Nitriansky kraj · **71**
 - [Klientsky pracovník pre Poštovú banku - Galanta (M/Ž)](https://haszno.com/hu/allasok/kulso/578992) – Galanta · **73**
-- [Klientsky pracovník pre Poštovú banku - Pezinok (M/Ž)](https://haszno.com/hu/allasok/kulso/578989) – Pezinok · **63**
-- [Klientsky pracovník pre Poštovú banku - Senica (M/Ž)](https://haszno.com/hu/allasok/kulso/578986) – Senica · **63**
 - [Klientsky pracovník pre Poštovú banku - Zvolen (M/Ž)](https://haszno.com/hu/allasok/kulso/578984) – Zvolen · **73**
 - [Klientsky pracovník pre Poštovú banku - Stropkov (M/Ž)](https://haszno.com/hu/allasok/kulso/576714) – Stropkov · **73**
 - [Klientsky pracovník pre Poštovú banku - Revúca (M/Ž)](https://haszno.com/hu/allasok/kulso/576713) – Revúca · **73**

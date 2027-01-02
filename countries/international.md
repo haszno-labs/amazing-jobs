@@ -1,12 +1,12 @@
 # International, several countries or worldwide – Nemzetközi, több országban vagy világszerte
 
-4,936 open jobs · 1,576 companies · Haszno Score 73/100 · 🆕 21 new in 24 h
+4,932 open jobs · 1,575 companies · Haszno Score 73/100 · 🆕 18 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](international-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (21)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
 
 - [Google Workspace Administrator - based in Europe only](https://haszno.com/hu/allasok/kulso/841383) – Talentuch – remote · **61** · 🆕
 - [Customer Success Manager](https://haszno.com/hu/allasok/kulso/841384) – iSpeedtoLead – remote · **83** · 🆕
@@ -26,9 +26,6 @@
 - [Web Designer at AIOS — Remote, $100k-$200k/yr (including equity)](https://haszno.com/hu/allasok/kulso/831551) – AIOS (YC W20/S21) – Remote (EU) · **71** · 🆕
 - [Growth Marketing Manager, AI Inference](https://haszno.com/hu/allasok/kulso/829275) – Nebius – remote · **85** · 🆕
 - [Creative Technologist](https://haszno.com/hu/allasok/kulso/833587) – Superside – remote · **81** · 🆕
-- [Engagement Manager - Marketing Consulting](https://haszno.com/hu/allasok/kulso/828031) – Reborrn – remote · **74** · 🆕
-- [Supply Chain Manager](https://haszno.com/hu/allasok/kulso/833600) – Nebius – remote · **85** · 🆕
-- [Enterprise Account Executive](https://haszno.com/hu/allasok/kulso/833306) – Standard Template Labs – Germany, United Kingdom · remote · **75** · 🆕
 
 ## 1Password (13)
 
@@ -779,10 +776,10 @@ Haszno Score: **76**/100
 
 ## Arbitrum (2)
 
-Haszno Score: **71**/100
+Haszno Score: **74**/100
 
-- [Head of Foundation](https://haszno.com/hu/allasok/kulso/634225) – remote · **75**
-- [Head of Ecosystem Growth](https://haszno.com/hu/allasok/kulso/256382) – remote · **67**
+- [Head of Foundation](https://haszno.com/hu/allasok/kulso/634225) – remote · **78**
+- [Head of Ecosystem Growth](https://haszno.com/hu/allasok/kulso/256382) – remote · **70**
 
 ## Arbor Law (1)
 
@@ -2102,9 +2099,9 @@ Haszno Score: **71**/100
 
 ## Claranet Portugal (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [AI Engineer (Lisboa/Porto)](https://haszno.com/hu/allasok/kulso/634237) – Lisbon Metropolitan Area · remote · **72**
+- [AI Engineer (Lisboa/Porto)](https://haszno.com/hu/allasok/kulso/634237) – Lisbon Metropolitan Area · remote · **67**
 
 ## Clarenza (1)
 
@@ -2143,12 +2140,11 @@ Haszno Score: **75**/100
 - [Founding Head of Operations](https://haszno.com/hu/allasok/kulso/494047) – remote · **70**
 - [Senior Front-end Engineer](https://haszno.com/hu/allasok/kulso/433349) – remote · **73**
 
-## ClickHouse (2)
+## ClickHouse (1)
 
-Haszno Score: **72**/100
+Haszno Score: **78**/100
 
 - [Solutions Architect - Israel](https://haszno.com/hu/allasok/kulso/654143) – EMEA · remote · **78**
-- [Enterprise Account Executive - Netherlands](https://haszno.com/hu/allasok/kulso/535038) – Europe · remote · **65**
 
 ## ClickUp (3)
 
@@ -2201,9 +2197,9 @@ Haszno Score: **68**/100
 
 - [Software Engineering Lead](https://haszno.com/hu/allasok/kulso/787051) – remote · **68**
 
-## Cloudbeds (14)
+## Cloudbeds (13)
 
-Haszno Score: **71**/100
+Haszno Score: **72**/100
 
 - [Senior Data Scientist / ML Engineer](https://haszno.com/hu/allasok/kulso/788059) – remote · **76**
 - [Regional Marketing Manager, ANZ](https://haszno.com/hu/allasok/kulso/751217) – Australia, New Zealand · remote · **71**
@@ -2218,7 +2214,6 @@ Haszno Score: **71**/100
 - [Manager, HRBP](https://haszno.com/hu/allasok/kulso/537203) – remote · **71**
 - [Senior Accounting Specialist, Onboarding](https://haszno.com/hu/allasok/kulso/537202) – remote · **69**
 - [Senior Data Scientist / ML Engineer](https://haszno.com/hu/allasok/kulso/537201) – remote · **69**
-- [Advanced Support Lead](https://haszno.com/hu/allasok/kulso/535040) – remote · **61**
 
 ## CloudPay (1)
 
@@ -3665,12 +3660,6 @@ Haszno Score: **85**/100
 Haszno Score: **70**/100
 
 - [Full Stack Engineer (Symfony)](https://haszno.com/hu/allasok/kulso/423479) – remote · **70**
-
-## Everpure (1)
-
-Haszno Score: **58**/100
-
-- [Lifecycle Value Manager, Metca](https://haszno.com/hu/allasok/kulso/535039) – EMEA · remote · **58**
 
 ## EVERSANA (5)
 
@@ -5125,9 +5114,9 @@ Haszno Score: **71**/100
 
 ## Instructure (1)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [Customer Success Manager - Dutch &amp; English Speaker](https://haszno.com/hu/allasok/kulso/706131) – Hungary, United Kingdom · remote · **83**
+- [Customer Success Manager - Dutch &amp; English Speaker](https://haszno.com/hu/allasok/kulso/706131) – Hungary, United Kingdom · remote · **81**
 
 ## Intecfy (1)
 

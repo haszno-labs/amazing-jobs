@@ -228,9 +228,9 @@ Haszno Score: **73**/100
 
 ## OKX (2)
 
-Haszno Score: **68**/100
+Haszno Score: **65**/100
 
-- [Head of Communications and PR, APAC](https://haszno.com/hu/allasok/kulso/773656) – Singapore · **69**
+- [Head of Communications and PR, APAC](https://haszno.com/hu/allasok/kulso/773656) – Singapore · **64**
 - [Senior/Staff Engineer - Trading Exchange Middle Platform- Market Analysis](https://haszno.com/hu/allasok/kulso/753711) – Singapore · **66**
 
 ## Paddle (1)

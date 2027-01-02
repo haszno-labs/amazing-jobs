@@ -1,10 +1,10 @@
 # Canada – Kanada
 
-394 open jobs · 241 companies · Haszno Score 72/100 · 🆕 34 new in 24 h
+394 open jobs · 241 companies · Haszno Score 72/100 · 🆕 31 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (34)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (31)
 
 - [Senior Software Engineer (Conductor)](https://haszno.com/hu/allasok/kulso/840485) – PocketHealth – Canada · **70** · 🆕
 - [Release Train Engineer](https://haszno.com/hu/allasok/kulso/840514) – TJX – Canada · **77** · 🆕
@@ -37,9 +37,6 @@
 - [Business Development Representative, DBX Agent Cloud](https://haszno.com/hu/allasok/kulso/833585) – Dropbox – Canada · remote · **82** · 🆕
 - [Senior Growth Manager, Demand](https://haszno.com/hu/allasok/kulso/833595) – Liftoff – Canada · remote · **80** · 🆕
 - [Content Marketing Strategist (Canada)](https://haszno.com/hu/allasok/kulso/833597) – Brafton – Canada · remote · **80** · 🆕
-- [Développeur Full Stack](https://haszno.com/hu/allasok/kulso/827295) – Harris – Canada · **77** · 🆕
-- [Mandat - Chef(fe) de projet TI principal(e) - Maintenance et chaîne d’approvisio](https://haszno.com/hu/allasok/kulso/827303) – M3C Recrutement Inc. – Canada · **78** · 🆕
-- [Design Specialist II - Interface Configuration, Data Import](https://haszno.com/hu/allasok/kulso/827311) – TELUS – Canada · **73** · 🆕
 
 ## 3Y Health (3)
 
@@ -641,7 +638,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **74**/100
 
-- [Développeur Full Stack](https://haszno.com/hu/allasok/kulso/827295) – Canada · **77** · 🆕
+- [Développeur Full Stack](https://haszno.com/hu/allasok/kulso/827295) – Canada · **77**
 - [Directeur des ventes et du marketing](https://haszno.com/hu/allasok/kulso/784196) – Canada · **77**
 - [Senior Manager, U.S. Tax](https://haszno.com/hu/allasok/kulso/757774) – Canada · **72**
 - [Directeur(ice), Infrastructure et Cybersécurité](https://haszno.com/hu/allasok/kulso/637989) – Canada · **70**
@@ -892,7 +889,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **78**/100
 
-- [Mandat - Chef(fe) de projet TI principal(e) - Maintenance et chaîne d’approvisio](https://haszno.com/hu/allasok/kulso/827303) – Canada · **78** · 🆕
+- [Mandat - Chef(fe) de projet TI principal(e) - Maintenance et chaîne d’approvisio](https://haszno.com/hu/allasok/kulso/827303) – Canada · **78**
 
 ## MaintainX (1)
 
@@ -1377,7 +1374,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **70**/100
 
-- [Design Specialist II - Interface Configuration, Data Import](https://haszno.com/hu/allasok/kulso/827311) – Canada · **73** · 🆕
+- [Design Specialist II - Interface Configuration, Data Import](https://haszno.com/hu/allasok/kulso/827311) – Canada · **73**
 - [Functional Lead, Defined Benefits Implementation](https://haszno.com/hu/allasok/kulso/684424) – Canada · **66**
 
 ## Tenable (1)

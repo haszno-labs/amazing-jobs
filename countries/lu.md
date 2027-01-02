@@ -1,6 +1,6 @@
 # Luxembourg – Luxemburg
 
-177 open jobs · 17 companies · Haszno Score 75/100 · 🆕 13 new in 24 h
+178 open jobs · 17 companies · Haszno Score 75/100 · 🆕 13 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -20,10 +20,11 @@
 - [Transfer Pricing Specialist](https://haszno.com/hu/allasok/kulso/834863) – Ferrero International S.A. – Luxemburg · **78** · 🆕
 - [Region Africa &amp; Levante Controller (12 months fixed-term…](https://haszno.com/hu/allasok/kulso/834864) – Ferrero International S.A. – Luxemburg · **78** · 🆕
 
-## Amazon (32)
+## Amazon (33)
 
 Haszno Score: **75**/100
 
+- [Data Engineer Internship](https://haszno.com/hu/allasok/kulso/843987) – Luxemburg · **76**
 - [Data Engineer](https://haszno.com/hu/allasok/kulso/805764) – Luxemburg · **78**
 - [Business Intel Engineer](https://haszno.com/hu/allasok/kulso/805763) – Luxemburg · **78**
 - [Software Dev Engineer](https://haszno.com/hu/allasok/kulso/805762) – Luxemburg · **76**
@@ -117,8 +118,11 @@ Haszno Score: **78**/100
 
 ## Ferrero International S.A. (46)
 
-Haszno Score: **75**/100
+Haszno Score: **76**/100
 
+- [Executive Assistant](https://haszno.com/hu/allasok/kulso/844140) – Luxemburg · **82**
+- [Hazelnut Procurement PMO](https://haszno.com/hu/allasok/kulso/844139) – Luxemburg · **82**
+- [INTERNSHIP Global Food Safety &amp; Quality Culture &amp;…](https://haszno.com/hu/allasok/kulso/844138) – Luxemburg · **78**
 - [Investment Controller (12 months fixed-term contract)](https://haszno.com/hu/allasok/kulso/843892) – Luxemburg · **78** · 🆕
 - [INTERNSHIP Cocoa &amp; Chocolates Materials Management…](https://haszno.com/hu/allasok/kulso/843888) – Luxemburg · **78** · 🆕
 - [INTERNSHIP Finance\: Packaging Controlling (Starting from…](https://haszno.com/hu/allasok/kulso/843882) – Luxemburg · **80** · 🆕
@@ -144,14 +148,11 @@ Haszno Score: **75**/100
 - [Global Category Development Specialist - Chocolate…](https://haszno.com/hu/allasok/kulso/612350) – Luxemburg · **71**
 - [Industrial Controller (12 months Fixed-Term Contract)](https://haszno.com/hu/allasok/kulso/611156) – Luxemburg · **76**
 - [Customer Service Specialist (12 months fixed term contract)](https://haszno.com/hu/allasok/kulso/611143) – Luxemburg · **78**
-- [Executive Assistant](https://haszno.com/hu/allasok/kulso/557825) – Luxemburg · **77**
-- [Supply Management Analyst (12 months fixed term contract)](https://haszno.com/hu/allasok/kulso/557824) – Luxemburg · **63**
 - [INTERNSHIP Agri Competence Center (Starting from March)](https://haszno.com/hu/allasok/kulso/557822) – Luxemburg · **73**
 - [Procurement Controlling &amp; Reporting Manager](https://haszno.com/hu/allasok/kulso/557072) – Luxemburg · **75**
 - [IT Project Manager](https://haszno.com/hu/allasok/kulso/556967) – Luxemburg · **75**
 - [Travel Market Controlling Specialist (12 months fixed-term…](https://haszno.com/hu/allasok/kulso/556966) – Luxemburg · **73**
 - [INTERNSHIP eCommerce Channel Development (D2C) (Starting…](https://haszno.com/hu/allasok/kulso/556965) – Luxemburg · **73**
-- [Hazelnut Procurement PMO](https://haszno.com/hu/allasok/kulso/556964) – Luxemburg · **72**
 - [Cybersecurity Planning &amp; PMO Specialist](https://haszno.com/hu/allasok/kulso/556963) – Luxemburg · **73**
 - [INTERNSHIP Finance\: Kinder Controlling (Starting from March)](https://haszno.com/hu/allasok/kulso/556962) – Luxemburg · **75**
 - [INTERNSHIP Accounting &amp; Financial Reporting (Starting from…](https://haszno.com/hu/allasok/kulso/556957) – Luxemburg · **73**

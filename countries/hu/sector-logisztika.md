@@ -1,6 +1,6 @@
 # Logistics – Logisztika · Hungary – Magyarország
 
-372 open jobs · 237 companies · Haszno Score 78/100 · 🆕 20 new in 24 h
+371 open jobs · 237 companies · Haszno Score 78/100 · 🆕 20 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -103,9 +103,9 @@ Haszno Score: **70**/100
 
 ## Arrow Electronics (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [Forklift Driver](https://haszno.com/hu/allasok/kulso/723945) – Budapest · **71**
+- [Forklift Driver](https://haszno.com/hu/allasok/kulso/723945) – Budapest · **66**
 
 ## autamarocchi (1)
 
@@ -196,11 +196,11 @@ Haszno Score: **75**/100
 
 ## Bosch (13)
 
-Haszno Score: **86**/100
+Haszno Score: **85**/100
 
 - [Demand planning intern](https://haszno.com/hu/allasok/kulso/599238) – Budapest · **93**
 - [Targoncavezető képzési program /McP - kéziszerszám gyár/](https://haszno.com/hu/allasok/kulso/599232) – Miskolc · **55**
-- [Logistics Coordinator / McP - kéziszerszám gyár/](https://haszno.com/hu/allasok/kulso/599231) – Miskolc · **85**
+- [Logistics Coordinator / McP - kéziszerszám gyár/](https://haszno.com/hu/allasok/kulso/599231) – Miskolc · **80**
 - [Line Planner for Power Module Area](https://haszno.com/hu/allasok/kulso/599223) – Hatvan · **88**
 - [Line Planner](https://haszno.com/hu/allasok/kulso/599221) – Hatvan · **88**
 - [Műszakvezető-Logisztika területre (Export)](https://haszno.com/hu/allasok/kulso/599218) – Maklár · **88**
@@ -972,13 +972,12 @@ Haszno Score: **77**/100
 
 - [Raktáros](https://haszno.com/hu/allasok/kulso/787143) – Körmend · **77**
 
-## MOL Group (3)
+## MOL Group (2)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
 - [Group Procurement Digital Delivery Lead Expert](https://haszno.com/hu/allasok/kulso/681789) – Budapest · **75**
 - [Project Buyer](https://haszno.com/hu/allasok/kulso/681788) – Budapest · **75**
-- [Fuvarlevél adminisztrátor gyakornok](https://haszno.com/hu/allasok/kulso/588466) – Budapest · **68**
 
 ## Momax (1)
 
@@ -1163,9 +1162,9 @@ Haszno Score: **79**/100
 
 ## Profession Services (2)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
-- [Fuvarszervező](https://haszno.com/hu/allasok/kulso/703583) – Hungary · **72**
+- [Fuvarszervező](https://haszno.com/hu/allasok/kulso/703583) – Hungary · **70**
 - [Raktáros munkatárs](https://haszno.com/hu/allasok/kulso/546251) – Gyál · **70**
 
 ## Prohuman Zrt. (1)

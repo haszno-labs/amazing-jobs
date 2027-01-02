@@ -11,7 +11,7 @@ Haszno Score: **86**/100
 - [AI &amp; Software Developer](https://haszno.com/hu/allasok/kulso/599237) – Maklár · **78**
 - [Integration &amp; Application Support Specialist](https://haszno.com/hu/allasok/kulso/599235) – Maklár · **78**
 - [Manufacturing IT &amp; MES Engineer](https://haszno.com/hu/allasok/kulso/599233) – Maklár · **80**
-- [Fejlesztőmérnök gyakornok](https://haszno.com/hu/allasok/kulso/599230) – Maklár · **85**
+- [Fejlesztőmérnök gyakornok](https://haszno.com/hu/allasok/kulso/599230) – Maklár · **80**
 - [Álláslehetőségek a maklári Boschnál - Szellemi munkakörökben](https://haszno.com/hu/allasok/kulso/599226) – Maklár · **86**
 - [Műszakvezető-Logisztika területre (Export)](https://haszno.com/hu/allasok/kulso/599218) – Maklár · **88**
 - [Projektmenedzsment gyakornok](https://haszno.com/hu/allasok/kulso/599215) – Maklár · **84**

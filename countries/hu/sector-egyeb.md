@@ -1,12 +1,8 @@
 # Other – Egyéb · Hungary – Magyarország
 
-200 open jobs · 114 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+200 open jobs · 114 companies · Haszno Score 75/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Nemzetközi ellátástervező](https://haszno.com/hu/allasok/kulso/832619) – Trenkwalder – Mateszalka · **77** · 🆕
 
 ## ABACUS MEDICINE (1)
 
@@ -54,9 +50,9 @@ Haszno Score: **73**/100
 
 ## Autoliv (1)
 
-Haszno Score: **67**/100
+Haszno Score: **62**/100
 
-- [Biztonsági öv készítő](https://haszno.com/hu/allasok/kulso/773642) – Sopronkövesd · **67**
+- [Biztonsági öv készítő](https://haszno.com/hu/allasok/kulso/773642) – Sopronkövesd · **62**
 
 ## BABY DIREKT s.r.o. (2)
 
@@ -707,7 +703,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **77**/100
 
-- [Nemzetközi ellátástervező](https://haszno.com/hu/allasok/kulso/832619) – Mateszalka · **77** · 🆕
+- [Nemzetközi ellátástervező](https://haszno.com/hu/allasok/kulso/832619) – Mateszalka · **77**
 
 ## TRIGO (1)
 

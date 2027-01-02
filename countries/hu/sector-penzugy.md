@@ -387,10 +387,10 @@ Haszno Score: **73**/100
 
 ## Ebury (2)
 
-Haszno Score: **85**/100
+Haszno Score: **83**/100
 
 - [Junior FX Structurer](https://haszno.com/hu/allasok/kulso/667055) – Budapest · **91**
-- [Junior FX Structurer](https://haszno.com/hu/allasok/kulso/530286) – Budapest · **79**
+- [Junior FX Structurer](https://haszno.com/hu/allasok/kulso/530286) – Budapest · **74**
 
 ## Elastic Packaging Kft. (1)
 
@@ -1062,9 +1062,9 @@ Haszno Score: **78**/100
 
 ## Opella (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Financial Performance Lead Germany ( all genders )](https://haszno.com/hu/allasok/kulso/773638) – Budapest · **78**
+- [Financial Performance Lead Germany ( all genders )](https://haszno.com/hu/allasok/kulso/773638) – Budapest · **73**
 
 ## Optesz Opus Zrt. (1)
 
@@ -1142,9 +1142,9 @@ Haszno Score: **81**/100
 
 ## Processhunt Kft. (1)
 
-Haszno Score: **84**/100
+Haszno Score: **79**/100
 
-- [Kontroller](https://haszno.com/hu/allasok/kulso/698106) – Budapest · **84**
+- [Kontroller](https://haszno.com/hu/allasok/kulso/698106) – Budapest · **79**
 
 ## Prodiák Iskolaszövetkezet (1)
 

@@ -191,9 +191,9 @@ Haszno Score: **72**/100
 
 ## SEON (1)
 
-Haszno Score: **82**/100
+Haszno Score: **77**/100
 
-- [Senior AI &amp; ML Engineer - AML Search Quality](https://haszno.com/hu/allasok/kulso/44064) – Budapest · remote · **82**
+- [Senior AI &amp; ML Engineer - AML Search Quality](https://haszno.com/hu/allasok/kulso/44064) – Budapest · remote · **77**
 
 ## SnapSoft (1)
 

@@ -1,6 +1,6 @@
 # Other places – Többi település · Slovakia – Szlovákia
 
-1,734 open jobs
+1,732 open jobs
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1447,7 +1447,7 @@
 
 - [Samostatný/á účtovník/čka + mzdový/á a personálny/a účtovník/čka](https://haszno.com/hu/allasok/kulso/556044) – Plastmont-SK, s.r.o. – Plastmont, Družstevnícka, Levice-Bátovská · **62**
 
-## Levice-Géňa (9)
+## Levice-Géňa (8)
 
 - [Operátor logistiky - S NÁSTUPNÝM BONUSOM 5OO € (m./ž.)](https://haszno.com/hu/allasok/kulso/843590) – ZF – Levice-Géňa · **76** · 🆕
 - [VEDÚCI ÚDRŽBY (m./ž.)](https://haszno.com/hu/allasok/kulso/843589) – ZF – Levice-Géňa · **78** · 🆕
@@ -1457,7 +1457,6 @@
 - [Prevádzkový zámočník (m./ž.)](https://haszno.com/hu/allasok/kulso/826891) – ZF – Levice-Géňa · **78**
 - [Obrábač kovov /samostatný zriaďovač - S NÁSTUPNÝM BONUSOM 500 € (m./ž.)](https://haszno.com/hu/allasok/kulso/826889) – ZF – Levice-Géňa · **76**
 - [Mechanik elektrotechnických zariadení (m./ž.)](https://haszno.com/hu/allasok/kulso/826887) – ZF – Levice-Géňa · **78**
-- [Vedúci údržby (m./ž.)](https://haszno.com/hu/allasok/kulso/579260) – ZF – Levice-Géňa · **69**
 
 ## Levoča (8)
 
@@ -2889,10 +2888,9 @@
 - [Lekár / Lekárka do ambulancie všeobecného lekára pre dospelých](https://haszno.com/hu/allasok/kulso/594935) – Talent Solutions, s.r.o. – Teplička nad Váhom · **68**
 - [Skladník/čka, vodič/ka](https://haszno.com/hu/allasok/kulso/594899) – APROXIMA, s.r.o. – Sv. Jána Nepomuckého 1282/1, Teplička nad Váhom · **67**
 
-## Terchová (4)
+## Terchová (3)
 
 - [Operátor/ka CNC strojov s príspevkom na dopravu](https://haszno.com/hu/allasok/kulso/636619) – PROPLUSCO spol. s r. o. – Terchová · **76**
-- [Operátor/ka CNC frézy](https://haszno.com/hu/allasok/kulso/587223) – PROPLUSCO spol. s r. o. – Terchová · **59**
 - [Kuchár/Kuchárka](https://haszno.com/hu/allasok/kulso/591770) – Drevenice Terchová resort – Vŕšky 2387, Terchová · **65**
 - [Pomocná sila do kuchyne v Drevenice Terchová resort](https://haszno.com/hu/allasok/kulso/591766) – Drevenice Terchová resort – Vŕšky 2387, Terchová · **65**
 

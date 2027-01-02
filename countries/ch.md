@@ -1,6 +1,6 @@
 # Switzerland – Svájc
 
-263 open jobs · 37 companies · Haszno Score 73/100 · 🆕 9 new in 24 h
+262 open jobs · 37 companies · Haszno Score 73/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -172,7 +172,7 @@ Haszno Score: **66**/100
 
 - [Senior Software Engineer (f/m/d) AI Services](https://haszno.com/hu/allasok/kulso/676290) – Zurich, Switzerland · **66**
 
-## Nestlé (38)
+## Nestlé (37)
 
 Haszno Score: **74**/100
 
@@ -180,7 +180,6 @@ Haszno Score: **74**/100
 - [R&amp;D Innovation Partnerships Lead](https://haszno.com/hu/allasok/kulso/843850) – Elvetia · **76** · 🆕
 - [Stagiaire Pré-HEG](https://haszno.com/hu/allasok/kulso/843729) – Elvetia · **76** · 🆕
 - [Assistant Procurement Manager - Rigid Packaging](https://haszno.com/hu/allasok/kulso/820604) – Elvetia · **78**
-- [Stagiaire Pré-HEG](https://haszno.com/hu/allasok/kulso/805597) – Elvetia · **76**
 - [Technicien de maintenance](https://haszno.com/hu/allasok/kulso/805593) – Elvetia · **76**
 - [Planificateur(trice) de production](https://haszno.com/hu/allasok/kulso/805592) – Elvetia · **76**
 - [Global Talent Assessment Manager](https://haszno.com/hu/allasok/kulso/805591) – Elvetia · **78**
@@ -217,9 +216,9 @@ Haszno Score: **74**/100
 
 ## Neural Concept (1)
 
-Haszno Score: **68**/100
+Haszno Score: **63**/100
 
-- [Lead Product Quality Engineer &amp; Test Automation](https://haszno.com/hu/allasok/kulso/634238) – Lausanne, Vaud, Switzerland · **68**
+- [Lead Product Quality Engineer &amp; Test Automation](https://haszno.com/hu/allasok/kulso/634238) – Lausanne, Vaud, Switzerland · **63**
 
 ## OTTO'S AG (1)
 

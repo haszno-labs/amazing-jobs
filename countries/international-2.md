@@ -1,6 +1,6 @@
 # International, several countries or worldwide – Nemzetközi, több országban vagy világszerte
 
-4,936 open jobs · 1,576 companies · Haszno Score 73/100 · 🆕 21 new in 24 h
+4,932 open jobs · 1,575 companies · Haszno Score 73/100 · 🆕 18 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -10,7 +10,7 @@
 
 Haszno Score: **79**/100
 
-- [Supply Chain Manager](https://haszno.com/hu/allasok/kulso/833600) – remote · **85** · 🆕
+- [Supply Chain Manager](https://haszno.com/hu/allasok/kulso/833600) – remote · **85**
 - [Growth Marketing Manager, AI Inference](https://haszno.com/hu/allasok/kulso/829275) – remote · **85** · 🆕
 - [Senior Software Engineer in Hardware Infrastructure Observability](https://haszno.com/hu/allasok/kulso/825425) – remote · **85**
 - [Software Engineer in Network Infrastructure](https://haszno.com/hu/allasok/kulso/824822) – remote · **85**
@@ -1516,7 +1516,7 @@ Haszno Score: **82**/100
 
 Haszno Score: **74**/100
 
-- [Engagement Manager - Marketing Consulting](https://haszno.com/hu/allasok/kulso/828031) – remote · **74** · 🆕
+- [Engagement Manager - Marketing Consulting](https://haszno.com/hu/allasok/kulso/828031) – remote · **74**
 
 ## Recall Labs (1)
 
@@ -2115,9 +2115,9 @@ Haszno Score: **79**/100
 
 ## Scarpel Telecom (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [SMS Routing Specialist / Telecom Traffic Analyst](https://haszno.com/hu/allasok/kulso/225547) – remote · **69**
+- [SMS Routing Specialist / Telecom Traffic Analyst](https://haszno.com/hu/allasok/kulso/225547) – remote · **64**
 
 ## SCHOBELI GRUPPE SE (2)
 
@@ -2767,7 +2767,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **75**/100
 
-- [Enterprise Account Executive](https://haszno.com/hu/allasok/kulso/833306) – Germany, United Kingdom · remote · **75** · 🆕
+- [Enterprise Account Executive](https://haszno.com/hu/allasok/kulso/833306) – Germany, United Kingdom · remote · **75**
 
 ## Stape (1)
 
@@ -2822,9 +2822,9 @@ Haszno Score: **68**/100
 
 ## Stereoking (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Remote Customer Service](https://haszno.com/hu/allasok/kulso/423476) – remote · **70**
+- [Remote Customer Service](https://haszno.com/hu/allasok/kulso/423476) – remote · **65**
 
 ## Stillfront (1)
 
@@ -2932,7 +2932,7 @@ Haszno Score: **81**/100
 - [Product Manager - Postgres](https://haszno.com/hu/allasok/kulso/569853) – Remote, Global · **86**
 - [Senior Contracts Manager](https://haszno.com/hu/allasok/kulso/569852) – Remote, Global · **80**
 - [Account Executive (ASEAN)](https://haszno.com/hu/allasok/kulso/569851) – Remote, Global · **86**
-- [Product Manager - Spark](https://haszno.com/hu/allasok/kulso/569850) – Remote, Global · **81**
+- [Product Manager - Spark](https://haszno.com/hu/allasok/kulso/569850) – Remote, Global · **76**
 - [Product Manager - Administration &amp; Governance](https://haszno.com/hu/allasok/kulso/569849) – Remote, Global · **76**
 - [Software Engineer - AI Tooling Infrastructure](https://haszno.com/hu/allasok/kulso/569848) – Remote, Global · **74**
 - [Engineering Productivity Engineer](https://haszno.com/hu/allasok/kulso/569847) – Remote, Global · **82**
@@ -2945,14 +2945,13 @@ Haszno Score: **81**/100
 - [Product Lead - Infrastructure](https://haszno.com/hu/allasok/kulso/516592) – remote · **70**
 - [Platform Engineer - Compute](https://haszno.com/hu/allasok/kulso/499925) – remote · **68**
 
-## Super Dispatch (4)
+## Super Dispatch (3)
 
-Haszno Score: **77**/100
+Haszno Score: **80**/100
 
 - [Senior Product Designer](https://haszno.com/hu/allasok/kulso/843552) – Europe · remote · **80**
 - [Senior Product Designer](https://haszno.com/hu/allasok/kulso/838717) – remote · **80** · 🆕
 - [Product Manager](https://haszno.com/hu/allasok/kulso/536624) – remote · **80**
-- [Product Manager](https://haszno.com/hu/allasok/kulso/535035) – Europe · remote · **67**
 
 ## Superside (5)
 
@@ -3915,12 +3914,12 @@ Haszno Score: **71**/100
 
 ## Twilio (7)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [Sales Development Representative 2](https://haszno.com/hu/allasok/kulso/795313) – Ireland, United Kingdom · remote · **82**
-- [Director, Supplier Relations APAC](https://haszno.com/hu/allasok/kulso/706492) – Australia, Japan · remote · **75**
-- [New Business Account Executive (Benelux)](https://haszno.com/hu/allasok/kulso/706248) – Ireland, Spain, United Kingdom · remote · **80**
-- [New Business Account Executive (French speaker)](https://haszno.com/hu/allasok/kulso/706247) – Ireland, Spain, United Kingdom · remote · **80**
+- [Director, Supplier Relations APAC](https://haszno.com/hu/allasok/kulso/706492) – Australia, Japan · remote · **73**
+- [New Business Account Executive (Benelux)](https://haszno.com/hu/allasok/kulso/706248) – Ireland, Spain, United Kingdom · remote · **78**
+- [New Business Account Executive (French speaker)](https://haszno.com/hu/allasok/kulso/706247) – Ireland, Spain, United Kingdom · remote · **78**
 - [New Business Account Executive (Hebrew speaker)](https://haszno.com/hu/allasok/kulso/706239) – Ireland, Spain, United Kingdom · remote · **80**
 - [Presales Engineer (German speaker)](https://haszno.com/hu/allasok/kulso/706237) – Ireland, Spain, United Kingdom · remote · **80**
 - [Strategic Account Executive](https://haszno.com/hu/allasok/kulso/537318) – Ireland, Spain, United Kingdom · remote · **75**

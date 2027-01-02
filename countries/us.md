@@ -1,12 +1,12 @@
 # United States – Egyesült Államok
 
-10,956 open jobs · 7,791 companies · Haszno Score 71/100 · 🆕 544 new in 24 h
+10,956 open jobs · 7,791 companies · Haszno Score 71/100 · 🆕 509 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **#–D** · [D–K](us-2.md) · [K–R](us-3.md) · [R–Y](us-4.md) · [Y–Z](us-5.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (544)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (509)
 
 - [Remote Certified Health Coach (1099)](https://haszno.com/hu/allasok/kulso/840470) – Berry Street – United States · **70** · 🆕
 - [People Business Partner](https://haszno.com/hu/allasok/kulso/840469) – Surge AI – United States · **73** · 🆕
@@ -48,7 +48,7 @@
 - [Loan Servicing Specialist - Remote](https://haszno.com/hu/allasok/kulso/840526) – Knock – United States · **70** · 🆕
 - [Flight Software Systems Engineer](https://haszno.com/hu/allasok/kulso/840530) – MORI Associates – United States · **70** · 🆕
 - [Marketing Operations Specialist](https://haszno.com/hu/allasok/kulso/840531) – Careerswift – United States · **78** · 🆕
-- … 504 more, marked 🆕 in the company list (all parts)
+- … 469 more, marked 🆕 in the company list (all parts)
 
 ## 1M LLC (1)
 
@@ -3999,8 +3999,8 @@ Haszno Score: **75**/100
 
 Haszno Score: **73**/100
 
-- [Website Master](https://haszno.com/hu/allasok/kulso/827324) – United States · **73** · 🆕
-- [Marketing Department](https://haszno.com/hu/allasok/kulso/827305) – United States · **73** · 🆕
+- [Website Master](https://haszno.com/hu/allasok/kulso/827324) – United States · **73**
+- [Marketing Department](https://haszno.com/hu/allasok/kulso/827305) – United States · **73**
 
 ## Bata Brothers, LLC (1)
 
@@ -8273,8 +8273,8 @@ Haszno Score: **75**/100
 - [Supervisor, Coding Analytics](https://haszno.com/hu/allasok/kulso/840613) – United States · **77** · 🆕
 - [Care Management Support Coordinator II](https://haszno.com/hu/allasok/kulso/831835) – United States · **77** · 🆕
 - [Data Analyst III](https://haszno.com/hu/allasok/kulso/831762) – United States · **77** · 🆕
-- [Manager, Vendor Management](https://haszno.com/hu/allasok/kulso/827309) – United States · **77** · 🆕
-- [Director, Reporting and Analytics](https://haszno.com/hu/allasok/kulso/827288) – United States · **77** · 🆕
+- [Manager, Vendor Management](https://haszno.com/hu/allasok/kulso/827309) – United States · **77**
+- [Director, Reporting and Analytics](https://haszno.com/hu/allasok/kulso/827288) – United States · **77**
 - [Finance Analyst IV](https://haszno.com/hu/allasok/kulso/798399) – United States · **77**
 - [Business Technical Analyst](https://haszno.com/hu/allasok/kulso/793663) – United States · **77**
 - [Senior Director, Specialty Distribution](https://haszno.com/hu/allasok/kulso/793633) – United States · **77**
@@ -9728,10 +9728,10 @@ Haszno Score: **63**/100
 
 ## Codal (2)
 
-Haszno Score: **69**/100
+Haszno Score: **67**/100
 
 - [Conversion Rate Optimization Strategist](https://haszno.com/hu/allasok/kulso/694247) – Chicago, IL · **69**
-- [Account Executive - Digital Transformation](https://haszno.com/hu/allasok/kulso/634235) – Chicago, IL · **69**
+- [Account Executive - Digital Transformation](https://haszno.com/hu/allasok/kulso/634235) – Chicago, IL · **64**
 
 ## Code for America (1)
 
@@ -10866,18 +10866,18 @@ Haszno Score: **79**/100
 
 Haszno Score: **75**/100
 
-- [Senior Financial Analyst](https://haszno.com/hu/allasok/kulso/827301) – United States · **75** · 🆕
-- [Financial Analyst](https://haszno.com/hu/allasok/kulso/827299) – United States · **75** · 🆕
-- [Analytics Engineer](https://haszno.com/hu/allasok/kulso/827298) – United States · **75** · 🆕
-- [Senior Supply Chain Manager - Demand Planning](https://haszno.com/hu/allasok/kulso/827296) – United States · **75** · 🆕
-- [Compliance Coordinator](https://haszno.com/hu/allasok/kulso/827293) – United States · **75** · 🆕
-- [Fixed Assets Coordinator](https://haszno.com/hu/allasok/kulso/827290) – United States · **75** · 🆕
-- [Intermediate Salesforce Administrator](https://haszno.com/hu/allasok/kulso/827289) – United States · **75** · 🆕
-- [Retail Operations Coordinator](https://haszno.com/hu/allasok/kulso/827287) – United States · **75** · 🆕
-- [Food Cost Analyst](https://haszno.com/hu/allasok/kulso/827286) – United States · **75** · 🆕
-- [Director Strategic Sourcing- Proteins](https://haszno.com/hu/allasok/kulso/827285) – United States · **75** · 🆕
-- [Merchandise Planner](https://haszno.com/hu/allasok/kulso/827284) – United States · **75** · 🆕
-- [Logistics Analyst](https://haszno.com/hu/allasok/kulso/827283) – United States · **75** · 🆕
+- [Senior Financial Analyst](https://haszno.com/hu/allasok/kulso/827301) – United States · **75**
+- [Financial Analyst](https://haszno.com/hu/allasok/kulso/827299) – United States · **75**
+- [Analytics Engineer](https://haszno.com/hu/allasok/kulso/827298) – United States · **75**
+- [Senior Supply Chain Manager - Demand Planning](https://haszno.com/hu/allasok/kulso/827296) – United States · **75**
+- [Compliance Coordinator](https://haszno.com/hu/allasok/kulso/827293) – United States · **75**
+- [Fixed Assets Coordinator](https://haszno.com/hu/allasok/kulso/827290) – United States · **75**
+- [Intermediate Salesforce Administrator](https://haszno.com/hu/allasok/kulso/827289) – United States · **75**
+- [Retail Operations Coordinator](https://haszno.com/hu/allasok/kulso/827287) – United States · **75**
+- [Food Cost Analyst](https://haszno.com/hu/allasok/kulso/827286) – United States · **75**
+- [Director Strategic Sourcing- Proteins](https://haszno.com/hu/allasok/kulso/827285) – United States · **75**
+- [Merchandise Planner](https://haszno.com/hu/allasok/kulso/827284) – United States · **75**
+- [Logistics Analyst](https://haszno.com/hu/allasok/kulso/827283) – United States · **75**
 - [Employee Relations Business Partner](https://haszno.com/hu/allasok/kulso/827282) – United States · **75** · 🆕
 
 ## Craddock Farms (1)
@@ -11113,7 +11113,7 @@ Haszno Score: **72**/100
 Haszno Score: **73**/100
 
 - [Manager, Network Engineering - Transport](https://haszno.com/hu/allasok/kulso/836266) – United States · **77** · 🆕
-- [Analyst I, Falcon Complete](https://haszno.com/hu/allasok/kulso/827297) – United States · **77** · 🆕
+- [Analyst I, Falcon Complete](https://haszno.com/hu/allasok/kulso/827297) – United States · **77**
 - [Principal AI Engineer, AI Systems](https://haszno.com/hu/allasok/kulso/813058) – United States · **77**
 - [Forward Deployed Sales Engineer, Corporate - AI](https://haszno.com/hu/allasok/kulso/802543) – United States · **77**
 - [Sr. Data Governance Product Manager](https://haszno.com/hu/allasok/kulso/767329) – United States · **72**
@@ -11834,7 +11834,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **70**/100
 
-- [Outside Sales Executive](https://haszno.com/hu/allasok/kulso/827291) – United States · **70** · 🆕
+- [Outside Sales Executive](https://haszno.com/hu/allasok/kulso/827291) – United States · **70**
 
 ## DataSpring (1)
 
@@ -12120,3 +12120,18 @@ Haszno Score: **72**/100
 Haszno Score: **70**/100
 
 - [Senior Manager, Clinical Data Management](https://haszno.com/hu/allasok/kulso/783697) – United States · **70**
+
+## DecisionPoint Corporation (10)
+
+Haszno Score: **74**/100
+
+- [Senior Records Information Management (RIM) Specialist](https://haszno.com/hu/allasok/kulso/840606) – United States · **75** · 🆕
+- [AI/ML Engineer](https://haszno.com/hu/allasok/kulso/836237) – United States · **75** · 🆕
+- [Technical SEO Specialist](https://haszno.com/hu/allasok/kulso/831783) – United States · **75** · 🆕
+- [Senior SEO Specialist](https://haszno.com/hu/allasok/kulso/831746) – United States · **75** · 🆕
+- [Knowledge Base Manager](https://haszno.com/hu/allasok/kulso/827414) – United States · **75**
+- [Vulnerability Management Analyst](https://haszno.com/hu/allasok/kulso/827385) – United States · **75**
+- [Senior Security Engineer](https://haszno.com/hu/allasok/kulso/827377) – United States · **75**
+- [Tier 2 Customer Support Specialist](https://haszno.com/hu/allasok/kulso/822554) – United States · **75**
+- [Network Engineer (Journeyman)](https://haszno.com/hu/allasok/kulso/747692) – United States · **70**
+- [Active Directory / Identity Engineer (Senior)](https://haszno.com/hu/allasok/kulso/747691) – United States · **70**

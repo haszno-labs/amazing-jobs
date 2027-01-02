@@ -1,6 +1,6 @@
 # Košice · Slovakia – Szlovákia
 
-539 open jobs · 261 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+535 open jobs · 261 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -412,9 +412,9 @@ Haszno Score: **66**/100
 
 - [Zubná asistentka/sestra](https://haszno.com/hu/allasok/kulso/588317) – Košice · **66**
 
-## Deutsche Telekom Services Europe Slovakia s.r.o. (17)
+## Deutsche Telekom Services Europe Slovakia s.r.o. (15)
 
-Haszno Score: **81**/100
+Haszno Score: **82**/100
 
 - [Process and Quality Manager with German](https://haszno.com/hu/allasok/kulso/843588) – Košice · **88** · 🆕
 - [Team Lead and Domain Expert for Credit &amp; Collection](https://haszno.com/hu/allasok/kulso/843586) – Košice · **86** · 🆕
@@ -423,8 +423,6 @@ Haszno Score: **81**/100
 - [Senior IT solution designer](https://haszno.com/hu/allasok/kulso/791217) – Košice · **86**
 - [Brigáda pre študentov /tky VŠ s maďarským jazykom](https://haszno.com/hu/allasok/kulso/753859) – Košice · **77**
 - [Data Analyst for Payment &amp; Collections area](https://haszno.com/hu/allasok/kulso/587057) – Košice · **84**
-- [Process and Quality Manager with German](https://haszno.com/hu/allasok/kulso/545601) – Košice · **79**
-- [Team Lead and Domain Expert for Credit &amp; Collection](https://haszno.com/hu/allasok/kulso/545600) – Košice · **77**
 - [AI SERVICES - Principal Python Engineer for Agentic AI /KE/](https://haszno.com/hu/allasok/kulso/545212) – Košice · **81**
 - [Brigáda pre študentov /tky VŠ - Účtovník/čka s maďarským jazykom](https://haszno.com/hu/allasok/kulso/545065) – Košice · **72**
 - [AI SERVICES-Senior Software Engineer AI applications - KE](https://haszno.com/hu/allasok/kulso/545054) – Košice · **81**
@@ -992,13 +990,12 @@ Haszno Score: **68**/100
 - [Vedúci referent skladu](https://haszno.com/hu/allasok/kulso/633644) – Košice · **74**
 - [Dispečer / dispečerka vlakovej a cestnej prevádzky](https://haszno.com/hu/allasok/kulso/595010) – Košice · **62**
 
-## localhost s.r.o. (4)
+## localhost s.r.o. (3)
 
-Haszno Score: **75**/100
+Haszno Score: **76**/100
 
 - [Application Security Engineer](https://haszno.com/hu/allasok/kulso/592614) – Košice · **76**
 - [Front Desk &amp; Office Assistant](https://haszno.com/hu/allasok/kulso/579007) – Košice · **81**
-- [Senior QA Engineer - Slovakia](https://haszno.com/hu/allasok/kulso/545234) – Košice · **69**
 - [Data Platform Support Engineer](https://haszno.com/hu/allasok/kulso/544644) – Košice · **72**
 
 ## LONGLEGS s. r. o. (1)
@@ -1016,12 +1013,11 @@ Haszno Score: **73**/100
 - [Vedúci Zmeny (m/ž) \| SINSAY\| LABOREC \| TPP](https://haszno.com/hu/allasok/kulso/588267) – Košice · **72**
 - [Asistent Predaja (m/ž) \| SINSAY \| LABOREC \| TPP na polovičný úväzok](https://haszno.com/hu/allasok/kulso/585505) – Košice · **77**
 
-## Lugera &amp; Maklér spol.s r.o. (2)
+## Lugera &amp; Maklér spol.s r.o. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **78**/100
 
 - [Recruiter / Špecialista výberu pre metropolu východu](https://haszno.com/hu/allasok/kulso/843591) – Košice · **78** · 🆕
-- [Recruiter / Špecialista výberu pre metropolu východu](https://haszno.com/hu/allasok/kulso/543936) – Košice · **69**
 
 ## LUTO Group SK, s.r.o. (4)
 

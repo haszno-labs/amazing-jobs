@@ -1,16 +1,14 @@
 # Japan – Japán
 
-53 open jobs · 31 companies · Haszno Score 76/100 · 🆕 5 new in 24 h
+53 open jobs · 31 companies · Haszno Score 76/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Technical Product Manager - AI Investing](https://haszno.com/hu/allasok/kulso/840471) – Bjak – Japan · **80** · 🆕
 - [Technical Product Manager - AI Neobank](https://haszno.com/hu/allasok/kulso/840507) – Bjak – Japan · **80** · 🆕
 - [Account Manager, Japan](https://haszno.com/hu/allasok/kulso/833598) – StackAdapt – Japan · remote · **78** · 🆕
-- [Principal Solutions Architect, Japan](https://haszno.com/hu/allasok/kulso/833601) – Nebius – Japan · remote · **83** · 🆕
-- [Payroll Specialist (Japan)](https://haszno.com/hu/allasok/kulso/827317) – GoGlobal – Japan · **70** · 🆕
 
 ## Acquia, Inc. (1)
 
@@ -74,11 +72,11 @@ Haszno Score: **79**/100
 
 ## Celebal Technologies (3)
 
-Haszno Score: **79**/100
+Haszno Score: **77**/100
 
 - [Bilingual Project Analyst (Japanese / English)](https://haszno.com/hu/allasok/kulso/794292) – Tokyo, Japan · **80**
 - [Project Manager / Business Analyst](https://haszno.com/hu/allasok/kulso/787079) – Tokyo, Japan · **76**
-- [Bilingual Project Coordinator](https://haszno.com/hu/allasok/kulso/773662) – Tokyo, Japan · **80**
+- [Bilingual Project Coordinator](https://haszno.com/hu/allasok/kulso/773662) – Tokyo, Japan · **75**
 
 ## Chaos (1)
 
@@ -140,7 +138,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **70**/100
 
-- [Payroll Specialist (Japan)](https://haszno.com/hu/allasok/kulso/827317) – Japan · **70** · 🆕
+- [Payroll Specialist (Japan)](https://haszno.com/hu/allasok/kulso/827317) – Japan · **70**
 
 ## Grafana Labs (1)
 
@@ -169,7 +167,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **83**/100
 
-- [Principal Solutions Architect, Japan](https://haszno.com/hu/allasok/kulso/833601) – Japan · remote · **83** · 🆕
+- [Principal Solutions Architect, Japan](https://haszno.com/hu/allasok/kulso/833601) – Japan · remote · **83**
 
 ## Rakuten (1)
 
@@ -185,9 +183,9 @@ Haszno Score: **78**/100
 
 ## Twilio (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [New Business Account Executive](https://haszno.com/hu/allasok/kulso/706491) – Japan · remote · **75**
+- [New Business Account Executive](https://haszno.com/hu/allasok/kulso/706491) – Japan · remote · **73**
 
 ## UpGuard (1)
 

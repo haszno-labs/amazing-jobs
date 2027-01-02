@@ -1,10 +1,10 @@
 # India
 
-342 open jobs · 231 companies · Haszno Score 72/100 · 🆕 26 new in 24 h
+342 open jobs · 231 companies · Haszno Score 72/100 · 🆕 25 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (26)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (25)
 
 - [Contract Analyst II](https://haszno.com/hu/allasok/kulso/840468) – Fortrea – India · **80** · 🆕
 - [Audit Professionals\: Paid Review of Financial Controls](https://haszno.com/hu/allasok/kulso/840472) – Terac – India · **77** · 🆕
@@ -31,7 +31,6 @@
 - [Senior Full-Stack Engineer - 3-Months Contract](https://haszno.com/hu/allasok/kulso/831907) – COGNNA – India · **73** · 🆕
 - [Sales Operations Specialist](https://haszno.com/hu/allasok/kulso/831941) – HSP Group – India · **80** · 🆕
 - [Account Executive - Commercial Sales](https://haszno.com/hu/allasok/kulso/831942) – BrowserStack – India · **77** · 🆕
-- [Manager- Demand Generation](https://haszno.com/hu/allasok/kulso/827306) – BrowserStack – India · **77** · 🆕
 
 ## A10 Networks (2)
 
@@ -206,7 +205,7 @@ Haszno Score: **75**/100
 Haszno Score: **74**/100
 
 - [Account Executive - Commercial Sales](https://haszno.com/hu/allasok/kulso/831942) – India · **77** · 🆕
-- [Manager- Demand Generation](https://haszno.com/hu/allasok/kulso/827306) – India · **77** · 🆕
+- [Manager- Demand Generation](https://haszno.com/hu/allasok/kulso/827306) – India · **77**
 - [Senior Account Executive - Inbound Sales](https://haszno.com/hu/allasok/kulso/812910) – India · **77**
 - [TA Consultant](https://haszno.com/hu/allasok/kulso/757692) – India · **72**
 - [Lead- Growth](https://haszno.com/hu/allasok/kulso/680030) – India · **70**
@@ -293,9 +292,9 @@ Haszno Score: **78**/100
 
 ## Codal (1)
 
-Haszno Score: **74**/100
+Haszno Score: **69**/100
 
-- [Senior Software Engineer - Python](https://haszno.com/hu/allasok/kulso/619570) – Ahmedabad, Gujarat, India · **74**
+- [Senior Software Engineer - Python](https://haszno.com/hu/allasok/kulso/619570) – Ahmedabad, Gujarat, India · **69**
 
 ## Codknox (1)
 
@@ -404,9 +403,9 @@ Haszno Score: **77**/100
 
 ## Datacolor (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [JDE Technical Developer](https://haszno.com/hu/allasok/kulso/619579) – Mumbai, Maharashtra, India · remote · **71**
+- [JDE Technical Developer](https://haszno.com/hu/allasok/kulso/619579) – Mumbai, Maharashtra, India · remote · **66**
 
 ## Datamark, Inc. (1)
 
@@ -525,7 +524,7 @@ Haszno Score: **75**/100
 Haszno Score: **68**/100
 
 - [Cat Modeler](https://haszno.com/hu/allasok/kulso/781548) – Gurugram, Haryana, India · **71**
-- [Associate - Business Analyst-Application Development-Backend Development](https://haszno.com/hu/allasok/kulso/773653) – Noida, Uttar Pradesh, India · **74**
+- [Associate - Business Analyst-Application Development-Backend Development](https://haszno.com/hu/allasok/kulso/773653) – Noida, Uttar Pradesh, India · **69**
 - [4400294-Executives](https://haszno.com/hu/allasok/kulso/760807) – Pune Division, Maharashtra, India · **63**
 - [Java Full Stack Developer](https://haszno.com/hu/allasok/kulso/760802) – Bengaluru, Karnataka, India · **62**
 - [Assistant Manager](https://haszno.com/hu/allasok/kulso/757694) – India · **70**
@@ -622,11 +621,11 @@ Haszno Score: **65**/100
 
 ## Globex Digital (3)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
 - [Application Support Engineer - GXP, APP Support, IT Application Support Engineer](https://haszno.com/hu/allasok/kulso/787074) – Deori, Madhya Pradesh, India · **72**
 - [Application Support Engineer - GXP, APP Support, IT Application Support Engineer](https://haszno.com/hu/allasok/kulso/781556) – Hyderabad, Telangana, India · **72**
-- [Application Support Analyst - GXP](https://haszno.com/hu/allasok/kulso/773659) – Hyderabad, Telangana, India · **72**
+- [Application Support Analyst - GXP](https://haszno.com/hu/allasok/kulso/773659) – Hyderabad, Telangana, India · **67**
 
 ## GP Strategies Corporation (1)
 

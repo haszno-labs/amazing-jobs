@@ -1,6 +1,6 @@
 # Senica · Slovakia – Szlovákia
 
-41 open jobs · 23 companies · Haszno Score 74/100
+40 open jobs · 22 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -33,12 +33,6 @@ Haszno Score: **72**/100
 Haszno Score: **72**/100
 
 - [Čašník/Čašníčka- Krupiér/Krupiérka](https://haszno.com/hu/allasok/kulso/590299) – Senica · **72**
-
-## ČSOB Finančná skupina (1)
-
-Haszno Score: **63**/100
-
-- [Klientsky pracovník pre Poštovú banku - Senica (M/Ž)](https://haszno.com/hu/allasok/kulso/578986) – Senica · **63**
 
 ## Di Pietro Trans Slovakia, s.r.o. (1)
 

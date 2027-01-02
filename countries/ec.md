@@ -1,6 +1,6 @@
 # Ecuador
 
-9 open jobs · 6 companies · Haszno Score 74/100
+9 open jobs · 6 companies · Haszno Score 73/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -18,9 +18,9 @@ Haszno Score: **76**/100
 
 ## Canonical (1)
 
-Haszno Score: **74**/100
+Haszno Score: **69**/100
 
-- [IBM Global Alliance Director](https://haszno.com/hu/allasok/kulso/634244) – Quito, Pichincha, Ecuador · remote · **74**
+- [IBM Global Alliance Director](https://haszno.com/hu/allasok/kulso/634244) – Quito, Pichincha, Ecuador · remote · **69**
 
 ## Falcon Funded (1)
 

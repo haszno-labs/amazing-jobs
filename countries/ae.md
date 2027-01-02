@@ -19,9 +19,9 @@ Haszno Score: **70**/100
 
 ## AE Studio (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Forward Deployed Engineer - Curveglass](https://haszno.com/hu/allasok/kulso/706495) – United Arab Emirates · remote · **75**
+- [Forward Deployed Engineer - Curveglass](https://haszno.com/hu/allasok/kulso/706495) – United Arab Emirates · remote · **73**
 
 ## Bain &amp; Company (1)
 

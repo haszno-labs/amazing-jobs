@@ -1,6 +1,6 @@
 # Administration – Adminisztráció · Slovakia – Szlovákia
 
-566 open jobs · 427 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+564 open jobs · 427 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1116,12 +1116,11 @@ Haszno Score: **69**/100
 
 - [Asistent/ka produkcie dabingu](https://haszno.com/hu/allasok/kulso/565169) – Antolská 4, Petržalka · **69**
 
-## Kaufland Slovenská republika v.o.s. (2)
+## Kaufland Slovenská republika v.o.s. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **78**/100
 
 - [Recruitment asistent na polovičný úväzok - doba určitá (m/ž)](https://haszno.com/hu/allasok/kulso/636608) – Bratislava · **78**
-- [Asistent na odd. Kontroly kvality (m/ž)](https://haszno.com/hu/allasok/kulso/545395) – Bratislava · **61**
 
 ## KLIMAVEX a.s. (1)
 
@@ -1258,13 +1257,12 @@ Haszno Score: **79**/100
 - [Asistent Predaja (m/ž) \| SINSAY \| EPERIA \| TPP na skrátený úväzok](https://haszno.com/hu/allasok/kulso/576637) – Prešov · **81**
 - [Asistent Predaja (m/ž) \| MOHITO \| CITY ARENA \| TPP na polovičný úväzok](https://haszno.com/hu/allasok/kulso/566018) – Trnava · **81**
 
-## Lugera &amp; Maklér spol.s r.o. (4)
+## Lugera &amp; Maklér spol.s r.o. (3)
 
 Haszno Score: **70**/100
 
 - [Recruiter / Špecialista výberu pre metropolu východu](https://haszno.com/hu/allasok/kulso/843591) – Košice · **78** · 🆕
 - [Recruiter / Recruiterka](https://haszno.com/hu/allasok/kulso/544402) – Trenčiansky kraj · **62**
-- [Recruiter / Špecialista výberu pre metropolu východu](https://haszno.com/hu/allasok/kulso/543936) – Košice · **69**
 - [HR manažér/ka](https://haszno.com/hu/allasok/kulso/543300) – Banskobystrický kraj · **71**
 
 ## M Concept s. r. o. (1)

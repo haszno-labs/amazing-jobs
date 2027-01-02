@@ -1,6 +1,6 @@
 # Greece – Görögország
 
-28 open jobs · 18 companies · Haszno Score 73/100
+28 open jobs · 18 companies · Haszno Score 72/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -24,9 +24,9 @@ Haszno Score: **66**/100
 
 ## Capture One (2)
 
-Haszno Score: **72**/100
+Haszno Score: **69**/100
 
-- [Software Developer, Data &amp; Integrations](https://haszno.com/hu/allasok/kulso/773660) – Athens, Attiki, Greece · **74**
+- [Software Developer, Data &amp; Integrations](https://haszno.com/hu/allasok/kulso/773660) – Athens, Attiki, Greece · **69**
 - [Software Engineer, Data &amp; Analytics](https://haszno.com/hu/allasok/kulso/760810) – Athens, Attiki, Greece · **69**
 
 ## Deloitte (2)

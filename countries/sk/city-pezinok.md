@@ -1,6 +1,6 @@
 # Pezinok · Slovakia – Szlovákia
 
-50 open jobs · 35 companies · Haszno Score 73/100
+49 open jobs · 34 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -45,12 +45,6 @@ Haszno Score: **79**/100
 - [Technik/Technička údržby výrobných liniek](https://haszno.com/hu/allasok/kulso/585397) – Drevárska 23/1649, Pezinok · **79**
 - [Logistic Teamleader - Máte logistiku v krvi? Pridajte sa k nám!](https://haszno.com/hu/allasok/kulso/582291) – Drevárska 23/1649, Pezinok · **79**
 - [Hľadáme šikovného skladníka/skladníčku s VZV! Pridajte sa k nám!](https://haszno.com/hu/allasok/kulso/574604) – Pezinok · **79**
-
-## ČSOB Finančná skupina (1)
-
-Haszno Score: **63**/100
-
-- [Klientsky pracovník pre Poštovú banku - Pezinok (M/Ž)](https://haszno.com/hu/allasok/kulso/578989) – Pezinok · **63**
 
 ## Family Dental Care s.r.o. (1)
 

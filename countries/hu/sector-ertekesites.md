@@ -1,6 +1,6 @@
 # Sales – Értékesítés · Hungary – Magyarország
 
-452 open jobs · 258 companies · Haszno Score 77/100 · 🆕 23 new in 24 h
+450 open jobs · 257 companies · Haszno Score 77/100 · 🆕 23 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -94,12 +94,6 @@ Haszno Score: **81**/100
 - [Bolti eladó (Szolnok)](https://haszno.com/hu/allasok/kulso/761020) – Szolnok · **84**
 - [Bolti eladó (Kiskunhalas)](https://haszno.com/hu/allasok/kulso/635319) – Kiskunhalas · **77**
 - [Bolti eladó (Szentes)](https://haszno.com/hu/allasok/kulso/635317) – Szentes · **77**
-
-## Alfa Laval (1)
-
-Haszno Score: **69**/100
-
-- [E-Commerce &amp; Digital Marketing Specialist](https://haszno.com/hu/allasok/kulso/633716) – Budapest · **69**
 
 ## Alfleth Magyarország Kft. (1)
 
@@ -478,12 +472,12 @@ Haszno Score: **75**/100
 
 ## Ebury (4)
 
-Haszno Score: **84**/100
+Haszno Score: **82**/100
 
 - [Senior FX Sales Specialist](https://haszno.com/hu/allasok/kulso/667056) – Budapest · **89**
 - [FX Sales Associate](https://haszno.com/hu/allasok/kulso/667054) – Budapest · **91**
-- [Senior FX Sales Executive](https://haszno.com/hu/allasok/kulso/530287) – Budapest · **77**
-- [FX Sales Associate](https://haszno.com/hu/allasok/kulso/530285) – Budapest · **79**
+- [Senior FX Sales Executive](https://haszno.com/hu/allasok/kulso/530287) – Budapest · **72**
+- [FX Sales Associate](https://haszno.com/hu/allasok/kulso/530285) – Budapest · **74**
 
 ## Ecofamily (1)
 
@@ -1054,16 +1048,15 @@ Haszno Score: **73**/100
 
 - [Üzletvezető helyettes](https://haszno.com/hu/allasok/kulso/546292) – Szekszárd · **73**
 
-## Mind-Diák Iskolaszövetkezet (13)
+## Mind-Diák Iskolaszövetkezet (12)
 
-Haszno Score: **76**/100
+Haszno Score: **77**/100
 
 - [Sales Excellence Intern - Italian Speaker - diákmunka](https://haszno.com/hu/allasok/kulso/841348) – Hungary · **77** · 🆕
 - [Bútorbolti értékesítő](https://haszno.com/hu/allasok/kulso/632459) – Budapest XVIII. · **78**
 - [Bútorbolti értékesítő](https://haszno.com/hu/allasok/kulso/632458) – Budaörs · **78**
 - [Bútorbolti értékesítő](https://haszno.com/hu/allasok/kulso/605825) – Budapest XIII. · **78**
 - [Pénztáros](https://haszno.com/hu/allasok/kulso/565148) – Soroksár · **77**
-- [Host/ Hostess](https://haszno.com/hu/allasok/kulso/564008) – Budapest XVIII. · **67**
 - [Pénztáros](https://haszno.com/hu/allasok/kulso/564005) – Budapest IX. · **77**
 - [Pénztáros](https://haszno.com/hu/allasok/kulso/562050) – Eger · **77**
 - [Pénztáros](https://haszno.com/hu/allasok/kulso/562047) – Miskolc · **79**

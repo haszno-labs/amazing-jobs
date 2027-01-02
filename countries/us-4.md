@@ -1,58 +1,10 @@
 # United States – Egyesült Államok
 
-10,956 open jobs · 7,791 companies · Haszno Score 71/100 · 🆕 544 new in 24 h
+10,956 open jobs · 7,791 companies · Haszno Score 71/100 · 🆕 509 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [#–D](us.md) · [D–K](us-2.md) · [K–R](us-3.md) · **R–Y** · [Y–Z](us-5.md)
-
-## Rancho Bonita Farms, Inc. (1)
-
-Haszno Score: **73**/100
-
-- [Agricultural Workers/Drivers](https://haszno.com/hu/allasok/kulso/698773) – Santa Maria, CA · **73**
-
-## Rancho El Borrego (1)
-
-Haszno Score: **57**/100
-
-- [Agricultural Farm Worker](https://haszno.com/hu/allasok/kulso/701973) – Ladenberg, PA · **57**
-
-## Rancho El Pachito (1)
-
-Haszno Score: **62**/100
-
-- [Farm Worker](https://haszno.com/hu/allasok/kulso/700960) – Lake Hills, TX · **62**
-
-## Rancho La Valentina, LLC (1)
-
-Haszno Score: **77**/100
-
-- [Farmworkers and Laborers, Crop](https://haszno.com/hu/allasok/kulso/699610) – Avon Park, FL · **77**
-
-## Randal G. Zaunbrecher LLC (1)
-
-Haszno Score: **77**/100
-
-- [General farmworker](https://haszno.com/hu/allasok/kulso/773876) – Lake Arthur, LA · **77**
-
-## Randall Brockman (1)
-
-Haszno Score: **70**/100
-
-- [Farm Laborer](https://haszno.com/hu/allasok/kulso/703812) – Blue Ridge, TX · **70**
-
-## RANDALL M. JONES (1)
-
-Haszno Score: **64**/100
-
-- [Range sheepherder](https://haszno.com/hu/allasok/kulso/700869) – Otto, WY · **64**
-
-## Randle Foran (1)
-
-Haszno Score: **60**/100
-
-- [Agri Equipment Operator](https://haszno.com/hu/allasok/kulso/702808) – Marvell, AR · **60**
 
 ## Random Shot Farms (1)
 
@@ -571,7 +523,7 @@ Haszno Score: **66**/100
 Haszno Score: **75**/100
 
 - [Payroll Compliance Analyst I](https://haszno.com/hu/allasok/kulso/827373) – United States · **75**
-- [Payroll Analyst II](https://haszno.com/hu/allasok/kulso/827321) – United States · **75** · 🆕
+- [Payroll Analyst II](https://haszno.com/hu/allasok/kulso/827321) – United States · **75**
 
 ## Reserv (2)
 
@@ -666,7 +618,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **70**/100
 
-- [Founding Account Executive, Home Services &amp; Multi-Location](https://haszno.com/hu/allasok/kulso/827316) – United States · **70** · 🆕
+- [Founding Account Executive, Home Services &amp; Multi-Location](https://haszno.com/hu/allasok/kulso/827316) – United States · **70**
 
 ## Revolution Medicines (4)
 
@@ -2375,7 +2327,7 @@ Haszno Score: **64**/100
 Haszno Score: **78**/100
 
 - [Senior Forward Deployed Engineer](https://haszno.com/hu/allasok/kulso/827404) – United States · **78**
-- [Forward Deployed Engineer](https://haszno.com/hu/allasok/kulso/827335) – United States · **78** · 🆕
+- [Forward Deployed Engineer](https://haszno.com/hu/allasok/kulso/827335) – United States · **78**
 - [Sales Compensation Analyst (Financial Modeling &amp; Planning)](https://haszno.com/hu/allasok/kulso/783821) – United States · **78**
 
 ## S&amp;S Cattle Company, Inc. (1)
@@ -4186,7 +4138,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **72**/100
 
-- [Product Marketing Manager, Interventional Oncology (Medical Device experience re](https://haszno.com/hu/allasok/kulso/827313) – United States · **75** · 🆕
+- [Product Marketing Manager, Interventional Oncology (Medical Device experience re](https://haszno.com/hu/allasok/kulso/827313) – United States · **75**
 - [Marketing Manager - Medical Device (East Coast preferred)](https://haszno.com/hu/allasok/kulso/657421) – United States · **68**
 
 ## Site Landscape Development, LLC (1)
@@ -7173,7 +7125,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **70**/100
 
-- [Patient Account Sr Representative Remote](https://haszno.com/hu/allasok/kulso/827307) – United States · **70** · 🆕
+- [Patient Account Sr Representative Remote](https://haszno.com/hu/allasok/kulso/827307) – United States · **70**
 
 ## Tenna (2)
 
@@ -7854,13 +7806,13 @@ Haszno Score: **68**/100
 
 Haszno Score: **70**/100
 
-- [Cloud Systems Engineer - Infrastructure](https://haszno.com/hu/allasok/kulso/827331) – United States · **70** · 🆕
+- [Cloud Systems Engineer - Infrastructure](https://haszno.com/hu/allasok/kulso/827331) – United States · **70**
 
 ## ThermalWorks (1)
 
 Haszno Score: **70**/100
 
-- [Specialized Logistics Lead](https://haszno.com/hu/allasok/kulso/827294) – United States · **70** · 🆕
+- [Specialized Logistics Lead](https://haszno.com/hu/allasok/kulso/827294) – United States · **70**
 
 ## Thiele Dairy (1)
 
@@ -12656,3 +12608,27 @@ Haszno Score: **70**/100
 Haszno Score: **66**/100
 
 - [Ag Equipment Operator](https://haszno.com/hu/allasok/kulso/701288) – Collierville, TN · **66**
+
+## YANDELL CONSTRUCTION SERVICES, INC. (1)
+
+Haszno Score: **72**/100
+
+- [Construction laborers](https://haszno.com/hu/allasok/kulso/702900) – Medina, TN · **72**
+
+## Yandell Farms, LLC (1)
+
+Haszno Score: **63**/100
+
+- [Livestock Farm Worker](https://haszno.com/hu/allasok/kulso/705072) – Medina, TN · **63**
+
+## Yankee Holdings, LLC (1)
+
+Haszno Score: **81**/100
+
+- [Nursery Laborer](https://haszno.com/hu/allasok/kulso/826839) – Alexandria, LA · **81**
+
+## Yarbro Farms (1)
+
+Haszno Score: **59**/100
+
+- [Farmworkers &amp; Laborers, Crop, Nursery, Greenhouse](https://haszno.com/hu/allasok/kulso/705393) – Dukedom, TN · **59**

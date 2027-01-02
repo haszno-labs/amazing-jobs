@@ -1,16 +1,15 @@
 # China – Kína
 
-107 open jobs · 55 companies · Haszno Score 72/100 · 🆕 5 new in 24 h
+107 open jobs · 55 companies · Haszno Score 72/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [Technical Product Manager - AI Neobank](https://haszno.com/hu/allasok/kulso/840477) – Bjak – China · **80** · 🆕
 - [CEO - AI Neobank](https://haszno.com/hu/allasok/kulso/840544) – Bjak – China · **80** · 🆕
 - [District Manager](https://haszno.com/hu/allasok/kulso/836313) – AbbVie – China · **77** · 🆕
 - [Content Manager](https://haszno.com/hu/allasok/kulso/831833) – VT Markets – China · **70** · 🆕
-- [Senior MSL (Home Office, CN)](https://haszno.com/hu/allasok/kulso/827318) – Grifols – China · **73** · 🆕
 
 ## ABB (1)
 
@@ -164,10 +163,10 @@ Haszno Score: **76**/100
 
 ## ChinaNetCenter - The leading CDN &amp; IDC provider in China (2)
 
-Haszno Score: **54**/100
+Haszno Score: **52**/100
 
 - [27届校招-大模型开发工程师](https://haszno.com/hu/allasok/kulso/660436) – Xiamen, Fujian, China · **55**
-- [27届校招-后端开发工程师（C/C++/GO）](https://haszno.com/hu/allasok/kulso/634241) – Xiamen, Fujian, China · **53**
+- [27届校招-后端开发工程师（C/C++/GO）](https://haszno.com/hu/allasok/kulso/634241) – Xiamen, Fujian, China · **48**
 
 ## Coherent Corp. (1)
 
@@ -257,7 +256,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **73**/100
 
-- [Senior MSL (Home Office, CN)](https://haszno.com/hu/allasok/kulso/827318) – China · **73** · 🆕
+- [Senior MSL (Home Office, CN)](https://haszno.com/hu/allasok/kulso/827318) – China · **73**
 
 ## Kirin (1)
 

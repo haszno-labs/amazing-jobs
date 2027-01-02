@@ -1,6 +1,6 @@
 # Belgium
 
-245 open jobs · 38 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
+246 open jobs · 38 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -64,9 +64,9 @@ Haszno Score: **78**/100
 
 ## Capyx (1)
 
-Haszno Score: **60**/100
+Haszno Score: **55**/100
 
-- [Cybersecurity &amp; AI Experts (Medior, Senior, Expert)](https://haszno.com/hu/allasok/kulso/589026) – Brussels, Brussels Region, Belgium · **60**
+- [Cybersecurity &amp; AI Experts (Medior, Senior, Expert)](https://haszno.com/hu/allasok/kulso/589026) – Brussels, Brussels Region, Belgium · **55**
 
 ## Car Specialist, s. r. o. (2)
 
@@ -196,10 +196,14 @@ Haszno Score: **75**/100
 - [Internship within Electromechanics](https://haszno.com/hu/allasok/kulso/608837) – Belgia · **73**
 - [Engineering Internship for Operations Dredging Solutions](https://haszno.com/hu/allasok/kulso/552607) – Belgia · **77**
 
-## Janssen Pharmaceutica (35)
+## Janssen Pharmaceutica (36)
 
-Haszno Score: **73**/100
+Haszno Score: **74**/100
 
+- [Senior Compliance Engineer](https://haszno.com/hu/allasok/kulso/843986) – Belgia · **76**
+- [Quality Manager Drug Product Intermediates](https://haszno.com/hu/allasok/kulso/843985) – Belgia · **78**
+- [VP Quality Operations Synthetics (BE/IE)](https://haszno.com/hu/allasok/kulso/843984) – Belgia · **78**
+- [IMFT TPO Sr Analyst](https://haszno.com/hu/allasok/kulso/843983) – Belgia · **78**
 - [Senior Specialist, Quality Assurance Clinical Auditor](https://haszno.com/hu/allasok/kulso/843951) – Belgia · **78**
 - [Associate Manager Parenterals &amp; Liquids](https://haszno.com/hu/allasok/kulso/843950) – Belgia · **76**
 - [EMEA IBP RD&amp;S Lead](https://haszno.com/hu/allasok/kulso/827003) – Belgia · **78**
@@ -209,10 +213,8 @@ Haszno Score: **73**/100
 - [Self-Driving Labs Engineer - Mechanical &amp; Mechatronic…](https://haszno.com/hu/allasok/kulso/826995) – Belgia · **76**
 - [Summer Intern - Statistics &amp; Decision Sciences](https://haszno.com/hu/allasok/kulso/826994) – Belgia · remote · **76**
 - [VAS Business Process Senior Manager](https://haszno.com/hu/allasok/kulso/826993) – Belgia · **78**
-- [Quality Manager Drug Product Intermediates](https://haszno.com/hu/allasok/kulso/670661) – Belgia · **76**
 - [EM/Logistic analyst (2 Shifts)](https://haszno.com/hu/allasok/kulso/670660) – Belgia · **76**
 - [Site Aseptic and Contamination Control Lead](https://haszno.com/hu/allasok/kulso/670659) – Belgia · **74**
-- [Associate Manager Parenterals &amp; Liquids](https://haszno.com/hu/allasok/kulso/670658) – Belgia · **74**
 - [Associate Director, Clinical Development &amp; Research](https://haszno.com/hu/allasok/kulso/670657) – Belgia · **76**
 - [Analist QC Microbiologie](https://haszno.com/hu/allasok/kulso/670656) – Belgia · **69**
 - [Senior Manager, Model-Informed Design (MID) Team Lead](https://haszno.com/hu/allasok/kulso/670655) – Belgia · **76**
@@ -225,7 +227,6 @@ Haszno Score: **73**/100
 - [Technical Fellow](https://haszno.com/hu/allasok/kulso/621332) – Belgia · **71**
 - [Director, Drug Product](https://haszno.com/hu/allasok/kulso/616089) – Belgia · **68**
 - [Director, Project Management](https://haszno.com/hu/allasok/kulso/610970) – Belgia · **74**
-- [VP Quality Operations Synthetics (BE/IE)](https://haszno.com/hu/allasok/kulso/610969) – Belgia · **76**
 - [Experienced Sterilization Validation Engineer](https://haszno.com/hu/allasok/kulso/610966) – Belgia · **69**
 - [IMFT Technical Product Manager](https://haszno.com/hu/allasok/kulso/556135) – Belgia · **68**
 - [PhD Position – Molecular Interactions in Pharmaceutical…](https://haszno.com/hu/allasok/kulso/555047) – Belgia · **70**

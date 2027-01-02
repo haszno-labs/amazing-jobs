@@ -42,9 +42,9 @@ Haszno Score: **73**/100
 
 ## Budapest Fovaros Vi Kerulet Terezvarosi Polgarmesteri Hivatal (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Önkormányzati rendész (közterület-felügyelő)](https://haszno.com/hu/allasok/kulso/741016) – Budapest · **73**
+- [Önkormányzati rendész (közterület-felügyelő)](https://haszno.com/hu/allasok/kulso/741016) – Budapest · **71**
 
 ## Budapest Gyógyfürdői és Hévizei Zrt. (2)
 

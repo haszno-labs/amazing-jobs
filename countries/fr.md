@@ -1,6 +1,6 @@
 # France – Franciaország
 
-749 open jobs · 77 companies · Haszno Score 75/100 · 🆕 10 new in 24 h
+751 open jobs · 77 companies · Haszno Score 75/100 · 🆕 10 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -323,10 +323,12 @@ Haszno Score: **68**/100
 - [TEST Automatisation](https://haszno.com/hu/allasok/kulso/662141) – France · **68**
 - [Agent commercial en immobilier - H/F](https://haszno.com/hu/allasok/kulso/662103) – France · **68**
 
-## LVMH Moët Hennessy Louis Vuitton SE (271)
+## LVMH Moët Hennessy Louis Vuitton SE (273)
 
 Haszno Score: **82**/100
 
+- [STAGE – ASSISTANT(E) CHEF DE PROJET RETAIL EDUCATION TRAVEL…](https://haszno.com/hu/allasok/kulso/843990) – Franta · **86**
+- [Conseiller(e) de vente (F/H) - Angers Anjou - CDI 35H](https://haszno.com/hu/allasok/kulso/843989) – Franta · **84**
 - [STAGE JUILLET 2027 - CHEF DE PRODUIT MARKETING…](https://haszno.com/hu/allasok/kulso/843899) – Franta · **86** · 🆕
 - [STAGE - STUDIO COORDINATION ASSISTANT (F/H/X) – JANUARY 2027](https://haszno.com/hu/allasok/kulso/820640) – Franta · **86**
 - [Copie de STAGE – ASSISTANT(E) FORECAST ANALYST TRAVEL…](https://haszno.com/hu/allasok/kulso/818752) – Franta · **84**

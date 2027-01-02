@@ -471,9 +471,9 @@ Haszno Score: **77**/100
 
 ## Flex (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Analista de Desenvolvimento de Software III](https://haszno.com/hu/allasok/kulso/634242) – Sorocaba, São Paulo, Brazil · **72**
+- [Analista de Desenvolvimento de Software III](https://haszno.com/hu/allasok/kulso/634242) – Sorocaba, São Paulo, Brazil · **67**
 
 ## Founder Institute (2)
 

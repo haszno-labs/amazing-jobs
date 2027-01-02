@@ -1,10 +1,10 @@
 # Manufacturing – Gyártás · Hungary – Magyarország
 
-313 open jobs · 183 companies · Haszno Score 77/100 · 🆕 27 new in 24 h
+314 open jobs · 183 companies · Haszno Score 77/100 · 🆕 24 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (27)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (24)
 
 - [Csomagoló](https://haszno.com/hu/allasok/kulso/841331) – Trenkwalder – Hungary · **69** · 🆕
 - [Termelési technikus (FAM)](https://haszno.com/hu/allasok/kulso/841244) – Contemporary Amperex Technology Hungary Kft. Cath – Debrecen · **88** · 🆕
@@ -30,9 +30,6 @@
 - [QC labor támogató gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/841222) – Mind-Diák Iskolaszövetkezet – Hungary · **77** · 🆕
 - [Élelmiszeripari előkészítő munkatárs](https://haszno.com/hu/allasok/kulso/832643) – Profession Services – Hungary · **77** · 🆕
 - [Termelési ügyintéző](https://haszno.com/hu/allasok/kulso/832616) – Hm Arzenal Zrt. – Nyirtelek · **78** · 🆕
-- [Autófényező](https://haszno.com/hu/allasok/kulso/832566) – Motor Classic Zrt. – Tatabánya · **78** · 🆕
-- [Szereldei folyamatmérnök](https://haszno.com/hu/allasok/kulso/832618) – Trenkwalder – Mateszalka · **77** · 🆕
-- [Mintavevő (minőségellenőr)](https://haszno.com/hu/allasok/kulso/832627) – Mertcontrol Metric Kft. – Hungary · **70** · 🆕
 
 ## ABACUS MEDICINE (1)
 
@@ -748,7 +745,7 @@ Haszno Score: **86**/100
 
 Haszno Score: **70**/100
 
-- [Mintavevő (minőségellenőr)](https://haszno.com/hu/allasok/kulso/832627) – Hungary · **70** · 🆕
+- [Mintavevő (minőségellenőr)](https://haszno.com/hu/allasok/kulso/832627) – Hungary · **70**
 
 ## Mind-Diák Iskolaszövetkezet (16)
 
@@ -800,7 +797,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **78**/100
 
-- [Autófényező](https://haszno.com/hu/allasok/kulso/832566) – Tatabánya · **78** · 🆕
+- [Autófényező](https://haszno.com/hu/allasok/kulso/832566) – Tatabánya · **78**
 
 ## Multimex Kft. (1)
 
@@ -1098,7 +1095,7 @@ Haszno Score: **76**/100
 Haszno Score: **70**/100
 
 - [Csomagoló](https://haszno.com/hu/allasok/kulso/841331) – Hungary · **69** · 🆕
-- [Szereldei folyamatmérnök](https://haszno.com/hu/allasok/kulso/832618) – Mateszalka · **77** · 🆕
+- [Szereldei folyamatmérnök](https://haszno.com/hu/allasok/kulso/832618) – Mateszalka · **77**
 - [Minőségügyi mérnök](https://haszno.com/hu/allasok/kulso/832549) – Szolnok · **77** · 🆕
 - [SMT Technológus](https://haszno.com/hu/allasok/kulso/832530) – Felsotarkany · **77** · 🆕
 - [Összeszerelő](https://haszno.com/hu/allasok/kulso/781624) – Torokszentmiklos · **77**
@@ -1218,10 +1215,11 @@ Haszno Score: **91**/100
 - [Könnyű fizikai diákmunka (WHC023604)](https://haszno.com/hu/allasok/kulso/821242) – Szentgotthárd · **90**
 - [Csomagoló diákmunka (WHC024033)](https://haszno.com/hu/allasok/kulso/821234) – Göd · **90**
 
-## WHC PERSONAL KFT. (7)
+## WHC PERSONAL KFT. (8)
 
-Haszno Score: **85**/100
+Haszno Score: **86**/100
 
+- [Operátor (WHC012697)](https://haszno.com/hu/allasok/kulso/844964) – Gyöngyös · **88**
 - [Gépkezelő (WHC01300)](https://haszno.com/hu/allasok/kulso/815035) – Zalaegerszeg · **83**
 - [Minőségellenőr (WHC01484)](https://haszno.com/hu/allasok/kulso/814972) – Zalaegerszeg · **88**
 - [Összeszerelő operátor (WHC01131)](https://haszno.com/hu/allasok/kulso/813829) – Mór · **83**

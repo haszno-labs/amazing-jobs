@@ -1,6 +1,6 @@
 # Other places – Többi település · Hungary – Magyarország
 
-1,040 open jobs
+1,038 open jobs
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -60,7 +60,7 @@
 
 ## Alsoors (1)
 
-- [Műszerész (biztosítóberendezési területre)](https://haszno.com/hu/allasok/kulso/703685) – Mav Palyamukodtetesi Zrt. – Alsoors · **76**
+- [Műszerész (biztosítóberendezési területre)](https://haszno.com/hu/allasok/kulso/703685) – Mav Palyamukodtetesi Zrt. – Alsoors · **74**
 
 ## Assurances (1)
 
@@ -127,7 +127,7 @@
 
 ## Balatonfoldvar (2)
 
-- [Felszolgáló](https://haszno.com/hu/allasok/kulso/832604) – Nemzetbiztonsagi Szakszolgalat – Balatonfoldvar · **70** · 🆕
+- [Felszolgáló](https://haszno.com/hu/allasok/kulso/832604) – Nemzetbiztonsagi Szakszolgalat – Balatonfoldvar · **70**
 - [Szakképzett ápoló és szociális ápoló-gondozó munkatársak](https://haszno.com/hu/allasok/kulso/781674) – Arany Osz Nyugdijas Otthon Szolgáltató Kozhasznu Nonprofit Kft. – Balatonfoldvar · **78**
 
 ## Balatonfüred (3)
@@ -304,11 +304,10 @@
 - [German Speaking Junior Sales Order Administrator](https://haszno.com/hu/allasok/kulso/658687) – Computacenter – Budapest Metropolitan Area · **73**
 - [Sap Finance Control Consultant](https://haszno.com/hu/allasok/kulso/643068) – IcruitmenT – Budapest Metropolitan Area · **72**
 
-## Budapest V. (3)
+## Budapest V. (2)
 
 - [Jelentésszolgálati gyakornok](https://haszno.com/hu/allasok/kulso/775642) – Mind-Diák Iskolaszövetkezet – Budapest V. · **82**
 - [Titkársági asszisztens](https://haszno.com/hu/allasok/kulso/579992) – Mind-Diák Iskolaszövetkezet – Budapest V. · **80**
-- [Piackutatási és ügyfélélmény gyakornok](https://haszno.com/hu/allasok/kulso/559938) – Mind-Diák Iskolaszövetkezet – Budapest V. · **67**
 
 ## Budapest VI. (3)
 
@@ -346,7 +345,7 @@
 
 - [Értékesítési gyakornok](https://haszno.com/hu/allasok/kulso/559944) – Mind-Diák Iskolaszövetkezet – Budapest XII. · **75**
 
-## Budapest XIII. (14)
+## Budapest XIII. (13)
 
 - [Admisztrációs gyakornok](https://haszno.com/hu/allasok/kulso/638762) – Mind-Diák Iskolaszövetkezet – Budapest XIII. · **82**
 - [Bútorbolti értékesítő](https://haszno.com/hu/allasok/kulso/605825) – Mind-Diák Iskolaszövetkezet – Budapest XIII. · **78**
@@ -361,7 +360,6 @@
 - [Product Strategy Intern](https://haszno.com/hu/allasok/kulso/565142) – Mind-Diák Iskolaszövetkezet – Budapest XIII. · **81**
 - [Data Analytics Intern](https://haszno.com/hu/allasok/kulso/564010) – Mind-Diák Iskolaszövetkezet – Budapest XIII. · **81**
 - [Adminisztrátor könyvelési területen](https://haszno.com/hu/allasok/kulso/564012) – Mind-Diák Iskolaszövetkezet – Budapest XIII. · **74**
-- [Üzemeltetési koordinátor gyakornok](https://haszno.com/hu/allasok/kulso/564011) – Mind-Diák Iskolaszövetkezet – Budapest XIII. · **67**
 
 ## Budapest XIV. (4)
 
@@ -374,10 +372,9 @@
 
 - [Árufeltöltő](https://haszno.com/hu/allasok/kulso/632460) – Mind-Diák Iskolaszövetkezet – Budapest XVII. · **80**
 
-## Budapest XVIII. (2)
+## Budapest XVIII. (1)
 
 - [Bútorbolti értékesítő](https://haszno.com/hu/allasok/kulso/632459) – Mind-Diák Iskolaszövetkezet – Budapest XVIII. · **78**
-- [Host/ Hostess](https://haszno.com/hu/allasok/kulso/564008) – Mind-Diák Iskolaszövetkezet – Budapest XVIII. · **67**
 
 ## Budapest XXII. (3)
 
@@ -830,10 +827,11 @@
 
 - [ügyfélponti tanácsadó - Gyömrő](https://haszno.com/hu/allasok/kulso/450626) – K H Bank Zrt. – Gyömrő · **83**
 
-## Gyöngyös (13)
+## Gyöngyös (14)
 
 - [Bemutatótermi értékesítő - Gyöngyös](https://haszno.com/hu/allasok/kulso/832534) – Balint és Tarsai Kft. – Gyöngyös · **81** · 🆕
 - [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/832537) – Shell Hungary Kereskedelmi Zrt. – Gyöngyös · **85**
+- [Operátor (WHC012697)](https://haszno.com/hu/allasok/kulso/844964) – WHC PERSONAL KFT. – Gyöngyös · **88**
 - [Rendezvényértékesítési munkatárs](https://haszno.com/hu/allasok/kulso/781603) – Hotel Ozon Kft. – Gyöngyös · **78**
 - [Hegesztő](https://haszno.com/hu/allasok/kulso/781609) – Innomechanika Kft. – Gyöngyös · **81**
 - [Üzletvezető - Gyöngyös, Budai Nagy Antal tér 10. (8 órás munkarend)](https://haszno.com/hu/allasok/kulso/761029) – Lidl – Gyöngyös · **84**
@@ -1299,8 +1297,8 @@
 
 ## Mátészalka (6)
 
-- [Nemzetközi ellátástervező](https://haszno.com/hu/allasok/kulso/832619) – Trenkwalder – Mateszalka · **77** · 🆕
-- [Szereldei folyamatmérnök](https://haszno.com/hu/allasok/kulso/832618) – Trenkwalder – Mateszalka · **77** · 🆕
+- [Nemzetközi ellátástervező](https://haszno.com/hu/allasok/kulso/832619) – Trenkwalder – Mateszalka · **77**
+- [Szereldei folyamatmérnök](https://haszno.com/hu/allasok/kulso/832618) – Trenkwalder – Mateszalka · **77**
 - [Mezőgazdasági Értékesítő Mátészalka](https://haszno.com/hu/allasok/kulso/775552) – Royal Traktor Zrt. – Mátészalka · **88**
 - [Kiszállító](https://haszno.com/hu/allasok/kulso/585203) – Bardi Auto – Mátészalka · **77**
 - [Gépkezelő](https://haszno.com/hu/allasok/kulso/567061) – FrieslandCampina – Mátészalka · **72**
@@ -1636,7 +1634,7 @@
 
 ## Pilisjaszfalu (1)
 
-- [Iskolaigazgató-helyettes](https://haszno.com/hu/allasok/kulso/841323) – Eduforyou Szakkepzo Iskola és Technikum – Pilisjaszfalu · **78** · 🆕
+- [Iskolaigazgató-helyettes](https://haszno.com/hu/allasok/kulso/841323) – Eduforyou Szakkepzo Iskola és Technikum – Pilisjaszfalu · **78**
 
 ## Pilisvörösvár (3)
 
@@ -1786,7 +1784,7 @@
 
 ## Sopronkövesd (1)
 
-- [Biztonsági öv készítő](https://haszno.com/hu/allasok/kulso/773642) – Autoliv – Sopronkövesd · **67**
+- [Biztonsági öv készítő](https://haszno.com/hu/allasok/kulso/773642) – Autoliv – Sopronkövesd · **62**
 
 ## Soroksár (1)
 
@@ -1914,7 +1912,7 @@
 
 ## Tab (2)
 
-- [SUPERVISOR](https://haszno.com/hu/allasok/kulso/723943) – AutoZone – Tab · **72**
+- [SUPERVISOR](https://haszno.com/hu/allasok/kulso/723943) – AutoZone – Tab · **67**
 - [REPRESENTANTE VENTAS](https://haszno.com/hu/allasok/kulso/644148) – AutoZone – Tab · **57**
 
 ## Tahitotfalu (1)

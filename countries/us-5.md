@@ -1,34 +1,10 @@
 # United States – Egyesült Államok
 
-10,956 open jobs · 7,791 companies · Haszno Score 71/100 · 🆕 544 new in 24 h
+10,956 open jobs · 7,791 companies · Haszno Score 71/100 · 🆕 509 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [#–D](us.md) · [D–K](us-2.md) · [K–R](us-3.md) · [R–Y](us-4.md) · **Y–Z**
-
-## YANDELL CONSTRUCTION SERVICES, INC. (1)
-
-Haszno Score: **72**/100
-
-- [Construction laborers](https://haszno.com/hu/allasok/kulso/702900) – Medina, TN · **72**
-
-## Yandell Farms, LLC (1)
-
-Haszno Score: **63**/100
-
-- [Livestock Farm Worker](https://haszno.com/hu/allasok/kulso/705072) – Medina, TN · **63**
-
-## Yankee Holdings, LLC (1)
-
-Haszno Score: **81**/100
-
-- [Nursery Laborer](https://haszno.com/hu/allasok/kulso/826839) – Alexandria, LA · **81**
-
-## Yarbro Farms (1)
-
-Haszno Score: **59**/100
-
-- [Farmworkers &amp; Laborers, Crop, Nursery, Greenhouse](https://haszno.com/hu/allasok/kulso/705393) – Dukedom, TN · **59**
 
 ## Yard-Nique, Inc. (10)
 
@@ -356,7 +332,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **70**/100
 
-- [Account Manager](https://haszno.com/hu/allasok/kulso/827333) – United States · **70** · 🆕
+- [Account Manager](https://haszno.com/hu/allasok/kulso/827333) – United States · **70**
 
 ## Zocks (3)
 

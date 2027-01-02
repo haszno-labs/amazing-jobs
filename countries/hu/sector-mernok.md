@@ -124,10 +124,10 @@ Haszno Score: **78**/100
 
 ## Bosch (11)
 
-Haszno Score: **88**/100
+Haszno Score: **87**/100
 
 - [Hibaelemző technikus](https://haszno.com/hu/allasok/kulso/599234) – Hatvan · **80**
-- [Fejlesztőmérnök gyakornok](https://haszno.com/hu/allasok/kulso/599230) – Maklár · **85**
+- [Fejlesztőmérnök gyakornok](https://haszno.com/hu/allasok/kulso/599230) – Maklár · **80**
 - [Junior Automatizálási Mérnök /McP kéziszerszámgyár/](https://haszno.com/hu/allasok/kulso/599229) – Miskolc · **83**
 - [Process Engineer](https://haszno.com/hu/allasok/kulso/599228) – Hatvan · **88**
 - [Value Stream Engineer /McP - kéziszerszámgyár/](https://haszno.com/hu/allasok/kulso/599216) – Miskolc · **88**
@@ -506,9 +506,9 @@ Haszno Score: **68**/100
 
 ## Hun Ren Magyar Kutatasi Halozat (2)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
-- [Director General of the Wigner Research Centre for Physics (Wigner RCP)](https://haszno.com/hu/allasok/kulso/750204) – Budapest · **75**
+- [Director General of the Wigner Research Centre for Physics (Wigner RCP)](https://haszno.com/hu/allasok/kulso/750204) – Budapest · **73**
 - [Director General of the Institute for Earth Physics and Space Science](https://haszno.com/hu/allasok/kulso/601378) – Sopron · **73**
 
 ## Hungarocontrol Zrt. (2)
@@ -1057,7 +1057,7 @@ Haszno Score: **73**/100
 - [Szerviztechnikus](https://haszno.com/hu/allasok/kulso/832554) – Jaszarokszallas · **77** · 🆕
 - [Minőségirányítási mérnök](https://haszno.com/hu/allasok/kulso/832543) – Hungary · **69**
 - [Szerviztechnikus](https://haszno.com/hu/allasok/kulso/813713) – Tiszakecske · **77**
-- [Szerviztechnikus](https://haszno.com/hu/allasok/kulso/703671) – Szombathely · **72**
+- [Szerviztechnikus](https://haszno.com/hu/allasok/kulso/703671) – Szombathely · **70**
 - [Supplier Quality Engineer](https://haszno.com/hu/allasok/kulso/641837) – Balassagyarmat · **70**
 - [Automation Engineer](https://haszno.com/hu/allasok/kulso/641836) – Salgótarján · **70**
 

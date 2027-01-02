@@ -1,10 +1,10 @@
 # Administration – Adminisztráció · Hungary – Magyarország
 
-319 open jobs · 233 companies · Haszno Score 76/100 · 🆕 13 new in 24 h
+318 open jobs · 233 companies · Haszno Score 76/100 · 🆕 12 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
 
 - [Pártfogó toborzó](https://haszno.com/hu/allasok/kulso/843571) – Mind-Diák Iskolaszövetkezet – Szeged · **84** · 🆕
 - [Irodavezető](https://haszno.com/hu/allasok/kulso/841175) – Mania Fitness Kft. – Mogyorod · **78** · 🆕
@@ -18,7 +18,6 @@
 - [HR vezető](https://haszno.com/hu/allasok/kulso/841267) – Felegyhazi Pekseg Kft. – Kiskunfélegyháza · **78** · 🆕
 - [Titkársági asszisztens](https://haszno.com/hu/allasok/kulso/832498) – Vakuum Hokezelo Kft. – Kincsesbanya · **78** · 🆕
 - [HR gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/841271) – Mind-Diák Iskolaszövetkezet – Miskolc · **85** · 🆕
-- [HR&amp;Admin specialista](https://haszno.com/hu/allasok/kulso/841311) – Modivo Hungary Kft. – Budapest · **83** · 🆕
 
 ## Abz Innovation Kft. (1)
 
@@ -890,7 +889,7 @@ Haszno Score: **68**/100
 
 - [Talent acquisition partner](https://haszno.com/hu/allasok/kulso/483563) – Hungary · remote · **68**
 
-## Mind-Diák Iskolaszövetkezet (41)
+## Mind-Diák Iskolaszövetkezet (40)
 
 Haszno Score: **81**/100
 
@@ -933,7 +932,6 @@ Haszno Score: **81**/100
 - [HR gyakornok](https://haszno.com/hu/allasok/kulso/559960) – Budapest VII. · **81**
 - [HR gyakornok](https://haszno.com/hu/allasok/kulso/559956) – Nyíregyháza · **75**
 - [HR gyakornok](https://haszno.com/hu/allasok/kulso/559950) – Miskolc · **79**
-- [Adminisztrációs gyakornok](https://haszno.com/hu/allasok/kulso/559937) – Budapest · **69**
 - [Kárügyintéző gyakornok](https://haszno.com/hu/allasok/kulso/405084) – Budapest XIII. kerület · **83**
 
 ## Miskolc Megyei Jogú Város Polgármesteri Hivatala (1)
@@ -958,7 +956,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **83**/100
 
-- [HR&amp;Admin specialista](https://haszno.com/hu/allasok/kulso/841311) – Budapest · **83** · 🆕
+- [HR&amp;Admin specialista](https://haszno.com/hu/allasok/kulso/841311) – Budapest · **83**
 
 ## Mol Gbs Magyarország Kft. (1)
 

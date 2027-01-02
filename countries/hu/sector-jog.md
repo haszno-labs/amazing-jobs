@@ -1,14 +1,13 @@
 # Legal – Jog · Hungary – Magyarország
 
-69 open jobs · 53 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
+69 open jobs · 53 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Junior Lawyer / Legal Assistant](https://haszno.com/hu/allasok/kulso/841288) – Lg Electronics Magyar Kft. – Hungary · **75** · 🆕
 - [Jogtanácsos (Munkajogi terület)](https://haszno.com/hu/allasok/kulso/841291) – Magyar Posta Zrt. – Budapest · **85** · 🆕
-- [Jogtanácsos](https://haszno.com/hu/allasok/kulso/841292) – Magyar Nemzeti Vagyonkezelo Zrt. – Budapest · **83** · 🆕
 
 ## Abacus Medicine Group (2)
 
@@ -192,7 +191,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **83**/100
 
-- [Jogtanácsos](https://haszno.com/hu/allasok/kulso/841292) – Budapest · **83** · 🆕
+- [Jogtanácsos](https://haszno.com/hu/allasok/kulso/841292) – Budapest · **83**
 
 ## Magyar Posta Zrt. (1)
 
@@ -214,9 +213,9 @@ Haszno Score: **65**/100
 
 ## Metro Kereskedelmi Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **66**/100
 
-- [Jogi vezető (határozott idejű)](https://haszno.com/hu/allasok/kulso/268293) – Budaörs · **70**
+- [Jogi vezető (határozott idejű)](https://haszno.com/hu/allasok/kulso/268293) – Budaörs · **66**
 
 ## MOL Group (2)
 

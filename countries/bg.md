@@ -1,6 +1,6 @@
 # Bulgaria – Bulgária
 
-957 open jobs · 380 companies · Haszno Score 59/100 · 🆕 3 new in 24 h
+953 open jobs · 378 companies · Haszno Score 59/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -52,9 +52,9 @@ Haszno Score: **56**/100
 
 - [Международен шофьор с категория C+E в Европа](https://haszno.com/hu/allasok/kulso/544427) – Bulgaria · **56**
 
-## Bulwork First IT/ ITES Recruitment Agency (34)
+## Bulwork First IT/ ITES Recruitment Agency (32)
 
-Haszno Score: **59**/100
+Haszno Score: **60**/100
 
 - [Складов служител „Опаковане и подреждане на компоненти“](https://haszno.com/hu/allasok/kulso/783167) – София · **66**
 - [Технически Ръководител - Строителен обект](https://haszno.com/hu/allasok/kulso/655993) – София · **64**
@@ -67,13 +67,11 @@ Haszno Score: **59**/100
 - [ЗАВАРЧИК - MIG / TIG / Лазерно заваряване](https://haszno.com/hu/allasok/kulso/593786) – София · **64**
 - [FINANCIAL CONTROLLER](https://haszno.com/hu/allasok/kulso/553974) – София · **53**
 - [STRUCTURAL ENGINEER (BUILDING CONSTRUCTION)](https://haszno.com/hu/allasok/kulso/553644) – София · **55**
-- [Ръководител Строителен обект](https://haszno.com/hu/allasok/kulso/553471) – София · **51**
 - [Azure Data Platform Architect](https://haszno.com/hu/allasok/kulso/552650) – София · **67**
 - [ШЛОСЕР](https://haszno.com/hu/allasok/kulso/552508) – София · **61**
 - [ОПЕРАТОР НА МАШИНИ С ЦПУ](https://haszno.com/hu/allasok/kulso/552324) – София · **51**
 - [HEAD OF IT INFRASTRUCTURE AND SERVICE SUPPORT](https://haszno.com/hu/allasok/kulso/552321) – София · **53**
 - [ЗАВАРЧИК - МЕТАЛНИ ИЗДЕЛИЯ (MIG/MAG)](https://haszno.com/hu/allasok/kulso/552320) – София · **51**
-- [Lean &amp; Process Improvement Specialist](https://haszno.com/hu/allasok/kulso/552318) – София · **55**
 - [Relationship Manager - Corporate Clients](https://haszno.com/hu/allasok/kulso/545943) – София · **63**
 - [MICROSOFT ENTRA and IDENTITY SECURITY EXPERT](https://haszno.com/hu/allasok/kulso/545924) – София · **67**
 - [New Relic Observability Specialist](https://haszno.com/hu/allasok/kulso/545327) – София · **65**
@@ -2332,12 +2330,6 @@ Haszno Score: **56**/100
 
 - [Административен асистент](https://haszno.com/hu/allasok/kulso/544253) – София · **56**
 
-## РЗИ Габрово (1)
-
-Haszno Score: **49**/100
-
-- [„ДЪРЖАВЕН ЗДРАВЕН ИНСПЕКТОР IV степен“ в дирекция „Надзор на заразните болести“ в Регионална здравна инспекция Габрово](https://haszno.com/hu/allasok/kulso/545529) – Габрово · **49**
-
 ## Ригана АД (1)
 
 Haszno Score: **46**/100
@@ -2411,12 +2403,6 @@ Haszno Score: **59**/100
 Haszno Score: **59**/100
 
 - [Сервизен техник / инженер](https://haszno.com/hu/allasok/kulso/606174) – София · **59**
-
-## САНДИЛА ЕООД (1)
-
-Haszno Score: **49**/100
-
-- [Шофьор международни превози с категория C+E](https://haszno.com/hu/allasok/kulso/607722) – София · **49**
 
 ## СБА ГРУП ЕООД (5)
 

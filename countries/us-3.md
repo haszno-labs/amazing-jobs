@@ -1,53 +1,10 @@
 # United States – Egyesült Államok
 
-10,956 open jobs · 7,791 companies · Haszno Score 71/100 · 🆕 544 new in 24 h
+10,956 open jobs · 7,791 companies · Haszno Score 71/100 · 🆕 509 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [#–D](us.md) · [D–K](us-2.md) · **K–R** · [R–Y](us-4.md) · [Y–Z](us-5.md)
-
-## Kamp Ranch (1)
-
-Haszno Score: **62**/100
-
-- [Ag Equipment Operator](https://haszno.com/hu/allasok/kulso/700215) – Laverne, OK · **62**
-
-## Kane Landscapes, Inc. (1)
-
-Haszno Score: **73**/100
-
-- [Landscape Laborer](https://haszno.com/hu/allasok/kulso/773846) – Sterling, VA · **73**
-
-## Kanrad Technologies Inc. (1)
-
-Haszno Score: **73**/100
-
-- [Self Direction Program Specialist](https://haszno.com/hu/allasok/kulso/697407) – United States · **73**
-
-## Kanten Farms, Inc. (1)
-
-Haszno Score: **81**/100
-
-- [Farm Worker](https://haszno.com/hu/allasok/kulso/826812) – Milan, MN · **81**
-
-## Kaos Sheep Outfit (1)
-
-Haszno Score: **71**/100
-
-- [Range lamber](https://haszno.com/hu/allasok/kulso/699632) – Clearlake Oaks, CA · **71**
-
-## Kaplan (2)
-
-Haszno Score: **66**/100
-
-- [Executive Director, University Partnerships](https://haszno.com/hu/allasok/kulso/680168) – United States · **66**
-- [Regional Health Programs Sales Director](https://haszno.com/hu/allasok/kulso/680037) – United States · **66**
-
-## KAREN LESTA HALE YOUNG (1)
-
-Haszno Score: **60**/100
-
-- [Groom/farmworker](https://haszno.com/hu/allasok/kulso/700014) – Williston, FL · **60**
 
 ## Karisma Lawn and Landscaping LLC (1)
 
@@ -7337,7 +7294,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **77**/100
 
-- [Lifecycle Marketing Manager , SMS, Account Manager &amp; In-Product](https://haszno.com/hu/allasok/kulso/827315) – United States · **77** · 🆕
+- [Lifecycle Marketing Manager , SMS, Account Manager &amp; In-Product](https://haszno.com/hu/allasok/kulso/827315) – United States · **77**
 - [Senior Lifecycle Marketing Manager, Campaigns](https://haszno.com/hu/allasok/kulso/783042) – United States · **77**
 
 ## Newgard Farms (1)
@@ -9515,7 +9472,7 @@ Haszno Score: **67**/100
 Haszno Score: **73**/100
 
 - [Human Resource Team Lead for Dog Rescue - Volunteer (Unpaid)](https://haszno.com/hu/allasok/kulso/831940) – United States · **73** · 🆕
-- [Adoption Coordinator for Dog Rescue - Remote Volunteer (5 hr/wk)](https://haszno.com/hu/allasok/kulso/827312) – United States · **73** · 🆕
+- [Adoption Coordinator for Dog Rescue - Remote Volunteer (5 hr/wk)](https://haszno.com/hu/allasok/kulso/827312) – United States · **73**
 
 ## Path Robotics (1)
 
@@ -12148,3 +12105,51 @@ Haszno Score: **72**/100
 Haszno Score: **67**/100
 
 - [Ranch Helper](https://haszno.com/hu/allasok/kulso/705489) – Payson, UT · **67**
+
+## Rancho Bonita Farms, Inc. (1)
+
+Haszno Score: **73**/100
+
+- [Agricultural Workers/Drivers](https://haszno.com/hu/allasok/kulso/698773) – Santa Maria, CA · **73**
+
+## Rancho El Borrego (1)
+
+Haszno Score: **57**/100
+
+- [Agricultural Farm Worker](https://haszno.com/hu/allasok/kulso/701973) – Ladenberg, PA · **57**
+
+## Rancho El Pachito (1)
+
+Haszno Score: **62**/100
+
+- [Farm Worker](https://haszno.com/hu/allasok/kulso/700960) – Lake Hills, TX · **62**
+
+## Rancho La Valentina, LLC (1)
+
+Haszno Score: **77**/100
+
+- [Farmworkers and Laborers, Crop](https://haszno.com/hu/allasok/kulso/699610) – Avon Park, FL · **77**
+
+## Randal G. Zaunbrecher LLC (1)
+
+Haszno Score: **77**/100
+
+- [General farmworker](https://haszno.com/hu/allasok/kulso/773876) – Lake Arthur, LA · **77**
+
+## Randall Brockman (1)
+
+Haszno Score: **70**/100
+
+- [Farm Laborer](https://haszno.com/hu/allasok/kulso/703812) – Blue Ridge, TX · **70**
+
+## RANDALL M. JONES (1)
+
+Haszno Score: **64**/100
+
+- [Range sheepherder](https://haszno.com/hu/allasok/kulso/700869) – Otto, WY · **64**
+
+## Randle Foran (1)
+
+Haszno Score: **60**/100
+
+- [Agri Equipment Operator](https://haszno.com/hu/allasok/kulso/702808) – Marvell, AR · **60**

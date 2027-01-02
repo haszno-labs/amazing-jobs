@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/pl.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2027-01-02T09:11:39.091Z</updated>
+  <updated>2027-01-02T10:11:32.184Z</updated>
   <entry>
     <title>Senior Program Manager – HSP Group</title>
     <id>https://haszno.com/hu/allasok/kulso/840482</id>
@@ -133,14 +133,6 @@
     <published>2027-01-02T01:05:17.000Z</published>
     <updated>2027-01-02T01:05:17.000Z</updated>
     <summary>Polonia · Haszno Score 82/100</summary>
-  </entry>
-  <entry>
-    <title>Doradczyni/Doradca klientów indywidualnych – PKO Bank Polski</title>
-    <id>https://haszno.com/hu/allasok/kulso/843883</id>
-    <link href="https://haszno.com/hu/allasok/kulso/843883"/>
-    <published>2027-01-02T01:04:39.000Z</published>
-    <updated>2027-01-02T01:04:39.000Z</updated>
-    <summary>Polonia · Haszno Score 86/100</summary>
   </entry>
   <entry>
     <title>Kierowniczka/Kierownik projektów IT – PKO Bank Polski</title>
@@ -405,5 +397,13 @@
     <published>2026-12-31T08:31:09.000Z</published>
     <updated>2026-12-31T08:31:09.000Z</updated>
     <summary>Poland · Haszno Score 77/100</summary>
+  </entry>
+  <entry>
+    <title>Kierownik/ Kierowniczka Sekcji Danych AML – PKO Bank Polski</title>
+    <id>https://haszno.com/hu/allasok/kulso/805585</id>
+    <link href="https://haszno.com/hu/allasok/kulso/805585"/>
+    <published>2026-12-31T03:57:03.000Z</published>
+    <updated>2026-12-31T03:57:03.000Z</updated>
+    <summary>Polonia · Haszno Score 84/100</summary>
   </entry>
 </feed>

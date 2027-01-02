@@ -1,10 +1,10 @@
 # Philippines – Fülöp-szigetek
 
-204 open jobs · 107 companies · Haszno Score 74/100 · 🆕 11 new in 24 h
+204 open jobs · 107 companies · Haszno Score 74/100 · 🆕 10 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
 - [Community Manager (Philippines)](https://haszno.com/hu/allasok/kulso/840508) – Selkirk Sport – Philippines · **70** · 🆕
 - [Chinese Mandarin Consecutive Interpreter](https://haszno.com/hu/allasok/kulso/840522) – Reviver Global – Philippines · **73** · 🆕
@@ -16,7 +16,6 @@
 - [Principal Mining Engineer (Australian Mining Experience)](https://haszno.com/hu/allasok/kulso/831755) – Remote Employee PH – Philippines · **70** · 🆕
 - [Commercial Finance Analyst](https://haszno.com/hu/allasok/kulso/831801) – Stranger Soccer – Philippines · **75** · 🆕
 - [Japanese OPI\\VRI Medical Interpretation Vacancy](https://haszno.com/hu/allasok/kulso/831823) – AsiaLocalize – Philippines · **77** · 🆕
-- [Manhattan OMS Production Support Specialist (L1/L2)](https://haszno.com/hu/allasok/kulso/827323) – Brixio – Philippines · **70** · 🆕
 
 ## 8x8 (1)
 
@@ -134,7 +133,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **70**/100
 
-- [Manhattan OMS Production Support Specialist (L1/L2)](https://haszno.com/hu/allasok/kulso/827323) – Philippines · **70** · 🆕
+- [Manhattan OMS Production Support Specialist (L1/L2)](https://haszno.com/hu/allasok/kulso/827323) – Philippines · **70**
 
 ## CatalyzeX (1)
 

@@ -1,18 +1,18 @@
 # Slovakia – Szlovákia
 
-10,761 open jobs · 3,719 companies · Haszno Score 73/100 · 🆕 22 new in 24 h
+10,741 open jobs · 3,719 companies · Haszno Score 73/100 · 🆕 22 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/sk.xml)
 
 - [All jobs by company (A–Z) – Minden állás cégek szerint (A–Z)](sk/companies.md) ([1](sk/companies.md) · [2](sk/companies-2.md) · [3](sk/companies-3.md) · [4](sk/companies-4.md) · [5](sk/companies-5.md))
-- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,214)
+- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,211)
 
 ## By city – Települések szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [Bratislava](sk/city-bratislava.md) | 2,559 | 13 |
-| [Košice](sk/city-kosice.md) | 539 | 3 |
+| [Bratislava](sk/city-bratislava.md) | 2,550 | 13 |
+| [Košice](sk/city-kosice.md) | 535 | 3 |
 | [Nitra](sk/city-nitra.md) | 370 |  |
 | [Trnava](sk/city-trnava.md) | 285 |  |
 | [Žilina](sk/city-zilina.md) | 277 |  |
@@ -28,14 +28,14 @@
 | [Poprad](sk/city-poprad.md) | 104 |  |
 | [Zvolen](sk/city-zvolen.md) | 104 |  |
 | [Piešťany](sk/city-piestany.md) | 102 |  |
-| [Levice](sk/city-levice.md) | 100 | 2 |
+| [Levice](sk/city-levice.md) | 98 | 2 |
 | [Ružinov](sk/city-ruzinov.md) | 98 |  |
 | [Trenčiansky kraj](sk/city-trenciansky-kraj.md) | 94 |  |
 | [Dunajská Streda](sk/city-dunajska-streda.md) | 92 |  |
 | [Senec](sk/city-senec.md) | 91 |  |
 | [Banskobystrický kraj](sk/city-banskobystricky-kraj.md) | 80 |  |
 | [Martin](sk/city-martin.md) | 80 |  |
-| [Dubnica nad Váhom](sk/city-dubnica-nad-vahom.md) | 78 |  |
+| [Dubnica nad Váhom](sk/city-dubnica-nad-vahom.md) | 77 |  |
 | [Liptovský Mikuláš](sk/city-liptovsky-mikulas.md) | 75 |  |
 | [Trnavský kraj](sk/city-trnavsky-kraj.md) | 74 |  |
 | [Malacky](sk/city-malacky.md) | 69 |  |
@@ -46,7 +46,7 @@
 | [Šaca](sk/city-saca.md) | 52 |  |
 | [Spišská Nová Ves](sk/city-spisska-nova-ves.md) | 52 |  |
 | [Topoľčany](sk/city-topolcany.md) | 52 |  |
-| [Pezinok](sk/city-pezinok.md) | 50 |  |
+| [Pezinok](sk/city-pezinok.md) | 49 |  |
 | [Galanta](sk/city-galanta.md) | 46 |  |
 | [Kechnec](sk/city-kechnec.md) | 45 |  |
 | [Komárno](sk/city-komarno.md) | 44 |  |
@@ -54,9 +54,9 @@
 | [Hlohovec](sk/city-hlohovec.md) | 43 |  |
 | [Valaliky](sk/city-valaliky.md) | 43 |  |
 | [Michalovce](sk/city-michalovce.md) | 41 |  |
-| [Senica](sk/city-senica.md) | 41 |  |
 | [Žiar nad Hronom](sk/city-ziar-nad-hronom.md) | 41 |  |
 | [Dolný Kubín](sk/city-dolny-kubin.md) | 40 |  |
+| [Senica](sk/city-senica.md) | 40 |  |
 | [Vráble](sk/city-vrable.md) | 40 |  |
 | [Bánovce nad Bebravou](sk/city-banovce-nad-bebravou.md) | 38 |  |
 | [Prešovský kraj](sk/city-presovsky-kraj.md) | 37 |  |
@@ -104,7 +104,7 @@
 | [Brezno](sk/city-brezno.md) | 15 |  |
 | [Sládkovičovo](sk/city-sladkovicovo.md) | 15 |  |
 | [Veľký Šariš](sk/city-velky-saris.md) | 15 |  |
-| [Other places – Többi település](sk/city-other.md) | 1,734 | 2 |
+| [Other places – Többi település](sk/city-other.md) | 1,732 | 2 |
 | [Place not given – Hely nincs megadva](sk/city-unknown.md) | 369 | 1 |
 
 ## By sector – Szakterület szerint
@@ -112,15 +112,15 @@
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
 | [**Student and casual work – Diákmunka, alkalmi munka**](sk/student.md) | 367 |  |
-| [Other – Egyéb](sk/sector-egyeb.md) | 4,768 | 2 |
-| [Management – Menedzsment](sk/sector-menedzsment.md) | 1,091 | 5 |
-| [Marketing](sk/sector-marketing.md) | 891 | 10 |
+| [Other – Egyéb](sk/sector-egyeb.md) | 4,763 | 2 |
+| [Management – Menedzsment](sk/sector-menedzsment.md) | 1,087 | 5 |
+| [Marketing](sk/sector-marketing.md) | 889 | 10 |
 | [Engineering – Mérnöki munka](sk/sector-mernok.md) | 724 |  |
-| [Administration – Adminisztráció](sk/sector-adminisztracio.md) | 566 | 1 |
-| [IT](sk/sector-it.md) | 540 | 1 |
+| [Administration – Adminisztráció](sk/sector-adminisztracio.md) | 564 | 1 |
+| [IT](sk/sector-it.md) | 537 | 1 |
 | [Sales – Értékesítés](sk/sector-ertekesites.md) | 499 |  |
-| [Manufacturing – Gyártás](sk/sector-gyartas.md) | 483 | 2 |
-| [Finance – Pénzügy](sk/sector-penzugy.md) | 282 |  |
+| [Manufacturing – Gyártás](sk/sector-gyartas.md) | 481 | 2 |
+| [Finance – Pénzügy](sk/sector-penzugy.md) | 280 |  |
 | [Healthcare – Egészségügy](sk/sector-egeszsegugy.md) | 258 |  |
 | [Logistics – Logisztika](sk/sector-logisztika.md) | 151 |  |
 | [Hospitality – Vendéglátás](sk/sector-vendeglatas.md) | 141 |  |

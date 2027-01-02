@@ -1,94 +1,10 @@
 # Italy – Olaszország
 
-4,454 open jobs · 1,129 companies · Haszno Score 66/100 · 🆕 6 new in 24 h
+4,406 open jobs · 1,115 companies · Haszno Score 66/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [A–O](it.md) · **O–W**
-
-## Orienta Filiale di Palermo (2)
-
-Haszno Score: **62**/100
-
-- [MODELLATORE/TRICE 3D ARCHITETTURALE](https://haszno.com/hu/allasok/kulso/612375) – Rho (MI) · **64**
-- [SUPPORTO NEGOZIO ABBIGLIAMENTO SALDI](https://haszno.com/hu/allasok/kulso/556385) – Castel Guelfo di Bologna (BO) · **59**
-
-## Orienta Filiale di Parma (3)
-
-Haszno Score: **60**/100
-
-- [ADDETTO/A ALLE PULIZIE](https://haszno.com/hu/allasok/kulso/617679) – Parma (PR) · **64**
-- [IMPIEGATO/A DI MAGAZZINO PART-TIME](https://haszno.com/hu/allasok/kulso/560529) – Fontevivo (PR) · **57**
-- [ADDETTI/E ALLE PULIZIE](https://haszno.com/hu/allasok/kulso/547240) – Parma (PR) · **59**
-
-## Orienta Filiale di Pescara (11)
-
-Haszno Score: **66**/100
-
-- [OPERATORI/TRICI MULTISERVIZI – PULIZIE INDUSTRIALI E SANIFICAZIONE](https://haszno.com/hu/allasok/kulso/616102) – Fara San Martino (CH) · **64**
-- [ADDETTO/A PULZIE PERIODICHE](https://haszno.com/hu/allasok/kulso/613928) – Novara (NO) · **64**
-- [CUOCO/A](https://haszno.com/hu/allasok/kulso/613793) – Belluno (BL) · **72**
-- [Addetti/e pulizie sanitarie](https://haszno.com/hu/allasok/kulso/613792) – Roma (RM) · **70**
-- [Responsabile servizio pulizie](https://haszno.com/hu/allasok/kulso/613643) – Brescia (BS) · **72**
-- [ADDETTI/E PULIZIE SANITARIE](https://haszno.com/hu/allasok/kulso/565508) – Verona (VR) · **61**
-- [ADDETTI/E PULIZIE SANITARIE](https://haszno.com/hu/allasok/kulso/563151) – Negrar (VR) · **61**
-- [ADDETTO/A PULIZIE](https://haszno.com/hu/allasok/kulso/554044) – Vigevano (PV) · **57**
-- [ADDETTO/A MENSA SANITARIA](https://haszno.com/hu/allasok/kulso/549228) – Verona (VR) · **61**
-- [Operatore/Operatrice di Cucina](https://haszno.com/hu/allasok/kulso/545166) – Pastrengo (VR) · **71**
-- [addetto/a mensa](https://haszno.com/hu/allasok/kulso/545162) – Tregnago (VR) · **71**
-
-## Orienta Filiale di Pisa (3)
-
-Haszno Score: **63**/100
-
-- [Infermiere/a – Medicina di Precisione Milano](https://haszno.com/hu/allasok/kulso/618809) – Milano (MI) · **70**
-- [INFERMIERE - INFERMIERA](https://haszno.com/hu/allasok/kulso/565640) – Figline e Incisa Valdarno (FI) · **59**
-- [ANIMATORE/TRICE SOCIALE](https://haszno.com/hu/allasok/kulso/554377) – Figline e Incisa Valdarno (FI) · **59**
-
-## Orienta Filiale di Rimini (2)
-
-Haszno Score: **61**/100
-
-- [INFERMIERE \| INFERMIERA](https://haszno.com/hu/allasok/kulso/777002) – Medicina (BO) · **62**
-- [FISIOTERAPISTA](https://haszno.com/hu/allasok/kulso/614027) – San Lazzaro di Savena (BO) · **60**
-
-## Orienta Filiale di Roma Labicana (6)
-
-Haszno Score: **67**/100
-
-- [INFERMIERE \| INFERMIERA](https://haszno.com/hu/allasok/kulso/809020) – Sulmona (AQ) · **62**
-- [HSE Specialist](https://haszno.com/hu/allasok/kulso/617360) – Desio (MB) · **76**
-- [Magazziniere](https://haszno.com/hu/allasok/kulso/606012) – Monfalcone (GO) · **76**
-- [RUNNER DI NEGOZIO](https://haszno.com/hu/allasok/kulso/553550) – Valmontone (RM) · **61**
-- [TECNICO SANITARIO DI RADIOLOGIA MEDICA – Ales (OR)](https://haszno.com/hu/allasok/kulso/549620) – Ales (OR) · **62**
-- [AUTISTA AMBULANZA – Bosa (OR)](https://haszno.com/hu/allasok/kulso/549226) – Bosa (OR) · **62**
-
-## Orienta Filiale di Rovereto (7)
-
-Haszno Score: **65**/100
-
-- [IMPIEGATO BACK OFFICE AUTOMOTIVE](https://haszno.com/hu/allasok/kulso/618595) – Trento (TN) · **66**
-- [AUTISTA PATENTE B](https://haszno.com/hu/allasok/kulso/618513) – Trento Provincia · **64**
-- [ADDETTO/A GESTIONE FLOTTA E OPERATIONS](https://haszno.com/hu/allasok/kulso/618279) – Trento (TN) · **66**
-- [COMMERCIALE B2B AUTOMOTIVE](https://haszno.com/hu/allasok/kulso/618198) – Trento (TN) · **66**
-- [PRICING SPECIALIST](https://haszno.com/hu/allasok/kulso/618115) – Trento (TN) · **66**
-- [PERITO CHIMICO DEI MATERIALI](https://haszno.com/hu/allasok/kulso/614029) – Levico Terme (TN) · **66**
-- [MAGAZZINIERE LOGISTICA - L.68/99](https://haszno.com/hu/allasok/kulso/613524) – Trento (TN) · **64**
-
-## Orienta Filiale di Saluzzo (1)
-
-Haszno Score: **59**/100
-
-- [ADDETTO AL FRONT OFFICE](https://haszno.com/hu/allasok/kulso/613156) – Saluzzo (CN) · **59**
-
-## Orienta Filiale di San Bendetto del Tronto (4)
-
-Haszno Score: **61**/100
-
-- [ADDETTO/A ALLA PRODUZIONE - LAVANDERIA INDUSTRIALE E TINTORIA](https://haszno.com/hu/allasok/kulso/554381) – Maltignano (AP) · **61**
-- [ASSISTENTE TECNICO - JUNIOR](https://haszno.com/hu/allasok/kulso/554380) – Castellalto (TE) · **61**
-- [MANOVALI EDILI](https://haszno.com/hu/allasok/kulso/554379) – provincia di L'Aquila · **61**
-- [MANOVALE EDILE](https://haszno.com/hu/allasok/kulso/554378) – Castellalto (TE) · **61**
 
 ## Orienta Filiale di San Bonifacio (63)
 
@@ -428,17 +344,14 @@ Haszno Score: **66**/100
 
 - [Pasticcere (m/f/nb)](https://haszno.com/hu/allasok/kulso/552871) – provincia di Verona · **66**
 
-## Randstad Divisione Full HR Services - TERNA (9)
+## Randstad Divisione Full HR Services - TERNA (6)
 
-Haszno Score: **67**/100
+Haszno Score: **71**/100
 
 - [Sommelier](https://haszno.com/hu/allasok/kulso/546646) – provincia di Como · **71**
 - [Sous Chef](https://haszno.com/hu/allasok/kulso/546428) – provincia di Como · **71**
 - [Chef De Rang](https://haszno.com/hu/allasok/kulso/546427) – provincia di Como · **69**
-- [Concierge](https://haszno.com/hu/allasok/kulso/546026) – provincia di Como · **61**
-- [Front Office](https://haszno.com/hu/allasok/kulso/546025) – provincia di Como · **61**
 - [Chef de partie](https://haszno.com/hu/allasok/kulso/545847) – provincia di Como · **71**
-- [Centralinista - Apprendistato](https://haszno.com/hu/allasok/kulso/545846) – provincia di Como · **61**
 - [Bartender](https://haszno.com/hu/allasok/kulso/545845) – provincia di Como · **71**
 - [Barista](https://haszno.com/hu/allasok/kulso/545638) – provincia di Como · **71**
 
@@ -604,11 +517,10 @@ Haszno Score: **57**/100
 
 - [ADDETTO PRODUZIONE (F/M/NB)](https://haszno.com/hu/allasok/kulso/613232) – provincia di Vercelli · **57**
 
-## Randstad Filiale di Bra (2)
+## Randstad Filiale di Bra (1)
 
-Haszno Score: **66**/100
+Haszno Score: **69**/100
 
-- [MAGAZZINIERE (f / m / nb)](https://haszno.com/hu/allasok/kulso/613944) – provincia di Cuneo · **62**
 - [TECNICO RIPARAZIONE CARRELLI ELEVATORI - JR (f/m/nb)](https://haszno.com/hu/allasok/kulso/556751) – provincia di Cuneo · **69**
 
 ## Randstad Filiale di Brescia Medical (2)
@@ -673,11 +585,10 @@ Haszno Score: **64**/100
 
 - [Impiegato ufficio gare](https://haszno.com/hu/allasok/kulso/552387) – provincia di Bologna · **64**
 
-## Randstad Filiale di Chivasso (2)
+## Randstad Filiale di Chivasso (1)
 
-Haszno Score: **63**/100
+Haszno Score: **67**/100
 
-- [addetto sala metrologica (M/F/NB)](https://haszno.com/hu/allasok/kulso/555933) – provincia di Torino · **59**
 - [Manutentore Elettromeccanico (M/F/NB)](https://haszno.com/hu/allasok/kulso/549823) – provincia di Torino · **67**
 
 ## Randstad Filiale di Città di Castello (PG) (1)
@@ -817,11 +728,10 @@ Haszno Score: **66**/100
 
 - [Neodiplomato/Neolaureato ambito economico/amministrativo (f/m/nb)](https://haszno.com/hu/allasok/kulso/554370) – provincia di Bergamo · **66**
 
-## Randstad Filiale di Imola Saragat (3)
+## Randstad Filiale di Imola Saragat (2)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [impiegato ufficio spedizioni marittime e terrestri f/m/nb](https://haszno.com/hu/allasok/kulso/618432) – provincia di Bologna · **62**
 - [impiegato commerciale estero f/m/nb](https://haszno.com/hu/allasok/kulso/549990) – provincia di Bologna · **67**
 - [Addetto Smaltatura - Laboratorio ceramico (M/F/NB)](https://haszno.com/hu/allasok/kulso/548055) – provincia di Bologna · **69**
 
@@ -1623,14 +1533,13 @@ Haszno Score: **58**/100
 - [KEY ACCOUNT MANAGER](https://haszno.com/hu/allasok/kulso/614022) – provincia di Mantova · **62**
 - [PACKAGING SPECIALIST](https://haszno.com/hu/allasok/kulso/549617) – provincia di Mantova · **54**
 
-## Randstad Talent Selection Milano Finance (7)
+## Randstad Talent Selection Milano Finance (6)
 
-Haszno Score: **74**/100
+Haszno Score: **75**/100
 
 - [Credit collector (f/m/nb)](https://haszno.com/hu/allasok/kulso/617097) – provincia di Milano · **76**
 - [Contabile (f/m/nb)](https://haszno.com/hu/allasok/kulso/617096) – provincia di Monza e della Brianza · **74**
 - [Contabile fornitori (f/m/nb)](https://haszno.com/hu/allasok/kulso/617090) – provincia di Milano · **76**
-- [Contabile (f/m/nb)](https://haszno.com/hu/allasok/kulso/616506) – provincia di Milano · **66**
 - [Contabile fornitori (f/m/nb)](https://haszno.com/hu/allasok/kulso/616505) – provincia di Lecco · **76**
 - [Impiegato amministrativo contabile per studio notarile (f/m/nb)](https://haszno.com/hu/allasok/kulso/616286) – provincia di Monza e della Brianza · **74**
 - [Laureato giurusprudenza per studio notarile (f/m/nb)](https://haszno.com/hu/allasok/kulso/616173) – provincia di Monza e della Brianza · **74**
@@ -1679,13 +1588,6 @@ Haszno Score: **71**/100
 
 - [Addetto ufficio gara](https://haszno.com/hu/allasok/kulso/616110) – provincia di Roma · **72**
 - [Contabile senior - categoria protetta art.1 l68/99 m/f/nb](https://haszno.com/hu/allasok/kulso/557129) – provincia di Roma · **69**
-
-## Randstad Talent Selection Rovigo (2)
-
-Haszno Score: **61**/100
-
-- [Impiegato contabile](https://haszno.com/hu/allasok/kulso/612877) – provincia di Padova · **62**
-- [Addetto produzione categoria protetta](https://haszno.com/hu/allasok/kulso/543676) – provincia di Treviso · **59**
 
 ## Randstad Talent Selection San Bonifacio (2)
 
@@ -1890,12 +1792,6 @@ Haszno Score: **59**/100
 Haszno Score: **59**/100
 
 - [CAPO FORNO TRATTAMENTI TERMICI](https://haszno.com/hu/allasok/kulso/636649) – Dello (BS) · **59**
-
-## Relizont Filiale di Merate (1)
-
-Haszno Score: **59**/100
-
-- [operaio/operaia finta pelle](https://haszno.com/hu/allasok/kulso/612762) – Rogeno (LC) · **59**
 
 ## Relizont Filiale di Milano Ovest (2)
 
@@ -2355,13 +2251,6 @@ Haszno Score: **61**/100
 - [ADDETTO/A ALLE PULIZIE](https://haszno.com/hu/allasok/kulso/563150) – Villorba (TV) · **61**
 - [MANUTENTORE MECCANICO](https://haszno.com/hu/allasok/kulso/557415) – Quinto di Treviso (TV) · **61**
 - [MAGAZZINIERE CON UTILIZZO DEL MULETTO FRONTALE](https://haszno.com/hu/allasok/kulso/549975) – Treviso (TV) · **59**
-
-## Staff S.p.A. Filiale di Verona (2)
-
-Haszno Score: **57**/100
-
-- [Addetto/a al magazzino e picking](https://haszno.com/hu/allasok/kulso/546412) – Nogarole Rocca (VR) · **57**
-- [Operaio/a alimentare](https://haszno.com/hu/allasok/kulso/546411) – Nogarole Rocca (VR) · **57**
 
 ## Staff S.p.A. Filiale GDO (4)
 
@@ -3109,7 +2998,7 @@ Haszno Score: **61**/100
 
 Haszno Score: **75**/100
 
-- [GEO Platform Owner – Tunnel &amp; Rail Products](https://haszno.com/hu/allasok/kulso/827310) – Italy · **75** · 🆕
+- [GEO Platform Owner – Tunnel &amp; Rail Products](https://haszno.com/hu/allasok/kulso/827310) – Italy · **75**
 
 ## TRM Labs (1)
 
