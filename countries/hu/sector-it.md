@@ -1,10 +1,10 @@
 # IT · Hungary – Magyarország
 
-370 open jobs · 228 companies · Haszno Score 77/100 · 🆕 12 new in 24 h
+370 open jobs · 228 companies · Haszno Score 77/100 · 🆕 9 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
 - [Solution Architect](https://haszno.com/hu/allasok/kulso/829788) – MOL Group – Budapest · **82** · 🆕
 - [Staff Engineer Unit Process Development / Engineering (f/m/div)](https://haszno.com/hu/allasok/kulso/827057) – Infineon Technologies – Cegléd · **75** · 🆕
@@ -15,9 +15,6 @@
 - [DevOps Engineer Expert](https://haszno.com/hu/allasok/kulso/823295) – Viseca Payment Services AG – Hungary · **70** · 🆕
 - [Manager - IT Infrastructure Technology Strategy &amp; Transformation](https://haszno.com/hu/allasok/kulso/823298) – Deloitte AG – Hungary · **75** · 🆕
 - [Senior Software Engineer, Metering &amp; Billing](https://haszno.com/hu/allasok/kulso/822725) – Kong – Hungary · remote · **80** · 🆕
-- [iREMS Manual Tester](https://haszno.com/hu/allasok/kulso/823249) – Irems Hungary Kft. – Hungary · **70** · 🆕
-- [IT AI Governance Manager](https://haszno.com/hu/allasok/kulso/819881) – GRAPHISOFT – Budapest · **77** · 🆕
-- [Staff Software Engineer, Metering and Billing](https://haszno.com/hu/allasok/kulso/821278) – Kong – Hungary · remote · **80** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -608,7 +605,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **77**/100
 
-- [IT AI Governance Manager](https://haszno.com/hu/allasok/kulso/819881) – Budapest · **77** · 🆕
+- [IT AI Governance Manager](https://haszno.com/hu/allasok/kulso/819881) – Budapest · **77**
 
 ## Greehill Europe Kft. (1)
 
@@ -716,7 +713,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **70**/100
 
-- [iREMS Manual Tester](https://haszno.com/hu/allasok/kulso/823249) – Hungary · **70** · 🆕
+- [iREMS Manual Tester](https://haszno.com/hu/allasok/kulso/823249) – Hungary · **70**
 
 ## Itware Kft. (1)
 
@@ -753,7 +750,7 @@ Haszno Score: **71**/100
 Haszno Score: **80**/100
 
 - [Senior Software Engineer, Metering &amp; Billing](https://haszno.com/hu/allasok/kulso/822725) – Hungary · remote · **80** · 🆕
-- [Staff Software Engineer, Metering and Billing](https://haszno.com/hu/allasok/kulso/821278) – Hungary · remote · **80** · 🆕
+- [Staff Software Engineer, Metering and Billing](https://haszno.com/hu/allasok/kulso/821278) – Hungary · remote · **80**
 
 ## Kontron Hungary (1)
 

@@ -67,11 +67,11 @@ Haszno Score: **77**/100
 
 ## Affidea Group Kft. (3)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Foglalkozás-Egészségügyi Szakorvos](https://haszno.com/hu/allasok/kulso/687645) – Hungary · **68**
-- [Foglalkozás egészségügyi asszisztens](https://haszno.com/hu/allasok/kulso/687643) – Hungary · **68**
-- [Mentőtiszt / Mentőápoló](https://haszno.com/hu/allasok/kulso/687563) – Hungary · **68**
+- [Foglalkozás-Egészségügyi Szakorvos](https://haszno.com/hu/allasok/kulso/687645) – Hungary · **66**
+- [Foglalkozás egészségügyi asszisztens](https://haszno.com/hu/allasok/kulso/687643) – Hungary · **66**
+- [Mentőtiszt / Mentőápoló](https://haszno.com/hu/allasok/kulso/687563) – Hungary · **66**
 
 ## Affidea SA (1)
 
@@ -91,17 +91,11 @@ Haszno Score: **70**/100
 
 - [Fémmegmunkálóipari értékesítési tanácsadó](https://haszno.com/hu/allasok/kulso/823393) – Hungary · **70**
 
-## Alimentiv (1)
-
-Haszno Score: **73**/100
-
-- [Sr. Clinical Research Associate (Hungary)](https://haszno.com/hu/allasok/kulso/468078) – Hungary · remote · **73**
-
 ## Allampusztai Mezogazdasagi és Kereskedelmi Kft. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Vízszerelő](https://haszno.com/hu/allasok/kulso/687562) – Hungary · **65**
+- [Vízszerelő](https://haszno.com/hu/allasok/kulso/687562) – Hungary · **63**
 
 ## Alois Dallmayr Automaten Service Bt. (1)
 
@@ -643,7 +637,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **70**/100
 
-- [Agrisk szaktanácsadó](https://haszno.com/hu/allasok/kulso/823261) – Hungary · **70** · 🆕
+- [Agrisk szaktanácsadó](https://haszno.com/hu/allasok/kulso/823261) – Hungary · **70**
 
 ## Enlight (1)
 
@@ -1071,7 +1065,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **70**/100
 
-- [iREMS Manual Tester](https://haszno.com/hu/allasok/kulso/823249) – Hungary · **70** · 🆕
+- [iREMS Manual Tester](https://haszno.com/hu/allasok/kulso/823249) – Hungary · **70**
 
 ## Istroseed Zrt. (2)
 
@@ -1146,7 +1140,7 @@ Haszno Score: **73**/100
 Haszno Score: **80**/100
 
 - [Senior Software Engineer, Metering &amp; Billing](https://haszno.com/hu/allasok/kulso/822725) – Hungary · remote · **80** · 🆕
-- [Staff Software Engineer, Metering and Billing](https://haszno.com/hu/allasok/kulso/821278) – Hungary · remote · **80** · 🆕
+- [Staff Software Engineer, Metering and Billing](https://haszno.com/hu/allasok/kulso/821278) – Hungary · remote · **80**
 
 ## KOSTAL Group (2)
 
@@ -1210,16 +1204,16 @@ Haszno Score: **65**/100
 
 ## LastPass (2)
 
-Haszno Score: **70**/100
+Haszno Score: **67**/100
 
-- [Senior Product Design Manager](https://haszno.com/hu/allasok/kulso/602020) – Hungary · remote · **71**
+- [Senior Product Design Manager](https://haszno.com/hu/allasok/kulso/602020) – Hungary · remote · **66**
 - [Senior Product Design Manager](https://haszno.com/hu/allasok/kulso/103947) – Hungary · remote · **68**
 
 ## Le Sorelle Kereskedelmi és Szolgáltató Bt. (2)
 
-Haszno Score: **69**/100
+Haszno Score: **68**/100
 
-- [Patikus](https://haszno.com/hu/allasok/kulso/687540) – Hungary · **70**
+- [Patikus](https://haszno.com/hu/allasok/kulso/687540) – Hungary · **68**
 - [Bolti eladó](https://haszno.com/hu/allasok/kulso/629761) – Hungary · **68**
 
 ## Leggett &amp; Platt (3)
@@ -1473,9 +1467,9 @@ Haszno Score: **87**/100
 
 ## Msc Mernoki Tervezo és Tanacsado Kft. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Gyakorlott hídtervező mérnök](https://haszno.com/hu/allasok/kulso/687628) – Hungary · **65**
+- [Gyakorlott hídtervező mérnök](https://haszno.com/hu/allasok/kulso/687628) – Hungary · **63**
 
 ## Msci Kft. (11)
 
@@ -1791,16 +1785,16 @@ Haszno Score: **72**/100
 
 ## Quickborn Consulting Hungary Kft. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Business Consultant](https://haszno.com/hu/allasok/kulso/687612) – Hungary · **65**
+- [Business Consultant](https://haszno.com/hu/allasok/kulso/687612) – Hungary · **63**
 
 ## Reactor Kereskedelmi és Szolgáltató Kft. (2)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Gyártáselőkészítő, kalkulátor](https://haszno.com/hu/allasok/kulso/687642) – Hungary · **68**
-- [Kötészeti munkatárs](https://haszno.com/hu/allasok/kulso/687561) – Hungary · **68**
+- [Gyártáselőkészítő, kalkulátor](https://haszno.com/hu/allasok/kulso/687642) – Hungary · **66**
+- [Kötészeti munkatárs](https://haszno.com/hu/allasok/kulso/687561) – Hungary · **66**
 
 ## Rebootmonkey (1)
 
@@ -1816,9 +1810,9 @@ Haszno Score: **63**/100
 
 ## Rozmaring Szalo Hutes és Klimatechnikai Kft. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Gépészmérnök](https://haszno.com/hu/allasok/kulso/687627) – Hungary · **65**
+- [Gépészmérnök](https://haszno.com/hu/allasok/kulso/687627) – Hungary · **63**
 
 ## Ruby Labs (1)
 

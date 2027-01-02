@@ -1,6 +1,6 @@
 # Türkiye – Törökország
 
-27 open jobs · 19 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
+26 open jobs · 18 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -45,12 +45,6 @@ Haszno Score: **70**/100
 Haszno Score: **78**/100
 
 - [Senior Platform Engineer (100% Remote within Türkiye)](https://haszno.com/hu/allasok/kulso/776789) – Türkiye · remote · **78**
-
-## EverAI (1)
-
-Haszno Score: **78**/100
-
-- [LLM Engineer — Post-Training (Remote - Turkey)](https://haszno.com/hu/allasok/kulso/591388) – Türkiye · remote · **78**
 
 ## GE Vernova (1)
 

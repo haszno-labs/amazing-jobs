@@ -1,17 +1,10 @@
 # Other – Egyéb · Slovakia – Szlovákia
 
-4,763 open jobs · 2,208 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
+4,761 open jobs · 2,207 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](sector-egyeb.md) · **2**
-
-## MAPEI SK, s.r.o. (2)
-
-Haszno Score: **74**/100
-
-- [Obchodno-technický zástupca/obchodno -technická zástupkyňa pre Nitriansky región](https://haszno.com/hu/allasok/kulso/636665) – Nitriansky kraj · **82**
-- [Produktový manažér/manažérka – produkty pre hydroizoláciu](https://haszno.com/hu/allasok/kulso/595173) – Slovakia · **65**
 
 ## Maplan s. r. o. (3)
 

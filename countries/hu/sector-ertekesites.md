@@ -1,10 +1,10 @@
 # Sales – Értékesítés · Hungary – Magyarország
 
-446 open jobs · 260 companies · Haszno Score 77/100 · 🆕 19 new in 24 h
+446 open jobs · 260 companies · Haszno Score 77/100 · 🆕 17 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (19)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
 
 - [Export Sales Coordinator](https://haszno.com/hu/allasok/kulso/832516) – Beck And Partners Kft. – Debrecen · **85** · 🆕
 - [Ecommerce Optimization &amp; Content Specialist](https://haszno.com/hu/allasok/kulso/832697) – Tenengroup Ltd. – Hungary · remote · **84** · 🆕
@@ -23,8 +23,6 @@
 - [Csongrád diák pénztáros](https://haszno.com/hu/allasok/kulso/823410) – Pannon Work Zrt. – Csongrad · **81** · 🆕
 - [Hétvégi promóter diákmunka Pécsen](https://haszno.com/hu/allasok/kulso/823376) – Mads Marton Aron Iskolaszövetkezet – Pécs · **85** · 🆕
 - [Hétvégi promóter diákmunka Keszthelyen](https://haszno.com/hu/allasok/kulso/832672) – Mads Marton Aron Iskolaszövetkezet – Keszthely · **85** · 🆕
-- [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/832661) – Shell Hungary Kereskedelmi Zrt. – Balatonfüred · **85** · 🆕
-- [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/832537) – Shell Hungary Kereskedelmi Zrt. – Gyöngyös · **85** · 🆕
 
 ## Abacus Medicine Group (1)
 
@@ -1447,8 +1445,8 @@ Haszno Score: **73**/100
 
 Haszno Score: **83**/100
 
-- [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/832661) – Balatonfüred · **85** · 🆕
-- [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/832537) – Gyöngyös · **85** · 🆕
+- [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/832661) – Balatonfüred · **85**
+- [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/832537) – Gyöngyös · **85**
 - [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/803331) – Hungary · **77**
 - [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/769675) – Dunakeszi · **85**
 - [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/769674) – Mosonmagyaróvár · **85**

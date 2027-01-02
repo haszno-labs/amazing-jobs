@@ -1,6 +1,6 @@
 # Bratislava · Slovakia – Szlovákia
 
-2,558 open jobs · 993 companies · Haszno Score 72/100 · 🆕 8 new in 24 h
+2,552 open jobs · 990 companies · Haszno Score 72/100 · 🆕 8 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -630,12 +630,6 @@ Haszno Score: **80**/100
 Haszno Score: **78**/100
 
 - [Technical Support Engineer](https://haszno.com/hu/allasok/kulso/788577) – Bratislava · remote · **78**
-
-## Ayvens (1)
-
-Haszno Score: **62**/100
-
-- [Operations Executive](https://haszno.com/hu/allasok/kulso/574527) – Bratislava · **62**
 
 ## AZOWO s. r. o. (1)
 
@@ -1409,15 +1403,14 @@ Haszno Score: **79**/100
 
 - [Projektant – pozemné alebo vodohospodárske stavby](https://haszno.com/hu/allasok/kulso/758095) – Strojnícka, Bratislava · **79**
 
-## Covestro (5)
+## Covestro (4)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
 - [Buyer](https://haszno.com/hu/allasok/kulso/805380) – Bratislava · **78**
 - [Accountant at Accounts Payable (Maternity Leave Replacement)](https://haszno.com/hu/allasok/kulso/805379) – Bratislava · **78**
 - [Web Editor &amp; PIM Specialist](https://haszno.com/hu/allasok/kulso/735951) – Bratislava · **73**
 - [Senior HR Partner](https://haszno.com/hu/allasok/kulso/694927) – Bratislava · **73**
-- [Finance Intern (Student part-time)](https://haszno.com/hu/allasok/kulso/574529) – Bratislava · **66**
 
 ## Covestro (Slovakia) Services s. r. o. (13)
 
@@ -1476,9 +1469,9 @@ Haszno Score: **76**/100
 - [International Sales Manager/in mit Deutschkenntnissen](https://haszno.com/hu/allasok/kulso/791230) – Hálkova, Bratislava, Slowakei · **84**
 - [Senior Sales Supervisor mit aktiver Telefonie](https://haszno.com/hu/allasok/kulso/594544) – Hálkova, Bratislava, Slowakei · **68**
 
-## ČSOB Finančná skupina (36)
+## ČSOB Finančná skupina (35)
 
-Haszno Score: **73**/100
+Haszno Score: **74**/100
 
 - [Podpora projektového tímu ČSOB (M/Ž)](https://haszno.com/hu/allasok/kulso/820511) – Bratislava · **76**
 - [Poradca – ČSOB Bratislava (M/Ž)](https://haszno.com/hu/allasok/kulso/787254) – Bratislava · **76**
@@ -1494,7 +1487,6 @@ Haszno Score: **73**/100
 - [Prémiový bankár – ČSOB Bratislava (M/Ž)](https://haszno.com/hu/allasok/kulso/639170) – Bratislava · **76**
 - [Špecialista pre riadenie aktív a pasív (ALM) - ČSOB (M/Ž)](https://haszno.com/hu/allasok/kulso/639157) – Bratislava · **74**
 - [Brigádnik pre divíziu viazaných finančných agentov ČSOB Poisťovňa (M/Ž)](https://haszno.com/hu/allasok/kulso/636628) – Bratislava · **74**
-- [Účtovník pre ČSOB Poisťovňu (M/Ž)](https://haszno.com/hu/allasok/kulso/625545) – Bratislava · **66**
 - [PPC špecialista ČSOB (M/Ž)](https://haszno.com/hu/allasok/kulso/608726) – Bratislava · **74**
 - [Pracovník infolinky pre ČSOB (M/Ž)](https://haszno.com/hu/allasok/kulso/587765) – Bratislava · **69**
 - [Senior metodik účtovníctva pre ČSOB (M/Ž)](https://haszno.com/hu/allasok/kulso/585128) – Bratislava · **71**
@@ -3197,12 +3189,6 @@ Haszno Score: **65**/100
 
 - [Operátor / Montážnik (Bratislava) - aj pre ženy - 1400 € brutto + 9,30 € gastrolístky](https://haszno.com/hu/allasok/kulso/579259) – Bratislava · **65**
 
-## Johnson &amp; Johnson MedTech (1)
-
-Haszno Score: **66**/100
-
-- [Regulatory Affairs Specialist](https://haszno.com/hu/allasok/kulso/625543) – Bratislava · **66**
-
 ## Johnson Controls (3)
 
 Haszno Score: **84**/100
@@ -4797,11 +4783,10 @@ Haszno Score: **70**/100
 - [Asistent/ka terénnej sociálnej práce](https://haszno.com/hu/allasok/kulso/566477) – Mýtna 33, Bratislava · **69**
 - [Pracovník/pracovníčka pre komunitné a vzdelávacie aktivity](https://haszno.com/hu/allasok/kulso/557517) – Račianska 78, Bratislava · **69**
 
-## P3 Logistic Parks s.r.o. (2)
+## P3 Logistic Parks s.r.o. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **79**/100
 
-- [Junior Leasing Manager](https://haszno.com/hu/allasok/kulso/625539) – Bratislava · **61**
 - [Junior Leasing Manager](https://haszno.com/hu/allasok/kulso/587064) – Námestie Mateja Korvína 7842/1, Staré Mesto, Bratislava · **79**
 
 ## PAAS s.r.o. (1)
@@ -6846,12 +6831,6 @@ Haszno Score: **66**/100
 Haszno Score: **65**/100
 
 - [BMC Control-M platformový administrátor, 240 až 280€ / MD](https://haszno.com/hu/allasok/kulso/592156) – Bratislava · **65**
-
-## TMF Group (1)
-
-Haszno Score: **63**/100
-
-- [Junior Accountant](https://haszno.com/hu/allasok/kulso/625544) – Bratislava · **63**
 
 ## TMF Services Slovakia s. r. o. (1)
 

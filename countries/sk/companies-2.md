@@ -6,18 +6,6 @@ All jobs by company – Minden állás cégek szerint · Slovakia – Szlovákia
 
 [1](companies.md) · **2** · [3](companies-3.md) · [4](companies-4.md) · [5](companies-5.md)
 
-## EL PATRON, s. r. o. (1)
-
-Haszno Score: **71**/100
-
-- [Kaderník/Kaderníčka](https://haszno.com/hu/allasok/kulso/758093) – Žilina · **71**
-
-## EL-STRA s.r.o. (1)
-
-Haszno Score: **74**/100
-
-- [Elektrikár/Elektrikárka, Elektromontér/Elektromontérka](https://haszno.com/hu/allasok/kulso/557633) – Nitriansky kraj · **74**
-
 ## ELBA, a.s. Kremnica (8)
 
 Haszno Score: **80**/100
@@ -5074,12 +5062,6 @@ Haszno Score: **72**/100
 - [Kontrolór kvality - kovovýroba a zváranie](https://haszno.com/hu/allasok/kulso/575143) – Banská Bystrica · **71**
 - [Pracovná ponuka - Brúsič betónu](https://haszno.com/hu/allasok/kulso/566164) – Dunajská Lužná · **73**
 - [Pracovník zabezpečujúci výrobu/operátor výroby Hlohovec](https://haszno.com/hu/allasok/kulso/553900) – Hlohovec · **73**
-
-## Johnson &amp; Johnson MedTech (1)
-
-Haszno Score: **66**/100
-
-- [Regulatory Affairs Specialist](https://haszno.com/hu/allasok/kulso/625543) – Bratislava · **66**
 
 ## Johnson Controls (3)
 

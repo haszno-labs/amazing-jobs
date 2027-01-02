@@ -4466,11 +4466,10 @@ Haszno Score: **76**/100
 - [Hľadáme šikovného lakovníka – Dubnica nad Váhom/HPP/IČO/3 zmeny !](https://haszno.com/hu/allasok/kulso/549539) – Dubnica nad Váhom · **77**
 - [Strojírenský dělník Česká Třebová - HPP \| 31.900 Kč čistého \|pouze 1 směna \| Ubytování](https://haszno.com/hu/allasok/kulso/547704) – Česká Třebová · **81**
 
-## P3 Logistic Parks s.r.o. (2)
+## P3 Logistic Parks s.r.o. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **79**/100
 
-- [Junior Leasing Manager](https://haszno.com/hu/allasok/kulso/625539) – Bratislava · **61**
 - [Junior Leasing Manager](https://haszno.com/hu/allasok/kulso/587064) – Námestie Mateja Korvína 7842/1, Staré Mesto, Bratislava · **79**
 
 ## PAAS s.r.o. (1)
@@ -6464,3 +6463,13 @@ Haszno Score: **71**/100
 - [Senior IT Consultant – Technology Consulting (German Projects) (m/f)](https://haszno.com/hu/allasok/kulso/567022) – Bratislava · **73**
 - [Asistent/ka back office (m/ž)](https://haszno.com/hu/allasok/kulso/565782) – Bratislava · **71**
 - [Senior AP Accountant (m/f)](https://haszno.com/hu/allasok/kulso/552585) – Bratislava · **75**
+
+## PwC Slovakia (5)
+
+Haszno Score: **78**/100
+
+- [Senior Corporate Income TAX Consultant (CIT, M&amp;A) (m/f)](https://haszno.com/hu/allasok/kulso/782649) – Bratislava · **80**
+- [AR - Credit and Collection Support (m/f)](https://haszno.com/hu/allasok/kulso/778953) – Bratislava · **84**
+- [Project Manager with German (m/f)](https://haszno.com/hu/allasok/kulso/662178) – Košice · **71**
+- [Process Consultant – Technology Consulting (German Projects) (m/f)](https://haszno.com/hu/allasok/kulso/635842) – Bratislava · **77**
+- [Junior Accountant with German (m/f)](https://haszno.com/hu/allasok/kulso/593734) – Bratislava · **77**

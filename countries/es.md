@@ -1,12 +1,13 @@
 # Spain – Spanyolország
 
-238 open jobs · 113 companies · Haszno Score 73/100 · 🆕 13 new in 24 h
+239 open jobs · 113 companies · Haszno Score 73/100 · 🆕 14 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
 
 - [DevOps Engineer](https://haszno.com/hu/allasok/kulso/836234) – Allot – Spain · **70** · 🆕
+- [iOS Developer](https://haszno.com/hu/allasok/kulso/837596) – Airalo – Spain · remote · **85** · 🆕
 - [GenAI Engineer](https://haszno.com/hu/allasok/kulso/830450) – Minsait – Madrid, Community of Madrid, Spain · **69** · 🆕
 - [Basque (Euskara) &amp; English \| Remote Customer Support \| Phone &amp; Email \| Spain](https://haszno.com/hu/allasok/kulso/831920) – ModSquad – Spain · **78** · 🆕
 - [(Senior) Manager Quality Management Medical Devices &amp; Combination Products (m/f/](https://haszno.com/hu/allasok/kulso/827278) – Fresenius Group – Spain · **70** · 🆕
@@ -47,10 +48,11 @@ Haszno Score: **81**/100
 - [Animátor v hoteli - Španielsko - strava a ubytovanie zabezpečené - vhodné aj pre študentov](https://haszno.com/hu/allasok/kulso/582295) – Španielsko · **81**
 - [Čašníci, barmani v 4-hviezdičkovom kemping rezorte v Španielsku - strava a ubytovanie zabezpečené, vhodné pre páry a študentov](https://haszno.com/hu/allasok/kulso/576691) – Španielsko · **81**
 
-## Airalo (1)
+## Airalo (2)
 
-Haszno Score: **80**/100
+Haszno Score: **83**/100
 
+- [iOS Developer](https://haszno.com/hu/allasok/kulso/837596) – Spain · remote · **85** · 🆕
 - [iOS Developer](https://haszno.com/hu/allasok/kulso/788445) – Spain · **80**
 
 ## Allot (1)
@@ -265,9 +267,9 @@ Haszno Score: **70**/100
 
 ## GitLab (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Solutions Architect - ESP](https://haszno.com/hu/allasok/kulso/550806) – Spain · remote · **76**
+- [Solutions Architect - ESP](https://haszno.com/hu/allasok/kulso/550806) – Spain · remote · **73**
 
 ## Global Omnium (1)
 
@@ -580,9 +582,9 @@ Haszno Score: **62**/100
 
 ## Sierra (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Marketing Manager, Spain](https://haszno.com/hu/allasok/kulso/670067) – Spain · remote · **76**
+- [Marketing Manager, Spain](https://haszno.com/hu/allasok/kulso/670067) – Spain · remote · **71**
 
 ## Skillbourg (46)
 
@@ -819,6 +821,6 @@ Haszno Score: **70**/100
 
 ## Zone &amp;\#038; Co (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Product Manager, Procure-to-Pay](https://haszno.com/hu/allasok/kulso/670068) – Spain · remote · **80**
+- [Product Manager, Procure-to-Pay](https://haszno.com/hu/allasok/kulso/670068) – Spain · remote · **75**

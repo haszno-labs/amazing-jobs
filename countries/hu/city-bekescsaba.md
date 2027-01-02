@@ -1,12 +1,8 @@
 # Békéscsaba · Hungary – Magyarország
 
-18 open jobs · 13 companies · Haszno Score 79/100 · 🆕 1 new in 24 h
+18 open jobs · 13 companies · Haszno Score 79/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Településtervező munkatárs](https://haszno.com/hu/allasok/kulso/823248) – Mlr Studio Tervezo és Lebonyolito Kft. – Békéscsaba · **81** · 🆕
 
 ## Cool Airconditional Nyrt. (1)
 
@@ -63,7 +59,7 @@ Haszno Score: **85**/100
 
 Haszno Score: **81**/100
 
-- [Településtervező munkatárs](https://haszno.com/hu/allasok/kulso/823248) – Békéscsaba · **81** · 🆕
+- [Településtervező munkatárs](https://haszno.com/hu/allasok/kulso/823248) – Békéscsaba · **81**
 - [Generál/építész tervező munkatárs](https://haszno.com/hu/allasok/kulso/769797) – Békéscsaba · **81**
 - [Műszaki rajzoló — Békéscsaba](https://haszno.com/hu/allasok/kulso/750259) – Békéscsaba · **81**
 

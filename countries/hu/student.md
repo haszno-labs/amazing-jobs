@@ -187,7 +187,7 @@ Haszno Score: **66**/100
 
 ## Con Work Szolgáltató és Kereskedelmi Iskolaszövetkezet (7)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Szórakozóhelyi jegykezelő](https://haszno.com/hu/allasok/kulso/803278) – Hungary · **75**
 - [Konyhai kisegítős diákot keresünk](https://haszno.com/hu/allasok/kulso/803260) – Hungary · **75**
@@ -195,7 +195,7 @@ Haszno Score: **77**/100
 - [Barback diákmunka – Budapest szívében](https://haszno.com/hu/allasok/kulso/803256) – Budapest · **83**
 - [Poharas munka](https://haszno.com/hu/allasok/kulso/803253) – Hungary · **75**
 - [Hostess / Host belvárosi szórakozóhelyen](https://haszno.com/hu/allasok/kulso/803226) – Erzsebet · **83**
-- [Budapest Park – Poharas](https://haszno.com/hu/allasok/kulso/687644) – Budapest · **70**
+- [Budapest Park – Poharas](https://haszno.com/hu/allasok/kulso/687644) – Budapest · **68**
 
 ## Csobánkai Polgármesteri Hivatal (1)
 

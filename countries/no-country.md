@@ -1,10 +1,10 @@
 # Country not given – Ország nincs megadva
 
-1,642 open jobs · 664 companies · Haszno Score 73/100 · 🆕 82 new in 24 h
+1,639 open jobs · 661 companies · Haszno Score 73/100 · 🆕 80 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (82)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (80)
 
 - [Remote Interpreters Offshore](https://haszno.com/hu/allasok/kulso/836239) – Simplified Group BPO – Micronesia, Federated States of · **70** · 🆕
 - [Project Lead Data- en Control Centers (IPM)](https://haszno.com/hu/allasok/kulso/834865) – TenneT · **68** · 🆕
@@ -46,7 +46,7 @@
 - [Senior Project Manager - Life Sciences](https://haszno.com/hu/allasok/kulso/831917) – Welo Global – Argentina, Mexico · **80** · 🆕
 - [VIP Coordinator](https://haszno.com/hu/allasok/kulso/831919) – NEO GROUP – Uzbekistan · **70** · 🆕
 - [Co-Ladenleitung (W/M/D) (Teilzeit oder Vollzeit)](https://haszno.com/hu/allasok/kulso/831558) – Biobauernmarkt Hoffmeier – Versmold · **67** · 🆕
-- … 42 more, marked 🆕 in the company list (all parts)
+- … 40 more, marked 🆕 in the company list (all parts)
 
 ## 2innovate (1)
 
@@ -1279,7 +1279,7 @@ Haszno Score: **69**/100
 Haszno Score: **73**/100
 
 - [Applied AI Software Engineer III](https://haszno.com/hu/allasok/kulso/828091) – Tallahassee, FL · **78**
-- [SAP AI Transformation - Consultant - SAP BAIP](https://haszno.com/hu/allasok/kulso/819910) – Miami, FL · **78** · 🆕
+- [SAP AI Transformation - Consultant - SAP BAIP](https://haszno.com/hu/allasok/kulso/819910) – Miami, FL · **78**
 - [Applied AI Software Engineer III](https://haszno.com/hu/allasok/kulso/819907) – Greater Indianapolis · **78**
 - [Applied AI Software Engineer III](https://haszno.com/hu/allasok/kulso/819906) – Cincinnati, OH · **78**
 - [Senior Agentic AI Engineer — Healthcare AI](https://haszno.com/hu/allasok/kulso/806634) – Colorado Springs, CO · **78**
@@ -1328,7 +1328,7 @@ Haszno Score: **73**/100
 - [Senior Agentic AI Engineer — Healthcare AI](https://haszno.com/hu/allasok/kulso/694919) – San Diego, CA · **73**
 - [Manager, Product Engineering &amp; Development - Full-Stack Builder](https://haszno.com/hu/allasok/kulso/693694) – Greater St. John's Metropolitan Area · **71**
 - [Cyber Manager\: AI Security, Identity](https://haszno.com/hu/allasok/kulso/693686) – Las Vegas, NV · **71**
-- [Agentic Delivery Software Engineer III](https://haszno.com/hu/allasok/kulso/684189) – Miami, FL · **73**
+- [Agentic Delivery Software Engineer III](https://haszno.com/hu/allasok/kulso/684189) – Miami, FL · **71**
 - [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/684188) – Denver, CO · **73**
 - [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/684187) – Miami, FL · **73**
 - [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/684186) – Miami-Fort Lauderdale Area · **73**
@@ -1646,12 +1646,6 @@ Haszno Score: **78**/100
 
 - [Senior Security Engineer - Detection &amp; Response (m/f/x)](https://haszno.com/hu/allasok/kulso/798097) – Europe · **78**
 
-## Fisher Phillips (1)
-
-Haszno Score: **65**/100
-
-- [AI Solutions &amp; Automation Developer](https://haszno.com/hu/allasok/kulso/625552) – Atlanta, GA · **65**
-
 ## FlavorCloud (1)
 
 Haszno Score: **65**/100
@@ -1681,12 +1675,6 @@ Haszno Score: **77**/100
 Haszno Score: **72**/100
 
 - [Full-Stack Developer](https://haszno.com/hu/allasok/kulso/15286) – Worldwide · **72**
-
-## FMI (1)
-
-Haszno Score: **68**/100
-
-- [AI Automation Engineer – Consulting](https://haszno.com/hu/allasok/kulso/625556) – Raleigh, NC · remote · **68**
 
 ## Focused (6)
 
@@ -1841,9 +1829,9 @@ Haszno Score: **66**/100
 
 ## GitLab (1)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
-- [Staff Product Designer, AI Models](https://haszno.com/hu/allasok/kulso/638036) – Israel, Poland, United Kingdom · **73**
+- [Staff Product Designer, AI Models](https://haszno.com/hu/allasok/kulso/638036) – Israel, Poland, United Kingdom · **70**
 
 ## GoFasti (2)
 
@@ -3341,7 +3329,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **70**/100
 
-- [Ausbildung zur Medizinischen Fachangestellten (m/w/d)](https://haszno.com/hu/allasok/kulso/822322) – Bottrop-Eigen · **74** · 🆕
+- [Ausbildung zur Medizinischen Fachangestellten (m/w/d)](https://haszno.com/hu/allasok/kulso/822322) – Bottrop-Eigen · **74**
 - [Medizinische Fachangestellte (m/w/d)](https://haszno.com/hu/allasok/kulso/707190) – Linden Dahlhausen · **69**
 - [Ausbildung zur Medizinischen Fachangestellten (m/w/d)](https://haszno.com/hu/allasok/kulso/666150) – Holsterhausen · **67**
 
@@ -3809,9 +3797,9 @@ Haszno Score: **72**/100
 
 ## Samsara (2)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
-- [Core Account Executive - DACH](https://haszno.com/hu/allasok/kulso/689051) · **65**
+- [Core Account Executive - DACH](https://haszno.com/hu/allasok/kulso/689051) · **63**
 - [Enterprise Core Sales Engineer - DACH](https://haszno.com/hu/allasok/kulso/679996) – Austria, Germany, Switzerland · **70**
 
 ## SAP (3)
@@ -4958,12 +4946,6 @@ Haszno Score: **80**/100
 Haszno Score: **70**/100
 
 - [Engagement Manager](https://haszno.com/hu/allasok/kulso/735203) – Greater Amarillo Area · **70**
-
-## XiFin, Inc. (1)
-
-Haszno Score: **67**/100
-
-- [AI Developer, Implementations](https://haszno.com/hu/allasok/kulso/625555) – San Diego Metropolitan Area · **67**
 
 ## Xionex (1)
 

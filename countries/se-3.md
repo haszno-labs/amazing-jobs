@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-9,732 open jobs · 2,376 companies · Haszno Score 76/100 · 🆕 90 new in 24 h
+9,732 open jobs · 2,376 companies · Haszno Score 76/100 · 🆕 79 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1336,7 +1336,7 @@ Haszno Score: **72**/100
 - [Tandsköterska eller operationstandsköterska till Enheten för käkkirurgi](https://haszno.com/hu/allasok/kulso/745614) – Västerås · **76**
 - [Sjuksköterska till Närakuten/Akutvårdsenheten](https://haszno.com/hu/allasok/kulso/745607) – Köping · **76**
 - [Anestesisjuksköterska med arbetsledande funktion till EPOS, Sala](https://haszno.com/hu/allasok/kulso/695470) – Sala · **71**
-- [Undersköterska till Lågtröskelmottagningen](https://haszno.com/hu/allasok/kulso/683038) – Västerås · **71**
+- [Undersköterska till Lågtröskelmottagningen](https://haszno.com/hu/allasok/kulso/683038) – Västerås · **69**
 - [Servicemedarbetare/transportmedarbetare till transportservice i Västmanland](https://haszno.com/hu/allasok/kulso/638903) – Västerås · **69**
 - [Servicemedarbetare till vårdnära service i Västmanland](https://haszno.com/hu/allasok/kulso/638893) – Västerås · **69**
 - [Servicemedarbetare till städservice i Västmanland](https://haszno.com/hu/allasok/kulso/638870) – Västerås · **69**
@@ -5938,7 +5938,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **72**/100
 
-- [Avlösare och ledsagare för uppdrag i Vallentuna Kommun](https://haszno.com/hu/allasok/kulso/818529) – Vallentuna · **76** · 🆕
+- [Avlösare och ledsagare för uppdrag i Vallentuna Kommun](https://haszno.com/hu/allasok/kulso/818529) – Vallentuna · **76**
 - [Korallens vårdboende söker undersköterskor](https://haszno.com/hu/allasok/kulso/791301) – Vallentuna · **76**
 - [Aktivitetsledare till våra träffpunkter](https://haszno.com/hu/allasok/kulso/789337) – Vallentuna · **76**
 - [Enhetschef sökes till Väsbygårdens omvårdnadsavdelningar](https://haszno.com/hu/allasok/kulso/636336) – Vallentuna · **69**

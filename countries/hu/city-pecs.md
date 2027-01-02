@@ -1,18 +1,13 @@
 # Pécs · Hungary – Magyarország
 
-65 open jobs · 43 companies · Haszno Score 79/100 · 🆕 7 new in 24 h
+65 open jobs · 43 companies · Haszno Score 79/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Hétvégi promóter diákmunka Pécsen](https://haszno.com/hu/allasok/kulso/823376) – Mads Marton Aron Iskolaszövetkezet – Pécs · **85** · 🆕
 - [Gyorséttermi diákmunka a KFC-ben - Pécs Pláza](https://haszno.com/hu/allasok/kulso/823232) – Mads Marton Aron Iskolaszövetkezet – Pécs · **85** · 🆕
-- [Épületgépész tervező](https://haszno.com/hu/allasok/kulso/823246) – Csm Architect Szolgáltató és Tanacsado Kft. – Pécs · **81** · 🆕
-- [Hagyományos forgácsoló](https://haszno.com/hu/allasok/kulso/823377) – M Tech Forgacsolo Kft. – Pécs · **81** · 🆕
-- [CNC gépkezelő](https://haszno.com/hu/allasok/kulso/823378) – M Tech Forgacsolo Kft. – Pécs · **81** · 🆕
-- [CNC forgácsoló](https://haszno.com/hu/allasok/kulso/823379) – M Tech Forgacsolo Kft. – Pécs · **81** · 🆕
-- [CNC gépbeállító](https://haszno.com/hu/allasok/kulso/823380) – M Tech Forgacsolo Kft. – Pécs · **81** · 🆕
 
 ## Anitaliamo Kft. (1)
 
@@ -62,7 +57,7 @@ Haszno Score: **79**/100
 
 Haszno Score: **81**/100
 
-- [Épületgépész tervező](https://haszno.com/hu/allasok/kulso/823246) – Pécs · **81** · 🆕
+- [Épületgépész tervező](https://haszno.com/hu/allasok/kulso/823246) – Pécs · **81**
 - [Tartószerkezeti vezető tervező](https://haszno.com/hu/allasok/kulso/803306) – Pécs · **81**
 
 ## Decathlon (3)
@@ -133,10 +128,10 @@ Haszno Score: **83**/100
 
 Haszno Score: **81**/100
 
-- [CNC gépbeállító](https://haszno.com/hu/allasok/kulso/823380) – Pécs · **81** · 🆕
-- [CNC forgácsoló](https://haszno.com/hu/allasok/kulso/823379) – Pécs · **81** · 🆕
-- [CNC gépkezelő](https://haszno.com/hu/allasok/kulso/823378) – Pécs · **81** · 🆕
-- [Hagyományos forgácsoló](https://haszno.com/hu/allasok/kulso/823377) – Pécs · **81** · 🆕
+- [CNC gépbeállító](https://haszno.com/hu/allasok/kulso/823380) – Pécs · **81**
+- [CNC forgácsoló](https://haszno.com/hu/allasok/kulso/823379) – Pécs · **81**
+- [CNC gépkezelő](https://haszno.com/hu/allasok/kulso/823378) – Pécs · **81**
+- [Hagyományos forgácsoló](https://haszno.com/hu/allasok/kulso/823377) – Pécs · **81**
 
 ## Mads Marton Aron Iskolaszövetkezet (2)
 

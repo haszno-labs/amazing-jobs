@@ -6,19 +6,6 @@ All jobs by company – Minden állás cégek szerint · Hungary – Magyarorsz�
 
 [#–O](companies.md) · **O–Z**
 
-## Obi Hungary Retail Kft. (2)
-
-Haszno Score: **81**/100
-
-- [Osztályvezető (kert osztály) - Budaörs](https://haszno.com/hu/allasok/kulso/823286) – Budaörs · **81** · 🆕
-- [Adminisztrátor - Vevőkontaktáló - Szekszárd](https://haszno.com/hu/allasok/kulso/781704) – Szekszárd · **81**
-
-## OBO Bettermann Hungary Kft. (1)
-
-Haszno Score: **85**/100
-
-- [Gyártáselőkészítő (Industrial Engineer)](https://haszno.com/hu/allasok/kulso/831003) – PE · **85**
-
 ## Obudai Egyesitett (1)
 
 Haszno Score: **65**/100
@@ -375,9 +362,9 @@ Haszno Score: **76**/100
 
 ## Pater Barkanyi Janos Katolikus Ovoda Altalanos Iskola és Gimnazium (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Logopédus](https://haszno.com/hu/allasok/kulso/703599) – Nogradsipek · **73**
+- [Logopédus](https://haszno.com/hu/allasok/kulso/703599) – Nogradsipek · **71**
 
 ## Payer Industries Hungary Kft. (2)
 
@@ -1007,9 +994,9 @@ Haszno Score: **72**/100
 
 ## Quickborn Consulting Hungary Kft. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Business Consultant](https://haszno.com/hu/allasok/kulso/687612) – Hungary · **65**
+- [Business Consultant](https://haszno.com/hu/allasok/kulso/687612) – Hungary · **63**
 
 ## Rába Automotive Holding Plc. (1)
 
@@ -1138,10 +1125,10 @@ Haszno Score: **78**/100
 
 ## Reactor Kereskedelmi és Szolgáltató Kft. (2)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Gyártáselőkészítő, kalkulátor](https://haszno.com/hu/allasok/kulso/687642) – Hungary · **68**
-- [Kötészeti munkatárs](https://haszno.com/hu/allasok/kulso/687561) – Hungary · **68**
+- [Gyártáselőkészítő, kalkulátor](https://haszno.com/hu/allasok/kulso/687642) – Hungary · **66**
+- [Kötészeti munkatárs](https://haszno.com/hu/allasok/kulso/687561) – Hungary · **66**
 
 ## Real Fem Bt. (1)
 
@@ -1398,9 +1385,9 @@ Haszno Score: **87**/100
 
 ## Rozmaring Szalo Hutes és Klimatechnikai Kft. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Gépészmérnök](https://haszno.com/hu/allasok/kulso/687627) – Hungary · **65**
+- [Gépészmérnök](https://haszno.com/hu/allasok/kulso/687627) – Hungary · **63**
 
 ## Rsm Hungary Zrt. (1)
 
@@ -1542,9 +1529,9 @@ Haszno Score: **62**/100
 
 ## Sarvari Szent Laszlo Kórház (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Segédápoló](https://haszno.com/hu/allasok/kulso/687564) – Sárvár · **73**
+- [Segédápoló](https://haszno.com/hu/allasok/kulso/687564) – Sárvár · **71**
 
 ## Saubermacher Kristaly Kft. (1)
 
@@ -1795,12 +1782,12 @@ Haszno Score: **73**/100
 
 Haszno Score: **83**/100
 
-- [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/832661) – Balatonfüred · **85** · 🆕
-- [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/832537) – Gyöngyös · **85** · 🆕
+- [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/832661) – Balatonfüred · **85**
+- [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/832537) – Gyöngyös · **85**
 - [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/803331) – Hungary · **77**
 - [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/769675) – Dunakeszi · **85**
 - [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/769674) – Mosonmagyaróvár · **85**
-- [Kútkezelőt keresünk](https://haszno.com/hu/allasok/kulso/687560) – Gyöngyös · **85**
+- [Kútkezelőt keresünk](https://haszno.com/hu/allasok/kulso/687560) – Gyöngyös · **83**
 - [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/669392) – Nagykoros · **78**
 
 ## Shell Pécs Zsolnay Vilmos utca 4. (2)
@@ -2427,9 +2414,9 @@ Haszno Score: **73**/100
 
 ## Szegedi Nemzetkozi Altalanos Iskola (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Preschool Teacher](https://haszno.com/hu/allasok/kulso/687694) – Szeged · **73**
+- [Preschool Teacher](https://haszno.com/hu/allasok/kulso/687694) – Szeged · **71**
 
 ## Szent Borbala Otthon Nonprofit Kozhasznu Kft. (1)
 
@@ -3510,9 +3497,9 @@ Haszno Score: **70**/100
 
 ## Varda Garden Kereskedelmi és Szolgáltató Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Nemzetközi tehergépkocsi vezető](https://haszno.com/hu/allasok/kulso/703643) – Pap · **73**
+- [Nemzetközi tehergépkocsi vezető](https://haszno.com/hu/allasok/kulso/703643) – Pap · **71**
 
 ## Varga Akku Kft. (1)
 

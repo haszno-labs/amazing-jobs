@@ -1,6 +1,6 @@
 # Ireland – Írország
 
-54 open jobs · 38 companies · Haszno Score 74/100 · 🆕 7 new in 24 h
+53 open jobs · 37 companies · Haszno Score 74/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -195,12 +195,6 @@ Haszno Score: **69**/100
 Haszno Score: **78**/100
 
 - [Customer Success Manager](https://haszno.com/hu/allasok/kulso/804022) – Ireland · remote · **78**
-
-## SMBC Group (1)
-
-Haszno Score: **61**/100
-
-- [AI &amp; Software Delivery Automation Engineer](https://haszno.com/hu/allasok/kulso/625549) – Tralee, County Kerry, Ireland · remote · **61**
 
 ## The Clorox Company (2)
 

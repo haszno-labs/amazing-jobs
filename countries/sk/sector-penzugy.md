@@ -1,6 +1,6 @@
 # Finance – Pénzügy · Slovakia – Szlovákia
 
-285 open jobs · 129 companies · Haszno Score 74/100
+282 open jobs · 127 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -128,12 +128,11 @@ Haszno Score: **64**/100
 - [Accountant](https://haszno.com/hu/allasok/kulso/651052) – Bratislava · **70**
 - [Finance Controller](https://haszno.com/hu/allasok/kulso/594526) – Bratislava · **58**
 
-## Covestro (2)
+## Covestro (1)
 
-Haszno Score: **72**/100
+Haszno Score: **78**/100
 
 - [Accountant at Accounts Payable (Maternity Leave Replacement)](https://haszno.com/hu/allasok/kulso/805379) – Bratislava · **78**
-- [Finance Intern (Student part-time)](https://haszno.com/hu/allasok/kulso/574529) – Bratislava · **66**
 
 ## Covestro (Slovakia) Services s. r. o. (3)
 
@@ -651,12 +650,6 @@ Haszno Score: **80**/100
 - [AR - Credit and Collection Support (m/f)](https://haszno.com/hu/allasok/kulso/778953) – Bratislava · **84**
 - [Junior Accountant with German (m/f)](https://haszno.com/hu/allasok/kulso/593734) – Bratislava · **77**
 
-## Ralliant (1)
-
-Haszno Score: **66**/100
-
-- [Payroll Analyst](https://haszno.com/hu/allasok/kulso/552202) – Slovakia · remote · **66**
-
 ## Rastislav Sojka (2)
 
 Haszno Score: **69**/100
@@ -847,12 +840,6 @@ Haszno Score: **75**/100
 Haszno Score: **77**/100
 
 - [Business Controller \| Buď partnerom manažmentu](https://haszno.com/hu/allasok/kulso/609084) – Lamačská cesta 3b, Karlova Ves · **77**
-
-## TMF Group (1)
-
-Haszno Score: **63**/100
-
-- [Junior Accountant](https://haszno.com/hu/allasok/kulso/625544) – Bratislava · **63**
 
 ## TMF Services Slovakia s. r. o. (1)
 

@@ -130,7 +130,7 @@
 ## Balatonfüred (3)
 
 - [Csatlakozz a legújabb KFC csapatához - Balatonfüred - Diákmunka](https://haszno.com/hu/allasok/kulso/823241) – Mads Marton Aron Iskolaszövetkezet – Balatonfüred · **85** · 🆕
-- [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/832661) – Shell Hungary Kereskedelmi Zrt. – Balatonfüred · **85** · 🆕
+- [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/832661) – Shell Hungary Kereskedelmi Zrt. – Balatonfüred · **85**
 - [Informatikai referens](https://haszno.com/hu/allasok/kulso/686434) – Balatonfüredi Tankerületi Központ – Balatonfüred · **70**
 
 ## Balatonkenese (2)
@@ -159,8 +159,8 @@
 
 ## Barcs (4)
 
-- [Hegesztő](https://haszno.com/hu/allasok/kulso/832608) – Mrv Sthal Kereskedelmi és Szolgáltató Kft. – Barcs · **81** · 🆕
-- [Telepítő munkatárs külső munkaterületre](https://haszno.com/hu/allasok/kulso/832610) – Mrv Sthal Kereskedelmi és Szolgáltató Kft. – Barcs · **81** · 🆕
+- [Hegesztő](https://haszno.com/hu/allasok/kulso/832608) – Mrv Sthal Kereskedelmi és Szolgáltató Kft. – Barcs · **81**
+- [Telepítő munkatárs külső munkaterületre](https://haszno.com/hu/allasok/kulso/832610) – Mrv Sthal Kereskedelmi és Szolgáltató Kft. – Barcs · **81**
 - [Lakatos](https://haszno.com/hu/allasok/kulso/750295) – Mrv Sthal Kereskedelmi és Szolgáltató Kft. – Barcs · **81**
 - [2. Üzletvezető-helyettes - Barcs, Erkel F. utca 2. (8 órás munkaidő)](https://haszno.com/hu/allasok/kulso/659322) – Lidl – Barcs · **77**
 
@@ -840,13 +840,13 @@
 ## Gyöngyös (13)
 
 - [Bemutatótermi értékesítő - Gyöngyös](https://haszno.com/hu/allasok/kulso/832534) – Balint és Tarsai Kft. – Gyöngyös · **81** · 🆕
-- [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/832537) – Shell Hungary Kereskedelmi Zrt. – Gyöngyös · **85** · 🆕
+- [Shop eladót keresünk](https://haszno.com/hu/allasok/kulso/832537) – Shell Hungary Kereskedelmi Zrt. – Gyöngyös · **85**
 - [Rendezvényértékesítési munkatárs](https://haszno.com/hu/allasok/kulso/781603) – Hotel Ozon Kft. – Gyöngyös · **78**
 - [Hegesztő](https://haszno.com/hu/allasok/kulso/781609) – Innomechanika Kft. – Gyöngyös · **81**
 - [Üzletvezető - Gyöngyös, Budai Nagy Antal tér 10. (8 órás munkarend)](https://haszno.com/hu/allasok/kulso/761029) – Lidl – Gyöngyös · **84**
 - [Vevői kapcsolattartó/technológus](https://haszno.com/hu/allasok/kulso/741107) – Innomechanika Kft. – Gyöngyös · **76**
 - [Vízvezetékszerelő-karbantartó](https://haszno.com/hu/allasok/kulso/703552) – Mate Egyetemi Szolgáltató Nonprofit Kft. – Gyöngyös · **73**
-- [Kútkezelőt keresünk](https://haszno.com/hu/allasok/kulso/687560) – Shell Hungary Kereskedelmi Zrt. – Gyöngyös · **85**
+- [Kútkezelőt keresünk](https://haszno.com/hu/allasok/kulso/687560) – Shell Hungary Kereskedelmi Zrt. – Gyöngyös · **83**
 - [Mikrovállalati tanácsadó - Gyöngyös](https://haszno.com/hu/allasok/kulso/660572) – Erste Bank Hungary Zrt. – Gyöngyös · **78**
 - [Bankfióki hitelezési tanácsadó - Gyöngyös](https://haszno.com/hu/allasok/kulso/660573) – Erste Bank Hungary Zrt. – Gyöngyös · **78**
 - [IT Desktop Support(Dispatch/On demand)](https://haszno.com/hu/allasok/kulso/686377) – Axiom Technologies – Gyöngyös · remote · **71**
@@ -1132,7 +1132,7 @@
 
 ## Kiskunhalas (4)
 
-- [Ingatlanközvetítő szakértő](https://haszno.com/hu/allasok/kulso/823365) – Arany Centrum Ingatlanhasznosito és Szolgáltató Kft. – Kiskunhalas · **78** · 🆕
+- [Ingatlanközvetítő szakértő](https://haszno.com/hu/allasok/kulso/823365) – Arany Centrum Ingatlanhasznosito és Szolgáltató Kft. – Kiskunhalas · **78**
 - [Bankfióki tanácsadó - Kiskunhalas (határozott idő)](https://haszno.com/hu/allasok/kulso/760842) – Erste Bank Hungary Zrt. – Kiskunhalas · **85**
 - [Eladó - részmunkaidő (Kiskunhalas)](https://haszno.com/hu/allasok/kulso/629849) – Kik Textil és Non Food Kft. – Kiskunhalas · **53**
 - [Bolti eladó (Kiskunhalas)](https://haszno.com/hu/allasok/kulso/635319) – ALDI – Kiskunhalas · **77**
@@ -1219,7 +1219,7 @@
 
 ## Kunfeherto (1)
 
-- [AWI hegesztőt keresünk](https://haszno.com/hu/allasok/kulso/687646) – Faddikorr Tartalygyarto Femfelszoro és Gepgyarto Javito Kft. – Kunfeherto · **73**
+- [AWI hegesztőt keresünk](https://haszno.com/hu/allasok/kulso/687646) – Faddikorr Tartalygyarto Femfelszoro és Gepgyarto Javito Kft. – Kunfeherto · **71**
 
 ## Labatlan (1)
 
@@ -1398,8 +1398,8 @@
 
 ## Nagyatad (3)
 
-- [Radiológus szakorvos](https://haszno.com/hu/allasok/kulso/703632) – Nagyatadi Kórház – Nagyatad · **76**
-- [Pszichiáter szakorvos](https://haszno.com/hu/allasok/kulso/703633) – Nagyatadi Kórház – Nagyatad · **76**
+- [Radiológus szakorvos](https://haszno.com/hu/allasok/kulso/703632) – Nagyatadi Kórház – Nagyatad · **74**
+- [Pszichiáter szakorvos](https://haszno.com/hu/allasok/kulso/703633) – Nagyatadi Kórház – Nagyatad · **74**
 - [Univerzális tanácsadó - Nagyatád](https://haszno.com/hu/allasok/kulso/589154) – Mbh Bank Nyrt. – Nagyatad · **78**
 
 ## Nagycenk (1)
@@ -1461,7 +1461,7 @@
 
 ## Nogradsipek (1)
 
-- [Logopédus](https://haszno.com/hu/allasok/kulso/703599) – Pater Barkanyi Janos Katolikus Ovoda Altalanos Iskola és Gimnazium – Nogradsipek · **73**
+- [Logopédus](https://haszno.com/hu/allasok/kulso/703599) – Pater Barkanyi Janos Katolikus Ovoda Altalanos Iskola és Gimnazium – Nogradsipek · **71**
 
 ## Nyergesújfalu (1)
 
@@ -1570,7 +1570,7 @@
 
 ## Pap (1)
 
-- [Nemzetközi tehergépkocsi vezető](https://haszno.com/hu/allasok/kulso/703643) – Varda Garden Kereskedelmi és Szolgáltató Kft. – Pap · **73**
+- [Nemzetközi tehergépkocsi vezető](https://haszno.com/hu/allasok/kulso/703643) – Varda Garden Kereskedelmi és Szolgáltató Kft. – Pap · **71**
 
 ## Pápa (9)
 
@@ -1745,7 +1745,7 @@
 
 ## Sárospatak (2)
 
-- [Gépi forgácsoló(esztergályos területre)](https://haszno.com/hu/allasok/kulso/687683) – Boss Hungaria Kft. – Sarospatak · **73**
+- [Gépi forgácsoló(esztergályos területre)](https://haszno.com/hu/allasok/kulso/687683) – Boss Hungaria Kft. – Sarospatak · **71**
 - [kollégiumi nevelőtanár](https://haszno.com/hu/allasok/kulso/644086) – Sárospataki Tankerületi Központ – Sárospatak · **75**
 
 ## Sárvár (6)
@@ -1753,7 +1753,7 @@
 - [Éttermi kisegítő - Diákmunka](https://haszno.com/hu/allasok/kulso/823230) – Pannon Work Iskolaszövetkezet – Sárvár · **83** · 🆕
 - [Sales Manager](https://haszno.com/hu/allasok/kulso/821251) – WHC Heads – Sárvár · **84**
 - [Forgácsolástechnológiai mérnök](https://haszno.com/hu/allasok/kulso/781717) – Raba Nyrt. – Sárvár · **78**
-- [Segédápoló](https://haszno.com/hu/allasok/kulso/687564) – Sarvari Szent Laszlo Kórház – Sárvár · **73**
+- [Segédápoló](https://haszno.com/hu/allasok/kulso/687564) – Sarvari Szent Laszlo Kórház – Sárvár · **71**
 - [Forgácsolástechnológiai mérnök](https://haszno.com/hu/allasok/kulso/663796) – Rába Automotive Holding Plc. – Sárvár · **80**
 - [Termékfejlesztő-konstruktor mérnök](https://haszno.com/hu/allasok/kulso/248686) – Provertha Electronic Components Zrt. – Sárvár · **66**
 
@@ -1982,7 +1982,7 @@
 ## Tihany (2)
 
 - [Junior Rendszergazda](https://haszno.com/hu/allasok/kulso/601426) – Club Tihany Zrt. – Tihany · **76**
-- [Masszőr](https://haszno.com/hu/allasok/kulso/516029) – Club Tihany Zrt. – Tihany · **76**
+- [Masszőr](https://haszno.com/hu/allasok/kulso/516029) – Club Tihany Zrt. – Tihany · **73**
 
 ## Tiszabercel (1)
 

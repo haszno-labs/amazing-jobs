@@ -1,12 +1,8 @@
 # Agriculture – Mezőgazdaság · Hungary – Magyarország
 
-30 open jobs · 25 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
+30 open jobs · 25 companies · Haszno Score 76/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Agrisk szaktanácsadó](https://haszno.com/hu/allasok/kulso/823261) – Elso Agrarbiztositasi Portal Kft. – Hungary · **70** · 🆕
 
 ## Agrargep (1)
 
@@ -36,7 +32,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **70**/100
 
-- [Agrisk szaktanácsadó](https://haszno.com/hu/allasok/kulso/823261) – Hungary · **70** · 🆕
+- [Agrisk szaktanácsadó](https://haszno.com/hu/allasok/kulso/823261) – Hungary · **70**
 
 ## Faber Kft. (1)
 
@@ -76,9 +72,9 @@ Haszno Score: **76**/100
 
 ## Le Sorelle Kereskedelmi és Szolgáltató Bt. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Patikus](https://haszno.com/hu/allasok/kulso/687540) – Hungary · **70**
+- [Patikus](https://haszno.com/hu/allasok/kulso/687540) – Hungary · **68**
 
 ## Lidea Hungary Kft. (1)
 

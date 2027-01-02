@@ -1,13 +1,14 @@
 # Poland – Lengyelország
 
-662 open jobs · 102 companies · Haszno Score 74/100 · 🆕 17 new in 24 h
+663 open jobs · 102 companies · Haszno Score 74/100 · 🆕 18 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
 
 - [AIS ISC Digital &amp; AI Capabilities, Director](https://haszno.com/hu/allasok/kulso/836378) – GE HealthCare – Poland · **80** · 🆕
 - [Field Application Engineer IP&amp;E](https://haszno.com/hu/allasok/kulso/836423) – Arrow Electronics, Inc. – Poland · **88** · 🆕
+- [Lead Business Analyst – Freelance](https://haszno.com/hu/allasok/kulso/837597) – Lingaro – Poland · remote · **84** · 🆕
 - [AI Developer](https://haszno.com/hu/allasok/kulso/829800) – Atos – Wrocław, Dolnośląskie, Poland · **80** · 🆕
 - [Senior Sales Manager](https://haszno.com/hu/allasok/kulso/831865) – Ocado Group – Poland · **70** · 🆕
 - [Senior Technical Support Engineer - Cortex XDR](https://haszno.com/hu/allasok/kulso/831916) – Palo Alto Networks – Poland · **80** · 🆕
@@ -339,12 +340,12 @@ Haszno Score: **80**/100
 
 ## GitLab (4)
 
-Haszno Score: **79**/100
+Haszno Score: **76**/100
 
-- [Intermediate Backend Engineer, Pipeline Authoring](https://haszno.com/hu/allasok/kulso/795319) – Poland · remote · **81**
-- [Staff Software Engineer (Go), Security Platform\: Secrets Manager](https://haszno.com/hu/allasok/kulso/696089) – Poland · remote · **81**
-- [Staff Software Engineer, Security Platform\: Dependency Firewall and Build Security](https://haszno.com/hu/allasok/kulso/696088) – Poland · remote · **81**
-- [Senior Software Engineer (Go), Security Platform\: Secrets Manager](https://haszno.com/hu/allasok/kulso/620919) – Poland · remote · **74**
+- [Intermediate Backend Engineer, Pipeline Authoring](https://haszno.com/hu/allasok/kulso/795319) – Poland · remote · **78**
+- [Staff Software Engineer (Go), Security Platform\: Secrets Manager](https://haszno.com/hu/allasok/kulso/696089) – Poland · remote · **78**
+- [Staff Software Engineer, Security Platform\: Dependency Firewall and Build Security](https://haszno.com/hu/allasok/kulso/696088) – Poland · remote · **78**
+- [Senior Software Engineer (Go), Security Platform\: Secrets Manager](https://haszno.com/hu/allasok/kulso/620919) – Poland · remote · **71**
 
 ## HEADSCOUT s.r.o. (1)
 
@@ -445,10 +446,11 @@ Haszno Score: **80**/100
 
 - [Senior AI Platform Engineer (Generative &amp; Agentic AI)](https://haszno.com/hu/allasok/kulso/796264) – Warsaw, Mazowieckie, Poland · remote · **80**
 
-## Lingaro (8)
+## Lingaro (9)
 
-Haszno Score: **76**/100
+Haszno Score: **77**/100
 
+- [Lead Business Analyst – Freelance](https://haszno.com/hu/allasok/kulso/837597) – Poland · remote · **84** · 🆕
 - [Fullstack Python Developer - freelance](https://haszno.com/hu/allasok/kulso/793568) – Poland · **77**
 - [Fullstack Python Developer - freelance](https://haszno.com/hu/allasok/kulso/790104) – Poland · remote · **78**
 - [Lead Business Analyst – Freelance](https://haszno.com/hu/allasok/kulso/782980) – Poland · **77**

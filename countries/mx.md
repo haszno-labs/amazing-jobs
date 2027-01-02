@@ -1,6 +1,6 @@
 # Mexico – Mexikó
 
-162 open jobs · 101 companies · Haszno Score 73/100 · 🆕 13 new in 24 h
+161 open jobs · 101 companies · Haszno Score 73/100 · 🆕 13 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -364,13 +364,12 @@ Haszno Score: **65**/100
 
 - [Business Development Manager - Industrial Services, USA Market](https://haszno.com/hu/allasok/kulso/707563) – Mexico · **65**
 
-## Lingaro (3)
+## Lingaro (2)
 
 Haszno Score: **75**/100
 
 - [Change Manager](https://haszno.com/hu/allasok/kulso/790413) – Mexico · remote · **78**
 - [Scrum Master](https://haszno.com/hu/allasok/kulso/621159) – Mexico · remote · **71**
-- [Service Level Manager](https://haszno.com/hu/allasok/kulso/591387) – Mexico · remote · **75**
 
 ## Lux Decor Collection (1)
 

@@ -182,9 +182,9 @@ Haszno Score: **67**/100
 
 ## Con Work Szolgáltató és Kereskedelmi Iskolaszövetkezet (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Budapest Park – Poharas](https://haszno.com/hu/allasok/kulso/687644) – Budapest · **70**
+- [Budapest Park – Poharas](https://haszno.com/hu/allasok/kulso/687644) – Budapest · **68**
 
 ## CS Outsource (1)
 
@@ -374,9 +374,9 @@ Haszno Score: **77**/100
 
 ## Hamori Waldorf Altalanos Iskola Gimnazium és Alapfoku Muveszeti Iskola (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Osztálytanító](https://haszno.com/hu/allasok/kulso/687684) – Miskolc · **80**
+- [Osztálytanító](https://haszno.com/hu/allasok/kulso/687684) – Miskolc · **78**
 
 ## Hotel Ozon Kft. (1)
 
@@ -487,11 +487,11 @@ Haszno Score: **72**/100
 
 ## Medical Egeszsegcentrum Kft. (3)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Kardiológus](https://haszno.com/hu/allasok/kulso/703561) – Hatvan · **78**
-- [Szájsebész](https://haszno.com/hu/allasok/kulso/703559) – Hatvan · **78**
-- [Érsebész](https://haszno.com/hu/allasok/kulso/703553) – Hatvan · **78**
+- [Kardiológus](https://haszno.com/hu/allasok/kulso/703561) – Hatvan · **76**
+- [Szájsebész](https://haszno.com/hu/allasok/kulso/703559) – Hatvan · **76**
+- [Érsebész](https://haszno.com/hu/allasok/kulso/703553) – Hatvan · **76**
 
 ## Mercedes-Benz Group (1)
 

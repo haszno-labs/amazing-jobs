@@ -1,10 +1,10 @@
 # Budapest · Hungary – Magyarország
 
-1,664 open jobs · 691 companies · Haszno Score 77/100 · 🆕 35 new in 24 h
+1,664 open jobs · 691 companies · Haszno Score 77/100 · 🆕 32 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (35)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (32)
 
 - [Accounts Receivable Specialist, French-speaking](https://haszno.com/hu/allasok/kulso/829933) – Chart Industries, Inc. – Budapest · **88** · 🆕
 - [Solution Architect](https://haszno.com/hu/allasok/kulso/829788) – MOL Group – Budapest · **82** · 🆕
@@ -38,9 +38,6 @@
 - [Kávé, szép kilátás, laza hangulat - barista diákmunka a Promenade Starbucks-ban](https://haszno.com/hu/allasok/kulso/823285) – Mads Marton Aron Iskolaszövetkezet – Budapest · **85** · 🆕
 - [Foglalkozás-egészségügyi szakorvos](https://haszno.com/hu/allasok/kulso/820438) – Bosch Hungary – Budapest · **80** · 🆕
 - [Foglalkozás-egészségügyi szakápoló ( 2 év határozott idős kismama pótlás)](https://haszno.com/hu/allasok/kulso/820437) – wherewework Jobs – Budapest · **84** · 🆕
-- [IT AI Governance Manager](https://haszno.com/hu/allasok/kulso/819881) – GRAPHISOFT – Budapest · **77** · 🆕
-- [Hatóanyaggyártó](https://haszno.com/hu/allasok/kulso/819880) – Egis Pharmaceuticals PLC – Budapest · **92** · 🆕
-- [Műszaki raktáros (üzemi)](https://haszno.com/hu/allasok/kulso/819878) – Egis Pharmaceuticals PLC – Budapest · **92** · 🆕
 
 ## 4flow (1)
 
@@ -936,10 +933,10 @@ Haszno Score: **81**/100
 
 ## Con Work Szolgáltató és Kereskedelmi Iskolaszövetkezet (2)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Barback diákmunka – Budapest szívében](https://haszno.com/hu/allasok/kulso/803256) – Budapest · **83**
-- [Budapest Park – Poharas](https://haszno.com/hu/allasok/kulso/687644) – Budapest · **70**
+- [Budapest Park – Poharas](https://haszno.com/hu/allasok/kulso/687644) – Budapest · **68**
 
 ## Conductus Kft. (1)
 
@@ -1396,8 +1393,8 @@ Haszno Score: **83**/100
 
 Haszno Score: **87**/100
 
-- [Hatóanyaggyártó](https://haszno.com/hu/allasok/kulso/819880) – Budapest · **92** · 🆕
-- [Műszaki raktáros (üzemi)](https://haszno.com/hu/allasok/kulso/819878) – Budapest · **92** · 🆕
+- [Hatóanyaggyártó](https://haszno.com/hu/allasok/kulso/819880) – Budapest · **92**
+- [Műszaki raktáros (üzemi)](https://haszno.com/hu/allasok/kulso/819878) – Budapest · **92**
 - [Szenior GMP minőségbiztosító](https://haszno.com/hu/allasok/kulso/791043) – Budapest · **90**
 - [Minőségbiztosítási mérnök](https://haszno.com/hu/allasok/kulso/753153) – Budapest · **85**
 - [Szolgáltató üzem energetikai gépkezelő](https://haszno.com/hu/allasok/kulso/745765) – Budapest · **87**
@@ -1953,7 +1950,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **77**/100
 
-- [IT AI Governance Manager](https://haszno.com/hu/allasok/kulso/819881) – Budapest · **77** · 🆕
+- [IT AI Governance Manager](https://haszno.com/hu/allasok/kulso/819881) – Budapest · **77**
 
 ## Grawe Eletbiztosito Zrt. (1)
 

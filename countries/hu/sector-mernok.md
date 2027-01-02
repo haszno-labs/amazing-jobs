@@ -704,9 +704,9 @@ Haszno Score: **78**/100
 
 ## Msc Mernoki Tervezo és Tanacsado Kft. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Gyakorlott hídtervező mérnök](https://haszno.com/hu/allasok/kulso/687628) – Hungary · **65**
+- [Gyakorlott hídtervező mérnök](https://haszno.com/hu/allasok/kulso/687628) – Hungary · **63**
 
 ## Msci Kft. (1)
 

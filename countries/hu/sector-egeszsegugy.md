@@ -1,6 +1,6 @@
 # Healthcare – Egészségügy · Hungary – Magyarország
 
-169 open jobs · 98 companies · Haszno Score 76/100 · 🆕 3 new in 24 h
+168 open jobs · 97 companies · Haszno Score 76/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -18,17 +18,11 @@ Haszno Score: **80**/100
 
 ## Affidea Group Kft. (3)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Foglalkozás-Egészségügyi Szakorvos](https://haszno.com/hu/allasok/kulso/687645) – Hungary · **68**
-- [Foglalkozás egészségügyi asszisztens](https://haszno.com/hu/allasok/kulso/687643) – Hungary · **68**
-- [Mentőtiszt / Mentőápoló](https://haszno.com/hu/allasok/kulso/687563) – Hungary · **68**
-
-## Alimentiv (1)
-
-Haszno Score: **73**/100
-
-- [Sr. Clinical Research Associate (Hungary)](https://haszno.com/hu/allasok/kulso/468078) – Hungary · remote · **73**
+- [Foglalkozás-Egészségügyi Szakorvos](https://haszno.com/hu/allasok/kulso/687645) – Hungary · **66**
+- [Foglalkozás egészségügyi asszisztens](https://haszno.com/hu/allasok/kulso/687643) – Hungary · **66**
+- [Mentőtiszt / Mentőápoló](https://haszno.com/hu/allasok/kulso/687563) – Hungary · **66**
 
 ## Arany Osz Nyugdijas Otthon Szolgáltató Kozhasznu Nonprofit Kft. (1)
 
@@ -341,13 +335,13 @@ Haszno Score: **77**/100
 
 ## Medical Egeszsegcentrum Kft. (5)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Fogászati szakasszisztens](https://haszno.com/hu/allasok/kulso/703560) – Hatvan · **78**
-- [Kardiológus szakasszisztens](https://haszno.com/hu/allasok/kulso/703558) – Hatvan · **78**
-- [Egészségügyi szakasszisztens](https://haszno.com/hu/allasok/kulso/703556) – Hatvan · **78**
-- [Fül- Orr- Gégész szakorvos](https://haszno.com/hu/allasok/kulso/703555) – Hatvan · **78**
-- [Fogorvos](https://haszno.com/hu/allasok/kulso/703554) – Hatvan · **78**
+- [Fogászati szakasszisztens](https://haszno.com/hu/allasok/kulso/703560) – Hatvan · **76**
+- [Kardiológus szakasszisztens](https://haszno.com/hu/allasok/kulso/703558) – Hatvan · **76**
+- [Egészségügyi szakasszisztens](https://haszno.com/hu/allasok/kulso/703556) – Hatvan · **76**
+- [Fül- Orr- Gégész szakorvos](https://haszno.com/hu/allasok/kulso/703555) – Hatvan · **76**
+- [Fogorvos](https://haszno.com/hu/allasok/kulso/703554) – Hatvan · **76**
 
 ## Medicare Zrt. (12)
 
@@ -398,10 +392,10 @@ Haszno Score: **78**/100
 
 ## Nagyatadi Kórház (2)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Pszichiáter szakorvos](https://haszno.com/hu/allasok/kulso/703633) – Nagyatad · **76**
-- [Radiológus szakorvos](https://haszno.com/hu/allasok/kulso/703632) – Nagyatad · **76**
+- [Pszichiáter szakorvos](https://haszno.com/hu/allasok/kulso/703633) – Nagyatad · **74**
+- [Radiológus szakorvos](https://haszno.com/hu/allasok/kulso/703632) – Nagyatad · **74**
 
 ## Nemzeti Elelmiszerlanc Biztonsagi Hivatal (1)
 
@@ -445,9 +439,9 @@ Haszno Score: **58**/100
 
 ## Pater Barkanyi Janos Katolikus Ovoda Altalanos Iskola és Gimnazium (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Logopédus](https://haszno.com/hu/allasok/kulso/703599) – Nogradsipek · **73**
+- [Logopédus](https://haszno.com/hu/allasok/kulso/703599) – Nogradsipek · **71**
 
 ## Phoenix Pharma Zrt. (1)
 
@@ -522,9 +516,9 @@ Haszno Score: **75**/100
 
 ## Sarvari Szent Laszlo Kórház (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Segédápoló](https://haszno.com/hu/allasok/kulso/687564) – Sárvár · **73**
+- [Segédápoló](https://haszno.com/hu/allasok/kulso/687564) – Sárvár · **71**
 
 ## Semmelweis University (2)
 

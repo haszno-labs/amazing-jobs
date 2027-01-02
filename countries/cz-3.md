@@ -6623,9 +6623,9 @@ Haszno Score: **56**/100
 
 ## Veeam Software (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [MuleSoft Development Engineer](https://haszno.com/hu/allasok/kulso/670078) – Czechia · remote · **80**
+- [MuleSoft Development Engineer](https://haszno.com/hu/allasok/kulso/670078) – Czechia · remote · **75**
 
 ## VEED STAV s.r.o. (1)
 
@@ -9460,9 +9460,9 @@ Haszno Score: **66**/100
 
 ## Zone &amp;\#038; Co (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Product Director](https://haszno.com/hu/allasok/kulso/670072) – Czechia · remote · **78**
+- [Product Director](https://haszno.com/hu/allasok/kulso/670072) – Czechia · remote · **73**
 
 ## ZOPOS a.s. (1)
 

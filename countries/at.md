@@ -6,7 +6,7 @@
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (19)
 
-- [Microsoft Security &amp; AI Governance Specialist](https://haszno.com/hu/allasok/kulso/836405) – Experts Inside AG – Austria · **88** · 🆕
+- [Microsoft Security &amp; AI Governance Specialist](https://haszno.com/hu/allasok/kulso/836405) – Experts Inside AG – Austria · **85** · 🆕
 - [Product Owner, Technical - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822531) – Bjak – Austria · **80** · 🆕
 - [Technical Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822542) – Bjak – Austria · **80** · 🆕
 - [Product Engineer - AI Finance](https://haszno.com/hu/allasok/kulso/822548) – Bjak – Austria · **80** · 🆕
@@ -168,9 +168,9 @@ Haszno Score: **76**/100
 
 ## Experts Inside AG (1)
 
-Haszno Score: **88**/100
+Haszno Score: **85**/100
 
-- [Microsoft Security &amp; AI Governance Specialist](https://haszno.com/hu/allasok/kulso/836405) – Austria · **88** · 🆕
+- [Microsoft Security &amp; AI Governance Specialist](https://haszno.com/hu/allasok/kulso/836405) – Austria · **85** · 🆕
 
 ## FILAS Group s.r.o. (2)
 
@@ -206,9 +206,9 @@ Haszno Score: **70**/100
 
 ## GitLab (1)
 
-Haszno Score: **81**/100
+Haszno Score: **78**/100
 
-- [Senior Account Executive](https://haszno.com/hu/allasok/kulso/795314) – Austria · remote · **81**
+- [Senior Account Executive](https://haszno.com/hu/allasok/kulso/795314) – Austria · remote · **78**
 
 ## Greisinger GmbH (4)
 

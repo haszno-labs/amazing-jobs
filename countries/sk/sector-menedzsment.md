@@ -1,6 +1,6 @@
 # Management – Menedzsment · Slovakia – Szlovákia
 
-1,088 open jobs · 552 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+1,086 open jobs · 551 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -325,12 +325,6 @@ Haszno Score: **69**/100
 Haszno Score: **80**/100
 
 - [Learning &amp; Development Manager](https://haszno.com/hu/allasok/kulso/608907) – Panenská, Bratislava · **80**
-
-## Ayvens (1)
-
-Haszno Score: **62**/100
-
-- [Operations Executive](https://haszno.com/hu/allasok/kulso/574527) – Bratislava · **62**
 
 ## B+N Slovakia Facility Services spol. s r.o. (1)
 
@@ -2488,11 +2482,10 @@ Haszno Score: **57**/100
 
 - [Event &amp; Community Lead (Bratislava)](https://haszno.com/hu/allasok/kulso/595323) – 29. augusta 36a, Bratislava · **57**
 
-## P3 Logistic Parks s.r.o. (2)
+## P3 Logistic Parks s.r.o. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **79**/100
 
-- [Junior Leasing Manager](https://haszno.com/hu/allasok/kulso/625539) – Bratislava · **61**
 - [Junior Leasing Manager](https://haszno.com/hu/allasok/kulso/587064) – Námestie Mateja Korvína 7842/1, Staré Mesto, Bratislava · **79**
 
 ## ParkDots s.r.o. (1)

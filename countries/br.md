@@ -1,6 +1,6 @@
 # Brazil – Brazília
 
-320 open jobs · 201 companies · Haszno Score 71/100 · 🆕 8 new in 24 h
+318 open jobs · 201 companies · Haszno Score 71/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -532,13 +532,11 @@ Haszno Score: **80**/100
 
 - [Lead Finance Specialist - Project Finance (Taubaté/SP)](https://haszno.com/hu/allasok/kulso/813090) – Brazil · **80**
 
-## GitLab (3)
+## GitLab (1)
 
 Haszno Score: **75**/100
 
-- [Senior Solutions Architect, LATAM Public Sector](https://haszno.com/hu/allasok/kulso/737444) – Brazil · remote · **78**
-- [Strategic Account Executive - Brazil](https://haszno.com/hu/allasok/kulso/602399) – Brazil · remote · **74**
-- [Strategic Account Executive, Financial Services - Brazil](https://haszno.com/hu/allasok/kulso/602398) – Brazil · remote · **74**
+- [Senior Solutions Architect, LATAM Public Sector](https://haszno.com/hu/allasok/kulso/737444) – Brazil · remote · **75**
 
 ## GOOPER RH DIGITAL (2)
 

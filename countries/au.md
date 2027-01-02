@@ -1,6 +1,6 @@
 # Australia – Ausztrália
 
-112 open jobs · 61 companies · Haszno Score 73/100 · 🆕 14 new in 24 h
+111 open jobs · 61 companies · Haszno Score 73/100 · 🆕 14 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -189,10 +189,10 @@ Haszno Score: **77**/100
 
 ## GitLab (2)
 
-Haszno Score: **81**/100
+Haszno Score: **78**/100
 
-- [Candidate Experience Specialist, Contractor (AUS)](https://haszno.com/hu/allasok/kulso/770636) – Australia · remote · **83**
-- [Business Development Representative, Australia](https://haszno.com/hu/allasok/kulso/696326) – Australia · remote · **78**
+- [Candidate Experience Specialist, Contractor (AUS)](https://haszno.com/hu/allasok/kulso/770636) – Australia · remote · **80**
+- [Business Development Representative, Australia](https://haszno.com/hu/allasok/kulso/696326) – Australia · remote · **75**
 
 ## Grondia (CampOne GmbH) (1)
 
@@ -380,12 +380,11 @@ Haszno Score: **65**/100
 
 - [Dedicated Counsellor Australia](https://haszno.com/hu/allasok/kulso/666544) – Australia · **65**
 
-## StackAdapt (2)
+## StackAdapt (1)
 
-Haszno Score: **70**/100
+Haszno Score: **71**/100
 
 - [Senior Sales Manager (NSW)](https://haszno.com/hu/allasok/kulso/737482) – Australia · remote · **71**
-- [Senior Sales Manager](https://haszno.com/hu/allasok/kulso/602410) – Australia · remote · **69**
 
 ## Talentful (2)
 

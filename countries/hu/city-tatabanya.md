@@ -50,9 +50,9 @@ Haszno Score: **81**/100
 
 ## Ignacz Busz Kereskedelmi Fuvarozo és Szolgáltató Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Karbantartó](https://haszno.com/hu/allasok/kulso/703589) – Tatabánya · **73**
+- [Karbantartó](https://haszno.com/hu/allasok/kulso/703589) – Tatabánya · **71**
 
 ## Inter Cars Hungaria Kft. (1)
 

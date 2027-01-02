@@ -1,6 +1,6 @@
 # Student and casual work – Diákmunka, alkalmi munka · Slovakia – Szlovákia
 
-367 open jobs · 225 companies · Haszno Score 71/100
+366 open jobs · 224 companies · Haszno Score 71/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -268,12 +268,6 @@ Haszno Score: **63**/100
 Haszno Score: **79**/100
 
 - [Dlhodobá brigáda pre študentov VŠ - Asistenčný pracovník/čka](https://haszno.com/hu/allasok/kulso/651032) – Ružinovská 44, Ružinov · **79**
-
-## Covestro (1)
-
-Haszno Score: **66**/100
-
-- [Finance Intern (Student part-time)](https://haszno.com/hu/allasok/kulso/574529) – Bratislava · **66**
 
 ## Covestro (Slovakia) Services s. r. o. (1)
 

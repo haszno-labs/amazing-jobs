@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/pl.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2027-01-01T23:11:44.991Z</updated>
+  <updated>2027-01-02T01:11:43.426Z</updated>
   <entry>
     <title>AIS ISC Digital &amp; AI Capabilities, Director – GE HealthCare</title>
     <id>https://haszno.com/hu/allasok/kulso/836378</id>
@@ -21,6 +21,14 @@
     <published>2027-01-01T19:31:50.000Z</published>
     <updated>2027-01-01T19:31:50.000Z</updated>
     <summary>Poland · Haszno Score 88/100</summary>
+  </entry>
+  <entry>
+    <title>Lead Business Analyst – Freelance – Lingaro</title>
+    <id>https://haszno.com/hu/allasok/kulso/837597</id>
+    <link href="https://haszno.com/hu/allasok/kulso/837597"/>
+    <published>2027-01-01T15:39:11.000Z</published>
+    <updated>2027-01-01T15:39:11.000Z</updated>
+    <summary>remote · Haszno Score 84/100</summary>
   </entry>
   <entry>
     <title>AI Developer – Atos</title>
@@ -379,8 +387,8 @@
     <id>https://haszno.com/hu/allasok/kulso/795319</id>
     <link href="https://haszno.com/hu/allasok/kulso/795319"/>
     <published>2026-12-30T10:22:05.000Z</published>
-    <updated>2026-12-30T10:22:05.000Z</updated>
-    <summary>remote · Haszno Score 81/100</summary>
+    <updated>2027-01-02T01:11:43.426Z</updated>
+    <summary>remote · Haszno Score 78/100</summary>
   </entry>
   <entry>
     <title>Principal .NET Engineer (Product Owner) – Euroclear</title>
@@ -397,13 +405,5 @@
     <published>2026-12-30T08:26:54.000Z</published>
     <updated>2026-12-30T08:26:54.000Z</updated>
     <summary>Poland · Haszno Score 70/100</summary>
-  </entry>
-  <entry>
-    <title>AI Engineer – XTB</title>
-    <id>https://haszno.com/hu/allasok/kulso/788462</id>
-    <link href="https://haszno.com/hu/allasok/kulso/788462"/>
-    <published>2026-12-30T08:17:11.000Z</published>
-    <updated>2026-12-31T23:11:26.973Z</updated>
-    <summary>Poland · Haszno Score 73/100</summary>
   </entry>
 </feed>

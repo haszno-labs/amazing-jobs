@@ -14,7 +14,7 @@
 - [Trainer - Power BI (Freelance)](https://haszno.com/hu/allasok/kulso/836299) – Blue Ocean Corporation India PVT LTD – India · **81** · 🆕
 - [Trainer - Procurement (Freelance)](https://haszno.com/hu/allasok/kulso/836298) – Blue Ocean Corporation India PVT LTD – India · **81** · 🆕
 - [Full-Stack Developer](https://haszno.com/hu/allasok/kulso/836337) – Asset Bridge – India · **73** · 🆕
-- [Staff Software Engineer](https://haszno.com/hu/allasok/kulso/836346) – GitLab – India · **80** · 🆕
+- [Staff Software Engineer](https://haszno.com/hu/allasok/kulso/836346) – GitLab – India · **77** · 🆕
 - [Measurement Technician](https://haszno.com/hu/allasok/kulso/836358) – Porch Group – India · **75** · 🆕
 - [HubSpot Business Analyst](https://haszno.com/hu/allasok/kulso/836431) – Scale IR – India · **70** · 🆕
 - [Software Engineer - Senior (Automation &amp; AI)](https://haszno.com/hu/allasok/kulso/830992) – Cummins India – Pune Division, Maharashtra, India · **73** · 🆕
@@ -614,10 +614,10 @@ Haszno Score: **68**/100
 
 ## GitLab (2)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
-- [Staff Software Engineer](https://haszno.com/hu/allasok/kulso/836346) – India · **80** · 🆕
-- [Senior Software Engineer - AI Engineering\: Agent Foundations](https://haszno.com/hu/allasok/kulso/593779) – Bengaluru, Karnataka, India · remote · **74**
+- [Staff Software Engineer](https://haszno.com/hu/allasok/kulso/836346) – India · **77** · 🆕
+- [Senior Software Engineer - AI Engineering\: Agent Foundations](https://haszno.com/hu/allasok/kulso/593779) – Bengaluru, Karnataka, India · remote · **71**
 
 ## Give (1)
 

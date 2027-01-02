@@ -1,17 +1,17 @@
 # Slovakia – Szlovákia
 
-10,737 open jobs · 3,715 companies · Haszno Score 73/100 · 🆕 14 new in 24 h
+10,729 open jobs · 3,710 companies · Haszno Score 73/100 · 🆕 14 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/sk.xml)
 
 - [All jobs by company (A–Z) – Minden állás cégek szerint (A–Z)](sk/companies.md) ([1](sk/companies.md) · [2](sk/companies-2.md) · [3](sk/companies-3.md) · [4](sk/companies-4.md) · [5](sk/companies-5.md))
-- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,254)
+- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,243)
 
 ## By city – Települések szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [Bratislava](sk/city-bratislava.md) | 2,558 | 8 |
+| [Bratislava](sk/city-bratislava.md) | 2,552 | 8 |
 | [Košice](sk/city-kosice.md) | 535 |  |
 | [Nitra](sk/city-nitra.md) | 369 |  |
 | [Trnava](sk/city-trnava.md) | 285 |  |
@@ -27,7 +27,7 @@
 | [Nové Mesto nad Váhom](sk/city-nove-mesto-nad-vahom.md) | 110 |  |
 | [Poprad](sk/city-poprad.md) | 104 |  |
 | [Zvolen](sk/city-zvolen.md) | 104 |  |
-| [Piešťany](sk/city-piestany.md) | 100 |  |
+| [Piešťany](sk/city-piestany.md) | 99 |  |
 | [Levice](sk/city-levice.md) | 98 |  |
 | [Ružinov](sk/city-ruzinov.md) | 98 | 2 |
 | [Trenčiansky kraj](sk/city-trenciansky-kraj.md) | 94 |  |
@@ -105,22 +105,22 @@
 | [Sládkovičovo](sk/city-sladkovicovo.md) | 15 |  |
 | [Veľký Šariš](sk/city-velky-saris.md) | 15 |  |
 | [Other places – Többi település](sk/city-other.md) | 1,730 |  |
-| [Place not given – Hely nincs megadva](sk/city-unknown.md) | 370 | 1 |
+| [Place not given – Hely nincs megadva](sk/city-unknown.md) | 369 | 1 |
 
 ## By sector – Szakterület szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [**Student and casual work – Diákmunka, alkalmi munka**](sk/student.md) | 367 |  |
-| [Other – Egyéb](sk/sector-egyeb.md) | 4,763 | 1 |
-| [Management – Menedzsment](sk/sector-menedzsment.md) | 1,088 | 1 |
+| [**Student and casual work – Diákmunka, alkalmi munka**](sk/student.md) | 366 |  |
+| [Other – Egyéb](sk/sector-egyeb.md) | 4,761 | 1 |
+| [Management – Menedzsment](sk/sector-menedzsment.md) | 1,086 | 1 |
 | [Marketing](sk/sector-marketing.md) | 884 | 8 |
 | [Engineering – Mérnöki munka](sk/sector-mernok.md) | 724 | 2 |
 | [Administration – Adminisztráció](sk/sector-adminisztracio.md) | 564 | 1 |
 | [IT](sk/sector-it.md) | 539 | 1 |
 | [Sales – Értékesítés](sk/sector-ertekesites.md) | 499 |  |
 | [Manufacturing – Gyártás](sk/sector-gyartas.md) | 481 |  |
-| [Finance – Pénzügy](sk/sector-penzugy.md) | 285 |  |
+| [Finance – Pénzügy](sk/sector-penzugy.md) | 282 |  |
 | [Healthcare – Egészségügy](sk/sector-egeszsegugy.md) | 257 |  |
 | [Logistics – Logisztika](sk/sector-logisztika.md) | 151 |  |
 | [Hospitality – Vendéglátás](sk/sector-vendeglatas.md) | 135 |  |
@@ -129,7 +129,7 @@
 | [Customer service – Ügyfélszolgálat](sk/sector-ugyfelszolgalat.md) | 47 |  |
 | [Translation – Fordítás](sk/sector-forditas.md) | 38 |  |
 | [Education – Oktatás](sk/sector-oktatas.md) | 31 |  |
-| [Legal – Jog](sk/sector-jog.md) | 28 |  |
+| [Legal – Jog](sk/sector-jog.md) | 27 |  |
 | [Cleaning – Takarítás](sk/sector-takaritas.md) | 26 |  |
 | [Agriculture – Mezőgazdaság](sk/sector-mezogazdasag.md) | 15 |  |
 | [Beauty – Szépségipar](sk/sector-szepsegipar.md) | 8 |  |

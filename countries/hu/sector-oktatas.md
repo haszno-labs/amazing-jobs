@@ -280,9 +280,9 @@ Haszno Score: **68**/100
 
 ## Szegedi Nemzetkozi Altalanos Iskola (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Preschool Teacher](https://haszno.com/hu/allasok/kulso/687694) – Szeged · **73**
+- [Preschool Teacher](https://haszno.com/hu/allasok/kulso/687694) – Szeged · **71**
 
 ## Szent II. János Pál Katolikus Általános Iskola (4)
 

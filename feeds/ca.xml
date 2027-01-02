@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/ca.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2027-01-01T23:11:44.991Z</updated>
+  <updated>2027-01-02T01:11:43.426Z</updated>
   <entry>
     <title>Sales Representative Agent - Remote – American Income Life Insurance Company</title>
     <id>https://haszno.com/hu/allasok/kulso/836242</id>
@@ -13,6 +13,14 @@
     <published>2027-01-01T20:51:26.000Z</published>
     <updated>2027-01-01T20:51:26.000Z</updated>
     <summary>Canada · Haszno Score 75/100</summary>
+  </entry>
+  <entry>
+    <title>Senior AI/ML Engineer – Limbic</title>
+    <id>https://haszno.com/hu/allasok/kulso/837832</id>
+    <link href="https://haszno.com/hu/allasok/kulso/837832"/>
+    <published>2027-01-01T20:41:19.000Z</published>
+    <updated>2027-01-01T20:41:19.000Z</updated>
+    <summary>remote · Haszno Score 78/100</summary>
   </entry>
   <entry>
     <title>Senior Sales Engineer (Canada) – D3 Security</title>
@@ -61,6 +69,14 @@
     <published>2027-01-01T19:31:50.000Z</published>
     <updated>2027-01-01T19:31:50.000Z</updated>
     <summary>Anguilla, Antigua and Barbuda, Aruba, Bahamas, Barbados, Belize, Bermuda, Bonaire, Sint Eustatius and Saba, Canada, Cayman Islands, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, El Salvador · Haszno Score 78/100</summary>
+  </entry>
+  <entry>
+    <title>Engineering Manager - Canada – Ashby</title>
+    <id>https://haszno.com/hu/allasok/kulso/837869</id>
+    <link href="https://haszno.com/hu/allasok/kulso/837869"/>
+    <published>2027-01-01T17:52:12.000Z</published>
+    <updated>2027-01-01T17:52:12.000Z</updated>
+    <summary>remote · Haszno Score 78/100</summary>
   </entry>
   <entry>
     <title>Applied Scientist II - Advertiser Optimization – Instacart</title>
@@ -389,21 +405,5 @@
     <published>2026-12-31T13:26:37.000Z</published>
     <updated>2026-12-31T13:26:37.000Z</updated>
     <summary>remote · Haszno Score 78/100</summary>
-  </entry>
-  <entry>
-    <title>Localization Specialist - Bilingual Mexican Spanish – D2L</title>
-    <id>https://haszno.com/hu/allasok/kulso/814760</id>
-    <link href="https://haszno.com/hu/allasok/kulso/814760"/>
-    <published>2026-12-31T09:50:49.000Z</published>
-    <updated>2026-12-31T09:50:49.000Z</updated>
-    <summary>remote · Haszno Score 78/100</summary>
-  </entry>
-  <entry>
-    <title>Product Manager, Measurement Experience – Vantage</title>
-    <id>https://haszno.com/hu/allasok/kulso/814762</id>
-    <link href="https://haszno.com/hu/allasok/kulso/814762"/>
-    <published>2026-12-31T09:50:45.000Z</published>
-    <updated>2026-12-31T09:50:45.000Z</updated>
-    <summary>remote · Haszno Score 72/100</summary>
   </entry>
 </feed>

@@ -1,6 +1,6 @@
 # Singapore – Szingapúr
 
-100 open jobs · 54 companies · Haszno Score 71/100 · 🆕 15 new in 24 h
+99 open jobs · 54 companies · Haszno Score 71/100 · 🆕 15 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -169,14 +169,13 @@ Haszno Score: **81**/100
 - [Practice Lead / Capability Lead (Modernisation / Cloud / AI Ops) - APAC](https://haszno.com/hu/allasok/kulso/827406) – Singapore · **81** · 🆕
 - [G03 - Platform Operations Engineer](https://haszno.com/hu/allasok/kulso/802596) – Singapore · **81**
 
-## GitLab (4)
+## GitLab (3)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Director of Success Architects](https://haszno.com/hu/allasok/kulso/790484) – Singapore · remote · **81**
-- [Senior Solutions Architect (Singapore)](https://haszno.com/hu/allasok/kulso/737368) – Singapore · remote · **78**
-- [Solutions Architect (Singapore)](https://haszno.com/hu/allasok/kulso/621160) – Singapore · remote · **76**
-- [Enterprise Account Executive - Singapore](https://haszno.com/hu/allasok/kulso/602409) – Singapore · remote · **76**
+- [Director of Success Architects](https://haszno.com/hu/allasok/kulso/790484) – Singapore · remote · **78**
+- [Senior Solutions Architect (Singapore)](https://haszno.com/hu/allasok/kulso/737368) – Singapore · remote · **75**
+- [Solutions Architect (Singapore)](https://haszno.com/hu/allasok/kulso/621160) – Singapore · remote · **73**
 
 ## GovTech Singapore (3)
 

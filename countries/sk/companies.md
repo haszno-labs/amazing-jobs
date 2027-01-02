@@ -1183,12 +1183,6 @@ Haszno Score: **61**/100
 - [Solution Architect](https://haszno.com/hu/allasok/kulso/584258) – Pribinova 19, Bratislava · **62**
 - [Obchodník s vášňou pre predaj v HR riešeniach – Bratislava](https://haszno.com/hu/allasok/kulso/567152) – Bratislavský kraj · **62**
 
-## Almo Group Transport (1)
-
-Haszno Score: **59**/100
-
-- [Dispečer medzinárodnej nákladnej dopravy](https://haszno.com/hu/allasok/kulso/625546) – Piešťany · **59**
-
 ## ALO jewelry CZ, s.r.o. (1)
 
 Haszno Score: **80**/100
@@ -2423,12 +2417,6 @@ Haszno Score: **79**/100
 Haszno Score: **68**/100
 
 - [Vodič/vodička MKD sk. C+E / sk. C (frigo) – až 100 € v čistom za každý deň na ceste, aj víkendy a pauzy](https://haszno.com/hu/allasok/kulso/575396) – Slovakia · **68**
-
-## Ayvens (1)
-
-Haszno Score: **62**/100
-
-- [Operations Executive](https://haszno.com/hu/allasok/kulso/574527) – Bratislava · **62**
 
 ## AZ CAR, s.r.o. (5)
 
@@ -5120,15 +5108,14 @@ Haszno Score: **79**/100
 
 - [Projektant – pozemné alebo vodohospodárske stavby](https://haszno.com/hu/allasok/kulso/758095) – Strojnícka, Bratislava · **79**
 
-## Covestro (5)
+## Covestro (4)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
 - [Buyer](https://haszno.com/hu/allasok/kulso/805380) – Bratislava · **78**
 - [Accountant at Accounts Payable (Maternity Leave Replacement)](https://haszno.com/hu/allasok/kulso/805379) – Bratislava · **78**
 - [Web Editor &amp; PIM Specialist](https://haszno.com/hu/allasok/kulso/735951) – Bratislava · **73**
 - [Senior HR Partner](https://haszno.com/hu/allasok/kulso/694927) – Bratislava · **73**
-- [Finance Intern (Student part-time)](https://haszno.com/hu/allasok/kulso/574529) – Bratislava · **66**
 
 ## Covestro (Slovakia) Services s. r. o. (13)
 
@@ -5244,7 +5231,7 @@ Haszno Score: **69**/100
 - [AUTOELEKTRIKÁŘ – UHERSKÝ BROD Ubytování zdarma \| Uherské Hradiště](https://haszno.com/hu/allasok/kulso/592734) – Uherský Brod · **70**
 - [Řidič kamionu po Evropě – ubytování zdarma – co slíbíme, to dodržíme!](https://haszno.com/hu/allasok/kulso/585693) – Uherský Brod · **68**
 
-## ČSOB Finančná skupina (81)
+## ČSOB Finančná skupina (80)
 
 Haszno Score: **74**/100
 
@@ -5281,7 +5268,6 @@ Haszno Score: **74**/100
 - [Reprezentant ČSOB Poisťovne pre Košice (M/Ž)](https://haszno.com/hu/allasok/kulso/639162) – Košice · **76**
 - [Špecialista pre riadenie aktív a pasív (ALM) - ČSOB (M/Ž)](https://haszno.com/hu/allasok/kulso/639157) – Bratislava · **74**
 - [Brigádnik pre divíziu viazaných finančných agentov ČSOB Poisťovňa (M/Ž)](https://haszno.com/hu/allasok/kulso/636628) – Bratislava · **74**
-- [Účtovník pre ČSOB Poisťovňu (M/Ž)](https://haszno.com/hu/allasok/kulso/625545) – Bratislava · **66**
 - [Obchodník pre Trnavu - ČSOB Leasing (M/Ž)](https://haszno.com/hu/allasok/kulso/608737) – Trnava · **74**
 - [PPC špecialista ČSOB (M/Ž)](https://haszno.com/hu/allasok/kulso/608726) – Bratislava · **74**
 - [Klientsky pracovník pre Poštovú banku - Dolný Kubín (M/Ž)](https://haszno.com/hu/allasok/kulso/607500) – Dolný Kubín · **76**
@@ -7279,3 +7265,15 @@ Haszno Score: **73**/100
 
 - [IT administrátor/ka (siete, servery, M365, automatizácia s AI)](https://haszno.com/hu/allasok/kulso/592652) – Nitra · **68**
 - [E-shop administrátor/ka](https://haszno.com/hu/allasok/kulso/575151) – Priemyselná 11, Nitra · **77**
+
+## EL PATRON, s. r. o. (1)
+
+Haszno Score: **71**/100
+
+- [Kaderník/Kaderníčka](https://haszno.com/hu/allasok/kulso/758093) – Žilina · **71**
+
+## EL-STRA s.r.o. (1)
+
+Haszno Score: **74**/100
+
+- [Elektrikár/Elektrikárka, Elektromontér/Elektromontérka](https://haszno.com/hu/allasok/kulso/557633) – Nitriansky kraj · **74**

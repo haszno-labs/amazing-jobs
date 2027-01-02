@@ -1,6 +1,6 @@
 # France – Franciaország
 
-744 open jobs · 78 companies · Haszno Score 75/100 · 🆕 5 new in 24 h
+743 open jobs · 78 companies · Haszno Score 75/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1125,14 +1125,13 @@ Haszno Score: **70**/100
 - [Formateur - ACACED](https://haszno.com/hu/allasok/kulso/763071) – France · **70**
 - [Infirmier libéral - Formateur](https://haszno.com/hu/allasok/kulso/763069) – France · **70**
 
-## Welo Global (4)
+## Welo Global (3)
 
 Haszno Score: **72**/100
 
 - [Project Sceptrum - Multilingual AI Coding Evaluation Specialist - French](https://haszno.com/hu/allasok/kulso/814479) – France · remote · **81**
 - [MSR Project - French (France) Quality Control](https://haszno.com/hu/allasok/kulso/679340) – France · remote · **79**
 - [Ads Quality Rater - Dutch (France)](https://haszno.com/hu/allasok/kulso/572749) – France · remote · **56**
-- [MSR Project - French (France) Culture Expert (V2)](https://haszno.com/hu/allasok/kulso/508433) – France · remote · **71**
 
 ## Y Strategie (1)
 

@@ -1,6 +1,6 @@
 # Japan – Japán
 
-53 open jobs · 32 companies · Haszno Score 76/100 · 🆕 12 new in 24 h
+52 open jobs · 32 companies · Haszno Score 76/100 · 🆕 12 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -135,12 +135,11 @@ Haszno Score: **71**/100
 - [Localization Quality Controller - Korean - Project-based Freelance Position](https://haszno.com/hu/allasok/kulso/573522) – Japan · **73**
 - [Freelance English - Korean or Japanese - Korean Linguist](https://haszno.com/hu/allasok/kulso/573521) – Japan · **68**
 
-## GitLab (2)
+## GitLab (1)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Senior Professional Services Engineer, Japan](https://haszno.com/hu/allasok/kulso/737370) – Japan · remote · **76**
-- [Customer Success Architect, Japan](https://haszno.com/hu/allasok/kulso/602411) – Japan · remote · **74**
+- [Senior Professional Services Engineer, Japan](https://haszno.com/hu/allasok/kulso/737370) – Japan · remote · **73**
 
 ## GoGlobal (1)
 

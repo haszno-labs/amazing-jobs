@@ -1768,9 +1768,9 @@ Haszno Score: **75**/100
 
 ## Quickborn Consulting Hungary Kft. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Business Consultant](https://haszno.com/hu/allasok/kulso/687612) – Hungary · **65**
+- [Business Consultant](https://haszno.com/hu/allasok/kulso/687612) – Hungary · **63**
 
 ## Raben Trans European Hungary Kft. (1)
 

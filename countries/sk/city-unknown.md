@@ -1134,12 +1134,6 @@ Haszno Score: **67**/100
 - [Penetration Tester - Junior (m/f/d)](https://haszno.com/hu/allasok/kulso/587133) – Remote work · **65**
 - [Workplace Mobile Intune Engineer](https://haszno.com/hu/allasok/kulso/548430) – Remote work · **72**
 
-## Ralliant (1)
-
-Haszno Score: **66**/100
-
-- [Payroll Analyst](https://haszno.com/hu/allasok/kulso/552202) – Slovakia · remote · **66**
-
 ## RAVEN a. s. (3)
 
 Haszno Score: **68**/100

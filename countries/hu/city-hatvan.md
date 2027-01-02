@@ -60,16 +60,16 @@ Haszno Score: **69**/100
 
 ## Medical Egeszsegcentrum Kft. (8)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Kardiológus](https://haszno.com/hu/allasok/kulso/703561) – Hatvan · **78**
-- [Fogászati szakasszisztens](https://haszno.com/hu/allasok/kulso/703560) – Hatvan · **78**
-- [Szájsebész](https://haszno.com/hu/allasok/kulso/703559) – Hatvan · **78**
-- [Kardiológus szakasszisztens](https://haszno.com/hu/allasok/kulso/703558) – Hatvan · **78**
-- [Egészségügyi szakasszisztens](https://haszno.com/hu/allasok/kulso/703556) – Hatvan · **78**
-- [Fül- Orr- Gégész szakorvos](https://haszno.com/hu/allasok/kulso/703555) – Hatvan · **78**
-- [Fogorvos](https://haszno.com/hu/allasok/kulso/703554) – Hatvan · **78**
-- [Érsebész](https://haszno.com/hu/allasok/kulso/703553) – Hatvan · **78**
+- [Kardiológus](https://haszno.com/hu/allasok/kulso/703561) – Hatvan · **76**
+- [Fogászati szakasszisztens](https://haszno.com/hu/allasok/kulso/703560) – Hatvan · **76**
+- [Szájsebész](https://haszno.com/hu/allasok/kulso/703559) – Hatvan · **76**
+- [Kardiológus szakasszisztens](https://haszno.com/hu/allasok/kulso/703558) – Hatvan · **76**
+- [Egészségügyi szakasszisztens](https://haszno.com/hu/allasok/kulso/703556) – Hatvan · **76**
+- [Fül- Orr- Gégész szakorvos](https://haszno.com/hu/allasok/kulso/703555) – Hatvan · **76**
+- [Fogorvos](https://haszno.com/hu/allasok/kulso/703554) – Hatvan · **76**
+- [Érsebész](https://haszno.com/hu/allasok/kulso/703553) – Hatvan · **76**
 
 ## Pepco Hungary Kft. (1)
 

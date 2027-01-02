@@ -1,6 +1,6 @@
 # Philippines – Fülöp-szigetek
 
-208 open jobs · 108 companies · Haszno Score 74/100 · 🆕 16 new in 24 h
+207 open jobs · 107 companies · Haszno Score 74/100 · 🆕 16 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -162,12 +162,6 @@ Haszno Score: **73**/100
 
 - [Medical Scheduler](https://haszno.com/hu/allasok/kulso/782909) – Philippines · **73**
 - [Account Operations Assistant](https://haszno.com/hu/allasok/kulso/771599) – Philippines · **73**
-
-## ClickUp (1)
-
-Haszno Score: **73**/100
-
-- [Technical Account Manager](https://haszno.com/hu/allasok/kulso/602396) – Philippines · remote · **73**
 
 ## Cloudbeds (1)
 

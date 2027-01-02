@@ -1,16 +1,10 @@
 # United States – Egyesült Államok
 
-11,010 open jobs · 7,831 companies · Haszno Score 71/100 · 🆕 478 new in 24 h
+11,017 open jobs · 7,830 companies · Haszno Score 71/100 · 🆕 531 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-[#–D](us.md) · [D–K](us-2.md) · [K–R](us-3.md) · [R–W](us-4.md) · **W–Z**
-
-## World Fuel Services (1)
-
-Haszno Score: **73**/100
-
-- [Senior Wholesale Fuel Sales Executive](https://haszno.com/hu/allasok/kulso/836401) – United States · **73** · 🆕
+[#–D](us.md) · [D–J](us-2.md) · [J–R](us-3.md) · [R–W](us-4.md) · **W–Z**
 
 ## World Relief (4)
 
@@ -59,9 +53,9 @@ Haszno Score: **73**/100
 - [Vice President, Marketing](https://haszno.com/hu/allasok/kulso/777895) – United States · **73**
 - [Vice President, Technical Account Management](https://haszno.com/hu/allasok/kulso/777880) – United States · **73**
 
-## Wpromote (8)
+## Wpromote (7)
 
-Haszno Score: **78**/100
+Haszno Score: **79**/100
 
 - [Associate Director, Paid Social](https://haszno.com/hu/allasok/kulso/804281) – United States · remote · **80**
 - [Associate Director, Performance Creative](https://haszno.com/hu/allasok/kulso/804279) – United States · remote · **80**
@@ -70,7 +64,6 @@ Haszno Score: **78**/100
 - [Director, Client Strategy (Media Strategy)](https://haszno.com/hu/allasok/kulso/804274) – United States · remote · **84**
 - [Director, SEO](https://haszno.com/hu/allasok/kulso/804273) – United States · remote · **78**
 - [Manager, Technical Account Management](https://haszno.com/hu/allasok/kulso/662013) – United States · **70**
-- [Associate Director, B2B Strategy](https://haszno.com/hu/allasok/kulso/602421) – United States · remote · **75**
 
 ## WPS Health Solutions (1)
 
@@ -205,10 +198,12 @@ Haszno Score: **70**/100
 
 - [Databricks Sales Director](https://haszno.com/hu/allasok/kulso/665905) – United States · remote · **70**
 
-## Xenon Pharmaceuticals Inc. (7)
+## Xenon Pharmaceuticals Inc. (9)
 
-Haszno Score: **80**/100
+Haszno Score: **81**/100
 
+- [Regional Business Director, South Central](https://haszno.com/hu/allasok/kulso/837858) – United States · remote · **86** · 🆕
+- [Regional Business Director, Southeast](https://haszno.com/hu/allasok/kulso/837852) – United States · remote · **86** · 🆕
 - [Regional Business Director, Mid-Atlantic South](https://haszno.com/hu/allasok/kulso/688738) – United States · remote · **81**
 - [Regional Business Director, Midwest](https://haszno.com/hu/allasok/kulso/688733) – United States · remote · **81**
 - [Regional Business Director, Northwest](https://haszno.com/hu/allasok/kulso/665907) – United States · remote · **79**

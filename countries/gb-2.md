@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,655 open jobs · 1,090 companies · Haszno Score 77/100 · 🆕 45 new in 24 h
+4,651 open jobs · 1,088 companies · Haszno Score 76/100 · 🆕 45 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -772,9 +772,9 @@ Haszno Score: **79**/100
 
 ## SeatGeek (2)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Account Manager - UK](https://haszno.com/hu/allasok/kulso/670064) – United Kingdom · remote · **78**
+- [Account Manager - UK](https://haszno.com/hu/allasok/kulso/670064) – United Kingdom · remote · **73**
 - [Strategic Account Manager - UK](https://haszno.com/hu/allasok/kulso/670062) – United Kingdom · remote · **78**
 
 ## Securys Limited (1)
@@ -1042,9 +1042,9 @@ Haszno Score: **73**/100
 
 ## StackAdapt (2)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Senior Solutions Analyst - Performance](https://haszno.com/hu/allasok/kulso/670071) – United Kingdom · remote · **74**
+- [Senior Solutions Analyst - Performance](https://haszno.com/hu/allasok/kulso/670071) – United Kingdom · remote · **69**
 - [Director of Agency Development](https://haszno.com/hu/allasok/kulso/572732) – United Kingdom · remote · **77**
 
 ## Staffline Recruitment Limited (2)
@@ -1256,9 +1256,9 @@ Haszno Score: **83**/100
 
 ## Synthesia (2)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
-- [Director of Cloud Infrastructure](https://haszno.com/hu/allasok/kulso/670073) – United Kingdom · remote · **76**
+- [Director of Cloud Infrastructure](https://haszno.com/hu/allasok/kulso/670073) – United Kingdom · remote · **71**
 - [Engineering Director](https://haszno.com/hu/allasok/kulso/620900) – United Kingdom · remote · **69**
 
 ## Sysco (1)
@@ -2054,9 +2054,9 @@ Haszno Score: **73**/100
 
 ## Vendavo (1)
 
-Haszno Score: **74**/100
+Haszno Score: **69**/100
 
-- [Senior Sales Development Representative -](https://haszno.com/hu/allasok/kulso/670065) – United Kingdom · remote · **74**
+- [Senior Sales Development Representative -](https://haszno.com/hu/allasok/kulso/670065) – United Kingdom · remote · **69**
 
 ## Venn Group (4)
 
@@ -2295,13 +2295,11 @@ Haszno Score: **71**/100
 
 - [Pharmacy Assistant - MPharm Student](https://haszno.com/hu/allasok/kulso/805828) – Belfast · **71**
 
-## Welo Global (3)
+## Welo Global (1)
 
-Haszno Score: **74**/100
+Haszno Score: **80**/100
 
 - [Hydrus - Session Director - English (British) - V2](https://haszno.com/hu/allasok/kulso/817721) – United Kingdom · **80**
-- [MSR Project - English (United Kingdom) Culture Expert (V2)](https://haszno.com/hu/allasok/kulso/508435) – United Kingdom · remote · **71**
-- [MSR Project - English (United Kingdom) Quality Control](https://haszno.com/hu/allasok/kulso/508434) – United Kingdom · remote · **71**
 
 ## Wesleyan (2)
 
