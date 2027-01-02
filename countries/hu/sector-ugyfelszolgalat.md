@@ -1,15 +1,14 @@
 # Customer service – Ügyfélszolgálat · Hungary – Magyarország
 
-167 open jobs · 114 companies · Haszno Score 77/100 · 🆕 4 new in 24 h
+167 open jobs · 114 companies · Haszno Score 76/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Customer Service Representative (EMEA)](https://haszno.com/hu/allasok/kulso/841237) – Apex Tool Group Hungaria Kft. – Győr · **78** · 🆕
 - [Ügyfélszolgálati tanácsadó](https://haszno.com/hu/allasok/kulso/841357) – Borondy Zsuzsanna Erzsebet – Mosonmagyaróvár · **73** · 🆕
 - [Ügyfélkapcsolati munkatárs](https://haszno.com/hu/allasok/kulso/841179) – H Derma Kft. – Budapest · **78** · 🆕
-- [ügyfélszolgálati munkatárs - Debrecen](https://haszno.com/hu/allasok/kulso/832521) – K H Bank Zrt. – Debrecen · **88** · 🆕
 
 ## A.P. Moller - Maersk (1)
 
@@ -135,12 +134,12 @@ Haszno Score: **77**/100
 
 ## Concentrix (9)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [100% Home office - Német nyelvű ügyfélszolgálati és értékesítési munkatárs (m/w/d)](https://haszno.com/hu/allasok/kulso/814931) – Pécs · **84**
 - [100% Home office - Chat agent (m/w/d) telekommunikáció területén német nyelvtudással](https://haszno.com/hu/allasok/kulso/814930) – Pécs · **84**
-- [100% Home office - Chat agent (m/w/d) telekommunikáció területén német nyelvtudással](https://haszno.com/hu/allasok/kulso/778929) – Pécs · **84**
-- [100% Homeoffice - Chat Agent (m/w/d) im Mobilfunk-Support - Deutsch](https://haszno.com/hu/allasok/kulso/777572) – Pécs · remote · **80**
+- [100% Home office - Chat agent (m/w/d) telekommunikáció területén német nyelvtudással](https://haszno.com/hu/allasok/kulso/778929) – Pécs · **79**
+- [100% Homeoffice - Chat Agent (m/w/d) im Mobilfunk-Support - Deutsch](https://haszno.com/hu/allasok/kulso/777572) – Pécs · remote · **75**
 - [Kundenberater (m/w/d) Pécs - DEUTSCH](https://haszno.com/hu/allasok/kulso/754766) – Pécs · **73**
 - [100% Home office - Német nyelvű ügyfélszolgálati és értékesítési munkatárs (m/w/d)](https://haszno.com/hu/allasok/kulso/754765) – Hungary · **69**
 - [Német nyelvű ügyfélszolgálati munkatárs (m/w/d) - PÉCS](https://haszno.com/hu/allasok/kulso/734132) – Pécs · **77**
@@ -180,9 +179,9 @@ Haszno Score: **83**/100
 
 ## Doktor Domus Kft. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **61**/100
 
-- [Telefonos munkaszervező](https://haszno.com/hu/allasok/kulso/261350) – Hungary · **65**
+- [Telefonos munkaszervező](https://haszno.com/hu/allasok/kulso/261350) – Hungary · **61**
 
 ## Doktor Medicina Zrt. (1)
 
@@ -217,9 +216,9 @@ Haszno Score: **73**/100
 
 ## Eaton (1)
 
-Haszno Score: **67**/100
+Haszno Score: **63**/100
 
-- [Customer Support Representative (French Speaker)](https://haszno.com/hu/allasok/kulso/268364) – Budapest · **67**
+- [Customer Support Representative (French Speaker)](https://haszno.com/hu/allasok/kulso/268364) – Budapest · **63**
 
 ## EPTA GROUP (2)
 
@@ -356,7 +355,7 @@ Haszno Score: **85**/100
 
 Haszno Score: **86**/100
 
-- [ügyfélszolgálati munkatárs - Debrecen](https://haszno.com/hu/allasok/kulso/832521) – Debrecen · **88** · 🆕
+- [ügyfélszolgálati munkatárs - Debrecen](https://haszno.com/hu/allasok/kulso/832521) – Debrecen · **88**
 - [telefonos ügyfélszolgálati munkatárs](https://haszno.com/hu/allasok/kulso/644077) – Budapest · **83**
 
 ## Kv Kereskedelmi Kft. (1)
@@ -560,9 +559,9 @@ Haszno Score: **73**/100
 
 ## Rosenberger Automotive Cabling Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **66**/100
 
-- [Customer Service Specialist (Logisztika)](https://haszno.com/hu/allasok/kulso/268367) – Jászberény · **70**
+- [Customer Service Specialist (Logisztika)](https://haszno.com/hu/allasok/kulso/268367) – Jászberény · **66**
 
 ## Sales Consulting (1)
 
@@ -689,9 +688,9 @@ Haszno Score: **75**/100
 
 ## Velux Magyarország Lkr Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Customer Service Representative - English-speaking](https://haszno.com/hu/allasok/kulso/703526) – Sopron · **78**
+- [Customer Service Representative - English-speaking](https://haszno.com/hu/allasok/kulso/703526) – Sopron · **76**
 
 ## Veolia (1)
 
@@ -701,9 +700,9 @@ Haszno Score: **92**/100
 
 ## Vintage Mood Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **66**/100
 
-- [Ügyfélszolgálati munkatárs, Recepciós](https://haszno.com/hu/allasok/kulso/261348) – Budapest · **70**
+- [Ügyfélszolgálati munkatárs, Recepciós](https://haszno.com/hu/allasok/kulso/261348) – Budapest · **66**
 
 ## Vision Recruitment Kft. (2)
 
@@ -720,9 +719,9 @@ Haszno Score: **75**/100
 
 ## Volvo Hungaria Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Szervíz tanácsadó / Munkafelvevő (Polgár)](https://haszno.com/hu/allasok/kulso/703542) – Polgar · **76**
+- [Szervíz tanácsadó / Munkafelvevő (Polgár)](https://haszno.com/hu/allasok/kulso/703542) – Polgar · **74**
 
 ## wherewework Jobs (1)
 

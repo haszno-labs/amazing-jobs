@@ -1190,9 +1190,9 @@ Haszno Score: **81**/100
 
 ## I.D.C. Holding, a.s. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **77**/100
 
-- [Výrobný pracovník/čka do kmeňa v Sedite, Sereď – Stabilná práca a skvelé benefity!](https://haszno.com/hu/allasok/kulso/594775) – Sereď · **72**
+- [Výrobný pracovník/čka do kmeňa v Sedite, Sereď – Stabilná práca a skvelé benefity!](https://haszno.com/hu/allasok/kulso/594775) – Sereď · **77**
 
 ## IBO s.r.o. (1)
 

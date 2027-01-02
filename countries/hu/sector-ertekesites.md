@@ -1,10 +1,10 @@
 # Sales – Értékesítés · Hungary – Magyarország
 
-444 open jobs · 255 companies · Haszno Score 77/100 · 🆕 10 new in 24 h
+444 open jobs · 255 companies · Haszno Score 77/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
 - [Boltvezető (Somogy megye)](https://haszno.com/hu/allasok/kulso/841230) – Spar Magyarország Kft. – Bicske · **88** · 🆕
 - [HoReCa Értékesítési Képviselő - Budapest](https://haszno.com/hu/allasok/kulso/841231) – Culligan Hungary Kft. – Budapest · **83** · 🆕
@@ -13,9 +13,6 @@
 - [Kereskedelmi képviselő](https://haszno.com/hu/allasok/kulso/841236) – Jh Janser Kft. – Budapest · **78** · 🆕
 - [Multinacionális üzleteket látogató területi képviselő](https://haszno.com/hu/allasok/kulso/841241) – Beck And Partners Kft. – Hungary · **77** · 🆕
 - [Sales Excellence Intern - Italian Speaker - diákmunka](https://haszno.com/hu/allasok/kulso/841348) – Mind-Diák Iskolaszövetkezet – Hungary · **77** · 🆕
-- [Export Sales Coordinator](https://haszno.com/hu/allasok/kulso/832516) – Beck And Partners Kft. – Debrecen · **85** · 🆕
-- [Account manager - Diákmunka](https://haszno.com/hu/allasok/kulso/841360) – Tudatos Diak Iskolaszövetkezet – Hungary · **75** · 🆕
-- [Sales Support Gyakornok](https://haszno.com/hu/allasok/kulso/841361) – Basf Hungaria Kft. – Budapest · **78** · 🆕
 
 ## Abacus Medicine Group (1)
 
@@ -167,7 +164,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **78**/100
 
-- [Sales Support Gyakornok](https://haszno.com/hu/allasok/kulso/841361) – Budapest · **78** · 🆕
+- [Sales Support Gyakornok](https://haszno.com/hu/allasok/kulso/841361) – Budapest · **78**
 
 ## BAUHAUS SZAKÁRUHÁZAK Kereskedelmi Bt. (1)
 
@@ -186,7 +183,7 @@ Haszno Score: **70**/100
 Haszno Score: **81**/100
 
 - [Multinacionális üzleteket látogató területi képviselő](https://haszno.com/hu/allasok/kulso/841241) – Hungary · **77** · 🆕
-- [Export Sales Coordinator](https://haszno.com/hu/allasok/kulso/832516) – Debrecen · **85** · 🆕
+- [Export Sales Coordinator](https://haszno.com/hu/allasok/kulso/832516) – Debrecen · **85**
 - [Alkatrész értékesítő](https://haszno.com/hu/allasok/kulso/823386) – Bekes · **85**
 - [Műszaki területi képviselő (Dél-Magyarország)](https://haszno.com/hu/allasok/kulso/781666) – Tolna · **85**
 - [Haszonjármű értékesítő – Volkswagen Haszonjárművek](https://haszno.com/hu/allasok/kulso/703647) – Nyíregyháza · **78**
@@ -570,9 +567,9 @@ Haszno Score: **70**/100
 
 ## Formel D Magyarország Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Sales Manager](https://haszno.com/hu/allasok/kulso/524134) – Budapest · **78**
+- [Sales Manager](https://haszno.com/hu/allasok/kulso/524134) – Budapest · **75**
 
 ## Four Seasons (1)
 
@@ -1252,9 +1249,9 @@ Haszno Score: **74**/100
 
 ## Predor Systems Kft. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **78**/100
 
-- [Sales representative](https://haszno.com/hu/allasok/kulso/524135) – Budapest · **81**
+- [Sales representative](https://haszno.com/hu/allasok/kulso/524135) – Budapest · **78**
 
 ## Premium Mentor Kft. (1)
 
@@ -1563,7 +1560,7 @@ Haszno Score: **66**/100
 
 Haszno Score: **75**/100
 
-- [Account manager - Diákmunka](https://haszno.com/hu/allasok/kulso/841360) – Hungary · **75** · 🆕
+- [Account manager - Diákmunka](https://haszno.com/hu/allasok/kulso/841360) – Hungary · **75**
 
 ## Tungsten Automation (1)
 
@@ -1649,9 +1646,9 @@ Haszno Score: **86**/100
 
 ## Vorosvar Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **67**/100
 
-- [Boltvezető](https://haszno.com/hu/allasok/kulso/524133) – Hungary · **70**
+- [Boltvezető](https://haszno.com/hu/allasok/kulso/524133) – Hungary · **67**
 
 ## Wast Bet Trans Kft. (1)
 
@@ -1694,10 +1691,10 @@ Haszno Score: **82**/100
 
 ## wherewework Jobs (2)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
 - [Telefonos Értékesítő (TeleSales)](https://haszno.com/hu/allasok/kulso/829252) – Törökbálint · **82**
-- [Head of Digital Sales](https://haszno.com/hu/allasok/kulso/639759) – Törökbálint · **73**
+- [Head of Digital Sales](https://haszno.com/hu/allasok/kulso/639759) – Törökbálint · **68**
 
 ## WIN SOURCE (1)
 

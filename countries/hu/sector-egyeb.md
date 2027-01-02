@@ -1,6 +1,6 @@
 # Other – Egyéb · Hungary – Magyarország
 
-206 open jobs · 115 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
+205 open jobs · 114 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -15,17 +15,11 @@ Haszno Score: **57**/100
 
 - [Job ad template](https://haszno.com/hu/allasok/kulso/644066) – Budapest · **57**
 
-## ABB (1)
+## Acronis (1)
 
 Haszno Score: **70**/100
 
-- [Warehouseman](https://haszno.com/hu/allasok/kulso/576392) – Kecskemét · **70**
-
-## Acronis (1)
-
-Haszno Score: **75**/100
-
-- [Senior Professional Services Specialist](https://haszno.com/hu/allasok/kulso/778922) – Hungary · **75**
+- [Senior Professional Services Specialist](https://haszno.com/hu/allasok/kulso/778922) – Hungary · **70**
 
 ## Action Gérontologique (3)
 
@@ -445,7 +439,7 @@ Haszno Score: **82**/100
 - [Forgalmi szolgálattevő](https://haszno.com/hu/allasok/kulso/781691) – Hungary · **80**
 - [Forgalmi szolgálattevő](https://haszno.com/hu/allasok/kulso/703619) – Vacratot · **83**
 - [Forgalmi szolgálattevő](https://haszno.com/hu/allasok/kulso/703615) – Veroce · **83**
-- [Váltókezelő](https://haszno.com/hu/allasok/kulso/703578) – Tokod · **83**
+- [Váltókezelő](https://haszno.com/hu/allasok/kulso/703578) – Tokod · **81**
 
 ## MAVIR Hungarian Transmission Operator Co. (1)
 

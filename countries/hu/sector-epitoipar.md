@@ -1,10 +1,10 @@
 # Construction – Építőipar · Hungary – Magyarország
 
-302 open jobs · 207 companies · Haszno Score 77/100 · 🆕 14 new in 24 h
+302 open jobs · 207 companies · Haszno Score 77/100 · 🆕 13 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
 
 - [Elektromos karbantartó](https://haszno.com/hu/allasok/kulso/841243) – Trenkwalder – Kecskemét · **77** · 🆕
 - [Segédmunkás](https://haszno.com/hu/allasok/kulso/841333) – Eu Építő Építőipari Kft. – Nagykoros · **78** · 🆕
@@ -19,7 +19,6 @@
 - [Létesítési szerelő (Dél-Pest)](https://haszno.com/hu/allasok/kulso/841340) – Elmu Halozati Eloszto Kft. – Budapest · **83** · 🆕
 - [Villanyszerelő](https://haszno.com/hu/allasok/kulso/832638) – Faerch Hungary Kft. – Szombathely · **85** · 🆕
 - [Vasúti járműszerelő](https://haszno.com/hu/allasok/kulso/832589) – Szabadteri Neprajzi Muzeum – Szentendre · **73** · 🆕
-- [Hegesztő](https://haszno.com/hu/allasok/kulso/832640) – Doll Hungaria Kft. – Gyongyosfalu · **78** · 🆕
 
 ## Adecco Kft. (2)
 
@@ -160,7 +159,7 @@ Haszno Score: **88**/100
 - [Karbantartási specialista / McP - kéziszerszám gyár/](https://haszno.com/hu/allasok/kulso/599209) – Miskolc · **88**
 - [Sorépítő gyakornok/ McP - kéziszerszám gyár/](https://haszno.com/hu/allasok/kulso/599198) – Miskolc · **88**
 - [Karbantartási csoportvezető \| Maintenance Group Leader](https://haszno.com/hu/allasok/kulso/599197) – Maklár · **88**
-- [Villamos célgépépítő technikus /McP - kéziszerszám gyár/](https://haszno.com/hu/allasok/kulso/599194) – Miskolc · **90**
+- [Villamos célgépépítő technikus /McP - kéziszerszám gyár/](https://haszno.com/hu/allasok/kulso/599194) – Miskolc · **86**
 - [V&amp;V Test Manager – Validation Lead / Test Architect](https://haszno.com/hu/allasok/kulso/599179) – Budapest · **92**
 
 ## Boschung Ejt Kft. (1)
@@ -260,7 +259,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **78**/100
 
-- [Hegesztő](https://haszno.com/hu/allasok/kulso/832640) – Gyongyosfalu · **78** · 🆕
+- [Hegesztő](https://haszno.com/hu/allasok/kulso/832640) – Gyongyosfalu · **78**
 
 ## Drspeed Kft. (1)
 
@@ -1351,9 +1350,9 @@ Haszno Score: **88**/100
 
 ## wherewework Jobs (4)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Villamos célgépépítő technikus /McP - kéziszerszám gyár/](https://haszno.com/hu/allasok/kulso/829261) – Miskolc · **84**
 - [Villamos karbantartó technikus / McP - kéziszerszám gyár/](https://haszno.com/hu/allasok/kulso/660399) – Miskolc · **77**
 - [Villamos karbantartó technikus (eBike területre) / McP - kéziszerszám gyár/](https://haszno.com/hu/allasok/kulso/660397) – Miskolc · **77**
-- [Villamos karbantartó mérnök /McP kéziszerszámgyár/](https://haszno.com/hu/allasok/kulso/639764) – Miskolc · **75**
+- [Villamos karbantartó mérnök /McP kéziszerszámgyár/](https://haszno.com/hu/allasok/kulso/639764) – Miskolc · **70**

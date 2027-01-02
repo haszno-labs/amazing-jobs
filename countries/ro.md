@@ -3988,9 +3988,9 @@ Haszno Score: **73**/100
 
 ## SURUB TRADE SRL (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [PERSONAL BIROU - ASISTENT VANZARI](https://haszno.com/hu/allasok/kulso/710182) – Târgu Mureș · **77**
+- [PERSONAL BIROU - ASISTENT VANZARI](https://haszno.com/hu/allasok/kulso/710182) – Târgu Mureș · **75**
 
 ## TAMARIND SRL (4)
 

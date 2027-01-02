@@ -1,6 +1,6 @@
 # Healthcare – Egészségügy · Hungary – Magyarország
 
-175 open jobs · 100 companies · Haszno Score 76/100 · 🆕 3 new in 24 h
+174 open jobs · 99 companies · Haszno Score 76/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -200,12 +200,6 @@ Haszno Score: **72**/100
 - [Orvoslátogató, Dermokozmetikai üzletág – Budapest](https://haszno.com/hu/allasok/kulso/507755) – Budapest · **73**
 - [Orvoslátogató – Kelet-Magyarországi területre](https://haszno.com/hu/allasok/kulso/276555) – Hungary · **70**
 
-## Egis Pharmaceuticals PLC (1)
-
-Haszno Score: **78**/100
-
-- [Gyógyszergyártó gépkezelő - Csomagoló üzem (Körmend)](https://haszno.com/hu/allasok/kulso/638153) – Körmend · **78**
-
 ## Észak-Pesti Centrumkórház-Honvédkórház (2)
 
 Haszno Score: **83**/100
@@ -234,9 +228,9 @@ Haszno Score: **72**/100
 
 ## Fővárosi Önkormányzat Vázsonyi Vilmos Idősek Otthona (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Szakápoló](https://haszno.com/hu/allasok/kulso/622146) – Budapest · **80**
+- [Szakápoló](https://haszno.com/hu/allasok/kulso/622146) – Budapest · **75**
 
 ## Goodwill Pharma Nyrt. (1)
 
@@ -320,9 +314,9 @@ Haszno Score: **70**/100
 
 ## Lifelancer (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Senior Migration Consultant - Clinical Data Programming](https://haszno.com/hu/allasok/kulso/2270) – Hungary · remote · **76**
+- [Senior Migration Consultant - Clinical Data Programming](https://haszno.com/hu/allasok/kulso/2270) – Hungary · remote · **73**
 
 ## Mach Karriere als Mensch\_Faire une carrière empreinte d'humanité\_Fai una carriera piena di umanità (1)
 
@@ -511,9 +505,9 @@ Haszno Score: **80**/100
 
 ## Ranolder Janos Romai Katolikus Altalanos Iskola és Ovoda (1)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
-- [Iskolapszichológus](https://haszno.com/hu/allasok/kulso/524116) – Keszthely · **73**
+- [Iskolapszichológus](https://haszno.com/hu/allasok/kulso/524116) – Keszthely · **70**
 
 ## Reformatus Szeretetszolgalat (2)
 

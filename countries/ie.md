@@ -1,13 +1,12 @@
 # Ireland – Írország
 
-53 open jobs · 36 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
+53 open jobs · 36 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Technical Product Manager - AI Investing](https://haszno.com/hu/allasok/kulso/840489) – Bjak – Ireland · **80** · 🆕
-- [Technical Program Manager](https://haszno.com/hu/allasok/kulso/831763) – Guidewire Software – Ireland · **70** · 🆕
 
 ## 8 West Consulting (1)
 
@@ -133,7 +132,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **70**/100
 
-- [Technical Program Manager](https://haszno.com/hu/allasok/kulso/831763) – Ireland · **70** · 🆕
+- [Technical Program Manager](https://haszno.com/hu/allasok/kulso/831763) – Ireland · **70**
 
 ## Huntress (4)
 

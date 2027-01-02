@@ -210,9 +210,9 @@ Haszno Score: **81**/100
 
 ## Dauch (2)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [Lean Industrial Engineer](https://haszno.com/hu/allasok/kulso/778926) – Miskolc · **76**
+- [Lean Industrial Engineer](https://haszno.com/hu/allasok/kulso/778926) – Miskolc · **71**
 - [Metrológiai technikus](https://haszno.com/hu/allasok/kulso/760792) – Miskolc · **73**
 
 ## De Dietrich Hungary Kft. (1)
@@ -569,9 +569,9 @@ Haszno Score: **73**/100
 
 ## Kisalfoldi Mg Zrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Szerviztechnikus](https://haszno.com/hu/allasok/kulso/703528) – Nagyszentjanos · **78**
+- [Szerviztechnikus](https://haszno.com/hu/allasok/kulso/703528) – Nagyszentjanos · **76**
 
 ## Kodesage (1)
 
@@ -605,9 +605,9 @@ Haszno Score: **67**/100
 
 ## Magna International (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Maintenance Technician](https://haszno.com/hu/allasok/kulso/778921) – Vecsés · **78**
+- [Maintenance Technician](https://haszno.com/hu/allasok/kulso/778921) – Vecsés · **73**
 
 ## Magyar Nemzeti Vagyonkezelo Zrt. (1)
 

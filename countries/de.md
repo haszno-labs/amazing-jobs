@@ -1,10 +1,10 @@
 # Germany – Németország
 
-2,166 open jobs · 761 companies · Haszno Score 75/100 · 🆕 113 new in 24 h
+2,166 open jobs · 761 companies · Haszno Score 75/100 · 🆕 112 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (113)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (112)
 
 - [Principal Product Manager - AI/ML](https://haszno.com/hu/allasok/kulso/845524) – ClickHouse – Germany · **78** · 🆕
 - [Customer Success Specialist - B2C (m/w/d)](https://haszno.com/hu/allasok/kulso/845528) – Stackfuel – Berlin · **78** · 🆕
@@ -46,7 +46,7 @@
 - [Business Development Representative](https://haszno.com/hu/allasok/kulso/840269) – Dandy – Germany - Berlin · **82** · 🆕
 - [Software Developer .Net, Cloud and AI (m/w/d)](https://haszno.com/hu/allasok/kulso/843730) – Dräger – Germania · **76** · 🆕
 - [Einrichter (m/w/d) im Bereich Medizinische Beatmungsfilter](https://haszno.com/hu/allasok/kulso/843731) – Dräger – Germania · **76** · 🆕
-- … 73 more, marked 🆕 in the company list (all parts)
+- … 72 more, marked 🆕 in the company list (all parts)
 
 ## 0G (1)
 
@@ -2319,7 +2319,7 @@ Haszno Score: **74**/100
 
 - [Regional Sales Director](https://haszno.com/hu/allasok/kulso/795316) – Germany · remote · **80**
 - [Major Account Executive](https://haszno.com/hu/allasok/kulso/737158) – Germany · remote · **80**
-- [Strategic Pursuits Account Executive, DACH](https://haszno.com/hu/allasok/kulso/706238) – Germany · remote · **80**
+- [Strategic Pursuits Account Executive, DACH](https://haszno.com/hu/allasok/kulso/706238) – Germany · remote · **78**
 - [New Business Account Executive - DACH](https://haszno.com/hu/allasok/kulso/684193) – Remote, Remote · **69**
 - [Strategic Pursuits Account Executive, DACH](https://haszno.com/hu/allasok/kulso/684192) – Remote, Remote · **71**
 - [New Business Account Executive - DACH](https://haszno.com/hu/allasok/kulso/665650) – Germany · remote · **71**
@@ -4832,7 +4832,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **81**/100
 
-- [B2B Vertrieb (m/w/d) \| 100 % Remote \| Top-Provisionen &amp; Fixum](https://haszno.com/hu/allasok/kulso/831744) – Germany · **85** · 🆕
+- [B2B Vertrieb (m/w/d) \| 100 % Remote \| Top-Provisionen &amp; Fixum](https://haszno.com/hu/allasok/kulso/831744) – Germany · **85**
 - [Sales Manager (m/w/d) 100 % Remote](https://haszno.com/hu/allasok/kulso/793570) – Germany · **85**
 - [Remote Sales Manager B2B (m/w/d) \| 100% Homeoffice](https://haszno.com/hu/allasok/kulso/793565) – Germany · **85**
 - [100% Homeoffice - Tele Sales Manager\*in (m/w/d)](https://haszno.com/hu/allasok/kulso/793564) – Germany · **85**

@@ -1,10 +1,10 @@
 # Philippines – Fülöp-szigetek
 
-206 open jobs · 107 companies · Haszno Score 74/100 · 🆕 13 new in 24 h
+206 open jobs · 107 companies · Haszno Score 74/100 · 🆕 12 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
 
 - [Home Care Services Coordinator](https://haszno.com/hu/allasok/kulso/845752) – Winning Assistants – Philippines · **77** · 🆕
 - [Senior Solutions Consultant - Philippines](https://haszno.com/hu/allasok/kulso/847436) – D2L – Philippines · remote · **82** · 🆕
@@ -18,7 +18,6 @@
 - [Website Developer](https://haszno.com/hu/allasok/kulso/836241) – Mira Staffing – Philippines · **70** · 🆕
 - [Learning and Development Specialist](https://haszno.com/hu/allasok/kulso/836294) – HRTx, Inc. – Philippines · **78** · 🆕
 - [Recruitment &amp; Client Support Virtual Assistant (NDIS/ Aged Care)](https://haszno.com/hu/allasok/kulso/836319) – Outsourced Staff – Philippines · **70** · 🆕
-- [Principal Mining Engineer (Australian Mining Experience)](https://haszno.com/hu/allasok/kulso/831755) – Remote Employee PH – Philippines · **70** · 🆕
 
 ## 8x8 (1)
 
@@ -512,7 +511,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **70**/100
 
-- [Principal Mining Engineer (Australian Mining Experience)](https://haszno.com/hu/allasok/kulso/831755) – Philippines · **70** · 🆕
+- [Principal Mining Engineer (Australian Mining Experience)](https://haszno.com/hu/allasok/kulso/831755) – Philippines · **70**
 
 ## Remote Raven (2)
 

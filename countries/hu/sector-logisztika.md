@@ -1,10 +1,10 @@
 # Logistics – Logisztika · Hungary – Magyarország
 
-378 open jobs · 237 companies · Haszno Score 78/100 · 🆕 11 new in 24 h
+378 open jobs · 237 companies · Haszno Score 78/100 · 🆕 8 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
 - [Autóbuszvezető](https://haszno.com/hu/allasok/kulso/841203) – Cser Roland Szallitasi Kereskedelmi és Szolgáltató Kft. – Hungary · **70** · 🆕
 - [Targoncavezető](https://haszno.com/hu/allasok/kulso/844969) – Humán Centrum Kft. – Miskolc · **82** · 🆕
@@ -14,9 +14,6 @@
 - [Operatív beszerző](https://haszno.com/hu/allasok/kulso/841207) – Cabtec Kft. – Kecskemét · **83** · 🆕
 - [German-Speaking Customer Logistics Specialist](https://haszno.com/hu/allasok/kulso/841359) – Transcosmos Kft. – Budapest · **83** · 🆕
 - [Raktári adminisztrátor](https://haszno.com/hu/allasok/kulso/841181) – Duvenbeck Immo Kft. – Kecskemét · **86** · 🆕
-- [Készletgazda - Gyál](https://haszno.com/hu/allasok/kulso/832595) – Dhl Supply Chain Magyarország Kft. – Gyál · **88** · 🆕
-- [Targoncás / Raktári áruátvételi operátor](https://haszno.com/hu/allasok/kulso/832596) – Gava Hungria Kft. – Felsopakony · **78** · 🆕
-- [Vevői diszponens supervisor](https://haszno.com/hu/allasok/kulso/832548) – Trenkwalder – Turkeve · **77** · 🆕
 
 ## A.P. Moller - Maersk (2)
 
@@ -100,9 +97,9 @@ Haszno Score: **66**/100
 
 ## autamarocchi (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [International Freight Forwarder – Container Division (Budapest)](https://haszno.com/hu/allasok/kulso/778925) – Budapest · **77**
+- [International Freight Forwarder – Container Division (Budapest)](https://haszno.com/hu/allasok/kulso/778925) – Budapest · **72**
 
 ## Autotrib Kft. (1)
 
@@ -338,7 +335,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **88**/100
 
-- [Készletgazda - Gyál](https://haszno.com/hu/allasok/kulso/832595) – Gyál · **88** · 🆕
+- [Készletgazda - Gyál](https://haszno.com/hu/allasok/kulso/832595) – Gyál · **88**
 
 ## Diákmunka \| euDiákok Iskolaszövetkezet (5)
 
@@ -527,7 +524,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **78**/100
 
-- [Targoncás / Raktári áruátvételi operátor](https://haszno.com/hu/allasok/kulso/832596) – Felsopakony · **78** · 🆕
+- [Targoncás / Raktári áruátvételi operátor](https://haszno.com/hu/allasok/kulso/832596) – Felsopakony · **78**
 
 ## GE HealthCare (2)
 
@@ -1401,7 +1398,7 @@ Haszno Score: **83**/100
 Haszno Score: **72**/100
 
 - [Logisztikai vezető](https://haszno.com/hu/allasok/kulso/832577) – Kallo · **77**
-- [Vevői diszponens supervisor](https://haszno.com/hu/allasok/kulso/832548) – Turkeve · **77** · 🆕
+- [Vevői diszponens supervisor](https://haszno.com/hu/allasok/kulso/832548) – Turkeve · **77**
 - [Materials Planner](https://haszno.com/hu/allasok/kulso/769723) – Hungary · **64**
 - [Raktári csoportvezető](https://haszno.com/hu/allasok/kulso/678677) – Kecskemét · **70**
 
@@ -1485,9 +1482,9 @@ Haszno Score: **75**/100
 
 ## Volvo Hungaria Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Alkatrész értékesítő / Raktáros](https://haszno.com/hu/allasok/kulso/703541) – Polgar · **76**
+- [Alkatrész értékesítő / Raktáros](https://haszno.com/hu/allasok/kulso/703541) – Polgar · **74**
 
 ## Wewalka Kft. (1)
 
@@ -1571,9 +1568,9 @@ Haszno Score: **86**/100
 
 ## YIZUMI (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Warehouse Specialist](https://haszno.com/hu/allasok/kulso/778923) – Törökbálint · **73**
+- [Warehouse Specialist](https://haszno.com/hu/allasok/kulso/778923) – Törökbálint · **68**
 
 ## Zold Mix Trade Kft. (1)
 

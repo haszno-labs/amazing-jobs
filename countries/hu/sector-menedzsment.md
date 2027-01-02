@@ -1,10 +1,10 @@
 # Management – Menedzsment · Hungary – Magyarország
 
-574 open jobs · 362 companies · Haszno Score 76/100 · 🆕 8 new in 24 h
+574 open jobs · 362 companies · Haszno Score 76/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [Cloudera szakértő](https://haszno.com/hu/allasok/kulso/841274) – Pont Systems Zrt. – Hungary · **73** · 🆕
 - [Business Analyst or Senior Business Analyst](https://haszno.com/hu/allasok/kulso/841276) – Mckinsey Magyarországi Fióktelepe – Hungary · **75** · 🆕
@@ -12,8 +12,6 @@
 - [Befektetési tanácsadó](https://haszno.com/hu/allasok/kulso/841189) – Borondy Zsuzsanna Erzsebet – Győr · **73** · 🆕
 - [Projektvezető](https://haszno.com/hu/allasok/kulso/841177) – Humania Hrs Group Zrt. – Csongrad · **83** · 🆕
 - [Projekt koordinátor](https://haszno.com/hu/allasok/kulso/841282) – Agigent Zrt. – Budapest · **78** · 🆕
-- [Piaci Elemző](https://haszno.com/hu/allasok/kulso/832517) – Beck And Partners Kft. – Debrecen · **85** · 🆕
-- [Project and Product Cost Analyst](https://haszno.com/hu/allasok/kulso/829934) – KUKA – Taksony · **77** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -166,7 +164,7 @@ Haszno Score: **88**/100
 
 Haszno Score: **82**/100
 
-- [Piaci Elemző](https://haszno.com/hu/allasok/kulso/832517) – Debrecen · **85** · 🆕
+- [Piaci Elemző](https://haszno.com/hu/allasok/kulso/832517) – Debrecen · **85**
 - [CAO/CAMO manager](https://haszno.com/hu/allasok/kulso/660529) – Pogany · **78**
 
 ## Békés Megyei Központi Kórház (1)
@@ -344,9 +342,9 @@ Haszno Score: **78**/100
 
 ## Ceh Zrt. (2)
 
-Haszno Score: **67**/100
+Haszno Score: **65**/100
 
-- [Projektgazdálkodási koordinátor](https://haszno.com/hu/allasok/kulso/524146) – Hungary · **68**
+- [Projektgazdálkodási koordinátor](https://haszno.com/hu/allasok/kulso/524146) – Hungary · **65**
 - [Tervezési projektvezető](https://haszno.com/hu/allasok/kulso/507777) – Hungary · **65**
 
 ## Cembra Money Bank AG (1)
@@ -864,10 +862,10 @@ Haszno Score: **76**/100
 
 ## Helloparks Partnership C V Magyarországi Fióktelepe (2)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
 - [Development Analyst](https://haszno.com/hu/allasok/kulso/589037) – Budapest · **76**
-- [Client Relationship Manager](https://haszno.com/hu/allasok/kulso/261228) – Hungary · **65**
+- [Client Relationship Manager](https://haszno.com/hu/allasok/kulso/261228) – Hungary · **61**
 
 ## Hiflylabs (4)
 
@@ -1150,7 +1148,7 @@ Haszno Score: **67**/100
 
 Haszno Score: **77**/100
 
-- [Project and Product Cost Analyst](https://haszno.com/hu/allasok/kulso/829934) – Taksony · **77** · 🆕
+- [Project and Product Cost Analyst](https://haszno.com/hu/allasok/kulso/829934) – Taksony · **77**
 
 ## Kyndryl (1)
 
@@ -1184,9 +1182,9 @@ Haszno Score: **73**/100
 
 ## Lidl Magyarország (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Culture &amp; Engagement vezető](https://haszno.com/hu/allasok/kulso/639758) – Budapest · **75**
+- [Culture &amp; Engagement vezető](https://haszno.com/hu/allasok/kulso/639758) – Budapest · **70**
 
 ## Lpp Hungary Kft. (5)
 
@@ -2297,12 +2295,12 @@ Haszno Score: **66**/100
 
 ## wherewework Jobs (4)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [ILS Szerviz műveleti vezető](https://haszno.com/hu/allasok/kulso/829253) – Zalaegerszeg · **84**
 - [Erste World tanácsadó - Budapest (HillSide irodaház)](https://haszno.com/hu/allasok/kulso/654116) – Budapest · **75**
 - [Product Management Team Leader](https://haszno.com/hu/allasok/kulso/639765) – Törökbálint · **73**
-- [Service Manager](https://haszno.com/hu/allasok/kulso/639757) – Törökbálint · **73**
+- [Service Manager](https://haszno.com/hu/allasok/kulso/639757) – Törökbálint · **68**
 
 ## Wilhelm AG (1)
 

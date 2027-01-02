@@ -1,6 +1,6 @@
 # Vecsés · Hungary – Magyarország
 
-27 open jobs · 19 companies · Haszno Score 79/100
+27 open jobs · 19 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -83,9 +83,9 @@ Haszno Score: **85**/100
 
 ## Magna International (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Maintenance Technician](https://haszno.com/hu/allasok/kulso/778921) – Vecsés · **78**
+- [Maintenance Technician](https://haszno.com/hu/allasok/kulso/778921) – Vecsés · **73**
 
 ## Menzies Aviation Hungary Kft. (1)
 

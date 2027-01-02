@@ -1,17 +1,16 @@
 # Portugal – Portugália
 
-78 open jobs · 50 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
+78 open jobs · 50 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [Cloudflare Security Engineer (Portuguese and English), Portugal or Angola](https://haszno.com/hu/allasok/kulso/845742) – Vigilbase – Angola, Portugal · **70** · 🆕
 - [Senior Security Engineer - Cloud Security](https://haszno.com/hu/allasok/kulso/840653) – OutSystems – Portugal · **70** · 🆕
 - [Customer Success Engineer with Portuguese](https://haszno.com/hu/allasok/kulso/840657) – Infotree Global Solutions – Portugal · **73** · 🆕
 - [Digital Operations Center Engineer](https://haszno.com/hu/allasok/kulso/834859) – EDP S.A. – Portugalia · **76** · 🆕
 - [Networks Planning &amp; Projects Electrician (Santa Maria da…](https://haszno.com/hu/allasok/kulso/834860) – EDP S.A. – Portugalia · **76** · 🆕
-- [Deal Desk Specialist](https://haszno.com/hu/allasok/kulso/831765) – Bitsight – Portugal · **70** · 🆕
 
 ## act digital (1)
 
@@ -56,7 +55,7 @@ Haszno Score: **84**/100
 
 Haszno Score: **70**/100
 
-- [Deal Desk Specialist](https://haszno.com/hu/allasok/kulso/831765) – Portugal · **70** · 🆕
+- [Deal Desk Specialist](https://haszno.com/hu/allasok/kulso/831765) – Portugal · **70**
 
 ## Bjak (7)
 

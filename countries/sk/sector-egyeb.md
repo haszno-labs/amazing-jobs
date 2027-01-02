@@ -1,13 +1,14 @@
 # Other – Egyéb · Slovakia – Szlovákia
 
-4,765 open jobs · 2,212 companies · Haszno Score 72/100 · 🆕 5 new in 24 h
+4,766 open jobs · 2,212 companies · Haszno Score 72/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](sector-egyeb-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
+- [Brigáda v McDonald´s diaľničnú prevádzku Nová Polhora/ priemerná mzda 577€](https://haszno.com/hu/allasok/kulso/848865) – McDonald's – Nová Polhora · **66** · 🆕
 - [Zubný Lekár v zabehnutej klinike v Topoľčanoch](https://haszno.com/hu/allasok/kulso/846563) – TOPDENT, s. r. o. – Topdental - Zubná klinika Topoľčany, Streďanská, Topoľčany · **74** · 🆕
 - [Čašník/servírka](https://haszno.com/hu/allasok/kulso/846562) – Zerrenpach s.r.o. – Látky, , Prašivá, Látky · **84** · 🆕
 - [Hľadáme skúseného ofsetového tlačiara (M/Ž)](https://haszno.com/hu/allasok/kulso/846561) – Bittner print s.r.o. – Bratislava · **84** · 🆕

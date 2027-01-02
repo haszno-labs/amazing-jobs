@@ -1,17 +1,16 @@
 # IT · Hungary – Magyarország
 
-371 open jobs · 229 companies · Haszno Score 77/100 · 🆕 6 new in 24 h
+371 open jobs · 229 companies · Haszno Score 77/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [Servicenow Developer](https://haszno.com/hu/allasok/kulso/841273) – Pont Systems Zrt. – Hungary · **73** · 🆕
 - [Salesforce Developer (m/f/d)](https://haszno.com/hu/allasok/kulso/841275) – Cws International Kereskedelmi és Szolgáltató Kft. – Hungary · **73** · 🆕
 - [Szoftver tanácsadó, értékesítő](https://haszno.com/hu/allasok/kulso/841239) – Fireg Hu Kft. – Hungary · **70** · 🆕
 - [Senior IT Project Manager](https://haszno.com/hu/allasok/kulso/841279) – Vat Vakuumventile AG – Hungary · **77** · 🆕
 - [Informatikai szolgáltatás fejlesztés vezető](https://haszno.com/hu/allasok/kulso/841280) – Mav Zrt. – Budapest · **78** · 🆕
-- [Senior Data Scientist](https://haszno.com/hu/allasok/kulso/841283) – Yettel Hungary – Törökbálint · **77** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -34,9 +33,9 @@ Haszno Score: **76**/100
 
 ## Adecco Kft. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [PLC Programozó Villamosmérnök](https://haszno.com/hu/allasok/kulso/703523) – Sopron · **80**
+- [PLC Programozó Villamosmérnök](https://haszno.com/hu/allasok/kulso/703523) – Sopron · **78**
 
 ## Adverteyes (1)
 
@@ -1270,10 +1269,10 @@ Haszno Score: **70**/100
 
 ## Swiss Medical Services Kft. (3)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [IT Adatbázis-kezelő / Alkalmazásüzemeltető](https://haszno.com/hu/allasok/kulso/619699) – Budapest · **78**
-- [IT üzemeltető](https://haszno.com/hu/allasok/kulso/532430) – Budapest · **78**
+- [IT üzemeltető](https://haszno.com/hu/allasok/kulso/532430) – Budapest · **75**
 - [IT Projektmenedzser (junior - szoftverfejlesztési projektek)](https://haszno.com/hu/allasok/kulso/475717) – Budapest · **80**
 
 ## Swisslinx AG (1)
@@ -1460,10 +1459,10 @@ Haszno Score: **77**/100
 
 ## wherewework Jobs (2)
 
-Haszno Score: **79**/100
+Haszno Score: **76**/100
 
 - [Manufacturing IT &amp; MES Engineer](https://haszno.com/hu/allasok/kulso/807182) – Maklár · remote · **82**
-- [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/639766) – Törökbálint · **75**
+- [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/639766) – Törökbálint · **70**
 
 ## Wise (5)
 
@@ -1473,7 +1472,7 @@ Haszno Score: **84**/100
 - [Senior Software Engineer - Fraud Handling](https://haszno.com/hu/allasok/kulso/577458) – Budapest · **84**
 - [Senior Backend Engineer - Case Lifecycle Platform](https://haszno.com/hu/allasok/kulso/577456) – Budapest · **86**
 - [Backend Engineer - Account Capabilities Team](https://haszno.com/hu/allasok/kulso/577455) – Budapest · **84**
-- [Senior Staff Software Engineer](https://haszno.com/hu/allasok/kulso/577448) – Budapest · **82**
+- [Senior Staff Software Engineer](https://haszno.com/hu/allasok/kulso/577448) – Budapest · **79**
 
 ## Wise Payments Limited Magyarországi Fióktelepe (3)
 
@@ -1508,7 +1507,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **72**/100
 
-- [Senior Data Scientist](https://haszno.com/hu/allasok/kulso/841283) – Törökbálint · **77** · 🆕
+- [Senior Data Scientist](https://haszno.com/hu/allasok/kulso/841283) – Törökbálint · **77**
 - [Data Scientist Expert](https://haszno.com/hu/allasok/kulso/475797) – Törökbálint · **67**
 
 ## Yext (1)

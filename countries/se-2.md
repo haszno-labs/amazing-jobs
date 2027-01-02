@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-8,553 open jobs · 2,190 companies · Haszno Score 76/100 · 🆕 122 new in 24 h
+8,565 open jobs · 2,198 companies · Haszno Score 76/100 · 🆕 130 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -624,6 +624,12 @@ Haszno Score: **62**/100
 Haszno Score: **70**/100
 
 - [Kock till Johanna &amp; Familj AB](https://haszno.com/hu/allasok/kulso/831017) – Helsingborg · **70** · 🆕
+
+## Johannesen, Oskar (1)
+
+Haszno Score: **61**/100
+
+- [Frilansande mötesbokare sökes till växande webbyrå (remote)](https://haszno.com/hu/allasok/kulso/848876) – Sweden · **61** · 🆕
 
 ## Jokkmokks kommun (2)
 
@@ -2092,7 +2098,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **67**/100
 
-- [Sjuksköterskestudent extra jobb](https://haszno.com/hu/allasok/kulso/829915) – Sandviken · **67** · 🆕
+- [Sjuksköterskestudent extra jobb](https://haszno.com/hu/allasok/kulso/829915) – Sandviken · **67**
 
 ## Leo's AB (2)
 
@@ -2227,9 +2233,9 @@ Haszno Score: **71**/100
 
 ## Ligula Hospitality Group AB (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Hotell- &amp; spareceptionist till Calmar Stadshotell - Visstidsanställning](https://haszno.com/hu/allasok/kulso/778204) – Kalmar · **77**
+- [Hotell- &amp; spareceptionist till Calmar Stadshotell - Visstidsanställning](https://haszno.com/hu/allasok/kulso/778204) – Kalmar · **72**
 
 ## Lika Liv AB (2)
 
@@ -3194,6 +3200,18 @@ Haszno Score: **75**/100
 - [Billackerare Min bil Bromma](https://haszno.com/hu/allasok/kulso/754098) – Stockholm · **73**
 - [Chaufför med C-körkort till Min bil Bromma och Tyresö](https://haszno.com/hu/allasok/kulso/754061) – Stockholm · **73**
 
+## Minh Loc AB (1)
+
+Haszno Score: **73**/100
+
+- [Kock sökes](https://haszno.com/hu/allasok/kulso/848877) – Nässjö · **73** · 🆕
+
+## MiniSkills AB (1)
+
+Haszno Score: **75**/100
+
+- [Djurfrisör /Hundtrimmare](https://haszno.com/hu/allasok/kulso/848869) – Malmö · **75** · 🆕
+
 ## Mio AB (1)
 
 Haszno Score: **77**/100
@@ -3306,6 +3324,13 @@ Haszno Score: **73**/100
 Haszno Score: **64**/100
 
 - [Behovsanställda konstpedagoger till Moderna Museet Malmö](https://haszno.com/hu/allasok/kulso/574314) – Malmö · **64**
+
+## MOLKON AB (2)
+
+Haszno Score: **76**/100
+
+- [Lastbilsmekaniker](https://haszno.com/hu/allasok/kulso/848874) – Stockholm · **76** · 🆕
+- [Lastbilschaufför](https://haszno.com/hu/allasok/kulso/848873) – Stockholm · **76** · 🆕
 
 ## Molnet Personlig Assistans AB (3)
 
@@ -4677,6 +4702,13 @@ Haszno Score: **79**/100
 Haszno Score: **77**/100
 
 - [Lagerarbetare till Onitios centrallager i Bromma (visstidsanställning)](https://haszno.com/hu/allasok/kulso/608280) – Stockholm · **77**
+
+## Onspot Logistic AB (2)
+
+Haszno Score: **80**/100
+
+- [Flyttkarl](https://haszno.com/hu/allasok/kulso/848867) – Kungälv · **80** · 🆕
+- [Flyttkarl med B eller C körkort](https://haszno.com/hu/allasok/kulso/848866) – Haninge · **80** · 🆕
 
 ## OpiFlex Solutions AB (5)
 
@@ -6577,60 +6609,3 @@ Haszno Score: **73**/100
 - [Två undersköterskor till strokeavdelning 85B1](https://haszno.com/hu/allasok/kulso/634551) – Uppsala · **69**
 - [Ortodontiassistent till Folktandvårdens Ortodontiklinik i Uppsala](https://haszno.com/hu/allasok/kulso/634472) – Uppsala · **69**
 - [Erfaren sjuksköterska sökes till hematologavdelning 101 A](https://haszno.com/hu/allasok/kulso/632958) – Uppsala · **69**
-
-## REGION VÄRMLAND (44)
-
-Haszno Score: **71**/100
-
-- [Tolksamordnare till tolkcentralen](https://haszno.com/hu/allasok/kulso/791342) – Karlstad · **76**
-- [Fysioterapeut till Primärvårdsrehabilitering Säffle](https://haszno.com/hu/allasok/kulso/785944) – Säffle · **76**
-- [Sjuksköterska till Närvårdsavdelning 95 i Säffle](https://haszno.com/hu/allasok/kulso/774358) – Säffle · **78**
-- [Medicinteknisk ingenjör till Medicinsk Teknik, Centralsjukhuset Karlstad](https://haszno.com/hu/allasok/kulso/774344) – Karlstad · **76**
-- [Barnmorskor till Förlossningen i Karlstad, sommarvikariat 2027](https://haszno.com/hu/allasok/kulso/701677) – Karlstad · **71**
-- [Undersköterskor till Intensivvården Torsby, sommarvikariat 2027](https://haszno.com/hu/allasok/kulso/701256) – Torsby · **71**
-- [Vårdadministratörer till Karlstad, sommarvikariat 2027](https://haszno.com/hu/allasok/kulso/700823) – Karlstad · **71**
-- [Ambulanssjukvårdare, Prio 1 behörighet till Arvika, sommarvikariat 2027](https://haszno.com/hu/allasok/kulso/700688) – Arvika · **71**
-- [Ambulanssjuksköterskor/sjuksköterskor till Arvika, sommarvikariat 2027](https://haszno.com/hu/allasok/kulso/700687) – Arvika · **71**
-- [Ambulanssjukvårdare, Prio 1 behörighet till Karlstad, sommarvikariat 2027](https://haszno.com/hu/allasok/kulso/700686) – Karlstad · **71**
-- [Ambulanssjuksköterskor/sjuksköterskor till Karlstad, sommarvikariat 2027](https://haszno.com/hu/allasok/kulso/700685) – Karlstad · **71**
-- [Ambulanssjuksköterskor/sjuksköterskor till Årjäng, sommarvikariat 2027](https://haszno.com/hu/allasok/kulso/700682) – Årjäng · **71**
-- [Ambulanssjukvårdare, Prio 1 behörighet till Årjäng, sommarvikariat 2027](https://haszno.com/hu/allasok/kulso/700681) – Årjäng · **71**
-- [Ambulanssjukvårdare, Prio 1 behörighet till Råda, sommarvikariat 2027](https://haszno.com/hu/allasok/kulso/700680) – Hagfors · **71**
-- [Ambulanssjuksköterskor/sjuksköterskor till Råda, sommarvikariat 2027](https://haszno.com/hu/allasok/kulso/700672) – Hagfors · **71**
-- [Ambulanssjukvårdare, Prio 1 behörighet till Sunne, sommarvikariat 2027](https://haszno.com/hu/allasok/kulso/700669) – Sunne · **71**
-- [Ambulanssjuksköterskor/sjuksköterskor till Sunne, sommarvikariat 2027](https://haszno.com/hu/allasok/kulso/700667) – Sunne · **71**
-- [Ambulanssjukvårdare, Prio 1 behörighet, Kristinehamn, sommarvikariat 2027](https://haszno.com/hu/allasok/kulso/700661) – Kristinehamn · **71**
-- [Ambulanssjuksköterskor/sjuksköterskor till Kristinehamn,sommarvikariat 2027](https://haszno.com/hu/allasok/kulso/700659) – Kristinehamn · **71**
-- [Ambulanssjuksköterskor/sjuksköterskor till Säffle, sommarvikariat 2027](https://haszno.com/hu/allasok/kulso/700655) – Säffle · **71**
-- [Ambulanssjukvårdare, Prio 1 behörighet till Säffle, sommarvikariat 2027](https://haszno.com/hu/allasok/kulso/700653) – Säffle · **71**
-- [Ambulanssjuksköterskor/sjuksköterskor till Torsby, sommarvikariat 2027](https://haszno.com/hu/allasok/kulso/700591) – Torsby · **71**
-- [Ambulanssjukvårdare, Prio 1 behörighet till Filipstad, sommarvikariat 2027](https://haszno.com/hu/allasok/kulso/700568) – Filipstad · **71**
-- [Ambulanssjuksköterskor/sjuksköterskor till Filipstad, sommarvikariat 2027](https://haszno.com/hu/allasok/kulso/700538) – Filipstad · **71**
-- [Ambulanssjukvårdare, Prio 1 behörighet till Torsby, sommarvikariat 2027](https://haszno.com/hu/allasok/kulso/700537) – Torsby · **71**
-- [Elingenjör/Teknikspecialist El till Fastighetsteknik](https://haszno.com/hu/allasok/kulso/636419) – Karlstad · **69**
-- [Biträdande enhetschef till Laboratoriemedicin i Karlstad](https://haszno.com/hu/allasok/kulso/636189) – Karlstad · **69**
-- [Fysioterapeut till Fysioterapimottagningen i Arvika](https://haszno.com/hu/allasok/kulso/632784) – Arvika · **69**
-- [Sjuksköterskor till Onkologikliniken, Centralsjukhuset Karlstad](https://haszno.com/hu/allasok/kulso/632772) – Karlstad · **69**
-- [HR-administratör Kompetensförsörjningsenhet HR](https://haszno.com/hu/allasok/kulso/632751) – Karlstad · **69**
-- [Administratör E-tjänstekort och passersystem](https://haszno.com/hu/allasok/kulso/632733) – Karlstad · **69**
-- [Arbetsterapeut till arbetsterapimottagningen, Sjukhuset Arvika](https://haszno.com/hu/allasok/kulso/632672) – Arvika · **69**
-- [Sjuksköterska till Ätstörningsmottagningen](https://haszno.com/hu/allasok/kulso/632663) – Karlstad · **69**
-- [Tandläkare till Folktandvården Norrstrand](https://haszno.com/hu/allasok/kulso/632657) – Karlstad · **69**
-- [Tandhygienist till Folktandvården Norrstrand](https://haszno.com/hu/allasok/kulso/632653) – Karlstad · **69**
-- [Upphandlingskonsulter till Regioninköp](https://haszno.com/hu/allasok/kulso/632642) – Karlstad · **69**
-- [Avdelningschef till vårdavdelning 63, Sjukhuset Torsby](https://haszno.com/hu/allasok/kulso/632631) – Torsby · **69**
-- [Biomedicinsk Analytiker till Laboratoriemedicin Arvika](https://haszno.com/hu/allasok/kulso/632625) – Arvika · **69**
-- [Distriktssköterska eller sjuksköterska till Vårdcentralen Säffle](https://haszno.com/hu/allasok/kulso/632616) – Säffle · **69**
-- [ST-läkare till Vårdcentralen Sunne](https://haszno.com/hu/allasok/kulso/632594) – Sunne · **69**
-- [Enhetschef till Sjukhuset Arvika](https://haszno.com/hu/allasok/kulso/632577) – Arvika · **69**
-- [Lärare inom skoglig utbildning, Klarälvdalens folkhögskola](https://haszno.com/hu/allasok/kulso/632543) – Torsby · **69**
-- [Sjuksköterska till Akuten i Arvika](https://haszno.com/hu/allasok/kulso/632522) – Arvika · **69**
-- [Liggande sjuktransport, Ambulanssjukvård Värmland, sommarvikariat 2027](https://haszno.com/hu/allasok/kulso/541358) – Karlstad · **71**
-
-## REGION VÄSTERBOTTEN (3)
-
-Haszno Score: **69**/100
-
-- [Sjuksköterska, Kardiologen, Hjärtcentrum, Umeå](https://haszno.com/hu/allasok/kulso/791382) – Umeå · **74**
-- [Upphandlare - bygg, installation och entreprenad, Inköpsavdelningen, Umeå](https://haszno.com/hu/allasok/kulso/634630) – Umeå · **67**
-- [Administratör/medicinsk sekreterare, Neuro huvud-halscentrum, Umeå](https://haszno.com/hu/allasok/kulso/632972) – Umeå · **67**

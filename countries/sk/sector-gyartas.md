@@ -647,9 +647,9 @@ Haszno Score: **79**/100
 
 ## I.D.C. Holding, a.s. (1)
 
-Haszno Score: **72**/100
+Haszno Score: **77**/100
 
-- [Samostatný operator, nastavovač strojov - Sedita, Sereď](https://haszno.com/hu/allasok/kulso/594776) – Sereď · **72**
+- [Samostatný operator, nastavovač strojov - Sedita, Sereď](https://haszno.com/hu/allasok/kulso/594776) – Sereď · **77**
 
 ## ICT industrial construction technologies s. r. o. (1)
 

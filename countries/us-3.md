@@ -1,17 +1,10 @@
 # United States – Egyesült Államok
 
-10,979 open jobs · 7,796 companies · Haszno Score 71/100 · 🆕 482 new in 24 h
+10,978 open jobs · 7,795 companies · Haszno Score 71/100 · 🆕 454 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [#–D](us.md) · [D–K](us-2.md) · **K–R** · [R–X](us-4.md) · [X–Z](us-5.md)
-
-## Kalshi (2)
-
-Haszno Score: **72**/100
-
-- [State (Regional, West)](https://haszno.com/hu/allasok/kulso/837857) – United States · remote · **74** · 🆕
-- [Payments Lead](https://haszno.com/hu/allasok/kulso/766365) – United States · remote · **69**
 
 ## Kamada (1)
 
@@ -5706,7 +5699,7 @@ Haszno Score: **67**/100
 - [US Adult with Health Insurance - Freelance AI Data Contributor](https://haszno.com/hu/allasok/kulso/840478) – United States · **57** · 🆕
 - [Health Insurance Card Holder - Freelance AI Data Contributor](https://haszno.com/hu/allasok/kulso/831881) – United States · **57**
 - [Insured US Adult - Freelance Document Data Contributor](https://haszno.com/hu/allasok/kulso/831832) – United States · **57**
-- [Commercial Contracts Attorney (US)\: AI Evaluation Expert](https://haszno.com/hu/allasok/kulso/831764) – United States · **77** · 🆕
+- [Commercial Contracts Attorney (US)\: AI Evaluation Expert](https://haszno.com/hu/allasok/kulso/831764) – United States · **77**
 - [US Commercial Contracts Attorney for AI Projects](https://haszno.com/hu/allasok/kulso/777926) – United States · **72**
 - [US Adult with Health Insurance - Freelance AI Data Contributor](https://haszno.com/hu/allasok/kulso/738418) – United States · **52**
 - [Presentation Designer (Google Slides)\: Freelance AI Project](https://haszno.com/hu/allasok/kulso/666524) – United States · **70**
@@ -8565,7 +8558,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **70**/100
 
-- [Tax Data Specialist](https://haszno.com/hu/allasok/kulso/831757) – United States · **70** · 🆕
+- [Tax Data Specialist](https://haszno.com/hu/allasok/kulso/831757) – United States · **70**
 
 ## OneStep (1)
 
@@ -9168,7 +9161,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **70**/100
 
-- [Inside Sales Account Executive](https://haszno.com/hu/allasok/kulso/831768) – United States · **70** · 🆕
+- [Inside Sales Account Executive](https://haszno.com/hu/allasok/kulso/831768) – United States · **70**
 
 ## Pacific Ag Services LLC (1)
 
@@ -9530,7 +9523,7 @@ Haszno Score: **79**/100
 
 Haszno Score: **76**/100
 
-- [Principal Wastewater Engineer - Environmental and Industrial](https://haszno.com/hu/allasok/kulso/831761) – United States · **77** · 🆕
+- [Principal Wastewater Engineer - Environmental and Industrial](https://haszno.com/hu/allasok/kulso/831761) – United States · **77**
 - [Sr. Subcontract Administrator](https://haszno.com/hu/allasok/kulso/812974) – United States · **77**
 - [Senior Program Director, Rail &amp; Transit – CBTC Program Delivery](https://haszno.com/hu/allasok/kulso/798416) – United States · **77**
 - [Project Manager](https://haszno.com/hu/allasok/kulso/784239) – United States · **77**
@@ -12125,3 +12118,15 @@ Haszno Score: **74**/100
 Haszno Score: **77**/100
 
 - [Landscaping and Groundskeeping Worker](https://haszno.com/hu/allasok/kulso/784415) – Ambridge, PA · **77**
+
+## Rain-Tec LLC (1)
+
+Haszno Score: **68**/100
+
+- [Landscape Laborer](https://haszno.com/hu/allasok/kulso/701644) – Ambridge, PA · **68**
+
+## RainFocus (1)
+
+Haszno Score: **70**/100
+
+- [CloudOps Engineer](https://haszno.com/hu/allasok/kulso/802545) – United States · **70**

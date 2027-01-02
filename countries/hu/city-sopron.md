@@ -1,14 +1,14 @@
 # Sopron · Hungary – Magyarország
 
-19 open jobs · 15 companies · Haszno Score 79/100
+19 open jobs · 15 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## Adecco Kft. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [PLC Programozó Villamosmérnök](https://haszno.com/hu/allasok/kulso/703523) – Sopron · **80**
+- [PLC Programozó Villamosmérnök](https://haszno.com/hu/allasok/kulso/703523) – Sopron · **78**
 
 ## Aqua Filt Viz és Uszodatechnikai Kft. (1)
 
@@ -86,9 +86,9 @@ Haszno Score: **85**/100
 
 ## Velux Magyarország Lkr Kft. (2)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
-- [Customer Service Representative - English-speaking](https://haszno.com/hu/allasok/kulso/703526) – Sopron · **78**
+- [Customer Service Representative - English-speaking](https://haszno.com/hu/allasok/kulso/703526) – Sopron · **76**
 - [Senior Operations Specialist](https://haszno.com/hu/allasok/kulso/687614) – Sopron · **76**
 
 ## WHC Diák Iskolaszövetkezet (2)

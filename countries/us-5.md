@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-10,979 open jobs · 7,796 companies · Haszno Score 71/100 · 🆕 482 new in 24 h
+10,978 open jobs · 7,795 companies · Haszno Score 71/100 · 🆕 454 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 

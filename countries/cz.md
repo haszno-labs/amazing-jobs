@@ -1639,7 +1639,7 @@ Haszno Score: **67**/100
 - [Senior Search and Recommendations Engineer, Store](https://haszno.com/hu/allasok/kulso/544884) – Praha · remote · **62**
 - [Senior Marketing Analytics Engineer](https://haszno.com/hu/allasok/kulso/544128) – Praha · **67**
 - [Senior Product Manager, Unblocking](https://haszno.com/hu/allasok/kulso/543808) – Praha · **71**
-- [Solutions Engineer (Mid-level/Senior)](https://haszno.com/hu/allasok/kulso/540872) – Praha · remote · **76**
+- [Solutions Engineer (Mid-level/Senior)](https://haszno.com/hu/allasok/kulso/540872) – Praha · remote · **73**
 
 ## APLICA s.r.o. (1)
 

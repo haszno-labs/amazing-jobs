@@ -1,6 +1,6 @@
 # United States – Egyesült Államok
 
-10,979 open jobs · 7,796 companies · Haszno Score 71/100 · 🆕 482 new in 24 h
+10,978 open jobs · 7,795 companies · Haszno Score 71/100 · 🆕 454 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1323,7 +1323,7 @@ Haszno Score: **76**/100
 
 - [Account Executive, Acquisition](https://haszno.com/hu/allasok/kulso/833588) – United States · remote · **80**
 - [Chief of Staff to CTO](https://haszno.com/hu/allasok/kulso/833583) – United States · remote · **80**
-- [Infrastructure Software Engineer, Fleet Automation](https://haszno.com/hu/allasok/kulso/831771) – United States · **77** · 🆕
+- [Infrastructure Software Engineer, Fleet Automation](https://haszno.com/hu/allasok/kulso/831771) – United States · **77**
 - [Account Executive](https://haszno.com/hu/allasok/kulso/767510) – United States · **72**
 - [Account Executive, Growth](https://haszno.com/hu/allasok/kulso/675119) – United States · remote · **73**
 - [Backend Product Software Engineer, Product Trust](https://haszno.com/hu/allasok/kulso/675115) – United States · remote · **73**
@@ -2303,9 +2303,9 @@ Haszno Score: **59**/100
 
 ## Emerson (1)
 
-Haszno Score: **85**/100
+Haszno Score: **80**/100
 
-- [Software Engineer - Applied AI](https://haszno.com/hu/allasok/kulso/738524) – Austin, TX · **85**
+- [Software Engineer - Applied AI](https://haszno.com/hu/allasok/kulso/738524) – Austin, TX · **80**
 
 ## Emerus (1)
 
@@ -2644,7 +2644,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **70**/100
 
-- [Senior Revenue Operations Analyst](https://haszno.com/hu/allasok/kulso/831759) – United States · **70** · 🆕
+- [Senior Revenue Operations Analyst](https://haszno.com/hu/allasok/kulso/831759) – United States · **70**
 
 ## equivant (1)
 
@@ -4416,7 +4416,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **73**/100
 
-- [Head of Sales](https://haszno.com/hu/allasok/kulso/833540) – United States · remote · **73** · 🆕
+- [Head of Sales](https://haszno.com/hu/allasok/kulso/833540) – United States · remote · **73**
 
 ## Formidable (3)
 
@@ -4466,9 +4466,9 @@ Haszno Score: **74**/100
 
 ## Fortive (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Technical Support Supervisor](https://haszno.com/hu/allasok/kulso/771684) – United States · **72**
+- [Technical Support Supervisor](https://haszno.com/hu/allasok/kulso/771684) – United States · **70**
 
 ## FORTNA (1)
 
@@ -5158,7 +5158,7 @@ Haszno Score: **67**/100
 Haszno Score: **73**/100
 
 - [Senior Business Analyst - Remote / Montana (Any city, MT, US, 99999)](https://haszno.com/hu/allasok/kulso/831936) – United States · **75**
-- [Certified Pharmacy Technician - Remote US (Any city, OK, US, 99999)](https://haszno.com/hu/allasok/kulso/831749) – United States · **75** · 🆕
+- [Certified Pharmacy Technician - Remote US (Any city, OK, US, 99999)](https://haszno.com/hu/allasok/kulso/831749) – United States · **75**
 - [Business Analyst - Remote / Montana (Any city, MT, US, 99999)](https://haszno.com/hu/allasok/kulso/827465) – United States · **75**
 - [Advisor .NET Full Stack Developer (C\#, ASP.NET, SQL) (Any city, OK, US, 99999)](https://haszno.com/hu/allasok/kulso/652635) – United States · **68**
 
@@ -6464,7 +6464,7 @@ Haszno Score: **57**/100
 
 Haszno Score: **70**/100
 
-- [Patient Champion - Student Applicants!](https://haszno.com/hu/allasok/kulso/831748) – United States · **70** · 🆕
+- [Patient Champion - Student Applicants!](https://haszno.com/hu/allasok/kulso/831748) – United States · **70**
 
 ## Grass Roots Farming LLC (1)
 
@@ -9377,7 +9377,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **71**/100
 
-- [Sales Activation Operations &amp; Insights Analyst](https://haszno.com/hu/allasok/kulso/831772) – United States · **75** · 🆕
+- [Sales Activation Operations &amp; Insights Analyst](https://haszno.com/hu/allasok/kulso/831772) – United States · **75**
 - [Account Executive -Southern California](https://haszno.com/hu/allasok/kulso/777951) – United States · **70**
 - [Account Executive - Pacific Standard Time - Bilingual](https://haszno.com/hu/allasok/kulso/777849) – United States · **70**
 - [Account Executive - Northern California](https://haszno.com/hu/allasok/kulso/777827) – United States · **70**
@@ -9757,12 +9757,6 @@ Haszno Score: **72**/100
 Haszno Score: **65**/100
 
 - [Client Reimbursement Intake Specialist](https://haszno.com/hu/allasok/kulso/662104) – United States · **65**
-
-## iManage (1)
-
-Haszno Score: **56**/100
-
-- [Applied AI Engineer (2026 or 2027 Grad)](https://haszno.com/hu/allasok/kulso/510818) – Chicago, IL · **56**
 
 ## Immaculate Landscape Facility Services, LLC (1)
 
@@ -12273,7 +12267,7 @@ Haszno Score: **73**/100
 
 - [Welding Process Solutions Engineer](https://haszno.com/hu/allasok/kulso/840513) – United States · **73** · 🆕
 - [Fabrication Process Solutions Engineer](https://haszno.com/hu/allasok/kulso/831894) – United States · **73**
-- [Machining Solutions Engineer](https://haszno.com/hu/allasok/kulso/831750) – United States · **73** · 🆕
+- [Machining Solutions Engineer](https://haszno.com/hu/allasok/kulso/831750) – United States · **73**
 
 ## JRB LLC (1)
 
@@ -12530,7 +12524,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **75**/100
 
-- [Territory Sales Specialist, Twin Cities, Minneapolis](https://haszno.com/hu/allasok/kulso/833538) – United States · remote · **75** · 🆕
+- [Territory Sales Specialist, Twin Cities, Minneapolis](https://haszno.com/hu/allasok/kulso/833538) – United States · remote · **75**
 
 ## JW Scott Farm (1)
 
@@ -12641,3 +12635,10 @@ Haszno Score: **71**/100
 Haszno Score: **74**/100
 
 - [Farmworkers (45-2092)](https://haszno.com/hu/allasok/kulso/701010) – Brockport, NY · **74**
+
+## Kalshi (2)
+
+Haszno Score: **72**/100
+
+- [State (Regional, West)](https://haszno.com/hu/allasok/kulso/837857) – United States · remote · **74** · 🆕
+- [Payments Lead](https://haszno.com/hu/allasok/kulso/766365) – United States · remote · **69**

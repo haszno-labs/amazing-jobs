@@ -1253,9 +1253,9 @@ Haszno Score: **68**/100
 
 ## Saatchi&amp;Saatchi (1)
 
-Haszno Score: **69**/100
+Haszno Score: **66**/100
 
-- [Senior Art Director](https://haszno.com/hu/allasok/kulso/540871) – Praha · **69**
+- [Senior Art Director](https://haszno.com/hu/allasok/kulso/540871) – Praha · **66**
 
 ## SAB - Trafo, s.r.o. (2)
 

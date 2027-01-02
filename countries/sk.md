@@ -1,11 +1,11 @@
 # Slovakia – Szlovákia
 
-10,736 open jobs · 3,716 companies · Haszno Score 73/100 · 🆕 25 new in 24 h
+10,737 open jobs · 3,716 companies · Haszno Score 73/100 · 🆕 26 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/sk.xml)
 
 - [All jobs by company (A–Z) – Minden állás cégek szerint (A–Z)](sk/companies.md) ([1](sk/companies.md) · [2](sk/companies-2.md) · [3](sk/companies-3.md) · [4](sk/companies-4.md) · [5](sk/companies-5.md))
-- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,213)
+- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,212)
 
 ## By city – Települések szerint
 
@@ -104,15 +104,15 @@
 | [Brezno](sk/city-brezno.md) | 15 |  |
 | [Sládkovičovo](sk/city-sladkovicovo.md) | 15 |  |
 | [Veľký Šariš](sk/city-velky-saris.md) | 15 |  |
-| [Other places – Többi település](sk/city-other.md) | 1,732 | 3 |
+| [Other places – Többi település](sk/city-other.md) | 1,733 | 4 |
 | [Place not given – Hely nincs megadva](sk/city-unknown.md) | 367 | 1 |
 
 ## By sector – Szakterület szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [**Student and casual work – Diákmunka, alkalmi munka**](sk/student.md) | 367 |  |
-| [Other – Egyéb](sk/sector-egyeb.md) | 4,765 | 5 |
+| [**Student and casual work – Diákmunka, alkalmi munka**](sk/student.md) | 368 | 1 |
+| [Other – Egyéb](sk/sector-egyeb.md) | 4,766 | 6 |
 | [Management – Menedzsment](sk/sector-menedzsment.md) | 1,085 | 5 |
 | [Marketing](sk/sector-marketing.md) | 889 | 10 |
 | [Engineering – Mérnöki munka](sk/sector-mernok.md) | 724 |  |
@@ -134,8 +134,9 @@
 | [Agriculture – Mezőgazdaság](sk/sector-mezogazdasag.md) | 15 |  |
 | [Beauty – Szépségipar](sk/sector-szepsegipar.md) | 8 |  |
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (25)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (26)
 
+- [Brigáda v McDonald´s diaľničnú prevádzku Nová Polhora/ priemerná mzda 577€](https://haszno.com/hu/allasok/kulso/848865) – McDonald's – Nová Polhora · **66** · 🆕
 - [Zubný Lekár v zabehnutej klinike v Topoľčanoch](https://haszno.com/hu/allasok/kulso/846563) – TOPDENT, s. r. o. – Topdental - Zubná klinika Topoľčany, Streďanská, Topoľčany · **74** · 🆕
 - [Čašník/servírka](https://haszno.com/hu/allasok/kulso/846562) – Zerrenpach s.r.o. – Látky, , Prašivá, Látky · **84** · 🆕
 - [Hľadáme skúseného ofsetového tlačiara (M/Ž)](https://haszno.com/hu/allasok/kulso/846561) – Bittner print s.r.o. – Bratislava · **84** · 🆕

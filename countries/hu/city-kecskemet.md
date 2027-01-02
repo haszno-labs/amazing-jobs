@@ -1,6 +1,6 @@
 # Kecskemét · Hungary – Magyarország
 
-64 open jobs · 38 companies · Haszno Score 78/100 · 🆕 4 new in 24 h
+63 open jobs · 37 companies · Haszno Score 78/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -10,12 +10,6 @@
 - [Betanított vizuális ellenőr](https://haszno.com/hu/allasok/kulso/841251) – Freudenberg Sealing Technologies Kft. – Kecskemét · **83** · 🆕
 - [Operatív beszerző](https://haszno.com/hu/allasok/kulso/841207) – Cabtec Kft. – Kecskemét · **83** · 🆕
 - [Raktári adminisztrátor](https://haszno.com/hu/allasok/kulso/841181) – Duvenbeck Immo Kft. – Kecskemét · **86** · 🆕
-
-## ABB (1)
-
-Haszno Score: **70**/100
-
-- [Warehouseman](https://haszno.com/hu/allasok/kulso/576392) – Kecskemét · **70**
 
 ## Abb Installacios Keszulekek Kft. (1)
 

@@ -145,10 +145,10 @@ Haszno Score: **83**/100
 
 ## Thermo Fisher Scientific (2)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Service Support Specialist - English Speaker](https://haszno.com/hu/allasok/kulso/708143) – Budapest · **75**
-- [Service Support Coordinator – German Speaker](https://haszno.com/hu/allasok/kulso/698104) – Budapest · **77**
+- [Service Support Coordinator – German Speaker](https://haszno.com/hu/allasok/kulso/698104) – Budapest · **75**
 
 ## TransPerfect (2)
 

@@ -252,10 +252,10 @@ Haszno Score: **73**/100
 
 ## Jamf (2)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Enterprise Support Engineer, APAC](https://haszno.com/hu/allasok/kulso/737404) – Australia · remote · **75**
-- [Technical Support Engineer, APAC](https://haszno.com/hu/allasok/kulso/706464) – Australia · remote · **75**
+- [Technical Support Engineer, APAC](https://haszno.com/hu/allasok/kulso/706464) – Australia · remote · **73**
 
 ## Kinsta (1)
 

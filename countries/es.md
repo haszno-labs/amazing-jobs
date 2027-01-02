@@ -1,10 +1,10 @@
 # Spain – Spanyolország
 
-230 open jobs · 112 companies · Haszno Score 73/100 · 🆕 7 new in 24 h
+230 open jobs · 112 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [Senior Mobile Engineer (Flutter / React Native)](https://haszno.com/hu/allasok/kulso/845741) – Space Dinosaurs – Spain · **70** · 🆕
 - [Senior Program Manager](https://haszno.com/hu/allasok/kulso/845829) – HSP Group – Spain · **80** · 🆕
@@ -12,7 +12,6 @@
 - [Senior Software Engineer (Mobile SDK, Android)](https://haszno.com/hu/allasok/kulso/840650) – Ookla – Spain · **75** · 🆕
 - [DevOps Engineer](https://haszno.com/hu/allasok/kulso/836234) – Allot – Spain · **70** · 🆕
 - [iOS Developer](https://haszno.com/hu/allasok/kulso/837596) – Airalo – Spain · remote · **85** · 🆕
-- [GenAI Engineer](https://haszno.com/hu/allasok/kulso/830450) – Minsait – Madrid, Community of Madrid, Spain · **69** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -410,7 +409,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **69**/100
 
-- [GenAI Engineer](https://haszno.com/hu/allasok/kulso/830450) – Madrid, Community of Madrid, Spain · **69** · 🆕
+- [GenAI Engineer](https://haszno.com/hu/allasok/kulso/830450) – Madrid, Community of Madrid, Spain · **69**
 
 ## ModSquad (1)
 

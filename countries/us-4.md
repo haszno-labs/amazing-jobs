@@ -1,22 +1,10 @@
 # United States – Egyesült Államok
 
-10,979 open jobs · 7,796 companies · Haszno Score 71/100 · 🆕 482 new in 24 h
+10,978 open jobs · 7,795 companies · Haszno Score 71/100 · 🆕 454 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [#–D](us.md) · [D–K](us-2.md) · [K–R](us-3.md) · **R–X** · [X–Z](us-5.md)
-
-## Rain-Tec LLC (1)
-
-Haszno Score: **68**/100
-
-- [Landscape Laborer](https://haszno.com/hu/allasok/kulso/701644) – Ambridge, PA · **68**
-
-## RainFocus (1)
-
-Haszno Score: **70**/100
-
-- [CloudOps Engineer](https://haszno.com/hu/allasok/kulso/802545) – United States · **70**
 
 ## Rainmaker Irrigation, Inc (1)
 
@@ -7432,7 +7420,7 @@ Haszno Score: **63**/100
 
 Haszno Score: **70**/100
 
-- [Director, Provider Enrollment Operations and Process Assurance](https://haszno.com/hu/allasok/kulso/831769) – United States · **70** · 🆕
+- [Director, Provider Enrollment Operations and Process Assurance](https://haszno.com/hu/allasok/kulso/831769) – United States · **70**
 
 ## The Atlantic Monthly Group LLC (1)
 
@@ -10052,7 +10040,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **70**/100
 
-- [VP, Sales - TPA Markets](https://haszno.com/hu/allasok/kulso/831760) – United States · **70** · 🆕
+- [VP, Sales - TPA Markets](https://haszno.com/hu/allasok/kulso/831760) – United States · **70**
 
 ## Valera Health (1)
 
@@ -11584,7 +11572,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **73**/100
 
-- [(1099) Subject Matter Expert - Generative and Agentic AI for Engineering Design](https://haszno.com/hu/allasok/kulso/831753) – United States · **73** · 🆕
+- [(1099) Subject Matter Expert - Generative and Agentic AI for Engineering Design](https://haszno.com/hu/allasok/kulso/831753) – United States · **73**
 
 ## Westinghouse Electric Company (1)
 

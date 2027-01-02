@@ -1,10 +1,10 @@
 # Peru
 
-104 open jobs · 20 companies · Haszno Score 75/100 · 🆕 10 new in 24 h
+104 open jobs · 20 companies · Haszno Score 75/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
 - [R E M O T O ! / Claro Perú / Atención al cliente / No ventas / Turno Tarde - Tra](https://haszno.com/hu/allasok/kulso/845773) – MDY – Peru · **77** · 🆕
 - [Asesor de atencion al cliente Remoto / Trabaja desde casa - Capacitaciones corta](https://haszno.com/hu/allasok/kulso/845810) – MDY – Peru · **77** · 🆕
@@ -15,7 +15,6 @@
 - [Bootcamp QA LAB (Sólo provincias) - Remoto](https://haszno.com/hu/allasok/kulso/840614) – NTT DATA – Peru · **77** · 🆕
 - [R.E.M.O.T.O. Asesor Telefónico/Horario Fijo/Descanso Fijo Domingos - Pagos Puntu](https://haszno.com/hu/allasok/kulso/836247) – MDY – Peru · **77** · 🆕
 - [Oportunidad Laboral Remota/Atención al Cliente /Full Time - Ingreso inmediato](https://haszno.com/hu/allasok/kulso/836283) – MDY – Peru · **77** · 🆕
-- [¡Trabaja desde casa! / Con entrega de PC. /Asesor de ventas / Turno Mañana - Ben](https://haszno.com/hu/allasok/kulso/831766) – Konecta Brasil – Peru · **77** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -115,7 +114,7 @@ Haszno Score: **69**/100
 Haszno Score: **72**/100
 
 - [Trabaja todo en casa Asesor de ventas / Capa de solo 11 dias y firmas contrato /](https://haszno.com/hu/allasok/kulso/840546) – Peru · **77** · 🆕
-- [¡Trabaja desde casa! / Con entrega de PC. /Asesor de ventas / Turno Mañana - Ben](https://haszno.com/hu/allasok/kulso/831766) – Peru · **77** · 🆕
+- [¡Trabaja desde casa! / Con entrega de PC. /Asesor de ventas / Turno Mañana - Ben](https://haszno.com/hu/allasok/kulso/831766) – Peru · **77**
 - [¡Trabaja desde CASA! Atención al Cliente / FIJO S/ 1300/ Turno PM /Te Damos LA P](https://haszno.com/hu/allasok/kulso/827431) – Peru · **77**
 - [¡HOY! /Trabaja desde CASA/ Atención al Cliente / Turno PM/ Te damos la PC/ Capac](https://haszno.com/hu/allasok/kulso/808341) – Peru · **77**
 - [¡Trabaja desde casa! / Te entregamos la PC desde que firmas contrato/ Asesor de](https://haszno.com/hu/allasok/kulso/793607) – Peru · **77**

@@ -1,13 +1,26 @@
 # Sweden – Svédország
 
-8,553 open jobs · 2,190 companies · Haszno Score 76/100 · 🆕 122 new in 24 h
+8,565 open jobs · 2,198 companies · Haszno Score 76/100 · 🆕 130 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **#–I** · [I–R](se-2.md) · [R–Z](se-3.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (122)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (130)
 
+- [Lastbilschaufför](https://haszno.com/hu/allasok/kulso/848873) – MOLKON AB – Stockholm · **76** · 🆕
+- [SERVITRIS DAGTID LUNCH; BIG BEN PUB &amp; RESTAURANG](https://haszno.com/hu/allasok/kulso/848872) – Restaurang M &amp; I Aktiebolag – Stockholm · **58** · 🆕
+- [KOCK sökes till Big Ben Pub &amp; Restaurang](https://haszno.com/hu/allasok/kulso/848871) – Restaurang M &amp; I Aktiebolag – Stockholm · **70** · 🆕
+- [Vi söker en Butiksäljare till Maskindelar Malå](https://haszno.com/hu/allasok/kulso/848870) – EJC Family AB – Malå · **77** · 🆕
+- [Flyttkarl med B eller C körkort](https://haszno.com/hu/allasok/kulso/848866) – Onspot Logistic AB – Haninge · **80** · 🆕
+- [Flyttkarl](https://haszno.com/hu/allasok/kulso/848867) – Onspot Logistic AB – Kungälv · **80** · 🆕
+- [Lokalvårdare till Romme Alpins Ski Lodge](https://haszno.com/hu/allasok/kulso/848868) – Romme Alpin Aktiebolag – Borlänge · **72** · 🆕
+- [Lastbilsmekaniker](https://haszno.com/hu/allasok/kulso/848874) – MOLKON AB – Stockholm · **76** · 🆕
+- [Grundskolärare i idrott och hälsa åk F–6](https://haszno.com/hu/allasok/kulso/848875) – Apolloniosskolan AB – Stockholm · **82** · 🆕
+- [Frilansande mötesbokare sökes till växande webbyrå (remote)](https://haszno.com/hu/allasok/kulso/848876) – Johannesen, Oskar – Sweden · **61** · 🆕
+- [Djurfrisör /Hundtrimmare](https://haszno.com/hu/allasok/kulso/848869) – MiniSkills AB – Malmö · **75** · 🆕
+- [Kock sökes](https://haszno.com/hu/allasok/kulso/848877) – Minh Loc AB – Nässjö · **73** · 🆕
+- [Nagelterapeut/Nagelteknolog](https://haszno.com/hu/allasok/kulso/848878) – THY NAILS &amp; SPA AB – Stockholm · **75** · 🆕
 - [Property Services (Fastighetsskötare) Scandic Crown, 75%](https://haszno.com/hu/allasok/kulso/847692) – Scandic Hotels Aktiebolag – Göteborg · **76** · 🆕
 - [Saneringsmedarbetare](https://haszno.com/hu/allasok/kulso/847691) – Livsmedelsstädarna i Sverige AB – Trelleborg · **78** · 🆕
 - [Operativ inköpare med logistikansvar](https://haszno.com/hu/allasok/kulso/847690) – Skårebo Energi AB – Jönköping · **77** · 🆕
@@ -25,30 +38,17 @@
 - [Köksbiträde och kassapersonal](https://haszno.com/hu/allasok/kulso/847694) – Big Daddys AB – Perstorp · **70** · 🆕
 - [Team Member Sillekrog 20-50%](https://haszno.com/hu/allasok/kulso/847695) – Mister York AB – Nyköping · **82** · 🆕
 - [CNC-OPERATÖR / PROGRAMMERARE – FRÄS TILL KUND I ÖRNSKÖLDSVIK](https://haszno.com/hu/allasok/kulso/847696) – Kombi konsult Norrland AB – Örnsköldsvik · **77** · 🆕
-- [Studiehandledare/modersmålslärare Pashto åk F-9](https://haszno.com/hu/allasok/kulso/847697) – Apolloniosskolan AB – Stockholm · **80** · 🆕
+- [Studiehandledare/modersmålslärare Pashto åk F-9](https://haszno.com/hu/allasok/kulso/847697) – Apolloniosskolan AB – Stockholm · **82** · 🆕
 - [Vi söker skolsköterska till Vittra Röda stan](https://haszno.com/hu/allasok/kulso/847698) – AcadeMedia Support AB – Norrköping · **84** · 🆕
-- [Studiehandledare/modersmålslärare Urdu åk F-9](https://haszno.com/hu/allasok/kulso/847699) – Apolloniosskolan AB – Stockholm · **76** · 🆕
-- [Apolloniosskolan söker legitimerad lärare i svenska och SO för åk 1–2](https://haszno.com/hu/allasok/kulso/847700) – Apolloniosskolan AB – Stockholm · **80** · 🆕
-- [Grundskollärare i fysik, kemi och matematik åk 6–9](https://haszno.com/hu/allasok/kulso/847701) – Apolloniosskolan AB – Stockholm · **78** · 🆕
+- [Studiehandledare/modersmålslärare Urdu åk F-9](https://haszno.com/hu/allasok/kulso/847699) – Apolloniosskolan AB – Stockholm · **78** · 🆕
+- [Apolloniosskolan söker legitimerad lärare i svenska och SO för åk 1–2](https://haszno.com/hu/allasok/kulso/847700) – Apolloniosskolan AB – Stockholm · **82** · 🆕
+- [Grundskollärare i fysik, kemi och matematik åk 6–9](https://haszno.com/hu/allasok/kulso/847701) – Apolloniosskolan AB – Stockholm · **80** · 🆕
 - [Köksmästare sökes till Sundby Gård](https://haszno.com/hu/allasok/kulso/847702) – SG Förvaltning AB – Huddinge · **77** · 🆕
 - [MAX Kalmar 1 - Gamla Polishuset söker restaurangbiträde](https://haszno.com/hu/allasok/kulso/847703) – Max Burgers Aktiebolag – Kalmar · **76** · 🆕
 - [Bartender – säsongsarbete sommaren 2027 – Lilla Huset Visby](https://haszno.com/hu/allasok/kulso/847677) – 295 Agentur AB – Gotland · **82** · 🆕
 - [Diskare/Städ – säsongsarbete sommaren 2027 – Lilla Huset Visby](https://haszno.com/hu/allasok/kulso/847678) – 295 Agentur AB – Gotland · **82** · 🆕
 - [Servis – säsongsarbete sommaren 2027 – Lilla Huset Visby](https://haszno.com/hu/allasok/kulso/847679) – 295 Agentur AB – Gotland · **82** · 🆕
-- [Sommelier/dryckesansvarig – säsongsarbete sommaren 2027 – Lilla Huset Visby](https://haszno.com/hu/allasok/kulso/847680) – 295 Agentur AB – Gotland · **82** · 🆕
-- [Kock – säsongsarbete sommaren 2027 – Lilla Huset Visby](https://haszno.com/hu/allasok/kulso/847681) – 295 Agentur AB – Gotland · **82** · 🆕
-- [Museumvärdar till Upplevelsemuseet och Framtidsmuseet](https://haszno.com/hu/allasok/kulso/847675) – Stockholm VR Center AB – Stockholm · **77** · 🆕
-- [Dekaltillverkare.](https://haszno.com/hu/allasok/kulso/844981) – Dekaltrim AB – Ydre · **77** · 🆕
-- [Jobba Som B2B-säljare](https://haszno.com/hu/allasok/kulso/844980) – Getdet AB – Stockholm · **80** · 🆕
-- [Tjäna 30 000 SEK/M](https://haszno.com/hu/allasok/kulso/844979) – Getdet AB – Stockholm · **80** · 🆕
-- [Legitimerad tandhygienist till Akademitandvården i Motala](https://haszno.com/hu/allasok/kulso/844978) – Akademitandvården AB – Motala · **77** · 🆕
-- [Vi söker en Köksmästare till Scandic Crown, heltid](https://haszno.com/hu/allasok/kulso/844977) – Scandic Hotels Aktiebolag – Göteborg · **76** · 🆕
-- [Nattreceptionist till hotell i Karlskrona](https://haszno.com/hu/allasok/kulso/844976) – Top Solution Security Sverige AB – Karlskrona · **84** · 🆕
-- [Cnc-operatör](https://haszno.com/hu/allasok/kulso/844975) – Bahusia Personalförmedling AB – Uddevalla · **82** · 🆕
-- [Bärsäljare Nybro](https://haszno.com/hu/allasok/kulso/844974) – Svenska bärteamet AB – Nybro · **76** · 🆕
-- [Bärsäljare Ljungby](https://haszno.com/hu/allasok/kulso/844973) – Svenska bärteamet AB – Ljungby · **76** · 🆕
-- [Bärsäljare Vetlanda](https://haszno.com/hu/allasok/kulso/844972) – Svenska bärteamet AB – Vetlanda · **76** · 🆕
-- … 82 more, marked 🆕 in the company list (all parts)
+- … 90 more, marked 🆕 in the company list (all parts)
 
 ## 2Complete AB (3)
 
@@ -1403,14 +1403,15 @@ Haszno Score: **69**/100
 
 - [Parkeringsvakt med servicekänsla - Norrköping](https://haszno.com/hu/allasok/kulso/541195) – Norrköping · **69**
 
-## Apolloniosskolan AB (4)
+## Apolloniosskolan AB (5)
 
-Haszno Score: **79**/100
+Haszno Score: **81**/100
 
-- [Grundskollärare i fysik, kemi och matematik åk 6–9](https://haszno.com/hu/allasok/kulso/847701) – Stockholm · **78** · 🆕
-- [Apolloniosskolan söker legitimerad lärare i svenska och SO för åk 1–2](https://haszno.com/hu/allasok/kulso/847700) – Stockholm · **80** · 🆕
-- [Studiehandledare/modersmålslärare Urdu åk F-9](https://haszno.com/hu/allasok/kulso/847699) – Stockholm · **76** · 🆕
-- [Studiehandledare/modersmålslärare Pashto åk F-9](https://haszno.com/hu/allasok/kulso/847697) – Stockholm · **80** · 🆕
+- [Grundskolärare i idrott och hälsa åk F–6](https://haszno.com/hu/allasok/kulso/848875) – Stockholm · **82** · 🆕
+- [Grundskollärare i fysik, kemi och matematik åk 6–9](https://haszno.com/hu/allasok/kulso/847701) – Stockholm · **80** · 🆕
+- [Apolloniosskolan söker legitimerad lärare i svenska och SO för åk 1–2](https://haszno.com/hu/allasok/kulso/847700) – Stockholm · **82** · 🆕
+- [Studiehandledare/modersmålslärare Urdu åk F-9](https://haszno.com/hu/allasok/kulso/847699) – Stockholm · **78** · 🆕
+- [Studiehandledare/modersmålslärare Pashto åk F-9](https://haszno.com/hu/allasok/kulso/847697) – Stockholm · **82** · 🆕
 
 ## Apotea Sverige AB (1)
 
@@ -1574,7 +1575,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **77**/100
 
-- [Distributionsförare sökes (C, CE-behörighet)](https://haszno.com/hu/allasok/kulso/829916) – Göteborg · **77** · 🆕
+- [Distributionsförare sökes (C, CE-behörighet)](https://haszno.com/hu/allasok/kulso/829916) – Göteborg · **77**
 
 ## AS&amp;B Executive AB (1)
 
@@ -4131,6 +4132,12 @@ Haszno Score: **77**/100
 
 - [Hagvidson Fyreviken söker en Förskollärare](https://haszno.com/hu/allasok/kulso/772215) – Göteborg · **77**
 
+## EJC Family AB (1)
+
+Haszno Score: **77**/100
+
+- [Vi söker en Butiksäljare till Maskindelar Malå](https://haszno.com/hu/allasok/kulso/848870) – Malå · **77** · 🆕
+
 ## Ekerö kommun (1)
 
 Haszno Score: **64**/100
@@ -4552,7 +4559,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **75**/100
 
-- [Barista (juni till september)](https://haszno.com/hu/allasok/kulso/829917) – Gotland · **75** · 🆕
+- [Barista (juni till september)](https://haszno.com/hu/allasok/kulso/829917) – Gotland · **75**
 
 ## Etteplan Sweden AB (1)
 
@@ -5145,7 +5152,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **80**/100
 
-- [McDonald's Stig Center söker nya glada medarbetare](https://haszno.com/hu/allasok/kulso/829919) – Göteborg · **84** · 🆕
+- [McDonald's Stig Center söker nya glada medarbetare](https://haszno.com/hu/allasok/kulso/829919) – Göteborg · **84**
 - [McDonald's Täby Centrum, Hägernäs McDrive söker nya glada medarbetare](https://haszno.com/hu/allasok/kulso/810946) – Täby · **84**
 - [McDonald's Växjö, Norremark söker nya glada medarbetare](https://haszno.com/hu/allasok/kulso/743149) – Växjö · **79**
 - [McDonald's Löddeköpinge söker nya glada medarbetare](https://haszno.com/hu/allasok/kulso/743147) – Kävlinge · **79**
@@ -5497,10 +5504,10 @@ Haszno Score: **77**/100
 
 ## Frank Projektpartner AB (2)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Projektledare bygg](https://haszno.com/hu/allasok/kulso/697583) – Stockholm · **75**
-- [Installationskonsult](https://haszno.com/hu/allasok/kulso/697582) – Stockholm · **75**
+- [Projektledare bygg](https://haszno.com/hu/allasok/kulso/697583) – Stockholm · **73**
+- [Installationskonsult](https://haszno.com/hu/allasok/kulso/697582) – Stockholm · **73**
 
 ## Frejas AB (2)
 

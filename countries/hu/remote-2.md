@@ -1,12 +1,20 @@
 # Remote work open from here – Innen is végezhető távmunka · Hungary – Magyarország
 
-3,423 open jobs · 1,252 companies · Haszno Score 73/100 · 🆕 10 new in 24 h
+3,422 open jobs · 1,251 companies · Haszno Score 73/100 · 🆕 12 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
+
+## Truvio (3)
+
+Haszno Score: **71**/100
+
+- [Solution Advisory](https://haszno.com/hu/allasok/kulso/319239) – remote · **76**
+- [Senior AI Platform Engineer](https://haszno.com/hu/allasok/kulso/2138) – remote · **68**
+- [Principal AI Engineer](https://haszno.com/hu/allasok/kulso/2004) – remote · **70**
 
 ## TryHackMe (2)
 
@@ -238,12 +246,6 @@ Haszno Score: **82**/100
 Haszno Score: **78**/100
 
 - [Senior JD Edwards Analyst](https://haszno.com/hu/allasok/kulso/442097) – remote · **78**
-
-## vCluster Labs (1)
-
-Haszno Score: **65**/100
-
-- [EMEA Partnerships &amp; Ecosystems Leader](https://haszno.com/hu/allasok/kulso/225198) – remote · **65**
 
 ## Veeva Systems (42)
 

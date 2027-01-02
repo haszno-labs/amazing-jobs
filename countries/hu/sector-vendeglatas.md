@@ -40,10 +40,10 @@ Haszno Score: **89**/100
 
 ## Adecco Kft. (2)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Posztvezető cukrász](https://haszno.com/hu/allasok/kulso/703546) – Debrecen · **80**
-- [Cukrász / Senior cukrász](https://haszno.com/hu/allasok/kulso/703545) – Debrecen · **80**
+- [Posztvezető cukrász](https://haszno.com/hu/allasok/kulso/703546) – Debrecen · **78**
+- [Cukrász / Senior cukrász](https://haszno.com/hu/allasok/kulso/703545) – Debrecen · **78**
 
 ## AGCO Corporation (1)
 
@@ -552,9 +552,9 @@ Haszno Score: **83**/100
 
 ## Predor Systems Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Support technikus - Front desk](https://haszno.com/hu/allasok/kulso/532431) – Budapest · **76**
+- [Support technikus - Front desk](https://haszno.com/hu/allasok/kulso/532431) – Budapest · **73**
 
 ## Premium Desszert Kft. (1)
 

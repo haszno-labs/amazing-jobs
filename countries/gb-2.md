@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,981 open jobs · 1,091 companies · Haszno Score 76/100 · 🆕 28 new in 24 h
+4,981 open jobs · 1,091 companies · Haszno Score 76/100 · 🆕 26 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -176,11 +176,11 @@ Haszno Score: **72**/100
 
 ## Quantum Scholars (3)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
 - [AP/EOTAS Tutor](https://haszno.com/hu/allasok/kulso/544470) – Wokingham · **71**
 - [English and Literacy Tutor](https://haszno.com/hu/allasok/kulso/544063) – Minehead · **71**
-- [Primary Outreach Tutor](https://haszno.com/hu/allasok/kulso/541704) – Worcester · **74**
+- [Primary Outreach Tutor](https://haszno.com/hu/allasok/kulso/541704) – Worcester · **71**
 
 ## Qube recruitment (1)
 
@@ -1248,7 +1248,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **73**/100
 
-- [Mid-Market Sales Engineer](https://haszno.com/hu/allasok/kulso/831752) – United Kingdom · **77** · 🆕
+- [Mid-Market Sales Engineer](https://haszno.com/hu/allasok/kulso/831752) – United Kingdom · **77**
 - [Senior Sales Engineer - Enterprise UK&amp;I](https://haszno.com/hu/allasok/kulso/776550) – United Kingdom · remote · **80**
 - [Senior Sales Engineer - UK](https://haszno.com/hu/allasok/kulso/776549) – United Kingdom · remote · **80**
 - [Staff Engineer - Telematics](https://haszno.com/hu/allasok/kulso/706250) – United Kingdom · remote · **76**
@@ -1785,7 +1785,7 @@ Haszno Score: **81**/100
 
 - [Incident Response Manager](https://haszno.com/hu/allasok/kulso/840528) – United Kingdom · **81** · 🆕
 - [Incident Response Team Lead](https://haszno.com/hu/allasok/kulso/831897) – United Kingdom · **81**
-- [Incident Response Expert](https://haszno.com/hu/allasok/kulso/831776) – United Kingdom · **81** · 🆕
+- [Incident Response Expert](https://haszno.com/hu/allasok/kulso/831776) – United Kingdom · **81**
 
 ## Syneos Health India Private Limited (1)
 
@@ -2430,12 +2430,12 @@ Haszno Score: **74**/100
 
 ## Trinity House Group (4)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Financial Controller](https://haszno.com/hu/allasok/kulso/555488) – Walsall · **69**
 - [Finance Manager](https://haszno.com/hu/allasok/kulso/543848) – Walsall · **69**
 - [Finance Business Partner](https://haszno.com/hu/allasok/kulso/543845) – Haddington · **69**
-- [Finance Business Partner](https://haszno.com/hu/allasok/kulso/543371) – Coalville · **76**
+- [Finance Business Partner](https://haszno.com/hu/allasok/kulso/543371) – Coalville · **73**
 
 ## Triodos Bank UK (1)
 

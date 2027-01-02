@@ -1,6 +1,6 @@
 # Slovenia – Szlovénia
 
-906 open jobs · 136 companies · Haszno Score 63/100 · 🆕 65 new in 24 h
+905 open jobs · 135 companies · Haszno Score 63/100 · 🆕 65 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -186,12 +186,6 @@ Haszno Score: **59**/100
 Haszno Score: **56**/100
 
 - [Samostojni kuhar (m/ž)](https://haszno.com/hu/allasok/kulso/543980) – Ljubljana, Ljubljana - Vič · **56**
-
-## Danfoss (1)
-
-Haszno Score: **68**/100
-
-- [AI Developer, Agents](https://haszno.com/hu/allasok/kulso/595893) – Ljubljana, Slovenia · **68**
 
 ## DOBRODEJ d.o.o. (1)
 

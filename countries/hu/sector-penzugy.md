@@ -1,10 +1,10 @@
 # Finance – Pénzügy · Hungary – Magyarország
 
-364 open jobs · 220 companies · Haszno Score 77/100 · 🆕 9 new in 24 h
+364 open jobs · 220 companies · Haszno Score 77/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [Kontroller](https://haszno.com/hu/allasok/kulso/841343) – Humanfield Kft. – Hungary · **80** · 🆕
 - [Pénzügyi - számviteli osztály csoportvezető](https://haszno.com/hu/allasok/kulso/841344) – Papai Grof Esterhazy Kórház és Rendelointezeti Szakrendelo – Pápa · **78** · 🆕
@@ -12,9 +12,6 @@
 - [Főkönyvelő](https://haszno.com/hu/allasok/kulso/841346) – Mysoft Kft. – Budapest · **81** · 🆕
 - [Biztosítási szaktanácsadó](https://haszno.com/hu/allasok/kulso/841238) – Borondy Zsuzsanna Erzsebet – Győr · **73** · 🆕
 - [Pénzügyi és üzleti kontroller](https://haszno.com/hu/allasok/kulso/841347) – Img Solution Zrt. – Budapest · **78** · 🆕
-- [Bankfióki tanácsadó - Nyíregyháza](https://haszno.com/hu/allasok/kulso/832612) – Erste Bank Hungary Zrt. – Nyíregyháza · **85** · 🆕
-- [Könyvelő / Senior Accounting Specialist](https://haszno.com/hu/allasok/kulso/841350) – Bpion Services Kft. – Budapest · **78** · 🆕
-- [Accounts Receivable Specialist, French-speaking](https://haszno.com/hu/allasok/kulso/829933) – Chart Industries, Inc. – Budapest · **88** · 🆕
 
 ## ABBYY (15)
 
@@ -172,7 +169,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **78**/100
 
-- [Könyvelő / Senior Accounting Specialist](https://haszno.com/hu/allasok/kulso/841350) – Budapest · **78** · 🆕
+- [Könyvelő / Senior Accounting Specialist](https://haszno.com/hu/allasok/kulso/841350) – Budapest · **78**
 
 ## Bro Hungary Kft. (1)
 
@@ -231,7 +228,7 @@ Haszno Score: **82**/100
 
 Haszno Score: **85**/100
 
-- [Accounts Receivable Specialist, French-speaking](https://haszno.com/hu/allasok/kulso/829933) – Budapest · **88** · 🆕
+- [Accounts Receivable Specialist, French-speaking](https://haszno.com/hu/allasok/kulso/829933) – Budapest · **88**
 - [Senior Financial Accountant](https://haszno.com/hu/allasok/kulso/816674) – Budapest · **88**
 - [Senior Corporate Accountant](https://haszno.com/hu/allasok/kulso/749101) – Budapest · **79**
 
@@ -400,7 +397,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **80**/100
 
-- [Bankfióki tanácsadó - Nyíregyháza](https://haszno.com/hu/allasok/kulso/832612) – Nyíregyháza · **85** · 🆕
+- [Bankfióki tanácsadó - Nyíregyháza](https://haszno.com/hu/allasok/kulso/832612) – Nyíregyháza · **85**
 - [Bankfióki tanácsadó - Mosonmagyaróvár( határozott időre)](https://haszno.com/hu/allasok/kulso/781576) – Mosonmagyaróvár · **85**
 - [Bankfióki tanácsadó - Kiskunhalas (határozott idő)](https://haszno.com/hu/allasok/kulso/760842) – Kiskunhalas · **80**
 - [Bankfióki tanácsadó - Árkád](https://haszno.com/hu/allasok/kulso/678545) – Hungary · **70**
@@ -588,9 +585,9 @@ Haszno Score: **73**/100
 
 ## Groupama Biztosito Zrt. (1)
 
-Haszno Score: **67**/100
+Haszno Score: **63**/100
 
-- [Lakossági vagyon kárszakértő (Alkalmazott)-Észak-Nyugat Magyarország](https://haszno.com/hu/allasok/kulso/261353) – Hungary · **67**
+- [Lakossági vagyon kárszakértő (Alkalmazott)-Észak-Nyugat Magyarország](https://haszno.com/hu/allasok/kulso/261353) – Hungary · **63**
 
 ## Gyl Consulting Kft. (1)
 
@@ -1454,11 +1451,11 @@ Haszno Score: **83**/100
 
 ## wherewework Jobs (3)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
 - [Bankfióki tanácsadó - Balassagyarmat](https://haszno.com/hu/allasok/kulso/829255) – Balassagyarmat · **82**
 - [Global Pricing Standardization](https://haszno.com/hu/allasok/kulso/816673) – Budapest · remote · **84**
-- [Internal Control Financial Reporting Lead](https://haszno.com/hu/allasok/kulso/639761) – Törökbálint · **73**
+- [Internal Control Financial Reporting Lead](https://haszno.com/hu/allasok/kulso/639761) – Törökbálint · **68**
 
 ## Wise Payments Limited Magyarországi Fióktelepe (1)
 

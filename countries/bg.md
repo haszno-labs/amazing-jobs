@@ -325,7 +325,7 @@ Haszno Score: **64**/100
 Haszno Score: **74**/100
 
 - [Software Engineer - Mobile iOS (Remote Eligible in Bulgaria)](https://haszno.com/hu/allasok/kulso/841999) – Bulgaria · remote · **80** · 🆕
-- [DevOps Engineer, Edge and Developer Experience (Remote Eligible in Bulgaria)](https://haszno.com/hu/allasok/kulso/706235) – Bulgaria · remote · **78**
+- [DevOps Engineer, Edge and Developer Experience (Remote Eligible in Bulgaria)](https://haszno.com/hu/allasok/kulso/706235) – Bulgaria · remote · **76**
 - [Product Readiness Manager (Remote eligible in Bulgaria)](https://haszno.com/hu/allasok/kulso/674875) – Bulgaria · remote · **71**
 - [Manager, Engineering (Remote Eligible in Bulgaria)](https://haszno.com/hu/allasok/kulso/516727) – Bulgaria · remote · **68**
 

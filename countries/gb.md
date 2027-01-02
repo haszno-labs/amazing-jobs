@@ -1,12 +1,12 @@
 # United Kingdom – Egyesült Királyság
 
-4,981 open jobs · 1,091 companies · Haszno Score 76/100 · 🆕 28 new in 24 h
+4,981 open jobs · 1,091 companies · Haszno Score 76/100 · 🆕 26 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **#–P** · [P–Z](gb-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (28)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (26)
 
 - [Group Financial Controller](https://haszno.com/hu/allasok/kulso/845746) – Global Knowledge – United Kingdom · **70** · 🆕
 - [Principal Regional Enablement Lead Sales](https://haszno.com/hu/allasok/kulso/845772) – PTC – United Kingdom · **75** · 🆕
@@ -34,8 +34,6 @@
 - [Strategic Account Manager Buying Groups – Electrical Products](https://haszno.com/hu/allasok/kulso/836292) – Honeywell International Inc. – United Kingdom · **81** · 🆕
 - [Custom Layout Engineer (Graduate)](https://haszno.com/hu/allasok/kulso/836329) – Analogue Insight – United Kingdom · **75** · 🆕
 - [Digital Signage Business Development Manager](https://haszno.com/hu/allasok/kulso/836432) – Pyramid Resource Solutions – United Kingdom · **70** · 🆕
-- [Mid-Market Sales Engineer](https://haszno.com/hu/allasok/kulso/831752) – Samsara – United Kingdom · **77** · 🆕
-- [Incident Response Expert](https://haszno.com/hu/allasok/kulso/831776) – Sygnia Consulting Ltd. – United Kingdom · **81** · 🆕
 
 ## 1Password (1)
 
@@ -548,7 +546,7 @@ Haszno Score: **75**/100
 
 ## All Care (GB) Ltd. (11)
 
-Haszno Score: **86**/100
+Haszno Score: **85**/100
 
 - [Care Assistant - Live in](https://haszno.com/hu/allasok/kulso/608657) – Basingstoke · **86**
 - [Care Assistant - Waking Nights Live in](https://haszno.com/hu/allasok/kulso/608656) – Hove Edge · **83**
@@ -559,8 +557,8 @@ Haszno Score: **86**/100
 - [Care Assistant - Waking Nights](https://haszno.com/hu/allasok/kulso/608651) – Basingstoke · **83**
 - [Care Assistant](https://haszno.com/hu/allasok/kulso/608647) – Andover · **88**
 - [Care Assistant](https://haszno.com/hu/allasok/kulso/608646) – Basingstoke · **88**
-- [Care Assistant - Waking Nights](https://haszno.com/hu/allasok/kulso/541703) – Basingstoke · **83**
-- [Care Coordinator](https://haszno.com/hu/allasok/kulso/541702) – Didcot · **83**
+- [Care Assistant - Waking Nights](https://haszno.com/hu/allasok/kulso/541703) – Basingstoke · **80**
+- [Care Coordinator](https://haszno.com/hu/allasok/kulso/541702) – Didcot · **80**
 
 ## Alliance Homes Group (1)
 
@@ -2198,8 +2196,8 @@ Haszno Score: **76**/100
 - [Barista Maestro](https://haszno.com/hu/allasok/kulso/544293) – Dundee · **72**
 - [Barista Maestro - full time Monday - Sunday / 2 days off](https://haszno.com/hu/allasok/kulso/544060) – Harlow · **77**
 - [Barista](https://haszno.com/hu/allasok/kulso/543850) – Epping · **75**
-- [Barista - 8 hour](https://haszno.com/hu/allasok/kulso/543394) – Carlisle · **78**
-- [Barista Maestro](https://haszno.com/hu/allasok/kulso/543393) – Sheffield · **80**
+- [Barista - 8 hour](https://haszno.com/hu/allasok/kulso/543394) – Carlisle · **75**
+- [Barista Maestro](https://haszno.com/hu/allasok/kulso/543393) – Sheffield · **77**
 - [Barista](https://haszno.com/hu/allasok/kulso/541688) – Borehamwood · **78**
 - [Barista](https://haszno.com/hu/allasok/kulso/541684) – St. Albans · **73**
 
@@ -3528,7 +3526,7 @@ Haszno Score: **76**/100
 - [Regional Director - Public Sector, UK/I](https://haszno.com/hu/allasok/kulso/795318) – United Kingdom · remote · **78**
 - [Data Scientist, Enterprise Analytics](https://haszno.com/hu/allasok/kulso/770413) – United Kingdom · remote · **78**
 - [Major Account Executive, UK Public Sector](https://haszno.com/hu/allasok/kulso/737157) – United Kingdom · remote · **80**
-- [Strategic Pursuits Account Executive, UKI](https://haszno.com/hu/allasok/kulso/706236) – United Kingdom · remote · **80**
+- [Strategic Pursuits Account Executive, UKI](https://haszno.com/hu/allasok/kulso/706236) – United Kingdom · remote · **78**
 - [Engineering Manager, Trigger and Catalogue](https://haszno.com/hu/allasok/kulso/693698) – UK Only · remote · **76**
 - [Senior Staff SRE, Architecture Engineering\: Hosted Runners](https://haszno.com/hu/allasok/kulso/688518) – United Kingdom · remote · **73**
 - [Staff Backend Engineer (Go), Async](https://haszno.com/hu/allasok/kulso/688517) – United Kingdom · remote · **75**
@@ -5493,7 +5491,7 @@ Haszno Score: **80**/100
 - [Policy Framework Project Lead](https://haszno.com/hu/allasok/kulso/612801) – Leeds · **80**
 - [Chief Accountant](https://haszno.com/hu/allasok/kulso/612384) – Colwyn Bay · **78**
 - [Administrator](https://haszno.com/hu/allasok/kulso/554689) – Leeds · **73**
-- [Management Accountant - 6m Contract](https://haszno.com/hu/allasok/kulso/541706) – London · **78**
+- [Management Accountant - 6m Contract](https://haszno.com/hu/allasok/kulso/541706) – London · **75**
 
 ## Marshall Wolfe (1)
 
@@ -5968,7 +5966,7 @@ Haszno Score: **74**/100
 
 ## Morgan Hunt Recruitment (8)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Student Learning Coach](https://haszno.com/hu/allasok/kulso/843905) – Essex · **73**
 - [Floating Support Worker (Temporary, Full-time)](https://haszno.com/hu/allasok/kulso/843632) – Leeds · **75**
@@ -5976,8 +5974,8 @@ Haszno Score: **75**/100
 - [Tenancy Auditor](https://haszno.com/hu/allasok/kulso/613758) – Manchester · **76**
 - [Housing Officer](https://haszno.com/hu/allasok/kulso/613619) – Manchester · **76**
 - [Exams Officer - East London](https://haszno.com/hu/allasok/kulso/543621) – Ilford · **75**
-- [Employment Advisor - East London](https://haszno.com/hu/allasok/kulso/543138) – East London · **71**
-- [Head of Apprenticeship Business Development](https://haszno.com/hu/allasok/kulso/541705) – Derby · **80**
+- [Employment Advisor - East London](https://haszno.com/hu/allasok/kulso/543138) – East London · **68**
+- [Head of Apprenticeship Business Development](https://haszno.com/hu/allasok/kulso/541705) – Derby · **77**
 
 ## Morgan Law (1)
 
@@ -6404,10 +6402,10 @@ Haszno Score: **71**/100
 
 ## NVIDIA (2)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
 - [Senior Quantum Algorithm Researcher](https://haszno.com/hu/allasok/kulso/747785) – United Kingdom · **72**
-- [Senior Retail and CPG Account Manager](https://haszno.com/hu/allasok/kulso/576731) – UK Only · remote · **71**
+- [Senior Retail and CPG Account Manager](https://haszno.com/hu/allasok/kulso/576731) – UK Only · remote · **68**
 
 ## Nxtgen Recruitment (14)
 

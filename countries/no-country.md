@@ -1,6 +1,6 @@
 # Country not given – Ország nincs megadva
 
-1,581 open jobs · 631 companies · Haszno Score 73/100 · 🆕 60 new in 24 h
+1,580 open jobs · 630 companies · Haszno Score 73/100 · 🆕 60 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -693,7 +693,7 @@ Haszno Score: **88**/100
 - [Middle Project Manager \| Traffic7](https://haszno.com/hu/allasok/kulso/604705) – Remote, Global; Remote, Ukraine · **93**
 - [Middle Creative Marketing Manager \| Brainer](https://haszno.com/hu/allasok/kulso/604704) – Remote, Global; Remote, Ukraine · **91**
 - [Middle Creative Designer \| Traffic7](https://haszno.com/hu/allasok/kulso/604703) – Remote, Global; Remote, Ukraine · **93**
-- [Investment Analyst \| Rebels](https://haszno.com/hu/allasok/kulso/604701) – Remote, Europe; Remote, Ukraine · **81**
+- [Investment Analyst \| Rebels](https://haszno.com/hu/allasok/kulso/604701) – Remote, Europe; Remote, Ukraine · **78**
 - [Human Resources Director \| Head Office](https://haszno.com/hu/allasok/kulso/604700) – Remote, Global · **81**
 - [Business Operations Manager (Payments) \| Brainer](https://haszno.com/hu/allasok/kulso/604699) – Kyiv, Ukraine; Lviv, Ukraine; Remote, Europe; Remote, Ukraine; Warsaw, Poland · **93**
 - [Affiliate Manager](https://haszno.com/hu/allasok/kulso/604697) – Remote, Europe · **81**
@@ -834,9 +834,9 @@ Haszno Score: **69**/100
 
 ## Carnival Corporation (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Engineer, AI/ML](https://haszno.com/hu/allasok/kulso/730818) – Miami, FL · remote · **69**
+- [Engineer, AI/ML](https://haszno.com/hu/allasok/kulso/730818) – Miami, FL · remote · **64**
 
 ## Catalyst Consulting Group, Inc. (1)
 
@@ -1259,7 +1259,7 @@ Haszno Score: **73**/100
 - [Agentic Delivery Software Engineer III](https://haszno.com/hu/allasok/kulso/702963) – Inglewood, CA · **71**
 - [Agentic Delivery Software Engineer III](https://haszno.com/hu/allasok/kulso/702962) – Bellevue, WA · **71**
 - [Agentic Delivery Software Engineer III](https://haszno.com/hu/allasok/kulso/702961) – Dallas, TX · **71**
-- [Senior Generative AI Engineer III - Federal Health &amp; State &amp; Local](https://haszno.com/hu/allasok/kulso/698124) – Greater Sacramento · **73**
+- [Senior Generative AI Engineer III - Federal Health &amp; State &amp; Local](https://haszno.com/hu/allasok/kulso/698124) – Greater Sacramento · **71**
 - [Senior Agentic AI Engineer — Healthcare AI](https://haszno.com/hu/allasok/kulso/696520) – Pittsburgh, PA · **71**
 - [Senior Agentic AI Engineer — Healthcare AI](https://haszno.com/hu/allasok/kulso/696519) – Greater Indianapolis · **71**
 - [Senior Agentic AI Engineer — Healthcare AI](https://haszno.com/hu/allasok/kulso/694919) – San Diego, CA · **71**
@@ -2340,12 +2340,6 @@ Haszno Score: **54**/100
 Haszno Score: **61**/100
 
 - [Senior React Full-stack Developer](https://haszno.com/hu/allasok/kulso/537976) – USA, Canada, South Africa, Morocco, Europe, APAC, Latin America (LATAM), Western Asia (Middle East) · **61**
-
-## Lenovo (1)
-
-Haszno Score: **68**/100
-
-- [AI Engineer](https://haszno.com/hu/allasok/kulso/539824) – Morrisville, NC · **68**
 
 ## Level Agency (11)
 
@@ -4177,9 +4171,9 @@ Haszno Score: **83**/100
 
 ## Thales (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [AI Engineer - Graduate](https://haszno.com/hu/allasok/kulso/639773) – Orlando, FL · **73**
+- [AI Engineer - Graduate](https://haszno.com/hu/allasok/kulso/639773) – Orlando, FL · **68**
 
 ## Thanx (1)
 

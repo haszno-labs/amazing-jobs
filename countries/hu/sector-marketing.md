@@ -1,14 +1,13 @@
 # Marketing · Hungary – Magyarország
 
-158 open jobs · 107 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
+157 open jobs · 106 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Adminisztratív és kommunikációs munkatárs](https://haszno.com/hu/allasok/kulso/841174) – Szent Gyorgyi Albert Agora – Szeged · **70** · 🆕
 - [Belső kommunikációs gyakornok](https://haszno.com/hu/allasok/kulso/841304) – Furge Diak Iskolaszövetkezet – Budapest · **85** · 🆕
-- [Brand Manager](https://haszno.com/hu/allasok/kulso/832518) – Beck And Partners Kft. – Debrecen · **85** · 🆕
 
 ## 4flow (1)
 
@@ -51,7 +50,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **85**/100
 
-- [Brand Manager](https://haszno.com/hu/allasok/kulso/832518) – Debrecen · **85** · 🆕
+- [Brand Manager](https://haszno.com/hu/allasok/kulso/832518) – Debrecen · **85**
 
 ## Best Beauty Kft. (1)
 
@@ -666,12 +665,6 @@ Haszno Score: **75**/100
 Haszno Score: **82**/100
 
 - [Marketing gyakornok (WHC024173)](https://haszno.com/hu/allasok/kulso/771849) – Budapest · **82**
-
-## WHC Reloc (1)
-
-Haszno Score: **68**/100
-
-- [Présüzemi technikus](https://haszno.com/hu/allasok/kulso/638157) – Szigetszentmiklós · **68**
 
 ## Wing Zrt. (1)
 

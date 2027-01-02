@@ -1,24 +1,20 @@
 # Debrecen · Hungary – Magyarország
 
-118 open jobs · 79 companies · Haszno Score 77/100 · 🆕 5 new in 24 h
+118 open jobs · 79 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Termelési technikus (FAM)](https://haszno.com/hu/allasok/kulso/841244) – Contemporary Amperex Technology Hungary Kft. Cath – Debrecen · **88** · 🆕
-- [Export Sales Coordinator](https://haszno.com/hu/allasok/kulso/832516) – Beck And Partners Kft. – Debrecen · **85** · 🆕
-- [Piaci Elemző](https://haszno.com/hu/allasok/kulso/832517) – Beck And Partners Kft. – Debrecen · **85** · 🆕
-- [Brand Manager](https://haszno.com/hu/allasok/kulso/832518) – Beck And Partners Kft. – Debrecen · **85** · 🆕
-- [ügyfélszolgálati munkatárs - Debrecen](https://haszno.com/hu/allasok/kulso/832521) – K H Bank Zrt. – Debrecen · **88** · 🆕
 
 ## Adecco Kft. (3)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Posztvezető cukrász](https://haszno.com/hu/allasok/kulso/703546) – Debrecen · **80**
-- [Cukrász / Senior cukrász](https://haszno.com/hu/allasok/kulso/703545) – Debrecen · **80**
-- [Dagasztó](https://haszno.com/hu/allasok/kulso/703543) – Debrecen · **80**
+- [Posztvezető cukrász](https://haszno.com/hu/allasok/kulso/703546) – Debrecen · **78**
+- [Cukrász / Senior cukrász](https://haszno.com/hu/allasok/kulso/703545) – Debrecen · **78**
+- [Dagasztó](https://haszno.com/hu/allasok/kulso/703543) – Debrecen · **78**
 
 ## ALDI International IT Services (Hungary) (1)
 
@@ -60,9 +56,9 @@ Haszno Score: **70**/100
 
 Haszno Score: **85**/100
 
-- [Brand Manager](https://haszno.com/hu/allasok/kulso/832518) – Debrecen · **85** · 🆕
-- [Piaci Elemző](https://haszno.com/hu/allasok/kulso/832517) – Debrecen · **85** · 🆕
-- [Export Sales Coordinator](https://haszno.com/hu/allasok/kulso/832516) – Debrecen · **85** · 🆕
+- [Brand Manager](https://haszno.com/hu/allasok/kulso/832518) – Debrecen · **85**
+- [Piaci Elemző](https://haszno.com/hu/allasok/kulso/832517) – Debrecen · **85**
+- [Export Sales Coordinator](https://haszno.com/hu/allasok/kulso/832516) – Debrecen · **85**
 - [Legal &amp; compliance manager](https://haszno.com/hu/allasok/kulso/813751) – Debrecen · **85**
 - [HR manager](https://haszno.com/hu/allasok/kulso/794483) – Debrecen · **85**
 
@@ -281,7 +277,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **88**/100
 
-- [ügyfélszolgálati munkatárs - Debrecen](https://haszno.com/hu/allasok/kulso/832521) – Debrecen · **88** · 🆕
+- [ügyfélszolgálati munkatárs - Debrecen](https://haszno.com/hu/allasok/kulso/832521) – Debrecen · **88**
 
 ## Keri Pharma Hungary Kft. (1)
 

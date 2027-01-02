@@ -1,15 +1,14 @@
 # Brazil – Brazília
 
-294 open jobs · 192 companies · Haszno Score 70/100 · 🆕 4 new in 24 h
+294 open jobs · 192 companies · Haszno Score 70/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Default Job Template](https://haszno.com/hu/allasok/kulso/840492) – Chainlink Labs – Brazil · **70** · 🆕
 - [24Ours \| Consultor(a) de Viagens Pleno/Sênior \| Plantão Emergencial \| Remoto](https://haszno.com/hu/allasok/kulso/836259) – COPASTUR VIAGENS E TURISMO – Brazil · **70** · 🆕
 - [Senior Full Stack Software Engineer (Brazil)](https://haszno.com/hu/allasok/kulso/836338) – Parade – Brazil · **70** · 🆕
-- [Professor de espanhol - Online](https://haszno.com/hu/allasok/kulso/831747) – Grupo TD consulting – Brazil · **70** · 🆕
 
 ## \#VEMPRAIT4US (7)
 
@@ -525,7 +524,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **70**/100
 
-- [Professor de espanhol - Online](https://haszno.com/hu/allasok/kulso/831747) – Brazil · **70** · 🆕
+- [Professor de espanhol - Online](https://haszno.com/hu/allasok/kulso/831747) – Brazil · **70**
 
 ## Grupo TecnoSpeed 💙 (1)
 
@@ -1119,10 +1118,10 @@ Haszno Score: **82**/100
 
 ## Twilio (2)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Presales Architect](https://haszno.com/hu/allasok/kulso/706466) – Brazil · remote · **75**
-- [Principal Presales Engineer, Product Specialist](https://haszno.com/hu/allasok/kulso/706465) – Brazil · remote · **77**
+- [Presales Architect](https://haszno.com/hu/allasok/kulso/706466) – Brazil · remote · **73**
+- [Principal Presales Engineer, Product Specialist](https://haszno.com/hu/allasok/kulso/706465) – Brazil · remote · **75**
 
 ## UniSoma (1)
 

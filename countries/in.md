@@ -1,10 +1,10 @@
 # India
 
-339 open jobs · 230 companies · Haszno Score 72/100 · 🆕 22 new in 24 h
+339 open jobs · 230 companies · Haszno Score 72/100 · 🆕 21 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (22)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (21)
 
 - [Senior DevOps Engineer](https://haszno.com/hu/allasok/kulso/845802) – o9 Solutions, Inc. – India · **78** · 🆕
 - [Lead Software Developer](https://haszno.com/hu/allasok/kulso/845808) – Numerix – India · **70** · 🆕
@@ -27,7 +27,6 @@
 - [Measurement Technician](https://haszno.com/hu/allasok/kulso/836358) – Porch Group – India · **75** · 🆕
 - [HubSpot Business Analyst](https://haszno.com/hu/allasok/kulso/836431) – Scale IR – India · **70** · 🆕
 - [Software Engineer - Senior (Automation &amp; AI)](https://haszno.com/hu/allasok/kulso/830992) – Cummins India – Pune Division, Maharashtra, India · **73** · 🆕
-- [Sr Network Architect](https://haszno.com/hu/allasok/kulso/831756) – Harris – India · **77** · 🆕
 
 ## A10 Networks (2)
 
@@ -541,10 +540,10 @@ Haszno Score: **65**/100
 
 ## Fortive (2)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Senior Salesforce Engineer](https://haszno.com/hu/allasok/kulso/802607) – India · **77**
-- [Software Engineering P17](https://haszno.com/hu/allasok/kulso/798500) – India · **77**
+- [Senior Salesforce Engineer](https://haszno.com/hu/allasok/kulso/802607) – India · **75**
+- [Software Engineering P17](https://haszno.com/hu/allasok/kulso/798500) – India · **75**
 
 ## Fortrea (2)
 
@@ -639,7 +638,7 @@ Haszno Score: **66**/100
 
 Haszno Score: **77**/100
 
-- [Sr Network Architect](https://haszno.com/hu/allasok/kulso/831756) – India · **77** · 🆕
+- [Sr Network Architect](https://haszno.com/hu/allasok/kulso/831756) – India · **77**
 
 ## HCLTech (1)
 

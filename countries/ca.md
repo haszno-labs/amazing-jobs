@@ -1,10 +1,10 @@
 # Canada – Kanada
 
-395 open jobs · 236 companies · Haszno Score 72/100 · 🆕 26 new in 24 h
+395 open jobs · 236 companies · Haszno Score 72/100 · 🆕 24 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (26)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (24)
 
 - [Scaled Implementation Consultant, Canada](https://haszno.com/hu/allasok/kulso/845744) – Samsara – Canada · **77** · 🆕
 - [Senior Meta Media Buyer and Creative Strategist](https://haszno.com/hu/allasok/kulso/845751) – Sweat Pants Agency – Canada · **75** · 🆕
@@ -30,8 +30,6 @@
 - [Campus Team Leader Pool 2027-2028](https://haszno.com/hu/allasok/kulso/836415) – Catholic Christian Outreach – Canada · **70** · 🆕
 - [Product Designer](https://haszno.com/hu/allasok/kulso/836421) – Savi Security, Inc. – Anguilla, Antigua and Barbuda, Aruba, Bahamas, Barbados, Belize, Bermuda, Bonaire, Sint Eustatius and Saba, Canada, Cayman Islands, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, El Salvador · **78** · 🆕
 - [Engineering Manager - Canada](https://haszno.com/hu/allasok/kulso/837869) – Ashby – Canada · remote · **78** · 🆕
-- [Applied Scientist II - Advertiser Optimization](https://haszno.com/hu/allasok/kulso/833539) – Instacart – Canada · remote · **80** · 🆕
-- [GRC Analyst](https://haszno.com/hu/allasok/kulso/831775) – Kaltura – Canada · **70** · 🆕
 
 ## 3Y Health (5)
 
@@ -720,7 +718,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **72**/100
 
-- [Applied Scientist II - Advertiser Optimization](https://haszno.com/hu/allasok/kulso/833539) – Canada · remote · **80** · 🆕
+- [Applied Scientist II - Advertiser Optimization](https://haszno.com/hu/allasok/kulso/833539) – Canada · remote · **80**
 - [Insights Lead, Instacart Business](https://haszno.com/hu/allasok/kulso/630846) – Canada · remote · **71**
 - [Insights Manager](https://haszno.com/hu/allasok/kulso/630834) – Canada · remote · **73**
 - [Manager, Policy Communications (West, Canada &amp; Social Impact)](https://haszno.com/hu/allasok/kulso/630828) – Canada · remote · **71**
@@ -790,7 +788,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **70**/100
 
-- [GRC Analyst](https://haszno.com/hu/allasok/kulso/831775) – Canada · **70** · 🆕
+- [GRC Analyst](https://haszno.com/hu/allasok/kulso/831775) – Canada · **70**
 
 ## Kinessor (1)
 

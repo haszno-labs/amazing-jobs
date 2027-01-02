@@ -1,13 +1,12 @@
 # Türkiye – Törökország
 
-27 open jobs · 19 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
+27 open jobs · 19 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Performance Marketer (Remote - Turkey)](https://haszno.com/hu/allasok/kulso/847451) – EverAI – Türkiye · remote · **85** · 🆕
-- [Sales Manager (m/w/d) 100 % Remote \| Fixum + Top-Provision](https://haszno.com/hu/allasok/kulso/831745) – Simplyright GmbH – Turkey · **85** · 🆕
 
 ## AZURREO (1)
 
@@ -100,7 +99,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **83**/100
 
-- [Sales Manager (m/w/d) 100 % Remote \| Fixum + Top-Provision](https://haszno.com/hu/allasok/kulso/831745) – Turkey · **85** · 🆕
+- [Sales Manager (m/w/d) 100 % Remote \| Fixum + Top-Provision](https://haszno.com/hu/allasok/kulso/831745) – Turkey · **85**
 - [Remote Sales Manager (m/w/d) \| 1.500 € Fixgehalt + attraktive Provision](https://haszno.com/hu/allasok/kulso/813049) – Turkey · **85**
 - [Remote Call Center Agent (m/w/d) Forderungsmanagement (Inbound &amp; Outbound)](https://haszno.com/hu/allasok/kulso/812908) – Turkey · **85**
 - [Remote Sachbearbeiter/in Forderungsmanagement (Inbound &amp; Outbound) (m/w/d)](https://haszno.com/hu/allasok/kulso/747732) – Turkey · **80**

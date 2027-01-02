@@ -7112,9 +7112,9 @@ Haszno Score: **76**/100
 
 ## MSL Czech Republic (1)
 
-Haszno Score: **69**/100
+Haszno Score: **66**/100
 
-- [PR executive](https://haszno.com/hu/allasok/kulso/540870) – Praha · **69**
+- [PR executive](https://haszno.com/hu/allasok/kulso/540870) – Praha · **66**
 
 ## MSM Global s.r.o. (1)
 

@@ -1,12 +1,12 @@
 # United States – Egyesült Államok
 
-10,979 open jobs · 7,796 companies · Haszno Score 71/100 · 🆕 482 new in 24 h
+10,978 open jobs · 7,795 companies · Haszno Score 71/100 · 🆕 454 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **#–D** · [D–K](us-2.md) · [K–R](us-3.md) · [R–X](us-4.md) · [X–Z](us-5.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (482)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (454)
 
 - [Senior Manager, Commercial Learning and Development](https://haszno.com/hu/allasok/kulso/847403) – Elation Health – United States · remote · **76** · 🆕
 - [Senior Director, Renewals](https://haszno.com/hu/allasok/kulso/845733) – Netwrix – United States · **70** · 🆕
@@ -48,7 +48,7 @@
 - [VIRTUAL Entry Level Leadership](https://haszno.com/hu/allasok/kulso/845761) – Fisher Agencies American Income – United States · **75** · 🆕
 - [Senior Consultant - Capital Medical Equipment](https://haszno.com/hu/allasok/kulso/845762) – Vizient, Inc – United States · **83** · 🆕
 - [CERTIFIED PROFESSIONAL CODER](https://haszno.com/hu/allasok/kulso/845763) – Graves Gilbert Clinic – United States · **60** · 🆕
-- … 442 more, marked 🆕 in the company list (all parts)
+- … 414 more, marked 🆕 in the company list (all parts)
 
 ## 1M LLC (1)
 
@@ -1522,7 +1522,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **70**/100
 
-- [Account Executive 1 (Virtual Office, US)](https://haszno.com/hu/allasok/kulso/831767) – United States · **70** · 🆕
+- [Account Executive 1 (Virtual Office, US)](https://haszno.com/hu/allasok/kulso/831767) – United States · **70**
 
 ## Aledade (9)
 
@@ -3241,7 +3241,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **73**/100
 
-- [Workday Software Engineer](https://haszno.com/hu/allasok/kulso/831751) – United States · **75** · 🆕
+- [Workday Software Engineer](https://haszno.com/hu/allasok/kulso/831751) – United States · **75**
 - [Patient Coverage Representative](https://haszno.com/hu/allasok/kulso/812960) – United States · **75**
 - [Director of Philanthropy, Clinical Services](https://haszno.com/hu/allasok/kulso/652679) – United States · **68**
 
@@ -3371,7 +3371,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **73**/100
 
-- [Senior Engagement Manager](https://haszno.com/hu/allasok/kulso/833548) – United States · remote · **73** · 🆕
+- [Senior Engagement Manager](https://haszno.com/hu/allasok/kulso/833548) – United States · remote · **73**
 
 ## Avient (1)
 
@@ -7880,7 +7880,7 @@ Haszno Score: **63**/100
 Haszno Score: **75**/100
 
 - [REMOTE Loss Mitigation FHA Claims Specialist](https://haszno.com/hu/allasok/kulso/831891) – United States · **75**
-- [REMOTE Loss Mitigation FHA Claims Specialist](https://haszno.com/hu/allasok/kulso/831754) – United States · **75** · 🆕
+- [REMOTE Loss Mitigation FHA Claims Specialist](https://haszno.com/hu/allasok/kulso/831754) – United States · **75**
 - [Escrow Analyst](https://haszno.com/hu/allasok/kulso/827435) – United States · **75**
 - [Escrow Analyst](https://haszno.com/hu/allasok/kulso/822538) – United States · **75**
 - [Senior Accountant](https://haszno.com/hu/allasok/kulso/808238) – United States · **75**
@@ -8246,7 +8246,7 @@ Haszno Score: **75**/100
 - [Medical Coding Reviewer I](https://haszno.com/hu/allasok/kulso/845748) – United States · **77** · 🆕
 - [Supervisor, Coding Analytics](https://haszno.com/hu/allasok/kulso/840613) – United States · **77** · 🆕
 - [Care Management Support Coordinator II](https://haszno.com/hu/allasok/kulso/831835) – United States · **77**
-- [Data Analyst III](https://haszno.com/hu/allasok/kulso/831762) – United States · **77** · 🆕
+- [Data Analyst III](https://haszno.com/hu/allasok/kulso/831762) – United States · **77**
 - [Manager, Vendor Management](https://haszno.com/hu/allasok/kulso/827309) – United States · **77**
 - [Director, Reporting and Analytics](https://haszno.com/hu/allasok/kulso/827288) – United States · **77**
 - [Finance Analyst IV](https://haszno.com/hu/allasok/kulso/798399) – United States · **77**
@@ -9865,13 +9865,13 @@ Haszno Score: **70**/100
 
 Haszno Score: **84**/100
 
-- [Summer Internship - Business Development](https://haszno.com/hu/allasok/kulso/833547) – United States · remote · **88** · 🆕
-- [Summer Internship - Data Center AI and Software Development](https://haszno.com/hu/allasok/kulso/833546) – United States · remote · **86** · 🆕
-- [Summer Internship - IT Project Management / Analyst](https://haszno.com/hu/allasok/kulso/833545) – United States · remote · **86** · 🆕
-- [Summer Internship - Marketing](https://haszno.com/hu/allasok/kulso/833544) – United States · remote · **82** · 🆕
-- [Summer Internship\: Business Intelligence &amp; Data Analytics](https://haszno.com/hu/allasok/kulso/833543) – United States · remote · **84** · 🆕
-- [Summer Internship\: Partner Event Marketing](https://haszno.com/hu/allasok/kulso/833542) – United States · remote · **88** · 🆕
-- [Summer Internship\: Solutions Engineering](https://haszno.com/hu/allasok/kulso/833541) – United States · remote · **86** · 🆕
+- [Summer Internship - Business Development](https://haszno.com/hu/allasok/kulso/833547) – United States · remote · **88**
+- [Summer Internship - Data Center AI and Software Development](https://haszno.com/hu/allasok/kulso/833546) – United States · remote · **86**
+- [Summer Internship - IT Project Management / Analyst](https://haszno.com/hu/allasok/kulso/833545) – United States · remote · **86**
+- [Summer Internship - Marketing](https://haszno.com/hu/allasok/kulso/833544) – United States · remote · **82**
+- [Summer Internship\: Business Intelligence &amp; Data Analytics](https://haszno.com/hu/allasok/kulso/833543) – United States · remote · **84**
+- [Summer Internship\: Partner Event Marketing](https://haszno.com/hu/allasok/kulso/833542) – United States · remote · **88**
+- [Summer Internship\: Solutions Engineering](https://haszno.com/hu/allasok/kulso/833541) – United States · remote · **86**
 - [Summer Internship\: Partner Event Marketing](https://haszno.com/hu/allasok/kulso/808267) – United States · **83**
 - [Summer Internship - Marketing](https://haszno.com/hu/allasok/kulso/808211) – United States · **83**
 - [Senior Technical Documentation Specialist – Data Center Operations](https://haszno.com/hu/allasok/kulso/790367) – United States · remote · **86**
@@ -12096,7 +12096,7 @@ Haszno Score: **74**/100
 - [Senior Records Information Management (RIM) Specialist](https://haszno.com/hu/allasok/kulso/840606) – United States · **75** · 🆕
 - [AI/ML Engineer](https://haszno.com/hu/allasok/kulso/836237) – United States · **75** · 🆕
 - [Technical SEO Specialist](https://haszno.com/hu/allasok/kulso/831783) – United States · **75**
-- [Senior SEO Specialist](https://haszno.com/hu/allasok/kulso/831746) – United States · **75** · 🆕
+- [Senior SEO Specialist](https://haszno.com/hu/allasok/kulso/831746) – United States · **75**
 - [Knowledge Base Manager](https://haszno.com/hu/allasok/kulso/827414) – United States · **75**
 - [Vulnerability Management Analyst](https://haszno.com/hu/allasok/kulso/827385) – United States · **75**
 - [Senior Security Engineer](https://haszno.com/hu/allasok/kulso/827377) – United States · **75**
