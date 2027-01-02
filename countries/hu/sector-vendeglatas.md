@@ -36,7 +36,7 @@ Haszno Score: **89**/100
 - [Szobalány / szobai takarító](https://haszno.com/hu/allasok/kulso/577470) – Budapest · **86**
 - [Szakács](https://haszno.com/hu/allasok/kulso/577468) – Budapest · **83**
 - [Mosogató (megváltozott munkaképességű)](https://haszno.com/hu/allasok/kulso/577467) – Budapest · **92**
-- [Recepciós munkatárs](https://haszno.com/hu/allasok/kulso/577466) – Budapest · **95**
+- [Recepciós munkatárs](https://haszno.com/hu/allasok/kulso/577466) – Budapest · **92**
 - [Cukrász részlegvezető](https://haszno.com/hu/allasok/kulso/577465) – Budapest · **84**
 
 ## Adecco Kft. (2)

@@ -1,11 +1,18 @@
 # Switzerland – Svájc
 
-256 open jobs · 37 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+263 open jobs · 37 companies · Haszno Score 73/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
+- [Stagiaire Pré-HEG](https://haszno.com/hu/allasok/kulso/843729) – Nestlé – Elvetia · **76** · 🆕
+- [Quereinsteiger\:in Lokführer\:in 100 %](https://haszno.com/hu/allasok/kulso/843737) – SBB CFF FFS – Elvetia · **76** · 🆕
+- [Business IT Supporter (inkl. VIP Support) (w/m/d)](https://haszno.com/hu/allasok/kulso/843827) – Sika – Elvetia · **74** · 🆕
+- [Global Marketing Leader](https://haszno.com/hu/allasok/kulso/843840) – Roche – Elvetia · **76** · 🆕
+- [R&amp;D Innovation Partnerships Lead](https://haszno.com/hu/allasok/kulso/843850) – Nestlé – Elvetia · **76** · 🆕
+- [Lokführer\:in Rangier Kat. A40](https://haszno.com/hu/allasok/kulso/843884) – SBB CFF FFS – Elvetia · **76** · 🆕
+- [NBS Senior Project Manager](https://haszno.com/hu/allasok/kulso/843895) – Nestlé – Elvetia · **76** · 🆕
 - [Hydrus - Voice Contributor - Swiss German (CH)](https://haszno.com/hu/allasok/kulso/840634) – Welo Global – Switzerland · **80** · 🆕
 - [Graphic designer and more - Freelance](https://haszno.com/hu/allasok/kulso/836321) – Visiva – Switzerland · **70** · 🆕
 
@@ -165,10 +172,13 @@ Haszno Score: **66**/100
 
 - [Senior Software Engineer (f/m/d) AI Services](https://haszno.com/hu/allasok/kulso/676290) – Zurich, Switzerland · **66**
 
-## Nestlé (35)
+## Nestlé (38)
 
-Haszno Score: **73**/100
+Haszno Score: **74**/100
 
+- [NBS Senior Project Manager](https://haszno.com/hu/allasok/kulso/843895) – Elvetia · **76** · 🆕
+- [R&amp;D Innovation Partnerships Lead](https://haszno.com/hu/allasok/kulso/843850) – Elvetia · **76** · 🆕
+- [Stagiaire Pré-HEG](https://haszno.com/hu/allasok/kulso/843729) – Elvetia · **76** · 🆕
 - [Assistant Procurement Manager - Rigid Packaging](https://haszno.com/hu/allasok/kulso/820604) – Elvetia · **78**
 - [Stagiaire Pré-HEG](https://haszno.com/hu/allasok/kulso/805597) – Elvetia · **76**
 - [Technicien de maintenance](https://haszno.com/hu/allasok/kulso/805593) – Elvetia · **76**
@@ -223,10 +233,11 @@ Haszno Score: **75**/100
 
 - [Director Business Development](https://haszno.com/hu/allasok/kulso/767460) – Switzerland · **75**
 
-## Roche (67)
+## Roche (68)
 
 Haszno Score: **72**/100
 
+- [Global Marketing Leader](https://haszno.com/hu/allasok/kulso/843840) – Elvetia · **76** · 🆕
 - [Insurance Operations &amp; Clinical Trials Specialist (temp.…](https://haszno.com/hu/allasok/kulso/717445) – Elvetia · **76**
 - [Administrative Business Partner (Temporary for 2 years)](https://haszno.com/hu/allasok/kulso/710117) – Elvetia · **71**
 - [Packaging &amp; Distribution Engineer (temporary, Digital…](https://haszno.com/hu/allasok/kulso/708873) – Elvetia · **75**
@@ -302,10 +313,12 @@ Haszno Score: **75**/100
 - [Generative AI Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/790518) – Olten, Solothurn, Switzerland · **74**
 - [Integration Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/779471) – Zurich, Switzerland · **76**
 
-## SBB CFF FFS (55)
+## SBB CFF FFS (57)
 
 Haszno Score: **72**/100
 
+- [Lokführer\:in Rangier Kat. A40](https://haszno.com/hu/allasok/kulso/843884) – Elvetia · **76** · 🆕
+- [Quereinsteiger\:in Lokführer\:in 100 %](https://haszno.com/hu/allasok/kulso/843737) – Elvetia · **76** · 🆕
 - [Automatiker\:in 80–100 %](https://haszno.com/hu/allasok/kulso/826989) – Elvetia · **76**
 - [Metallbauer\:in / Schlosser\:in EFZ](https://haszno.com/hu/allasok/kulso/826988) – Elvetia · **76**
 - [Automobilmechatroniker\:in für die Zugdiagnostik](https://haszno.com/hu/allasok/kulso/826987) – Elvetia · **74**
@@ -368,13 +381,14 @@ Haszno Score: **89**/100
 
 - [Internship Teleoperation - Switzerland](https://haszno.com/hu/allasok/kulso/162221) – St. Gallen, Switzerland · **89**
 
-## Sika (3)
+## Sika (4)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
-- [International Traineeship Program - Procurement &amp; SCM -…](https://haszno.com/hu/allasok/kulso/617685) – Elvetia · **68**
-- [Praktikum Anwendungstechnik](https://haszno.com/hu/allasok/kulso/608922) – Elvetia · **74**
-- [Quality Coordinator (m/w/d) 100%](https://haszno.com/hu/allasok/kulso/555644) – Elvetia · **71**
+- [Business IT Supporter (inkl. VIP Support) (w/m/d)](https://haszno.com/hu/allasok/kulso/843827) – Elvetia · **74** · 🆕
+- [International Traineeship Program - Procurement &amp; SCM -…](https://haszno.com/hu/allasok/kulso/617685) – Elvetia · **66**
+- [Praktikum Anwendungstechnik](https://haszno.com/hu/allasok/kulso/608922) – Elvetia · **72**
+- [Quality Coordinator (m/w/d) 100%](https://haszno.com/hu/allasok/kulso/555644) – Elvetia · **69**
 
 ## TT Transport AG (1)
 

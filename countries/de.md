@@ -1,10 +1,10 @@
 # Germany – Németország
 
-2,195 open jobs · 784 companies · Haszno Score 75/100 · 🆕 90 new in 24 h
+2,207 open jobs · 784 companies · Haszno Score 75/100 · 🆕 101 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (90)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (101)
 
 - [(Senior) Project Manager (m/w/d) / Print &amp; Digital](https://haszno.com/hu/allasok/kulso/840259) – Wppproduction – Hamburg · **69** · 🆕
 - [Senior Clinical Research Associate](https://haszno.com/hu/allasok/kulso/840260) – Precision Medicine Group – Remote, Remote · **73** · 🆕
@@ -14,9 +14,21 @@
 - [Business Development Representative — VIE Germany](https://haszno.com/hu/allasok/kulso/840271) – Alta Ares – Munich · **69** · 🆕
 - [SMB Account Executive](https://haszno.com/hu/allasok/kulso/840270) – Dandy – Germany - Berlin · **82** · 🆕
 - [Business Development Representative](https://haszno.com/hu/allasok/kulso/840269) – Dandy – Germany - Berlin · **82** · 🆕
+- [Software Developer .Net, Cloud and AI (m/w/d)](https://haszno.com/hu/allasok/kulso/843730) – Dräger – Germania · **76** · 🆕
+- [Einrichter (m/w/d) im Bereich Medizinische Beatmungsfilter](https://haszno.com/hu/allasok/kulso/843731) – Dräger – Germania · **76** · 🆕
+- [IT Consultant Automation (m/w/d)](https://haszno.com/hu/allasok/kulso/843732) – Dräger – Germania · **78** · 🆕
+- [Chief Product Security Officer (m/w/d) - Medical Products](https://haszno.com/hu/allasok/kulso/843733) – Dräger – Germania · **76** · 🆕
+- [Detailed Scheduler (all genders)](https://haszno.com/hu/allasok/kulso/843734) – Beiersdorf – Germania · **82** · 🆕
+- [Patentanwalt / European Patent Attorney (m/w/d)](https://haszno.com/hu/allasok/kulso/843735) – Dräger – Germania · **76** · 🆕
 - [Vertriebsmitarbeiter\:in Neukundengewinnung (m/w/d) – claim.me](https://haszno.com/hu/allasok/kulso/840481) – Seven Senders GmbH – Germany · **78** · 🆕
 - [Sales Account Executive Enterprise- Expansion](https://haszno.com/hu/allasok/kulso/841995) – Zscaler – Germany · remote · **83** · 🆕
 - [Sales Development Representative](https://haszno.com/hu/allasok/kulso/840516) – Propeller – Germany · **70** · 🆕
+- [Monteur (m/w/d) Raum Mannheim / Ludwigshafen](https://haszno.com/hu/allasok/kulso/843736) – Dräger – Germania · **76** · 🆕
+- [Manager Internal Audit / Revision International (m/w/d)](https://haszno.com/hu/allasok/kulso/843829) – STACKIT – Germania · **76** · 🆕
+- [Teamleiter (m/w/d) Material Handling](https://haszno.com/hu/allasok/kulso/843881) – Jungheinrich – Germania · **76** · 🆕
+- [Tax Manager (w/m/d)](https://haszno.com/hu/allasok/kulso/843890) – Heidelberg Materials – Germania · **74** · 🆕
+- [IT Security Auditor &amp; Penetration Tester (m/w/d)](https://haszno.com/hu/allasok/kulso/843894) – STACKIT – Germania · **76** · 🆕
+- [Praktikant - Anerkennungsjahr für den Betriebswirt für EVM…](https://haszno.com/hu/allasok/kulso/843897) – Allianz – Germania · **76** · 🆕
 - [Technical Product Manager - AI Investing](https://haszno.com/hu/allasok/kulso/840543) – Bjak – Germany · **80** · 🆕
 - [Mechanical engineering / Composite Structures internship (m/f/d)](https://haszno.com/hu/allasok/kulso/840272) – Stealthrocketrystartup – Germany · **70** · 🆕
 - [Finanzbuchhalter (m/w/d) in Euskirchen - 100% remote möglich](https://haszno.com/hu/allasok/kulso/840621) – PMPG – Germany · **75** · 🆕
@@ -34,19 +46,7 @@
 - [IT-Anforderungsanalyst (m/w/d)](https://haszno.com/hu/allasok/kulso/836038) – MY Humancapital GmbH – Bonn · **86** · 🆕
 - [SAP SuccessFactors Berater (m/w/d)](https://haszno.com/hu/allasok/kulso/836037) – MY Humancapital GmbH – Munich · **88** · 🆕
 - [Software Tester (m/w/d)](https://haszno.com/hu/allasok/kulso/836036) – MY Humancapital GmbH – Munich · **86** · 🆕
-- [Projektmanager Finanzwesen SAP (m/w/d)](https://haszno.com/hu/allasok/kulso/836035) – MY Humancapital GmbH – Munich · **88** · 🆕
-- [Prozessingenieur (m/w/d)](https://haszno.com/hu/allasok/kulso/836034) – MY Humancapital GmbH – Dresden · **86** · 🆕
-- [IT-Systemadministrator (m/w/d)](https://haszno.com/hu/allasok/kulso/836045) – MY Humancapital GmbH – Munich · **86** · 🆕
-- [Recruiter (m/w/d)](https://haszno.com/hu/allasok/kulso/836044) – MY Humancapital GmbH – Munich · **88** · 🆕
-- [Projektleiter Elektrotechnik (m/w/d)](https://haszno.com/hu/allasok/kulso/836043) – MY Humancapital GmbH – Munich · **86** · 🆕
-- [IT System Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/836042) – MY Humancapital GmbH – Augsburg · **88** · 🆕
-- [Servicetechniker Elektrotechnik (m/w/d) Aachen](https://haszno.com/hu/allasok/kulso/836041) – MY Humancapital GmbH – Aachen · **86** · 🆕
-- [Entwicklungsingenieur Konstruktion (m/w/d)](https://haszno.com/hu/allasok/kulso/836040) – MY Humancapital GmbH – Munich · **86** · 🆕
-- [SAP HCM Consultant (m/w/d)](https://haszno.com/hu/allasok/kulso/836039) – MY Humancapital GmbH – Munich · **88** · 🆕
-- [Geschäftskundenberater (m/w/d) in der Bank](https://haszno.com/hu/allasok/kulso/836050) – MY Humancapital GmbH – Munich · **88** · 🆕
-- [Softwareentwickler Embedded Systems (m/w/d)](https://haszno.com/hu/allasok/kulso/836049) – MY Humancapital GmbH – Dresden · **88** · 🆕
-- [Elektrokonstrukteur (m/w/d)](https://haszno.com/hu/allasok/kulso/836047) – MY Humancapital GmbH – Munich · **86** · 🆕
-- … 50 more, marked 🆕 in the company list (all parts)
+- … 61 more, marked 🆕 in the company list (all parts)
 
 ## 0G (1)
 
@@ -279,10 +279,11 @@ Haszno Score: **70**/100
 
 - [Práca v Nemecku - zvárači, montéri, tesári](https://haszno.com/hu/allasok/kulso/552747) – Nemecko · **70**
 
-## Allianz (104)
+## Allianz (105)
 
 Haszno Score: **72**/100
 
+- [Praktikant - Anerkennungsjahr für den Betriebswirt für EVM…](https://haszno.com/hu/allasok/kulso/843897) – Germania · **76** · 🆕
 - [Sicherheitsingenieur / Fachkraft für Arbeitssicherheit…](https://haszno.com/hu/allasok/kulso/815597) – Germania · **76**
 - [Werkstudent im Bereich Haftpflichtversicherung (m/w/d)](https://haszno.com/hu/allasok/kulso/796387) – Germania · **76**
 - [Werkstudent Kundenservice &amp; Altersvorsorge (m/w/d)](https://haszno.com/hu/allasok/kulso/783392) – Germania · **76**
@@ -682,10 +683,11 @@ Haszno Score: **67**/100
 - [IT System Engineer (w/m/d) Remote Operations Center - Datacenter &amp; Cloud (Essen,](https://haszno.com/hu/allasok/kulso/529592) – Germany · **68**
 - [IT Presales Consultant (w/m/d) (Balingen, DE, 72336)](https://haszno.com/hu/allasok/kulso/489149) – Germany · **65**
 
-## Beiersdorf (16)
+## Beiersdorf (17)
 
-Haszno Score: **70**/100
+Haszno Score: **71**/100
 
+- [Detailed Scheduler (all genders)](https://haszno.com/hu/allasok/kulso/843734) – Germania · **82** · 🆕
 - [Mitarbeiter Herstellung (w/m/d)](https://haszno.com/hu/allasok/kulso/827002) – Germania · **76**
 - [Finance Controller (all genders)](https://haszno.com/hu/allasok/kulso/827000) – Germania · **78**
 - [Financial Accountant - Czech Republic (all genders)](https://haszno.com/hu/allasok/kulso/805749) – Germania · **78**
@@ -1625,10 +1627,16 @@ Haszno Score: **77**/100
 
 - [Werkstudent (m/w/d) dpa-Custom Content](https://haszno.com/hu/allasok/kulso/817414) – Hamburg · **77**
 
-## Dräger (22)
+## Dräger (28)
 
-Haszno Score: **72**/100
+Haszno Score: **73**/100
 
+- [Monteur (m/w/d) Raum Mannheim / Ludwigshafen](https://haszno.com/hu/allasok/kulso/843736) – Germania · **76** · 🆕
+- [Patentanwalt / European Patent Attorney (m/w/d)](https://haszno.com/hu/allasok/kulso/843735) – Germania · **76** · 🆕
+- [Chief Product Security Officer (m/w/d) - Medical Products](https://haszno.com/hu/allasok/kulso/843733) – Germania · **76** · 🆕
+- [IT Consultant Automation (m/w/d)](https://haszno.com/hu/allasok/kulso/843732) – Germania · **78** · 🆕
+- [Einrichter (m/w/d) im Bereich Medizinische Beatmungsfilter](https://haszno.com/hu/allasok/kulso/843731) – Germania · **76** · 🆕
+- [Software Developer .Net, Cloud and AI (m/w/d)](https://haszno.com/hu/allasok/kulso/843730) – Germania · **76** · 🆕
 - [Werkstudent (m/w/d) Einkauf Anlagenbau](https://haszno.com/hu/allasok/kulso/710121) – Germania · **71**
 - [Studentische Aushilfe (m/w/d) im Bereich Lean…](https://haszno.com/hu/allasok/kulso/710120) – Germania · **71**
 - [Werkstudent (m/w/d) im Projektmanagement R&amp;D](https://haszno.com/hu/allasok/kulso/616146) – Germania · **71**
@@ -2474,10 +2482,11 @@ Haszno Score: **66**/100
 
 - [AI Engineer (m/w/d) - Schwerpunkt Automatisierung](https://haszno.com/hu/allasok/kulso/671705) – Hilden, North Rhine-Westphalia, Germany · remote · **66**
 
-## Heidelberg Materials (2)
+## Heidelberg Materials (3)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
+- [Tax Manager (w/m/d)](https://haszno.com/hu/allasok/kulso/843890) – Germania · **74** · 🆕
 - [Disponent Berlin / Brandenburg (w/m/d)](https://haszno.com/hu/allasok/kulso/681934) – Germania · **69**
 - [Rechtsreferendar (w/m/d) (Wahlstation Arbeitsrecht) im…](https://haszno.com/hu/allasok/kulso/545894) – Germania · **69**
 
@@ -2861,10 +2870,11 @@ Haszno Score: **73**/100
 - [Práca v sklade so záhradnými potrebami. Základy nemčiny alebo angličtiny! Mzda až 2720€ mesiac + príplatky. Možnosť záloh! Januárový nástup!](https://haszno.com/hu/allasok/kulso/548189) – Nemecko · **73**
 - [Práca v sklade so záhradnými potrebami v Nemecku. Základy nemčiny alebo angličtiny! Mzda až 2720€ mesiac + príplatky. Možnosť záloh! Januárový nástup!](https://haszno.com/hu/allasok/kulso/547678) – Nemecko, Zahraničie - ostatné · **73**
 
-## Jungheinrich (37)
+## Jungheinrich (38)
 
 Haszno Score: **71**/100
 
+- [Teamleiter (m/w/d) Material Handling](https://haszno.com/hu/allasok/kulso/843881) – Germania · **76** · 🆕
 - [Mitarbeiter Vertriebsinnendienst (m/w/d)](https://haszno.com/hu/allasok/kulso/826998) – Germania · **76**
 - [Talent Acquisition Specialist (m/w/d)](https://haszno.com/hu/allasok/kulso/826997) – Germania · **76**
 - [Servicetechniker Flurförderzeuge (m/w/d) Region Lennestadt,…](https://haszno.com/hu/allasok/kulso/820652) – Germania · **76**
@@ -5171,10 +5181,12 @@ Haszno Score: **70**/100
 - [Senior Enterprise Learning Specialist (w/m/d)](https://haszno.com/hu/allasok/kulso/626652) – Berlin · **69**
 - [Senior Freelancer Manager (w/m/d)](https://haszno.com/hu/allasok/kulso/626651) – Berlin · **69**
 
-## STACKIT (56)
+## STACKIT (58)
 
 Haszno Score: **72**/100
 
+- [IT Security Auditor &amp; Penetration Tester (m/w/d)](https://haszno.com/hu/allasok/kulso/843894) – Germania · **76** · 🆕
+- [Manager Internal Audit / Revision International (m/w/d)](https://haszno.com/hu/allasok/kulso/843829) – Germania · **76** · 🆕
 - [Projektassistenz Beschaffung International - Asia Sourcing…](https://haszno.com/hu/allasok/kulso/796390) – Germania · **76**
 - [Sous Chef Event Catering (m/w/d)](https://haszno.com/hu/allasok/kulso/796389) – Germania · **76**
 - [Spezialist kaufmännisches Facility Management - Vertrags- &amp;…](https://haszno.com/hu/allasok/kulso/796388) – Germania · **76**
@@ -5225,7 +5237,7 @@ Haszno Score: **72**/100
 - [Event Manager IPAI - Conference Spaces &amp; Guest Experience…](https://haszno.com/hu/allasok/kulso/556817) – Germania · **71**
 - [Digital Transformation Manager / Projektleiter (m/w/d)](https://haszno.com/hu/allasok/kulso/556816) – Germania · **71**
 - [(Senior) Prozess- &amp; Projektmanager (m/w/d) Admin &amp; Finance…](https://haszno.com/hu/allasok/kulso/556815) – Germania · **71**
-- [Assistenz der Geschäftsführung - Interne Untersuchungen…](https://haszno.com/hu/allasok/kulso/556814) – Germania · **66**
+- [Assistenz der Geschäftsführung - Interne Untersuchungen…](https://haszno.com/hu/allasok/kulso/556814) – Germania · **61**
 - [Vorstandsassistenz (m/w/d) - Finanzen und Rechnungswesen](https://haszno.com/hu/allasok/kulso/556810) – Germania · **71**
 - [Elektroniker (m/w/d) für Betriebstechnik / Energie- und…](https://haszno.com/hu/allasok/kulso/548295) – Germania · **71**
 - [Junior Einkäufer Beschaffung international -…](https://haszno.com/hu/allasok/kulso/548289) – Germania · **66**
@@ -5691,7 +5703,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **72**/100
 
-- [Geschäftsführer Segelmacherei (m/w/d) – mit Beteiligungsmöglichkeit](https://haszno.com/hu/allasok/kulso/827076) – Kiel · **72** · 🆕
+- [Geschäftsführer Segelmacherei (m/w/d) – mit Beteiligungsmöglichkeit](https://haszno.com/hu/allasok/kulso/827076) – Kiel · **72**
 - [Gründungspartner / Geschäftsführer (m/w/d) – Aufbau einer italienischen Pizzakette](https://haszno.com/hu/allasok/kulso/793387) – Munich · **72**
 
 ## Valova (4)

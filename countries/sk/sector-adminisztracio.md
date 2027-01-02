@@ -1,8 +1,12 @@
 # Administration – Adminisztráció · Slovakia – Szlovákia
 
-564 open jobs · 426 companies · Haszno Score 73/100
+566 open jobs · 427 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Recruiter / Špecialista výberu pre metropolu východu](https://haszno.com/hu/allasok/kulso/843591) – Lugera &amp; Maklér spol.s r.o. – Košice · **78** · 🆕
 
 ## 1 Click, s. r. o. (1)
 
@@ -1114,10 +1118,10 @@ Haszno Score: **69**/100
 
 ## Kaufland Slovenská republika v.o.s. (2)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
 - [Recruitment asistent na polovičný úväzok - doba určitá (m/ž)](https://haszno.com/hu/allasok/kulso/636608) – Bratislava · **78**
-- [Asistent na odd. Kontroly kvality (m/ž)](https://haszno.com/hu/allasok/kulso/545395) – Bratislava · **66**
+- [Asistent na odd. Kontroly kvality (m/ž)](https://haszno.com/hu/allasok/kulso/545395) – Bratislava · **61**
 
 ## KLIMAVEX a.s. (1)
 
@@ -1254,10 +1258,11 @@ Haszno Score: **79**/100
 - [Asistent Predaja (m/ž) \| SINSAY \| EPERIA \| TPP na skrátený úväzok](https://haszno.com/hu/allasok/kulso/576637) – Prešov · **81**
 - [Asistent Predaja (m/ž) \| MOHITO \| CITY ARENA \| TPP na polovičný úväzok](https://haszno.com/hu/allasok/kulso/566018) – Trnava · **81**
 
-## Lugera &amp; Maklér spol.s r.o. (3)
+## Lugera &amp; Maklér spol.s r.o. (4)
 
-Haszno Score: **67**/100
+Haszno Score: **70**/100
 
+- [Recruiter / Špecialista výberu pre metropolu východu](https://haszno.com/hu/allasok/kulso/843591) – Košice · **78** · 🆕
 - [Recruiter / Recruiterka](https://haszno.com/hu/allasok/kulso/544402) – Trenčiansky kraj · **62**
 - [Recruiter / Špecialista výberu pre metropolu východu](https://haszno.com/hu/allasok/kulso/543936) – Košice · **69**
 - [HR manažér/ka](https://haszno.com/hu/allasok/kulso/543300) – Banskobystrický kraj · **71**
@@ -1905,6 +1910,12 @@ Haszno Score: **68**/100
 - [Monitoring &amp; Linux Administrator](https://haszno.com/hu/allasok/kulso/587211) – Bratislava · **69**
 - [Windows System Administrátor](https://haszno.com/hu/allasok/kulso/582575) – Bratislava · **71**
 - [Odborný administratívny asistent/tka s anglickým jazykom](https://haszno.com/hu/allasok/kulso/576327) – Bratislava · **73**
+
+## PROFI +, a.s. (1)
+
+Haszno Score: **79**/100
+
+- [Pridajte sa k nám ako Office referent/ka s možnosťou kariérneho rastu](https://haszno.com/hu/allasok/kulso/843607) – Žilina · **79**
 
 ## PROFIMED s.r.o. (1)
 

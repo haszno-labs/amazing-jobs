@@ -1374,7 +1374,7 @@ Haszno Score: **65**/100
 
 ## Mind-Diák Iskolaszövetkezet (14)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
 - [Projektadminisztrációs gyakornok – Budapest XXII.](https://haszno.com/hu/allasok/kulso/736479) – Budapest XXII. kerület · **86**
 - [Vezetői és projektasszisztens – Budapest VI.](https://haszno.com/hu/allasok/kulso/709969) – Budapest VI. kerület · **86**
@@ -1385,7 +1385,7 @@ Haszno Score: **81**/100
 - [Junior Business Analyst gyakornok](https://haszno.com/hu/allasok/kulso/565134) – Budapest · **75**
 - [Vezetői és projektasszisztens](https://haszno.com/hu/allasok/kulso/564018) – Budapest VI. · **79**
 - [Projektadminisztrációs gyakornok](https://haszno.com/hu/allasok/kulso/564015) – Budapest XXII. · **79**
-- [Üzemeltetési koordinátor gyakornok](https://haszno.com/hu/allasok/kulso/564011) – Budapest XIII. · **72**
+- [Üzemeltetési koordinátor gyakornok](https://haszno.com/hu/allasok/kulso/564011) – Budapest XIII. · **67**
 - [Üzleti folyamatokat támogató gyakornok](https://haszno.com/hu/allasok/kulso/564009) – Taksony · **79**
 - [Product Strategy Intern](https://haszno.com/hu/allasok/kulso/562055) – Budapest XIII. · **81**
 - [Business Support gyakornok](https://haszno.com/hu/allasok/kulso/559942) – Budapest XI. · **79**

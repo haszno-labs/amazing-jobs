@@ -1,13 +1,15 @@
 # Vysoké Tatry · Slovakia – Szlovákia
 
-29 open jobs · 18 companies · Haszno Score 74/100
+31 open jobs · 18 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## APLEND, s.r.o. (3)
+## APLEND, s.r.o. (5)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
+- [Čašník/čašníčka, Hotel Ovruč](https://haszno.com/hu/allasok/kulso/843603) – Štrbské Pleso, Vysoké Tatry · **86**
+- [Hlavný čašník/čašníčka, Hotel Ovruč](https://haszno.com/hu/allasok/kulso/843600) – Štrbské Pleso, Vysoké Tatry · **86**
 - [Prevádzkový/á manažér/ka Rezort Starý Smokovec](https://haszno.com/hu/allasok/kulso/579446) – Koliba Kamzík, Starý Smokovec, Vysoké Tatry · **81**
 - [Recepčný/á - Hotel Ovruč, Štrbské Pleso](https://haszno.com/hu/allasok/kulso/555477) – Vysoké Tatry · **77**
 - [Kuchár/ka v reštauráciach spoločbosti APLEND, Vysoké Tatry](https://haszno.com/hu/allasok/kulso/554498) – Vysoké Tatry · **81**

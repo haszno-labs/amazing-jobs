@@ -1,12 +1,22 @@
 # Austria – Ausztria
 
-367 open jobs · 52 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+377 open jobs · 52 companies · Haszno Score 75/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
+- [Ferialpraktikum ANDRITZ Hydro GmbH 2027 Wien (m/w/d)](https://haszno.com/hu/allasok/kulso/843740) – Andritz Group – Austria · **76** · 🆕
+- [Beratungsassistent\:in Private Banking](https://haszno.com/hu/allasok/kulso/843741) – Erste Group – Austria · **76** · 🆕
+- [Teamleitung Personalabrechnung](https://haszno.com/hu/allasok/kulso/843742) – Voestalpine – Austria · **76** · 🆕
+- [Mitarbeiter\:in Inside Sales (Segment Industrials)](https://haszno.com/hu/allasok/kulso/843831) – Voestalpine – Austria · **76** · 🆕
+- [Oberleitungsmonteur\:in](https://haszno.com/hu/allasok/kulso/843843) – ÖBB – Austria · **76** · 🆕
+- [PrivatkundenberaterIn](https://haszno.com/hu/allasok/kulso/843845) – Erste Group – Austria · **76** · 🆕
+- [Design Engineer (m/f/d) for Turbogenerators](https://haszno.com/hu/allasok/kulso/843886) – Andritz Group – Austria · **76** · 🆕
+- [Technical Analyst/Solution Analyst for Enterprise Content…](https://haszno.com/hu/allasok/kulso/843891) – Erste Group – Austria · **80** · 🆕
+- [Fund Manager - Fixed Income Credits](https://haszno.com/hu/allasok/kulso/843893) – Erste Group – Austria · **78** · 🆕
 - [Microsoft Security &amp; AI Governance Specialist](https://haszno.com/hu/allasok/kulso/836405) – Experts Inside AG – Austria · **85** · 🆕
+- [Teamleitung Qualitätsmanagement](https://haszno.com/hu/allasok/kulso/843948) – Voestalpine – Austria · **76** · 🆕
 
 ## A1 Telekom Austria (11)
 
@@ -31,10 +41,12 @@ Haszno Score: **69**/100
 - [Psychiater](https://haszno.com/hu/allasok/kulso/552404) – Sommersbergseestraße, Bad Aussee, Rakúsko · **69**
 - [Lekár v špecializačnej príprave na psychiatriu a psychoterapiu](https://haszno.com/hu/allasok/kulso/550091) – Sommersbergseestraße 395, Bad Aussee, Rakúsko · **69**
 
-## Andritz Group (14)
+## Andritz Group (16)
 
-Haszno Score: **72**/100
+Haszno Score: **73**/100
 
+- [Design Engineer (m/f/d) for Turbogenerators](https://haszno.com/hu/allasok/kulso/843886) – Austria · **76** · 🆕
+- [Ferialpraktikum ANDRITZ Hydro GmbH 2027 Wien (m/w/d)](https://haszno.com/hu/allasok/kulso/843740) – Austria · **76** · 🆕
 - [Ferialpraktikum ANDRITZ AG Raaba (m/f/d)](https://haszno.com/hu/allasok/kulso/680706) – Austria · **74**
 - [Installation Project Coordinator Sales (m/w/d)](https://haszno.com/hu/allasok/kulso/619019) – Austria · **71**
 - [Schichtleiter\:in Stabfertigung (m/w/d)](https://haszno.com/hu/allasok/kulso/617701) – Austria · **71**
@@ -102,10 +114,14 @@ Haszno Score: **64**/100
 
 - [Software Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/677986) – Rankweil, Vorarlberg, Austria · **64**
 
-## Erste Group (35)
+## Erste Group (39)
 
-Haszno Score: **72**/100
+Haszno Score: **73**/100
 
+- [Fund Manager - Fixed Income Credits](https://haszno.com/hu/allasok/kulso/843893) – Austria · **78** · 🆕
+- [Technical Analyst/Solution Analyst for Enterprise Content…](https://haszno.com/hu/allasok/kulso/843891) – Austria · **80** · 🆕
+- [PrivatkundenberaterIn](https://haszno.com/hu/allasok/kulso/843845) – Austria · **76** · 🆕
+- [Beratungsassistent\:in Private Banking](https://haszno.com/hu/allasok/kulso/843741) – Austria · **76** · 🆕
 - [Facility Manager\:in (m/w/d)](https://haszno.com/hu/allasok/kulso/763345) – Austria · **76**
 - [Leitung Marketing und Kommunikation (w \| m \| d)](https://haszno.com/hu/allasok/kulso/763344) – Austria · **76**
 - [Lehre zur/zum Bankkauffrau/-mann ab August 2027](https://haszno.com/hu/allasok/kulso/763343) – Austria · **76**
@@ -283,10 +299,11 @@ Haszno Score: **68**/100
 
 - [AI Engineer (Agentic AI)](https://haszno.com/hu/allasok/kulso/658702) – Vienna, VA · **68**
 
-## ÖBB (43)
+## ÖBB (44)
 
 Haszno Score: **73**/100
 
+- [Oberleitungsmonteur\:in](https://haszno.com/hu/allasok/kulso/843843) – Austria · **76** · 🆕
 - [Senior Spezialist\:in Europathemen Eisenbahninfrastruktur](https://haszno.com/hu/allasok/kulso/820649) – Austria · **76**
 - [Senior Spezialist\:in Bilanzierung und Steuern mit Fokus…](https://haszno.com/hu/allasok/kulso/820646) – Austria · **76**
 - [Mitarbeiter\:in Internes Audit](https://haszno.com/hu/allasok/kulso/820644) – Austria · **76**
@@ -587,10 +604,13 @@ Haszno Score: **64**/100
 
 - [Actuarial Modelling Specialist (all genders) - Life &amp; Health](https://haszno.com/hu/allasok/kulso/547317) – Austria · **64**
 
-## Voestalpine (25)
+## Voestalpine (28)
 
 Haszno Score: **73**/100
 
+- [Teamleitung Qualitätsmanagement](https://haszno.com/hu/allasok/kulso/843948) – Austria · **76** · 🆕
+- [Mitarbeiter\:in Inside Sales (Segment Industrials)](https://haszno.com/hu/allasok/kulso/843831) – Austria · **76** · 🆕
+- [Teamleitung Personalabrechnung](https://haszno.com/hu/allasok/kulso/843742) – Austria · **76** · 🆕
 - [Ferialjobs Produktion Saison 2027](https://haszno.com/hu/allasok/kulso/820650) – Austria · **76**
 - [Ferialjobs Produktion Saison 2027](https://haszno.com/hu/allasok/kulso/820645) – Austria · **76**
 - [Mitarbeiter\:in Küche](https://haszno.com/hu/allasok/kulso/820643) – Austria · **76**

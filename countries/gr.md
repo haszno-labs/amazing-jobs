@@ -1,12 +1,8 @@
 # Greece – Görögország
 
-28 open jobs · 18 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+28 open jobs · 18 companies · Haszno Score 73/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Information Technology Project Manager](https://haszno.com/hu/allasok/kulso/827363) – Pro4ia – Greece · **70** · 🆕
 
 ## Accenture Greece (1)
 
@@ -94,7 +90,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **70**/100
 
-- [Information Technology Project Manager](https://haszno.com/hu/allasok/kulso/827363) – Greece · **70** · 🆕
+- [Information Technology Project Manager](https://haszno.com/hu/allasok/kulso/827363) – Greece · **70**
 
 ## PSI CRO (1)
 

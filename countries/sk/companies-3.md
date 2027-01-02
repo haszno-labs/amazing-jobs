@@ -6,10 +6,11 @@ All jobs by company – Minden állás cégek szerint · Slovakia – Szlovákia
 
 [1](companies.md) · [2](companies-2.md) · **3** · [4](companies-4.md) · [5](companies-5.md)
 
-## Lugera &amp; Maklér spol.s r.o. (164)
+## Lugera &amp; Maklér spol.s r.o. (165)
 
 Haszno Score: **69**/100
 
+- [Recruiter / Špecialista výberu pre metropolu východu](https://haszno.com/hu/allasok/kulso/843591) – Košice · **78** · 🆕
 - [Analytik/-čka nákladov](https://haszno.com/hu/allasok/kulso/752473) – Topolčany · **78**
 - [Sales Development Engineer](https://haszno.com/hu/allasok/kulso/694345) – Nitra · **76**
 - [Špecialista/Špecialistka metrológie](https://haszno.com/hu/allasok/kulso/633292) – Nitra · **74**
@@ -1685,6 +1686,12 @@ Haszno Score: **77**/100
 - [Chceš pracovať vo finančnom svete? Si obchodník? Staň sa maklérom na kapitálovom trhu!](https://haszno.com/hu/allasok/kulso/710077) – Krasovského 13, Petržalka · **76**
 - [Telefonista - Call centrum !](https://haszno.com/hu/allasok/kulso/683036) – Krasovského 13, Petržalka · **76**
 - [Prijímame nových ambicióznych obchodníkov na obchodné oddelenie!](https://haszno.com/hu/allasok/kulso/651142) – Krasovského 13, Petržalka · **76**
+
+## MERK REALITY a.s. (1)
+
+Haszno Score: **79**/100
+
+- [Recepčný / Recepčná – Hotel Park Piešťany](https://haszno.com/hu/allasok/kulso/843602) – Hotel Park \*\*\*+, Nábrežie Ivana Krasku 2, Piešťany · **79**
 
 ## MERKURY SHOP s.r.o. (40)
 
@@ -6015,10 +6022,11 @@ Haszno Score: **68**/100
 - [Manažér nákupu / nákupca internetového obchodu www&#46;protechshop.sk](https://haszno.com/hu/allasok/kulso/785141) – 11. marca, Môťová, Zvolen · **76**
 - [E-commerce manažér/manažérka (m/ž), Zvolen](https://haszno.com/hu/allasok/kulso/592103) – 11. marca, Môťová, Zvolen · **60**
 
-## ProAct People Slovensko, s.r.o. (2)
+## ProAct People Slovensko, s.r.o. (3)
 
-Haszno Score: **76**/100
+Haszno Score: **79**/100
 
+- [Hľadáš si jednoduchú prácu na jednu až dve zmeny v sede a v čistom prostredí? Neváhajte nás kontaktovať!](https://haszno.com/hu/allasok/kulso/843608) – Nitra · **84**
 - [Operátor/ka výroby - plasty, montáž](https://haszno.com/hu/allasok/kulso/585789) – Martin · **73**
 - [Skladník/skladníčka - Vodič vysokozdvižného vozíka - Teplička nad Váhom a Strečno](https://haszno.com/hu/allasok/kulso/582580) – Teplička nad Váhom · **79**
 
@@ -6033,6 +6041,12 @@ Haszno Score: **73**/100
 Haszno Score: **77**/100
 
 - [Hlavná účtovníčka / Hlavný účtovník](https://haszno.com/hu/allasok/kulso/650947) – Prešov · **77**
+
+## PROFI +, a.s. (1)
+
+Haszno Score: **79**/100
+
+- [Pridajte sa k nám ako Office referent/ka s možnosťou kariérneho rastu](https://haszno.com/hu/allasok/kulso/843607) – Žilina · **79**
 
 ## Profi Pôžička Slovensko s. r. o. (1)
 
@@ -6123,8 +6137,8 @@ Haszno Score: **72**/100
 - [Dokladanie tovaru v známom potravinovom reťazci \| nástup ihneď!](https://haszno.com/hu/allasok/kulso/595213) – Bratislava · **60**
 - [Máš skúsenosti z predajne? Pridaj sa k nám! Most pri Bratislave\| 6,20 €/hod.](https://haszno.com/hu/allasok/kulso/594590) – Most pri Bratislave · **60**
 - [Jednoduchá manuálna práca – čistenie stavebných dielov.](https://haszno.com/hu/allasok/kulso/590293) – Bratislava · **67**
-- [Operátor/ka CNC frézy](https://haszno.com/hu/allasok/kulso/587223) – Terchová · **64**
-- [Obchodný zástupca pre akvizíciu](https://haszno.com/hu/allasok/kulso/587192) – Bratislava · **62**
+- [Operátor/ka CNC frézy](https://haszno.com/hu/allasok/kulso/587223) – Terchová · **59**
+- [Obchodný zástupca pre akvizíciu](https://haszno.com/hu/allasok/kulso/587192) – Bratislava · **57**
 - [Montážny pracovník/čka s nástupným bonusom 200 EUR](https://haszno.com/hu/allasok/kulso/587056) – Trávniky 2573, Stará Turá-Súš · **74**
 - [Zvárač/Zváračka - Zámočník/Zámočníčka s nástupným bonusom 500 EUR - s ubytovaním pri Nitre](https://haszno.com/hu/allasok/kulso/585584) – Čab · **69**
 - [Brigáda v sklade kníh a publikácií \| Práca počas pracovných dní \| Nástup možný ihneď](https://haszno.com/hu/allasok/kulso/585578) – Bratislava · **65**
@@ -6438,38 +6452,3 @@ Haszno Score: **72**/100
 Haszno Score: **66**/100
 
 - [Office manažér / Office manažérka – administratíva a chod kancelárie](https://haszno.com/hu/allasok/kulso/575742) – Zvolen · **66**
-
-## PwC (20)
-
-Haszno Score: **71**/100
-
-- [Junior daňový konzultant / Junior daňová konzultantka](https://haszno.com/hu/allasok/kulso/594252) – Bratislava · **62**
-- [Business Consultant – Technology Consulting (German Projects) (m/f)](https://haszno.com/hu/allasok/kulso/592542) – Bratislava · **68**
-- [Senior Business Consultant – Technology Consulting (German Projects) (m/f)](https://haszno.com/hu/allasok/kulso/592541) – Bratislava · **68**
-- [Process Consultant – Technology Consulting (German Projects) (m/f)](https://haszno.com/hu/allasok/kulso/592540) – Bratislava · **69**
-- [Senior Process Consultant – Technology Consulting (German Projects) (m/f)](https://haszno.com/hu/allasok/kulso/592539) – Bratislava · **73**
-- [Senior Payment Consultant - Technology Consulting (German Projects) (m/f)](https://haszno.com/hu/allasok/kulso/592538) – Bratislava · **69**
-- [Špecialista/ka platieb - účtovník/čka](https://haszno.com/hu/allasok/kulso/592401) – Bratislava · **66**
-- [Senior aktuár/aktuárka s nemeckým jazykom](https://haszno.com/hu/allasok/kulso/591712) – Bratislava · **67**
-- [Účtovník/čka pre pobočky PwC](https://haszno.com/hu/allasok/kulso/588006) – Bratislava · **71**
-- [Manažér/ka valuácií – Treasury &amp; Financial Risk Management (m/ž)](https://haszno.com/hu/allasok/kulso/585753) – Bratislava · **69**
-- [Business Analyst – BPM &amp; Digital Solutions (m/f)](https://haszno.com/hu/allasok/kulso/585384) – Bratislava · **75**
-- [German-Speaking Senior Valuation Consultant (m/f)](https://haszno.com/hu/allasok/kulso/585318) – Bratislava · **73**
-- [Senior Treasury Management System Implementation Specialist (m/f)](https://haszno.com/hu/allasok/kulso/585317) – Bratislava · **73**
-- [BI &amp; Data Specialist (m/f)](https://haszno.com/hu/allasok/kulso/582311) – Bratislava · **77**
-- [AI/Software Engineering Manager (m/f)](https://haszno.com/hu/allasok/kulso/578871) – Bratislava · **76**
-- [Data &amp; AI Governance Consultant – Technology Consulting (German Projects) (m/f)](https://haszno.com/hu/allasok/kulso/567024) – Bratislava · **75**
-- [Data Quality Consultant – Technology Consulting (German Projects) (m/f)](https://haszno.com/hu/allasok/kulso/567023) – Bratislava · **75**
-- [Senior IT Consultant – Technology Consulting (German Projects) (m/f)](https://haszno.com/hu/allasok/kulso/567022) – Bratislava · **73**
-- [Asistent/ka back office (m/ž)](https://haszno.com/hu/allasok/kulso/565782) – Bratislava · **71**
-- [Senior AP Accountant (m/f)](https://haszno.com/hu/allasok/kulso/552585) – Bratislava · **75**
-
-## PwC Slovakia (5)
-
-Haszno Score: **78**/100
-
-- [Senior Corporate Income TAX Consultant (CIT, M&amp;A) (m/f)](https://haszno.com/hu/allasok/kulso/782649) – Bratislava · **80**
-- [AR - Credit and Collection Support (m/f)](https://haszno.com/hu/allasok/kulso/778953) – Bratislava · **84**
-- [Project Manager with German (m/f)](https://haszno.com/hu/allasok/kulso/662178) – Košice · **71**
-- [Process Consultant – Technology Consulting (German Projects) (m/f)](https://haszno.com/hu/allasok/kulso/635842) – Bratislava · **77**
-- [Junior Accountant with German (m/f)](https://haszno.com/hu/allasok/kulso/593734) – Bratislava · **77**

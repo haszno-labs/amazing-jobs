@@ -36,9 +36,9 @@ Haszno Score: **72**/100
 
 ## ČSOB Finančná skupina (1)
 
-Haszno Score: **68**/100
+Haszno Score: **63**/100
 
-- [Klientsky pracovník pre Poštovú banku - Senica (M/Ž)](https://haszno.com/hu/allasok/kulso/578986) – Senica · **68**
+- [Klientsky pracovník pre Poštovú banku - Senica (M/Ž)](https://haszno.com/hu/allasok/kulso/578986) – Senica · **63**
 
 ## Di Pietro Trans Slovakia, s.r.o. (1)
 

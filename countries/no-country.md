@@ -1,10 +1,10 @@
 # Country not given – Ország nincs megadva
 
-1,589 open jobs · 639 companies · Haszno Score 73/100 · 🆕 63 new in 24 h
+1,589 open jobs · 639 companies · Haszno Score 73/100 · 🆕 62 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (63)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (62)
 
 - [Copywriter](https://haszno.com/hu/allasok/kulso/840261) – Pergolux – Berlin \| Global Team · **80** · 🆕
 - [Unsolicited Application / Initiativbewerbung (all genders)](https://haszno.com/hu/allasok/kulso/840268) – væridion – Munich HQ · **80** · 🆕
@@ -46,7 +46,7 @@
 - [Prozessingenieur (m/w/d)](https://haszno.com/hu/allasok/kulso/836051) – MY Humancapital GmbH – Pfaffenhofen an der Ilm · **86** · 🆕
 - [Teamleiter Technischer Vertrieb (m/w/d)](https://haszno.com/hu/allasok/kulso/836055) – MY Humancapital GmbH – Ulm · **88** · 🆕
 - [Personalreferent HR Administration (m/w/d)](https://haszno.com/hu/allasok/kulso/836064) – MY Humancapital GmbH – Kassel · **86** · 🆕
-- … 23 more, marked 🆕 in the company list (all parts)
+- … 22 more, marked 🆕 in the company list (all parts)
 
 ## 2innovate (1)
 
@@ -1230,12 +1230,12 @@ Haszno Score: **73**/100
 - [Senior Forward Deployed Engineer, Frontier GenAI](https://haszno.com/hu/allasok/kulso/760273) – Atlanta, GA · **77**
 - [Cyber - AI Cloud Security Engineer - Manager](https://haszno.com/hu/allasok/kulso/760264) – El Segundo, CA · **73**
 - [Senior Agentic AI Engineer — Healthcare AI](https://haszno.com/hu/allasok/kulso/754781) – Nashville, TN · **73**
-- [Cyber Manager\: Full Stack](https://haszno.com/hu/allasok/kulso/753166) – Costa Mesa, CA · **78**
-- [Cyber Manager\: Full Stack](https://haszno.com/hu/allasok/kulso/753165) – Atlanta, GA · **78**
+- [Cyber Manager\: Full Stack](https://haszno.com/hu/allasok/kulso/753166) – Costa Mesa, CA · **73**
+- [Cyber Manager\: Full Stack](https://haszno.com/hu/allasok/kulso/753165) – Atlanta, GA · **73**
 - [Cybersecurity Architecture Manager - AI Identity Lead](https://haszno.com/hu/allasok/kulso/753164) – Boise, ID · **69**
-- [Cyber Manager\: Full Stack](https://haszno.com/hu/allasok/kulso/753159) – El Segundo, CA · **76**
-- [AI Security Manager](https://haszno.com/hu/allasok/kulso/753158) – Honolulu, HI · **76**
-- [Cyber Manager\: Full Stack](https://haszno.com/hu/allasok/kulso/746858) – Denver, CO · **78**
+- [Cyber Manager\: Full Stack](https://haszno.com/hu/allasok/kulso/753159) – El Segundo, CA · **71**
+- [AI Security Manager](https://haszno.com/hu/allasok/kulso/753158) – Honolulu, HI · **71**
+- [Cyber Manager\: Full Stack](https://haszno.com/hu/allasok/kulso/746858) – Denver, CO · **73**
 - [Agentic Delivery Software Engineer III](https://haszno.com/hu/allasok/kulso/746857) – Midland, MI · **71**
 - [Cybersecurity Architecture Manager - AI Identity Lead](https://haszno.com/hu/allasok/kulso/746856) – Honolulu, HI · **69**
 - [AI Security Manager](https://haszno.com/hu/allasok/kulso/746854) – Las Vegas, NV · **71**
@@ -2430,7 +2430,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **81**/100
 
-- [Marketing &amp; Social Media Manager](https://haszno.com/hu/allasok/kulso/827359) – Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dom · **81** · 🆕
+- [Marketing &amp; Social Media Manager](https://haszno.com/hu/allasok/kulso/827359) – Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dom · **81**
 - [Executive Assistant to the Founder – Operations &amp; Outreach](https://haszno.com/hu/allasok/kulso/802501) – Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dom · **81**
 
 ## Lyric (2)

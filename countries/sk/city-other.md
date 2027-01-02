@@ -1,6 +1,6 @@
 # Other places – Többi település · Slovakia – Szlovákia
 
-1,730 open jobs
+1,734 open jobs
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1285,8 +1285,9 @@
 - [Operátor/ka výroby - drvič/ka](https://haszno.com/hu/allasok/kulso/591709) – eliastech s.r.o. – Krásno nad Kysucou · **75**
 - [Vodič VZV-skladník Krásno nad Kysucou/TPP/3 zmeny !](https://haszno.com/hu/allasok/kulso/595131) – P&amp;P Construction s.r.o. – Krásno nad Kysucou · **75**
 
-## Kremnica (11)
+## Kremnica (12)
 
+- [Recepčný/Recepčná- denné smeny a bezplatné ubytovanie v hoteli GOLFER\*\*\* Kremnica](https://haszno.com/hu/allasok/kulso/843597) – FLOREN, a.s. – Kremnica · **82**
 - [Zvárač/Zváračka](https://haszno.com/hu/allasok/kulso/574498) – ELBA, a.s. Kremnica – Československej armády 264/58, Železničná stanica, Kremnica · **84**
 - [Vedúci technológ/Vedúca technologička](https://haszno.com/hu/allasok/kulso/574497) – ELBA, a.s. Kremnica – Československej armády 264/58, Železničná stanica, Kremnica · **84**
 - [Obrábač/obrábačka kovov - frézar/frézarka (Obrobňa)](https://haszno.com/hu/allasok/kulso/576805) – ELBA, a.s. Kremnica – Československej armády 264/58, Železničná stanica, Kremnica · **81**
@@ -1297,7 +1298,7 @@
 - [Farmaceut/ka - Kremnica](https://haszno.com/hu/allasok/kulso/584487) – Lekárne Dr.Max – Kremnica · **73**
 - [Zodpovedný/á farmaceut/ka - Kremnica](https://haszno.com/hu/allasok/kulso/587937) – Lekárne Dr.Max – Kremnica · **69**
 - [Robotník/robotníčka v sklade-delenie materiálu na pásovej píle](https://haszno.com/hu/allasok/kulso/594564) – ELBA, a.s. Kremnica – Československej armády 264/58, Železničná stanica, Kremnica · **77**
-- [Hlavný kuchár s ubytovaním - hotelová reštaurácia - hotel GOLFER\*\*\*](https://haszno.com/hu/allasok/kulso/609204) – FLOREN, a.s. – Jula Horvátha 910/50, Kremnica · **65**
+- [Hlavný kuchár s ubytovaním - hotelová reštaurácia - hotel GOLFER\*\*\*](https://haszno.com/hu/allasok/kulso/609204) – FLOREN, a.s. – Jula Horvátha 910/50, Kremnica · **73**
 
 ## Krivá (1)
 
@@ -1446,8 +1447,10 @@
 
 - [Samostatný/á účtovník/čka + mzdový/á a personálny/a účtovník/čka](https://haszno.com/hu/allasok/kulso/556044) – Plastmont-SK, s.r.o. – Plastmont, Družstevnícka, Levice-Bátovská · **62**
 
-## Levice-Géňa (7)
+## Levice-Géňa (9)
 
+- [Operátor logistiky - S NÁSTUPNÝM BONUSOM 5OO € (m./ž.)](https://haszno.com/hu/allasok/kulso/843590) – ZF – Levice-Géňa · **76** · 🆕
+- [VEDÚCI ÚDRŽBY (m./ž.)](https://haszno.com/hu/allasok/kulso/843589) – ZF – Levice-Géňa · **78** · 🆕
 - [Obrábač kovov so skúsenosťami - S NÁSTUPNÝM BONUSOM 1000 € (m./ž.)](https://haszno.com/hu/allasok/kulso/826895) – ZF – Levice-Géňa · **76**
 - [Obrábač kovov so skúsenosťami - S NÁSTUPNÝM BONUSOM 1000 € (m./ž.)](https://haszno.com/hu/allasok/kulso/826894) – ZF – Levice-Géňa · **76**
 - [Operátor logistiky - S NÁSTUPNÝM BONUSOM 5OO € (m./ž.)](https://haszno.com/hu/allasok/kulso/826892) – ZF – Levice-Géňa · **76**
@@ -1558,6 +1561,10 @@
 ## Litomyšl-Nedošín (1)
 
 - [Zkušený Chemik do Litomyšle\_s nabídkou služebního bytu](https://haszno.com/hu/allasok/kulso/554341) – Saint-Gobain Construction Products CZ a.s. – Sokolovská 106, Litomyšl-Nedošín · **79**
+
+## Lošonec (1)
+
+- [Event Manager](https://haszno.com/hu/allasok/kulso/843601) – Vinárstvo Jurovčík – Lošonec 1000, Lošonec · **69**
 
 ## Ľubietová (1)
 
@@ -2885,7 +2892,7 @@
 ## Terchová (4)
 
 - [Operátor/ka CNC strojov s príspevkom na dopravu](https://haszno.com/hu/allasok/kulso/636619) – PROPLUSCO spol. s r. o. – Terchová · **76**
-- [Operátor/ka CNC frézy](https://haszno.com/hu/allasok/kulso/587223) – PROPLUSCO spol. s r. o. – Terchová · **64**
+- [Operátor/ka CNC frézy](https://haszno.com/hu/allasok/kulso/587223) – PROPLUSCO spol. s r. o. – Terchová · **59**
 - [Kuchár/Kuchárka](https://haszno.com/hu/allasok/kulso/591770) – Drevenice Terchová resort – Vŕšky 2387, Terchová · **65**
 - [Pomocná sila do kuchyne v Drevenice Terchová resort](https://haszno.com/hu/allasok/kulso/591766) – Drevenice Terchová resort – Vŕšky 2387, Terchová · **65**
 

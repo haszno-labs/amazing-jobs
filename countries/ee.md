@@ -1,6 +1,6 @@
 # Estonia – Észtország
 
-1,008 open jobs · 336 companies · Haszno Score 58/100
+1,009 open jobs · 336 companies · Haszno Score 58/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -218,7 +218,7 @@ Haszno Score: **56**/100
 - [Senior Accountant (maternity cover)](https://haszno.com/hu/allasok/kulso/613356) – Estonia · **53**
 - [(Senior) Product Analyst, Rides Product (Parental Leave Cover)](https://haszno.com/hu/allasok/kulso/613355) – Estonia · remote · **61**
 - [Public Policy Manager, Baltics](https://haszno.com/hu/allasok/kulso/613354) – Estonia · remote · **61**
-- [Senior Accountant](https://haszno.com/hu/allasok/kulso/613351) – Estonia · **48**
+- [Senior Accountant](https://haszno.com/hu/allasok/kulso/613351) – Estonia · **43**
 - [Product Operations Specialist, Payments](https://haszno.com/hu/allasok/kulso/613348) – Estonia · **53**
 - [Senior Product Analyst, Driver Experience](https://haszno.com/hu/allasok/kulso/613294) – Estonia · remote · **61**
 - [Copy Editor](https://haszno.com/hu/allasok/kulso/613291) – Estonia · **48**
@@ -860,10 +860,11 @@ Haszno Score: **55**/100
 - [Müüja - klienditeenindaja - Tähesaju JYSK](https://haszno.com/hu/allasok/kulso/591891) – Estonia · **53**
 - [Osakonna vastutav - Viljandi - (tähtajaline leping)](https://haszno.com/hu/allasok/kulso/591733) – Estonia · **53**
 
-## Kaitseressursside Amet (63)
+## Kaitseressursside Amet (64)
 
 Haszno Score: **55**/100
 
+- [Hambaarst 0,5 koormusega](https://haszno.com/hu/allasok/kulso/843643) – Estonia · **58**
 - [IT administraator](https://haszno.com/hu/allasok/kulso/813833) – Estonia · **58**
 - [Süsteemiadministraator](https://haszno.com/hu/allasok/kulso/807319) – Estonia · **58**
 - [Tehisaru arendaja](https://haszno.com/hu/allasok/kulso/807318) – Estonia · **58**
@@ -1760,7 +1761,7 @@ Haszno Score: **77**/100
 
 ## SA Viljandi Haigla (9)
 
-Haszno Score: **64**/100
+Haszno Score: **63**/100
 
 - [Puhastusteenindaja (tähtajaline)](https://haszno.com/hu/allasok/kulso/613466) – Estonia · **61**
 - [Statsionaarse ravi osakonna õed](https://haszno.com/hu/allasok/kulso/613295) – Estonia · **61**
@@ -1769,7 +1770,7 @@ Haszno Score: **64**/100
 - [Lastepsühhiaater](https://haszno.com/hu/allasok/kulso/612714) – Viljandimaa · **69**
 - [Tegevusjuhendaja- noorsootöötaja](https://haszno.com/hu/allasok/kulso/592134) – Viljandimaa · **69**
 - [Sotsiaaltöötaja](https://haszno.com/hu/allasok/kulso/592133) – Estonia · **61**
-- [Puhastusteenindaja (0,5)](https://haszno.com/hu/allasok/kulso/592132) – Viljandimaa · **64**
+- [Puhastusteenindaja (0,5)](https://haszno.com/hu/allasok/kulso/592132) – Viljandimaa · **59**
 - [Sotsiaaltöötaja (HRK)](https://haszno.com/hu/allasok/kulso/592131) – Viljandimaa · **69**
 
 ## Saaremaa Vallavalitsus (3)

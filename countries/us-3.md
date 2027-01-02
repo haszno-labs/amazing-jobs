@@ -1,16 +1,10 @@
 # United States – Egyesült Államok
 
-10,956 open jobs · 7,791 companies · Haszno Score 71/100 · 🆕 569 new in 24 h
+10,956 open jobs · 7,791 companies · Haszno Score 71/100 · 🆕 544 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-[#–D](us.md) · [D–K](us-2.md) · **K–R** · [R–X](us-4.md) · [Y–Z](us-5.md)
-
-## Kameron Slominski (1)
-
-Haszno Score: **69**/100
-
-- [Agricultural Equipment Operators](https://haszno.com/hu/allasok/kulso/699426) – Minto, ND · **69**
+[#–D](us.md) · [D–K](us-2.md) · **K–R** · [R–Y](us-4.md) · [Y–Z](us-5.md)
 
 ## Kamp Ranch (1)
 
@@ -926,7 +920,7 @@ Haszno Score: **61**/100
 
 Haszno Score: **85**/100
 
-- [VP, Customer Success Operations](https://haszno.com/hu/allasok/kulso/827355) – United States · **70** · 🆕
+- [VP, Customer Success Operations](https://haszno.com/hu/allasok/kulso/827355) – United States · **70**
 - [Snr. Talent Management Program Manager](https://haszno.com/hu/allasok/kulso/809972) – United States · remote · **86**
 - [Staff Site Reliability Engineer](https://haszno.com/hu/allasok/kulso/809969) – United States · remote · **88**
 - [VP Global Total Rewards and Analytics](https://haszno.com/hu/allasok/kulso/809966) – United States · remote · **88**
@@ -2400,7 +2394,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **70**/100
 
-- [Music Therapist (MT-BC) Fully Remote](https://haszno.com/hu/allasok/kulso/827360) – United States · **70** · 🆕
+- [Music Therapist (MT-BC) Fully Remote](https://haszno.com/hu/allasok/kulso/827360) – United States · **70**
 
 ## LeonaBio, Inc. (2)
 
@@ -7115,7 +7109,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **70**/100
 
-- [Project Manager, Product Management](https://haszno.com/hu/allasok/kulso/827353) – United States · **70** · 🆕
+- [Project Manager, Product Management](https://haszno.com/hu/allasok/kulso/827353) – United States · **70**
 
 ## NerdWallet (1)
 
@@ -7659,7 +7653,7 @@ Haszno Score: **75**/100
 Haszno Score: **76**/100
 
 - [Senior Epic Applications Solutions Delivery Manager](https://haszno.com/hu/allasok/kulso/831855) – United States · **80** · 🆕
-- [Senior Analyst - Beaker](https://haszno.com/hu/allasok/kulso/827371) – United States · **80** · 🆕
+- [Senior Analyst - Beaker](https://haszno.com/hu/allasok/kulso/827371) – United States · **80**
 - [Senior Application Analyst](https://haszno.com/hu/allasok/kulso/788426) – United States · **80**
 - [Digital Product Data Engineer](https://haszno.com/hu/allasok/kulso/680126) – United States · **73**
 - [Epic Ambulatory Analyst II](https://haszno.com/hu/allasok/kulso/675609) – United States · **73**
@@ -10678,7 +10672,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **75**/100
 
-- [Field Application Engineer - High Speed Interconnects](https://haszno.com/hu/allasok/kulso/827349) – United States · **75** · 🆕
+- [Field Application Engineer - High Speed Interconnects](https://haszno.com/hu/allasok/kulso/827349) – United States · **75**
 
 ## Polk Farms (1)
 
@@ -12148,3 +12142,9 @@ Haszno Score: **65**/100
 Haszno Score: **72**/100
 
 - [Ag Equipment Operator](https://haszno.com/hu/allasok/kulso/704333) – Randall, KS · **72**
+
+## Rancho 4 Hermanos, LLC. (1)
+
+Haszno Score: **67**/100
+
+- [Ranch Helper](https://haszno.com/hu/allasok/kulso/705489) – Payson, UT · **67**

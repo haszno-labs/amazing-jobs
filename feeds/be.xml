@@ -5,7 +5,31 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/be.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2027-01-02T08:27:05.981Z</updated>
+  <updated>2027-01-02T09:11:39.091Z</updated>
+  <entry>
+    <title>Product Owner for Engineering Solutions – Elia Group</title>
+    <id>https://haszno.com/hu/allasok/kulso/843743</id>
+    <link href="https://haszno.com/hu/allasok/kulso/843743"/>
+    <published>2027-01-02T01:15:28.000Z</published>
+    <updated>2027-01-02T01:15:28.000Z</updated>
+    <summary>Belgia · Haszno Score 76/100</summary>
+  </entry>
+  <entry>
+    <title>O&amp;O Project Chemist Technisch EOM – Umicore</title>
+    <id>https://haszno.com/hu/allasok/kulso/843832</id>
+    <link href="https://haszno.com/hu/allasok/kulso/843832"/>
+    <published>2027-01-02T01:11:46.000Z</published>
+    <updated>2027-01-02T01:11:46.000Z</updated>
+    <summary>Belgia · Haszno Score 76/100</summary>
+  </entry>
+  <entry>
+    <title>Entrepreneur salarié chez Spar – Colruyt Group</title>
+    <id>https://haszno.com/hu/allasok/kulso/843836</id>
+    <link href="https://haszno.com/hu/allasok/kulso/843836"/>
+    <published>2027-01-02T01:10:45.000Z</published>
+    <updated>2027-01-02T01:10:45.000Z</updated>
+    <summary>Belgia · Haszno Score 76/100</summary>
+  </entry>
   <entry>
     <title>Sr. CRAI_Belgium – Syneos Health India Private Limited</title>
     <id>https://haszno.com/hu/allasok/kulso/840646</id>
@@ -68,6 +92,22 @@
     <link href="https://haszno.com/hu/allasok/kulso/827003"/>
     <published>2027-01-01T03:20:52.000Z</published>
     <updated>2027-01-01T03:20:52.000Z</updated>
+    <summary>Belgia · Haszno Score 78/100</summary>
+  </entry>
+  <entry>
+    <title>Associate Manager Parenterals &amp; Liquids – Janssen Pharmaceutica</title>
+    <id>https://haszno.com/hu/allasok/kulso/843950</id>
+    <link href="https://haszno.com/hu/allasok/kulso/843950"/>
+    <published>2027-01-01T03:20:40.000Z</published>
+    <updated>2027-01-01T03:20:40.000Z</updated>
+    <summary>Belgia · Haszno Score 76/100</summary>
+  </entry>
+  <entry>
+    <title>Senior Specialist, Quality Assurance Clinical Auditor – Janssen Pharmaceutica</title>
+    <id>https://haszno.com/hu/allasok/kulso/843951</id>
+    <link href="https://haszno.com/hu/allasok/kulso/843951"/>
+    <published>2027-01-01T03:20:13.000Z</published>
+    <updated>2027-01-01T03:20:13.000Z</updated>
     <summary>Belgia · Haszno Score 78/100</summary>
   </entry>
   <entry>
@@ -365,45 +405,5 @@
     <published>2026-12-25T03:26:33.000Z</published>
     <updated>2027-01-01T10:24:33.415Z</updated>
     <summary>Belgia · Haszno Score 74/100</summary>
-  </entry>
-  <entry>
-    <title>Stafmedewerker genetische diagnostiek – UZ Leuven</title>
-    <id>https://haszno.com/hu/allasok/kulso/670609</id>
-    <link href="https://haszno.com/hu/allasok/kulso/670609"/>
-    <published>2026-12-25T03:25:47.000Z</published>
-    <updated>2027-01-01T10:24:33.415Z</updated>
-    <summary>Belgia · Haszno Score 74/100</summary>
-  </entry>
-  <entry>
-    <title>Operationeel afdelingshoofd logistiek en mobiliteit – UZ Leuven</title>
-    <id>https://haszno.com/hu/allasok/kulso/670610</id>
-    <link href="https://haszno.com/hu/allasok/kulso/670610"/>
-    <published>2026-12-25T03:25:32.000Z</published>
-    <updated>2027-01-01T10:24:33.415Z</updated>
-    <summary>Belgia · Haszno Score 74/100</summary>
-  </entry>
-  <entry>
-    <title>Medisch laboratoriumtechnoloog - stamcelbloedbank en… – UZ Leuven</title>
-    <id>https://haszno.com/hu/allasok/kulso/670611</id>
-    <link href="https://haszno.com/hu/allasok/kulso/670611"/>
-    <published>2026-12-25T03:25:17.000Z</published>
-    <updated>2027-01-01T10:24:33.415Z</updated>
-    <summary>Belgia · Haszno Score 74/100</summary>
-  </entry>
-  <entry>
-    <title>Senior Manager Clinical Operations – Janssen Pharmaceutica</title>
-    <id>https://haszno.com/hu/allasok/kulso/670643</id>
-    <link href="https://haszno.com/hu/allasok/kulso/670643"/>
-    <published>2026-12-25T03:01:48.000Z</published>
-    <updated>2027-01-01T03:11:14.010Z</updated>
-    <summary>Belgia · Haszno Score 69/100</summary>
-  </entry>
-  <entry>
-    <title>Senior ML Engineer, Biologics Discovery - BE – Janssen Pharmaceutica</title>
-    <id>https://haszno.com/hu/allasok/kulso/670646</id>
-    <link href="https://haszno.com/hu/allasok/kulso/670646"/>
-    <published>2026-12-25T03:01:03.000Z</published>
-    <updated>2027-01-01T03:11:14.010Z</updated>
-    <summary>Belgia · Haszno Score 69/100</summary>
   </entry>
 </feed>

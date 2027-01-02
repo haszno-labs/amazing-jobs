@@ -1,6 +1,6 @@
 # Považská Bystrica · Slovakia – Szlovákia
 
-120 open jobs · 42 companies · Haszno Score 74/100
+122 open jobs · 42 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -101,10 +101,12 @@ Haszno Score: **65**/100
 
 - [Hľadáme do tímu nového kolegu\: skladník - predajca](https://haszno.com/hu/allasok/kulso/585771) – Považská Bystrica · **65**
 
-## IMC Slovakia s.r.o. (7)
+## IMC Slovakia s.r.o. (9)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
+- [Práca pre skúsených operátorov/ operátorky CNC frézy alebo CNC sústruhu, možnosť ubytovania alebo príspevku na dopravu!](https://haszno.com/hu/allasok/kulso/843645) – Šebešťanová 255, Považská Bystrica · **84**
+- [Zvárač/zváračka TIG alebo CO2 s ubytovaním alebo príspevkom na dopravu!](https://haszno.com/hu/allasok/kulso/843644) – Šebešťanová 255, Považská Bystrica · **84**
 - [Práca pre skúseného operátora/operátorku CNC frézovania alebo sústruženia v stabilnej firme, možnosť ubytovania alebo príspevku na dopravu](https://haszno.com/hu/allasok/kulso/710079) – Šebešťanová 255, Považská Bystrica · **82**
 - [Zvárač/zváračka s ubytovaním alebo príspevkom na dopravu!](https://haszno.com/hu/allasok/kulso/710078) – Šebešťanová 255, Považská Bystrica · **82**
 - [Hľadáme CNC sústružníka](https://haszno.com/hu/allasok/kulso/595319) – Šebešťanová 255, Považská Bystrica · **70**

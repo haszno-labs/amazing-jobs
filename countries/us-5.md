@@ -1,16 +1,10 @@
 # United States – Egyesült Államok
 
-10,956 open jobs · 7,791 companies · Haszno Score 71/100 · 🆕 569 new in 24 h
+10,956 open jobs · 7,791 companies · Haszno Score 71/100 · 🆕 544 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-[#–D](us.md) · [D–K](us-2.md) · [K–R](us-3.md) · [R–X](us-4.md) · **Y–Z**
-
-## Yancey Farms Partners (1)
-
-Haszno Score: **66**/100
-
-- [Ag Equipment Operator](https://haszno.com/hu/allasok/kulso/701288) – Collierville, TN · **66**
+[#–D](us.md) · [D–K](us-2.md) · [K–R](us-3.md) · [R–Y](us-4.md) · **Y–Z**
 
 ## YANDELL CONSTRUCTION SERVICES, INC. (1)
 

@@ -1,6 +1,6 @@
 # Student and casual work – Diákmunka, alkalmi munka · Slovakia – Szlovákia
 
-366 open jobs · 224 companies · Haszno Score 71/100
+367 open jobs · 225 companies · Haszno Score 71/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1067,6 +1067,12 @@ Haszno Score: **81**/100
 Haszno Score: **69**/100
 
 - [Barman/Čašník WildThing Karaoke Bar](https://haszno.com/hu/allasok/kulso/609111) – Zelená 8, Bratislava · **69**
+
+## ProAct People Slovensko, s.r.o. (1)
+
+Haszno Score: **84**/100
+
+- [Hľadáš si jednoduchú prácu na jednu až dve zmeny v sede a v čistom prostredí? Neváhajte nás kontaktovať!](https://haszno.com/hu/allasok/kulso/843608) – Nitra · **84**
 
 ## PROGREE s.r.o. (1)
 

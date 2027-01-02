@@ -1,11 +1,12 @@
 # Administration – Adminisztráció · Hungary – Magyarország
 
-318 open jobs · 233 companies · Haszno Score 76/100 · 🆕 13 new in 24 h
+319 open jobs · 233 companies · Haszno Score 76/100 · 🆕 13 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
 
+- [Pártfogó toborzó](https://haszno.com/hu/allasok/kulso/843571) – Mind-Diák Iskolaszövetkezet – Szeged · **84** · 🆕
 - [Irodavezető](https://haszno.com/hu/allasok/kulso/841175) – Mania Fitness Kft. – Mogyorod · **78** · 🆕
 - [HR toborzási gyakornok](https://haszno.com/hu/allasok/kulso/841259) – Furge Diak Iskolaszövetkezet – Budapest · **85** · 🆕
 - [HR gyakornok](https://haszno.com/hu/allasok/kulso/841260) – Furge Diak Iskolaszövetkezet – Budapest · **85** · 🆕
@@ -18,7 +19,6 @@
 - [Titkársági asszisztens](https://haszno.com/hu/allasok/kulso/832498) – Vakuum Hokezelo Kft. – Kincsesbanya · **78** · 🆕
 - [HR gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/841271) – Mind-Diák Iskolaszövetkezet – Miskolc · **85** · 🆕
 - [HR&amp;Admin specialista](https://haszno.com/hu/allasok/kulso/841311) – Modivo Hungary Kft. – Budapest · **83** · 🆕
-- [Külkereskedelmi asszisztens](https://haszno.com/hu/allasok/kulso/832657) – Bakony Ipari Keramia Kft. – Veszprém · **78** · 🆕
 
 ## Abz Innovation Kft. (1)
 
@@ -109,7 +109,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **78**/100
 
-- [Külkereskedelmi asszisztens](https://haszno.com/hu/allasok/kulso/832657) – Veszprém · **78** · 🆕
+- [Külkereskedelmi asszisztens](https://haszno.com/hu/allasok/kulso/832657) – Veszprém · **78**
 
 ## Balassagyarmati Tankerületi Központ (1)
 
@@ -890,10 +890,11 @@ Haszno Score: **68**/100
 
 - [Talent acquisition partner](https://haszno.com/hu/allasok/kulso/483563) – Hungary · remote · **68**
 
-## Mind-Diák Iskolaszövetkezet (40)
+## Mind-Diák Iskolaszövetkezet (41)
 
 Haszno Score: **81**/100
 
+- [Pártfogó toborzó](https://haszno.com/hu/allasok/kulso/843571) – Szeged · **84** · 🆕
 - [HR gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/841271) – Miskolc · **85** · 🆕
 - [HR gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/841263) – Hungary · **77** · 🆕
 - [HR gyakornok toborzási területen - diákmunka](https://haszno.com/hu/allasok/kulso/813724) – Miskolc · **85**
@@ -932,7 +933,7 @@ Haszno Score: **81**/100
 - [HR gyakornok](https://haszno.com/hu/allasok/kulso/559960) – Budapest VII. · **81**
 - [HR gyakornok](https://haszno.com/hu/allasok/kulso/559956) – Nyíregyháza · **75**
 - [HR gyakornok](https://haszno.com/hu/allasok/kulso/559950) – Miskolc · **79**
-- [Adminisztrációs gyakornok](https://haszno.com/hu/allasok/kulso/559937) – Budapest · **74**
+- [Adminisztrációs gyakornok](https://haszno.com/hu/allasok/kulso/559937) – Budapest · **69**
 - [Kárügyintéző gyakornok](https://haszno.com/hu/allasok/kulso/405084) – Budapest XIII. kerület · **83**
 
 ## Miskolc Megyei Jogú Város Polgármesteri Hivatala (1)

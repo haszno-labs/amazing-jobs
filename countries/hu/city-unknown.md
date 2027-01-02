@@ -312,7 +312,7 @@ Haszno Score: **66**/100
 
 Haszno Score: **70**/100
 
-- [Értékesítő Kelet-Magyarország](https://haszno.com/hu/allasok/kulso/832535) – Hungary · **70** · 🆕
+- [Értékesítő Kelet-Magyarország](https://haszno.com/hu/allasok/kulso/832535) – Hungary · **70**
 
 ## BookXchange (1)
 
@@ -438,7 +438,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **70**/100
 
-- [Felelős műszaki vezető (telekommunikációs terület)](https://haszno.com/hu/allasok/kulso/832629) – Hungary · **70** · 🆕
+- [Felelős műszaki vezető (telekommunikációs terület)](https://haszno.com/hu/allasok/kulso/832629) – Hungary · **70**
 
 ## Commsignia (1)
 
@@ -1691,8 +1691,8 @@ Haszno Score: **69**/100
 Haszno Score: **73**/100
 
 - [Élelmiszeripari előkészítő munkatárs](https://haszno.com/hu/allasok/kulso/832643) – Hungary · **77** · 🆕
-- [Méréstechnikus](https://haszno.com/hu/allasok/kulso/832569) – Hungary · **77** · 🆕
-- [Minőségbiztosítási mérnök](https://haszno.com/hu/allasok/kulso/832568) – Hungary · **77** · 🆕
+- [Méréstechnikus](https://haszno.com/hu/allasok/kulso/832569) – Hungary · **77**
+- [Minőségbiztosítási mérnök](https://haszno.com/hu/allasok/kulso/832568) – Hungary · **77**
 - [Sales Excellence munkatárs](https://haszno.com/hu/allasok/kulso/781722) – Hungary · **77**
 - [Minőségbiztosító gyógyszerész (Felelős személy)](https://haszno.com/hu/allasok/kulso/741103) – Hungary · **72**
 - [Szenior Karbantartó Technikus](https://haszno.com/hu/allasok/kulso/703668) – Hungary · **72**

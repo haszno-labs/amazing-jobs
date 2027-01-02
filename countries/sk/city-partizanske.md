@@ -1,6 +1,6 @@
 # Partizánske · Slovakia – Szlovákia
 
-15 open jobs · 10 companies · Haszno Score 72/100
+16 open jobs · 11 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -52,6 +52,12 @@ Haszno Score: **63**/100
 Haszno Score: **70**/100
 
 - [Predavač/ka v obchode s oblečením Partizánske - 50% úväzok](https://haszno.com/hu/allasok/kulso/633596) – Partizánske · **70**
+
+## Thermal+ INDUSTRY s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Hľadáme technológa kovovýroby pre stabilnú výrobnú spoločnosť](https://haszno.com/hu/allasok/kulso/843646) – Víťazná 181, Veľké Bielice, Partizánske · **79**
 
 ## Unilabs Slovensko, s. r. o. (1)
 

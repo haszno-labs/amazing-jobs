@@ -974,11 +974,11 @@ Haszno Score: **77**/100
 
 ## MOL Group (3)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Group Procurement Digital Delivery Lead Expert](https://haszno.com/hu/allasok/kulso/681789) – Budapest · **75**
 - [Project Buyer](https://haszno.com/hu/allasok/kulso/681788) – Budapest · **75**
-- [Fuvarlevél adminisztrátor gyakornok](https://haszno.com/hu/allasok/kulso/588466) – Budapest · **73**
+- [Fuvarlevél adminisztrátor gyakornok](https://haszno.com/hu/allasok/kulso/588466) – Budapest · **68**
 
 ## Momax (1)
 

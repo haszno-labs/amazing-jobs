@@ -1,6 +1,6 @@
 # Piešťany · Slovakia – Szlovákia
 
-99 open jobs · 44 companies · Haszno Score 72/100
+102 open jobs · 46 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -161,6 +161,12 @@ Haszno Score: **70**/100
 
 - [Práca v sklade s VZV – Piešťany – bonusy + doprava zdarma (p565)](https://haszno.com/hu/allasok/kulso/594508) – Piešťany · **70**
 
+## MERK REALITY a.s. (1)
+
+Haszno Score: **79**/100
+
+- [Recepčný / Recepčná – Hotel Park Piešťany](https://haszno.com/hu/allasok/kulso/843602) – Hotel Park \*\*\*+, Nábrežie Ivana Krasku 2, Piešťany · **79**
+
 ## MICHELL, s.r.o. (1)
 
 Haszno Score: **73**/100
@@ -294,6 +300,13 @@ Haszno Score: **66**/100
 - [Kalibračný technik / Kalibračná technička – nalaď svoju kariéru na správnu frekvenciu](https://haszno.com/hu/allasok/kulso/592829) – Krajinská, Piešťany · **60**
 - [Finančný/á riaditeľ/ka (CFO) – stratégia, čísla a rozhodnutia](https://haszno.com/hu/allasok/kulso/565004) – Krajinská, Piešťany · **69**
 - [Senior Recruiter / Senior Recruiterka – hľadáme talent na hľadanie talentov!](https://haszno.com/hu/allasok/kulso/555714) – Krajinská, Piešťany · **69**
+
+## Terasa PN, s.r.o. (2)
+
+Haszno Score: **82**/100
+
+- [Rozvozca Jedla pre Regal Burger Piešťany - Pridaj sa k super tímu!](https://haszno.com/hu/allasok/kulso/843648) – Nálepkova 1, Piešťany · **82**
+- [Čašník/čka pre Regal Burger Piešťany - Pridaj sa k super tímu!](https://haszno.com/hu/allasok/kulso/843647) – Nálepkova 1, Piešťany · **82**
 
 ## TOP GAME GROUP, s.r.o. (1)
 

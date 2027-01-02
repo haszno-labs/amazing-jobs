@@ -308,7 +308,7 @@
 
 - [Jelentésszolgálati gyakornok](https://haszno.com/hu/allasok/kulso/775642) – Mind-Diák Iskolaszövetkezet – Budapest V. · **82**
 - [Titkársági asszisztens](https://haszno.com/hu/allasok/kulso/579992) – Mind-Diák Iskolaszövetkezet – Budapest V. · **80**
-- [Piackutatási és ügyfélélmény gyakornok](https://haszno.com/hu/allasok/kulso/559938) – Mind-Diák Iskolaszövetkezet – Budapest V. · **72**
+- [Piackutatási és ügyfélélmény gyakornok](https://haszno.com/hu/allasok/kulso/559938) – Mind-Diák Iskolaszövetkezet – Budapest V. · **67**
 
 ## Budapest VI. (3)
 
@@ -361,7 +361,7 @@
 - [Product Strategy Intern](https://haszno.com/hu/allasok/kulso/565142) – Mind-Diák Iskolaszövetkezet – Budapest XIII. · **81**
 - [Data Analytics Intern](https://haszno.com/hu/allasok/kulso/564010) – Mind-Diák Iskolaszövetkezet – Budapest XIII. · **81**
 - [Adminisztrátor könyvelési területen](https://haszno.com/hu/allasok/kulso/564012) – Mind-Diák Iskolaszövetkezet – Budapest XIII. · **74**
-- [Üzemeltetési koordinátor gyakornok](https://haszno.com/hu/allasok/kulso/564011) – Mind-Diák Iskolaszövetkezet – Budapest XIII. · **72**
+- [Üzemeltetési koordinátor gyakornok](https://haszno.com/hu/allasok/kulso/564011) – Mind-Diák Iskolaszövetkezet – Budapest XIII. · **67**
 
 ## Budapest XIV. (4)
 
@@ -377,7 +377,7 @@
 ## Budapest XVIII. (2)
 
 - [Bútorbolti értékesítő](https://haszno.com/hu/allasok/kulso/632459) – Mind-Diák Iskolaszövetkezet – Budapest XVIII. · **78**
-- [Host/ Hostess](https://haszno.com/hu/allasok/kulso/564008) – Mind-Diák Iskolaszövetkezet – Budapest XVIII. · **72**
+- [Host/ Hostess](https://haszno.com/hu/allasok/kulso/564008) – Mind-Diák Iskolaszövetkezet – Budapest XVIII. · **67**
 
 ## Budapest XXII. (3)
 
@@ -838,7 +838,7 @@
 - [Hegesztő](https://haszno.com/hu/allasok/kulso/781609) – Innomechanika Kft. – Gyöngyös · **81**
 - [Üzletvezető - Gyöngyös, Budai Nagy Antal tér 10. (8 órás munkarend)](https://haszno.com/hu/allasok/kulso/761029) – Lidl – Gyöngyös · **84**
 - [Vevői kapcsolattartó/technológus](https://haszno.com/hu/allasok/kulso/741107) – Innomechanika Kft. – Gyöngyös · **76**
-- [Vízvezetékszerelő-karbantartó](https://haszno.com/hu/allasok/kulso/703552) – Mate Egyetemi Szolgáltató Nonprofit Kft. – Gyöngyös · **73**
+- [Vízvezetékszerelő-karbantartó](https://haszno.com/hu/allasok/kulso/703552) – Mate Egyetemi Szolgáltató Nonprofit Kft. – Gyöngyös · **71**
 - [Kútkezelőt keresünk](https://haszno.com/hu/allasok/kulso/687560) – Shell Hungary Kereskedelmi Zrt. – Gyöngyös · **83**
 - [Mikrovállalati tanácsadó - Gyöngyös](https://haszno.com/hu/allasok/kulso/660572) – Erste Bank Hungary Zrt. – Gyöngyös · **78**
 - [Bankfióki hitelezési tanácsadó - Gyöngyös](https://haszno.com/hu/allasok/kulso/660573) – Erste Bank Hungary Zrt. – Gyöngyös · **78**
@@ -998,7 +998,7 @@
 
 - [Szerviztechnikus](https://haszno.com/hu/allasok/kulso/832554) – Trenkwalder – Jaszarokszallas · **77** · 🆕
 - [SAP Key User](https://haszno.com/hu/allasok/kulso/832553) – Trenkwalder – Jaszarokszallas · **77** · 🆕
-- [Vevői kapcsolattartó](https://haszno.com/hu/allasok/kulso/832555) – Trenkwalder – Jaszarokszallas · **77** · 🆕
+- [Vevői kapcsolattartó](https://haszno.com/hu/allasok/kulso/832555) – Trenkwalder – Jaszarokszallas · **77**
 - [Csoportvezető](https://haszno.com/hu/allasok/kulso/794384) – Trenkwalder – Jaszarokszallas · **77**
 - [Villamos karbantartó](https://haszno.com/hu/allasok/kulso/794304) – Trenkwalder – Jaszarokszallas · **77**
 - [CNC forgácsoló](https://haszno.com/hu/allasok/kulso/703572) – Trenkwalder – Jaszarokszallas · **70**

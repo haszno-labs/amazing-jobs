@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/hu.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2027-01-02T06:11:23.708Z</updated>
+  <updated>2027-01-02T09:11:39.091Z</updated>
   <entry>
     <title>Csomagoló – Trenkwalder</title>
     <id>https://haszno.com/hu/allasok/kulso/841331</id>
@@ -271,6 +271,14 @@
     <summary>Budapest · Haszno Score 70/100</summary>
   </entry>
   <entry>
+    <title>Pártfogó toborzó – Mind-Diák Iskolaszövetkezet</title>
+    <id>https://haszno.com/hu/allasok/kulso/843571</id>
+    <link href="https://haszno.com/hu/allasok/kulso/843571"/>
+    <published>2027-01-02T00:00:00.000Z</published>
+    <updated>2027-01-02T00:00:00.000Z</updated>
+    <summary>Szeged · Haszno Score 84/100</summary>
+  </entry>
+  <entry>
     <title>Építőipari területi képviselő/ projektértékesítő (Dél-Magyarország) – Tegola Ungarese Kft.</title>
     <id>https://haszno.com/hu/allasok/kulso/841235</id>
     <link href="https://haszno.com/hu/allasok/kulso/841235"/>
@@ -397,13 +405,5 @@
     <published>2027-01-01T18:36:35.000Z</published>
     <updated>2027-01-01T18:36:35.000Z</updated>
     <summary>Nyíregyháza · Haszno Score 78/100</summary>
-  </entry>
-  <entry>
-    <title>Villanyszerelő (Péterfy terület) – Elmu Halozati Eloszto Kft.</title>
-    <id>https://haszno.com/hu/allasok/kulso/841339</id>
-    <link href="https://haszno.com/hu/allasok/kulso/841339"/>
-    <published>2027-01-01T18:10:07.000Z</published>
-    <updated>2027-01-01T18:10:07.000Z</updated>
-    <summary>Budapest · Haszno Score 83/100</summary>
   </entry>
 </feed>

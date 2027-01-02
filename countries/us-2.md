@@ -1,10 +1,10 @@
 # United States – Egyesült Államok
 
-10,956 open jobs · 7,791 companies · Haszno Score 71/100 · 🆕 569 new in 24 h
+10,956 open jobs · 7,791 companies · Haszno Score 71/100 · 🆕 544 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-[#–D](us.md) · **D–K** · [K–R](us-3.md) · [R–X](us-4.md) · [Y–Z](us-5.md)
+[#–D](us.md) · **D–K** · [K–R](us-3.md) · [R–Y](us-4.md) · [Y–Z](us-5.md)
 
 ## DecisionPoint Corporation (10)
 
@@ -205,7 +205,7 @@ Haszno Score: **74**/100
 
 - [Software Engineer II - Full-stack Developer with Anthropic Experience](https://haszno.com/hu/allasok/kulso/819915) – New York, NY · **80**
 - [Agentic AI Engineer, Senior - Anthropic/Claude](https://haszno.com/hu/allasok/kulso/819913) – Los Angeles, CA · **80**
-- [Cyber Manager\: Full Stack](https://haszno.com/hu/allasok/kulso/753167) – Austin, TX · **78**
+- [Cyber Manager\: Full Stack](https://haszno.com/hu/allasok/kulso/753167) – Austin, TX · **73**
 - [Agentic Delivery Software Engineer III](https://haszno.com/hu/allasok/kulso/740340) – San Francisco, CA · **71**
 - [Agentic Delivery Software Engineer III](https://haszno.com/hu/allasok/kulso/740337) – Seattle, WA · **71**
 - [Agentic Delivery Software Engineer III](https://haszno.com/hu/allasok/kulso/734651) – Austin, TX · **71**
@@ -2841,7 +2841,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **70**/100
 
-- [Sr. Sales Manager - Infrastructure](https://haszno.com/hu/allasok/kulso/827350) – United States · **70** · 🆕
+- [Sr. Sales Manager - Infrastructure](https://haszno.com/hu/allasok/kulso/827350) – United States · **70**
 
 ## Est UW Lanny P Marlenee Test Trust (1)
 
@@ -3123,7 +3123,7 @@ Haszno Score: **76**/100
 Haszno Score: **73**/100
 
 - [Investigator, Program Integrity](https://haszno.com/hu/allasok/kulso/827464) – United States · **73**
-- [Lead Clinical Reviewer, Nurse](https://haszno.com/hu/allasok/kulso/827337) – United States · **73** · 🆕
+- [Lead Clinical Reviewer, Nurse](https://haszno.com/hu/allasok/kulso/827337) – United States · **73**
 - [Manager, Software Engineering](https://haszno.com/hu/allasok/kulso/783676) – United States · **73**
 
 ## evrecruit.io (2)
@@ -5833,7 +5833,7 @@ Haszno Score: **67**/100
 
 Haszno Score: **70**/100
 
-- [Sr. Product Marketing Manager - Remote](https://haszno.com/hu/allasok/kulso/827340) – United States · **70** · 🆕
+- [Sr. Product Marketing Manager - Remote](https://haszno.com/hu/allasok/kulso/827340) – United States · **70**
 
 ## Gil King (1)
 
@@ -8761,7 +8761,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **70**/100
 
-- [Onboarding &amp; Implementation Specialist](https://haszno.com/hu/allasok/kulso/827352) – United States · **70** · 🆕
+- [Onboarding &amp; Implementation Specialist](https://haszno.com/hu/allasok/kulso/827352) – United States · **70**
 
 ## HJ Hammond Ranch Inc (1)
 
@@ -12626,3 +12626,9 @@ Haszno Score: **65**/100
 Haszno Score: **70**/100
 
 - [Farm worker](https://haszno.com/hu/allasok/kulso/703834) – Grafton, ND · **70**
+
+## Kameron Slominski (1)
+
+Haszno Score: **69**/100
+
+- [Agricultural Equipment Operators](https://haszno.com/hu/allasok/kulso/699426) – Minto, ND · **69**

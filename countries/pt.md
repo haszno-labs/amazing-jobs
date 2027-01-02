@@ -1,10 +1,10 @@
 # Portugal – Portugália
 
-79 open jobs · 49 companies · Haszno Score 73/100 · 🆕 9 new in 24 h
+79 open jobs · 49 companies · Haszno Score 73/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
 - [Senior Security Engineer - Cloud Security](https://haszno.com/hu/allasok/kulso/840653) – OutSystems – Portugal · **70** · 🆕
 - [Customer Success Engineer with Portuguese](https://haszno.com/hu/allasok/kulso/840657) – Infotree Global Solutions – Portugal · **73** · 🆕
@@ -14,7 +14,6 @@
 - [Senior Java Backend Engineer \| Remote](https://haszno.com/hu/allasok/kulso/831777) – Grupo Data – Portugal · **70** · 🆕
 - [Payroll Portugal, Senior Associate (with SAP)](https://haszno.com/hu/allasok/kulso/831807) – Strada – Portugal · **80** · 🆕
 - [Art Producer](https://haszno.com/hu/allasok/kulso/831819) – Pole To Win International – Portugal · **80** · 🆕
-- [Sales Development Representative – UK Market – Remote within Northern Portugal](https://haszno.com/hu/allasok/kulso/827375) – Ayming – Portugal · **70** · 🆕
 
 ## act digital (1)
 
@@ -41,7 +40,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **70**/100
 
-- [Sales Development Representative – UK Market – Remote within Northern Portugal](https://haszno.com/hu/allasok/kulso/827375) – Portugal · **70** · 🆕
+- [Sales Development Representative – UK Market – Remote within Northern Portugal](https://haszno.com/hu/allasok/kulso/827375) – Portugal · **70**
 
 ## Bain &amp; Company (1)
 

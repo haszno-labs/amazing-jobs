@@ -1,6 +1,6 @@
 # International, several countries or worldwide – Nemzetközi, több országban vagy világszerte
 
-4,937 open jobs · 1,577 companies · Haszno Score 73/100 · 🆕 25 new in 24 h
+4,936 open jobs · 1,576 companies · Haszno Score 73/100 · 🆕 21 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -172,7 +172,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **76**/100
 
-- [Business Development Manager - Europe](https://haszno.com/hu/allasok/kulso/826257) – remote · **76** · 🆕
+- [Business Development Manager - Europe](https://haszno.com/hu/allasok/kulso/826257) – remote · **76**
 
 ## NextAlpha (Nu Dawn) (1)
 
@@ -918,7 +918,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **81**/100
 
-- [In-House Creator](https://haszno.com/hu/allasok/kulso/826255) – remote · **85** · 🆕
+- [In-House Creator](https://haszno.com/hu/allasok/kulso/826255) – remote · **85**
 - [ML Engineer](https://haszno.com/hu/allasok/kulso/67247) – remote · **76**
 
 ## Pikzels (1)
@@ -1569,10 +1569,10 @@ Haszno Score: **75**/100
 
 ## Reddit (3)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
 - [Growth Manager (Contract)](https://haszno.com/hu/allasok/kulso/670055) – United Kingdom, United States · remote · **73**
-- [Trust &amp; Safety Policy - Senior User Rights Policy Senior Specialist (IE)](https://haszno.com/hu/allasok/kulso/632436) – Europe · remote · **80**
+- [Trust &amp; Safety Policy - Senior User Rights Policy Senior Specialist (IE)](https://haszno.com/hu/allasok/kulso/632436) – Europe · remote · **75**
 - [Community Manager – French Speaking (12-Month Contract)](https://haszno.com/hu/allasok/kulso/572737) – Ireland, United Kingdom · remote · **71**
 
 ## Reebelo (1)
@@ -2430,9 +2430,9 @@ Haszno Score: **80**/100
 
 ## SkyCell AG (1)
 
-Haszno Score: **84**/100
+Haszno Score: **79**/100
 
-- [Full Stack Software Engineer](https://haszno.com/hu/allasok/kulso/734664) – remote · **84**
+- [Full Stack Software Engineer](https://haszno.com/hu/allasok/kulso/734664) – remote · **79**
 
 ## SkyUp &amp;amp; JoinUp! (3)
 
@@ -2483,9 +2483,9 @@ Haszno Score: **73**/100
 
 ## SME Careers (6)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
-- [CBRN Specialist](https://haszno.com/hu/allasok/kulso/264922) – remote · **75**
+- [CBRN Specialist](https://haszno.com/hu/allasok/kulso/264922) – remote · **71**
 - [Ubuntu/Linux User for AI Data Training](https://haszno.com/hu/allasok/kulso/264915) – remote · **75**
 - [Chemical Safety Expert for AI Model Safety Audit](https://haszno.com/hu/allasok/kulso/264413) – remote · **71**
 - [Nuclear &amp; Radiological Safety Expert for AI Model Audit](https://haszno.com/hu/allasok/kulso/264405) – remote · **67**
@@ -2945,13 +2945,14 @@ Haszno Score: **81**/100
 - [Product Lead - Infrastructure](https://haszno.com/hu/allasok/kulso/516592) – remote · **70**
 - [Platform Engineer - Compute](https://haszno.com/hu/allasok/kulso/499925) – remote · **68**
 
-## Super Dispatch (3)
+## Super Dispatch (4)
 
 Haszno Score: **77**/100
 
+- [Senior Product Designer](https://haszno.com/hu/allasok/kulso/843552) – Europe · remote · **80**
 - [Senior Product Designer](https://haszno.com/hu/allasok/kulso/838717) – remote · **80** · 🆕
 - [Product Manager](https://haszno.com/hu/allasok/kulso/536624) – remote · **80**
-- [Product Manager](https://haszno.com/hu/allasok/kulso/535035) – Europe · remote · **72**
+- [Product Manager](https://haszno.com/hu/allasok/kulso/535035) – Europe · remote · **67**
 
 ## Superside (5)
 
@@ -3904,7 +3905,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **82**/100
 
-- [Part-time Remote ESL Teacher – Materials &amp; Students Provided](https://haszno.com/hu/allasok/kulso/826254) – remote · **82** · 🆕
+- [Part-time Remote ESL Teacher – Materials &amp; Students Provided](https://haszno.com/hu/allasok/kulso/826254) – remote · **82**
 
 ## TVM Transport &amp; Logistics s. r. o. (1)
 
@@ -4412,7 +4413,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **70**/100
 
-- [Website Tester (Freelance)](https://haszno.com/hu/allasok/kulso/826256) – remote · **70** · 🆕
+- [Website Tester (Freelance)](https://haszno.com/hu/allasok/kulso/826256) – remote · **70**
 
 ## VMRay (3)
 

@@ -1,10 +1,74 @@
 # Czechia – Csehország
 
-7,795 open jobs · 4,612 companies · Haszno Score 67/100
+7,805 open jobs · 4,612 companies · Haszno Score 67/100 · 🆕 10 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](cz.md) · [2](cz-2.md) · **3**
+
+## PROHYBRIDWELDING s.r.o. (1)
+
+Haszno Score: **60**/100
+
+- [strojírenský kovodělník/kovodělnice](https://haszno.com/hu/allasok/kulso/563485) – Dolní Benešov · **60**
+
+## Projekce Guňka s.r.o. (1)
+
+Haszno Score: **70**/100
+
+- [Inženýr/Inženýrka projektant/projektantka inženýrských děl](https://haszno.com/hu/allasok/kulso/564946) – Ostrava · **70**
+
+## Proks Plastic, s.r.o. (1)
+
+Haszno Score: **67**/100
+
+- [obslužný personál](https://haszno.com/hu/allasok/kulso/558748) – Obříství · **67**
+
+## Propagační podnik Hradec Králové s.r.o. (9)
+
+Haszno Score: **70**/100
+
+- [FAKTURANT / FAKTURANTKA - VYHRAZENO PRO OZP](https://haszno.com/hu/allasok/kulso/563496) – Hradec Králové · **68**
+- [Vedoucí seřizovač/ technik- pracovní pozice vhodná i pro OZP](https://haszno.com/hu/allasok/kulso/563465) – Hradec Králové · **71**
+- [PRACOVNÍK / PRACOVNICE MANIPULACE - VYHRAZENO PRO OZP](https://haszno.com/hu/allasok/kulso/563457) – Hradec Králové · **68**
+- [MISTR/ MISTROVÁ DÍLNY - VYHRAZENO PRO OZP](https://haszno.com/hu/allasok/kulso/562622) – Hradec Králové · **73**
+- [SEŘIZOVAČ / SEŘIZOVAČKA - VYHRAZENO PRO OZP](https://haszno.com/hu/allasok/kulso/562609) – Hradec Králové · **68**
+- [OBSLUHA BLISTROVACÍHO STROJE - VYHRAZENO PRO OZP](https://haszno.com/hu/allasok/kulso/562602) – Hradec Králové · **71**
+- [ASISTENT/ ASISTENTKA VEDENÍ FIRMY - VYHRAZENO PRO OZP](https://haszno.com/hu/allasok/kulso/562595) – Hradec Králové · **71**
+- [VÝSTUPNÍ KONTROLA / KOMPLETACE - vyhrazeno pro OZP](https://haszno.com/hu/allasok/kulso/562588) – Hradec Králové · **71**
+- [PRACOVNÍK/CE ZÁSOBOVÁNÍ - ŘIDIČ/KA - VYHRAZENO PRO OZP](https://haszno.com/hu/allasok/kulso/562578) – Hradec Králové · **68**
+
+## PRORESTA, s.r.o. (1)
+
+Haszno Score: **60**/100
+
+- [Automechanik - karosář M/Ž](https://haszno.com/hu/allasok/kulso/562338) – Příbram · **60**
+
+## PROROK SPORT, s.r.o. (1)
+
+Haszno Score: **70**/100
+
+- [Pracovník úklidu (m/ž)](https://haszno.com/hu/allasok/kulso/558601) – Dolní Bečva · **70**
+
+## ProSmile Clinic, s. r. o. (2)
+
+Haszno Score: **74**/100
+
+- [Dentální hygienistka](https://haszno.com/hu/allasok/kulso/615241) – Praha · **75**
+- [zubní instrumentář](https://haszno.com/hu/allasok/kulso/561143) – Praha · **72**
+
+## PROSTOR-design, s.r.o. (1)
+
+Haszno Score: **67**/100
+
+- [konstruktér plechových dílů](https://haszno.com/hu/allasok/kulso/558461) – Prachatice · **67**
+
+## protechnik consulting s. r. o. (2)
+
+Haszno Score: **70**/100
+
+- [Směnový mistr (m/ž)](https://haszno.com/hu/allasok/kulso/561644) – Moravská Třebová · **71**
+- [Obsluha automatických pil - dělení a příjem materiálu (m/ž)](https://haszno.com/hu/allasok/kulso/559240) – Moravská Třebová · **69**
 
 ## Protektia s.r.o. (10)
 
@@ -1032,9 +1096,9 @@ Haszno Score: **70**/100
 
 ## Roboauto s.r.o. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [Modern C++ Developer \| Brno](https://haszno.com/hu/allasok/kulso/545235) – Brno · **65**
+- [Modern C++ Developer \| Brno](https://haszno.com/hu/allasok/kulso/545235) – Brno · **60**
 
 ## RoboTwin (3)
 
@@ -2620,9 +2684,9 @@ Haszno Score: **63**/100
 
 ## Skupina Klik.cz (2)
 
-Haszno Score: **65**/100
+Haszno Score: **62**/100
 
-- [Product Owner – autopojištění &amp; klientský účet](https://haszno.com/hu/allasok/kulso/544889) – Praha · **60**
+- [Product Owner – autopojištění &amp; klientský účet](https://haszno.com/hu/allasok/kulso/544889) – Praha · **55**
 - [IT Support Specialist](https://haszno.com/hu/allasok/kulso/543518) – Praha · **69**
 
 ## SKY &amp; FACILITY s.r.o. (1)
@@ -2740,9 +2804,9 @@ Haszno Score: **67**/100
 
 ## Smart Arcs Ltd (1)
 
-Haszno Score: **67**/100
+Haszno Score: **62**/100
 
-- [Senior Java &amp; AWS Engineer - xPKI and xVault (Comcast support, remote)](https://haszno.com/hu/allasok/kulso/545231) – Czechia · remote · **67**
+- [Senior Java &amp; AWS Engineer - xPKI and xVault (Comcast support, remote)](https://haszno.com/hu/allasok/kulso/545231) – Czechia · remote · **62**
 
 ## SMART Career s.r.o. (1)
 
@@ -4198,9 +4262,9 @@ Haszno Score: **64**/100
 
 ## Studio Fontána spol. s r.o. (1)
 
-Haszno Score: **57**/100
+Haszno Score: **52**/100
 
-- [🎶 🎸🎤Office Manager/ka pro hudební IT firmu](https://haszno.com/hu/allasok/kulso/545236) – Praha · **57**
+- [🎶 🎸🎤Office Manager/ka pro hudební IT firmu](https://haszno.com/hu/allasok/kulso/545236) – Praha · **52**
 
 ## STV STAV s.r.o. (2)
 
@@ -4524,10 +4588,10 @@ Haszno Score: **67**/100
 
 ## T-Mobile Czech Republic a.s.; Slovak Telekom a.s. (7)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [Analytik/Analytička kybernetické bezpečnosti - SOC L1](https://haszno.com/hu/allasok/kulso/577482) – Praha · **82**
-- [Staň se specialistou/specialistkou Magenta Experience Centra v Brně!](https://haszno.com/hu/allasok/kulso/544890) – Brno · **70**
+- [Staň se specialistou/specialistkou Magenta Experience Centra v Brně!](https://haszno.com/hu/allasok/kulso/544890) – Brno · **65**
 - [Staň se specialistou prodeje a zákaznické péče v T-Mobile Jihlava ! (ž/m)](https://haszno.com/hu/allasok/kulso/543818) – Jihlava · **79**
 - [Specialista/Specialistka prodeje a zákaznické péče - T-Mobile Hradec Králové](https://haszno.com/hu/allasok/kulso/543802) – Hradec Králové · **79**
 - [Product manažer/manažerka pro kybernetickou bezpečnost - Managed Cyber Defence](https://haszno.com/hu/allasok/kulso/543293) – Praha · **81**
@@ -5048,9 +5112,9 @@ Haszno Score: **64**/100
 
 ## The Wild (1)
 
-Haszno Score: **59**/100
+Haszno Score: **54**/100
 
-- [Grafik](https://haszno.com/hu/allasok/kulso/544894) – Praha · **59**
+- [Grafik](https://haszno.com/hu/allasok/kulso/544894) – Praha · **54**
 
 ## THE3RS s.r.o. (1)
 
@@ -6095,9 +6159,9 @@ Haszno Score: **71**/100
 
 ## Unique People spółka z ograniczoną odpowiedzialnością (2)
 
-Haszno Score: **63**/100
+Haszno Score: **60**/100
 
-- [Specialista zákaznické podpory (CZ / SK)](https://haszno.com/hu/allasok/kulso/545232) – Praha · **60**
+- [Specialista zákaznické podpory (CZ / SK)](https://haszno.com/hu/allasok/kulso/545232) – Praha · **55**
 - [Operations Manager / Site Lead – buduj s námi novou pobočku CCIG \| \[Praha / Brno / Ostrava](https://haszno.com/hu/allasok/kulso/544123) – Praha · **65**
 
 ## UNIRON s.r.o. (2)
@@ -8765,9 +8829,9 @@ Haszno Score: **67**/100
 
 ## Zaletsi.cz, s.r.o. (1)
 
-Haszno Score: **65**/100
+Haszno Score: **60**/100
 
-- [Social media &amp; content specialist](https://haszno.com/hu/allasok/kulso/545241) – Praha · **65**
+- [Social media &amp; content specialist](https://haszno.com/hu/allasok/kulso/545241) – Praha · **60**
 
 ## Zamazal ml. &amp; spol., s.r.o. (1)
 

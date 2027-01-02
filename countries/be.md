@@ -1,11 +1,14 @@
 # Belgium
 
-240 open jobs · 38 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+245 open jobs · 38 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Product Owner for Engineering Solutions](https://haszno.com/hu/allasok/kulso/843743) – Elia Group – Belgia · **76** · 🆕
+- [O&amp;O Project Chemist Technisch EOM](https://haszno.com/hu/allasok/kulso/843832) – Umicore – Belgia · **76** · 🆕
+- [Entrepreneur salarié chez Spar](https://haszno.com/hu/allasok/kulso/843836) – Colruyt Group – Belgia · **76** · 🆕
 - [Sr. CRAI\_Belgium](https://haszno.com/hu/allasok/kulso/840646) – Syneos Health India Private Limited – Belgium · **88** · 🆕
 
 ## AB InBev (13)
@@ -72,10 +75,11 @@ Haszno Score: **71**/100
 - [Práca v TOP servisoch v Belgicku a Nemecku. Karosár, lakýrnik, mechanik. Ubytovanie zdarma](https://haszno.com/hu/allasok/kulso/554194) – Belgicko · **71**
 - [Práca v TOP servisoch v Belgicku a Nemecku. Karosár, lakýrnik, mechanik. Ubytovanie zdarma](https://haszno.com/hu/allasok/kulso/547306) – Belgicko · **71**
 
-## Colruyt Group (30)
+## Colruyt Group (31)
 
 Haszno Score: **71**/100
 
+- [Entrepreneur salarié chez Spar](https://haszno.com/hu/allasok/kulso/843836) – Belgia · **76** · 🆕
 - [Senior IT Project Manager Store Sales](https://haszno.com/hu/allasok/kulso/805759) – Belgia · **76**
 - [Digital Customer Journey Analyst](https://haszno.com/hu/allasok/kulso/805757) – Belgia · **76**
 - [Senior Scrum Master Store Sales](https://haszno.com/hu/allasok/kulso/805756) – Belgia · **76**
@@ -119,10 +123,11 @@ Haszno Score: **73**/100
 
 - [Key Account Manager - Northern Africa](https://haszno.com/hu/allasok/kulso/707546) – Belgium · **73**
 
-## Elia Group (16)
+## Elia Group (17)
 
 Haszno Score: **74**/100
 
+- [Product Owner for Engineering Solutions](https://haszno.com/hu/allasok/kulso/843743) – Belgia · **76** · 🆕
 - [Senior Project Engineer / Project Leader](https://haszno.com/hu/allasok/kulso/805760) – Belgia · **80**
 - [Technical Product Owner](https://haszno.com/hu/allasok/kulso/729607) – Belgia · **78**
 - [Product Manager - Customer and System Technical Compliance](https://haszno.com/hu/allasok/kulso/723829) – Belgia · **78**
@@ -191,10 +196,12 @@ Haszno Score: **75**/100
 - [Internship within Electromechanics](https://haszno.com/hu/allasok/kulso/608837) – Belgia · **73**
 - [Engineering Internship for Operations Dredging Solutions](https://haszno.com/hu/allasok/kulso/552607) – Belgia · **77**
 
-## Janssen Pharmaceutica (33)
+## Janssen Pharmaceutica (35)
 
 Haszno Score: **73**/100
 
+- [Senior Specialist, Quality Assurance Clinical Auditor](https://haszno.com/hu/allasok/kulso/843951) – Belgia · **78**
+- [Associate Manager Parenterals &amp; Liquids](https://haszno.com/hu/allasok/kulso/843950) – Belgia · **76**
 - [EMEA IBP RD&amp;S Lead](https://haszno.com/hu/allasok/kulso/827003) – Belgia · **78**
 - [IT Lead - Product Analyst - Legal](https://haszno.com/hu/allasok/kulso/827001) – Belgia · **78**
 - [Senior Director, Global Development Business Platforms](https://haszno.com/hu/allasok/kulso/826999) – Belgia · **78**
@@ -375,10 +382,11 @@ Haszno Score: **66**/100
 
 - [Warehouse](https://haszno.com/hu/allasok/kulso/560014) – Nazareth, 9810 Nazareth-De Pinte, Belgium · **66**
 
-## Umicore (26)
+## Umicore (27)
 
 Haszno Score: **72**/100
 
+- [O&amp;O Project Chemist Technisch EOM](https://haszno.com/hu/allasok/kulso/843832) – Belgia · **76** · 🆕
 - [Environment, Health and Safety Senior Director](https://haszno.com/hu/allasok/kulso/749094) – Belgia · **76**
 - [O&amp;O Project Chemist Tech&amp;Techn MW Proces](https://haszno.com/hu/allasok/kulso/747921) – Belgia · **76**
 - [Production Professional](https://haszno.com/hu/allasok/kulso/633437) – Belgia · **74**

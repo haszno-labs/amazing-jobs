@@ -1,10 +1,10 @@
 # Budapest · Hungary – Magyarország
 
-1,711 open jobs · 711 companies · Haszno Score 77/100 · 🆕 64 new in 24 h
+1,711 open jobs · 711 companies · Haszno Score 77/100 · 🆕 63 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (64)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (63)
 
 - [HoReCa Értékesítési Képviselő - Budapest](https://haszno.com/hu/allasok/kulso/841231) – Culligan Hungary Kft. – Budapest · **83** · 🆕
 - [Risk Engineer](https://haszno.com/hu/allasok/kulso/841188) – Uniqa Biztosito Zartkoruen Mukodo Reszvenytarsasag – Budapest · **83** · 🆕
@@ -46,7 +46,7 @@
 - [Operational Excellence Expert](https://haszno.com/hu/allasok/kulso/829787) – MOL Group – Budapest · **84** · 🆕
 - [Group Polyol Sales Operations Support Expert](https://haszno.com/hu/allasok/kulso/829786) – MOL Group – Budapest · **84** · 🆕
 - [Database Quality and Integration Tester](https://haszno.com/hu/allasok/kulso/841286) – Hydro Extrusion Hungary Kft. – Budapest · **83** · 🆕
-- … 24 more, marked 🆕 in the company list (all parts)
+- … 23 more, marked 🆕 in the company list (all parts)
 
 ## 4flow (1)
 
@@ -151,7 +151,7 @@ Haszno Score: **89**/100
 - [Szobalány / szobai takarító](https://haszno.com/hu/allasok/kulso/577470) – Budapest · **86**
 - [Szakács](https://haszno.com/hu/allasok/kulso/577468) – Budapest · **83**
 - [Mosogató (megváltozott munkaképességű)](https://haszno.com/hu/allasok/kulso/577467) – Budapest · **92**
-- [Recepciós munkatárs](https://haszno.com/hu/allasok/kulso/577466) – Budapest · **95**
+- [Recepciós munkatárs](https://haszno.com/hu/allasok/kulso/577466) – Budapest · **92**
 - [Cukrász részlegvezető](https://haszno.com/hu/allasok/kulso/577465) – Budapest · **84**
 - [Deputy Housekeeping Manager](https://haszno.com/hu/allasok/kulso/577464) – Budapest · **90**
 
@@ -3223,7 +3223,7 @@ Haszno Score: **83**/100
 - [HR gyakornok](https://haszno.com/hu/allasok/kulso/565133) – Budapest XII. kerület · **81**
 - [HR Advisor gyakornok](https://haszno.com/hu/allasok/kulso/564026) – Budapest · **70**
 - [Műszaki adminisztrátor](https://haszno.com/hu/allasok/kulso/562045) – Budapest · **81**
-- [Adminisztrációs gyakornok](https://haszno.com/hu/allasok/kulso/559937) – Budapest · **74**
+- [Adminisztrációs gyakornok](https://haszno.com/hu/allasok/kulso/559937) – Budapest · **69**
 - [German Speaking Real Estate &amp; Finance Intern](https://haszno.com/hu/allasok/kulso/559936) – Budapest · **77**
 - [Logisztikai adminisztrátor](https://haszno.com/hu/allasok/kulso/405090) – Budapest IX. kerület · **83**
 - [Data Analytics Intern](https://haszno.com/hu/allasok/kulso/405087) – Budapest XIII. kerület · **85**
@@ -3354,7 +3354,7 @@ Haszno Score: **77**/100
 - [Cash Management Szakértő](https://haszno.com/hu/allasok/kulso/660418) – Budapest · **77**
 - [Ventures Project Manager](https://haszno.com/hu/allasok/kulso/640593) – Budapest · **73**
 - [Kockázatkezelési gyakornok](https://haszno.com/hu/allasok/kulso/640590) – Budapest · **73**
-- [Fuvarlevél adminisztrátor gyakornok](https://haszno.com/hu/allasok/kulso/588466) – Budapest · **73**
+- [Fuvarlevél adminisztrátor gyakornok](https://haszno.com/hu/allasok/kulso/588466) – Budapest · **68**
 
 ## Mol Nyrt. (5)
 
@@ -3766,7 +3766,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **70**/100
 
-- [Posztdoktor-biológus](https://haszno.com/hu/allasok/kulso/841324) – Budapest · **70** · 🆕
+- [Posztdoktor-biológus](https://haszno.com/hu/allasok/kulso/841324) – Budapest · **70**
 
 ## Otp Bank Nyrt. (4)
 

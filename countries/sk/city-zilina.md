@@ -1,6 +1,6 @@
 # Žilina · Slovakia – Szlovákia
 
-276 open jobs · 169 companies · Haszno Score 72/100
+277 open jobs · 170 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -771,6 +771,12 @@ Haszno Score: **81**/100
 - [IT Podpora (M/Ž)](https://haszno.com/hu/allasok/kulso/549878) – Žilina · **81**
 - [IOS Developer (M/Ž)](https://haszno.com/hu/allasok/kulso/549875) – Žilina · **81**
 - [Dlhodobá brigáda pre študenta VŠ v banke na divízii IT a digitalizácie (M/Ž)](https://haszno.com/hu/allasok/kulso/549871) – Žilina · **81**
+
+## PROFI +, a.s. (1)
+
+Haszno Score: **79**/100
+
+- [Pridajte sa k nám ako Office referent/ka s možnosťou kariérneho rastu](https://haszno.com/hu/allasok/kulso/843607) – Žilina · **79**
 
 ## PROFIROL s.r.o. (1)
 

@@ -1,8 +1,12 @@
 # Construction – Építőipar · Slovakia – Szlovákia
 
-111 open jobs · 88 companies · Haszno Score 73/100
+112 open jobs · 88 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Advokát - Real Estate, M&amp;A &amp; Energy](https://haszno.com/hu/allasok/kulso/843593) – BDO, spol. s r. o. – Bratislava · **74** · 🆕
 
 ## A3 Soft s.r.o. (2)
 
@@ -83,11 +87,12 @@ Haszno Score: **68**/100
 
 - [Automechanik / Servisný technik](https://haszno.com/hu/allasok/kulso/567181) – Bratislava · **68**
 
-## BDO, spol. s r. o. (1)
+## BDO, spol. s r. o. (2)
 
-Haszno Score: **58**/100
+Haszno Score: **67**/100
 
-- [Advokát - Real Estate, M&amp;A &amp; Energy](https://haszno.com/hu/allasok/kulso/588282) – Bratislava · **58**
+- [Advokát - Real Estate, M&amp;A &amp; Energy](https://haszno.com/hu/allasok/kulso/843593) – Bratislava · **74** · 🆕
+- [Advokát - Real Estate, M&amp;A &amp; Energy](https://haszno.com/hu/allasok/kulso/588282) – Bratislava · **60**
 
 ## BENA-SERVIS, s.r.o. (1)
 

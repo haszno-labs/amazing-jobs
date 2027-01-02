@@ -1,12 +1,12 @@
 # United States – Egyesült Államok
 
-10,956 open jobs · 7,791 companies · Haszno Score 71/100 · 🆕 569 new in 24 h
+10,956 open jobs · 7,791 companies · Haszno Score 71/100 · 🆕 544 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-**#–D** · [D–K](us-2.md) · [K–R](us-3.md) · [R–X](us-4.md) · [Y–Z](us-5.md)
+**#–D** · [D–K](us-2.md) · [K–R](us-3.md) · [R–Y](us-4.md) · [Y–Z](us-5.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (569)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (544)
 
 - [Remote Certified Health Coach (1099)](https://haszno.com/hu/allasok/kulso/840470) – Berry Street – United States · **70** · 🆕
 - [People Business Partner](https://haszno.com/hu/allasok/kulso/840469) – Surge AI – United States · **73** · 🆕
@@ -48,7 +48,7 @@
 - [Loan Servicing Specialist - Remote](https://haszno.com/hu/allasok/kulso/840526) – Knock – United States · **70** · 🆕
 - [Flight Software Systems Engineer](https://haszno.com/hu/allasok/kulso/840530) – MORI Associates – United States · **70** · 🆕
 - [Marketing Operations Specialist](https://haszno.com/hu/allasok/kulso/840531) – Careerswift – United States · **78** · 🆕
-- … 529 more, marked 🆕 in the company list (all parts)
+- … 504 more, marked 🆕 in the company list (all parts)
 
 ## 1M LLC (1)
 
@@ -1821,7 +1821,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **55**/100
 
-- [Insurance Sales Producer $100k + Earning Potential](https://haszno.com/hu/allasok/kulso/827362) – United States · **55** · 🆕
+- [Insurance Sales Producer $100k + Earning Potential](https://haszno.com/hu/allasok/kulso/827362) – United States · **55**
 
 ## ALLSTATE APPLE EXCHANGE INC (1)
 
@@ -4222,8 +4222,8 @@ Haszno Score: **74**/100
 
 Haszno Score: **73**/100
 
-- [Senior Enterprise Sales](https://haszno.com/hu/allasok/kulso/827365) – United States · **73** · 🆕
-- [Senior Enterprise Sales, Strategic Accounts](https://haszno.com/hu/allasok/kulso/827364) – United States · **73** · 🆕
+- [Senior Enterprise Sales](https://haszno.com/hu/allasok/kulso/827365) – United States · **73**
+- [Senior Enterprise Sales, Strategic Accounts](https://haszno.com/hu/allasok/kulso/827364) – United States · **73**
 
 ## Beartail Farm (1)
 
@@ -4815,7 +4815,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **70**/100
 
-- [Remote Clinical Pharmacist Specialist - Neurology and Psychology](https://haszno.com/hu/allasok/kulso/827370) – United States · **70** · 🆕
+- [Remote Clinical Pharmacist Specialist - Neurology and Psychology](https://haszno.com/hu/allasok/kulso/827370) – United States · **70**
 
 ## BI-STATE LANDSCAPE SUPPLY (1)
 
@@ -5472,7 +5472,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **73**/100
 
-- [Clinical Pharmacist](https://haszno.com/hu/allasok/kulso/827336) – United States · **73** · 🆕
+- [Clinical Pharmacist](https://haszno.com/hu/allasok/kulso/827336) – United States · **73**
 - [Forward Deployed Engineer](https://haszno.com/hu/allasok/kulso/783783) – United States · **73**
 
 ## Blue Cross and Blue Shield of Vermont (1)
@@ -8411,7 +8411,7 @@ Haszno Score: **76**/100
 Haszno Score: **77**/100
 
 - [Senior Operations Analyst (Remote, US)](https://haszno.com/hu/allasok/kulso/836280) – United States · **77** · 🆕
-- [Staff Applied AI Scientist (Remote, US)](https://haszno.com/hu/allasok/kulso/827345) – United States · **77** · 🆕
+- [Staff Applied AI Scientist (Remote, US)](https://haszno.com/hu/allasok/kulso/827345) – United States · **77**
 - [Account Manager II - DB Sales (Remote, US)](https://haszno.com/hu/allasok/kulso/812962) – United States · **77**
 - [Senior Manager Sales- Inside (Remote, US)](https://haszno.com/hu/allasok/kulso/788480) – United States · **77**
 - [Lead Software Engineer - Public Sector (Remote, US)](https://haszno.com/hu/allasok/kulso/777831) – United States · **77**
@@ -10742,7 +10742,7 @@ Haszno Score: **61**/100
 
 Haszno Score: **70**/100
 
-- [Product Manager](https://haszno.com/hu/allasok/kulso/827368) – United States · **70** · 🆕
+- [Product Manager](https://haszno.com/hu/allasok/kulso/827368) – United States · **70**
 
 ## CoVar (1)
 

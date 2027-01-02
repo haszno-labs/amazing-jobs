@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/bg.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2027-01-02T07:11:41.806Z</updated>
+  <updated>2027-01-02T09:11:39.091Z</updated>
   <entry>
     <title>Software Engineer - Mobile iOS (Remote Eligible in Bulgaria) – Smartsheet</title>
     <id>https://haszno.com/hu/allasok/kulso/841999</id>
@@ -13,6 +13,14 @@
     <published>2027-01-02T01:55:24.000Z</published>
     <updated>2027-01-02T01:55:24.000Z</updated>
     <summary>remote · Haszno Score 80/100</summary>
+  </entry>
+  <entry>
+    <title>Служители на кантар за камиони – Еспол Секюрити Груп ООД</title>
+    <id>https://haszno.com/hu/allasok/kulso/843570</id>
+    <link href="https://haszno.com/hu/allasok/kulso/843570"/>
+    <published>2027-01-02T00:00:00.000Z</published>
+    <updated>2027-01-02T00:00:00.000Z</updated>
+    <summary>Търговище · Haszno Score 59/100</summary>
   </entry>
   <entry>
     <title>Principal Harness Engineer – FICO</title>
@@ -397,13 +405,5 @@
     <published>2026-12-29T00:00:00.000Z</published>
     <updated>2026-12-29T19:11:58.907Z</updated>
     <summary>Нова Загора · Haszno Score 62/100</summary>
-  </entry>
-  <entry>
-    <title>Продавач-консултант – Гео-Дим 2024 ООД</title>
-    <id>https://haszno.com/hu/allasok/kulso/779600</id>
-    <link href="https://haszno.com/hu/allasok/kulso/779600"/>
-    <published>2026-12-29T00:00:00.000Z</published>
-    <updated>2026-12-29T00:00:00.000Z</updated>
-    <summary>София · Haszno Score 59/100</summary>
   </entry>
 </feed>

@@ -1,10 +1,10 @@
 # India
 
-342 open jobs · 231 companies · Haszno Score 72/100 · 🆕 28 new in 24 h
+342 open jobs · 231 companies · Haszno Score 72/100 · 🆕 26 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (28)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (26)
 
 - [Contract Analyst II](https://haszno.com/hu/allasok/kulso/840468) – Fortrea – India · **80** · 🆕
 - [Audit Professionals\: Paid Review of Financial Controls](https://haszno.com/hu/allasok/kulso/840472) – Terac – India · **77** · 🆕
@@ -32,15 +32,13 @@
 - [Sales Operations Specialist](https://haszno.com/hu/allasok/kulso/831941) – HSP Group – India · **80** · 🆕
 - [Account Executive - Commercial Sales](https://haszno.com/hu/allasok/kulso/831942) – BrowserStack – India · **77** · 🆕
 - [Manager- Demand Generation](https://haszno.com/hu/allasok/kulso/827306) – BrowserStack – India · **77** · 🆕
-- [Strategic Account Executive\: New Delhi](https://haszno.com/hu/allasok/kulso/827367) – A10 Networks – India · **73** · 🆕
-- [Systems Engineer \: Mumbai](https://haszno.com/hu/allasok/kulso/827372) – A10 Networks – India · **73** · 🆕
 
 ## A10 Networks (2)
 
 Haszno Score: **73**/100
 
-- [Systems Engineer \: Mumbai](https://haszno.com/hu/allasok/kulso/827372) – India · **73** · 🆕
-- [Strategic Account Executive\: New Delhi](https://haszno.com/hu/allasok/kulso/827367) – India · **73** · 🆕
+- [Systems Engineer \: Mumbai](https://haszno.com/hu/allasok/kulso/827372) – India · **73**
+- [Strategic Account Executive\: New Delhi](https://haszno.com/hu/allasok/kulso/827367) – India · **73**
 
 ## Abbott (1)
 

@@ -1,6 +1,6 @@
 # Hospitality – Vendéglátás · Slovakia – Szlovákia
 
-135 open jobs · 85 companies · Haszno Score 73/100
+141 open jobs · 87 companies · Haszno Score 73/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -34,10 +34,12 @@ Haszno Score: **60**/100
 
 - [Receptionist (m/f)](https://haszno.com/hu/allasok/kulso/594822) – Jurkovičova Tepláreň, Bratislava · **60**
 
-## APLEND, s.r.o. (3)
+## APLEND, s.r.o. (5)
 
-Haszno Score: **82**/100
+Haszno Score: **84**/100
 
+- [Čašník/čašníčka, Hotel Ovruč](https://haszno.com/hu/allasok/kulso/843603) – Štrbské Pleso, Vysoké Tatry · **86**
+- [Hlavný čašník/čašníčka, Hotel Ovruč](https://haszno.com/hu/allasok/kulso/843600) – Štrbské Pleso, Vysoké Tatry · **86**
 - [Finančný manažér/ka pre hotelierstvo a gastronómiu](https://haszno.com/hu/allasok/kulso/805811) – Bratislava · **86**
 - [prevádzkový/á pracovník/čka, hotel v centre Košíc](https://haszno.com/hu/allasok/kulso/744321) – Košice · **84**
 - [Recepčný/á - Hotel Ovruč, Štrbské Pleso](https://haszno.com/hu/allasok/kulso/555477) – Vysoké Tatry · **77**
@@ -148,11 +150,12 @@ Haszno Score: **68**/100
 
 - [Recepčný/ Recepčná Hotel \*\*\* Strachan Family Jasná](https://haszno.com/hu/allasok/kulso/574683) – Demänovská Dolina 200, Demänovská Dolina · **68**
 
-## FLOREN, a.s. (1)
+## FLOREN, a.s. (2)
 
-Haszno Score: **65**/100
+Haszno Score: **78**/100
 
-- [Hlavný kuchár s ubytovaním - hotelová reštaurácia - hotel GOLFER\*\*\*](https://haszno.com/hu/allasok/kulso/609204) – Jula Horvátha 910/50, Kremnica · **65**
+- [Recepčný/Recepčná- denné smeny a bezplatné ubytovanie v hoteli GOLFER\*\*\* Kremnica](https://haszno.com/hu/allasok/kulso/843597) – Kremnica · **82**
+- [Hlavný kuchár s ubytovaním - hotelová reštaurácia - hotel GOLFER\*\*\*](https://haszno.com/hu/allasok/kulso/609204) – Jula Horvátha 910/50, Kremnica · **73**
 
 ## Gourmet Moments, s.r.o. (1)
 
@@ -349,6 +352,12 @@ Haszno Score: **61**/100
 
 - [Kuchár I Kuchárka pre legendárne Rio Restaurant &amp; Bar](https://haszno.com/hu/allasok/kulso/556182) – Bratislava · **61**
 
+## MERK REALITY a.s. (1)
+
+Haszno Score: **79**/100
+
+- [Recepčný / Recepčná – Hotel Park Piešťany](https://haszno.com/hu/allasok/kulso/843602) – Hotel Park \*\*\*+, Nábrežie Ivana Krasku 2, Piešťany · **79**
+
 ## Mikulášska chata s.r.o. (1)
 
 Haszno Score: **77**/100
@@ -501,6 +510,13 @@ Haszno Score: **79**/100
 Haszno Score: **72**/100
 
 - [Pomocná sila v kuchyni ž/m - Hotel DoubleTree By Hilton\*4](https://haszno.com/hu/allasok/kulso/588012) – Trnavská cesta, Bratislava · **72**
+
+## Terasa PN, s.r.o. (2)
+
+Haszno Score: **82**/100
+
+- [Rozvozca Jedla pre Regal Burger Piešťany - Pridaj sa k super tímu!](https://haszno.com/hu/allasok/kulso/843648) – Nálepkova 1, Piešťany · **82**
+- [Čašník/čka pre Regal Burger Piešťany - Pridaj sa k super tímu!](https://haszno.com/hu/allasok/kulso/843647) – Nálepkova 1, Piešťany · **82**
 
 ## TRINITY HOTELS, s.r.o. (5)
 

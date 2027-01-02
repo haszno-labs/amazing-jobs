@@ -1,6 +1,6 @@
 # Healthcare – Egészségügy · Slovakia – Szlovákia
 
-257 open jobs · 172 companies · Haszno Score 71/100
+258 open jobs · 173 companies · Haszno Score 71/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -375,6 +375,12 @@ Haszno Score: **80**/100
 Haszno Score: **60**/100
 
 - [Dentálna hygienička/hygienik](https://haszno.com/hu/allasok/kulso/594568) – Malacky · **60**
+
+## eurodent MEDIMA s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Zdravotná sestra zubnej ambulancie / Zubný asistent](https://haszno.com/hu/allasok/kulso/843605) – Martin · **77**
 
 ## Fakultná nemocnica Trnava (1)
 

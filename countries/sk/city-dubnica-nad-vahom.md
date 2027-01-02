@@ -248,10 +248,10 @@ Haszno Score: **72**/100
 
 ## SYNERGIE (2)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
 - [Lakovač v Dubnici nad Váhom s priemernou mzdou až 1450€ mesačne](https://haszno.com/hu/allasok/kulso/636629) – Dubnica nad Váhom · **76**
-- [Lakovač v Dubnici nad Váhom s priemernou mzdou 1450€ mesačne](https://haszno.com/hu/allasok/kulso/579172) – Dubnica nad Váhom · **68**
+- [Lakovač v Dubnici nad Váhom s priemernou mzdou 1450€ mesačne](https://haszno.com/hu/allasok/kulso/579172) – Dubnica nad Váhom · **63**
 
 ## Talent Solutions, s.r.o. (2)
 

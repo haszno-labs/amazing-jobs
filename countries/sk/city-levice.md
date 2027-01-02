@@ -1,8 +1,13 @@
 # Levice · Slovakia – Szlovákia
 
-98 open jobs · 39 companies · Haszno Score 74/100
+100 open jobs · 39 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+
+- [Poď pracovať ako Zoraďovač/ka do závodu v Leviciach - stabilná práca a mzda až do 1550€](https://haszno.com/hu/allasok/kulso/843585) – INDEX NOSLUŠ s.r.o. – Levice - priemyselný park, Levice · **84** · 🆕
+- [Hľadáme šikovných operátorov do závodu v Leviciach - nástup už od januára 2027!](https://haszno.com/hu/allasok/kulso/843584) – INDEX NOSLUŠ s.r.o. – Levice · **84** · 🆕
 
 ## „FÉNIX”, Zariadenie sociálnych služieb Levice (1)
 
@@ -128,10 +133,12 @@ Haszno Score: **60**/100
 - [Operátor/Operátorka výroby](https://haszno.com/hu/allasok/kulso/557759) – Levice · **61**
 - [Product and Technology Lead](https://haszno.com/hu/allasok/kulso/549868) – Levice · **61**
 
-## INDEX NOSLUŠ s.r.o. (4)
+## INDEX NOSLUŠ s.r.o. (6)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
+- [Poď pracovať ako Zoraďovač/ka do závodu v Leviciach - stabilná práca a mzda až do 1550€](https://haszno.com/hu/allasok/kulso/843585) – Levice - priemyselný park, Levice · **84** · 🆕
+- [Hľadáme šikovných operátorov do závodu v Leviciach - nástup už od januára 2027!](https://haszno.com/hu/allasok/kulso/843584) – Levice · **84** · 🆕
 - [Si technický typ? Poď pracovať ako Zoraďovač/ka do závodu v Leviciach!](https://haszno.com/hu/allasok/kulso/673027) – Levice - priemyselný park, Levice · **82**
 - [Začni nový rok s novou prácou \: Poď pracovať ako Linkový operátor v Leviciach!](https://haszno.com/hu/allasok/kulso/673026) – Levice · **82**
 - [Poď pracovať ako Zoraďovač/ka do závodu v Leviciach - stabilná práca a mzda až do 1550€](https://haszno.com/hu/allasok/kulso/575041) – Levice - priemyselný park, Levice · **74**

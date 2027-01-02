@@ -1,13 +1,16 @@
 # Žiar nad Hronom · Slovakia – Szlovákia
 
-38 open jobs · 19 companies · Haszno Score 76/100
+41 open jobs · 19 companies · Haszno Score 76/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## AGEL SK a.s. (11)
+## AGEL SK a.s. (14)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
+- [Hľadáme k sebe do tímu Lekára (m/ž) so špecializáciou aj bez nej v odbore Fyziatria a balneológia v Nemocnici AGEL Žiar nad Hronom a Banská Štiavnica](https://haszno.com/hu/allasok/kulso/843650) – Nemocnica AGEL Žiar nad Hronom, Sládkovičova, Žiar nad Hronom · **84**
+- [Hľadáme Zdravotníckeho záchranára (m/ž) na Urgentný príjem/triáž v Nemocnici AGEL Žiar nad Hronom](https://haszno.com/hu/allasok/kulso/843649) – Nemocnica AGEL Žiar nad Hronom, Sládkovičova, Žiar nad Hronom · **86**
+- [Ponúkame náborový príspevok 3000€ pre pozíciu Sestra m/ž na Urgentnom príjme v Nemocnici AGEL Žiar nad Hronom](https://haszno.com/hu/allasok/kulso/843598) – Nemocnica AGEL Žiar nad Hronom, Sládkovičova, Žiar nad Hronom · **84**
 - [Hľadáme zástup na pozíciu zdravotníckeho laboranta(m/ž) na HTO v Nemocnici AGEL Žiar nad Hronom](https://haszno.com/hu/allasok/kulso/594633) – Nemocnica AGEL Žiar nad Hronom, Sládkovičova, Žiar nad Hronom · **75**
 - [Hľadáme Lekára (m/ž) s 5000€ náborovým príspevkom na oddelenie neurológie aby sa pridal (m/ž) do Nemocnice AGEL Žiar nad Hronom](https://haszno.com/hu/allasok/kulso/588338) – Nemocnica AGEL Žiar nad Hronom, Sládkovičova, Žiar nad Hronom · **75**
 - [Hľadáme atestovaných lekárov (m/ž) s 5000€ náborovým príspevkom do Nemocnice AGEL Žiar nad Hronom](https://haszno.com/hu/allasok/kulso/588337) – Nemocnica AGEL Žiar nad Hronom, Sládkovičova, Žiar nad Hronom · **75**

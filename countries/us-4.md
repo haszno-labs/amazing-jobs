@@ -1,16 +1,10 @@
 # United States – Egyesült Államok
 
-10,956 open jobs · 7,791 companies · Haszno Score 71/100 · 🆕 569 new in 24 h
+10,956 open jobs · 7,791 companies · Haszno Score 71/100 · 🆕 544 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-[#–D](us.md) · [D–K](us-2.md) · [K–R](us-3.md) · **R–X** · [Y–Z](us-5.md)
-
-## Rancho 4 Hermanos, LLC. (1)
-
-Haszno Score: **67**/100
-
-- [Ranch Helper](https://haszno.com/hu/allasok/kulso/705489) – Payson, UT · **67**
+[#–D](us.md) · [D–K](us-2.md) · [K–R](us-3.md) · **R–Y** · [Y–Z](us-5.md)
 
 ## Rancho Bonita Farms, Inc. (1)
 
@@ -576,7 +570,7 @@ Haszno Score: **66**/100
 
 Haszno Score: **75**/100
 
-- [Payroll Compliance Analyst I](https://haszno.com/hu/allasok/kulso/827373) – United States · **75** · 🆕
+- [Payroll Compliance Analyst I](https://haszno.com/hu/allasok/kulso/827373) – United States · **75**
 - [Payroll Analyst II](https://haszno.com/hu/allasok/kulso/827321) – United States · **75** · 🆕
 
 ## Reserv (2)
@@ -603,13 +597,13 @@ Haszno Score: **63**/100
 
 Haszno Score: **78**/100
 
-- [Revenue Accounting Manager](https://haszno.com/hu/allasok/kulso/827369) – United States · **78** · 🆕
+- [Revenue Accounting Manager](https://haszno.com/hu/allasok/kulso/827369) – United States · **78**
 
 ## RESPEC (1)
 
 Haszno Score: **70**/100
 
-- [Geothermal Project Manager](https://haszno.com/hu/allasok/kulso/827342) – United States · **70** · 🆕
+- [Geothermal Project Manager](https://haszno.com/hu/allasok/kulso/827342) – United States · **70**
 
 ## Restaurant365 (2)
 
@@ -1018,7 +1012,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **70**/100
 
-- [Director of Partnerships, US Higher-Education Sales (US - Remote)](https://haszno.com/hu/allasok/kulso/827351) – United States · **70** · 🆕
+- [Director of Partnerships, US Higher-Education Sales (US - Remote)](https://haszno.com/hu/allasok/kulso/827351) – United States · **70**
 
 ## Rillet (4)
 
@@ -1083,7 +1077,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **79**/100
 
-- [Senior Customer Success Manager - Federal Civilian Agency](https://haszno.com/hu/allasok/kulso/827344) – United States · **77** · 🆕
+- [Senior Customer Success Manager - Federal Civilian Agency](https://haszno.com/hu/allasok/kulso/827344) – United States · **77**
 - [Principal Program Director, Veterans Affairs](https://haszno.com/hu/allasok/kulso/799917) – United States · remote · **82**
 - [Principal Technical Director, Veterans Affairs](https://haszno.com/hu/allasok/kulso/799914) – United States · remote · **82**
 - [Senior Security Engineer](https://haszno.com/hu/allasok/kulso/799912) – United States · remote · **78**
@@ -4664,7 +4658,7 @@ Haszno Score: **67**/100
 
 Haszno Score: **75**/100
 
-- [Corporate Accounts Market Director - High Tech](https://haszno.com/hu/allasok/kulso/827374) – United States · **75** · 🆕
+- [Corporate Accounts Market Director - High Tech](https://haszno.com/hu/allasok/kulso/827374) – United States · **75**
 
 ## Soleo Health (3)
 
@@ -8113,7 +8107,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **70**/100
 
-- [Cloud Security Engineer/Architect](https://haszno.com/hu/allasok/kulso/827347) – United States · **70** · 🆕
+- [Cloud Security Engineer/Architect](https://haszno.com/hu/allasok/kulso/827347) – United States · **70**
 
 ## Tight Line Construction, LLC (1)
 
@@ -9768,7 +9762,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **70**/100
 
-- [Solutions Engineer](https://haszno.com/hu/allasok/kulso/827341) – United States · **70** · 🆕
+- [Solutions Engineer](https://haszno.com/hu/allasok/kulso/827341) – United States · **70**
 
 ## Unity Church Hill Nursery, LLC (1)
 
@@ -12065,7 +12059,7 @@ Haszno Score: **78**/100
 - [Founding Product Engineer](https://haszno.com/hu/allasok/kulso/840576) – United States · **80** · 🆕
 - [Member of Technical Staff, Product Engineering](https://haszno.com/hu/allasok/kulso/840521) – United States · **80** · 🆕
 - [Director, Data &amp; AI Product Management](https://haszno.com/hu/allasok/kulso/831906) – United States · **80** · 🆕
-- [GTM Leader, Manufacturing](https://haszno.com/hu/allasok/kulso/827339) – United States · **80** · 🆕
+- [GTM Leader, Manufacturing](https://haszno.com/hu/allasok/kulso/827339) – United States · **80**
 - [Founding Designer](https://haszno.com/hu/allasok/kulso/817633) – United States · **80**
 - [Senior Backend Engineer](https://haszno.com/hu/allasok/kulso/813024) – United States · **80**
 - [Research Crawling Engineer](https://haszno.com/hu/allasok/kulso/813020) – United States · **80**
@@ -12656,3 +12650,9 @@ Haszno Score: **73**/100
 Haszno Score: **70**/100
 
 - [SVP, Revenue Operations](https://haszno.com/hu/allasok/kulso/827407) – United States · **70**
+
+## Yancey Farms Partners (1)
+
+Haszno Score: **66**/100
+
+- [Ag Equipment Operator](https://haszno.com/hu/allasok/kulso/701288) – Collierville, TN · **66**

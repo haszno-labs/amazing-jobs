@@ -1,11 +1,20 @@
 # Luxembourg – Luxemburg
 
-168 open jobs · 17 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
+177 open jobs · 17 companies · Haszno Score 75/100 · 🆕 13 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
 
+- [Coordinateur Maintenance Bâtiment](https://haszno.com/hu/allasok/kulso/843834) – Post Luxembourg – Luxemburg · **76** · 🆕
+- [Demand Planning Specialist - French Islands (12 months…](https://haszno.com/hu/allasok/kulso/843837) – Ferrero International S.A. – Luxemburg · **80** · 🆕
+- [Procurement Controlling Specialist](https://haszno.com/hu/allasok/kulso/843846) – Ferrero International S.A. – Luxemburg · **78** · 🆕
+- [Executive Assistant (12 months fixed-term contract)](https://haszno.com/hu/allasok/kulso/843847) – Ferrero International S.A. – Luxemburg · **80** · 🆕
+- [FSQ System Processes Specialist](https://haszno.com/hu/allasok/kulso/843877) – Ferrero International S.A. – Luxemburg · **80** · 🆕
+- [Fractional CFO](https://haszno.com/hu/allasok/kulso/843879) – RMT Labs – Luxemburg · remote · **76** · 🆕
+- [INTERNSHIP Finance\: Packaging Controlling (Starting from…](https://haszno.com/hu/allasok/kulso/843882) – Ferrero International S.A. – Luxemburg · **80** · 🆕
+- [INTERNSHIP Cocoa &amp; Chocolates Materials Management…](https://haszno.com/hu/allasok/kulso/843888) – Ferrero International S.A. – Luxemburg · **78** · 🆕
+- [Investment Controller (12 months fixed-term contract)](https://haszno.com/hu/allasok/kulso/843892) – Ferrero International S.A. – Luxemburg · **78** · 🆕
 - [INTERNSHIP Finance\: Analysis &amp; Planning (Starting from…](https://haszno.com/hu/allasok/kulso/834861) – Ferrero International S.A. – Luxemburg · **78** · 🆕
 - [INTERNSHIP Project Coordination &amp; Supplier Risk Management…](https://haszno.com/hu/allasok/kulso/834862) – Ferrero International S.A. – Luxemburg · **78** · 🆕
 - [Transfer Pricing Specialist](https://haszno.com/hu/allasok/kulso/834863) – Ferrero International S.A. – Luxemburg · **78** · 🆕
@@ -106,10 +115,17 @@ Haszno Score: **78**/100
 - [Senior Account Executive](https://haszno.com/hu/allasok/kulso/662725) – Luxemburg · **78**
 - [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/662724) – Luxemburg · **78**
 
-## Ferrero International S.A. (39)
+## Ferrero International S.A. (46)
 
 Haszno Score: **75**/100
 
+- [Investment Controller (12 months fixed-term contract)](https://haszno.com/hu/allasok/kulso/843892) – Luxemburg · **78** · 🆕
+- [INTERNSHIP Cocoa &amp; Chocolates Materials Management…](https://haszno.com/hu/allasok/kulso/843888) – Luxemburg · **78** · 🆕
+- [INTERNSHIP Finance\: Packaging Controlling (Starting from…](https://haszno.com/hu/allasok/kulso/843882) – Luxemburg · **80** · 🆕
+- [FSQ System Processes Specialist](https://haszno.com/hu/allasok/kulso/843877) – Luxemburg · **80** · 🆕
+- [Executive Assistant (12 months fixed-term contract)](https://haszno.com/hu/allasok/kulso/843847) – Luxemburg · **80** · 🆕
+- [Procurement Controlling Specialist](https://haszno.com/hu/allasok/kulso/843846) – Luxemburg · **78** · 🆕
+- [Demand Planning Specialist - French Islands (12 months…](https://haszno.com/hu/allasok/kulso/843837) – Luxemburg · **80** · 🆕
 - [Region Africa &amp; Levante Controller (12 months fixed-term…](https://haszno.com/hu/allasok/kulso/834864) – Luxemburg · **78** · 🆕
 - [Transfer Pricing Specialist](https://haszno.com/hu/allasok/kulso/834863) – Luxemburg · **78** · 🆕
 - [INTERNSHIP Project Coordination &amp; Supplier Risk Management…](https://haszno.com/hu/allasok/kulso/834862) – Luxemburg · **78** · 🆕
@@ -129,7 +145,7 @@ Haszno Score: **75**/100
 - [Industrial Controller (12 months Fixed-Term Contract)](https://haszno.com/hu/allasok/kulso/611156) – Luxemburg · **76**
 - [Customer Service Specialist (12 months fixed term contract)](https://haszno.com/hu/allasok/kulso/611143) – Luxemburg · **78**
 - [Executive Assistant](https://haszno.com/hu/allasok/kulso/557825) – Luxemburg · **77**
-- [Supply Management Analyst (12 months fixed term contract)](https://haszno.com/hu/allasok/kulso/557824) – Luxemburg · **68**
+- [Supply Management Analyst (12 months fixed term contract)](https://haszno.com/hu/allasok/kulso/557824) – Luxemburg · **63**
 - [INTERNSHIP Agri Competence Center (Starting from March)](https://haszno.com/hu/allasok/kulso/557822) – Luxemburg · **73**
 - [Procurement Controlling &amp; Reporting Manager](https://haszno.com/hu/allasok/kulso/557072) – Luxemburg · **75**
 - [IT Project Manager](https://haszno.com/hu/allasok/kulso/556967) – Luxemburg · **75**
@@ -170,10 +186,11 @@ Haszno Score: **68**/100
 
 - [Business Analyst](https://haszno.com/hu/allasok/kulso/697304) – Luxembourg · **68**
 
-## Post Luxembourg (5)
+## Post Luxembourg (6)
 
-Haszno Score: **71**/100
+Haszno Score: **72**/100
 
+- [Coordinateur Maintenance Bâtiment](https://haszno.com/hu/allasok/kulso/843834) – Luxemburg · **76** · 🆕
 - [Stagiaire - Energy Monitoring et Performance énergétique…](https://haszno.com/hu/allasok/kulso/670662) – Luxemburg · **74**
 - [Personal Data Protection Specialist](https://haszno.com/hu/allasok/kulso/610968) – Luxemburg · **74**
 - [DevOps - Network &amp; Voice](https://haszno.com/hu/allasok/kulso/557587) – Luxemburg · **66**
@@ -188,10 +205,11 @@ Haszno Score: **73**/100
 - [Head Of Advanced Robotics](https://haszno.com/hu/allasok/kulso/670695) – Luxemburg · **74**
 - [Senior Robotics &amp; Software Engineer](https://haszno.com/hu/allasok/kulso/552601) – Luxemburg · **71**
 
-## RMT Labs (25)
+## RMT Labs (26)
 
 Haszno Score: **73**/100
 
+- [Fractional CFO](https://haszno.com/hu/allasok/kulso/843879) – Luxemburg · remote · **76** · 🆕
 - [Fractional Chief AI Officer](https://haszno.com/hu/allasok/kulso/820603) – Luxemburg · remote · **76**
 - [Fractional COO](https://haszno.com/hu/allasok/kulso/820598) – Luxemburg · remote · **76**
 - [Fractional Financial Controller](https://haszno.com/hu/allasok/kulso/617543) – Luxemburg · remote · **73**

@@ -1,10 +1,10 @@
 # Manufacturing – Gyártás · Hungary – Magyarország
 
-313 open jobs · 183 companies · Haszno Score 77/100 · 🆕 28 new in 24 h
+313 open jobs · 183 companies · Haszno Score 77/100 · 🆕 27 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (28)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (27)
 
 - [Csomagoló](https://haszno.com/hu/allasok/kulso/841331) – Trenkwalder – Hungary · **69** · 🆕
 - [Termelési technikus (FAM)](https://haszno.com/hu/allasok/kulso/841244) – Contemporary Amperex Technology Hungary Kft. Cath – Debrecen · **88** · 🆕
@@ -33,7 +33,6 @@
 - [Autófényező](https://haszno.com/hu/allasok/kulso/832566) – Motor Classic Zrt. – Tatabánya · **78** · 🆕
 - [Szereldei folyamatmérnök](https://haszno.com/hu/allasok/kulso/832618) – Trenkwalder – Mateszalka · **77** · 🆕
 - [Mintavevő (minőségellenőr)](https://haszno.com/hu/allasok/kulso/832627) – Mertcontrol Metric Kft. – Hungary · **70** · 🆕
-- [Minőségbiztosítási mérnök](https://haszno.com/hu/allasok/kulso/832568) – Profession Services – Hungary · **77** · 🆕
 
 ## ABACUS MEDICINE (1)
 
@@ -926,7 +925,7 @@ Haszno Score: **73**/100
 Haszno Score: **75**/100
 
 - [Élelmiszeripari előkészítő munkatárs](https://haszno.com/hu/allasok/kulso/832643) – Hungary · **77** · 🆕
-- [Minőségbiztosítási mérnök](https://haszno.com/hu/allasok/kulso/832568) – Hungary · **77** · 🆕
+- [Minőségbiztosítási mérnök](https://haszno.com/hu/allasok/kulso/832568) – Hungary · **77**
 - [Gépkezelő operátor - Vas megye, keleti régió](https://haszno.com/hu/allasok/kulso/703666) – Hungary · **72**
 - [Beszállítói minőségbiztosítási mérnök](https://haszno.com/hu/allasok/kulso/491046) – Hungary · **72**
 

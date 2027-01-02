@@ -1,11 +1,15 @@
 # Management – Menedzsment · Slovakia – Szlovákia
 
-1,086 open jobs · 551 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+1,091 open jobs · 552 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [Podpora projektového tímu ČSOB (M/Ž)](https://haszno.com/hu/allasok/kulso/843595) – ČSOB Finančná skupina – Bratislava · **76** · 🆕
+- [Process and Quality Manager with German](https://haszno.com/hu/allasok/kulso/843588) – Deutsche Telekom Services Europe Slovakia s.r.o. – Košice · **88** · 🆕
+- [Process and Quality Manager with German](https://haszno.com/hu/allasok/kulso/843587) – Deutsche Telekom Services Europe Slovakia s.r.o. – Bratislava · **88** · 🆕
+- [Team Lead and Domain Expert for Credit &amp; Collection](https://haszno.com/hu/allasok/kulso/843586) – Deutsche Telekom Services Europe Slovakia s.r.o. – Košice · **86** · 🆕
 - [ELT Consultant](https://haszno.com/hu/allasok/kulso/830973) – Macmillan Education – Bratislava · remote · **73** · 🆕
 
 ## + AN CARGO s.r.o. (1)
@@ -732,10 +736,11 @@ Haszno Score: **79**/100
 
 - [Líder / Líderka výroby](https://haszno.com/hu/allasok/kulso/553744) – Oravská Lesná · **79**
 
-## ČSOB Finančná skupina (11)
+## ČSOB Finančná skupina (12)
 
-Haszno Score: **73**/100
+Haszno Score: **74**/100
 
+- [Podpora projektového tímu ČSOB (M/Ž)](https://haszno.com/hu/allasok/kulso/843595) – Bratislava · **76** · 🆕
 - [Podpora projektového tímu ČSOB (M/Ž)](https://haszno.com/hu/allasok/kulso/820511) – Bratislava · **76**
 - [Business architekt pre ČSOB (M/Ž)](https://haszno.com/hu/allasok/kulso/749092) – Bratislava · **76**
 - [Property Manager \| Komerčné nehnuteľnosti pre PB Servis (M/Ž)](https://haszno.com/hu/allasok/kulso/723777) – Bratislava · **76**
@@ -836,10 +841,13 @@ Haszno Score: **77**/100
 
 - [AI špecialista / špecialistka](https://haszno.com/hu/allasok/kulso/556570) – Nová Polianka, Vysoké Tatry · **77**
 
-## Deutsche Telekom Services Europe Slovakia s.r.o. (6)
+## Deutsche Telekom Services Europe Slovakia s.r.o. (9)
 
-Haszno Score: **81**/100
+Haszno Score: **83**/100
 
+- [Process and Quality Manager with German](https://haszno.com/hu/allasok/kulso/843588) – Košice · **88** · 🆕
+- [Process and Quality Manager with German](https://haszno.com/hu/allasok/kulso/843587) – Bratislava · **88** · 🆕
+- [Team Lead and Domain Expert for Credit &amp; Collection](https://haszno.com/hu/allasok/kulso/843586) – Košice · **86** · 🆕
 - [Process and Quality Manager for Lean Presentment](https://haszno.com/hu/allasok/kulso/809000) – Košice · **86**
 - [Process and Quality Manager with German](https://haszno.com/hu/allasok/kulso/545602) – Bratislava · **79**
 - [Process and Quality Manager with German](https://haszno.com/hu/allasok/kulso/545601) – Košice · **79**
@@ -3623,6 +3631,12 @@ Haszno Score: **77**/100
 Haszno Score: **77**/100
 
 - [Quality System &amp; Assurance Supervisor](https://haszno.com/hu/allasok/kulso/591697) – Veľké Kosihy · **77**
+
+## Vinárstvo Jurovčík (1)
+
+Haszno Score: **69**/100
+
+- [Event Manager](https://haszno.com/hu/allasok/kulso/843601) – Lošonec 1000, Lošonec · **69**
 
 ## VIPO a. s. (2)
 

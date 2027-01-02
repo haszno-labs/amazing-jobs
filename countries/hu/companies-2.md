@@ -6,6 +6,12 @@ All jobs by company – Minden állás cégek szerint · Hungary – Magyarorsz�
 
 [#–N](companies.md) · **N–Z**
 
+## Nitrogenmuvek Zrt. (1)
+
+Haszno Score: **75**/100
+
+- [Műszaki beszerzési vezető](https://haszno.com/hu/allasok/kulso/341250) – Petfurdo · **75**
+
 ## Nke Campus Xxi Nonprofit Kft. (1)
 
 Haszno Score: **78**/100
@@ -369,7 +375,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **70**/100
 
-- [Posztdoktor-biológus](https://haszno.com/hu/allasok/kulso/841324) – Budapest · **70** · 🆕
+- [Posztdoktor-biológus](https://haszno.com/hu/allasok/kulso/841324) – Budapest · **70**
 
 ## Orszagos Rendor Fokapitanysag (1)
 
@@ -1030,8 +1036,8 @@ Haszno Score: **78**/100
 Haszno Score: **73**/100
 
 - [Élelmiszeripari előkészítő munkatárs](https://haszno.com/hu/allasok/kulso/832643) – Hungary · **77** · 🆕
-- [Méréstechnikus](https://haszno.com/hu/allasok/kulso/832569) – Hungary · **77** · 🆕
-- [Minőségbiztosítási mérnök](https://haszno.com/hu/allasok/kulso/832568) – Hungary · **77** · 🆕
+- [Méréstechnikus](https://haszno.com/hu/allasok/kulso/832569) – Hungary · **77**
+- [Minőségbiztosítási mérnök](https://haszno.com/hu/allasok/kulso/832568) – Hungary · **77**
 - [Sales Excellence munkatárs](https://haszno.com/hu/allasok/kulso/781722) – Hungary · **77**
 - [Minőségbiztosító gyógyszerész (Felelős személy)](https://haszno.com/hu/allasok/kulso/741103) – Hungary · **72**
 - [Szenior Karbantartó Technikus](https://haszno.com/hu/allasok/kulso/703668) – Hungary · **72**
@@ -3266,7 +3272,7 @@ Haszno Score: **71**/100
 - [Product Development Engineer](https://haszno.com/hu/allasok/kulso/832573) – Balassagyarmat · **77** · 🆕
 - [Hr Manager](https://haszno.com/hu/allasok/kulso/832572) – Rétság · **77** · 🆕
 - [Főkönyvelő helyettes](https://haszno.com/hu/allasok/kulso/832571) – Rétság · **77** · 🆕
-- [Vevői kapcsolattartó](https://haszno.com/hu/allasok/kulso/832555) – Jaszarokszallas · **77** · 🆕
+- [Vevői kapcsolattartó](https://haszno.com/hu/allasok/kulso/832555) – Jaszarokszallas · **77**
 - [Szerviztechnikus](https://haszno.com/hu/allasok/kulso/832554) – Jaszarokszallas · **77** · 🆕
 - [SAP Key User](https://haszno.com/hu/allasok/kulso/832553) – Jaszarokszallas · **77** · 🆕
 - [Minőségügyi mérnök](https://haszno.com/hu/allasok/kulso/832549) – Szolnok · **77** · 🆕

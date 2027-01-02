@@ -1,6 +1,6 @@
 # Komárno · Slovakia – Szlovákia
 
-43 open jobs · 32 companies · Haszno Score 74/100
+44 open jobs · 33 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -39,6 +39,12 @@ Haszno Score: **77**/100
 Haszno Score: **82**/100
 
 - [Špecialista oddelenia (ž/m) - Komárno](https://haszno.com/hu/allasok/kulso/640585) – Komárno · **82**
+
+## CITY TAXI s.r.o. (1)
+
+Haszno Score: **75**/100
+
+- [Vodič taxislužby](https://haszno.com/hu/allasok/kulso/843606) – Komárno · **75**
 
 ## CONFED SLOVAKIA s.r.o. (2)
 

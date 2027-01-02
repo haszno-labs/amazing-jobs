@@ -1,12 +1,20 @@
 # France – Franciaország
 
-741 open jobs · 77 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
+749 open jobs · 77 companies · Haszno Score 75/100 · 🆕 10 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
 - [Principal Sales Engineer - France](https://haszno.com/hu/allasok/kulso/841996) – Zscaler – France · remote · **83** · 🆕
+- [Manager &amp; Conseil en Cybersécurité F/H](https://haszno.com/hu/allasok/kulso/843747) – Orange S.A. France – Franta · **76** · 🆕
+- [Business Manager Digital Data &amp; IA F/H](https://haszno.com/hu/allasok/kulso/843828) – Orange S.A. France – Franta · **76** · 🆕
+- [Senior Analytics Engineer F/H](https://haszno.com/hu/allasok/kulso/843833) – Orange S.A. France – Franta · **76** · 🆕
+- [Architect PHP/Symfony F/H](https://haszno.com/hu/allasok/kulso/843835) – Orange S.A. France – Franta · **76** · 🆕
+- [Ingénieur commercial Connectivité/Workplace F/H](https://haszno.com/hu/allasok/kulso/843838) – Orange S.A. France – Franta · **76** · 🆕
+- [Ingénieur IA générative (LLM) Junior (H/F)](https://haszno.com/hu/allasok/kulso/843844) – RMT Labs – Franta · **78** · 🆕
+- [Consultant confirmé F/H](https://haszno.com/hu/allasok/kulso/843887) – Orange S.A. France – Franta · **76** · 🆕
+- [STAGE JUILLET 2027 - CHEF DE PRODUIT MARKETING…](https://haszno.com/hu/allasok/kulso/843899) – LVMH Moët Hennessy Louis Vuitton SE – Franta · **86** · 🆕
 - [Business Development Manager Networks](https://haszno.com/hu/allasok/kulso/836379) – Topcon Positioning Systems – France · **75** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
@@ -163,9 +171,9 @@ Haszno Score: **73**/100
 
 ## Doctolib (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Senior AI Engineer (x/f/m)](https://haszno.com/hu/allasok/kulso/753162) – Nantes, Pays de la Loire, France · remote · **80**
+- [Senior AI Engineer (x/f/m)](https://haszno.com/hu/allasok/kulso/753162) – Nantes, Pays de la Loire, France · remote · **75**
 
 ## DSM (1)
 
@@ -315,10 +323,11 @@ Haszno Score: **68**/100
 - [TEST Automatisation](https://haszno.com/hu/allasok/kulso/662141) – France · **68**
 - [Agent commercial en immobilier - H/F](https://haszno.com/hu/allasok/kulso/662103) – France · **68**
 
-## LVMH Moët Hennessy Louis Vuitton SE (270)
+## LVMH Moët Hennessy Louis Vuitton SE (271)
 
 Haszno Score: **82**/100
 
+- [STAGE JUILLET 2027 - CHEF DE PRODUIT MARKETING…](https://haszno.com/hu/allasok/kulso/843899) – Franta · **86** · 🆕
 - [STAGE - STUDIO COORDINATION ASSISTANT (F/H/X) – JANUARY 2027](https://haszno.com/hu/allasok/kulso/820640) – Franta · **86**
 - [Copie de STAGE – ASSISTANT(E) FORECAST ANALYST TRAVEL…](https://haszno.com/hu/allasok/kulso/818752) – Franta · **84**
 - [CDD / Short Term Assignment - Responsable Qualité (F/H/X)](https://haszno.com/hu/allasok/kulso/818750) – Franta · **84**
@@ -660,10 +669,16 @@ Haszno Score: **63**/100
 
 - [Cloud Architect](https://haszno.com/hu/allasok/kulso/684548) – France · **63**
 
-## Orange S.A. France (240)
+## Orange S.A. France (246)
 
 Haszno Score: **70**/100
 
+- [Consultant confirmé F/H](https://haszno.com/hu/allasok/kulso/843887) – Franta · **76** · 🆕
+- [Ingénieur commercial Connectivité/Workplace F/H](https://haszno.com/hu/allasok/kulso/843838) – Franta · **76** · 🆕
+- [Architect PHP/Symfony F/H](https://haszno.com/hu/allasok/kulso/843835) – Franta · **76** · 🆕
+- [Senior Analytics Engineer F/H](https://haszno.com/hu/allasok/kulso/843833) – Franta · **76** · 🆕
+- [Business Manager Digital Data &amp; IA F/H](https://haszno.com/hu/allasok/kulso/843828) – Franta · **76** · 🆕
+- [Manager &amp; Conseil en Cybersécurité F/H](https://haszno.com/hu/allasok/kulso/843747) – Franta · **76** · 🆕
 - [Leader technique Service Now (F/H)](https://haszno.com/hu/allasok/kulso/820597) – Franta · **76**
 - [Consultant junior Ingénieur Messaging SMS/MMS (XMS) F/H](https://haszno.com/hu/allasok/kulso/670604) – Franta · **74**
 - [Chargé d'analyse de données F/H](https://haszno.com/hu/allasok/kulso/670603) – Franta · **69**
@@ -929,10 +944,11 @@ Haszno Score: **82**/100
 
 - [Lead Back-End Developer (Python / Django)](https://haszno.com/hu/allasok/kulso/687819) – Franta · **82**
 
-## RMT Labs (54)
+## RMT Labs (55)
 
 Haszno Score: **70**/100
 
+- [Ingénieur IA générative (LLM) Junior (H/F)](https://haszno.com/hu/allasok/kulso/843844) – Franta · **78** · 🆕
 - [Ingénieur IA générative (LLM) confirmé (H/F)](https://haszno.com/hu/allasok/kulso/686449) – Franta · remote · **72**
 - [Ingénieur MLOps confirmé (H/F)](https://haszno.com/hu/allasok/kulso/618847) – Franta · remote · **69**
 - [Assistant achats Junior (H/F)](https://haszno.com/hu/allasok/kulso/618846) – Franta · remote · **69**

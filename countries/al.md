@@ -6,9 +6,9 @@
 
 ## Deloitte (1)
 
-Haszno Score: **82**/100
+Haszno Score: **77**/100
 
-- [Integration Engineer](https://haszno.com/hu/allasok/kulso/753160) – Tirana, Albania · **82**
+- [Integration Engineer](https://haszno.com/hu/allasok/kulso/753160) – Tirana, Albania · **77**
 
 ## Mindrift (5)
 

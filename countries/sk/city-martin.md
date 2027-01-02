@@ -1,6 +1,6 @@
 # Martin · Slovakia – Szlovákia
 
-79 open jobs · 62 companies · Haszno Score 72/100
+80 open jobs · 63 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -85,6 +85,12 @@ Haszno Score: **73**/100
 Haszno Score: **77**/100
 
 - [Strojník/-čka betonárne](https://haszno.com/hu/allasok/kulso/590458) – Martin · **77**
+
+## eurodent MEDIMA s.r.o. (1)
+
+Haszno Score: **77**/100
+
+- [Zdravotná sestra zubnej ambulancie / Zubný asistent](https://haszno.com/hu/allasok/kulso/843605) – Martin · **77**
 
 ## EUROGOLD, s.r.o. (1)
 

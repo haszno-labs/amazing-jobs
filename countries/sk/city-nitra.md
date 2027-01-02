@@ -1,6 +1,6 @@
 # Nitra · Slovakia – Szlovákia
 
-369 open jobs · 192 companies · Haszno Score 72/100
+370 open jobs · 193 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -994,6 +994,12 @@ Haszno Score: **78**/100
 
 - [Hľadáme asistenta / asistentku do našej spoločnosti](https://haszno.com/hu/allasok/kulso/567190) – Nitra · **79**
 - [Skúšobný technik /Overovač tachografov](https://haszno.com/hu/allasok/kulso/566283) – Nitra · **77**
+
+## ProAct People Slovensko, s.r.o. (1)
+
+Haszno Score: **84**/100
+
+- [Hľadáš si jednoduchú prácu na jednu až dve zmeny v sede a v čistom prostredí? Neváhajte nás kontaktovať!](https://haszno.com/hu/allasok/kulso/843608) – Nitra · **84**
 
 ## ProJob s. r. o. (1)
 

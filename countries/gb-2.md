@@ -1,15 +1,49 @@
 # United Kingdom – Egyesült Királyság
 
-4,610 open jobs · 1,068 companies · Haszno Score 76/100 · 🆕 31 new in 24 h
+4,733 open jobs · 1,074 companies · Haszno Score 76/100 · 🆕 30 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [#–R](gb.md) · **R–Z**
 
-## Reed (293)
+## Reddit (1)
+
+Haszno Score: **80**/100
+
+- [Manager, EMEA Community (Contract)](https://haszno.com/hu/allasok/kulso/688515) – United Kingdom · remote · **80**
+
+## Redhat (2)
+
+Haszno Score: **75**/100
+
+- [Financial Controller](https://haszno.com/hu/allasok/kulso/618679) – London · **74**
+- [Finance Manager](https://haszno.com/hu/allasok/kulso/610990) – Chichester · **76**
+
+## RedTech Recruitment (1)
+
+Haszno Score: **71**/100
+
+- [AI R&amp;D Software Engineer - Graduate Considered](https://haszno.com/hu/allasok/kulso/697453) – Cambridge, England, UK · **71**
+
+## Reed (308)
 
 Haszno Score: **76**/100
 
+- [Administrator - temporary vacancy](https://haszno.com/hu/allasok/kulso/843979) – Weston-super-Mare · **69**
+- [Administrator - temporary vacancy](https://haszno.com/hu/allasok/kulso/843978) – Weston-super-Mare · **69**
+- [Temporary Accommodation Officer](https://haszno.com/hu/allasok/kulso/843974) – Haywards Heath · **73**
+- [Accommodation Officer - Temporary](https://haszno.com/hu/allasok/kulso/843973) – Haywards Heath · **73**
+- [Supply Chain Co-ordinator - Temporary](https://haszno.com/hu/allasok/kulso/843969) – Redhill · **69**
+- [Supply Chain Co-ordinator - Temporary](https://haszno.com/hu/allasok/kulso/843968) – Redhill · **69**
+- [Science Teacher Needed - Maidstone (Temporary Cover)](https://haszno.com/hu/allasok/kulso/843956) – Maidstone · **71**
+- [Customer Service Associate - Temp Role](https://haszno.com/hu/allasok/kulso/843921) – Burgess Hill · **69**
+- [Upper KS2 Teacher (Temporary) - Primary School, Crewe](https://haszno.com/hu/allasok/kulso/843912) – Crewe · **69**
+- [Temporary Enquiries Coordinator](https://haszno.com/hu/allasok/kulso/843904) – Colchester · **73**
+- [HR Coordinator (Temp to Perm)](https://haszno.com/hu/allasok/kulso/843751) – Norwich · **73**
+- [HR Coordinator (Temp to Perm)](https://haszno.com/hu/allasok/kulso/843750) – Norwich · **73**
+- [HR Coordinator (Temp to Perm)](https://haszno.com/hu/allasok/kulso/843642) – Norwich · **73**
+- [Payroll Clerk (TEMP to PERM Opportunity)](https://haszno.com/hu/allasok/kulso/843639) – Sherborne · **73**
+- [Temporary Administrator](https://haszno.com/hu/allasok/kulso/843626) – Colchester · **73**
 - [Temporary Administrator](https://haszno.com/hu/allasok/kulso/820694) – Colchester · **73**
 - [School Administrator - Temp](https://haszno.com/hu/allasok/kulso/820685) – Bristol · **77**
 - [Senior Marketing Executive (Temporary contract - Minimum 3-month Assignment)](https://haszno.com/hu/allasok/kulso/820667) – Abingdon · **75**
@@ -441,10 +475,11 @@ Haszno Score: **73**/100
 
 - [Counsel, HR Products](https://haszno.com/hu/allasok/kulso/812973) – United Kingdom · **73**
 
-## Rise Technical Recruitment Limited (36)
+## Rise Technical Recruitment Limited (37)
 
 Haszno Score: **83**/100
 
+- [Electrician (Full Training on Temporary Power for Film and TV)](https://haszno.com/hu/allasok/kulso/843962) – High Wycombe · **77**
 - [Solar Electrician](https://haszno.com/hu/allasok/kulso/651002) – Luton · **82**
 - [Project Manager](https://haszno.com/hu/allasok/kulso/620098) – Bedfordshire · **86**
 - [Assembly Fitter ( Full Industry Training )](https://haszno.com/hu/allasok/kulso/618989) – Leeds · **86**
@@ -947,14 +982,15 @@ Haszno Score: **71**/100
 
 - [Engineering Manager](https://haszno.com/hu/allasok/kulso/613962) – March · **71**
 
-## Source4 Personnel Solutions (4)
+## Source4 Personnel Solutions (5)
 
-Haszno Score: **73**/100
+Haszno Score: **74**/100
 
-- [7.5 ton driver temp to perm](https://haszno.com/hu/allasok/kulso/820566) – Maidenhead · **71**
-- [Delivery driver - temp](https://haszno.com/hu/allasok/kulso/806095) – Colnbrook · **71**
-- [Picking &amp; Packing Operative – Afternoon Shift – Temp to Perm](https://haszno.com/hu/allasok/kulso/617732) – Theale · **78**
-- [Warehouse Operative / Driver](https://haszno.com/hu/allasok/kulso/556397) – Feltham · **71**
+- [Office Support Administrator (temporary)](https://haszno.com/hu/allasok/kulso/843970) – Colnbrook · **73**
+- [7.5 ton driver temp to perm](https://haszno.com/hu/allasok/kulso/820566) – Maidenhead · **73**
+- [Delivery driver - temp](https://haszno.com/hu/allasok/kulso/806095) – Colnbrook · **73**
+- [Picking &amp; Packing Operative – Afternoon Shift – Temp to Perm](https://haszno.com/hu/allasok/kulso/617732) – Theale · **80**
+- [Warehouse Operative / Driver](https://haszno.com/hu/allasok/kulso/556397) – Feltham · **73**
 
 ## South Norfolk and Broadland Council (1)
 
@@ -1378,9 +1414,9 @@ Haszno Score: **81**/100
 
 ## Tether Operations Limited (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [Developer Relations Manager - WDK](https://haszno.com/hu/allasok/kulso/535041) – UK Only · remote · **81**
+- [Developer Relations Manager - WDK](https://haszno.com/hu/allasok/kulso/535041) – UK Only · remote · **76**
 
 ## The Ardonagh Group (1)
 
@@ -1596,11 +1632,12 @@ Haszno Score: **73**/100
 
 - [Reception](https://haszno.com/hu/allasok/kulso/616256) – Coventry · **73**
 
-## Third Solutions (1)
+## Third Solutions (2)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Temporary Community Fundraising Officer](https://haszno.com/hu/allasok/kulso/787603) – London · **66**
+- [Temporary Policy Advice &amp; Support Officer x2](https://haszno.com/hu/allasok/kulso/843975) – London · **67**
+- [Temporary Community Fundraising Officer](https://haszno.com/hu/allasok/kulso/787603) – London · **69**
 
 ## This is Alexander Faraday Recruitment (1)
 
@@ -1725,10 +1762,12 @@ Haszno Score: **72**/100
 
 - [Class 1 Driver, 4o4o Days (Tramper)](https://haszno.com/hu/allasok/kulso/565209) – Glasgow · **72**
 
-## Tradewind Recruitment (81)
+## Tradewind Recruitment (83)
 
 Haszno Score: **75**/100
 
+- [Student Support Officer](https://haszno.com/hu/allasok/kulso/843914) – Corby · **77**
+- [Minibus Driver &amp; Student Support](https://haszno.com/hu/allasok/kulso/843903) – Clitheroe · **75**
 - [Drama Students and Graduates](https://haszno.com/hu/allasok/kulso/820548) – Swindon · **80**
 - [Student Support Worker (SEMH)](https://haszno.com/hu/allasok/kulso/787609) – Blackpool · **73**
 - [EYFS Teacher - Alternative Provision (Temp to Perm)](https://haszno.com/hu/allasok/kulso/787591) – Clitheroe · **73**
@@ -1887,10 +1926,10 @@ Haszno Score: **71**/100
 
 ## Turning Point (5)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Recovery Support Worker](https://haszno.com/hu/allasok/kulso/651130) – Bognor Regis · **69**
-- [Family Safeguarding Recovery Worker](https://haszno.com/hu/allasok/kulso/608660) – Didcot · **73**
+- [Recovery Support Worker](https://haszno.com/hu/allasok/kulso/651130) – Bognor Regis · **74**
+- [Family Safeguarding Recovery Worker](https://haszno.com/hu/allasok/kulso/608660) – Didcot · **78**
 - [Drug and Alcohol Client Advisor](https://haszno.com/hu/allasok/kulso/550061) – Manchester · **68**
 - [Marketing Coordinator](https://haszno.com/hu/allasok/kulso/550060) – Trowbridge · **70**
 - [Assistant Psychologist - MHTR](https://haszno.com/hu/allasok/kulso/543620) – Leicester · **75**
@@ -1930,9 +1969,9 @@ Haszno Score: **73**/100
 
 ## Unisys (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [People &amp; Organisation Development (POD) Lead](https://haszno.com/hu/allasok/kulso/576732) – UK Only · remote · **73**
+- [People &amp; Organisation Development (POD) Lead](https://haszno.com/hu/allasok/kulso/576732) – UK Only · remote · **68**
 
 ## Unit4 (1)
 
@@ -2325,21 +2364,21 @@ Haszno Score: **71**/100
 
 ## Witherslack Group (14)
 
-Haszno Score: **71**/100
+Haszno Score: **75**/100
 
-- [Maintenance Worker](https://haszno.com/hu/allasok/kulso/651126) – Wolverhampton · **71**
-- [Senior Administrator](https://haszno.com/hu/allasok/kulso/651124) – Bradford · **73**
-- [Senior Children's Residential Support Worker](https://haszno.com/hu/allasok/kulso/633414) – Hartlepool · **71**
-- [Children's Residential Support Worker](https://haszno.com/hu/allasok/kulso/633413) – Hartlepool · **69**
-- [Children's Residential Support Worker](https://haszno.com/hu/allasok/kulso/617075) – Stockton-on-Tees · **69**
-- [Children's Residential Support Worker](https://haszno.com/hu/allasok/kulso/617074) – Houghton Le Spring · **69**
-- [Creative Therapist](https://haszno.com/hu/allasok/kulso/617073) – Nuneaton · **71**
-- [Night Support Worker - Children's Homes](https://haszno.com/hu/allasok/kulso/617072) – Stockton-on-Tees · **69**
-- [Teaching Assistant](https://haszno.com/hu/allasok/kulso/617071) – Wakefield · **71**
-- [Teaching Assistant](https://haszno.com/hu/allasok/kulso/617070) – Stockton-on-Tees · **71**
-- [Assistant Head Teacher](https://haszno.com/hu/allasok/kulso/617069) – Bolton · **71**
-- [Speech &amp; Language Therapist](https://haszno.com/hu/allasok/kulso/606225) – Birmingham · **71**
-- [Assistant Head Teacher](https://haszno.com/hu/allasok/kulso/606224) – Tadworth · **71**
+- [Maintenance Worker](https://haszno.com/hu/allasok/kulso/651126) – Wolverhampton · **76**
+- [Senior Administrator](https://haszno.com/hu/allasok/kulso/651124) – Bradford · **78**
+- [Senior Children's Residential Support Worker](https://haszno.com/hu/allasok/kulso/633414) – Hartlepool · **76**
+- [Children's Residential Support Worker](https://haszno.com/hu/allasok/kulso/633413) – Hartlepool · **74**
+- [Children's Residential Support Worker](https://haszno.com/hu/allasok/kulso/617075) – Stockton-on-Tees · **74**
+- [Children's Residential Support Worker](https://haszno.com/hu/allasok/kulso/617074) – Houghton Le Spring · **74**
+- [Creative Therapist](https://haszno.com/hu/allasok/kulso/617073) – Nuneaton · **76**
+- [Night Support Worker - Children's Homes](https://haszno.com/hu/allasok/kulso/617072) – Stockton-on-Tees · **74**
+- [Teaching Assistant](https://haszno.com/hu/allasok/kulso/617071) – Wakefield · **76**
+- [Teaching Assistant](https://haszno.com/hu/allasok/kulso/617070) – Stockton-on-Tees · **76**
+- [Assistant Head Teacher](https://haszno.com/hu/allasok/kulso/617069) – Bolton · **76**
+- [Speech &amp; Language Therapist](https://haszno.com/hu/allasok/kulso/606225) – Birmingham · **76**
+- [Assistant Head Teacher](https://haszno.com/hu/allasok/kulso/606224) – Tadworth · **76**
 - [Designated Safeguarding Lead](https://haszno.com/hu/allasok/kulso/555128) – Bristol · **72**
 
 ## WM Morrisons (21)
@@ -2370,17 +2409,17 @@ Haszno Score: **74**/100
 
 ## WNS Global Services (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Market Unit Leader - Insurance](https://haszno.com/hu/allasok/kulso/672405) – UK Only · remote · **72**
+- [Market Unit Leader - Insurance](https://haszno.com/hu/allasok/kulso/672405) – UK Only · remote · **67**
 
 ## Wolseley (3)
 
-Haszno Score: **70**/100
+Haszno Score: **75**/100
 
-- [Technical Sales Assistant](https://haszno.com/hu/allasok/kulso/616494) – Derby · **69**
-- [Driver LCV B](https://haszno.com/hu/allasok/kulso/608658) – Milton Keynes · **69**
-- [Sales Assistant](https://haszno.com/hu/allasok/kulso/608650) – Southend-on-Sea · **71**
+- [Technical Sales Assistant](https://haszno.com/hu/allasok/kulso/616494) – Derby · **74**
+- [Driver LCV B](https://haszno.com/hu/allasok/kulso/608658) – Milton Keynes · **74**
+- [Sales Assistant](https://haszno.com/hu/allasok/kulso/608650) – Southend-on-Sea · **76**
 
 ## Womens Aid (1)
 
