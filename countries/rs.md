@@ -2456,9 +2456,9 @@ Haszno Score: **59**/100
 
 ## HeadQuarters (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [AI Solutions Engineer - Agents &amp; Automation](https://haszno.com/hu/allasok/kulso/689803) – Serbia · **70**
+- [AI Solutions Engineer - Agents &amp; Automation](https://haszno.com/hu/allasok/kulso/689803) – Serbia · **68**
 
 ## Hemofarm a.d. (11)
 

@@ -1,6 +1,6 @@
 # Sales – Értékesítés · Hungary – Magyarország
 
-458 open jobs · 264 companies · Haszno Score 76/100 · 🆕 24 new in 24 h
+452 open jobs · 258 companies · Haszno Score 77/100 · 🆕 24 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -268,12 +268,6 @@ Haszno Score: **92**/100
 
 - [Rexroth - Sales Hunter / Értékesítő mérnök](https://haszno.com/hu/allasok/kulso/599178) – Budapest · **92**
 - [Sales Operations &amp; Data Management Specialist](https://haszno.com/hu/allasok/kulso/599162) – Budapest · **92**
-
-## Boseg Trade Kft. (1)
-
-Haszno Score: **61**/100
-
-- [Kereskedelmi munkatárs](https://haszno.com/hu/allasok/kulso/254376) – Miskolc · **61**
 
 ## Bravosincord Kft. (1)
 
@@ -609,12 +603,6 @@ Haszno Score: **71**/100
 
 - [Director of Sales](https://haszno.com/hu/allasok/kulso/727290) – Budapest · **71**
 
-## Fress Market Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Eladó-pénztáros (Újkígyós)](https://haszno.com/hu/allasok/kulso/629865) – Ujkigyos · **68**
-
 ## Fressnapf Hungaria Kft. (2)
 
 Haszno Score: **75**/100
@@ -872,12 +860,6 @@ Haszno Score: **73**/100
 
 - [Játszóház- üzletvezető](https://haszno.com/hu/allasok/kulso/641764) – Székesfehérvár · **73**
 
-## Kik Textil és Non Food Kft. (1)
-
-Haszno Score: **48**/100
-
-- [Eladó - részmunkaidő (Kiskunhalas)](https://haszno.com/hu/allasok/kulso/629849) – Kiskunhalas · **48**
-
 ## Kodano Optyk Sp Z O (1)
 
 Haszno Score: **70**/100
@@ -919,12 +901,6 @@ Haszno Score: **73**/100
 Haszno Score: **73**/100
 
 - [Termékmenedzser](https://haszno.com/hu/allasok/kulso/803203) – Hungary · **73**
-
-## Le Sorelle Kereskedelmi és Szolgáltató Bt. (1)
-
-Haszno Score: **63**/100
-
-- [Bolti eladó](https://haszno.com/hu/allasok/kulso/629761) – Hungary · **63**
 
 ## Levi Strauss &amp; Co. (1)
 
@@ -1021,12 +997,6 @@ Haszno Score: **70**/100
 Haszno Score: **70**/100
 
 - [Sales-és Irodai Asszisztens](https://haszno.com/hu/allasok/kulso/375261) – Fót · **70**
-
-## Mateco-Hungary Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Értékesítési képviselő](https://haszno.com/hu/allasok/kulso/629873) – Szikszo · **68**
 
 ## Mecsek Füszért Zrt. (7)
 
@@ -1632,12 +1602,6 @@ Haszno Score: **66**/100
 Haszno Score: **75**/100
 
 - [Account manager - Diákmunka](https://haszno.com/hu/allasok/kulso/841360) – Hungary · **75** · 🆕
-
-## Tumlare Corporation Hungary Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Sales Manager, Hungary - Japanspecialist](https://haszno.com/hu/allasok/kulso/629721) – Budapest · **68**
 
 ## Tungsten Automation (1)
 

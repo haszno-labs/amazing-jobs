@@ -1,10 +1,10 @@
 # Finance – Pénzügy · Hungary – Magyarország
 
-371 open jobs · 223 companies · Haszno Score 77/100 · 🆕 23 new in 24 h
+365 open jobs · 220 companies · Haszno Score 77/100 · 🆕 22 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (23)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (22)
 
 - [Kontroller](https://haszno.com/hu/allasok/kulso/841343) – Humanfield Kft. – Hungary · **80** · 🆕
 - [Pénzügyi - számviteli osztály csoportvezető](https://haszno.com/hu/allasok/kulso/841344) – Papai Grof Esterhazy Kórház és Rendelointezeti Szakrendelo – Pápa · **78** · 🆕
@@ -28,7 +28,6 @@
 - [Senior bérszámfejtési és TB-i ügyintéző (LV)](https://haszno.com/hu/allasok/kulso/841269) – Tech People Hungary Kft. – Alsónémedi · **85** · 🆕
 - [Bérszámfejtési és juttatási tanácsadó](https://haszno.com/hu/allasok/kulso/832527) – Bmw AG – Debrecen · **78** · 🆕
 - [Pénzügyi tanácsadó - Nagycenk](https://haszno.com/hu/allasok/kulso/832511) – Mbh Bank Nyrt. – Nagycenk · **85** · 🆕
-- [Senior accountant](https://haszno.com/hu/allasok/kulso/832658) – Knapp Hungary Kft. – Nemesvamos · **78** · 🆕
 
 ## ABBYY (15)
 
@@ -155,16 +154,14 @@ Haszno Score: **68**/100
 - [Lead Auditor](https://haszno.com/hu/allasok/kulso/650732) – Hungary · **68**
 - [Treasury Operations Specialist](https://haszno.com/hu/allasok/kulso/650731) – Hungary · **68**
 
-## Beck And Partners Kft. (6)
+## Beck And Partners Kft. (4)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
 - [Főkönyvelő](https://haszno.com/hu/allasok/kulso/841353) – Hungary · **77** · 🆕
 - [Kontroller](https://haszno.com/hu/allasok/kulso/803270) – Törökbálint · **85**
 - [Senior biztosítási és kárügyi szakértő](https://haszno.com/hu/allasok/kulso/760944) – Hungary · **72**
 - [Kontroller](https://haszno.com/hu/allasok/kulso/703674) – Ajka · **80**
-- [Pénzügyi munkatárs](https://haszno.com/hu/allasok/kulso/619768) – Miskolc · **73**
-- [Kontroller](https://haszno.com/hu/allasok/kulso/619764) – Kerekegyhaza · **73**
 
 ## BioTech Usa Kft (1)
 
@@ -757,7 +754,7 @@ Haszno Score: **84**/100
 
 Haszno Score: **78**/100
 
-- [Senior accountant](https://haszno.com/hu/allasok/kulso/832658) – Nemesvamos · **78** · 🆕
+- [Senior accountant](https://haszno.com/hu/allasok/kulso/832658) – Nemesvamos · **78**
 
 ## KOSTAL Global Business Services Center (1)
 
@@ -793,12 +790,11 @@ Haszno Score: **81**/100
 
 - [Accounting Manager (German Speaking)](https://haszno.com/hu/allasok/kulso/82890) – Hungary · remote · **81**
 
-## KPMG (2)
+## KPMG (1)
 
-Haszno Score: **60**/100
+Haszno Score: **62**/100
 
 - [Manager - US Accounting and Reporting Group - USARG](https://haszno.com/hu/allasok/kulso/687599) – Hungary · **62**
-- [SAP Finance Manager - Business Transformation](https://haszno.com/hu/allasok/kulso/629801) – Hungary · **57**
 
 ## Kpmg Hungaria Kft. (1)
 
@@ -896,12 +892,6 @@ Haszno Score: **84**/100
 Haszno Score: **79**/100
 
 - [Senior pénzügyi kontroller - Győr](https://haszno.com/hu/allasok/kulso/601398) – Győr · **79**
-
-## Maxwell Biosystems AG (1)
-
-Haszno Score: **60**/100
-
-- [Head of Finance, HR &amp; IT](https://haszno.com/hu/allasok/kulso/629805) – Hungary · **60**
 
 ## Mbh Bank Nyrt. (7)
 
@@ -1265,12 +1255,6 @@ Haszno Score: **78**/100
 - [Finance Manager – Accounting, Statutory &amp; Consolidated Reporting](https://haszno.com/hu/allasok/kulso/735382) – Budapest · **70**
 - [Finance Manager – Accounting, Statutory &amp; Consolidated Reporting](https://haszno.com/hu/allasok/kulso/221814) – Budapest, Hungary · **85**
 
-## Sherry Tavasz Kft. (1)
-
-Haszno Score: **65**/100
-
-- [Könyvelő](https://haszno.com/hu/allasok/kulso/383980) – Szeged · **65**
-
 ## Sinbon Hungary Kft. (1)
 
 Haszno Score: **75**/100
@@ -1282,12 +1266,6 @@ Haszno Score: **75**/100
 Haszno Score: **75**/100
 
 - [Corporate M&amp;S Finance Business Partner](https://haszno.com/hu/allasok/kulso/693668) – Budapest · **75**
-
-## Spice Communication Kft. (1)
-
-Haszno Score: **64**/100
-
-- [Pénzügyi munkatárs](https://haszno.com/hu/allasok/kulso/192999) – Budapest · **64**
 
 ## Sps Germany GmbH Magyarországi Fióktelepe (3)
 

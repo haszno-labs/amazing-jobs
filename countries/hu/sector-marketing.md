@@ -1,6 +1,6 @@
 # Marketing · Hungary – Magyarország
 
-163 open jobs · 110 companies · Haszno Score 77/100 · 🆕 8 new in 24 h
+162 open jobs · 109 companies · Haszno Score 77/100 · 🆕 8 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -166,12 +166,6 @@ Haszno Score: **69**/100
 Haszno Score: **78**/100
 
 - [Online marketing munkatárs](https://haszno.com/hu/allasok/kulso/803236) – Budapest · **78**
-
-## Ela Solutions Ipari Kereskedelmi és Szolgáltató Kft. (1)
-
-Haszno Score: **63**/100
-
-- [Présgép beállító](https://haszno.com/hu/allasok/kulso/629836) – Hungary · **63**
 
 ## Enloyd Kft. (1)
 

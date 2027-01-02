@@ -1,6 +1,6 @@
 # Hospitality – Vendéglátás · Hungary – Magyarország
 
-217 open jobs · 98 companies · Haszno Score 77/100 · 🆕 12 new in 24 h
+212 open jobs · 96 companies · Haszno Score 77/100 · 🆕 12 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -71,12 +71,6 @@ Haszno Score: **75**/100
 
 - [Éttermi munkatárs](https://haszno.com/hu/allasok/kulso/515957) – Győr · **75**
 
-## Bafu Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Pultos](https://haszno.com/hu/allasok/kulso/629888) – Szeged · **68**
-
 ## Ballia Kft. (1)
 
 Haszno Score: **73**/100
@@ -125,12 +119,6 @@ Haszno Score: **78**/100
 Haszno Score: **75**/100
 
 - [Konyhai kisegítős diákot keresünk](https://haszno.com/hu/allasok/kulso/803260) – Hungary · **75**
-
-## Csaszari Pekseg Kft. (1)
-
-Haszno Score: **71**/100
-
-- [Cukrász](https://haszno.com/hu/allasok/kulso/629757) – Csaszar · **71**
 
 ## Derek Bt. (1)
 
@@ -551,14 +539,11 @@ Haszno Score: **78**/100
 
 - [Recepciós - Bükfürdő](https://haszno.com/hu/allasok/kulso/794402) – Buk · **78**
 
-## Padthaiwokbar Kft. (6)
+## Padthaiwokbar Kft. (3)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
 - [Asisstant Restaurant Manager](https://haszno.com/hu/allasok/kulso/750258) – Hungary · **77**
-- [éttermi dolgozó (wok-előkészítő) - Pécs](https://haszno.com/hu/allasok/kulso/629858) – Pécs · **73**
-- [Mosogató - Pécs](https://haszno.com/hu/allasok/kulso/629857) – Pécs · **73**
-- [Betanított látványkonyhai szakács - Kecskemét](https://haszno.com/hu/allasok/kulso/629842) – Kecskemét · **73**
 - [éttermi dolgozó (wok-előkészítő) Buda](https://haszno.com/hu/allasok/kulso/532415) – Budapest · **78**
 - [Étteremvezető-helyettes - Budapest](https://haszno.com/hu/allasok/kulso/434331) – Budapest · **80**
 

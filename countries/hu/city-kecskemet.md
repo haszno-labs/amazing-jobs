@@ -1,6 +1,6 @@
 # Kecskemét · Hungary – Magyarország
 
-66 open jobs · 39 companies · Haszno Score 77/100 · 🆕 4 new in 24 h
+64 open jobs · 38 companies · Haszno Score 78/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -202,12 +202,6 @@ Haszno Score: **69**/100
 
 - [HR specialista](https://haszno.com/hu/allasok/kulso/234164) – Kecskemét · **69**
 
-## Padthaiwokbar Kft. (1)
-
-Haszno Score: **73**/100
-
-- [Betanított látványkonyhai szakács - Kecskemét](https://haszno.com/hu/allasok/kulso/629842) – Kecskemét · **73**
-
 ## Poliext Kft. (1)
 
 Haszno Score: **73**/100
@@ -241,9 +235,9 @@ Haszno Score: **83**/100
 
 - [Kecskemét Személy és Vagyonőr](https://haszno.com/hu/allasok/kulso/811494) – Kecskemét · **83**
 
-## Trenkwalder (8)
+## Trenkwalder (7)
 
-Haszno Score: **71**/100
+Haszno Score: **72**/100
 
 - [Elektromos karbantartó](https://haszno.com/hu/allasok/kulso/841243) – Kecskemét · **77** · 🆕
 - [Diszpécser](https://haszno.com/hu/allasok/kulso/769726) – Kecskemét · **72**
@@ -252,7 +246,6 @@ Haszno Score: **71**/100
 - [Raktári csoportvezető](https://haszno.com/hu/allasok/kulso/678677) – Kecskemét · **70**
 - [Műszaki karbantartó](https://haszno.com/hu/allasok/kulso/669384) – Kecskemét · **70**
 - [Elektrotechnikai karbantartó](https://haszno.com/hu/allasok/kulso/669383) – Kecskemét · **70**
-- [CNC Esztergagép kezelő](https://haszno.com/hu/allasok/kulso/629837) – Kecskemét · **65**
 
 ## WHC Diák Iskolaszövetkezet (1)
 

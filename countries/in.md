@@ -847,10 +847,10 @@ Haszno Score: **70**/100
 
 ## Mactores (2)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Technical Recruiter](https://haszno.com/hu/allasok/kulso/638009) – India · **68**
-- [Operations Associate](https://haszno.com/hu/allasok/kulso/638005) – India · **68**
+- [Technical Recruiter](https://haszno.com/hu/allasok/kulso/638009) – India · **70**
+- [Operations Associate](https://haszno.com/hu/allasok/kulso/638005) – India · **70**
 
 ## Mad Men Marketing India (1)
 
@@ -1269,13 +1269,13 @@ Haszno Score: **68**/100
 
 ## Sopra Steria (5)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
 - [Test Job for SR8](https://haszno.com/hu/allasok/kulso/689833) – India · **70**
-- [R&amp;D Project Lead-Mobile (iOS)](https://haszno.com/hu/allasok/kulso/689827) – India · **72**
-- [Copy of test release july 25 remote](https://haszno.com/hu/allasok/kulso/689807) – India · **72**
-- [TPL\_SSG\_INDIA\_EN 29th Dec](https://haszno.com/hu/allasok/kulso/689796) – India · **72**
-- [Test 07 May](https://haszno.com/hu/allasok/kulso/689787) – India · **72**
+- [R&amp;D Project Lead-Mobile (iOS)](https://haszno.com/hu/allasok/kulso/689827) – India · **70**
+- [Copy of test release july 25 remote](https://haszno.com/hu/allasok/kulso/689807) – India · **70**
+- [TPL\_SSG\_INDIA\_EN 29th Dec](https://haszno.com/hu/allasok/kulso/689796) – India · **70**
+- [Test 07 May](https://haszno.com/hu/allasok/kulso/689787) – India · **70**
 
 ## Spreetail Inc. (1)
 
@@ -1298,10 +1298,10 @@ Haszno Score: **68**/100
 
 ## Study.com (2)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Practice Test Content Editor, Health (Contract)](https://haszno.com/hu/allasok/kulso/689727) – India · **68**
-- [Practice Test Content Editor, Earth Science (Contract)](https://haszno.com/hu/allasok/kulso/689724) – India · **68**
+- [Practice Test Content Editor, Health (Contract)](https://haszno.com/hu/allasok/kulso/689727) – India · **66**
+- [Practice Test Content Editor, Earth Science (Contract)](https://haszno.com/hu/allasok/kulso/689724) – India · **66**
 
 ## Sun King (4)
 

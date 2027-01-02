@@ -1,6 +1,6 @@
 # Logistics – Logisztika · Hungary – Magyarország
 
-374 open jobs · 238 companies · Haszno Score 78/100 · 🆕 20 new in 24 h
+372 open jobs · 237 companies · Haszno Score 78/100 · 🆕 20 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -940,12 +940,6 @@ Haszno Score: **71**/100
 
 - [Beszerző](https://haszno.com/hu/allasok/kulso/248619) – Tatabánya · **71**
 
-## Metrans Szeged Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Logisztikai adminisztrátor (SZEGED)](https://haszno.com/hu/allasok/kulso/629894) – Szeged · **68**
-
 ## Microse Kft (1)
 
 Haszno Score: **80**/100
@@ -1167,12 +1161,11 @@ Haszno Score: **79**/100
 - [Beszerző gyakornok](https://haszno.com/hu/allasok/kulso/671800) – Pécs · **85**
 - [Raktári szemléző - Diákmunka](https://haszno.com/hu/allasok/kulso/475861) – Maglod · **73**
 
-## Profession Services (3)
+## Profession Services (2)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
 - [Fuvarszervező](https://haszno.com/hu/allasok/kulso/703583) – Hungary · **72**
-- [Targonca értékesítő](https://haszno.com/hu/allasok/kulso/629870) – Hungary · **65**
 - [Raktáros munkatárs](https://haszno.com/hu/allasok/kulso/546251) – Gyál · **70**
 
 ## Prohuman Zrt. (1)

@@ -1,6 +1,6 @@
 # Administration – Adminisztráció · Hungary – Magyarország
 
-321 open jobs · 236 companies · Haszno Score 76/100 · 🆕 13 new in 24 h
+318 open jobs · 233 companies · Haszno Score 76/100 · 🆕 13 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -810,12 +810,6 @@ Haszno Score: **61**/100
 
 - [Választottbírósági ügyintéző/jogi előadó](https://haszno.com/hu/allasok/kulso/226398) – Budapest · **61**
 
-## Magyar Muszaki és Kozlekedesi Muzeum (1)
-
-Haszno Score: **56**/100
-
-- [Eszközgazdálkodási munkatárs](https://haszno.com/hu/allasok/kulso/206951) – Budapest · **56**
-
 ## Mam Hungaria Kft. (1)
 
 Haszno Score: **73**/100
@@ -1061,12 +1055,6 @@ Haszno Score: **81**/100
 
 - [Adminisztrátor - Vevőkontaktáló - Szekszárd](https://haszno.com/hu/allasok/kulso/781704) – Szekszárd · **81**
 
-## Obudai Egyesitett (1)
-
-Haszno Score: **60**/100
-
-- [Gazdasági előadó](https://haszno.com/hu/allasok/kulso/571912) – Bolcsodek · **60**
-
 ## Okk Zrt. (1)
 
 Haszno Score: **73**/100
@@ -1274,12 +1262,6 @@ Haszno Score: **85**/100
 Haszno Score: **83**/100
 
 - [Laboratóriumi analitikus / asszisztens (Központi Kémia Laboratórium)](https://haszno.com/hu/allasok/kulso/794319) – Budapest · **83**
-
-## Szegedi Kornyezetgazdalkodasi Nonprofit Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Kataszteri ügyintéző](https://haszno.com/hu/allasok/kulso/629896) – Szeged · **68**
 
 ## Szep és Ep Fog Fogaszati Kft. (1)
 

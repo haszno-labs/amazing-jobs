@@ -1,6 +1,6 @@
 # Healthcare – Egészségügy · Hungary – Magyarország
 
-177 open jobs · 101 companies · Haszno Score 76/100 · 🆕 9 new in 24 h
+174 open jobs · 99 companies · Haszno Score 76/100 · 🆕 9 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -324,12 +324,6 @@ Haszno Score: **76**/100
 
 - [Senior Migration Consultant - Clinical Data Programming](https://haszno.com/hu/allasok/kulso/2270) – Hungary · remote · **76**
 
-## Lsm Empatia Kft. (1)
-
-Haszno Score: **60**/100
-
-- [Szakápoló](https://haszno.com/hu/allasok/kulso/629764) – Hungary · **60**
-
 ## Mach Karriere als Mensch\_Faire une carrière empreinte d'humanité\_Fai una carriera piena di umanità (1)
 
 Haszno Score: **66**/100
@@ -574,12 +568,6 @@ Haszno Score: **89**/100
 
 - [Clinical Trial Manager l or ll, Home based Hungary](https://haszno.com/hu/allasok/kulso/758897) – Hungary · remote · **89**
 
-## Szent Borbala Otthon Nonprofit Kozhasznu Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Gondozó](https://haszno.com/hu/allasok/kulso/629851) – Komlo · **68**
-
 ## Szent Lorinc Patika Bt. (1)
 
 Haszno Score: **78**/100
@@ -611,12 +599,11 @@ Haszno Score: **75**/100
 
 - [General Practitioner for telemedicine - Hungary](https://haszno.com/hu/allasok/kulso/698270) – Hungary · remote · **75**
 
-## Teva (2)
+## Teva (1)
 
-Haszno Score: **58**/100
+Haszno Score: **60**/100
 
 - [Orvoslátogató (Veszprém és Komárom-Esztergom vármegye)](https://haszno.com/hu/allasok/kulso/641820) – Veszprém · **60**
-- [Patikalátogató (Hajdú-Bihar, Szabolcs-Szatmár-Bereg, Borsod-Abaúj-Zemplén megye)](https://haszno.com/hu/allasok/kulso/619638) – Hajdú-Bihar · **55**
 
 ## Thermo Fisher Scientific (1)
 

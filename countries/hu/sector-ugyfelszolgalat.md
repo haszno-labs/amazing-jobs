@@ -1,6 +1,6 @@
 # Customer service – Ügyfélszolgálat · Hungary – Magyarország
 
-171 open jobs · 115 companies · Haszno Score 76/100 · 🆕 11 new in 24 h
+169 open jobs · 114 companies · Haszno Score 77/100 · 🆕 11 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -378,12 +378,6 @@ Haszno Score: **74**/100
 
 - [Diszpécser](https://haszno.com/hu/allasok/kulso/678697) – Debrecen · **74**
 
-## Lvc Diamond Kft. (1)
-
-Haszno Score: **71**/100
-
-- [Helpdesk szakértő (Debrecen)](https://haszno.com/hu/allasok/kulso/629778) – Debrecen · **71**
-
 ## Mads Marton Aron Iskolaszövetkezet (2)
 
 Haszno Score: **85**/100
@@ -517,14 +511,13 @@ Haszno Score: **72**/100
 - [Műszaki ügyfélszolgálati ügyintéző](https://haszno.com/hu/allasok/kulso/803282) – Hungary · **75**
 - [Lakossági telefonos ügyfélszolgálati ügyintéző](https://haszno.com/hu/allasok/kulso/254497) – Budapest · **69**
 
-## Optesz Opus Zrt. (4)
+## Optesz Opus Zrt. (3)
 
-Haszno Score: **77**/100
+Haszno Score: **81**/100
 
 - [Telefonos ügyfélszolgálat munkatárs](https://haszno.com/hu/allasok/kulso/813818) – Miskolc · **85**
 - [Írásos ügyfélszolgálat csoportvezető](https://haszno.com/hu/allasok/kulso/813816) – Hungary · **77**
 - [Személyes ügyfélszolgálati munkatárs (diákmunka)](https://haszno.com/hu/allasok/kulso/703571) – Tiszaug · **80**
-- [Ügyfélkapcsolati Adatelemző szakértő](https://haszno.com/hu/allasok/kulso/629819) – Hungary · **65**
 
 ## Otp Bank Nyrt. (6)
 

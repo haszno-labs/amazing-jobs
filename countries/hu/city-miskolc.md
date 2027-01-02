@@ -1,6 +1,6 @@
 # Miskolc · Hungary – Magyarország
 
-84 open jobs · 31 companies · Haszno Score 80/100 · 🆕 2 new in 24 h
+82 open jobs · 29 companies · Haszno Score 80/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -32,12 +32,6 @@ Haszno Score: **82**/100
 Haszno Score: **70**/100
 
 - [Gumiszerelő](https://haszno.com/hu/allasok/kulso/484147) – Miskolc · **70**
-
-## Beck And Partners Kft. (1)
-
-Haszno Score: **73**/100
-
-- [Pénzügyi munkatárs](https://haszno.com/hu/allasok/kulso/619768) – Miskolc · **73**
 
 ## Borsod Abauj Zemplen Varmegyei Kozponti Kórház és Egyetemi Oktatokorhaz (8)
 
@@ -75,12 +69,6 @@ Haszno Score: **87**/100
 - [Purchasing specialist /McP kéziszerszámgyár/](https://haszno.com/hu/allasok/kulso/599184) – Miskolc · **92**
 - [Gyártástámogató mérnök I Production support engineer](https://haszno.com/hu/allasok/kulso/599183) – Miskolc · **90**
 - [Szériatámogató Minőségbiztosítási Mérnök /McP kéziszerszámgyár/](https://haszno.com/hu/allasok/kulso/599168) – Miskolc · **90**
-
-## Boseg Trade Kft. (1)
-
-Haszno Score: **61**/100
-
-- [Kereskedelmi munkatárs](https://haszno.com/hu/allasok/kulso/254376) – Miskolc · **61**
 
 ## Continental Dohanyipari Zrt. (1)
 

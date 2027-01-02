@@ -1,6 +1,6 @@
 # Norway – Norvégia
 
-16 open jobs · 9 companies · Haszno Score 71/100
+16 open jobs · 9 companies · Haszno Score 70/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -42,13 +42,13 @@ Haszno Score: **75**/100
 
 ## Sopra Steria (5)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
 - [Test Screening Question Gender](https://haszno.com/hu/allasok/kulso/689857) – Norway · **70**
-- [Business Analyst Norway](https://haszno.com/hu/allasok/kulso/689824) – Norway · **72**
-- [Grad 2025 TEST Sikkerhetsklarering 16.12.2024](https://haszno.com/hu/allasok/kulso/689811) – Norway · **72**
-- [Project Management - DPS - Oslo](https://haszno.com/hu/allasok/kulso/689800) – Norway · **72**
-- [Java Developer Norway](https://haszno.com/hu/allasok/kulso/689772) – Norway · **72**
+- [Business Analyst Norway](https://haszno.com/hu/allasok/kulso/689824) – Norway · **70**
+- [Grad 2025 TEST Sikkerhetsklarering 16.12.2024](https://haszno.com/hu/allasok/kulso/689811) – Norway · **70**
+- [Project Management - DPS - Oslo](https://haszno.com/hu/allasok/kulso/689800) – Norway · **70**
+- [Java Developer Norway](https://haszno.com/hu/allasok/kulso/689772) – Norway · **70**
 
 ## Universal Consulting s.r.o. (4)
 

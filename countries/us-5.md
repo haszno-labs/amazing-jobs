@@ -1,10 +1,115 @@
 # United States – Egyesült Államok
 
-11,024 open jobs · 7,831 companies · Haszno Score 71/100 · 🆕 594 new in 24 h
+11,054 open jobs · 7,840 companies · Haszno Score 71/100 · 🆕 620 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [#–D](us.md) · [D–J](us-2.md) · [J–R](us-3.md) · [R–W](us-4.md) · **W–Z**
+
+## Wood Flying Inc (1)
+
+Haszno Score: **77**/100
+
+- [Agriculture Equipment Operator](https://haszno.com/hu/allasok/kulso/805216) – Panhandle, TX · **77**
+
+## Wood River Federal (1)
+
+Haszno Score: **70**/100
+
+- [Specialist, Information System Security III (E2 Code\: SISS3)](https://haszno.com/hu/allasok/kulso/771657) – United States · **70**
+
+## Woodbine Farms, Inc. (1)
+
+Haszno Score: **81**/100
+
+- [Orchard Worker](https://haszno.com/hu/allasok/kulso/784459) – Winchester, VA · **81**
+
+## Woodcrest Genetics LLC (1)
+
+Haszno Score: **69**/100
+
+- [Farm Worker](https://haszno.com/hu/allasok/kulso/705584) – Lisbon, NY · **69**
+
+## Woodlynbrook Farms LLC (1)
+
+Haszno Score: **79**/100
+
+- [Nursery Worker](https://haszno.com/hu/allasok/kulso/805080) – Weatherly, PA · **79**
+
+## Woods Farms, Inc. (1)
+
+Haszno Score: **79**/100
+
+- [Agricultural Equipment Operator](https://haszno.com/hu/allasok/kulso/826855) – Paincourtville, LA · **79**
+
+## Woods Planting and Farms (1)
+
+Haszno Score: **64**/100
+
+- [Ag Equipment Operator](https://haszno.com/hu/allasok/kulso/701888) – Stanton, TN · **64**
+
+## Woodstone Earth Construction, Inc. (1)
+
+Haszno Score: **79**/100
+
+- [Concrete Finisher](https://haszno.com/hu/allasok/kulso/699574) – Palmyra, NY · **79**
+
+## Workday (1)
+
+Haszno Score: **73**/100
+
+- [Technical Eligibility Analyst - LHB](https://haszno.com/hu/allasok/kulso/836277) – United States · **73** · 🆕
+
+## Workera AI (1)
+
+Haszno Score: **69**/100
+
+- [Enterprise Account Executive, US](https://haszno.com/hu/allasok/kulso/670297) – United States · remote · **69**
+
+## Working Families Party (2)
+
+Haszno Score: **75**/100
+
+- [Compliance Counsel](https://haszno.com/hu/allasok/kulso/766403) – United States · remote · **76**
+- [Inland Empire &amp; Orange County Political Lead](https://haszno.com/hu/allasok/kulso/766398) – United States · remote · **74**
+
+## Working Solutions (1)
+
+Haszno Score: **70**/100
+
+- [Manager, Agent Onboarding - Remote](https://haszno.com/hu/allasok/kulso/782947) – United States · **70**
+
+## Workiva (4)
+
+Haszno Score: **75**/100
+
+- [Senior Director of Strategic Planning and Analysis](https://haszno.com/hu/allasok/kulso/836427) – United States · **77** · 🆕
+- [Principal Product Designer](https://haszno.com/hu/allasok/kulso/836422) – United States · **77** · 🆕
+- [Senior Leave &amp; Accommodations Partner (US, Canada, Brazil)](https://haszno.com/hu/allasok/kulso/771757) – United States · **77**
+- [Senior Partner Sales Executive - Financial Services](https://haszno.com/hu/allasok/kulso/671118) – United States · **70**
+
+## WORKMAN FARMS INC (2)
+
+Haszno Score: **74**/100
+
+- [Farm worker labor](https://haszno.com/hu/allasok/kulso/705043) – Hazel, KY · **70**
+- [Farm worker labor](https://haszno.com/hu/allasok/kulso/699351) – Hazel, KY · **78**
+
+## WorkWave (5)
+
+Haszno Score: **82**/100
+
+- [Senior Product-Led Growth Marketing Manager](https://haszno.com/hu/allasok/kulso/799901) – United States · remote · **83**
+- [Customer Success Specialist](https://haszno.com/hu/allasok/kulso/790292) – United States · remote · **85**
+- [Director, Deal Desk](https://haszno.com/hu/allasok/kulso/790291) – United States · remote · **81**
+- [Senior Product Marketing Manager](https://haszno.com/hu/allasok/kulso/790290) – United States · remote · **83**
+- [Account Manager - SMB Sales](https://haszno.com/hu/allasok/kulso/652083) – United States · remote · **78**
+
+## World Fuel Services (1)
+
+Haszno Score: **73**/100
+
+- [Senior Wholesale Fuel Sales Executive](https://haszno.com/hu/allasok/kulso/836401) – United States · **73** · 🆕
 
 ## World Relief (4)
 
@@ -428,12 +533,12 @@ Haszno Score: **63**/100
 
 ## Yubico (6)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Technical Product Marketing Director (Cybersecurity &amp; Identity)](https://haszno.com/hu/allasok/kulso/788534) – United States · **77**
 - [Corporate Counsel, Commercial (Technology)](https://haszno.com/hu/allasok/kulso/771601) – United States · **77**
 - [Pricing &amp; Packaging Director](https://haszno.com/hu/allasok/kulso/771600) – United States · **77**
-- [Mid Market Account Executive](https://haszno.com/hu/allasok/kulso/751220) – United States · remote · **84**
+- [Mid Market Account Executive](https://haszno.com/hu/allasok/kulso/751220) – United States · remote · **79**
 - [Commercial Named Account Executive](https://haszno.com/hu/allasok/kulso/642879) – United States · remote · **77**
 - [Enterprise Account Director, Central](https://haszno.com/hu/allasok/kulso/642865) – United States · remote · **75**
 

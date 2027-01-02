@@ -58,14 +58,14 @@ Haszno Score: **86**/100
 
 ## Bjak (10)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Product Manager - AI Finance](https://haszno.com/hu/allasok/kulso/822671) – Austria · **80**
 - [Product Engineer - AI Finance](https://haszno.com/hu/allasok/kulso/822548) – Austria · **80**
 - [Technical Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822542) – Austria · **80**
 - [Product Owner, Technical - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822531) – Austria · **80**
 - [Android Developer](https://haszno.com/hu/allasok/kulso/683787) – Austria · remote · **74**
-- [Mobile Application Developer](https://haszno.com/hu/allasok/kulso/674879) – Austria · remote · **74**
+- [Mobile Application Developer](https://haszno.com/hu/allasok/kulso/674879) – Austria · remote · **69**
 - [Android Developer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/533175) – Austria · remote · **69**
 - [Applied AI Engineer](https://haszno.com/hu/allasok/kulso/533169) – Austria · remote · **69**
 - [Backend Software Engineer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/533168) – Austria · remote · **71**

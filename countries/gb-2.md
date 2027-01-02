@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,618 open jobs · 1,072 companies · Haszno Score 76/100 · 🆕 35 new in 24 h
+4,615 open jobs · 1,071 companies · Haszno Score 76/100 · 🆕 35 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -686,9 +686,9 @@ Haszno Score: **71**/100
 
 ## SalesCaptain (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Lead GTM Engineer](https://haszno.com/hu/allasok/kulso/689722) – United Kingdom · **73**
+- [Lead GTM Engineer](https://haszno.com/hu/allasok/kulso/689722) – United Kingdom · **71**
 
 ## Salt Search (4)
 
@@ -772,10 +772,10 @@ Haszno Score: **79**/100
 
 ## SeatGeek (2)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
 - [Account Manager - UK](https://haszno.com/hu/allasok/kulso/670064) – United Kingdom · remote · **73**
-- [Strategic Account Manager - UK](https://haszno.com/hu/allasok/kulso/670062) – United Kingdom · remote · **78**
+- [Strategic Account Manager - UK](https://haszno.com/hu/allasok/kulso/670062) – United Kingdom · remote · **73**
 
 ## Securys Limited (1)
 

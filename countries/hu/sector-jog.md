@@ -1,6 +1,6 @@
 # Legal – Jog · Hungary – Magyarország
 
-70 open jobs · 54 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
+69 open jobs · 53 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -175,12 +175,6 @@ Haszno Score: **75**/100
 
 - [Junior Lawyer / Legal Assistant](https://haszno.com/hu/allasok/kulso/841288) – Hungary · **75** · 🆕
 
-## Magyar Agrar Elelmiszergazdasagi és Videkfejlesztesi Kamara (1)
-
-Haszno Score: **59**/100
-
-- [Közbeszerzési jogi szakértő](https://haszno.com/hu/allasok/kulso/185741) – Budapest · **59**
-
 ## Magyar Allami Operahaz (1)
 
 Haszno Score: **62**/100
@@ -320,11 +314,11 @@ Haszno Score: **78**/100
 
 ## VOIS (3)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Senior Legal Advisor (Contracting)](https://haszno.com/hu/allasok/kulso/816669) – Budapest · remote · **80**
 - [Experienced Legal Advisor](https://haszno.com/hu/allasok/kulso/780130) – Budapest · remote · **78**
-- [Experienced Legal Advisor](https://haszno.com/hu/allasok/kulso/268294) – Budapest · **65**
+- [Experienced Legal Advisor](https://haszno.com/hu/allasok/kulso/268294) – Budapest · **61**
 
 ## WHC Ltd (1)
 

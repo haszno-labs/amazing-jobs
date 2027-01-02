@@ -261,9 +261,9 @@ Haszno Score: **73**/100
 
 ## Ping Identity (1)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Strategic Account Executive (Belgium)](https://haszno.com/hu/allasok/kulso/688504) – Belgium · remote · **78**
+- [Strategic Account Executive (Belgium)](https://haszno.com/hu/allasok/kulso/688504) – Belgium · remote · **80**
 
 ## Plasmidsaurus (1)
 
@@ -349,9 +349,9 @@ Haszno Score: **73**/100
 
 ## Sopra Steria (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Senior Business Analist](https://haszno.com/hu/allasok/kulso/689779) – Belgium · **72**
+- [Senior Business Analist](https://haszno.com/hu/allasok/kulso/689779) – Belgium · **70**
 
 ## Syensqo (8)
 

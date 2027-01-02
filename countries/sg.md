@@ -297,9 +297,9 @@ Haszno Score: **65**/100
 
 ## Semgrep (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Senior Technical Support Engineer(Singapore; 12pm-9pm shift)](https://haszno.com/hu/allasok/kulso/751214) – Singapore · remote · **78**
+- [Senior Technical Support Engineer(Singapore; 12pm-9pm shift)](https://haszno.com/hu/allasok/kulso/751214) – Singapore · remote · **73**
 
 ## SHIELD (1)
 

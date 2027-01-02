@@ -1,6 +1,6 @@
 # Italy – Olaszország
 
-4,452 open jobs · 1,129 companies · Haszno Score 66/100 · 🆕 3 new in 24 h
+4,451 open jobs · 1,129 companies · Haszno Score 66/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -4781,13 +4781,12 @@ Haszno Score: **71**/100
 - [Copy of Insegnante per lezioni private di Pianoforte e Solfeggio](https://haszno.com/hu/allasok/kulso/666443) – Italy · **70**
 - [Insegnante per Aiuto Compiti Matematica](https://haszno.com/hu/allasok/kulso/643302) – Italy · **70**
 
-## Lexroom (3)
+## Lexroom (2)
 
-Haszno Score: **76**/100
+Haszno Score: **77**/100
 
 - [Field Account Executive \| Italian Market (Genova)](https://haszno.com/hu/allasok/kulso/637301) – Italy · remote · **77**
 - [Field Account Executive \| Italian Market (Roma)](https://haszno.com/hu/allasok/kulso/637297) – Italy · remote · **77**
-- [Field Account Executive \| Italian Market (Treviso)](https://haszno.com/hu/allasok/kulso/508426) – Italy · remote · **74**
 
 ## Life in SpA Roma (2)
 

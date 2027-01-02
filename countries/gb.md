@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,618 open jobs · 1,072 companies · Haszno Score 76/100 · 🆕 35 new in 24 h
+4,615 open jobs · 1,071 companies · Haszno Score 76/100 · 🆕 35 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -424,16 +424,14 @@ Haszno Score: **73**/100
 - [Corporate Associate \| Peterborough](https://haszno.com/hu/allasok/kulso/555348) – Peterborough · **73**
 - [Residential Property Conveyancer](https://haszno.com/hu/allasok/kulso/555338) – Cambridge · **73**
 
-## Ajax Systems (6)
+## Ajax Systems (4)
 
-Haszno Score: **75**/100
+Haszno Score: **78**/100
 
 - [Business Development Manager - Residential Fire](https://haszno.com/hu/allasok/kulso/809735) – United Kingdom · remote · **82**
 - [Technical Manager (North)](https://haszno.com/hu/allasok/kulso/741797) – United Kingdom · remote · **82**
 - [Business Development Manager (Greater Manchester, Cheshire &amp; Staffordshire)](https://haszno.com/hu/allasok/kulso/591153) – United Kingdom · remote · **73**
 - [Business Development Manager (West &amp; South Yorkshire)](https://haszno.com/hu/allasok/kulso/591150) – United Kingdom · remote · **73**
-- [Business Development Manager (Central &amp; West London, Oxon, Bucks &amp; Beds)](https://haszno.com/hu/allasok/kulso/508427) – United Kingdom · remote · **70**
-- [Business Development Manager (Devon, Cornwall, Somerset &amp; Dorset)](https://haszno.com/hu/allasok/kulso/508425) – United Kingdom · remote · **70**
 
 ## Akari Care (3)
 
@@ -790,7 +788,7 @@ Haszno Score: **77**/100
 - [Senior Software Engineer, Product Engineering - UK](https://haszno.com/hu/allasok/kulso/795315) – United Kingdom · remote · **76**
 - [Engineering Leader - UK](https://haszno.com/hu/allasok/kulso/756420) – United Kingdom · remote · **76**
 - [Design Engineer - UK](https://haszno.com/hu/allasok/kulso/737178) – United Kingdom · remote · **78**
-- [Community Lead &amp; Talent Acquisition Advisor - EMEA](https://haszno.com/hu/allasok/kulso/696092) – United Kingdom · remote · **78**
+- [Community Lead &amp; Talent Acquisition Advisor - EMEA](https://haszno.com/hu/allasok/kulso/696092) – United Kingdom · remote · **76**
 
 ## Ashby Electrical (2)
 
@@ -929,12 +927,6 @@ Haszno Score: **88**/100
 Haszno Score: **71**/100
 
 - [Health, Safety and Environmental Coordinator](https://haszno.com/hu/allasok/kulso/612789) – Runcorn · **71**
-
-## Axon (1)
-
-Haszno Score: **68**/100
-
-- [Senior Sales Engineer](https://haszno.com/hu/allasok/kulso/508429) – United Kingdom · remote · **68**
 
 ## Axon Moore Group Ltd (3)
 
@@ -2138,7 +2130,7 @@ Haszno Score: **77**/100
 - [Barista/Team member](https://haszno.com/hu/allasok/kulso/606223) – Bristol · **73**
 - [Barista](https://haszno.com/hu/allasok/kulso/606222) – Aylesbury · **78**
 - [Store Manager - St Albans St Peters](https://haszno.com/hu/allasok/kulso/555118) – St. Albans · **75**
-- [Barista](https://haszno.com/hu/allasok/kulso/544493) – Gloucester · **78**
+- [Barista](https://haszno.com/hu/allasok/kulso/544493) – Gloucester · **75**
 - [Barista](https://haszno.com/hu/allasok/kulso/544475) – Gwent · **73**
 - [Barista Maestro](https://haszno.com/hu/allasok/kulso/544293) – Dundee · **75**
 - [Barista Maestro - full time Monday - Sunday / 2 days off](https://haszno.com/hu/allasok/kulso/544060) – Harlow · **80**
@@ -2776,9 +2768,9 @@ Haszno Score: **83**/100
 
 ## ELP Consult Ltd. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Technical Specialist in Molecular Biology or Protein Biochemistry(Mandarin speak](https://haszno.com/hu/allasok/kulso/684522) – United Kingdom · **76**
+- [Technical Specialist in Molecular Biology or Protein Biochemistry(Mandarin speak](https://haszno.com/hu/allasok/kulso/684522) – United Kingdom · **78**
 
 ## Ema (2)
 
@@ -3171,9 +3163,9 @@ Haszno Score: **74**/100
 
 ## Fivetran (1)
 
-Haszno Score: **84**/100
+Haszno Score: **87**/100
 
-- [UKI Enterprise Sales AE](https://haszno.com/hu/allasok/kulso/604040) – Remote, United Kingdom, EMEA · **84**
+- [UKI Enterprise Sales AE](https://haszno.com/hu/allasok/kulso/604040) – Remote, United Kingdom, EMEA · **87**
 
 ## Flosum (1)
 
@@ -4738,9 +4730,9 @@ Haszno Score: **68**/100
 
 ## Keyfactor, Inc. (1)
 
-Haszno Score: **86**/100
+Haszno Score: **81**/100
 
-- [Talent Acquisition Partner](https://haszno.com/hu/allasok/kulso/670058) – United Kingdom · remote · **86**
+- [Talent Acquisition Partner](https://haszno.com/hu/allasok/kulso/670058) – United Kingdom · remote · **81**
 
 ## Keyline Care Supported Living (3)
 
@@ -4807,9 +4799,9 @@ Haszno Score: **73**/100
 
 ## Kinsta (1)
 
-Haszno Score: **74**/100
+Haszno Score: **69**/100
 
-- [Paid Media Specialist](https://haszno.com/hu/allasok/kulso/670060) – United Kingdom · remote · **74**
+- [Paid Media Specialist](https://haszno.com/hu/allasok/kulso/670060) – United Kingdom · remote · **69**
 
 ## KM Education Recruitment Ltd (4)
 
@@ -4989,9 +4981,9 @@ Haszno Score: **68**/100
 
 ## Limbic (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Supervising Psychotherapist (UK)](https://haszno.com/hu/allasok/kulso/674885) – United Kingdom · remote · **78**
+- [Supervising Psychotherapist (UK)](https://haszno.com/hu/allasok/kulso/674885) – United Kingdom · remote · **73**
 
 ## LineTen (1)
 
@@ -5513,7 +5505,7 @@ Haszno Score: **74**/100
 - [Finance Specialist / Financial Accountant](https://haszno.com/hu/allasok/kulso/555842) – Weybridge · **73**
 - [Accounts Assistant](https://haszno.com/hu/allasok/kulso/555499) – Hertfordshire · **71**
 - [Management Accountant](https://haszno.com/hu/allasok/kulso/554392) – Reading · **73**
-- [Corporate Tax Senior](https://haszno.com/hu/allasok/kulso/544494) – Solihull · **74**
+- [Corporate Tax Senior](https://haszno.com/hu/allasok/kulso/544494) – Solihull · **71**
 
 ## Michael Page HR (2)
 
@@ -6662,10 +6654,10 @@ Haszno Score: **70**/100
 
 ## Ping Identity (2)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Incident Escalations Manager](https://haszno.com/hu/allasok/kulso/737160) – United Kingdom · remote · **76**
-- [Sr Professional Services Engagement Manager](https://haszno.com/hu/allasok/kulso/688505) – United Kingdom · remote · **78**
+- [Incident Escalations Manager](https://haszno.com/hu/allasok/kulso/737160) – United Kingdom · remote · **78**
+- [Sr Professional Services Engagement Manager](https://haszno.com/hu/allasok/kulso/688505) – United Kingdom · remote · **80**
 
 ## Pioneer Selection Ltd (15)
 
@@ -6814,9 +6806,9 @@ Haszno Score: **74**/100
 
 ## Precision Medicine Group (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [Regulatory and Start Up Specialist](https://haszno.com/hu/allasok/kulso/674880) – United Kingdom · remote · **81**
+- [Regulatory and Start Up Specialist](https://haszno.com/hu/allasok/kulso/674880) – United Kingdom · remote · **76**
 
 ## Premier Foods (1)
 

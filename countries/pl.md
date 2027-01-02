@@ -1,12 +1,13 @@
 # Poland – Lengyelország
 
-661 open jobs · 104 companies · Haszno Score 74/100 · 🆕 8 new in 24 h
+662 open jobs · 104 companies · Haszno Score 74/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
 - [Senior Program Manager](https://haszno.com/hu/allasok/kulso/840482) – HSP Group – Poland · **80** · 🆕
+- [Senior Engineering Manager](https://haszno.com/hu/allasok/kulso/841994) – Vonage – Poland · remote · **78** · 🆕
 - [Customer Experience Manager (English, Spanish and Portuguese)](https://haszno.com/hu/allasok/kulso/840494) – GetResponse – Poland · **70** · 🆕
 - [AIS ISC Digital &amp; AI Capabilities, Director](https://haszno.com/hu/allasok/kulso/836378) – GE HealthCare – Poland · **80** · 🆕
 - [Field Application Engineer IP&amp;E](https://haszno.com/hu/allasok/kulso/836423) – Arrow Electronics, Inc. – Poland · **88** · 🆕
@@ -333,11 +334,11 @@ Haszno Score: **70**/100
 
 ## GitLab (4)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Intermediate Backend Engineer, Pipeline Authoring](https://haszno.com/hu/allasok/kulso/795319) – Poland · remote · **78**
-- [Staff Software Engineer (Go), Security Platform\: Secrets Manager](https://haszno.com/hu/allasok/kulso/696089) – Poland · remote · **78**
-- [Staff Software Engineer, Security Platform\: Dependency Firewall and Build Security](https://haszno.com/hu/allasok/kulso/696088) – Poland · remote · **78**
+- [Staff Software Engineer (Go), Security Platform\: Secrets Manager](https://haszno.com/hu/allasok/kulso/696089) – Poland · remote · **76**
+- [Staff Software Engineer, Security Platform\: Dependency Firewall and Build Security](https://haszno.com/hu/allasok/kulso/696088) – Poland · remote · **76**
 - [Senior Software Engineer (Go), Security Platform\: Secrets Manager](https://haszno.com/hu/allasok/kulso/620919) – Poland · remote · **71**
 
 ## HEADSCOUT s.r.o. (1)
@@ -447,7 +448,7 @@ Haszno Score: **80**/100
 
 ## Lingaro (9)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Lead Business Analyst – Freelance](https://haszno.com/hu/allasok/kulso/837597) – Poland · remote · **84** · 🆕
 - [Fullstack Python Developer - freelance](https://haszno.com/hu/allasok/kulso/793568) – Poland · **77**
@@ -456,7 +457,7 @@ Haszno Score: **77**/100
 - [Senior Business Analyst - Freelance](https://haszno.com/hu/allasok/kulso/777922) – Poland · **77**
 - [Senior Business Analyst - Freelance](https://haszno.com/hu/allasok/kulso/766145) – Poland · remote · **82**
 - [Smart Manufacturing Consultant (Hands-on IT/OT + Cloud)](https://haszno.com/hu/allasok/kulso/737186) – Poland · remote · **66**
-- [Senior Products Portfolio &amp; Program Lead - T&amp;W](https://haszno.com/hu/allasok/kulso/674882) – Poland · remote · **78**
+- [Senior Products Portfolio &amp; Program Lead - T&amp;W](https://haszno.com/hu/allasok/kulso/674882) – Poland · remote · **73**
 - [Data Engineering Tech Lead - freelance](https://haszno.com/hu/allasok/kulso/591147) – Poland · remote · **73**
 
 ## LPP (92)
@@ -736,9 +737,9 @@ Haszno Score: **70**/100
 
 ## Nearform (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/674881) – Poland · remote · **73**
+- [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/674881) – Poland · remote · **68**
 
 ## OANDA (1)
 
@@ -994,10 +995,10 @@ Haszno Score: **80**/100
 
 ## Sopra Steria (2)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [BizTalk Developer](https://haszno.com/hu/allasok/kulso/689812) – Poland · **72**
-- [UX/UI Designer](https://haszno.com/hu/allasok/kulso/689789) – Poland · **72**
+- [BizTalk Developer](https://haszno.com/hu/allasok/kulso/689812) – Poland · **70**
+- [UX/UI Designer](https://haszno.com/hu/allasok/kulso/689789) – Poland · **70**
 
 ## Spacelift (2)
 
@@ -1164,11 +1165,12 @@ Haszno Score: **63**/100
 
 - [Python Tooling Engineer](https://haszno.com/hu/allasok/kulso/684536) – Poland · **63**
 
-## Vonage (1)
+## Vonage (2)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
-- [Mid-Market Account Manager (German Speaking)](https://haszno.com/hu/allasok/kulso/809728) – Poland · remote · **77**
+- [Senior Engineering Manager](https://haszno.com/hu/allasok/kulso/841994) – Poland · remote · **78** · 🆕
+- [Mid-Market Account Manager (German Speaking)](https://haszno.com/hu/allasok/kulso/809728) – Poland · remote · **80**
 
 ## Welo Global (2)
 

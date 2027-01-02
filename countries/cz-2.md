@@ -2428,9 +2428,9 @@ Haszno Score: **64**/100
 
 ## Kinsta (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Support Engineer - EMEA - FTC](https://haszno.com/hu/allasok/kulso/670057) – Czechia · remote · **78**
+- [Support Engineer - EMEA - FTC](https://haszno.com/hu/allasok/kulso/670057) – Czechia · remote · **73**
 
 ## kitikate s.r.o. (1)
 

@@ -1,15 +1,16 @@
 # Australia – Ausztrália
 
-110 open jobs · 60 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
+111 open jobs · 61 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [Technical Product Manager - AI Investing](https://haszno.com/hu/allasok/kulso/840476) – Bjak – Australia · **80** · 🆕
+- [VIP &amp; Institutional Sales](https://haszno.com/hu/allasok/kulso/842235) – Binance – Australia · remote · **80** · 🆕
 - [Sales Development Representative - Australia](https://haszno.com/hu/allasok/kulso/836314) – MATTR – Australia · **70** · 🆕
 - [Become a Vendor](https://haszno.com/hu/allasok/kulso/836343) – clockOn.io – Australia · **70** · 🆕
-- [Executive Assistant](https://haszno.com/hu/allasok/kulso/828986) – Ping Identity – Australia · remote · **76** · 🆕
+- [Executive Assistant](https://haszno.com/hu/allasok/kulso/828986) – Ping Identity – Australia · remote · **78** · 🆕
 
 ## ActiveCampaign (1)
 
@@ -53,6 +54,12 @@ Haszno Score: **65**/100
 Haszno Score: **70**/100
 
 - [Content Manager &amp; Digital Marketing Expert](https://haszno.com/hu/allasok/kulso/647955) – Australia · **70**
+
+## Binance (1)
+
+Haszno Score: **80**/100
+
+- [VIP &amp; Institutional Sales](https://haszno.com/hu/allasok/kulso/842235) – Australia · remote · **80** · 🆕
 
 ## Bjak (25)
 
@@ -110,9 +117,9 @@ Haszno Score: **70**/100
 
 ## Commvault (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Implementation Specialist, Professional Services](https://haszno.com/hu/allasok/kulso/756657) – Australia · remote · **80**
+- [Implementation Specialist, Professional Services](https://haszno.com/hu/allasok/kulso/756657) – Australia · remote · **75**
 
 ## Crowdstrike (1)
 
@@ -180,10 +187,10 @@ Haszno Score: **77**/100
 
 ## GitLab (2)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Candidate Experience Specialist, Contractor (AUS)](https://haszno.com/hu/allasok/kulso/770636) – Australia · remote · **80**
-- [Business Development Representative, Australia](https://haszno.com/hu/allasok/kulso/696326) – Australia · remote · **75**
+- [Business Development Representative, Australia](https://haszno.com/hu/allasok/kulso/696326) – Australia · remote · **73**
 
 ## Grondia (CampOne GmbH) (1)
 
@@ -318,9 +325,9 @@ Haszno Score: **68**/100
 
 ## Ping Identity (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Executive Assistant](https://haszno.com/hu/allasok/kulso/828986) – Australia · remote · **76** · 🆕
+- [Executive Assistant](https://haszno.com/hu/allasok/kulso/828986) – Australia · remote · **78** · 🆕
 
 ## Pont3 Pty Ltd (1)
 
@@ -372,10 +379,10 @@ Haszno Score: **71**/100
 
 ## Talentful (2)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Senior GTM Recruiter (6-month FTC)](https://haszno.com/hu/allasok/kulso/621168) – Australia · remote · **73**
-- [Senior Technical Recruiter (6-month FTC)](https://haszno.com/hu/allasok/kulso/621162) – Australia · remote · **73**
+- [Senior GTM Recruiter (6-month FTC)](https://haszno.com/hu/allasok/kulso/621168) – Australia · remote · **75**
+- [Senior Technical Recruiter (6-month FTC)](https://haszno.com/hu/allasok/kulso/621162) – Australia · remote · **75**
 
 ## TeraRecon, Inc. (1)
 

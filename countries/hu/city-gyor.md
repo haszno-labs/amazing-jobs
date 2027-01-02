@@ -1,6 +1,6 @@
 # Győr · Hungary – Magyarország
 
-76 open jobs · 51 companies · Haszno Score 77/100 · 🆕 6 new in 24 h
+75 open jobs · 50 companies · Haszno Score 77/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -133,12 +133,6 @@ Haszno Score: **78**/100
 Haszno Score: **70**/100
 
 - [Műszaki beszerző](https://haszno.com/hu/allasok/kulso/409335) – Győr · **70**
-
-## Gyhg Nonprofit Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Hulladékudvar felügyelő](https://haszno.com/hu/allasok/kulso/601448) – Győr · **68**
 
 ## Gyor Megyei Jogu Varos Utkezelo Szervezete (2)
 

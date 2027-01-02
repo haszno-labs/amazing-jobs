@@ -1,6 +1,6 @@
 # Other – Egyéb · Hungary – Magyarország
 
-204 open jobs · 114 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+200 open jobs · 114 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -83,15 +83,11 @@ Haszno Score: **78**/100
 
 - [falugondnok (tartósan távol lévő közalkalmazott helyettesítésére)](https://haszno.com/hu/allasok/kulso/575275) – Birján · **78**
 
-## Bkk Zrt. (6)
+## Bkk Zrt. (2)
 
-Haszno Score: **68**/100
+Haszno Score: **73**/100
 
 - [Várostérségi Koordinációs Munkatárs](https://haszno.com/hu/allasok/kulso/659325) – Budapest · **71**
-- [Forgalmi Modellező](https://haszno.com/hu/allasok/kulso/629827) – Hungary · **65**
-- [Közösségi Közlekedési Hálózattervező](https://haszno.com/hu/allasok/kulso/629826) – Hungary · **65**
-- [Senior Minőségmenedzsment Munkatárs](https://haszno.com/hu/allasok/kulso/629824) – Hungary · **65**
-- [Senior Szolgáltatásmonitoring Munkatárs](https://haszno.com/hu/allasok/kulso/629823) – Hungary · **65**
 - [Részvételiségi munkatárs (Határozott időre)](https://haszno.com/hu/allasok/kulso/585208) – Budapest · **75**
 
 ## BlackBelt (2)

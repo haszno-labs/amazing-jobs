@@ -1,13 +1,20 @@
 # Malaysia – Malajzia
 
-29 open jobs · 21 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+30 open jobs · 22 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Technical Manager (Kuala Lumpur, Malaysia)](https://haszno.com/hu/allasok/kulso/842236) – Ajax Systems – Malaysia · remote · **82** · 🆕
 - [Customer Success Manager - SEA (Malaysia)](https://haszno.com/hu/allasok/kulso/836398) – Uplift People Consulting – Malaysia · **73** · 🆕
 - [Application Architect](https://haszno.com/hu/allasok/kulso/827386) – Vectra Search Pte. Ltd. – Malaysia · **78** · 🆕
+
+## Ajax Systems (1)
+
+Haszno Score: **82**/100
+
+- [Technical Manager (Kuala Lumpur, Malaysia)](https://haszno.com/hu/allasok/kulso/842236) – Malaysia · remote · **82** · 🆕
 
 ## AML RightSource (1)
 

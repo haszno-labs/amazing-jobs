@@ -1,18 +1,14 @@
 # Chile
 
-29 open jobs · 18 companies · Haszno Score 71/100 · 🆕 1 new in 24 h
+29 open jobs · 18 companies · Haszno Score 71/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Chemistry Expert - AI Trainer (Chile)](https://haszno.com/hu/allasok/kulso/827476) – Anyone AI – Chile · **60** · 🆕
 
 ## Anyone AI (1)
 
 Haszno Score: **60**/100
 
-- [Chemistry Expert - AI Trainer (Chile)](https://haszno.com/hu/allasok/kulso/827476) – Chile · **60** · 🆕
+- [Chemistry Expert - AI Trainer (Chile)](https://haszno.com/hu/allasok/kulso/827476) – Chile · **60**
 
 ## BairesDev (1)
 

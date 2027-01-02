@@ -1,11 +1,12 @@
 # France – Franciaország
 
-742 open jobs · 77 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+742 open jobs · 78 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Principal Sales Engineer - France](https://haszno.com/hu/allasok/kulso/841996) – Zscaler – France · remote · **83** · 🆕
 - [Business Development Manager Networks](https://haszno.com/hu/allasok/kulso/836379) – Topcon Positioning Systems – France · **75** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
@@ -209,7 +210,7 @@ Haszno Score: **65**/100
 
 - [Market Access &amp; International Pricing Consultant](https://haszno.com/hu/allasok/kulso/477280) – France · **65**
 
-## Filigran (6)
+## Filigran (5)
 
 Haszno Score: **74**/100
 
@@ -218,7 +219,6 @@ Haszno Score: **74**/100
 - [Senior Customer Success - EMEA](https://haszno.com/hu/allasok/kulso/637299) – France · remote · **71**
 - [Senior Account Executive, France &amp; Benelux](https://haszno.com/hu/allasok/kulso/537346) – France · remote · **71**
 - [Senior Channel Account Executive, SEMEA](https://haszno.com/hu/allasok/kulso/537345) – France · remote · **71**
-- [Senior Software Engineer - XTM One](https://haszno.com/hu/allasok/kulso/512523) – France · remote · **72**
 
 ## Fusion Consulting (1)
 
@@ -913,9 +913,9 @@ Haszno Score: **70**/100
 
 ## Ping Identity (1)
 
-Haszno Score: **80**/100
+Haszno Score: **82**/100
 
-- [Director, Sales Engineering (Southern Europe)](https://haszno.com/hu/allasok/kulso/737162) – France · remote · **80**
+- [Director, Sales Engineering (Southern Europe)](https://haszno.com/hu/allasok/kulso/737162) – France · remote · **82**
 
 ## Precision Medicine Group (1)
 
@@ -1019,9 +1019,9 @@ Haszno Score: **73**/100
 
 ## Semperis (2)
 
-Haszno Score: **72**/100
+Haszno Score: **69**/100
 
-- [Large Enterprise Sales Director, France](https://haszno.com/hu/allasok/kulso/670056) – France · remote · **76**
+- [Large Enterprise Sales Director, France](https://haszno.com/hu/allasok/kulso/670056) – France · remote · **71**
 - [Customer Success Manager](https://haszno.com/hu/allasok/kulso/602141) – France · remote · **67**
 
 ## Skiill (2)
@@ -1047,21 +1047,21 @@ Haszno Score: **72**/100
 
 ## Sopra Steria (13)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
 - [My Job For Spain](https://haszno.com/hu/allasok/kulso/689854) – France · **70**
 - [consultant](https://haszno.com/hu/allasok/kulso/689853) – France · **70**
 - [Ingénieur cloud](https://haszno.com/hu/allasok/kulso/689834) – France · **70**
 - [RS Ingénieur Cloud - Paris](https://haszno.com/hu/allasok/kulso/689832) – France · **70**
 - [Manager Architecte Entreprise](https://haszno.com/hu/allasok/kulso/689830) – France · **70**
-- [dev java 2](https://haszno.com/hu/allasok/kulso/689815) – France · **72**
-- [Java/Angular Module Lead](https://haszno.com/hu/allasok/kulso/689798) – France · **72**
-- [Hiring Manager - Sopra Steria Germany](https://haszno.com/hu/allasok/kulso/689793) – France · **72**
-- [Mon offre d'emploi trop génial de formation](https://haszno.com/hu/allasok/kulso/689776) – France · **72**
-- [Ingénieur Systèmes - SG](https://haszno.com/hu/allasok/kulso/689769) – France · **72**
-- [Cooptation - Sopra Banking Software](https://haszno.com/hu/allasok/kulso/689768) – France · **72**
-- [Ingénieur Systèmes\_MBE](https://haszno.com/hu/allasok/kulso/689762) – France · **72**
-- [TESTJERFORMATIONSUPPORT](https://haszno.com/hu/allasok/kulso/689761) – France · **62**
+- [dev java 2](https://haszno.com/hu/allasok/kulso/689815) – France · **70**
+- [Java/Angular Module Lead](https://haszno.com/hu/allasok/kulso/689798) – France · **70**
+- [Hiring Manager - Sopra Steria Germany](https://haszno.com/hu/allasok/kulso/689793) – France · **70**
+- [Mon offre d'emploi trop génial de formation](https://haszno.com/hu/allasok/kulso/689776) – France · **70**
+- [Ingénieur Systèmes - SG](https://haszno.com/hu/allasok/kulso/689769) – France · **70**
+- [Cooptation - Sopra Banking Software](https://haszno.com/hu/allasok/kulso/689768) – France · **70**
+- [Ingénieur Systèmes\_MBE](https://haszno.com/hu/allasok/kulso/689762) – France · **70**
+- [TESTJERFORMATIONSUPPORT](https://haszno.com/hu/allasok/kulso/689761) – France · **60**
 
 ## Talent Quanta (3)
 
@@ -1134,3 +1134,9 @@ Haszno Score: **70**/100
 Haszno Score: **68**/100
 
 - [Prijmeme vodiča C+E , SK - FR - SK](https://haszno.com/hu/allasok/kulso/547693) – Francúzsko · **68**
+
+## Zscaler (1)
+
+Haszno Score: **83**/100
+
+- [Principal Sales Engineer - France](https://haszno.com/hu/allasok/kulso/841996) – France · remote · **83** · 🆕

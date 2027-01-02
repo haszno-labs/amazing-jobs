@@ -1,11 +1,12 @@
 # Netherlands – Hollandia
 
-182 open jobs · 67 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+183 open jobs · 67 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Enterprise Account Executive, Growth \| Remote \| Netherlands](https://haszno.com/hu/allasok/kulso/841997) – Grafana Labs – Netherlands · remote · **80** · 🆕
 - [Mid Market Account Executive - Benelux](https://haszno.com/hu/allasok/kulso/840588) – Samsara – Netherlands · **77** · 🆕
 
 ## ABN AMRO Bank N.V. (1)
@@ -181,10 +182,11 @@ Haszno Score: **74**/100
 - [Commercial Account Executive, Benelux](https://haszno.com/hu/allasok/kulso/620930) – Netherlands · remote · **73**
 - [Ecosystem Sales Manager - Benelux](https://haszno.com/hu/allasok/kulso/537328) – Netherlands · remote · **71**
 
-## Grafana Labs (4)
+## Grafana Labs (5)
 
-Haszno Score: **75**/100
+Haszno Score: **76**/100
 
+- [Enterprise Account Executive, Growth \| Remote \| Netherlands](https://haszno.com/hu/allasok/kulso/841997) – Netherlands · remote · **80** · 🆕
 - [Commercial Account Executive, Acquisition \| Remote \| Netherlands](https://haszno.com/hu/allasok/kulso/814482) – Netherlands · remote · **80**
 - [Major Account Executive \| Remote \| Netherlands](https://haszno.com/hu/allasok/kulso/706244) – Netherlands · remote · **80**
 - [Senior Observability Architect \| Netherlands \| Remote](https://haszno.com/hu/allasok/kulso/591151) – Netherlands · remote · **71**
@@ -364,9 +366,9 @@ Haszno Score: **66**/100
 
 ## Okta (1)
 
-Haszno Score: **72**/100
+Haszno Score: **74**/100
 
-- [Strategic Account Executive Auth0](https://haszno.com/hu/allasok/kulso/790111) – Netherlands · remote · **72**
+- [Strategic Account Executive Auth0](https://haszno.com/hu/allasok/kulso/790111) – Netherlands · remote · **74**
 
 ## OTTO Work Force Slovakia s.r.o. (6)
 
@@ -387,9 +389,9 @@ Haszno Score: **80**/100
 
 ## Qargo (1)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [Business Development Manager (Netherlands)](https://haszno.com/hu/allasok/kulso/684524) – Netherlands · **66**
+- [Business Development Manager (Netherlands)](https://haszno.com/hu/allasok/kulso/684524) – Netherlands · **68**
 
 ## Qblox (1)
 
@@ -428,10 +430,10 @@ Haszno Score: **78**/100
 
 ## Sopra Steria (2)
 
-Haszno Score: **67**/100
+Haszno Score: **65**/100
 
-- [Test\_621](https://haszno.com/hu/allasok/kulso/689806) – Netherlands · **72**
-- [TESTING GCF FUNCTIONS NL](https://haszno.com/hu/allasok/kulso/689767) – Netherlands · **62**
+- [Test\_621](https://haszno.com/hu/allasok/kulso/689806) – Netherlands · **70**
+- [TESTING GCF FUNCTIONS NL](https://haszno.com/hu/allasok/kulso/689767) – Netherlands · **60**
 
 ## T.W.S Tig Welding Support B.V. (2)
 

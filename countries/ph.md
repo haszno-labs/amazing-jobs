@@ -647,10 +647,10 @@ Haszno Score: **75**/100
 
 ## Study.com (2)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Practice Test Content Editor, Health (Contract)](https://haszno.com/hu/allasok/kulso/689739) – Philippines · **68**
-- [Practice Test Content Editor, Earth Science (Contract)](https://haszno.com/hu/allasok/kulso/689725) – Philippines · **68**
+- [Practice Test Content Editor, Health (Contract)](https://haszno.com/hu/allasok/kulso/689739) – Philippines · **66**
+- [Practice Test Content Editor, Earth Science (Contract)](https://haszno.com/hu/allasok/kulso/689725) – Philippines · **66**
 
 ## Supply Chimp (1)
 
@@ -691,9 +691,9 @@ Haszno Score: **70**/100
 
 ## Thumbtack (2)
 
-Haszno Score: **81**/100
+Haszno Score: **78**/100
 
-- [Workforce Management Planning Analyst (pooling)](https://haszno.com/hu/allasok/kulso/756661) – Philippines · remote · **84**
+- [Workforce Management Planning Analyst (pooling)](https://haszno.com/hu/allasok/kulso/756661) – Philippines · remote · **79**
 - [Senior Automation &amp; Process Specialist (pooling)](https://haszno.com/hu/allasok/kulso/742038) – Philippines · remote · **77**
 
 ## Toplent (1)

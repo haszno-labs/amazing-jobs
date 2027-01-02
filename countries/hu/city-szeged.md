@@ -1,6 +1,6 @@
 # Szeged · Hungary – Magyarország
 
-50 open jobs · 43 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
+44 open jobs · 37 companies · Haszno Score 78/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -21,12 +21,6 @@ Haszno Score: **70**/100
 Haszno Score: **74**/100
 
 - [Adatrögzítői munkakör](https://haszno.com/hu/allasok/kulso/659239) – Szeged · **74**
-
-## Bafu Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Pultos](https://haszno.com/hu/allasok/kulso/629888) – Szeged · **68**
 
 ## Bonafarm Csoport (1)
 
@@ -156,12 +150,6 @@ Haszno Score: **80**/100
 
 - [Értékesítési menedzser](https://haszno.com/hu/allasok/kulso/332842) – Szeged · **80**
 
-## Metrans Szeged Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Logisztikai adminisztrátor (SZEGED)](https://haszno.com/hu/allasok/kulso/629894) – Szeged · **68**
-
 ## Mind-Diák Iskolaszövetkezet (2)
 
 Haszno Score: **78**/100
@@ -199,12 +187,6 @@ Haszno Score: **81**/100
 
 - [KIA Értékesítési tanácsadó](https://haszno.com/hu/allasok/kulso/635855) – Szeged · **81**
 
-## Pc Trade Systems Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Hálózatépítő technikus](https://haszno.com/hu/allasok/kulso/629897) – Szeged · **68**
-
 ## Phoenix Pharma Zrt. (1)
 
 Haszno Score: **83**/100
@@ -222,18 +204,6 @@ Haszno Score: **88**/100
 Haszno Score: **92**/100
 
 - [Kirendeltség vezető](https://haszno.com/hu/allasok/kulso/563898) – Szeged · **92**
-
-## Sherry Tavasz Kft. (1)
-
-Haszno Score: **65**/100
-
-- [Könyvelő](https://haszno.com/hu/allasok/kulso/383980) – Szeged · **65**
-
-## Szegedi Kornyezetgazdalkodasi Nonprofit Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Kataszteri ügyintéző](https://haszno.com/hu/allasok/kulso/629896) – Szeged · **68**
 
 ## Szegedi Nemzetkozi Altalanos Iskola (1)
 
@@ -262,12 +232,6 @@ Haszno Score: **83**/100
 - [Címkéző (WHC014230)](https://haszno.com/hu/allasok/kulso/815037) – Szeged · **83**
 - [Villanyszerelő! (WHC014250)](https://haszno.com/hu/allasok/kulso/812113) – Szeged · **83**
 - [Töltő-kötő (WHC013983)](https://haszno.com/hu/allasok/kulso/811587) – Szeged · **83**
-
-## Xeronext Kft. (1)
-
-Haszno Score: **65**/100
-
-- [Szerviztechnikus](https://haszno.com/hu/allasok/kulso/307818) – Szeged · **65**
 
 ## Yettel Hungary (1)
 

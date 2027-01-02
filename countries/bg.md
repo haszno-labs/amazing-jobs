@@ -1,11 +1,12 @@
 # Bulgaria – Bulgária
 
-955 open jobs · 379 companies · Haszno Score 59/100 · 🆕 2 new in 24 h
+956 open jobs · 379 companies · Haszno Score 59/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Software Engineer - Mobile iOS (Remote Eligible in Bulgaria)](https://haszno.com/hu/allasok/kulso/841999) – Smartsheet – Bulgaria · remote · **80** · 🆕
 - [Principal Harness Engineer](https://haszno.com/hu/allasok/kulso/836407) – FICO – Bulgaria · **77** · 🆕
 - [Legal Counsel (UK&amp;I Transactions)](https://haszno.com/hu/allasok/kulso/827437) – DXC Technology – Bulgaria · **77** · 🆕
 
@@ -320,10 +321,11 @@ Haszno Score: **64**/100
 
 - [ШОФЬОР ТЕЖКОТОВАРЕН АВТОМОБИЛ НАД 12Т.МЕЖДУНАРОДНИ ПРЕВОЗИ](https://haszno.com/hu/allasok/kulso/553473) – Плевен · **64**
 
-## Smartsheet (3)
+## Smartsheet (4)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
+- [Software Engineer - Mobile iOS (Remote Eligible in Bulgaria)](https://haszno.com/hu/allasok/kulso/841999) – Bulgaria · remote · **80** · 🆕
 - [DevOps Engineer, Edge and Developer Experience (Remote Eligible in Bulgaria)](https://haszno.com/hu/allasok/kulso/706235) – Bulgaria · remote · **78**
 - [Product Readiness Manager (Remote eligible in Bulgaria)](https://haszno.com/hu/allasok/kulso/674875) – Bulgaria · remote · **76**
 - [Manager, Engineering (Remote Eligible in Bulgaria)](https://haszno.com/hu/allasok/kulso/516727) – Bulgaria · remote · **68**
@@ -336,9 +338,9 @@ Haszno Score: **73**/100
 
 ## Sopra Steria (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [BG\_TEST\_Java Developer (m-f-d)](https://haszno.com/hu/allasok/kulso/689788) – Bulgaria · **72**
+- [BG\_TEST\_Java Developer (m-f-d)](https://haszno.com/hu/allasok/kulso/689788) – Bulgaria · **70**
 
 ## SportsDirect.com Bulgaria EOOD (2)
 

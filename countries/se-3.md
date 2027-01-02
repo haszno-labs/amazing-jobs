@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-9,731 open jobs · 2,376 companies · Haszno Score 76/100 · 🆕 60 new in 24 h
+9,731 open jobs · 2,376 companies · Haszno Score 76/100 · 🆕 59 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -2970,13 +2970,13 @@ Haszno Score: **77**/100
 
 ## Sopra Steria (5)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Utvecklare C++](https://haszno.com/hu/allasok/kulso/689837) – Sweden · **70**
 - [Systemutvecklare .NET](https://haszno.com/hu/allasok/kulso/689836) – Sweden · **70**
-- [Senior Supply Chain Management Specialist Microsoft Dynamics 365 F&amp;O](https://haszno.com/hu/allasok/kulso/689817) – Sweden · **72**
-- [My Test Job for Sweden](https://haszno.com/hu/allasok/kulso/689805) – Sweden · **72**
-- [Accelerate 2027 Test för annons](https://haszno.com/hu/allasok/kulso/689780) – Sweden · **72**
+- [Senior Supply Chain Management Specialist Microsoft Dynamics 365 F&amp;O](https://haszno.com/hu/allasok/kulso/689817) – Sweden · **70**
+- [My Test Job for Sweden](https://haszno.com/hu/allasok/kulso/689805) – Sweden · **70**
+- [Accelerate 2027 Test för annons](https://haszno.com/hu/allasok/kulso/689780) – Sweden · **70**
 
 ## Soros Consulting AB (89)
 

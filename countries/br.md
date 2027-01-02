@@ -1,6 +1,6 @@
 # Brazil – Brazília
 
-314 open jobs · 201 companies · Haszno Score 71/100 · 🆕 8 new in 24 h
+312 open jobs · 200 companies · Haszno Score 71/100 · 🆕 8 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -26,12 +26,6 @@ Haszno Score: **70**/100
 - [Analista Red Team](https://haszno.com/hu/allasok/kulso/752282) – Brazil · **70**
 - [Analista de Segurança da Informação – Trend Micro](https://haszno.com/hu/allasok/kulso/752281) – Brazil · **70**
 - [Analista Blue Team](https://haszno.com/hu/allasok/kulso/752280) – Brazil · **70**
-
-## 3Y Health (1)
-
-Haszno Score: **75**/100
-
-- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/602378) – Brazil · remote · **75**
 
 ## 5C Company LLC (2)
 
@@ -136,10 +130,10 @@ Haszno Score: **65**/100
 
 ## Amplitude (2)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
 - [Enterprise Account Executive](https://haszno.com/hu/allasok/kulso/804260) – Brazil · remote · **80**
-- [General Manager, LATAM (Sales &amp; Partners)](https://haszno.com/hu/allasok/kulso/751222) – Brazil · remote · **82**
+- [General Manager, LATAM (Sales &amp; Partners)](https://haszno.com/hu/allasok/kulso/751222) – Brazil · remote · **77**
 
 ## Arena Analytics (1)
 
@@ -1241,7 +1235,7 @@ Haszno Score: **70**/100
 
 - [Sr. Engineering Manager, Revolving Credit Services](https://haszno.com/hu/allasok/kulso/783809) – Brazil · **70**
 
-## VTEX (5)
+## VTEX (4)
 
 Haszno Score: **74**/100
 
@@ -1249,7 +1243,6 @@ Haszno Score: **74**/100
 - [Senior Software Engineer (Platform Engineer), Cloud Governance](https://haszno.com/hu/allasok/kulso/665911) – Brazil · remote · **75**
 - [Senior Software Engineer (Platform Engineer), Cloud Storage](https://haszno.com/hu/allasok/kulso/665910) – Brazil · remote · **71**
 - [Staff Software Engineer, Backend](https://haszno.com/hu/allasok/kulso/665909) – Brazil · remote · **75**
-- [Analytics Engineer - Campaign Intelligence](https://haszno.com/hu/allasok/kulso/602370) – Brazil · remote · **73**
 
 ## Way2 Technology (2)
 

@@ -1,6 +1,6 @@
 # Törökbálint · Hungary – Magyarország
 
-24 open jobs · 12 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
+23 open jobs · 11 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -26,12 +26,6 @@ Haszno Score: **73**/100
 Haszno Score: **78**/100
 
 - [Sport manager](https://haszno.com/hu/allasok/kulso/841187) – Törökbálint · **78** · 🆕
-
-## Ela Solutions Ipari Kereskedelmi és Szolgáltató Kft. (1)
-
-Haszno Score: **71**/100
-
-- [CNC gépkezelő](https://haszno.com/hu/allasok/kulso/629760) – Törökbálint · **71**
 
 ## Flamstop Kft. (1)
 

@@ -113,9 +113,9 @@ Haszno Score: **78**/100
 
 ## Fivetran (1)
 
-Haszno Score: **88**/100
+Haszno Score: **91**/100
 
-- [International Accounting Manager](https://haszno.com/hu/allasok/kulso/604039) – Remote, Ireland, EMEA · **88**
+- [International Accounting Manager](https://haszno.com/hu/allasok/kulso/604039) – Remote, Ireland, EMEA · **91**
 
 ## Freebird Club (1)
 
@@ -164,9 +164,9 @@ Haszno Score: **69**/100
 
 ## Reddit (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Trust &amp; Safety Policy - User Rights Policy Senior Specialist (IE)](https://haszno.com/hu/allasok/kulso/674886) – Ireland · remote · **80**
+- [Trust &amp; Safety Policy - User Rights Policy Senior Specialist (IE)](https://haszno.com/hu/allasok/kulso/674886) – Ireland · remote · **75**
 
 ## Rise Technical Recruitment Limited (1)
 

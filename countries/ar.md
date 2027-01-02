@@ -1,18 +1,16 @@
 # Argentina – Argentína
 
-71 open jobs · 53 companies · Haszno Score 72/100 · 🆕 7 new in 24 h
+71 open jobs · 53 companies · Haszno Score 72/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [Marketing Lead - B2B SaaS Content &amp; Growth Manager](https://haszno.com/hu/allasok/kulso/836322) – Listo – Argentina · **70** · 🆕
 - [Customer Support Manager - Mendoza](https://haszno.com/hu/allasok/kulso/836390) – Motorola Solutions – Argentina · **77** · 🆕
 - [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/833577) – BigID – Argentina · remote · **76** · 🆕
 - [Sr CRA - Sponsor dedicated - Argentina Home Based](https://haszno.com/hu/allasok/kulso/827379) – Syneos Health India Private Limited – Argentina · **88** · 🆕
 - [(Fluent English) Technical Support Consultant (VPN &amp; Networking)](https://haszno.com/hu/allasok/kulso/827415) – SupportYourApp – Argentina · **77** · 🆕
-- [Physics Expert - AI Trainer (Argentina)](https://haszno.com/hu/allasok/kulso/827468) – Anyone AI – Argentina · **60** · 🆕
-- [AI-First UX/UI Graphic Designer (100% remote)](https://haszno.com/hu/allasok/kulso/827466) – Anyone AI – Argentina · **80** · 🆕
 
 ## AgileEngine (1)
 
@@ -22,16 +20,16 @@ Haszno Score: **77**/100
 
 ## Allata (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Product Owner](https://haszno.com/hu/allasok/kulso/689666) – Argentina · **65**
+- [Product Owner](https://haszno.com/hu/allasok/kulso/689666) – Argentina · **63**
 
 ## Anyone AI (2)
 
 Haszno Score: **70**/100
 
-- [Physics Expert - AI Trainer (Argentina)](https://haszno.com/hu/allasok/kulso/827468) – Argentina · **60** · 🆕
-- [AI-First UX/UI Graphic Designer (100% remote)](https://haszno.com/hu/allasok/kulso/827466) – Argentina · **80** · 🆕
+- [Physics Expert - AI Trainer (Argentina)](https://haszno.com/hu/allasok/kulso/827468) – Argentina · **60**
+- [AI-First UX/UI Graphic Designer (100% remote)](https://haszno.com/hu/allasok/kulso/827466) – Argentina · **80**
 
 ## Banco Comafi (1)
 
@@ -101,10 +99,10 @@ Haszno Score: **68**/100
 
 ## CookUnity (2)
 
-Haszno Score: **81**/100
+Haszno Score: **79**/100
 
-- [Senior Full Stack Software Engineer, Chef Marketing](https://haszno.com/hu/allasok/kulso/804240) – Argentina · remote · **82**
-- [Senior Designer, Horizons &amp; Creators](https://haszno.com/hu/allasok/kulso/795527) – Argentina · remote · **80**
+- [Senior Full Stack Software Engineer, Chef Marketing](https://haszno.com/hu/allasok/kulso/804240) – Argentina · remote · **80**
+- [Senior Designer, Horizons &amp; Creators](https://haszno.com/hu/allasok/kulso/795527) – Argentina · remote · **78**
 
 ## elev8.io (2)
 

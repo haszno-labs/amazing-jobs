@@ -1,6 +1,6 @@
 # Engineering – Mérnöki munka · Hungary – Magyarország
 
-270 open jobs · 181 companies · Haszno Score 76/100 · 🆕 18 new in 24 h
+263 open jobs · 177 companies · Haszno Score 77/100 · 🆕 18 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -49,14 +49,12 @@ Haszno Score: **76**/100
 
 - [Product engineer](https://haszno.com/hu/allasok/kulso/687668) – Cserkut · **76**
 
-## Arm Hungary Kft. (4)
+## Arm Hungary Kft. (2)
 
-Haszno Score: **70**/100
+Haszno Score: **74**/100
 
 - [Verification Engineer](https://haszno.com/hu/allasok/kulso/841277) – Hungary · **77** · 🆕
-- [Verification Engineer](https://haszno.com/hu/allasok/kulso/650802) – Hungary · **70**
 - [Hardware Verification Intern - Solutions Engineering](https://haszno.com/hu/allasok/kulso/650801) – Hungary · **70**
-- [Graduate Engineer, System IP Engineering](https://haszno.com/hu/allasok/kulso/450712) – Hungary · **62**
 
 ## Ashby (1)
 
@@ -218,12 +216,6 @@ Haszno Score: **73**/100
 Haszno Score: **81**/100
 
 - [Tartószerkezeti vezető tervező](https://haszno.com/hu/allasok/kulso/803306) – Pécs · **81**
-
-## Darusin Ipari Gyártó Szerelo és Szolgáltató Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Tervező mérnök](https://haszno.com/hu/allasok/kulso/629830) – Dunaújváros · **68**
 
 ## Dauch (2)
 
@@ -659,11 +651,10 @@ Haszno Score: **80**/100
 - [Pályakezdő tájépítész mérnök](https://haszno.com/hu/allasok/kulso/660550) – Budapest · **83**
 - [Pályafenntartási technikus](https://haszno.com/hu/allasok/kulso/641856) – Fonyod · **78**
 
-## Mav Szolgáltató Központ Zrt. (2)
+## Mav Szolgáltató Központ Zrt. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Környezetvédelmi szakértő](https://haszno.com/hu/allasok/kulso/629747) – Budapest · **73**
 - [Jegykiadó automata üzemeltető technikus](https://haszno.com/hu/allasok/kulso/589084) – Budapest · **78**
 
 ## Melecs Ews GmbH Magyarországi Fióktelepe (1)
@@ -810,12 +801,6 @@ Haszno Score: **78**/100
 Haszno Score: **83**/100
 
 - [Épületvillamossági tervező](https://haszno.com/hu/allasok/kulso/687699) – Csongrad · **83**
-
-## Pc Trade Systems Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Hálózatépítő technikus](https://haszno.com/hu/allasok/kulso/629897) – Szeged · **68**
 
 ## Pepperstone (1)
 
@@ -1067,12 +1052,6 @@ Haszno Score: **68**/100
 
 - [Concrete Technologist (Service life Assessment)](https://haszno.com/hu/allasok/kulso/499688) – Hungary · remote · **68**
 
-## Toyota Anyagmozgatas Magyarország Kft. (1)
-
-Haszno Score: **65**/100
-
-- [Szerviztechnikus- Pécs és vonzáskörzete](https://haszno.com/hu/allasok/kulso/484127) – Pécs · **65**
-
 ## Trenkwalder (7)
 
 Haszno Score: **73**/100
@@ -1180,12 +1159,6 @@ Haszno Score: **75**/100
 
 - [Talent Pool - Operations - Aviation Safety and Security](https://haszno.com/hu/allasok/kulso/783361) – Budapest · **78**
 - [Talent Pool - Operations - Engineering in Aviation](https://haszno.com/hu/allasok/kulso/760253) – Budapest · **71**
-
-## Xeronext Kft. (1)
-
-Haszno Score: **65**/100
-
-- [Szerviztechnikus](https://haszno.com/hu/allasok/kulso/307818) – Szeged · **65**
 
 ## Yanfeng (2)
 

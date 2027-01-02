@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/ca.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2027-01-02T05:11:30.392Z</updated>
+  <updated>2027-01-02T07:11:41.806Z</updated>
   <entry>
     <title>Senior Software Engineer (Conductor) – PocketHealth</title>
     <id>https://haszno.com/hu/allasok/kulso/840485</id>
@@ -61,6 +61,14 @@
     <published>2027-01-01T22:29:09.000Z</published>
     <updated>2027-01-01T22:29:09.000Z</updated>
     <summary>Canada · Haszno Score 75/100</summary>
+  </entry>
+  <entry>
+    <title>Principal Solutions Analyst – PointClickCare</title>
+    <id>https://haszno.com/hu/allasok/kulso/842274</id>
+    <link href="https://haszno.com/hu/allasok/kulso/842274"/>
+    <published>2027-01-01T21:57:37.000Z</published>
+    <updated>2027-01-01T21:57:37.000Z</updated>
+    <summary>remote · Haszno Score 80/100</summary>
   </entry>
   <entry>
     <title>Senior Security Engineer – Motive</title>
@@ -397,13 +405,5 @@
     <published>2026-12-31T19:35:34.000Z</published>
     <updated>2026-12-31T19:35:34.000Z</updated>
     <summary>Canada · Haszno Score 70/100</summary>
-  </entry>
-  <entry>
-    <title>Discipline Lead, Human Environment (British Columbia) - Work from Anywhere in Ca – Wood</title>
-    <id>https://haszno.com/hu/allasok/kulso/817761</id>
-    <link href="https://haszno.com/hu/allasok/kulso/817761"/>
-    <published>2026-12-31T19:35:33.000Z</published>
-    <updated>2026-12-31T19:35:33.000Z</updated>
-    <summary>Canada · Haszno Score 75/100</summary>
   </entry>
 </feed>

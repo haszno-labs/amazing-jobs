@@ -63,9 +63,9 @@ Haszno Score: **78**/100
 
 ## Chainguard (1)
 
-Haszno Score: **84**/100
+Haszno Score: **79**/100
 
-- [Business Development Representative, Middle East](https://haszno.com/hu/allasok/kulso/751221) – United Arab Emirates · remote · **84**
+- [Business Development Representative, Middle East](https://haszno.com/hu/allasok/kulso/751221) – United Arab Emirates · remote · **79**
 
 ## Cohere (1)
 
@@ -162,9 +162,9 @@ Haszno Score: **75**/100
 
 ## Instructure (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [Senior Account Executive (Education) - ROMENA](https://haszno.com/hu/allasok/kulso/756659) – United Arab Emirates · remote · **83**
+- [Senior Account Executive (Education) - ROMENA](https://haszno.com/hu/allasok/kulso/756659) – United Arab Emirates · remote · **78**
 
 ## Jobgether (1)
 

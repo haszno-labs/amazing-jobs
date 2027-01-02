@@ -1,6 +1,6 @@
 # Japan – Japán
 
-53 open jobs · 31 companies · Haszno Score 77/100 · 🆕 5 new in 24 h
+53 open jobs · 31 companies · Haszno Score 76/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -101,9 +101,9 @@ Haszno Score: **73**/100
 
 ## Cresta (1)
 
-Haszno Score: **82**/100
+Haszno Score: **77**/100
 
-- [Japan Marketing Manager](https://haszno.com/hu/allasok/kulso/756660) – Japan · remote · **82**
+- [Japan Marketing Manager](https://haszno.com/hu/allasok/kulso/756660) – Japan · remote · **77**
 
 ## Databricks (1)
 
@@ -144,9 +144,9 @@ Haszno Score: **70**/100
 
 ## Grafana Labs (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Enterprise Account Executive, Acquisition \| Tokyo, Japan](https://haszno.com/hu/allasok/kulso/756658) – Japan · remote · **80**
+- [Enterprise Account Executive, Acquisition \| Tokyo, Japan](https://haszno.com/hu/allasok/kulso/756658) – Japan · remote · **75**
 
 ## Instructure (1)
 
@@ -191,9 +191,9 @@ Haszno Score: **75**/100
 
 ## UpGuard (1)
 
-Haszno Score: **74**/100
+Haszno Score: **69**/100
 
-- [Country Manager, Japan](https://haszno.com/hu/allasok/kulso/751223) – Japan · remote · **74**
+- [Country Manager, Japan](https://haszno.com/hu/allasok/kulso/751223) – Japan · remote · **69**
 
 ## Vercel (1)
 

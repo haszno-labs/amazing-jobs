@@ -1,10 +1,10 @@
 # Peru
 
-102 open jobs · 21 companies · Haszno Score 75/100 · 🆕 10 new in 24 h
+102 open jobs · 21 companies · Haszno Score 75/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
 - [Asesor(a) de Atención al Cliente / Sin Experiencia / Turno Tarde / Remoto / Sin](https://haszno.com/hu/allasok/kulso/840524) – MDY – Peru · **77** · 🆕
 - [Trabaja todo en casa Asesor de ventas / Capa de solo 11 dias y firmas contrato /](https://haszno.com/hu/allasok/kulso/840546) – Konecta Brasil – Peru · **77** · 🆕
@@ -15,7 +15,6 @@
 - [¡Trabaja desde casa! / Con entrega de PC. /Asesor de ventas / Turno Mañana - Ben](https://haszno.com/hu/allasok/kulso/831766) – Konecta Brasil – Peru · **77** · 🆕
 - [Inicia mañana mismo!! asesor de upgrade desde casa / Remoto/ turno mañana / semi](https://haszno.com/hu/allasok/kulso/827392) – Partner Service SAC – Peru · **75** · 🆕
 - [¡Trabaja desde CASA! Atención al Cliente / FIJO S/ 1300/ Turno PM /Te Damos LA P](https://haszno.com/hu/allasok/kulso/827431) – Konecta Brasil – Peru · **77** · 🆕
-- [Chemistry Expert (Peru)](https://haszno.com/hu/allasok/kulso/827477) – Anyone AI – Peru · **80** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -33,7 +32,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **80**/100
 
-- [Chemistry Expert (Peru)](https://haszno.com/hu/allasok/kulso/827477) – Peru · **80** · 🆕
+- [Chemistry Expert (Peru)](https://haszno.com/hu/allasok/kulso/827477) – Peru · **80**
 
 ## ARCH LATAM (1)
 
@@ -72,9 +71,9 @@ Haszno Score: **70**/100
 
 ## Chamba Talent Sociedad Anonima Cerrada (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Intérprete Bilingüe Remoto / Inglés B2+ / Elige tus horas de trabajo](https://haszno.com/hu/allasok/kulso/689700) – Peru · **65**
+- [Intérprete Bilingüe Remoto / Inglés B2+ / Elige tus horas de trabajo](https://haszno.com/hu/allasok/kulso/689700) – Peru · **63**
 
 ## Clinicainternacional (1)
 

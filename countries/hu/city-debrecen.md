@@ -1,6 +1,6 @@
 # Debrecen · Hungary – Magyarország
 
-120 open jobs · 80 companies · Haszno Score 77/100 · 🆕 9 new in 24 h
+119 open jobs · 79 companies · Haszno Score 77/100 · 🆕 9 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -306,12 +306,6 @@ Haszno Score: **81**/100
 Haszno Score: **74**/100
 
 - [Diszpécser](https://haszno.com/hu/allasok/kulso/678697) – Debrecen · **74**
-
-## Lvc Diamond Kft. (1)
-
-Haszno Score: **71**/100
-
-- [Helpdesk szakértő (Debrecen)](https://haszno.com/hu/allasok/kulso/629778) – Debrecen · **71**
 
 ## Mads Marton Aron Iskolaszövetkezet (2)
 

@@ -1,6 +1,6 @@
 # Pécs · Hungary – Magyarország
 
-65 open jobs · 43 companies · Haszno Score 78/100
+59 open jobs · 38 companies · Haszno Score 79/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -27,12 +27,6 @@ Haszno Score: **73**/100
 Haszno Score: **73**/100
 
 - [Fenntarthatósági fejlesztési vezető](https://haszno.com/hu/allasok/kulso/740977) – Pécs · **73**
-
-## Cnc Partner Kft. (1)
-
-Haszno Score: **68**/100
-
-- [CNC Gépbeállító](https://haszno.com/hu/allasok/kulso/629860) – Pécs · **68**
 
 ## Concentrix (9)
 
@@ -171,24 +165,11 @@ Haszno Score: **74**/100
 
 - [Univerzális tanácsadó Pécs-Újmecsekaljai Fiók](https://haszno.com/hu/allasok/kulso/234106) – Pécs · **74**
 
-## Padthaiwokbar Kft. (2)
-
-Haszno Score: **73**/100
-
-- [éttermi dolgozó (wok-előkészítő) - Pécs](https://haszno.com/hu/allasok/kulso/629858) – Pécs · **73**
-- [Mosogató - Pécs](https://haszno.com/hu/allasok/kulso/629857) – Pécs · **73**
-
 ## Pepco Hungary Kft. (1)
 
 Haszno Score: **80**/100
 
 - [Üzletvezető (Pécs)](https://haszno.com/hu/allasok/kulso/769781) – Pécs · **80**
-
-## Prec Tech Kft. (1)
-
-Haszno Score: **68**/100
-
-- [CNC gépkezelő / fémforgácsoló](https://haszno.com/hu/allasok/kulso/629859) – Pécs · **68**
 
 ## Prodiák Iskolaszövetkezet (4)
 
@@ -210,12 +191,6 @@ Haszno Score: **76**/100
 Haszno Score: **78**/100
 
 - [LAKOSSÁGI TANÁCSADÓ - PÉCS IRGALMASOK](https://haszno.com/hu/allasok/kulso/660565) – Pécs · **78**
-
-## Seiren Hungary Kft. (1)
-
-Haszno Score: **71**/100
-
-- [Mechanikus karbantartó](https://haszno.com/hu/allasok/kulso/629855) – Pécs · **71**
 
 ## Shell Pécs Zsolnay Vilmos utca 4. (1)
 
@@ -241,12 +216,6 @@ Haszno Score: **86**/100
 
 - [Műszaki kontroller](https://haszno.com/hu/allasok/kulso/775556) – Pécs · **86**
 - [Kertész](https://haszno.com/hu/allasok/kulso/775551) – Pécs · **86**
-
-## Toyota Anyagmozgatas Magyarország Kft. (1)
-
-Haszno Score: **65**/100
-
-- [Szerviztechnikus- Pécs és vonzáskörzete](https://haszno.com/hu/allasok/kulso/484127) – Pécs · **65**
 
 ## Trenkwalder (1)
 
