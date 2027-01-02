@@ -1,6 +1,6 @@
 # Customer service – Ügyfélszolgálat · Hungary – Magyarország
 
-167 open jobs · 114 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
+166 open jobs · 113 companies · Haszno Score 76/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -537,12 +537,6 @@ Haszno Score: **78**/100
 Haszno Score: **71**/100
 
 - [Intern position](https://haszno.com/hu/allasok/kulso/632271) – Hungary · remote · **71**
-
-## Raiffeisen Bank Zrt. (1)
-
-Haszno Score: **73**/100
-
-- [TELEFONOS ÜGYFÉLSZOLGÁLATI TANÁCSADÓ - NYÍREGYHÁZA](https://haszno.com/hu/allasok/kulso/641879) – Nyíregyháza · **73**
 
 ## Red Bull (1)
 

@@ -1,6 +1,6 @@
 # Veszprém · Hungary – Magyarország
 
-47 open jobs · 36 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
+46 open jobs · 35 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -105,12 +105,6 @@ Haszno Score: **67**/100
 
 - [Éttermi munkatárs - Veszprém/Várpalota/Balatonfüred](https://haszno.com/hu/allasok/kulso/442453) – Veszprém · **67**
 
-## Komfort Bazis Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Szakeladó](https://haszno.com/hu/allasok/kulso/641909) – Veszprém · **68**
-
 ## Krka Magyarország Kft. (1)
 
 Haszno Score: **70**/100
@@ -197,7 +191,7 @@ Haszno Score: **83**/100
 Haszno Score: **72**/100
 
 - [Project Buyer](https://haszno.com/hu/allasok/kulso/735381) – Veszprém · **73**
-- [Projekt logisztikus (Supply Chain PTM)](https://haszno.com/hu/allasok/kulso/706653) – Veszprém · **73**
+- [Projekt logisztikus (Supply Chain PTM)](https://haszno.com/hu/allasok/kulso/706653) – Veszprém · **71**
 - [Projekt logisztikus (Supply Chain PTM)](https://haszno.com/hu/allasok/kulso/706652) – Veszprém · **71**
 - [Tesztmérnök](https://haszno.com/hu/allasok/kulso/706648) – Veszprém · **73**
 - [Project Launch Manager](https://haszno.com/hu/allasok/kulso/702950) – Veszprém · **71**

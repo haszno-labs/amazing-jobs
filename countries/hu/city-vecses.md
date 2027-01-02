@@ -1,6 +1,6 @@
 # Vecsés · Hungary – Magyarország
 
-29 open jobs · 21 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
+28 open jobs · 20 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -54,12 +54,6 @@ Haszno Score: **72**/100
 Haszno Score: **73**/100
 
 - [Telefonos ügyfélszolgálati munkatárs](https://haszno.com/hu/allasok/kulso/678707) – Vecsés · **73**
-
-## Dynamit Nobel Defence Hungary Zrt. (1)
-
-Haszno Score: **68**/100
-
-- [Minőségügyi technikus](https://haszno.com/hu/allasok/kulso/641854) – Vecsés · **68**
 
 ## Fresh Corner Restaurants Kft. (2)
 

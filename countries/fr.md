@@ -605,10 +605,10 @@ Haszno Score: **64**/100
 
 ## MERITIS (2)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
 - [Développeur python Banque (H/F)](https://haszno.com/hu/allasok/kulso/829795) – Paris, Île-de-France, France · **76**
-- [Ingénieur IA Générative - LLM et Agents (H/F)](https://haszno.com/hu/allasok/kulso/635307) – Valbonne, Provence-Alpes-Côte d'Azur, France · **69**
+- [Ingénieur IA Générative - LLM et Agents (H/F)](https://haszno.com/hu/allasok/kulso/635307) – Valbonne, Provence-Alpes-Côte d'Azur, France · **64**
 
 ## microDON (1)
 

@@ -285,11 +285,11 @@ Haszno Score: **62**/100
 
 ## Reģ. Nr. 40103023035 (3)
 
-Haszno Score: **59**/100
+Haszno Score: **57**/100
 
 - [Kravas automobiļa vadītājs](https://haszno.com/hu/allasok/kulso/589748) – Rīga · **59**
 - [Grāmatvedis (ceturtā līmeņa kvalifikācija)](https://haszno.com/hu/allasok/kulso/589560) – Rīga · **59**
-- [Remontatslēdznieks](https://haszno.com/hu/allasok/kulso/589517) – Rīga · **59**
+- [Remontatslēdznieks](https://haszno.com/hu/allasok/kulso/589517) – Rīga · **54**
 
 ## Reģ. Nr. 40103819643 (1)
 
@@ -331,14 +331,14 @@ Haszno Score: **59**/100
 
 ## Reģ. Nr. 40900009897 (6)
 
-Haszno Score: **65**/100
+Haszno Score: **64**/100
 
 - [Sētnieks](https://haszno.com/hu/allasok/kulso/792576) – Rīga · **66**
 - [Apkopējs](https://haszno.com/hu/allasok/kulso/792575) – Rīga · **66**
 - [Sētnieks](https://haszno.com/hu/allasok/kulso/792574) – Rīga · **66**
 - [Tehniskais strādnieks](https://haszno.com/hu/allasok/kulso/792573) – Rīga · **66**
 - [Sporta instruktors](https://haszno.com/hu/allasok/kulso/792572) – 158 · **66**
-- [Sētnieks](https://haszno.com/hu/allasok/kulso/589926) – Rīga · **57**
+- [Sētnieks](https://haszno.com/hu/allasok/kulso/589926) – Rīga · **52**
 
 ## Reģ. Nr. 40900010398 (1)
 
@@ -1115,7 +1115,7 @@ Haszno Score: **59**/100
 
 ## Reģ. Nr. 90000074738 (10)
 
-Haszno Score: **60**/100
+Haszno Score: **59**/100
 
 - [Sētnieks](https://haszno.com/hu/allasok/kulso/792597) – Jelgava · **66**
 - [Pirmsskolas izglītības sporta skolotājs](https://haszno.com/hu/allasok/kulso/653464) – Jelgava · **64**
@@ -1126,7 +1126,7 @@ Haszno Score: **60**/100
 - [Pirmsskolas izglītības mūzikas skolotājs](https://haszno.com/hu/allasok/kulso/589591) – Jelgava · **61**
 - [Pirmsskolas izglītības skolotājs](https://haszno.com/hu/allasok/kulso/589589) – Jelgava · **61**
 - [Izglītības darba speciālists](https://haszno.com/hu/allasok/kulso/589540) – Jelgava · **61**
-- [Skolotāja palīgs](https://haszno.com/hu/allasok/kulso/589335) – Jelgava · **61**
+- [Skolotāja palīgs](https://haszno.com/hu/allasok/kulso/589335) – Jelgava · **56**
 
 ## Reģ. Nr. 90000074812 (4)
 
@@ -1429,9 +1429,9 @@ Haszno Score: **59**/100
 
 ## Reģ. Nr. 90002056949 (1)
 
-Haszno Score: **59**/100
+Haszno Score: **54**/100
 
-- [Juriskonsults](https://haszno.com/hu/allasok/kulso/653428) – Rīga · **59**
+- [Juriskonsults](https://haszno.com/hu/allasok/kulso/653428) – Rīga · **54**
 
 ## Reģ. Nr. 90002056972 (2)
 

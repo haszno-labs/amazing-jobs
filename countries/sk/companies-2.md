@@ -6250,10 +6250,11 @@ Haszno Score: **81**/100
 
 - [Špecialista/ka kvality pre stroje a zariadenia](https://haszno.com/hu/allasok/kulso/584420) – Kolárovo · **81**
 
-## KRONOSPAN, s.r.o. (10)
+## KRONOSPAN, s.r.o. (11)
 
-Haszno Score: **78**/100
+Haszno Score: **79**/100
 
+- [Operátor lisovacej linky](https://haszno.com/hu/allasok/kulso/852204) – Lučenecká cesta 1335/21, Zvolen-Bučina · **86** · 🆕
 - [Elektrikár (m, ž)](https://haszno.com/hu/allasok/kulso/792640) – Lučenecká cesta 1335/21, Zvolen-Bučina · **86**
 - [Supervisor Electrician](https://haszno.com/hu/allasok/kulso/775529) – Presov · **75**
 - [Fitter](https://haszno.com/hu/allasok/kulso/655956) – Presov · **73**

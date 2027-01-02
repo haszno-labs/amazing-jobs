@@ -1,6 +1,6 @@
 # Kaposvár · Hungary – Magyarország
 
-21 open jobs · 18 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
+18 open jobs · 16 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -38,13 +38,6 @@ Haszno Score: **77**/100
 
 - [Eladó 20 óra (Kaposvár)](https://haszno.com/hu/allasok/kulso/792464) – Kaposvár · **77**
 
-## J Star Motion Hungary Kft. (2)
-
-Haszno Score: **71**/100
-
-- [Quality manager](https://haszno.com/hu/allasok/kulso/641864) – Kaposvár · **71**
-- [Porfestő Technikus](https://haszno.com/hu/allasok/kulso/641863) – Kaposvár · **71**
-
 ## Jetwing Hungary Kft. (1)
 
 Haszno Score: **70**/100
@@ -75,12 +68,6 @@ Haszno Score: **72**/100
 Haszno Score: **73**/100
 
 - [Szervizszerelő](https://haszno.com/hu/allasok/kulso/781678) – Kaposvár · **73**
-
-## Koto Autohaz Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Autóvillamosságszerelő](https://haszno.com/hu/allasok/kulso/629763) – Kaposvár · **68**
 
 ## Lidl (1)
 

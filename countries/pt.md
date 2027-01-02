@@ -1,6 +1,6 @@
 # Portugal – Portugália
 
-78 open jobs · 50 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
+77 open jobs · 49 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -82,12 +82,6 @@ Haszno Score: **75**/100
 - [Generative AI Engineer](https://haszno.com/hu/allasok/kulso/777049) – Lisbon, Portugal · remote · **76**
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/764430) – Lisbon, Portugal · remote · **74**
 
-## Codit (1)
-
-Haszno Score: **67**/100
-
-- [Senior Azure Developer (.NET &amp; C\#)](https://haszno.com/hu/allasok/kulso/641747) – Lisbon, Portugal · **67**
-
 ## Critical Software (2)
 
 Haszno Score: **71**/100
@@ -141,9 +135,9 @@ Haszno Score: **80**/100
 
 ## EverAI (1)
 
-Haszno Score: **85**/100
+Haszno Score: **82**/100
 
-- [LLM Engineer — Post-Training (Remote - Portugal)](https://haszno.com/hu/allasok/kulso/790086) – Portugal · remote · **85**
+- [LLM Engineer — Post-Training (Remote - Portugal)](https://haszno.com/hu/allasok/kulso/790086) – Portugal · remote · **82**
 
 ## FARFETCH (1)
 
@@ -201,9 +195,9 @@ Haszno Score: **68**/100
 
 ## Imaginary Cloud (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Senior Front-End Developer (Angular)](https://haszno.com/hu/allasok/kulso/707417) – Portugal · **70**
+- [Senior Front-End Developer (Angular)](https://haszno.com/hu/allasok/kulso/707417) – Portugal · **68**
 
 ## Inetum (2)
 

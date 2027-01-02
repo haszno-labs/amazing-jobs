@@ -195,9 +195,9 @@ Haszno Score: **73**/100
 
 ## UpGuard (1)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
-- [Country Manager, Japan](https://haszno.com/hu/allasok/kulso/751223) – Japan · remote · **71**
+- [Country Manager, Japan](https://haszno.com/hu/allasok/kulso/751223) – Japan · remote · **69**
 
 ## Vercel (1)
 

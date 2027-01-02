@@ -1,6 +1,6 @@
 # Other places – Többi település · Slovakia – Szlovákia
 
-1,733 open jobs
+1,734 open jobs
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -3649,8 +3649,9 @@
 - [Zootechnik / Zootechnička – chov dojníc](https://haszno.com/hu/allasok/kulso/576543) – Roľnícke podielnícke družstvo Zuberec – Družstevná 414, Zuberec · **71**
 - [Veterinárny lekár / Veterinárna lekárka – hovädzí dobytok](https://haszno.com/hu/allasok/kulso/576519) – Roľnícke podielnícke družstvo Zuberec – Družstevná 414, Zuberec · **69**
 
-## Zvolen-Bučina (4)
+## Zvolen-Bučina (5)
 
+- [Operátor lisovacej linky](https://haszno.com/hu/allasok/kulso/852204) – KRONOSPAN, s.r.o. – Lučenecká cesta 1335/21, Zvolen-Bučina · **86** · 🆕
 - [Elektrikár (m, ž)](https://haszno.com/hu/allasok/kulso/792640) – KRONOSPAN, s.r.o. – Lučenecká cesta 1335/21, Zvolen-Bučina · **86**
 - [Operátor/ka skladu hotových výrobkov s obsluhou VZV](https://haszno.com/hu/allasok/kulso/587893) – KRONOSPAN, s.r.o. – Lučenecká cesta 1335/21, Zvolen-Bučina · **77**
 - [Strojný zámočník / údržbár (m, ž)](https://haszno.com/hu/allasok/kulso/587131) – KRONOSPAN, s.r.o. – Lučenecká cesta 1335/21, Zvolen-Bučina · **77**

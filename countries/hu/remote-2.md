@@ -1,18 +1,12 @@
 # Remote work open from here – Innen is végezhető távmunka · Hungary – Magyarország
 
-3,410 open jobs · 1,246 companies · Haszno Score 73/100 · 🆕 14 new in 24 h
+3,405 open jobs · 1,246 companies · Haszno Score 73/100 · 🆕 16 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
-
-## Tufin (1)
-
-Haszno Score: **70**/100
-
-- [Channel Account Manager - EMEA](https://haszno.com/hu/allasok/kulso/499718) – remote · **70**
 
 ## Tulip Interfaces (3)
 

@@ -1,6 +1,6 @@
 # Pakistan – Pakisztán
 
-32 open jobs · 21 companies · Haszno Score 70/100 · 🆕 5 new in 24 h
+31 open jobs · 21 companies · Haszno Score 70/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -56,12 +56,11 @@ Haszno Score: **73**/100
 
 - [B2C Sales Representative](https://haszno.com/hu/allasok/kulso/840667) – Pakistan · **73** · 🆕
 
-## Contour Software (3)
+## Contour Software (2)
 
-Haszno Score: **69**/100
+Haszno Score: **72**/100
 
 - [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/655969) – Islamabad, Islāmābād, Pakistan · **71**
-- [Software Developer](https://haszno.com/hu/allasok/kulso/641751) – Lahore, Punjab, Pakistan · **62**
 - [Data Engineer](https://haszno.com/hu/allasok/kulso/634240) – Karāchi, Sindh, Pakistan · **73**
 
 ## Cyber System (1)

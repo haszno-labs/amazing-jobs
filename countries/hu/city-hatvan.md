@@ -1,6 +1,6 @@
 # Hatvan · Hungary – Magyarország
 
-31 open jobs · 9 companies · Haszno Score 82/100
+30 open jobs · 8 companies · Haszno Score 82/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -35,12 +35,6 @@ Haszno Score: **78**/100
 Haszno Score: **81**/100
 
 - [Értékesítési szaktanácsadó - Hatvan](https://haszno.com/hu/allasok/kulso/832533) – Hatvan · **81**
-
-## Johnson Electric Hungary Kft. (1)
-
-Haszno Score: **68**/100
-
-- [PCB Design Engineer](https://haszno.com/hu/allasok/kulso/641807) – Hatvan · **68**
 
 ## Lidl (1)
 

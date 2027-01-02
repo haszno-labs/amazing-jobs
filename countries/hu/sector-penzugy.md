@@ -1,11 +1,12 @@
 # Finance – Pénzügy · Hungary – Magyarország
 
-367 open jobs · 220 companies · Haszno Score 78/100 · 🆕 8 new in 24 h
+365 open jobs · 219 companies · Haszno Score 78/100 · 🆕 9 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
+- [Senior People Admin &amp; Payroll Associate](https://haszno.com/hu/allasok/kulso/852159) – Tesco Magyarország – Budapest · remote · **78** · 🆕
 - [Szenior operációs szakértő - Trade finance](https://haszno.com/hu/allasok/kulso/850992) – Erste Bank Hungary Zrt. – Hungary · **77** · 🆕
 - [Lakossági tanácsadó - Kaposvár](https://haszno.com/hu/allasok/kulso/850995) – Unicredit Bank Zrt. – Kaposvár · **88** · 🆕
 - [Senior bérszámfejtő](https://haszno.com/hu/allasok/kulso/851052) – Ict Europa Finance Zrt. – Budapest · **81** · 🆕
@@ -99,9 +100,9 @@ Haszno Score: **70**/100
 
 ## Alpok Audit Bt. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **66**/100
 
-- [Könyvelői csoportvezető](https://haszno.com/hu/allasok/kulso/268348) – Szombathely · **70**
+- [Könyvelői csoportvezető](https://haszno.com/hu/allasok/kulso/268348) – Szombathely · **66**
 
 ## Alteo Nyrt. (1)
 
@@ -519,12 +520,6 @@ Haszno Score: **80**/100
 
 - [Pénzügyi és Számviteli koordinátor](https://haszno.com/hu/allasok/kulso/654659) – Budapest · **80**
 
-## Fressnapf Deutschland (1)
-
-Haszno Score: **66**/100
-
-- [Accounts Payable Data Insights &amp; Performance SME](https://haszno.com/hu/allasok/kulso/581806) – Budapest · **66**
-
 ## FrieslandCampina (1)
 
 Haszno Score: **71**/100
@@ -668,9 +663,9 @@ Haszno Score: **83**/100
 
 ## IcruitmenT (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Sap Finance Control Consultant](https://haszno.com/hu/allasok/kulso/643068) – Budapest Metropolitan Area · **72**
+- [Sap Finance Control Consultant](https://haszno.com/hu/allasok/kulso/643068) – Budapest Metropolitan Area · **67**
 
 ## Ict Europa Finance Zrt. (4)
 
@@ -1167,12 +1162,11 @@ Haszno Score: **86**/100
 - [KISVÁLLALATI TANÁCSADÓ - DEBRECEN](https://haszno.com/hu/allasok/kulso/785221) – Debrecen · **88**
 - [KISVÁLLALATI TANÁCSADÓ - NYÍREGYHÁZA](https://haszno.com/hu/allasok/kulso/763246) – Nyíregyháza · **83**
 
-## Raiffeisen Bank Zrt. (7)
+## Raiffeisen Bank Zrt. (6)
 
-Haszno Score: **78**/100
+Haszno Score: **79**/100
 
 - [LAKOSSÁGI TANÁCSADÓ - PÉCS IRGALMASOK](https://haszno.com/hu/allasok/kulso/660565) – Pécs · **78**
-- [KISVÁLLALATI HITELOPERÁCIÓS MUNKATÁRS - NYÍREGYHÁZA](https://haszno.com/hu/allasok/kulso/641878) – Nyíregyháza · **73**
 - [PRIVATE BANKING TANÁCSADÓ - BUDAPEST](https://haszno.com/hu/allasok/kulso/589151) – Budapest · **83**
 - [KISVÁLLALATI TANÁCSADÓ - GÖDÖLLŐ](https://haszno.com/hu/allasok/kulso/499247) – Gödöllő · **75**
 - [LAKOSSÁGI TANÁCSADÓ - NYÍREGYHÁZA](https://haszno.com/hu/allasok/kulso/467478) – Nyíregyháza · **80**
@@ -1215,12 +1209,11 @@ Haszno Score: **75**/100
 
 - [Controlling Operations CF Senior Financial Analyst](https://haszno.com/hu/allasok/kulso/740925) – Budapest · **75**
 
-## SAP (3)
+## SAP (2)
 
-Haszno Score: **73**/100
+Haszno Score: **77**/100
 
 - [Machine Learning Engineer - Cloud ERP Core Finance team](https://haszno.com/hu/allasok/kulso/817378) – Budapest · **82**
-- [Application Engineer - Advanced Financial Closing team](https://haszno.com/hu/allasok/kulso/641732) – Budapest · **66**
 - [Junior Machine Learning Engineer -Advanced Financial Closing team](https://haszno.com/hu/allasok/kulso/625006) – Budapest · **71**
 
 ## Schaeffler (1)
@@ -1301,10 +1294,11 @@ Haszno Score: **65**/100
 
 - [Czech or Slovak Speaking Mall Finance Associate](https://haszno.com/hu/allasok/kulso/532474) – Hungary · **65**
 
-## Tesco Magyarország (1)
+## Tesco Magyarország (2)
 
-Haszno Score: **71**/100
+Haszno Score: **75**/100
 
+- [Senior People Admin &amp; Payroll Associate](https://haszno.com/hu/allasok/kulso/852159) – Budapest · remote · **78** · 🆕
 - [Czech or Slovak Speaking Mall Finance Associate](https://haszno.com/hu/allasok/kulso/749095) – Budapest · remote · **71**
 
 ## TESCO STORES SR, a.s. (3)
@@ -1420,7 +1414,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **75**/100
 
-- [Statutory and Accounting Manager Assistant](https://haszno.com/hu/allasok/kulso/706654) – Budapest · **76**
+- [Statutory and Accounting Manager Assistant](https://haszno.com/hu/allasok/kulso/706654) – Budapest · **74**
 - [Payroll Specialist - Fixed-term](https://haszno.com/hu/allasok/kulso/706651) – Budapest · **78**
 - [Statutory Accounting and Controlling Manager](https://haszno.com/hu/allasok/kulso/706650) – Budapest · **72**
 

@@ -1,13 +1,12 @@
 # Nyíregyháza · Hungary – Magyarország
 
-38 open jobs · 25 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
+35 open jobs · 24 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Főépítésvezető (magasépítés, FMV)](https://haszno.com/hu/allasok/kulso/850885) – Akm Metal Plusz Kft. – Nyíregyháza · **78** · 🆕
-- [Betanított munkás](https://haszno.com/hu/allasok/kulso/841338) – De Glass Kft. – Nyíregyháza · **78** · 🆕
 
 ## Akm Metal Plusz Kft. (1)
 
@@ -44,7 +43,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **78**/100
 
-- [Betanított munkás](https://haszno.com/hu/allasok/kulso/841338) – Nyíregyháza · **78** · 🆕
+- [Betanított munkás](https://haszno.com/hu/allasok/kulso/841338) – Nyíregyháza · **78**
 
 ## Erste Bank Hungary Zrt. (2)
 
@@ -88,12 +87,6 @@ Haszno Score: **76**/100
 Haszno Score: **73**/100
 
 - [Magasraktári Felülvizsgáló Technikus](https://haszno.com/hu/allasok/kulso/781686) – Nyíregyháza · **73**
-
-## Mav Palyamukodtetesi Zrt. (1)
-
-Haszno Score: **72**/100
-
-- [Műszerész (biztosítóberendezési területre)](https://haszno.com/hu/allasok/kulso/641869) – Nyíregyháza · **72**
 
 ## Minczer Laszlo Ferenc (1)
 
@@ -146,12 +139,10 @@ Haszno Score: **83**/100
 
 - [KISVÁLLALATI TANÁCSADÓ - NYÍREGYHÁZA](https://haszno.com/hu/allasok/kulso/763246) – Nyíregyháza · **83**
 
-## Raiffeisen Bank Zrt. (3)
+## Raiffeisen Bank Zrt. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **80**/100
 
-- [TELEFONOS ÜGYFÉLSZOLGÁLATI TANÁCSADÓ - NYÍREGYHÁZA](https://haszno.com/hu/allasok/kulso/641879) – Nyíregyháza · **73**
-- [KISVÁLLALATI HITELOPERÁCIÓS MUNKATÁRS - NYÍREGYHÁZA](https://haszno.com/hu/allasok/kulso/641878) – Nyíregyháza · **73**
 - [LAKOSSÁGI TANÁCSADÓ - NYÍREGYHÁZA](https://haszno.com/hu/allasok/kulso/467478) – Nyíregyháza · **80**
 
 ## Real Fem Bt. (1)

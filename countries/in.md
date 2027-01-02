@@ -1,6 +1,6 @@
 # India
 
-338 open jobs · 228 companies · Haszno Score 72/100 · 🆕 20 new in 24 h
+340 open jobs · 229 companies · Haszno Score 72/100 · 🆕 20 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -316,12 +316,6 @@ Haszno Score: **72**/100
 
 - [Professional I, WFM Planning &amp; Scheduling](https://haszno.com/hu/allasok/kulso/777876) – India · **72**
 
-## Concept Reply US (1)
-
-Haszno Score: **63**/100
-
-- [Senior .NET Full Stack Developer (React)](https://haszno.com/hu/allasok/kulso/641750) – Kochi, Kerala, India · **63**
-
 ## Conduent (2)
 
 Haszno Score: **77**/100
@@ -555,10 +549,10 @@ Haszno Score: **76**/100
 
 ## Freightos (2)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [L1 Customer Support Specialist- Night shift (EMEA and US hours)](https://haszno.com/hu/allasok/kulso/836272) – India · **75** · 🆕
-- [Airline Account Manager](https://haszno.com/hu/allasok/kulso/707397) – India · **70**
+- [Airline Account Manager](https://haszno.com/hu/allasok/kulso/707397) – India · **68**
 
 ## Genpact (1)
 
@@ -883,6 +877,12 @@ Haszno Score: **73**/100
 - [Product Manager, Performance Management](https://haszno.com/hu/allasok/kulso/783829) – India · **77**
 - [Project Intern, MDS](https://haszno.com/hu/allasok/kulso/757703) – India · **72**
 - [Platform Engineer, MDS SAP Security](https://haszno.com/hu/allasok/kulso/666494) – India · **70**
+
+## Mphasis (1)
+
+Haszno Score: **71**/100
+
+- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/852169) – Bengaluru, Karnataka, India · **71**
 
 ## MSD (1)
 
@@ -1432,6 +1432,13 @@ Haszno Score: **71**/100
 Haszno Score: **77**/100
 
 - [(IND) Software Engineer II](https://haszno.com/hu/allasok/kulso/784232) – India · **77**
+
+## Weaver India (2)
+
+Haszno Score: **78**/100
+
+- [AI and Agent Engineer - Senior Associate](https://haszno.com/hu/allasok/kulso/852168) – Bengaluru East, Karnataka, India · **78**
+- [AI and Agent Engineer - Senior Associate](https://haszno.com/hu/allasok/kulso/852166) – Velachery, Tamil Nadu, India · **78**
 
 ## WebEngage (7)
 

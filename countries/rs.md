@@ -1955,9 +1955,9 @@ Haszno Score: **59**/100
 
 ## EverAI (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [LLM Engineer — Post-Training (Remote - Serbia)](https://haszno.com/hu/allasok/kulso/591144) – Serbia · remote · **78**
+- [LLM Engineer — Post-Training (Remote - Serbia)](https://haszno.com/hu/allasok/kulso/591144) – Serbia · remote · **75**
 
 ## Evo DC d.o.o. (1)
 

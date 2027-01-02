@@ -1,11 +1,11 @@
 # Slovakia – Szlovákia
 
-10,742 open jobs · 3,718 companies · Haszno Score 73/100 · 🆕 23 new in 24 h
+10,743 open jobs · 3,718 companies · Haszno Score 73/100 · 🆕 24 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/sk.xml)
 
 - [All jobs by company (A–Z) – Minden állás cégek szerint (A–Z)](sk/companies.md) ([1](sk/companies.md) · [2](sk/companies-2.md) · [3](sk/companies-3.md) · [4](sk/companies-4.md) · [5](sk/companies-5.md))
-- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,202)
+- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,197)
 
 ## By city – Települések szerint
 
@@ -104,7 +104,7 @@
 | [Brezno](sk/city-brezno.md) | 15 |  |
 | [Sládkovičovo](sk/city-sladkovicovo.md) | 15 |  |
 | [Veľký Šariš](sk/city-velky-saris.md) | 15 |  |
-| [Other places – Többi település](sk/city-other.md) | 1,733 | 4 |
+| [Other places – Többi település](sk/city-other.md) | 1,734 | 5 |
 | [Place not given – Hely nincs megadva](sk/city-unknown.md) | 367 |  |
 
 ## By sector – Szakterület szerint
@@ -119,7 +119,7 @@
 | [Administration – Adminisztráció](sk/sector-adminisztracio.md) | 564 | 2 |
 | [IT](sk/sector-it.md) | 536 | 1 |
 | [Sales – Értékesítés](sk/sector-ertekesites.md) | 499 |  |
-| [Manufacturing – Gyártás](sk/sector-gyartas.md) | 481 | 2 |
+| [Manufacturing – Gyártás](sk/sector-gyartas.md) | 482 | 3 |
 | [Finance – Pénzügy](sk/sector-penzugy.md) | 279 |  |
 | [Healthcare – Egészségügy](sk/sector-egeszsegugy.md) | 258 |  |
 | [Logistics – Logisztika](sk/sector-logisztika.md) | 151 |  |
@@ -134,8 +134,9 @@
 | [Agriculture – Mezőgazdaság](sk/sector-mezogazdasag.md) | 15 |  |
 | [Beauty – Szépségipar](sk/sector-szepsegipar.md) | 8 |  |
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (23)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (24)
 
+- [Operátor lisovacej linky](https://haszno.com/hu/allasok/kulso/852204) – KRONOSPAN, s.r.o. – Lučenecká cesta 1335/21, Zvolen-Bučina · **86** · 🆕
 - [Čašník/čašníčka a vedúci/vedúca obsluhy /Olympia Pilsner Urquell Restaurant](https://haszno.com/hu/allasok/kulso/849919) – OLYMPIE s.r.o. – Lánska 941/53, Považská Bystrica · **79** · 🆕
 - [Obchodný zástupca/obchodná zástupkyňa - Ružomberok](https://haszno.com/hu/allasok/kulso/849918) – Partneri Slovak Telekom – Telekom Doma a Telekom Centrum – Ružomberok · **66** · 🆕
 - [Prípravár/ka, žeriavnik/čka s platom až 1887 € m/ž](https://haszno.com/hu/allasok/kulso/849917) – FARGUELL Nitra s.r.o. – Dolné hony 8, Nitra · **86** · 🆕

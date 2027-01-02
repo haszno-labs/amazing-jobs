@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/in.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2027-01-02T18:11:24.443Z</updated>
+  <updated>2027-01-02T19:11:27.813Z</updated>
   <entry>
     <title>Senior DevOps Engineer – o9 Solutions, Inc.</title>
     <id>https://haszno.com/hu/allasok/kulso/845802</id>
@@ -303,6 +303,30 @@
     <summary>India · Haszno Score 73/100</summary>
   </entry>
   <entry>
+    <title>Senior Software Engineer – Mphasis</title>
+    <id>https://haszno.com/hu/allasok/kulso/852169</id>
+    <link href="https://haszno.com/hu/allasok/kulso/852169"/>
+    <published>2027-01-01T00:00:00.000Z</published>
+    <updated>2027-01-01T00:00:00.000Z</updated>
+    <summary>Bengaluru, Karnataka, India · Haszno Score 71/100</summary>
+  </entry>
+  <entry>
+    <title>AI and Agent Engineer - Senior Associate – Weaver India</title>
+    <id>https://haszno.com/hu/allasok/kulso/852168</id>
+    <link href="https://haszno.com/hu/allasok/kulso/852168"/>
+    <published>2027-01-01T00:00:00.000Z</published>
+    <updated>2027-01-01T00:00:00.000Z</updated>
+    <summary>Bengaluru East, Karnataka, India · Haszno Score 78/100</summary>
+  </entry>
+  <entry>
+    <title>AI and Agent Engineer - Senior Associate – Weaver India</title>
+    <id>https://haszno.com/hu/allasok/kulso/852166</id>
+    <link href="https://haszno.com/hu/allasok/kulso/852166"/>
+    <published>2027-01-01T00:00:00.000Z</published>
+    <updated>2027-01-01T00:00:00.000Z</updated>
+    <summary>Velachery, Tamil Nadu, India · Haszno Score 78/100</summary>
+  </entry>
+  <entry>
     <title>Executive - SEO/ASO – CoinDCX</title>
     <id>https://haszno.com/hu/allasok/kulso/850863</id>
     <link href="https://haszno.com/hu/allasok/kulso/850863"/>
@@ -381,29 +405,5 @@
     <published>2026-12-31T19:35:29.000Z</published>
     <updated>2026-12-31T19:35:29.000Z</updated>
     <summary>India · Haszno Score 75/100</summary>
-  </entry>
-  <entry>
-    <title>Payroll Administrator – DMI</title>
-    <id>https://haszno.com/hu/allasok/kulso/817795</id>
-    <link href="https://haszno.com/hu/allasok/kulso/817795"/>
-    <published>2026-12-31T19:35:28.000Z</published>
-    <updated>2026-12-31T19:35:28.000Z</updated>
-    <summary>India · Haszno Score 75/100</summary>
-  </entry>
-  <entry>
-    <title>Artificial Intelligence Specialist – ZUUZ</title>
-    <id>https://haszno.com/hu/allasok/kulso/814950</id>
-    <link href="https://haszno.com/hu/allasok/kulso/814950"/>
-    <published>2026-12-31T18:42:06.872Z</published>
-    <updated>2026-12-31T18:42:06.872Z</updated>
-    <summary>Hyderabad, Telangana, India · Haszno Score 73/100</summary>
-  </entry>
-  <entry>
-    <title>Intermediate AI Engineer – Python, RAG, Agentic AI, ADK, MCP, GCP, Vertex AI, IBM Watsonx – UPS</title>
-    <id>https://haszno.com/hu/allasok/kulso/814949</id>
-    <link href="https://haszno.com/hu/allasok/kulso/814949"/>
-    <published>2026-12-31T18:42:06.871Z</published>
-    <updated>2026-12-31T18:42:06.871Z</updated>
-    <summary>Chennai, Tamil Nadu, India · Haszno Score 80/100</summary>
   </entry>
 </feed>

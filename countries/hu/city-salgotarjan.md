@@ -1,6 +1,6 @@
 # Salgótarján · Hungary – Magyarország
 
-26 open jobs · 13 companies · Haszno Score 77/100
+24 open jobs · 11 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -33,12 +33,6 @@ Haszno Score: **74**/100
 Haszno Score: **80**/100
 
 - [Pénzügyi tanácsadó - Salgótarján](https://haszno.com/hu/allasok/kulso/341178) – Salgótarján · **80**
-
-## Meh Zrt. (1)
-
-Haszno Score: **68**/100
-
-- [Targoncavezető](https://haszno.com/hu/allasok/kulso/490964) – Salgótarján · **68**
 
 ## Nograd Varmegyei Szent Lazar Kórház (13)
 
@@ -88,9 +82,3 @@ Haszno Score: **80**/100
 
 - [Üzletvezető - Salgótarján, Stop Shop](https://haszno.com/hu/allasok/kulso/442377) – Salgótarján · **80**
 - [Üzletvezető helyettes - Salgótarján, Stop Shop](https://haszno.com/hu/allasok/kulso/442376) – Salgótarján · **80**
-
-## Trenkwalder (1)
-
-Haszno Score: **65**/100
-
-- [Automation Engineer](https://haszno.com/hu/allasok/kulso/641836) – Salgótarján · **65**

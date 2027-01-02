@@ -1292,9 +1292,9 @@ Haszno Score: **80**/100
 
 ## Tesco Magyarország (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [CE Demand Planning Assistant](https://haszno.com/hu/allasok/kulso/643067) – Budaörs · remote · **73**
+- [CE Demand Planning Assistant](https://haszno.com/hu/allasok/kulso/643067) – Budaörs · remote · **68**
 
 ## TESCO STORES SR, a.s. (1)
 

@@ -1,11 +1,12 @@
 # Manufacturing – Gyártás · Slovakia – Szlovákia
 
-481 open jobs · 280 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+482 open jobs · 280 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Operátor lisovacej linky](https://haszno.com/hu/allasok/kulso/852204) – KRONOSPAN, s.r.o. – Lučenecká cesta 1335/21, Zvolen-Bučina · **86** · 🆕
 - [Operátor logistiky - S NÁSTUPNÝM BONUSOM 5OO € (m./ž.)](https://haszno.com/hu/allasok/kulso/843590) – ZF – Levice-Géňa · **76** · 🆕
 - [Hľadáme šikovných operátorov do závodu v Leviciach - nástup už od januára 2027!](https://haszno.com/hu/allasok/kulso/843584) – INDEX NOSLUŠ s.r.o. – Levice · **84** · 🆕
 
@@ -807,10 +808,11 @@ Haszno Score: **64**/100
 
 - [Operátor/ka zváracieho robota](https://haszno.com/hu/allasok/kulso/594545) – Beluša · **64**
 
-## KRONOSPAN, s.r.o. (2)
+## KRONOSPAN, s.r.o. (3)
 
-Haszno Score: **77**/100
+Haszno Score: **80**/100
 
+- [Operátor lisovacej linky](https://haszno.com/hu/allasok/kulso/852204) – Lučenecká cesta 1335/21, Zvolen-Bučina · **86** · 🆕
 - [Operátor/ka baliacej linky](https://haszno.com/hu/allasok/kulso/593891) – Lučenecká cesta 1335/21, Zvolen-Bučina · **77**
 - [Operátor/ka skladu hotových výrobkov s obsluhou VZV](https://haszno.com/hu/allasok/kulso/587893) – Lučenecká cesta 1335/21, Zvolen-Bučina · **77**
 

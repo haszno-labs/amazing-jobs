@@ -1,11 +1,12 @@
 # Spain – Spanyolország
 
-230 open jobs · 112 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
+232 open jobs · 114 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
+- [Senior Channel Manager - Spain](https://haszno.com/hu/allasok/kulso/851654) – Lightspeed Commerce – Spain · remote · **78** · 🆕
 - [Senior Mobile Engineer (Flutter / React Native)](https://haszno.com/hu/allasok/kulso/845741) – Space Dinosaurs – Spain · **70** · 🆕
 - [Senior Program Manager](https://haszno.com/hu/allasok/kulso/845829) – HSP Group – Spain · **80** · 🆕
 - [Senior Treasury Specialist](https://haszno.com/hu/allasok/kulso/840505) – BMAT – Spain · **73** · 🆕
@@ -210,10 +211,10 @@ Haszno Score: **88**/100
 
 ## EverAI (2)
 
-Haszno Score: **85**/100
+Haszno Score: **82**/100
 
-- [LLM Engineer — Post-Training (Remote - Spain)](https://haszno.com/hu/allasok/kulso/790089) – Spain · remote · **85**
-- [Performance Marketer (Remote - Spain)](https://haszno.com/hu/allasok/kulso/790077) – Spain · remote · **85**
+- [LLM Engineer — Post-Training (Remote - Spain)](https://haszno.com/hu/allasok/kulso/790089) – Spain · remote · **82**
+- [Performance Marketer (Remote - Spain)](https://haszno.com/hu/allasok/kulso/790077) – Spain · remote · **82**
 
 ## Exoticca (1)
 
@@ -383,6 +384,12 @@ Haszno Score: **66**/100
 
 - [AI Engineer - Remote (Spain)](https://haszno.com/hu/allasok/kulso/658707) – Barcelona, Catalonia, Spain · remote · **66**
 
+## Lightspeed Commerce (1)
+
+Haszno Score: **78**/100
+
+- [Senior Channel Manager - Spain](https://haszno.com/hu/allasok/kulso/851654) – Spain · remote · **78** · 🆕
+
 ## Manbau (1)
 
 Haszno Score: **65**/100
@@ -397,12 +404,12 @@ Haszno Score: **75**/100
 
 ## Mindrift (4)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/808248) – Spain · **77**
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/802506) – Spain · **77**
 - [Graba videos POV desde casa - Freelance remoto](https://haszno.com/hu/allasok/kulso/738422) – Spain · **72**
-- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/707403) – Spain · **72**
+- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/707403) – Spain · **70**
 
 ## Minsait (1)
 
@@ -688,6 +695,12 @@ Haszno Score: **80**/100
 Haszno Score: **69**/100
 
 - [IA y Automatización de Procesos](https://haszno.com/hu/allasok/kulso/779470) – Granada, Andalusia, Spain · **69**
+
+## Tokio Marine HCC (1)
+
+Haszno Score: **80**/100
+
+- [Senior Software Engineer AI](https://haszno.com/hu/allasok/kulso/852173) – Barcelona, Catalonia, Spain · remote · **80**
 
 ## TomTom (1)
 

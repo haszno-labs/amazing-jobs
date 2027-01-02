@@ -1,11 +1,12 @@
 # Netherlands – Hollandia
 
-182 open jobs · 66 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+183 open jobs · 66 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Hydrus - Voice Contributor - Dutch (Netherlands)](https://haszno.com/hu/allasok/kulso/851653) – Welo Global – Netherlands · remote · **81** · 🆕
 - [Enterprise Account Executive, Growth \| Remote \| Netherlands](https://haszno.com/hu/allasok/kulso/841997) – Grafana Labs – Netherlands · remote · **80** · 🆕
 - [Mid Market Account Executive - Benelux](https://haszno.com/hu/allasok/kulso/840588) – Samsara – Netherlands · **77** · 🆕
 
@@ -508,10 +509,11 @@ Haszno Score: **73**/100
 
 - [Account Executive, Net New IP Management](https://haszno.com/hu/allasok/kulso/808332) – Netherlands · **73**
 
-## Welo Global (1)
+## Welo Global (2)
 
-Haszno Score: **52**/100
+Haszno Score: **67**/100
 
+- [Hydrus - Voice Contributor - Dutch (Netherlands)](https://haszno.com/hu/allasok/kulso/851653) – Netherlands · remote · **81** · 🆕
 - [Ads Quality Rater - Dutch (Netherlands)](https://haszno.com/hu/allasok/kulso/572748) – Netherlands · remote · **52**
 
 ## Zscaler (2)

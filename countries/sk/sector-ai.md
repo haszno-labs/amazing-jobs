@@ -208,9 +208,9 @@ Haszno Score: **76**/100
 
 ## Takeda (1)
 
-Haszno Score: **64**/100
+Haszno Score: **67**/100
 
-- [Senior Platform Engineer – SAP BTP &amp; AI Solutions](https://haszno.com/hu/allasok/kulso/587986) – Svätoplukova, Bratislava · **64**
+- [Senior Platform Engineer – SAP BTP &amp; AI Solutions](https://haszno.com/hu/allasok/kulso/587986) – Svätoplukova, Bratislava · **67**
 
 ## Tatra banka, a.s. (4)
 

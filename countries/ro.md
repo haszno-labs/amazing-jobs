@@ -9,7 +9,7 @@
 - [ASISTENT BROKER, ACCES DIRECT LA MARII ASIGURATORII, ALLIANZ ȚIRIAC, GROUPAMA, GENERALII, SIGNAL INDUNA, NN ETC](https://haszno.com/hu/allasok/kulso/843727) – MORARU V. P. GHEORGHE PERSOANĂ FIZICĂ AUTORIZATĂ – București · remote · **49** · 🆕
 - [Operator Magazin online si masina gravare laser](https://haszno.com/hu/allasok/kulso/843728) – MARINA GIFT S.R.L. – Alba Iulia · **67** · 🆕
 - [ASISTENT(A) DE VANZARI-MAGAZIN DE MODA DAME DIN MALL BANEASA](https://haszno.com/hu/allasok/kulso/844997) – OFY GRUP SRL – București · **77** · 🆕
-- [Performance Marketer (Remote - Romania)](https://haszno.com/hu/allasok/kulso/847182) – EverAI – Romania · remote · **85** · 🆕
+- [Performance Marketer (Remote - Romania)](https://haszno.com/hu/allasok/kulso/847182) – EverAI – Romania · remote · **82** · 🆕
 - [Fractional Head of Sales (DACH)](https://haszno.com/hu/allasok/kulso/843744) – Remote Labs SRL – București · remote · **88** · 🆕
 - [LLM Application Developer](https://haszno.com/hu/allasok/kulso/843749) – Remote Labs SRL – București · remote · **88** · 🆕
 - [Technical Project Manager](https://haszno.com/hu/allasok/kulso/843839) – Remote Labs SRL – București · remote · **90** · 🆕
@@ -1675,10 +1675,10 @@ Haszno Score: **77**/100
 
 ## EverAI (2)
 
-Haszno Score: **82**/100
+Haszno Score: **79**/100
 
-- [Performance Marketer (Remote - Romania)](https://haszno.com/hu/allasok/kulso/847182) – Romania · remote · **85** · 🆕
-- [LLM Engineer — Post-Training (Remote - Romania)](https://haszno.com/hu/allasok/kulso/591152) – Romania · remote · **78**
+- [Performance Marketer (Remote - Romania)](https://haszno.com/hu/allasok/kulso/847182) – Romania · remote · **82** · 🆕
+- [LLM Engineer — Post-Training (Remote - Romania)](https://haszno.com/hu/allasok/kulso/591152) – Romania · remote · **75**
 
 ## Eviden (1)
 
@@ -2315,9 +2315,9 @@ Haszno Score: **74**/100
 
 ## KRONOS LIFE CONSTRUCT SRL (1)
 
-Haszno Score: **70**/100
+Haszno Score: **67**/100
 
-- [Inginer Ofertare - Decontare](https://haszno.com/hu/allasok/kulso/544530) – Târgu Mureș · **70**
+- [Inginer Ofertare - Decontare](https://haszno.com/hu/allasok/kulso/544530) – Târgu Mureș · **67**
 
 ## Kronospan Timber Sebes (1)
 

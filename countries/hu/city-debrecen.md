@@ -1,6 +1,6 @@
 # Debrecen · Hungary – Magyarország
 
-120 open jobs · 81 companies · Haszno Score 76/100 · 🆕 3 new in 24 h
+118 open jobs · 80 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -331,12 +331,11 @@ Haszno Score: **92**/100
 
 - [Pályamunkás](https://haszno.com/hu/allasok/kulso/761045) – Debrecen · **92**
 
-## Mav Palyamukodtetesi Zrt. (2)
+## Mav Palyamukodtetesi Zrt. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **81**/100
 
 - [Pályakarbantartó](https://haszno.com/hu/allasok/kulso/703533) – Debrecen · **81**
-- [Műszerész (biztosítóberendezési területre)](https://haszno.com/hu/allasok/kulso/641792) – Debrecen · **72**
 
 ## McCone Properties (2)
 
@@ -386,12 +385,6 @@ Haszno Score: **82**/100
 Haszno Score: **74**/100
 
 - [Laboratóriumi állatorvos](https://haszno.com/hu/allasok/kulso/261238) – Debrecen · **74**
-
-## Noritta Trade Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Raktáros](https://haszno.com/hu/allasok/kulso/641793) – Debrecen · **68**
 
 ## Opus Titasz Zrt. (1)
 

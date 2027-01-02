@@ -1,6 +1,6 @@
 # Other – Egyéb · Hungary – Magyarország
 
-205 open jobs · 114 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
+203 open jobs · 112 companies · Haszno Score 75/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -112,12 +112,6 @@ Haszno Score: **77**/100
 Haszno Score: **86**/100
 
 - [Álláslehetőségek a maklári Boschnál - Szellemi munkakörökben](https://haszno.com/hu/allasok/kulso/599226) – Maklár · **86**
-
-## Botok és Kovek Epites és Foldmunka Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Épületasztalos](https://haszno.com/hu/allasok/kulso/641914) – Szentgyorgyvolgy · **68**
 
 ## Budapest Főváros XIV. Kerület Zuglói Polgármesteri Hivatal (1)
 
@@ -392,12 +386,6 @@ Haszno Score: **72**/100
 Haszno Score: **83**/100
 
 - [Hídmérleg - kezelő](https://haszno.com/hu/allasok/kulso/845941) – Ráckeve · **83**
-
-## Komfort Bazis Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Szakeladó](https://haszno.com/hu/allasok/kulso/641909) – Veszprém · **68**
 
 ## Körös-Vidéki Vízügyi Igazgatóság (1)
 
@@ -677,9 +665,9 @@ Haszno Score: **62**/100
 
 ## Tessero (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [French speaking Order Specialist](https://haszno.com/hu/allasok/kulso/643071) – Budapest · **71**
+- [French speaking Order Specialist](https://haszno.com/hu/allasok/kulso/643071) – Budapest · **66**
 
 ## Teva Pharmaceuticals (1)
 
@@ -707,9 +695,9 @@ Haszno Score: **77**/100
 
 ## TRIGO (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [Medior Order-to-Cash Specialist](https://haszno.com/hu/allasok/kulso/643069) – Budapest · **71**
+- [Medior Order-to-Cash Specialist](https://haszno.com/hu/allasok/kulso/643069) – Budapest · **66**
 
 ## Újbuda Prizma Közhasznú Nonprofit Kft. (5)
 

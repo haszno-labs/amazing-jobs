@@ -1,6 +1,6 @@
 # Hospitality – Vendéglátás · Hungary – Magyarország
 
-209 open jobs · 95 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
+208 open jobs · 95 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -421,12 +421,11 @@ Haszno Score: **83**/100
 
 - [Magánklinikai Recepciós](https://haszno.com/hu/allasok/kulso/459107) – Budapest · **83**
 
-## Mega Logistic Zrt. (2)
+## Mega Logistic Zrt. (1)
 
-Haszno Score: **77**/100
+Haszno Score: **83**/100
 
 - [Recepciós](https://haszno.com/hu/allasok/kulso/794403) – Kaposvár · **83**
-- [Felszolgáló](https://haszno.com/hu/allasok/kulso/641867) – Hajmas · **71**
 
 ## Meininger Hotels (1)
 

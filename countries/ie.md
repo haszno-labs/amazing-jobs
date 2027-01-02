@@ -106,9 +106,9 @@ Haszno Score: **81**/100
 
 ## EverAI (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [LLM Engineer — Post-Training (Remote - Ireland)](https://haszno.com/hu/allasok/kulso/591146) – Ireland · remote · **78**
+- [LLM Engineer — Post-Training (Remote - Ireland)](https://haszno.com/hu/allasok/kulso/591146) – Ireland · remote · **75**
 
 ## Fivetran (1)
 

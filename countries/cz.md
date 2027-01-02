@@ -7766,9 +7766,9 @@ Haszno Score: **55**/100
 
 ## EverAI (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [LLM Engineer — Post-Training (Remote - Czech Republic)](https://haszno.com/hu/allasok/kulso/591149) – Czechia · remote · **78**
+- [LLM Engineer — Post-Training (Remote - Czech Republic)](https://haszno.com/hu/allasok/kulso/591149) – Czechia · remote · **75**
 
 ## EVEREST GULMI s.r.o. (1)
 

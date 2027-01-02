@@ -2195,7 +2195,7 @@ Haszno Score: **76**/100
 - [Barista - 8 hour](https://haszno.com/hu/allasok/kulso/543394) – Carlisle · **75**
 - [Barista Maestro](https://haszno.com/hu/allasok/kulso/543393) – Sheffield · **77**
 - [Barista](https://haszno.com/hu/allasok/kulso/541688) – Borehamwood · **75**
-- [Barista](https://haszno.com/hu/allasok/kulso/541684) – St. Albans · **73**
+- [Barista](https://haszno.com/hu/allasok/kulso/541684) – St. Albans · **70**
 
 ## CoStar (1)
 

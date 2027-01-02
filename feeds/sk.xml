@@ -5,7 +5,15 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/sk.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2027-01-02T17:11:23.492Z</updated>
+  <updated>2027-01-02T19:11:27.813Z</updated>
+  <entry>
+    <title>Operátor lisovacej linky – KRONOSPAN, s.r.o.</title>
+    <id>https://haszno.com/hu/allasok/kulso/852204</id>
+    <link href="https://haszno.com/hu/allasok/kulso/852204"/>
+    <published>2027-01-02T00:00:00.000Z</published>
+    <updated>2027-01-02T00:00:00.000Z</updated>
+    <summary>Lučenecká cesta 1335/21, Zvolen-Bučina · Haszno Score 86/100</summary>
+  </entry>
   <entry>
     <title>Čašník/čašníčka a vedúci/vedúca obsluhy /Olympia Pilsner Urquell Restaurant – OLYMPIE s.r.o.</title>
     <id>https://haszno.com/hu/allasok/kulso/849919</id>
@@ -397,13 +405,5 @@
     <published>2027-01-01T00:00:00.000Z</published>
     <updated>2027-01-01T00:00:00.000Z</updated>
     <summary>Južná trieda 66, Košice · Haszno Score 79/100</summary>
-  </entry>
-  <entry>
-    <title>Čašník/čašníčka, Hotel Ovruč – APLEND, s.r.o.</title>
-    <id>https://haszno.com/hu/allasok/kulso/843603</id>
-    <link href="https://haszno.com/hu/allasok/kulso/843603"/>
-    <published>2027-01-01T00:00:00.000Z</published>
-    <updated>2027-01-01T00:00:00.000Z</updated>
-    <summary>Štrbské Pleso, Vysoké Tatry · Haszno Score 86/100</summary>
   </entry>
 </feed>

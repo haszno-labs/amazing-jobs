@@ -1,10 +1,102 @@
 # United States – Egyesült Államok
 
-10,998 open jobs · 7,804 companies · Haszno Score 71/100 · 🆕 447 new in 24 h
+11,056 open jobs · 7,808 companies · Haszno Score 71/100 · 🆕 494 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [#–D](us.md) · [D–K](us-2.md) · [K–R](us-3.md) · [R–W](us-4.md) · **W–Z**
+
+## Workiva (4)
+
+Haszno Score: **74**/100
+
+- [Senior Director of Strategic Planning and Analysis](https://haszno.com/hu/allasok/kulso/836427) – United States · **77** · 🆕
+- [Principal Product Designer](https://haszno.com/hu/allasok/kulso/836422) – United States · **77** · 🆕
+- [Senior Leave &amp; Accommodations Partner (US, Canada, Brazil)](https://haszno.com/hu/allasok/kulso/771757) – United States · **72**
+- [Senior Partner Sales Executive - Financial Services](https://haszno.com/hu/allasok/kulso/671118) – United States · **70**
+
+## WORKMAN FARMS INC (2)
+
+Haszno Score: **74**/100
+
+- [Farm worker labor](https://haszno.com/hu/allasok/kulso/705043) – Hazel, KY · **70**
+- [Farm worker labor](https://haszno.com/hu/allasok/kulso/699351) – Hazel, KY · **78**
+
+## WorkWave (6)
+
+Haszno Score: **82**/100
+
+- [Principal Financial Analyst, FP&amp;A](https://haszno.com/hu/allasok/kulso/851912) – United States · remote · **81** · 🆕
+- [Senior Product-Led Growth Marketing Manager](https://haszno.com/hu/allasok/kulso/799901) – United States · remote · **83**
+- [Customer Success Specialist](https://haszno.com/hu/allasok/kulso/790292) – United States · remote · **85**
+- [Director, Deal Desk](https://haszno.com/hu/allasok/kulso/790291) – United States · remote · **81**
+- [Senior Product Marketing Manager](https://haszno.com/hu/allasok/kulso/790290) – United States · remote · **83**
+- [Account Manager - SMB Sales](https://haszno.com/hu/allasok/kulso/652083) – United States · remote · **78**
+
+## World Fuel Services (1)
+
+Haszno Score: **73**/100
+
+- [Senior Wholesale Fuel Sales Executive](https://haszno.com/hu/allasok/kulso/836401) – United States · **73** · 🆕
+
+## World Relief (4)
+
+Haszno Score: **73**/100
+
+- [Employee Relations Investigator - 2025951](https://haszno.com/hu/allasok/kulso/804290) – United States · remote · **76**
+- [National Director of Principal Gifts - 2025728](https://haszno.com/hu/allasok/kulso/804285) – United States · remote · **76**
+- [Advancement Data and Reporting Analyst - 2025960](https://haszno.com/hu/allasok/kulso/737385) – United States · remote · **69**
+- [Director, Monitoring, Evaluation, Accountability, and Learning - 2025948](https://haszno.com/hu/allasok/kulso/737380) – United States · remote · **71**
+
+## World Vision International (1)
+
+Haszno Score: **65**/100
+
+- [Senior Finance Program Manager](https://haszno.com/hu/allasok/kulso/657457) – United States · **65**
+
+## Worldly (1)
+
+Haszno Score: **72**/100
+
+- [Account Manager, Supply Chain ESG](https://haszno.com/hu/allasok/kulso/647420) – United States · remote · **72**
+
+## WorldPantry.com (1)
+
+Haszno Score: **65**/100
+
+- [Web Developer](https://haszno.com/hu/allasok/kulso/666531) – United States · **65**
+
+## Worldwide Clinical Trials (2)
+
+Haszno Score: **74**/100
+
+- [Executive Director, Global FP&amp;A and Business Partnering](https://haszno.com/hu/allasok/kulso/836412) – United States · **77** · 🆕
+- [In-House Clinical Research Associate I](https://haszno.com/hu/allasok/kulso/647832) – United States · **70**
+
+## Worthington Farms, Inc. (1)
+
+Haszno Score: **69**/100
+
+- [Horticultural Worker I](https://haszno.com/hu/allasok/kulso/705368) – Greenville, NC · **69**
+
+## Wowza Media Systems (2)
+
+Haszno Score: **68**/100
+
+- [Vice President, Marketing](https://haszno.com/hu/allasok/kulso/777895) – United States · **68**
+- [Vice President, Technical Account Management](https://haszno.com/hu/allasok/kulso/777880) – United States · **68**
+
+## Wpromote (7)
+
+Haszno Score: **79**/100
+
+- [Associate Director, Paid Social](https://haszno.com/hu/allasok/kulso/804281) – United States · remote · **80**
+- [Associate Director, Performance Creative](https://haszno.com/hu/allasok/kulso/804279) – United States · remote · **80**
+- [B2B Account Director (ABM Focus)](https://haszno.com/hu/allasok/kulso/804278) – United States · remote · **78**
+- [Director, Earned and Owned Strategy (SEO and Content)](https://haszno.com/hu/allasok/kulso/804277) – United States · remote · **82**
+- [Director, Client Strategy (Media Strategy)](https://haszno.com/hu/allasok/kulso/804274) – United States · remote · **84**
+- [Director, SEO](https://haszno.com/hu/allasok/kulso/804273) – United States · remote · **78**
+- [Manager, Technical Account Management](https://haszno.com/hu/allasok/kulso/662013) – United States · **70**
 
 ## WPS Health Solutions (1)
 
@@ -143,8 +235,8 @@ Haszno Score: **70**/100
 
 Haszno Score: **81**/100
 
-- [Regional Business Director, South Central](https://haszno.com/hu/allasok/kulso/837858) – United States · remote · **86** · 🆕
-- [Regional Business Director, Southeast](https://haszno.com/hu/allasok/kulso/837852) – United States · remote · **86** · 🆕
+- [Regional Business Director, South Central](https://haszno.com/hu/allasok/kulso/837858) – United States · remote · **86**
+- [Regional Business Director, Southeast](https://haszno.com/hu/allasok/kulso/837852) – United States · remote · **86**
 - [Regional Business Director, Mid-Atlantic South](https://haszno.com/hu/allasok/kulso/688738) – United States · remote · **79**
 - [Regional Business Director, Midwest](https://haszno.com/hu/allasok/kulso/688733) – United States · remote · **79**
 - [Regional Business Director, Northwest](https://haszno.com/hu/allasok/kulso/665907) – United States · remote · **79**
@@ -277,10 +369,13 @@ Haszno Score: **77**/100
 
 - [Ag Equipment Operator](https://haszno.com/hu/allasok/kulso/784350) – Spearman, TX · **77**
 
-## YipitData (5)
+## YipitData (8)
 
 Haszno Score: **77**/100
 
+- [Business Development Executive](https://haszno.com/hu/allasok/kulso/851931) – United States · remote · **76** · 🆕
+- [Employment Counsel](https://haszno.com/hu/allasok/kulso/851926) – United States · remote · **78** · 🆕
+- [Group Product Manager, Investor Experience](https://haszno.com/hu/allasok/kulso/851921) – United States · remote · **74** · 🆕
 - [Associate Demand Generation Manager](https://haszno.com/hu/allasok/kulso/795550) – United States · remote · **76**
 - [Head of Data Feeds](https://haszno.com/hu/allasok/kulso/795547) – United States · remote · **76**
 - [Insights Associate - Retail](https://haszno.com/hu/allasok/kulso/795544) – United States · remote · **78**
@@ -367,10 +462,12 @@ Haszno Score: **65**/100
 
 - [Sr. Developer, API](https://haszno.com/hu/allasok/kulso/684465) – United States · **65**
 
-## Yubico (6)
+## Yubico (8)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
+- [Enterprise Account Director, Department of Defense](https://haszno.com/hu/allasok/kulso/851885) – United States · remote · **82** · 🆕
+- [Pricing &amp; Packaging Director](https://haszno.com/hu/allasok/kulso/851881) – United States · remote · **80** · 🆕
 - [Technical Product Marketing Director (Cybersecurity &amp; Identity)](https://haszno.com/hu/allasok/kulso/788534) – United States · **77**
 - [Corporate Counsel, Commercial (Technology)](https://haszno.com/hu/allasok/kulso/771601) – United States · **72**
 - [Pricing &amp; Packaging Director](https://haszno.com/hu/allasok/kulso/771600) – United States · **72**

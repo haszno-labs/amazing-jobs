@@ -1,6 +1,6 @@
 # Cleaning – Takarítás · Hungary – Magyarország
 
-59 open jobs · 40 companies · Haszno Score 79/100
+56 open jobs · 38 companies · Haszno Score 79/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -16,12 +16,11 @@ Haszno Score: **65**/100
 
 - [Takarító](https://haszno.com/hu/allasok/kulso/760978) – Budapest · **65**
 
-## B N Magyarország Kft. (2)
+## B N Magyarország Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
 - [Takarítási területi vezető](https://haszno.com/hu/allasok/kulso/678675) – Hungary · **68**
-- [Takarító (Nagykanizsa)](https://haszno.com/hu/allasok/kulso/641916) – Nagykanizsa · **71**
 
 ## B+N Referencia Zrt. (2)
 
@@ -138,12 +137,6 @@ Haszno Score: **85**/100
 - [Concierge diákmunka városligeti gyógyfürdőben](https://haszno.com/hu/allasok/kulso/823361) – Budapest · **85**
 - [Takarító Supervisor főzőiskolában - Diákmunka](https://haszno.com/hu/allasok/kulso/823360) – Budapest · **85**
 
-## Mav Palyamukodtetesi Zrt. (1)
-
-Haszno Score: **76**/100
-
-- [Fegyveres biztonsági őr](https://haszno.com/hu/allasok/kulso/641763) – Székesfehérvár · **76**
-
 ## Mind-Diák Iskolaszövetkezet (1)
 
 Haszno Score: **75**/100
@@ -234,12 +227,6 @@ Haszno Score: **74**/100
 Haszno Score: **85**/100
 
 - [Álláslehetőség nyíregyházi szállodában takarítónői pozícióban](https://haszno.com/hu/allasok/kulso/761049) – Nyíregyháza · **85**
-
-## Vm Car Mobility Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Autómosó](https://haszno.com/hu/allasok/kulso/641757) – Székesfehérvár · **68**
 
 ## WHC Diák Iskolaszövetkezet (1)
 

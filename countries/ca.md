@@ -12,8 +12,8 @@
 - [Senior Meta Media Buyer and Creative Strategist](https://haszno.com/hu/allasok/kulso/845751) – Sweat Pants Agency – Canada · **75** · 🆕
 - [Banquier Virtuel Senior- Mandatoire Certification RISR et expérience crédit](https://haszno.com/hu/allasok/kulso/845756) – BMO – Canada · **73** · 🆕
 - [Ecommerce Performance Marketing Manager](https://haszno.com/hu/allasok/kulso/845765) – Sweat Pants Agency – Canada · **75** · 🆕
-- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/847433) – 3Y Health – Canada · remote · **82** · 🆕
-- [Member of Technical Staff](https://haszno.com/hu/allasok/kulso/847446) – 3Y Health – Canada · remote · **82** · 🆕
+- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/847433) – 3Y Health – Canada · remote · **80** · 🆕
+- [Member of Technical Staff](https://haszno.com/hu/allasok/kulso/847446) – 3Y Health – Canada · remote · **80** · 🆕
 - [Senior Software Engineer (Conductor)](https://haszno.com/hu/allasok/kulso/840485) – PocketHealth – Canada · **70** · 🆕
 - [Release Train Engineer](https://haszno.com/hu/allasok/kulso/840514) – TJX – Canada · **77** · 🆕
 - [Client Support Coordinator](https://haszno.com/hu/allasok/kulso/840525) – Elevate Reach – Canada · **70** · 🆕
@@ -34,13 +34,13 @@
 
 ## 3Y Health (5)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
-- [Member of Technical Staff](https://haszno.com/hu/allasok/kulso/847446) – Canada · remote · **82** · 🆕
-- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/847433) – Canada · remote · **82** · 🆕
-- [Full Stack AI Engineer](https://haszno.com/hu/allasok/kulso/790428) – Canada · remote · **82**
-- [Full Stack Engineer](https://haszno.com/hu/allasok/kulso/746672) – Canada · remote · **77**
-- [Founding Engineer](https://haszno.com/hu/allasok/kulso/746666) – Canada · remote · **77**
+- [Member of Technical Staff](https://haszno.com/hu/allasok/kulso/847446) – Canada · remote · **80** · 🆕
+- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/847433) – Canada · remote · **80** · 🆕
+- [Full Stack AI Engineer](https://haszno.com/hu/allasok/kulso/790428) – Canada · remote · **80**
+- [Full Stack Engineer](https://haszno.com/hu/allasok/kulso/746672) – Canada · remote · **75**
+- [Founding Engineer](https://haszno.com/hu/allasok/kulso/746666) – Canada · remote · **75**
 
 ## 6ix (3)
 
@@ -134,7 +134,7 @@ Haszno Score: **70**/100
 - [Home-Based Insurance Representative](https://haszno.com/hu/allasok/kulso/738436) – Canada · **72**
 - [Virtual Policyholder Support Representative](https://haszno.com/hu/allasok/kulso/707560) – Canada · **70**
 - [Remote Team Lead - Client Services](https://haszno.com/hu/allasok/kulso/707508) – Canada · **70**
-- [Remote Benefits Solutions Consultant](https://haszno.com/hu/allasok/kulso/707414) – Canada · **72**
+- [Remote Benefits Solutions Consultant](https://haszno.com/hu/allasok/kulso/707414) – Canada · **70**
 - [Part-Time Benefits Coordinator - Work From Home](https://haszno.com/hu/allasok/kulso/697276) – Canada · **70**
 - [Work From Home - Client Benefits Planner](https://haszno.com/hu/allasok/kulso/689758) – Canada · **70**
 - [Work From Home - Client Services Coordinator](https://haszno.com/hu/allasok/kulso/689756) – Canada · **70**
@@ -1445,11 +1445,11 @@ Haszno Score: **70**/100
 
 ## Trolley (3)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Principal Architect](https://haszno.com/hu/allasok/kulso/621144) – Canada · remote · **69**
-- [Senior AI Enablement Engineer](https://haszno.com/hu/allasok/kulso/621134) – Canada · remote · **69**
-- [Staff Security Engineer](https://haszno.com/hu/allasok/kulso/621132) – Canada · remote · **71**
+- [Principal Architect](https://haszno.com/hu/allasok/kulso/621144) – Canada · remote · **64**
+- [Senior AI Enablement Engineer](https://haszno.com/hu/allasok/kulso/621134) – Canada · remote · **64**
+- [Staff Security Engineer](https://haszno.com/hu/allasok/kulso/621132) – Canada · remote · **66**
 
 ## TTEC Digital (2)
 
@@ -1480,9 +1480,9 @@ Haszno Score: **72**/100
 
 ## Varicent (1)
 
-Haszno Score: **64**/100
+Haszno Score: **59**/100
 
-- [Senior FP&amp;A Manager](https://haszno.com/hu/allasok/kulso/621155) – Canada · remote · **64**
+- [Senior FP&amp;A Manager](https://haszno.com/hu/allasok/kulso/621155) – Canada · remote · **59**
 
 ## Veeva Systems (1)
 

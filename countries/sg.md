@@ -1,11 +1,12 @@
 # Singapore – Szingapúr
 
-101 open jobs · 55 companies · Haszno Score 70/100 · 🆕 2 new in 24 h
+103 open jobs · 56 companies · Haszno Score 70/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Engineer II (AI Enablement)](https://haszno.com/hu/allasok/kulso/852175) – Kpler – Singapore · **73** · 🆕
 - [Senior API Partnerships Executive (L3)](https://haszno.com/hu/allasok/kulso/847438) – CoinGecko – Singapore · remote · **72** · 🆕
 - [Sales Manager (Marine, India Market)](https://haszno.com/hu/allasok/kulso/836305) – Talent Titans Pte Ltd – Singapore · **78** · 🆕
 
@@ -134,9 +135,9 @@ Haszno Score: **71**/100
 
 ## Echodyne (1)
 
-Haszno Score: **69**/100
+Haszno Score: **71**/100
 
-- [Marketing Director, APAC](https://haszno.com/hu/allasok/kulso/770685) – Singapore · remote · **69**
+- [Marketing Director, APAC](https://haszno.com/hu/allasok/kulso/770685) – Singapore · remote · **71**
 
 ## Elliott Moss Consulting (1)
 
@@ -165,11 +166,11 @@ Haszno Score: **81**/100
 
 ## GitLab (3)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Director of Success Architects](https://haszno.com/hu/allasok/kulso/790484) – Singapore · remote · **78**
 - [Senior Solutions Architect (Singapore)](https://haszno.com/hu/allasok/kulso/737368) – Singapore · remote · **75**
-- [Solutions Architect (Singapore)](https://haszno.com/hu/allasok/kulso/621160) – Singapore · remote · **73**
+- [Solutions Architect (Singapore)](https://haszno.com/hu/allasok/kulso/621160) – Singapore · remote · **68**
 
 ## GovTech Singapore (3)
 
@@ -190,6 +191,13 @@ Haszno Score: **68**/100
 Haszno Score: **63**/100
 
 - [Sr. AI Developer](https://haszno.com/hu/allasok/kulso/655971) – Singapore · **63**
+
+## Kpler (2)
+
+Haszno Score: **72**/100
+
+- [Engineer II (AI Enablement)](https://haszno.com/hu/allasok/kulso/852175) – Singapore · **73** · 🆕
+- [Senior AI Engineer (AI Enablement)](https://haszno.com/hu/allasok/kulso/852170) – Singapore · **71**
 
 ## KPMG Singapore (1)
 
@@ -217,9 +225,9 @@ Haszno Score: **65**/100
 
 ## Neat (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Territory Account Manager, Singapore](https://haszno.com/hu/allasok/kulso/707406) – Singapore · **73**
+- [Territory Account Manager, Singapore](https://haszno.com/hu/allasok/kulso/707406) – Singapore · **71**
 
 ## Nebius (2)
 

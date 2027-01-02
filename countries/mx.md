@@ -230,9 +230,9 @@ Haszno Score: **70**/100
 
 ## Five9 (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Enterprise Sales Director](https://haszno.com/hu/allasok/kulso/621161) – Mexico · remote · **73**
+- [Enterprise Sales Director](https://haszno.com/hu/allasok/kulso/621161) – Mexico · remote · **68**
 
 ## GES (1)
 
@@ -350,10 +350,10 @@ Haszno Score: **63**/100
 
 ## Lingaro (2)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
 - [Change Manager](https://haszno.com/hu/allasok/kulso/790413) – Mexico · remote · **78**
-- [Scrum Master](https://haszno.com/hu/allasok/kulso/621159) – Mexico · remote · **71**
+- [Scrum Master](https://haszno.com/hu/allasok/kulso/621159) – Mexico · remote · **66**
 
 ## Lux Decor Collection (1)
 

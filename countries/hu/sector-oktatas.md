@@ -1,8 +1,12 @@
 # Education – Oktatás · Hungary – Magyarország
 
-79 open jobs · 57 companies · Haszno Score 74/100
+80 open jobs · 58 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Érettségi felkészítő tanár – online](https://haszno.com/hu/allasok/kulso/852160) – Tutora Hungary – Hungary · **63** · 🆕
 
 ## Audi Hungaria Iskolakozpont Gyor (1)
 
@@ -355,6 +359,12 @@ Haszno Score: **65**/100
 Haszno Score: **74**/100
 
 - [SMB Onboarding Coach](https://haszno.com/hu/allasok/kulso/598214) – Hungary · **74**
+
+## Tutora Hungary (1)
+
+Haszno Score: **63**/100
+
+- [Érettségi felkészítő tanár – online](https://haszno.com/hu/allasok/kulso/852160) – Hungary · **63** · 🆕
 
 ## Újbuda Prizma Közhasznú Nonprofit Kft. (1)
 

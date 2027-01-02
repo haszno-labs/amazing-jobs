@@ -1,6 +1,6 @@
 # Healthcare – Egészségügy · Hungary – Magyarország
 
-176 open jobs · 100 companies · Haszno Score 76/100 · 🆕 6 new in 24 h
+174 open jobs · 99 companies · Haszno Score 76/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -297,12 +297,6 @@ Haszno Score: **75**/100
 
 - [Optometrista - Győr](https://haszno.com/hu/allasok/kulso/507749) – Győr · **75**
 
-## Koppanyvolgye Idosek Otthona és Apolasi Központ Nonprofit Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Segédápoló](https://haszno.com/hu/allasok/kulso/629758) – Torokkoppany · **68**
-
 ## Koros Plazma Kft. (1)
 
 Haszno Score: **75**/100
@@ -471,13 +465,12 @@ Haszno Score: **73**/100
 - [Pszichiáter szakorvos](https://haszno.com/hu/allasok/kulso/794450) – Pilisvörösvár · **73**
 - [Reumatológus szakorvos](https://haszno.com/hu/allasok/kulso/794447) – Pilisvörösvár · **73**
 
-## Precision for Medicine (3)
+## Precision for Medicine (2)
 
-Haszno Score: **74**/100
+Haszno Score: **76**/100
 
 - [Senior Medical Writer/Principal Medical Writer](https://haszno.com/hu/allasok/kulso/375820) – Hungary · remote · **78**
 - [Regulatory Manager / Senior Regulatory Manager](https://haszno.com/hu/allasok/kulso/156449) – Hungary · remote · **74**
-- [Clinical Project Manager / Senior Clinical Project Manager](https://haszno.com/hu/allasok/kulso/156367) – Hungary · remote · **69**
 
 ## Precision Medicine Group (2)
 

@@ -5988,7 +5988,7 @@ Haszno Score: **73**/100
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/808179) – Italy · **77**
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/738420) – Italy · **72**
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/738351) – Italy · **72**
-- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/707410) – Italy · **72**
+- [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/707410) – Italy · **70**
 
 ## MisterTemp' Agenzia per il Lavoro HQ (17)
 

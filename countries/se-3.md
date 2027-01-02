@@ -1,10 +1,49 @@
 # Sweden – Svédország
 
-8,577 open jobs · 2,206 companies · Haszno Score 76/100 · 🆕 127 new in 24 h
+8,626 open jobs · 2,209 companies · Haszno Score 76/100 · 🆕 171 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [#–I](se.md) · [I–R](se-2.md) · **R–Z**
+
+## REGION UPPSALA (34)
+
+Haszno Score: **73**/100
+
+- [Tandhygienist](https://haszno.com/hu/allasok/kulso/818566) – Östhammar · **76**
+- [Tandhygienist](https://haszno.com/hu/allasok/kulso/818565) – Uppsala · **76**
+- [Fysioterapeut inom kirurgi och hjärt-lungmedicin](https://haszno.com/hu/allasok/kulso/791384) – Uppsala · **76**
+- [Sjuksköterska akutmottagningen för infektionssjukdomar](https://haszno.com/hu/allasok/kulso/791371) – Uppsala · **76**
+- [Undersköterska med intresse för akut infektionssjukvård](https://haszno.com/hu/allasok/kulso/791351) – Uppsala · **76**
+- [Logoped](https://haszno.com/hu/allasok/kulso/791341) – Uppsala · **76**
+- [Arbetsterapeut på Habiliteringen](https://haszno.com/hu/allasok/kulso/791337) – Uppsala · **76**
+- [Bli en del av framtidens strålbehandling på Akademiska sjukhuset!](https://haszno.com/hu/allasok/kulso/791290) – Uppsala · **76**
+- [Docplus redaktör/patientsäkerhetssamordnare](https://haszno.com/hu/allasok/kulso/789386) – Enköping · **76**
+- [Barnmorska – Ungdomsmottagningen Gottsunda](https://haszno.com/hu/allasok/kulso/779849) – Uppsala · **76**
+- [Barnmorska – Ungdomsmottagningen Tierp](https://haszno.com/hu/allasok/kulso/779846) – Tierp · **76**
+- [Undersköterska till neurooperation](https://haszno.com/hu/allasok/kulso/778148) – Uppsala · **78**
+- [Sjuksköterska - Storvreta vårdcentral, delvis på distans](https://haszno.com/hu/allasok/kulso/759664) – Uppsala · **76**
+- [Kurator till Ungdomsmottagningen i city](https://haszno.com/hu/allasok/kulso/759645) – Uppsala · **76**
+- [Biomedicinsk analytiker till klinisk mikrobiologi](https://haszno.com/hu/allasok/kulso/759630) – Uppsala · **76**
+- [Dokumenthanteringsansvarig HR](https://haszno.com/hu/allasok/kulso/758393) – Uppsala · **76**
+- [Sommarvikarier till thoraxkirurgavdelning 50D](https://haszno.com/hu/allasok/kulso/758174) – Uppsala · **76**
+- [Sektionschef till barnsektionen](https://haszno.com/hu/allasok/kulso/755770) – Uppsala · **71**
+- [Biträdande verksamhetschef till VO medicin, hud och reumatologi](https://haszno.com/hu/allasok/kulso/755622) – Uppsala · **71**
+- [Beredskapssamordnare till säkerhets- och miljöenheten, Akademiska sjukhuset](https://haszno.com/hu/allasok/kulso/754109) – Uppsala · **71**
+- [Biträdande avdelningschef till steriltekniska avdelningen](https://haszno.com/hu/allasok/kulso/754015) – Uppsala · **71**
+- [Sjuksköterska till preoperativ och dagkirurgi avdelning 101E, vikariat](https://haszno.com/hu/allasok/kulso/753982) – Uppsala · **71**
+- [Studielön för sjuksköterskestudenter T6 - barnonkologi](https://haszno.com/hu/allasok/kulso/753965) – Uppsala · **71**
+- [Sjuksköterska eller barnmorska till gynekologavdelning 96C1](https://haszno.com/hu/allasok/kulso/638930) – Uppsala · **69**
+- [Psykolog till könsidentitetsmottagningen](https://haszno.com/hu/allasok/kulso/638898) – Uppsala · **69**
+- [Kontaktsjuksköterska till onkologmottagningen](https://haszno.com/hu/allasok/kulso/638884) – Uppsala · **69**
+- [Är du vår blivande kuratorskollega på Akademiska barnsjukhuset?](https://haszno.com/hu/allasok/kulso/638847) – Uppsala · **69**
+- [Natt-sjuksköterska till medicinavdelning 2](https://haszno.com/hu/allasok/kulso/636512) – Enköping · **69**
+- [Undersköterska](https://haszno.com/hu/allasok/kulso/636316) – Uppsala · **69**
+- [Tandläkare](https://haszno.com/hu/allasok/kulso/636289) – Heby · **69**
+- [Legitimerad läkare verksamhetsområde kirurgi](https://haszno.com/hu/allasok/kulso/634677) – Enköping · **69**
+- [Två undersköterskor till strokeavdelning 85B1](https://haszno.com/hu/allasok/kulso/634551) – Uppsala · **69**
+- [Ortodontiassistent till Folktandvårdens Ortodontiklinik i Uppsala](https://haszno.com/hu/allasok/kulso/634472) – Uppsala · **69**
+- [Erfaren sjuksköterska sökes till hematologavdelning 101 A](https://haszno.com/hu/allasok/kulso/632958) – Uppsala · **69**
 
 ## REGION VÄRMLAND (44)
 
@@ -914,6 +953,12 @@ Haszno Score: **74**/100
 
 - [Growth Manager, Paid Search &amp; Shopping](https://haszno.com/hu/allasok/kulso/639070) – Stockholm · **74**
 
+## Senior Material (Europe) AB (1)
+
+Haszno Score: **77**/100
+
+- [KVALITETSINSPEKTÖR](https://haszno.com/hu/allasok/kulso/852205) – Eskilstuna · **77** · 🆕
+
 ## Sensor Försäkring Norden AB (1)
 
 Haszno Score: **72**/100
@@ -1593,10 +1638,10 @@ Haszno Score: **73**/100
 
 ## Solstugans Förskola i Viksta Ekonomisk förening (2)
 
-Haszno Score: **67**/100
+Haszno Score: **65**/100
 
-- [Utbildad barnskötare](https://haszno.com/hu/allasok/kulso/705606) – Uppsala · **67**
-- [Förskollärare](https://haszno.com/hu/allasok/kulso/705605) – Uppsala · **67**
+- [Utbildad barnskötare](https://haszno.com/hu/allasok/kulso/705606) – Uppsala · **65**
+- [Förskollärare](https://haszno.com/hu/allasok/kulso/705605) – Uppsala · **65**
 
 ## Sonova Audiological Care Sweden AB (1)
 
@@ -2178,10 +2223,11 @@ Haszno Score: **64**/100
 
 - [Vill du skapa nyfikenhet, engagemang och riktigt bra besöksmöten?](https://haszno.com/hu/allasok/kulso/645388) – Stockholm · **64**
 
-## STIL Assistans AB (11)
+## STIL Assistans AB (12)
 
 Haszno Score: **82**/100
 
+- [Sommarjobb 2027 – Personlig assistent till aktiv kvinna i Västervik](https://haszno.com/hu/allasok/kulso/852206) – Västervik · **84** · 🆕
 - [Personlig assistent till en ung kvinna utanför Uppsala City](https://haszno.com/hu/allasok/kulso/843675) – Uppsala · **84** · 🆕
 - [2 tjänster\: Dygnspass hos kvinna med hund](https://haszno.com/hu/allasok/kulso/792742) – Jönköping · **84**
 - [2 tjänster\: Dygnspass hos kvinna med hund](https://haszno.com/hu/allasok/kulso/791283) – Jönköping · **84**
@@ -5329,9 +5375,9 @@ Haszno Score: **78**/100
 
 ## Wist Last &amp; Buss AB (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Wist Last &amp; Buss söker tekniker till Arlandastad](https://haszno.com/hu/allasok/kulso/705607) – Sigtuna · **72**
+- [Wist Last &amp; Buss söker tekniker till Arlandastad](https://haszno.com/hu/allasok/kulso/705607) – Sigtuna · **70**
 
 ## Wiströms Lantbruk Aktiebolag (1)
 

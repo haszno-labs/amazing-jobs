@@ -5,7 +5,15 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/sg.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2027-01-02T18:11:24.443Z</updated>
+  <updated>2027-01-02T19:11:27.813Z</updated>
+  <entry>
+    <title>Engineer II (AI Enablement) – Kpler</title>
+    <id>https://haszno.com/hu/allasok/kulso/852175</id>
+    <link href="https://haszno.com/hu/allasok/kulso/852175"/>
+    <published>2027-01-02T18:45:31.122Z</published>
+    <updated>2027-01-02T18:45:31.122Z</updated>
+    <summary>Haszno Score 73/100</summary>
+  </entry>
   <entry>
     <title>Senior API Partnerships Executive (L3) – CoinGecko</title>
     <id>https://haszno.com/hu/allasok/kulso/847438</id>
@@ -167,6 +175,14 @@
     <summary>Singapore · Haszno Score 81/100</summary>
   </entry>
   <entry>
+    <title>Senior AI Engineer (AI Enablement) – Kpler</title>
+    <id>https://haszno.com/hu/allasok/kulso/852170</id>
+    <link href="https://haszno.com/hu/allasok/kulso/852170"/>
+    <published>2026-12-31T00:00:00.000Z</published>
+    <updated>2026-12-31T00:00:00.000Z</updated>
+    <summary>Haszno Score 71/100</summary>
+  </entry>
+  <entry>
     <title>Senior Product Designer – Codex Solutions</title>
     <id>https://haszno.com/hu/allasok/kulso/850867</id>
     <link href="https://haszno.com/hu/allasok/kulso/850867"/>
@@ -323,8 +339,8 @@
     <id>https://haszno.com/hu/allasok/kulso/770685</id>
     <link href="https://haszno.com/hu/allasok/kulso/770685"/>
     <published>2026-12-28T22:05:33.000Z</published>
-    <updated>2027-01-02T13:11:26.349Z</updated>
-    <summary>remote · Haszno Score 69/100</summary>
+    <updated>2027-01-02T19:11:27.813Z</updated>
+    <summary>remote · Haszno Score 71/100</summary>
   </entry>
   <entry>
     <title>AI Full Stack Developer - SAP Labs East Asia Singapore – SAP</title>
@@ -389,21 +405,5 @@
     <published>2026-12-28T00:00:00.000Z</published>
     <updated>2026-12-28T00:00:00.000Z</updated>
     <summary>Haszno Score 65/100</summary>
-  </entry>
-  <entry>
-    <title>Senior AI Engineer – Zurich Insurance</title>
-    <id>https://haszno.com/hu/allasok/kulso/754782</id>
-    <link href="https://haszno.com/hu/allasok/kulso/754782"/>
-    <published>2026-12-28T00:00:00.000Z</published>
-    <updated>2026-12-30T17:58:46.857Z</updated>
-    <summary>Haszno Score 70/100</summary>
-  </entry>
-  <entry>
-    <title>HR Operations Executive – Bjak</title>
-    <id>https://haszno.com/hu/allasok/kulso/742039</id>
-    <link href="https://haszno.com/hu/allasok/kulso/742039"/>
-    <published>2026-12-27T10:40:52.000Z</published>
-    <updated>2027-01-01T19:11:26.457Z</updated>
-    <summary>remote · Haszno Score 75/100</summary>
   </entry>
 </feed>

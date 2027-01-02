@@ -1,6 +1,6 @@
 # Szekszárd · Hungary – Magyarország
 
-17 open jobs · 15 companies · Haszno Score 76/100
+15 open jobs · 13 companies · Haszno Score 77/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -29,23 +29,11 @@ Haszno Score: **65**/100
 
 - [Áruházvezető (Szekszárd)](https://haszno.com/hu/allasok/kulso/499280) – Szekszárd · **65**
 
-## Kek Madar Alapítvány (1)
-
-Haszno Score: **68**/100
-
-- [Támogató szolgálatvezető](https://haszno.com/hu/allasok/kulso/589065) – Szekszárd · **68**
-
 ## Mads Marton Aron Iskolaszövetkezet (1)
 
 Haszno Score: **85**/100
 
 - [Gyorséttermi diákmunka a KFC-ben - Szekszárd DT](https://haszno.com/hu/allasok/kulso/823243) – Szekszárd · **85**
-
-## Magyar Posta Zrt. (1)
-
-Haszno Score: **73**/100
-
-- [Körzeti helyettes kézbesítő](https://haszno.com/hu/allasok/kulso/641886) – Szekszárd · **73**
 
 ## Mbh Bank Nyrt. (1)
 

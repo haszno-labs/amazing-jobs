@@ -7,7 +7,7 @@
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Customer Engineer (Greek speaking)](https://haszno.com/hu/allasok/kulso/845799) – Open – Greece · **77** · 🆕
-- [Performance Marketer (Remote - Greece)](https://haszno.com/hu/allasok/kulso/847180) – EverAI – Greece · remote · **85** · 🆕
+- [Performance Marketer (Remote - Greece)](https://haszno.com/hu/allasok/kulso/847180) – EverAI – Greece · remote · **82** · 🆕
 
 ## Accenture Greece (1)
 
@@ -49,10 +49,10 @@ Haszno Score: **77**/100
 
 ## EverAI (2)
 
-Haszno Score: **82**/100
+Haszno Score: **79**/100
 
-- [Performance Marketer (Remote - Greece)](https://haszno.com/hu/allasok/kulso/847180) – Greece · remote · **85** · 🆕
-- [LLM Engineer — Post-Training (Remote - Greece)](https://haszno.com/hu/allasok/kulso/591156) – Greece · remote · **78**
+- [Performance Marketer (Remote - Greece)](https://haszno.com/hu/allasok/kulso/847180) – Greece · remote · **82** · 🆕
+- [LLM Engineer — Post-Training (Remote - Greece)](https://haszno.com/hu/allasok/kulso/591156) – Greece · remote · **75**
 
 ## iKnowHow S.A. (2)
 

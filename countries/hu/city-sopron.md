@@ -1,6 +1,6 @@
 # Sopron · Hungary – Magyarország
 
-19 open jobs · 15 companies · Haszno Score 78/100
+18 open jobs · 14 companies · Haszno Score 79/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -21,12 +21,6 @@ Haszno Score: **70**/100
 Haszno Score: **91**/100
 
 - [Szakács](https://haszno.com/hu/allasok/kulso/764422) – Sopron · **91**
-
-## Eventus Sopron Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Kútkezelő-Shop eladó](https://haszno.com/hu/allasok/kulso/641772) – Sopron · **68**
 
 ## Győri Tankerületi Központ (1)
 

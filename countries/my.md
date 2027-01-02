@@ -90,9 +90,9 @@ Haszno Score: **82**/100
 
 ## Neat (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Territory Account Manager, Malaysia](https://haszno.com/hu/allasok/kulso/707405) – Malaysia · **73**
+- [Territory Account Manager, Malaysia](https://haszno.com/hu/allasok/kulso/707405) – Malaysia · **71**
 
 ## New Energy Nexus (1)
 

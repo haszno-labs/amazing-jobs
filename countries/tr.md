@@ -6,7 +6,7 @@
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
-- [Performance Marketer (Remote - Turkey)](https://haszno.com/hu/allasok/kulso/847451) – EverAI – Türkiye · remote · **85** · 🆕
+- [Performance Marketer (Remote - Turkey)](https://haszno.com/hu/allasok/kulso/847451) – EverAI – Türkiye · remote · **82** · 🆕
 
 ## AZURREO (1)
 
@@ -47,9 +47,9 @@ Haszno Score: **73**/100
 
 ## EverAI (1)
 
-Haszno Score: **85**/100
+Haszno Score: **82**/100
 
-- [Performance Marketer (Remote - Turkey)](https://haszno.com/hu/allasok/kulso/847451) – Türkiye · remote · **85** · 🆕
+- [Performance Marketer (Remote - Turkey)](https://haszno.com/hu/allasok/kulso/847451) – Türkiye · remote · **82** · 🆕
 
 ## GE Vernova (1)
 
@@ -77,11 +77,11 @@ Haszno Score: **73**/100
 
 ## Mindrift (3)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/808308) – Turkey · **77**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/738447) – Turkey · **72**
-- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/707399) – Turkey · **72**
+- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/707399) – Turkey · **70**
 
 ## QNB Türkiye (1)
 

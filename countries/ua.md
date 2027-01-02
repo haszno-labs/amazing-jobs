@@ -7,7 +7,7 @@
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [Principal SONiC-SAI Networking Architect](https://haszno.com/hu/allasok/kulso/850154) – NVIDIA – Ukraine · **77** · 🆕
-- [Performance Marketer (Remote - Ukraine)](https://haszno.com/hu/allasok/kulso/847179) – EverAI – Ukraine · remote · **85** · 🆕
+- [Performance Marketer (Remote - Ukraine)](https://haszno.com/hu/allasok/kulso/847179) – EverAI – Ukraine · remote · **82** · 🆕
 - [Prompt Engineering / Mentor for Vibe Coding Implementation (Part-Time)](https://haszno.com/hu/allasok/kulso/840570) – Langate – Ukraine · **70** · 🆕
 - [Senior Product Designer](https://haszno.com/hu/allasok/kulso/836362) – Reface – Ukraine · **70** · 🆕
 
@@ -32,10 +32,10 @@ Haszno Score: **77**/100
 
 ## EverAI (2)
 
-Haszno Score: **82**/100
+Haszno Score: **79**/100
 
-- [Performance Marketer (Remote - Ukraine)](https://haszno.com/hu/allasok/kulso/847179) – Ukraine · remote · **85** · 🆕
-- [LLM Engineer — Post-Training (Remote - Ukraine)](https://haszno.com/hu/allasok/kulso/591162) – Ukraine · remote · **78**
+- [Performance Marketer (Remote - Ukraine)](https://haszno.com/hu/allasok/kulso/847179) – Ukraine · remote · **82** · 🆕
+- [LLM Engineer — Post-Training (Remote - Ukraine)](https://haszno.com/hu/allasok/kulso/591162) – Ukraine · remote · **75**
 
 ## GT (1)
 

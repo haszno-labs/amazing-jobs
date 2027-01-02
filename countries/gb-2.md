@@ -1775,9 +1775,9 @@ Haszno Score: **70**/100
 
 ## Swoogo (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
-- [Sales Development Representative - EMEA](https://haszno.com/hu/allasok/kulso/665662) – United Kingdom · remote · **71**
+- [Sales Development Representative - EMEA](https://haszno.com/hu/allasok/kulso/665662) – United Kingdom · remote · **73**
 
 ## Sygnia Consulting Ltd. (3)
 
@@ -2504,9 +2504,9 @@ Haszno Score: **70**/100
 
 ## UBS (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [AI Engineer](https://haszno.com/hu/allasok/kulso/782620) – London, England, UK · **78**
+- [AI Engineer](https://haszno.com/hu/allasok/kulso/782620) – London, England, UK · **73**
 
 ## UBT (1)
 

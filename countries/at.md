@@ -1,10 +1,10 @@
 # Austria – Ausztria
 
-427 open jobs · 52 companies · Haszno Score 75/100 · 🆕 11 new in 24 h
+427 open jobs · 52 companies · Haszno Score 75/100 · 🆕 10 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
 - [Ferialpraktikum ANDRITZ Hydro GmbH 2027 Wien (m/w/d)](https://haszno.com/hu/allasok/kulso/843740) – Andritz Group – Austria · **76** · 🆕
 - [Beratungsassistent\:in Private Banking](https://haszno.com/hu/allasok/kulso/843741) – Erste Group – Austria · **76** · 🆕
@@ -16,7 +16,6 @@
 - [Technical Analyst/Solution Analyst for Enterprise Content…](https://haszno.com/hu/allasok/kulso/843891) – Erste Group – Austria · **80** · 🆕
 - [Fund Manager - Fixed Income Credits](https://haszno.com/hu/allasok/kulso/843893) – Erste Group – Austria · **78** · 🆕
 - [Microsoft Security &amp; AI Governance Specialist](https://haszno.com/hu/allasok/kulso/836405) – Experts Inside AG – Austria · **85** · 🆕
-- [Teamleitung Qualitätsmanagement](https://haszno.com/hu/allasok/kulso/843948) – Voestalpine – Austria · **76** · 🆕
 
 ## A1 Telekom Austria (11)
 
@@ -60,7 +59,7 @@ Haszno Score: **73**/100
 - [Bachelor's or Master's Thesis in Numerical Electromagnetics…](https://haszno.com/hu/allasok/kulso/555964) – Austria · **73**
 - [Technical Procurement Expert - Semi-finished &amp; Raw Material](https://haszno.com/hu/allasok/kulso/552612) – Austria · **71**
 - [Hydraulic Designer (m/f/d)](https://haszno.com/hu/allasok/kulso/548296) – Austria · **73**
-- [Werkstudent (m/f/d) im Bereich Material Science für 6h/Woche](https://haszno.com/hu/allasok/kulso/544526) – Austria · **74**
+- [Werkstudent (m/f/d) im Bereich Material Science für 6h/Woche](https://haszno.com/hu/allasok/kulso/544526) – Austria · **71**
 
 ## APLEND, s.r.o. (1)
 
@@ -658,7 +657,7 @@ Haszno Score: **64**/100
 
 Haszno Score: **73**/100
 
-- [Teamleitung Qualitätsmanagement](https://haszno.com/hu/allasok/kulso/843948) – Austria · **76** · 🆕
+- [Teamleitung Qualitätsmanagement](https://haszno.com/hu/allasok/kulso/843948) – Austria · **76**
 - [Mitarbeiter\:in Inside Sales (Segment Industrials)](https://haszno.com/hu/allasok/kulso/843831) – Austria · **76** · 🆕
 - [Teamleitung Personalabrechnung](https://haszno.com/hu/allasok/kulso/843742) – Austria · **76** · 🆕
 - [Ferialjobs Produktion Saison 2027](https://haszno.com/hu/allasok/kulso/820650) – Austria · **76**

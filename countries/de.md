@@ -1,10 +1,10 @@
 # Germany – Németország
 
-2,191 open jobs · 765 companies · Haszno Score 75/100 · 🆕 93 new in 24 h
+2,191 open jobs · 765 companies · Haszno Score 75/100 · 🆕 89 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (93)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (89)
 
 - [GTM Associate](https://haszno.com/hu/allasok/kulso/849943) – comstruct ICT – Munich · **76** · 🆕
 - [Account Executive](https://haszno.com/hu/allasok/kulso/849942) – comstruct ICT – Munich · **76** · 🆕
@@ -46,7 +46,7 @@
 - [Senior Product Engineer (m/f/x)](https://haszno.com/hu/allasok/kulso/845540) – Makersite GmbH – Remote job, Remote · **88** · 🆕
 - [Strategic Account Manager Public Sector (m/w/d)](https://haszno.com/hu/allasok/kulso/845541) – virtual7 GmbH – Homeoffice, Remote · **84** · 🆕
 - [Account Executive Deutschland](https://haszno.com/hu/allasok/kulso/845542) – Innova Market Insights – Remote job, Remote · **71** · 🆕
-- … 53 more, marked 🆕 in the company list (all parts)
+- … 49 more, marked 🆕 in the company list (all parts)
 
 ## 0G (1)
 
@@ -886,8 +886,8 @@ Haszno Score: **64**/100
 
 Haszno Score: **78**/100
 
-- [(Senior) Fund Accounting &amp; Reporting Manager](https://haszno.com/hu/allasok/kulso/836030) – Berlin · **80** · 🆕
-- [(Senior) Backend Engineer (f/m/d)](https://haszno.com/hu/allasok/kulso/836029) – Berlin · **80** · 🆕
+- [(Senior) Fund Accounting &amp; Reporting Manager](https://haszno.com/hu/allasok/kulso/836030) – Berlin · **80**
+- [(Senior) Backend Engineer (f/m/d)](https://haszno.com/hu/allasok/kulso/836029) – Berlin · **80**
 - [Operations &amp; Strategy Working Student - Compliance](https://haszno.com/hu/allasok/kulso/647655) – Berlin · **73**
 
 ## Calumet (3)
@@ -2517,9 +2517,9 @@ Haszno Score: **84**/100
 
 ## Helena GmbH (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [PTA, BTA, CTA, OTA oder MTLA als Pharmaberater im Innendienst (m/w/x) Homeoffice](https://haszno.com/hu/allasok/kulso/707419) – Germany · **73**
+- [PTA, BTA, CTA, OTA oder MTLA als Pharmaberater im Innendienst (m/w/x) Homeoffice](https://haszno.com/hu/allasok/kulso/707419) – Germany · **71**
 
 ## hello again GmbH (1)
 
@@ -3127,7 +3127,7 @@ Haszno Score: **68**/100
 Haszno Score: **72**/100
 
 - [Founder's Associate (f/m/x)](https://haszno.com/hu/allasok/kulso/788195) – Berlin Office · **78**
-- [AI &amp; Automation Lead (f/m/x)](https://haszno.com/hu/allasok/kulso/713438) – Berlin (Hybrid) · **69**
+- [AI &amp; Automation Lead (f/m/x)](https://haszno.com/hu/allasok/kulso/713438) – Berlin (Hybrid) · **67**
 - [AFC &amp; KYC Operations Specialist (f/m/x)](https://haszno.com/hu/allasok/kulso/670769) – Berlin (Hybrid) · **73**
 - [Senior People Operations Manager (f/m/x)](https://haszno.com/hu/allasok/kulso/637849) – Berlin (Hybrid) · **69**
 
@@ -3187,11 +3187,11 @@ Haszno Score: **81**/100
 
 ## Lio (9)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Forward Deployed Engineer (all genders)](https://haszno.com/hu/allasok/kulso/822318) – Munich Office · **78**
-- [Director Sales (all genders)](https://haszno.com/hu/allasok/kulso/713437) – Munich Office · **73**
-- [First Line Manager (all genders)](https://haszno.com/hu/allasok/kulso/713435) – Munich Office · **73**
+- [Director Sales (all genders)](https://haszno.com/hu/allasok/kulso/713437) – Munich Office · **71**
+- [First Line Manager (all genders)](https://haszno.com/hu/allasok/kulso/713435) – Munich Office · **71**
 - [Growth Strategist](https://haszno.com/hu/allasok/kulso/670768) – Munich Office · **73**
 - [Videographer &amp; Creative Producer](https://haszno.com/hu/allasok/kulso/670767) – Munich Office · **73**
 - [Founders Associate Internship - COO Office (all genders)](https://haszno.com/hu/allasok/kulso/670766) – Munich Office · **71**
@@ -3465,7 +3465,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **75**/100
 
-- [Founder's Associate (Product)](https://haszno.com/hu/allasok/kulso/836028) – Munich · **75** · 🆕
+- [Founder's Associate (Product)](https://haszno.com/hu/allasok/kulso/836028) – Munich · **75**
 
 ## metaVentis GmbH (1)
 
@@ -3772,9 +3772,9 @@ Haszno Score: **80**/100
 
 ## Neat (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Account Manager - South Germany (Based Munich or Stuttgart)](https://haszno.com/hu/allasok/kulso/707404) – Germany · **73**
+- [Account Manager - South Germany (Based Munich or Stuttgart)](https://haszno.com/hu/allasok/kulso/707404) – Germany · **71**
 
 ## Nebius (3)
 
@@ -4736,7 +4736,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **77**/100
 
-- [Mission Operations Manager](https://haszno.com/hu/allasok/kulso/836027) – Munich · **80** · 🆕
+- [Mission Operations Manager](https://haszno.com/hu/allasok/kulso/836027) – Munich · **80**
 - [Senior Systems &amp; Infrastructure Engineer](https://haszno.com/hu/allasok/kulso/684211) – Munich · **73**
 
 ## Secfix (3)

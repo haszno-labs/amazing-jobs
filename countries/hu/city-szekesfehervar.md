@@ -1,6 +1,6 @@
 # Székesfehérvár · Hungary – Magyarország
 
-93 open jobs · 61 companies · Haszno Score 77/100
+86 open jobs · 55 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -29,12 +29,6 @@ Haszno Score: **78**/100
 
 - [Targoncavezető, raktáros](https://haszno.com/hu/allasok/kulso/832496) – Székesfehérvár · **78**
 
-## Ananda Hungary Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Logisztikai és raktári koordinátor](https://haszno.com/hu/allasok/kulso/641770) – Székesfehérvár · **68**
-
 ## Arconic (1)
 
 Haszno Score: **73**/100
@@ -59,12 +53,6 @@ Haszno Score: **73**/100
 Haszno Score: **76**/100
 
 - [Mezőgazdasági gépalkatrész-értékesítő és kiszállító (Székesfehérvár)](https://haszno.com/hu/allasok/kulso/546159) – Székesfehérvár · **76**
-
-## Bericap Zarodastechnikai Cikkeket Gyártó Beteti Társaság (1)
-
-Haszno Score: **60**/100
-
-- [Minőségügyi technikus](https://haszno.com/hu/allasok/kulso/641765) – Székesfehérvár · **60**
 
 ## Diák-Navigátor Iskolaszövetkezet (1)
 
@@ -228,12 +216,6 @@ Haszno Score: **80**/100
 - [Postal Customer Service Associate](https://haszno.com/hu/allasok/kulso/793339) – Székesfehérvár · **80**
 - [Pénzügyi értékesítő](https://haszno.com/hu/allasok/kulso/426136) – Székesfehérvár · **80**
 
-## Mav Palyamukodtetesi Zrt. (1)
-
-Haszno Score: **76**/100
-
-- [Fegyveres biztonsági őr](https://haszno.com/hu/allasok/kulso/641763) – Székesfehérvár · **76**
-
 ## Mbh Bank Nyrt. (1)
 
 Haszno Score: **83**/100
@@ -357,12 +339,6 @@ Haszno Score: **80**/100
 - [Területi Értékesítő - Székesfehérvár](https://haszno.com/hu/allasok/kulso/727289) – Székesfehérvár · **74**
 - [Területi Értékesítő - Székesfehérvár](https://haszno.com/hu/allasok/kulso/44077) – Székesfehérvár · **86**
 
-## Teya Hungary Zrt. (1)
-
-Haszno Score: **68**/100
-
-- [Területi értékesítő - Székesfehérvár](https://haszno.com/hu/allasok/kulso/490884) – Székesfehérvár · **68**
-
 ## Trimetrik Kft. (3)
 
 Haszno Score: **75**/100
@@ -377,12 +353,6 @@ Haszno Score: **83**/100
 
 - [Mobil-szerviztechnikus](https://haszno.com/hu/allasok/kulso/832487) – Székesfehérvár · **83**
 
-## Vm Car Mobility Kft. (1)
-
-Haszno Score: **68**/100
-
-- [Autómosó](https://haszno.com/hu/allasok/kulso/641757) – Székesfehérvár · **68**
-
 ## WHC Diák Iskolaszövetkezet (1)
 
 Haszno Score: **75**/100
@@ -394,10 +364,3 @@ Haszno Score: **75**/100
 Haszno Score: **90**/100
 
 - [Munkalehetőségek - Székesfehérvár és környéke (WHC014197)](https://haszno.com/hu/allasok/kulso/813826) – Székesfehérvár · **90**
-
-## Wk Hu Kft. (2)
-
-Haszno Score: **68**/100
-
-- [Ékszerüzlet-vezető - Alba Plaza](https://haszno.com/hu/allasok/kulso/392294) – Székesfehérvár · **68**
-- [Eladó/ Ékszertanácsadó - Alba Plaza](https://haszno.com/hu/allasok/kulso/392293) – Székesfehérvár · **68**

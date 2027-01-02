@@ -321,9 +321,9 @@ Haszno Score: **72**/100
 
 ## EverAI (1)
 
-Haszno Score: **85**/100
+Haszno Score: **82**/100
 
-- [Performance Marketer (Remote - Poland)](https://haszno.com/hu/allasok/kulso/824055) – Poland · remote · **85**
+- [Performance Marketer (Remote - Poland)](https://haszno.com/hu/allasok/kulso/824055) – Poland · remote · **82**
 
 ## Flosum (1)
 
@@ -570,7 +570,7 @@ Haszno Score: **72**/100
 
 ## Lux Med (120)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Starszy Analityk / Starsza Analityczka HR](https://haszno.com/hu/allasok/kulso/843896) – Polonia · **76** · 🆕
 - [Higienista / Higienistka Stomatologiczna](https://haszno.com/hu/allasok/kulso/843889) – Polonia · **78** · 🆕
@@ -686,11 +686,11 @@ Haszno Score: **73**/100
 - [Asystent Medyczny / Asystentka Medyczna](https://haszno.com/hu/allasok/kulso/548301) – Polonia · **73**
 - [Menedżer / Menedżerka Projektów Inwestycyjnych](https://haszno.com/hu/allasok/kulso/548300) – Polonia · **71**
 - [Dyrektor / Dyrektorka Medyczna](https://haszno.com/hu/allasok/kulso/548297) – Polonia · **71**
-- [Lekarz/Lekarka do Poradni Osteoporozy i Wykonywania…](https://haszno.com/hu/allasok/kulso/544529) – Polonia · **76**
-- [Lekarz / Lekarka Ginekolog](https://haszno.com/hu/allasok/kulso/544528) – Polonia · **72**
-- [Pielęgniarz / Pielęgniarka POZ](https://haszno.com/hu/allasok/kulso/544527) – Polonia · **72**
-- [Pielęgniarz / Pielęgniarka POZ](https://haszno.com/hu/allasok/kulso/544525) – Polonia · **74**
-- [Technik / Techniczka Sterylizacji Medycznej](https://haszno.com/hu/allasok/kulso/544524) – Polonia · **72**
+- [Lekarz/Lekarka do Poradni Osteoporozy i Wykonywania…](https://haszno.com/hu/allasok/kulso/544529) – Polonia · **73**
+- [Lekarz / Lekarka Ginekolog](https://haszno.com/hu/allasok/kulso/544528) – Polonia · **69**
+- [Pielęgniarz / Pielęgniarka POZ](https://haszno.com/hu/allasok/kulso/544527) – Polonia · **69**
+- [Pielęgniarz / Pielęgniarka POZ](https://haszno.com/hu/allasok/kulso/544525) – Polonia · **71**
+- [Technik / Techniczka Sterylizacji Medycznej](https://haszno.com/hu/allasok/kulso/544524) – Polonia · **69**
 - [Specjalista / Specjalistka ds. Administracyjnych (LUX MED…](https://haszno.com/hu/allasok/kulso/543352) – Polonia · **74**
 
 ## Masabi (1)

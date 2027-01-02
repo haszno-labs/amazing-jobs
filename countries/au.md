@@ -1,12 +1,12 @@
 # Australia – Ausztrália
 
-109 open jobs · 60 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
+107 open jobs · 60 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
-- [Channel Account Manager, APAC](https://haszno.com/hu/allasok/kulso/847454) – UpGuard – Australia · remote · **78** · 🆕
+- [Channel Account Manager, APAC](https://haszno.com/hu/allasok/kulso/847454) – UpGuard – Australia · remote · **76** · 🆕
 - [Technical Product Manager - AI Neobank](https://haszno.com/hu/allasok/kulso/845826) – Bjak – Australia · **80** · 🆕
 - [Technical Product Manager - AI Investing](https://haszno.com/hu/allasok/kulso/840476) – Bjak – Australia · **80** · 🆕
 - [VIP &amp; Institutional Sales](https://haszno.com/hu/allasok/kulso/842235) – Binance – Australia · remote · **80** · 🆕
@@ -129,13 +129,11 @@ Haszno Score: **77**/100
 
 - [Associate Analyst (Remote, AUS)](https://haszno.com/hu/allasok/kulso/793623) – Australia · **77**
 
-## Datacom (3)
+## Datacom (1)
 
-Haszno Score: **69**/100
+Haszno Score: **76**/100
 
 - [Customer Service Representative](https://haszno.com/hu/allasok/kulso/794287) – Golden Grove, South Australia, Australia · **76**
-- [Director - AI and Product Engineering](https://haszno.com/hu/allasok/kulso/641749) – Brisbane, Queensland, Australia · **66**
-- [Director - AI and Product Engineering](https://haszno.com/hu/allasok/kulso/641748) – Melbourne, Victoria, Australia · **66**
 
 ## Deccan AI (2)
 
@@ -368,9 +366,9 @@ Haszno Score: **69**/100
 
 ## Talentful (1)
 
-Haszno Score: **75**/100
+Haszno Score: **68**/100
 
-- [Senior Technical Recruiter (6-month FTC)](https://haszno.com/hu/allasok/kulso/621162) – Australia · remote · **75**
+- [Senior Technical Recruiter (6-month FTC)](https://haszno.com/hu/allasok/kulso/621162) – Australia · remote · **68**
 
 ## TeraRecon, Inc. (1)
 
@@ -392,9 +390,9 @@ Haszno Score: **80**/100
 
 ## UpGuard (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Channel Account Manager, APAC](https://haszno.com/hu/allasok/kulso/847454) – Australia · remote · **78** · 🆕
+- [Channel Account Manager, APAC](https://haszno.com/hu/allasok/kulso/847454) – Australia · remote · **76** · 🆕
 
 ## Vivanti Consulting (1)
 

@@ -6,7 +6,7 @@
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
-- [Performance Marketer (Remote - Bulgaria)](https://haszno.com/hu/allasok/kulso/847181) – EverAI – Bulgaria · remote · **85** · 🆕
+- [Performance Marketer (Remote - Bulgaria)](https://haszno.com/hu/allasok/kulso/847181) – EverAI – Bulgaria · remote · **82** · 🆕
 - [Software Engineer - Mobile iOS (Remote Eligible in Bulgaria)](https://haszno.com/hu/allasok/kulso/841999) – Smartsheet – Bulgaria · remote · **80** · 🆕
 - [Служители на кантар за камиони](https://haszno.com/hu/allasok/kulso/843570) – Еспол Секюрити Груп ООД – Търговище · **59** · 🆕
 - [Principal Harness Engineer](https://haszno.com/hu/allasok/kulso/836407) – FICO – Bulgaria · **77** · 🆕
@@ -181,9 +181,9 @@ Haszno Score: **60**/100
 
 ## EverAI (1)
 
-Haszno Score: **85**/100
+Haszno Score: **82**/100
 
-- [Performance Marketer (Remote - Bulgaria)](https://haszno.com/hu/allasok/kulso/847181) – Bulgaria · remote · **85** · 🆕
+- [Performance Marketer (Remote - Bulgaria)](https://haszno.com/hu/allasok/kulso/847181) – Bulgaria · remote · **82** · 🆕
 
 ## felmo Operations GmbH &amp; Co. KG (1)
 

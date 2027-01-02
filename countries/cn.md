@@ -1,6 +1,6 @@
 # China – Kína
 
-102 open jobs · 53 companies · Haszno Score 72/100 · 🆕 4 new in 24 h
+101 open jobs · 52 companies · Haszno Score 72/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -214,9 +214,9 @@ Haszno Score: **73**/100
 
 ## EverAI (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Performance Marketer (Remote - Worldwide)](https://haszno.com/hu/allasok/kulso/684000) – China · remote · **78**
+- [Performance Marketer (Remote - Worldwide)](https://haszno.com/hu/allasok/kulso/684000) – China · remote · **75**
 
 ## GE HealthCare (1)
 
@@ -325,9 +325,9 @@ Haszno Score: **62**/100
 
 ## 友邦科技 (1)
 
-Haszno Score: **68**/100
+Haszno Score: **63**/100
 
-- [Gen AI Engineer-Full Stack](https://haszno.com/hu/allasok/kulso/635314) – Chengdu, Sichuan, China · **68**
+- [Gen AI Engineer-Full Stack](https://haszno.com/hu/allasok/kulso/635314) – Chengdu, Sichuan, China · **63**
 
 ## 国创中心 (1)
 
@@ -359,12 +359,6 @@ Haszno Score: **69**/100
 Haszno Score: **64**/100
 
 - [AI Agent开发工程师（26年应届生）](https://haszno.com/hu/allasok/kulso/775025) – Shanghai, China · **64**
-
-## 纬创软件有限公司 (1)
-
-Haszno Score: **55**/100
-
-- [高级测试Leader](https://haszno.com/hu/allasok/kulso/641754) – Dalian, Liaoning, China · **55**
 
 ## 联创科技集团 (1)
 
