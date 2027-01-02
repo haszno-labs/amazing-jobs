@@ -1,12 +1,12 @@
 # Italy – Olaszország
 
-4,415 open jobs · 1,115 companies · Haszno Score 66/100 · 🆕 14 new in 24 h
+4,414 open jobs · 1,115 companies · Haszno Score 66/100 · 🆕 12 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **A–O** · [O–W](it-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
 
 - [Cercasi Laureati in Scienze Economiche per Lezioni di Statistica](https://haszno.com/hu/allasok/kulso/845791) – LeTueLezioni – Italy · **77** · 🆕
 - [Insegnante di Tedesco per Aziende](https://haszno.com/hu/allasok/kulso/845831) – LeTueLezioni – Italy · **77** · 🆕
@@ -20,8 +20,6 @@
 - [RECRUITER PER RETI DI AFFILIAZIONE POINT LUCE GAS E PAGAMENTI ELETTRONICI](https://haszno.com/hu/allasok/kulso/843574) – Sentra Energia S.p.A. – Brindisi · **66** · 🆕
 - [RECRUITER PER RETI DI AFFILIAZIONE POINT LUCE GAS E PAGAMENTI ELETTRONICI](https://haszno.com/hu/allasok/kulso/843573) – Sentra Energia S.p.A. – Cagliari · **66** · 🆕
 - [RECRUITER PER RETI DI AFFILIAZIONE POINT LUCE GAS E PAGAMENTI ELETTRONICI](https://haszno.com/hu/allasok/kulso/843572) – Sentra Energia S.p.A. – Caltanissetta · **66** · 🆕
-- [Traduttore di Tedesco per Lezioni Private Online](https://haszno.com/hu/allasok/kulso/831797) – LeTueLezioni – Italy · **77** · 🆕
-- [Application Consultant - Digital Pathology (f/m/d)](https://haszno.com/hu/allasok/kulso/831803) – Danaher – Italy · **80** · 🆕
 
 ## AB Lavoro (15)
 
@@ -1181,14 +1179,13 @@ Haszno Score: **60**/100
 - [IMPIEGATO/A ADDETTO/A BACK OFFICE CON INGLESE](https://haszno.com/hu/allasok/kulso/616441) – Isola Vicentina (VI) · **60**
 - [FRESATORE CNC](https://haszno.com/hu/allasok/kulso/544763) – Monticello Conte Otto (VI) · **59**
 
-## Ajax Systems (4)
+## Ajax Systems (3)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
 - [Pre-Sales Engineer (Emilia Romagna Region)](https://haszno.com/hu/allasok/kulso/679332) – Italy · remote · **75**
 - [Pre-Sales Engineer (Lombardia)](https://haszno.com/hu/allasok/kulso/679331) – Italy · remote · **75**
 - [Pre-Sales Engineer (Sicilia)](https://haszno.com/hu/allasok/kulso/679330) – Italy · remote · **75**
-- [Area Sales Manager Central Italy (Lazio and Abruzzo)](https://haszno.com/hu/allasok/kulso/516741) – Italy · remote · **67**
 
 ## Ali Spa - Filiale di Bologna (9)
 
@@ -2046,7 +2043,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **80**/100
 
-- [Application Consultant - Digital Pathology (f/m/d)](https://haszno.com/hu/allasok/kulso/831803) – Italy · **80** · 🆕
+- [Application Consultant - Digital Pathology (f/m/d)](https://haszno.com/hu/allasok/kulso/831803) – Italy · **80**
 
 ## Datacolor (1)
 
@@ -4724,7 +4721,7 @@ Haszno Score: **73**/100
 
 - [Insegnante di Tedesco per Aziende](https://haszno.com/hu/allasok/kulso/845831) – Italy · **77** · 🆕
 - [Cercasi Laureati in Scienze Economiche per Lezioni di Statistica](https://haszno.com/hu/allasok/kulso/845791) – Italy · **77** · 🆕
-- [Traduttore di Tedesco per Lezioni Private Online](https://haszno.com/hu/allasok/kulso/831797) – Italy · **77** · 🆕
+- [Traduttore di Tedesco per Lezioni Private Online](https://haszno.com/hu/allasok/kulso/831797) – Italy · **77**
 - [Insegnante di Francese - Part Time](https://haszno.com/hu/allasok/kulso/747612) – Italy · **72**
 - [Insegnante per il Sostegno Scolastico e l'Aiuto Compiti - Part Time](https://haszno.com/hu/allasok/kulso/675711) – Italy · **70**
 - [Copy of Traduttore per Lezioni di Inglese - Preparazione FCE](https://haszno.com/hu/allasok/kulso/671096) – Italy · **70**
@@ -6841,3 +6838,11 @@ Haszno Score: **66**/100
 - [ADDETTO/A MENSA SANITARIA](https://haszno.com/hu/allasok/kulso/549228) – Verona (VR) · **61**
 - [Operatore/Operatrice di Cucina](https://haszno.com/hu/allasok/kulso/545166) – Pastrengo (VR) · **71**
 - [addetto/a mensa](https://haszno.com/hu/allasok/kulso/545162) – Tregnago (VR) · **71**
+
+## Orienta Filiale di Pisa (3)
+
+Haszno Score: **63**/100
+
+- [Infermiere/a – Medicina di Precisione Milano](https://haszno.com/hu/allasok/kulso/618809) – Milano (MI) · **70**
+- [INFERMIERE - INFERMIERA](https://haszno.com/hu/allasok/kulso/565640) – Figline e Incisa Valdarno (FI) · **59**
+- [ANIMATORE/TRICE SOCIALE](https://haszno.com/hu/allasok/kulso/554377) – Figline e Incisa Valdarno (FI) · **59**

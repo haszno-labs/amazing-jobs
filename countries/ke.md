@@ -1,6 +1,6 @@
 # Kenya
 
-10 open jobs · 8 companies · Haszno Score 71/100 · 🆕 2 new in 24 h
+9 open jobs · 7 companies · Haszno Score 71/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -45,12 +45,6 @@ Haszno Score: **65**/100
 Haszno Score: **73**/100
 
 - [Service Desk Technician, Kenya](https://haszno.com/hu/allasok/kulso/808165) – Kenya · **73**
-
-## Socomec Group (1)
-
-Haszno Score: **68**/100
-
-- [Sales Engineer](https://haszno.com/hu/allasok/kulso/638082) – Kenya · **68**
 
 ## Tana (2)
 

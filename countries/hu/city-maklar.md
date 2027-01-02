@@ -39,8 +39,8 @@ Haszno Score: **76**/100
 
 ## wherewework Jobs (3)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
 - [Manufacturing IT &amp; MES Engineer](https://haszno.com/hu/allasok/kulso/807182) – Maklár · remote · **82**
 - [Álláslehetőségek a maklári Boschnál - Szellemi munkakörökben](https://haszno.com/hu/allasok/kulso/660395) – Maklár · **75**
-- [CNC operátor - Servocom terület](https://haszno.com/hu/allasok/kulso/638158) – Maklár · **77**
+- [CNC operátor - Servocom terület](https://haszno.com/hu/allasok/kulso/638158) – Maklár · **72**

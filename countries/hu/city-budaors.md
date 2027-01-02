@@ -1,12 +1,8 @@
 # Budaörs · Hungary – Magyarország
 
-52 open jobs · 35 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
+52 open jobs · 35 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Beszerzési csoportvezető](https://haszno.com/hu/allasok/kulso/841211) – Er Partners Consulting Korlátolt Felelősségű Társaság – Budaörs · **78** · 🆕
 
 ## Adok Kft. (1)
 
@@ -43,7 +39,7 @@ Haszno Score: **82**/100
 
 Haszno Score: **78**/100
 
-- [Beszerzési csoportvezető](https://haszno.com/hu/allasok/kulso/841211) – Budaörs · **78** · 🆕
+- [Beszerzési csoportvezető](https://haszno.com/hu/allasok/kulso/841211) – Budaörs · **78**
 
 ## Extor Energy Zrt. (1)
 
@@ -229,8 +225,8 @@ Haszno Score: **75**/100
 
 ## Veolia Energia Magyarország Zrt. (3)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
 - [Könyvelő](https://haszno.com/hu/allasok/kulso/760995) – Budaörs · **78**
-- [IT rendszermérnök](https://haszno.com/hu/allasok/kulso/532434) – Budaörs · **76**
+- [IT rendszermérnök](https://haszno.com/hu/allasok/kulso/532434) – Budaörs · **73**
 - [Szenior jogtanácsos](https://haszno.com/hu/allasok/kulso/515913) – Budaörs · **78**

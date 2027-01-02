@@ -1,6 +1,6 @@
 # Remote work open from here – Innen is végezhető távmunka · Slovakia – Szlovákia
 
-3,213 open jobs · 1,218 companies · Haszno Score 73/100 · 🆕 10 new in 24 h
+3,213 open jobs · 1,218 companies · Haszno Score 73/100 · 🆕 8 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
@@ -8,23 +8,11 @@ Remote jobs advertised in several countries, this one included. – Több orszá
 
 [1](remote.md) · **2**
 
-## WeCookIT (1)
+## Weiler Consult GmbH (1)
 
 Haszno Score: **72**/100
 
-- [Partner Investor / Sales Director (management buy-in, joint ventures)](https://haszno.com/hu/allasok/kulso/392000) – remote · **72**
-
-## Weflow (1)
-
-Haszno Score: **69**/100
-
-- [Senior Platform Engineer (w/m/d) (remote within the EU)](https://haszno.com/hu/allasok/kulso/187674) – remote · **69**
-
-## Weiler Consult GmbH (1)
-
-Haszno Score: **76**/100
-
-- [Projektmanager (m/w/d) Power BI mit Entscheidungsbefugnis](https://haszno.com/hu/allasok/kulso/264902) – remote · **76**
+- [Projektmanager (m/w/d) Power BI mit Entscheidungsbefugnis](https://haszno.com/hu/allasok/kulso/264902) – remote · **72**
 
 ## Wellio (1)
 
@@ -34,12 +22,12 @@ Haszno Score: **71**/100
 
 ## Welo Global (8)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [German to Swiss French - Life Sciences Linguist](https://haszno.com/hu/allasok/kulso/789961) – remote · **83**
-- [English to German Linguist for Life Sciences](https://haszno.com/hu/allasok/kulso/522355) – remote · **81**
-- [English to Polish Linguist for Life Sciences](https://haszno.com/hu/allasok/kulso/522209) – remote · **81**
-- [English to French (France) Linguist for Life Sciences](https://haszno.com/hu/allasok/kulso/522204) – remote · **81**
+- [English to German Linguist for Life Sciences](https://haszno.com/hu/allasok/kulso/522355) – remote · **78**
+- [English to Polish Linguist for Life Sciences](https://haszno.com/hu/allasok/kulso/522209) – remote · **78**
+- [English to French (France) Linguist for Life Sciences](https://haszno.com/hu/allasok/kulso/522204) – remote · **78**
 - [English to German Austria Medical Devices Linguist](https://haszno.com/hu/allasok/kulso/455437) – remote · **73**
 - [English to Albanian Linguist for Life Sciences](https://haszno.com/hu/allasok/kulso/396622) – remote · **78**
 - [English to Serbian Linguist for Life Sciences](https://haszno.com/hu/allasok/kulso/289992) – remote · **78**
@@ -367,7 +355,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **76**/100
 
-- [Sales Director, European Region](https://haszno.com/hu/allasok/kulso/832695) – remote · **76** · 🆕
+- [Sales Director, European Region](https://haszno.com/hu/allasok/kulso/832695) – remote · **76**
 
 ## Zscaler (3)
 

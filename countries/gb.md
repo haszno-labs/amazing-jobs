@@ -1,12 +1,12 @@
 # United Kingdom – Egyesült Királyság
 
-4,984 open jobs · 1,093 companies · Haszno Score 76/100 · 🆕 29 new in 24 h
+4,981 open jobs · 1,091 companies · Haszno Score 76/100 · 🆕 28 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **#–P** · [P–Z](gb-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (29)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (28)
 
 - [Group Financial Controller](https://haszno.com/hu/allasok/kulso/845746) – Global Knowledge – United Kingdom · **70** · 🆕
 - [Principal Regional Enablement Lead Sales](https://haszno.com/hu/allasok/kulso/845772) – PTC – United Kingdom · **75** · 🆕
@@ -36,7 +36,6 @@
 - [Digital Signage Business Development Manager](https://haszno.com/hu/allasok/kulso/836432) – Pyramid Resource Solutions – United Kingdom · **70** · 🆕
 - [Mid-Market Sales Engineer](https://haszno.com/hu/allasok/kulso/831752) – Samsara – United Kingdom · **77** · 🆕
 - [Incident Response Expert](https://haszno.com/hu/allasok/kulso/831776) – Sygnia Consulting Ltd. – United Kingdom · **81** · 🆕
-- [Remote GCSE/A level Computer Science Tutor](https://haszno.com/hu/allasok/kulso/831793) – FairTutors – United Kingdom · **75** · 🆕
 
 ## 1Password (1)
 
@@ -200,12 +199,12 @@ Haszno Score: **72**/100
 
 ## Accountancy Expertise Ltd (4)
 
-Haszno Score: **86**/100
+Haszno Score: **83**/100
 
-- [Assistant Portfolio Manager (Chichester)](https://haszno.com/hu/allasok/kulso/543629) – Chichester · **84**
-- [Personal Tax Assistant Manager/Manager (Fareham)](https://haszno.com/hu/allasok/kulso/543627) – Fareham · **86**
-- [Accounts Senior](https://haszno.com/hu/allasok/kulso/543626) – Basingstoke · **86**
-- [Audit Senior (Southampton)](https://haszno.com/hu/allasok/kulso/543625) – Southampton · **86**
+- [Assistant Portfolio Manager (Chichester)](https://haszno.com/hu/allasok/kulso/543629) – Chichester · **81**
+- [Personal Tax Assistant Manager/Manager (Fareham)](https://haszno.com/hu/allasok/kulso/543627) – Fareham · **83**
+- [Accounts Senior](https://haszno.com/hu/allasok/kulso/543626) – Basingstoke · **83**
+- [Audit Senior (Southampton)](https://haszno.com/hu/allasok/kulso/543625) – Southampton · **83**
 
 ## Acorn by Synergie (13)
 
@@ -685,13 +684,13 @@ Haszno Score: **79**/100
 
 ## Angard Staffing (13)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Parcelforce Seasonal Collections &amp; Delivery Driver - Birmingham](https://haszno.com/hu/allasok/kulso/844792) – Birmingham · **69**
 - [Parcelforce Seasonal Collection &amp; Delivery Driver - Hereford](https://haszno.com/hu/allasok/kulso/844791) – Hereford · **69**
 - [Parcelforce Seasonal Collection &amp; Delivery Driver - York](https://haszno.com/hu/allasok/kulso/844789) – York · **69**
 - [Parcelforce Seasonal Collection &amp; Delivery Driver - Shrewsbury](https://haszno.com/hu/allasok/kulso/844788) – Shrewsbury · **69**
-- [Parcelforce Seasonal Collection &amp; Delivery Driver - Rotherham](https://haszno.com/hu/allasok/kulso/843911) – Rotherham · **73**
+- [Parcelforce Seasonal Collection &amp; Delivery Driver - Rotherham](https://haszno.com/hu/allasok/kulso/843911) – Rotherham · **69**
 - [Recruitment/Onboarding Administrator - Sheffield (Hybrid)](https://haszno.com/hu/allasok/kulso/614061) – Sheffield · **76**
 - [Royal Mail Delivery Driver - Wakefield Delivery Office](https://haszno.com/hu/allasok/kulso/612591) – Wakefield · **80**
 - [Royal Mail Delivery Driver - Bradford North Delivery Office](https://haszno.com/hu/allasok/kulso/612503) – Bradford · **80**
@@ -3071,7 +3070,7 @@ Haszno Score: **75**/100
 - [Remote GCSE/A-Level Science Tutor](https://haszno.com/hu/allasok/kulso/831905) – United Kingdom · **75**
 - [Remote A-Level Psychology Tutor](https://haszno.com/hu/allasok/kulso/831893) – United Kingdom · **75**
 - [Online 11+ Tutor](https://haszno.com/hu/allasok/kulso/831859) – United Kingdom · **75**
-- [Remote GCSE/A level Computer Science Tutor](https://haszno.com/hu/allasok/kulso/831793) – United Kingdom · **75** · 🆕
+- [Remote GCSE/A level Computer Science Tutor](https://haszno.com/hu/allasok/kulso/831793) – United Kingdom · **75**
 - [Online Law Tutor](https://haszno.com/hu/allasok/kulso/827445) – United Kingdom · **75**
 - [Online Dylexia Assessor](https://haszno.com/hu/allasok/kulso/827334) – United Kingdom · **75**
 
@@ -4401,12 +4400,11 @@ Haszno Score: **77**/100
 - [Chef Manager](https://haszno.com/hu/allasok/kulso/557815) – Walsall · **75**
 - [Chef Manager](https://haszno.com/hu/allasok/kulso/557809) – Launceston · **75**
 
-## Impact HR (2)
+## Impact HR (1)
 
 Haszno Score: **68**/100
 
 - [Payroll Consultant](https://haszno.com/hu/allasok/kulso/643363) – United Kingdom · **68**
-- [HR Advisor](https://haszno.com/hu/allasok/kulso/638102) – United Kingdom · **68**
 
 ## IMPRESSION RECRUITMENT LIMITED (1)
 
@@ -5130,12 +5128,6 @@ Haszno Score: **75**/100
 Haszno Score: **65**/100
 
 - [Account Manager I (UK) - 1080](https://haszno.com/hu/allasok/kulso/647913) – United Kingdom · **65**
-
-## Lightspeed Commerce (1)
-
-Haszno Score: **63**/100
-
-- [Strategic Account Executive](https://haszno.com/hu/allasok/kulso/516740) – United Kingdom · remote · **63**
 
 ## Limbic (1)
 
@@ -5983,7 +5975,7 @@ Haszno Score: **75**/100
 - [Young Persons Coach](https://haszno.com/hu/allasok/kulso/613760) – Manchester · **74**
 - [Tenancy Auditor](https://haszno.com/hu/allasok/kulso/613758) – Manchester · **76**
 - [Housing Officer](https://haszno.com/hu/allasok/kulso/613619) – Manchester · **76**
-- [Exams Officer - East London](https://haszno.com/hu/allasok/kulso/543621) – Ilford · **78**
+- [Exams Officer - East London](https://haszno.com/hu/allasok/kulso/543621) – Ilford · **75**
 - [Employment Advisor - East London](https://haszno.com/hu/allasok/kulso/543138) – East London · **71**
 - [Head of Apprenticeship Business Development](https://haszno.com/hu/allasok/kulso/541705) – Derby · **80**
 
@@ -6229,10 +6221,10 @@ Haszno Score: **71**/100
 
 ## New Chapter Tuition Ltd (2)
 
-Haszno Score: **83**/100
+Haszno Score: **82**/100
 
 - [SEN Cooking &amp; Life Skills Tutor](https://haszno.com/hu/allasok/kulso/616326) – Lincoln · **82**
-- [Complex Needs KS2 Teacher - Specialist 1\:1 Tuition](https://haszno.com/hu/allasok/kulso/543624) – Lincoln · **84**
+- [Complex Needs KS2 Teacher - Specialist 1\:1 Tuition](https://haszno.com/hu/allasok/kulso/543624) – Lincoln · **81**
 
 ## New College (1)
 
@@ -7176,10 +7168,10 @@ Haszno Score: **80**/100
 
 ## Precept Recruit (2)
 
-Haszno Score: **74**/100
+Haszno Score: **71**/100
 
-- [Supply Chain Administrator](https://haszno.com/hu/allasok/kulso/543623) – Derby · **72**
-- [Assistant Management Accountant](https://haszno.com/hu/allasok/kulso/543622) – Derby · **76**
+- [Supply Chain Administrator](https://haszno.com/hu/allasok/kulso/543623) – Derby · **69**
+- [Assistant Management Accountant](https://haszno.com/hu/allasok/kulso/543622) – Derby · **73**
 
 ## Precision Medicine Group (1)
 
@@ -7273,3 +7265,10 @@ Haszno Score: **73**/100
 Haszno Score: **71**/100
 
 - [Export Coordinator](https://haszno.com/hu/allasok/kulso/612009) – Tamworth · **71**
+
+## Prosci (2)
+
+Haszno Score: **68**/100
+
+- [Client Operations Coordinator, UK](https://haszno.com/hu/allasok/kulso/671137) – United Kingdom · **68**
+- [Client Operations Coordinator, German Speaking, UK (6 months)](https://haszno.com/hu/allasok/kulso/666464) – United Kingdom · **68**

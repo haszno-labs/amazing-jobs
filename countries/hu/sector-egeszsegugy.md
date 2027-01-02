@@ -202,9 +202,9 @@ Haszno Score: **72**/100
 
 ## Egis Pharmaceuticals PLC (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [Gyógyszergyártó gépkezelő - Csomagoló üzem (Körmend)](https://haszno.com/hu/allasok/kulso/638153) – Körmend · **83**
+- [Gyógyszergyártó gépkezelő - Csomagoló üzem (Körmend)](https://haszno.com/hu/allasok/kulso/638153) – Körmend · **78**
 
 ## Észak-Pesti Centrumkórház-Honvédkórház (2)
 
@@ -662,9 +662,9 @@ Haszno Score: **68**/100
 
 ## W Hotels (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Massage Therapist](https://haszno.com/hu/allasok/kulso/777565) – Budapest · remote · **80**
+- [Massage Therapist](https://haszno.com/hu/allasok/kulso/777565) – Budapest · remote · **75**
 
 ## WHC PERSONAL KFT. (1)
 

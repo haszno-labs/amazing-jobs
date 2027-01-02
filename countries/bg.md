@@ -1,6 +1,6 @@
 # Bulgaria – Bulgária
 
-954 open jobs · 379 companies · Haszno Score 59/100 · 🆕 4 new in 24 h
+953 open jobs · 378 companies · Haszno Score 59/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -259,15 +259,9 @@ Haszno Score: **51**/100
 
 ## MariaDB (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Project Manager](https://haszno.com/hu/allasok/kulso/777924) – Bulgaria · **78**
-
-## Medtronic (1)
-
-Haszno Score: **68**/100
-
-- [Clinical Data Specialist](https://haszno.com/hu/allasok/kulso/638136) – Bulgaria · **68**
+- [Project Manager](https://haszno.com/hu/allasok/kulso/777924) – Bulgaria · **73**
 
 ## Mindrift (5)
 

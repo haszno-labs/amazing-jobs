@@ -1,6 +1,6 @@
 # Hospitality – Vendéglátás · Hungary – Magyarország
 
-213 open jobs · 97 companies · Haszno Score 77/100 · 🆕 11 new in 24 h
+209 open jobs · 95 companies · Haszno Score 77/100 · 🆕 11 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -45,12 +45,11 @@ Haszno Score: **80**/100
 - [Posztvezető cukrász](https://haszno.com/hu/allasok/kulso/703546) – Debrecen · **80**
 - [Cukrász / Senior cukrász](https://haszno.com/hu/allasok/kulso/703545) – Debrecen · **80**
 
-## AGCO Corporation (2)
+## AGCO Corporation (1)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
 - [Receptionist](https://haszno.com/hu/allasok/kulso/644118) – Budapest · **73**
-- [Receptionist](https://haszno.com/hu/allasok/kulso/637745) – Budapest · **68**
 
 ## Akacfa Idoseket Gondozo és Segito Nonprofit Kozhasznu Kft. (1)
 
@@ -279,12 +278,11 @@ Haszno Score: **86**/100
 
 - [Vendéglátásból ingatlanba – ingatlantanácsadó a XVIII. kerületben](https://haszno.com/hu/allasok/kulso/845933) – Budapest XVIII. kerület · **86** · 🆕
 
-## JLL (2)
+## JLL (1)
 
-Haszno Score: **71**/100
+Haszno Score: **75**/100
 
 - [Receptionist](https://haszno.com/hu/allasok/kulso/659315) – Budapest · **75**
-- [Receptionist](https://haszno.com/hu/allasok/kulso/637753) – Budapest · **66**
 
 ## Kapernaum Szeretetotthon (1)
 
@@ -297,18 +295,6 @@ Haszno Score: **70**/100
 Haszno Score: **78**/100
 
 - [Szobaasszony / szobai takarító](https://haszno.com/hu/allasok/kulso/750245) – Balatonkenese · **78**
-
-## Kerekegyházi Közös Önkormányzati Hivatal (1)
-
-Haszno Score: **73**/100
-
-- [szakács](https://haszno.com/hu/allasok/kulso/595190) – Kerekegyháza · **73**
-
-## KESZTHELYI KÓRHÁZ (1)
-
-Haszno Score: **75**/100
-
-- [szakács](https://haszno.com/hu/allasok/kulso/595191) – Keszthely · **75**
 
 ## Kfc (34)
 

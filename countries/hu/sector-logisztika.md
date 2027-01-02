@@ -1,10 +1,10 @@
 # Logistics – Logisztika · Hungary – Magyarország
 
-377 open jobs · 237 companies · Haszno Score 78/100 · 🆕 17 new in 24 h
+378 open jobs · 237 companies · Haszno Score 78/100 · 🆕 11 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
 - [Autóbuszvezető](https://haszno.com/hu/allasok/kulso/841203) – Cser Roland Szallitasi Kereskedelmi és Szolgáltató Kft. – Hungary · **70** · 🆕
 - [Targoncavezető](https://haszno.com/hu/allasok/kulso/844969) – Humán Centrum Kft. – Miskolc · **82** · 🆕
@@ -17,12 +17,6 @@
 - [Készletgazda - Gyál](https://haszno.com/hu/allasok/kulso/832595) – Dhl Supply Chain Magyarország Kft. – Gyál · **88** · 🆕
 - [Targoncás / Raktári áruátvételi operátor](https://haszno.com/hu/allasok/kulso/832596) – Gava Hungria Kft. – Felsopakony · **78** · 🆕
 - [Vevői diszponens supervisor](https://haszno.com/hu/allasok/kulso/832548) – Trenkwalder – Turkeve · **77** · 🆕
-- [Anyaggazdálkodási munkatárs](https://haszno.com/hu/allasok/kulso/841210) – Cafe Co Kft. – Alsónémedi · **78** · 🆕
-- [Targoncavezető](https://haszno.com/hu/allasok/kulso/832523) – Landewyck Magyarország Kft. – Debrecen · **81** · 🆕
-- [Beszerzési csoportvezető](https://haszno.com/hu/allasok/kulso/841211) – Er Partners Consulting Korlátolt Felelősségű Társaság – Budaörs · **78** · 🆕
-- [Raktáros (komissiózó)](https://haszno.com/hu/allasok/kulso/841212) – Hgl Group Hungary Kft. – Maglod · **78** · 🆕
-- [Targoncavezető, raktáros](https://haszno.com/hu/allasok/kulso/832496) – Alba Zochling Kft. – Székesfehérvár · **78** · 🆕
-- [Szállítási munkatárs](https://haszno.com/hu/allasok/kulso/832561) – Tatabanya Eromu Kft. – Tatabánya · **81** · 🆕
 
 ## A.P. Moller - Maersk (2)
 
@@ -78,7 +72,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **78**/100
 
-- [Targoncavezető, raktáros](https://haszno.com/hu/allasok/kulso/832496) – Székesfehérvár · **78** · 🆕
+- [Targoncavezető, raktáros](https://haszno.com/hu/allasok/kulso/832496) – Székesfehérvár · **78**
 
 ## Alois Dallmayr Automaten Service Bt. (1)
 
@@ -244,7 +238,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **78**/100
 
-- [Anyaggazdálkodási munkatárs](https://haszno.com/hu/allasok/kulso/841210) – Alsónémedi · **78** · 🆕
+- [Anyaggazdálkodási munkatárs](https://haszno.com/hu/allasok/kulso/841210) – Alsónémedi · **78**
 
 ## Castrol (3)
 
@@ -439,12 +433,13 @@ Haszno Score: **73**/100
 
 Haszno Score: **78**/100
 
-- [Beszerzési csoportvezető](https://haszno.com/hu/allasok/kulso/841211) – Budaörs · **78** · 🆕
+- [Beszerzési csoportvezető](https://haszno.com/hu/allasok/kulso/841211) – Budaörs · **78**
 
-## EWOR (2)
+## EWOR (3)
 
-Haszno Score: **87**/100
+Haszno Score: **89**/100
 
+- [Supply Chain Co-Founder / CMO (100 % remote) (m/f/d)](https://haszno.com/hu/allasok/kulso/848267) – Budapest, Hungary · remote · **93**
 - [Supply Chain Co-Founder / CCO (100 % remote) (m/f/d)](https://haszno.com/hu/allasok/kulso/685161) – Budapest, Hungary · remote · **91**
 - [Supply Chain Co-Founder / CCO (100 % remote) (m/f/d)](https://haszno.com/hu/allasok/kulso/535627) – Budapest, Hungary · remote · **83**
 
@@ -632,7 +627,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **78**/100
 
-- [Raktáros (komissiózó)](https://haszno.com/hu/allasok/kulso/841212) – Maglod · **78** · 🆕
+- [Raktáros (komissiózó)](https://haszno.com/hu/allasok/kulso/841212) – Maglod · **78**
 
 ## Hill International Kft. (1)
 
@@ -790,7 +785,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **81**/100
 
-- [Targoncavezető](https://haszno.com/hu/allasok/kulso/832523) – Debrecen · **81** · 🆕
+- [Targoncavezető](https://haszno.com/hu/allasok/kulso/832523) – Debrecen · **81**
 
 ## Lear Corporation Hungary Kft. Gyor (1)
 
@@ -1093,9 +1088,9 @@ Haszno Score: **75**/100
 
 ## Pannon Work Iskolaszövetkezet (2)
 
-Haszno Score: **77**/100
+Haszno Score: **76**/100
 
-- [Raktári kisegítő diákmunka](https://haszno.com/hu/allasok/kulso/703625) – Zala · **78**
+- [Raktári kisegítő diákmunka](https://haszno.com/hu/allasok/kulso/703625) – Zala · **76**
 - [Árufeltöltő diákmunka](https://haszno.com/hu/allasok/kulso/678580) – Székesfehérvár · **76**
 
 ## Pannon Work Zrt. (1)
@@ -1343,7 +1338,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **81**/100
 
-- [Szállítási munkatárs](https://haszno.com/hu/allasok/kulso/832561) – Tatabánya · **81** · 🆕
+- [Szállítási munkatárs](https://haszno.com/hu/allasok/kulso/832561) – Tatabánya · **81**
 
 ## Tbl Solutions GmbH (1)
 

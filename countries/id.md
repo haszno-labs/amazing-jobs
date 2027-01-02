@@ -76,8 +76,8 @@ Haszno Score: **75**/100
 
 ## WRS Health (3)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Security Engineer](https://haszno.com/hu/allasok/kulso/777955) – Indonesia · **75**
+- [Security Engineer](https://haszno.com/hu/allasok/kulso/777955) – Indonesia · **70**
 - [Product Designer](https://haszno.com/hu/allasok/kulso/767341) – Indonesia · **70**
 - [Technical Project Manager](https://haszno.com/hu/allasok/kulso/767336) – Indonesia · **70**

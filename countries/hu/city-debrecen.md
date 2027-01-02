@@ -1,17 +1,16 @@
 # Debrecen · Hungary – Magyarország
 
-119 open jobs · 79 companies · Haszno Score 77/100 · 🆕 6 new in 24 h
+118 open jobs · 79 companies · Haszno Score 77/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [Termelési technikus (FAM)](https://haszno.com/hu/allasok/kulso/841244) – Contemporary Amperex Technology Hungary Kft. Cath – Debrecen · **88** · 🆕
 - [Export Sales Coordinator](https://haszno.com/hu/allasok/kulso/832516) – Beck And Partners Kft. – Debrecen · **85** · 🆕
 - [Piaci Elemző](https://haszno.com/hu/allasok/kulso/832517) – Beck And Partners Kft. – Debrecen · **85** · 🆕
 - [Brand Manager](https://haszno.com/hu/allasok/kulso/832518) – Beck And Partners Kft. – Debrecen · **85** · 🆕
 - [ügyfélszolgálati munkatárs - Debrecen](https://haszno.com/hu/allasok/kulso/832521) – K H Bank Zrt. – Debrecen · **88** · 🆕
-- [Targoncavezető](https://haszno.com/hu/allasok/kulso/832523) – Landewyck Magyarország Kft. – Debrecen · **81** · 🆕
 
 ## Adecco Kft. (3)
 
@@ -167,12 +166,11 @@ Haszno Score: **74**/100
 
 - [HR Koordinátor](https://haszno.com/hu/allasok/kulso/248579) – Debrecen · **74**
 
-## DP World (2)
+## DP World (1)
 
-Haszno Score: **72**/100
+Haszno Score: **73**/100
 
 - [Targoncavezető](https://haszno.com/hu/allasok/kulso/688922) – Debrecen · **73**
-- [Rendszeradminisztrátor](https://haszno.com/hu/allasok/kulso/637744) – Debrecen · **70**
 
 ## Dp World Logistics Hungary Kft. (2)
 
@@ -295,7 +293,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **81**/100
 
-- [Targoncavezető](https://haszno.com/hu/allasok/kulso/832523) – Debrecen · **81** · 🆕
+- [Targoncavezető](https://haszno.com/hu/allasok/kulso/832523) – Debrecen · **81**
 - [Minőségellenőr munkatárs](https://haszno.com/hu/allasok/kulso/781593) – Debrecen · **81**
 
 ## Leadec Kft. (1)

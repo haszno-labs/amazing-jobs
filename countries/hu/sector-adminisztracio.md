@@ -1,10 +1,10 @@
 # Administration – Adminisztráció · Hungary – Magyarország
 
-318 open jobs · 233 companies · Haszno Score 76/100 · 🆕 8 new in 24 h
+312 open jobs · 229 companies · Haszno Score 77/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [Pártfogó toborzó](https://haszno.com/hu/allasok/kulso/843571) – Mind-Diák Iskolaszövetkezet – Szeged · **84** · 🆕
 - [Irodavezető](https://haszno.com/hu/allasok/kulso/841175) – Mania Fitness Kft. – Mogyorod · **78** · 🆕
@@ -12,8 +12,6 @@
 - [HR gyakornok](https://haszno.com/hu/allasok/kulso/841260) – Furge Diak Iskolaszövetkezet – Budapest · **85** · 🆕
 - [HR gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/841263) – Mind-Diák Iskolaszövetkezet – Hungary · **77** · 🆕
 - [RFP helyszíni ellenőrzési referens (Tatabánya)](https://haszno.com/hu/allasok/kulso/832558) – Magyar Allamkincstar – Tatabánya · **85** · 🆕
-- [Adminisztrációs munkatárs](https://haszno.com/hu/allasok/kulso/841183) – Beck And Partners Kft. – Hungary · **77** · 🆕
-- [Hr Manager](https://haszno.com/hu/allasok/kulso/832572) – Trenkwalder – Rétság · **77** · 🆕
 
 ## Abz Innovation Kft. (1)
 
@@ -142,7 +140,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **78**/100
 
-- [Adminisztrációs munkatárs](https://haszno.com/hu/allasok/kulso/841183) – Hungary · **77** · 🆕
+- [Adminisztrációs munkatárs](https://haszno.com/hu/allasok/kulso/841183) – Hungary · **77**
 - [HR manager](https://haszno.com/hu/allasok/kulso/794483) – Debrecen · **85**
 - [HR generalista](https://haszno.com/hu/allasok/kulso/703593) – Rétság · **78**
 - [Védjegyelbíráló](https://haszno.com/hu/allasok/kulso/589090) – Hungary · **70**
@@ -316,13 +314,12 @@ Haszno Score: **68**/100
 
 - [Data Operative (maternity cover)](https://haszno.com/hu/allasok/kulso/650707) – Hungary · **68**
 
-## CS Outsource (3)
+## CS Outsource (2)
 
-Haszno Score: **73**/100
+Haszno Score: **79**/100
 
 - [Plumbing Operations Virtual Assistant](https://haszno.com/hu/allasok/kulso/793335) – Hungary · remote · **82**
 - [Virtual Assistant](https://haszno.com/hu/allasok/kulso/708704) – Hungary · remote · **75**
-- [Virtual Assistant](https://haszno.com/hu/allasok/kulso/637751) – Hungary · **62**
 
 ## Csobankai Polgarmesteri Hivatal (2)
 
@@ -409,12 +406,6 @@ Haszno Score: **75**/100
 
 - [Növényvédőszer értékelési referens](https://haszno.com/hu/allasok/kulso/589053) – Budapest · **76**
 - [Laboratóriumi referens](https://haszno.com/hu/allasok/kulso/261325) – Kecskemét · **73**
-
-## Energy, Ports &amp; Projects - Blue Water Shipping (1)
-
-Haszno Score: **59**/100
-
-- [Bliv vores nye Administrative Trainee](https://haszno.com/hu/allasok/kulso/637747) – Dömös · **59**
 
 ## Eto Futball Kft. (1)
 
@@ -642,12 +633,11 @@ Haszno Score: **73**/100
 
 - [HR specialist](https://haszno.com/hu/allasok/kulso/660621) – Székesfehérvár · **73**
 
-## International Justice Mission (2)
+## International Justice Mission (1)
 
-Haszno Score: **74**/100
+Haszno Score: **80**/100
 
 - [Administrative Associate](https://haszno.com/hu/allasok/kulso/792466) – Budapest · remote · **80**
-- [Administrative Associate, Hungary](https://haszno.com/hu/allasok/kulso/637746) – Budapest · remote · **68**
 
 ## Intesa Sanpaolo (1)
 
@@ -663,9 +653,9 @@ Haszno Score: **70**/100
 
 ## Joker Karrier Iskolaszövetkezet (1)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
-- [Irodai munkatárs](https://haszno.com/hu/allasok/kulso/524084) – Budapest · **73**
+- [Irodai munkatárs](https://haszno.com/hu/allasok/kulso/524084) – Budapest · **70**
 
 ## Joyson Safety Systems Hungary Kft. (1)
 
@@ -1135,12 +1125,6 @@ Haszno Score: **70**/100
 
 - [Irodavezető](https://haszno.com/hu/allasok/kulso/261346) – Debrecen · **70**
 
-## Police Headquarters of Hajdú-Bihar County (Hajdú-Bihar Vármegyei Rendőr-főkapitányság) (1)
-
-Haszno Score: **67**/100
-
-- [Beosztás\: leltározó - ügyviteli segédelőadó](https://haszno.com/hu/allasok/kulso/637752) – Budapest · **67**
-
 ## Praktiker (1)
 
 Haszno Score: **69**/100
@@ -1264,12 +1248,6 @@ Haszno Score: **68**/100
 
 - [Fogászati asszisztens](https://haszno.com/hu/allasok/kulso/650746) – Hungary · **68**
 
-## Szerencsejatek Zrt. (1)
-
-Haszno Score: **75**/100
-
-- [Felsővezetői asszisztens](https://haszno.com/hu/allasok/kulso/637748) – Budapest · **75**
-
 ## Szollak Kft. (1)
 
 Haszno Score: **75**/100
@@ -1346,7 +1324,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **74**/100
 
-- [Hr Manager](https://haszno.com/hu/allasok/kulso/832572) – Rétság · **77** · 🆕
+- [Hr Manager](https://haszno.com/hu/allasok/kulso/832572) – Rétság · **77**
 - [Hr generalista (kontrolling fókusz)](https://haszno.com/hu/allasok/kulso/641818) – Jászfényszaru · **70**
 
 ## Tudatos Diak Iskolaszövetkezet (2)
@@ -1373,12 +1351,6 @@ Haszno Score: **72**/100
 Haszno Score: **76**/100
 
 - [HR gyakornok](https://haszno.com/hu/allasok/kulso/678602) – Budapest · **76**
-
-## UNIQA Biztosító (1)
-
-Haszno Score: **70**/100
-
-- [Back office munkatárs](https://haszno.com/hu/allasok/kulso/637749) – Budapest · **70**
 
 ## UPS (1)
 

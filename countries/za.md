@@ -38,9 +38,9 @@ Haszno Score: **65**/100
 
 ## Brandtech+ (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [GenAI Senior Creative Lead](https://haszno.com/hu/allasok/kulso/777959) – South Africa · **70**
+- [GenAI Senior Creative Lead](https://haszno.com/hu/allasok/kulso/777959) – South Africa · **65**
 
 ## Codekeeper (4)
 

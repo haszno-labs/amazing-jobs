@@ -112,9 +112,9 @@ Haszno Score: **73**/100
 
 ## Inco Network (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Community lead, Korea](https://haszno.com/hu/allasok/kulso/777905) – South Korea · **75**
+- [Community lead, Korea](https://haszno.com/hu/allasok/kulso/777905) – South Korea · **70**
 
 ## Mitalent Consulting (1)
 

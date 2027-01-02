@@ -1,10 +1,10 @@
 # Sales – Értékesítés · Hungary – Magyarország
 
-444 open jobs · 255 companies · Haszno Score 77/100 · 🆕 14 new in 24 h
+444 open jobs · 255 companies · Haszno Score 77/100 · 🆕 10 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
 - [Boltvezető (Somogy megye)](https://haszno.com/hu/allasok/kulso/841230) – Spar Magyarország Kft. – Bicske · **88** · 🆕
 - [HoReCa Értékesítési Képviselő - Budapest](https://haszno.com/hu/allasok/kulso/841231) – Culligan Hungary Kft. – Budapest · **83** · 🆕
@@ -16,10 +16,6 @@
 - [Export Sales Coordinator](https://haszno.com/hu/allasok/kulso/832516) – Beck And Partners Kft. – Debrecen · **85** · 🆕
 - [Account manager - Diákmunka](https://haszno.com/hu/allasok/kulso/841360) – Tudatos Diak Iskolaszövetkezet – Hungary · **75** · 🆕
 - [Sales Support Gyakornok](https://haszno.com/hu/allasok/kulso/841361) – Basf Hungaria Kft. – Budapest · **78** · 🆕
-- [ÉRTÉKESÍTÉSI TÁMOGATÓ - TISZAÚJVÁROS](https://haszno.com/hu/allasok/kulso/841193) – Raiffeisen Bank Zrt. – Tiszaújváros · **85** · 🆕
-- [ÉRTÉKESÍTÉSI TÁMOGATÓ - KISKUNFÉLEGYHÁZA](https://haszno.com/hu/allasok/kulso/841192) – Raiffeisen Bank Zrt. – Kiskunfélegyháza · **85** · 🆕
-- [Ecommerce Optimization &amp; Content Specialist](https://haszno.com/hu/allasok/kulso/832697) – Tenengroup Ltd. – Hungary · remote · **84** · 🆕
-- [Group Polyol Sales Operations Support Expert](https://haszno.com/hu/allasok/kulso/829786) – MOL Group – Budapest · **84** · 🆕
 
 ## Abacus Medicine Group (1)
 
@@ -1068,7 +1064,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **84**/100
 
-- [Group Polyol Sales Operations Support Expert](https://haszno.com/hu/allasok/kulso/829786) – Budapest · **84** · 🆕
+- [Group Polyol Sales Operations Support Expert](https://haszno.com/hu/allasok/kulso/829786) – Budapest · **84**
 
 ## Momax (1)
 
@@ -1341,8 +1337,8 @@ Haszno Score: **72**/100
 
 Haszno Score: **81**/100
 
-- [ÉRTÉKESÍTÉSI TÁMOGATÓ - TISZAÚJVÁROS](https://haszno.com/hu/allasok/kulso/841193) – Tiszaújváros · **85** · 🆕
-- [ÉRTÉKESÍTÉSI TÁMOGATÓ - KISKUNFÉLEGYHÁZA](https://haszno.com/hu/allasok/kulso/841192) – Kiskunfélegyháza · **85** · 🆕
+- [ÉRTÉKESÍTÉSI TÁMOGATÓ - TISZAÚJVÁROS](https://haszno.com/hu/allasok/kulso/841193) – Tiszaújváros · **85**
+- [ÉRTÉKESÍTÉSI TÁMOGATÓ - KISKUNFÉLEGYHÁZA](https://haszno.com/hu/allasok/kulso/841192) – Kiskunfélegyháza · **85**
 - [HELYSZÍNI ÉRTÉKESÍTŐ - SZEKSZÁRD](https://haszno.com/hu/allasok/kulso/703656) – Szekszárd · **78**
 - [ÉRTÉKESÍTÉSI TÁMOGATÓ - SZEKSZÁRD](https://haszno.com/hu/allasok/kulso/678551) – Szekszárd · **78**
 - [HELYSZÍNI ÉRTÉKESÍTŐ - BERETTYÓÚJFALU](https://haszno.com/hu/allasok/kulso/546186) – Berettyoujfalu · **83**
@@ -1534,7 +1530,7 @@ Haszno Score: **61**/100
 
 Haszno Score: **80**/100
 
-- [Ecommerce Optimization &amp; Content Specialist](https://haszno.com/hu/allasok/kulso/832697) – Hungary · remote · **84** · 🆕
+- [Ecommerce Optimization &amp; Content Specialist](https://haszno.com/hu/allasok/kulso/832697) – Hungary · remote · **84**
 - [Ecommerce Optimization &amp; Content Specialist](https://haszno.com/hu/allasok/kulso/811496) – Hungary · **76**
 
 ## Teya (6)

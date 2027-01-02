@@ -1,10 +1,10 @@
 # Engineering – Mérnöki munka · Hungary – Magyarország
 
-262 open jobs · 177 companies · Haszno Score 77/100 · 🆕 11 new in 24 h
+262 open jobs · 177 companies · Haszno Score 77/100 · 🆕 9 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
 - [Risk Engineer](https://haszno.com/hu/allasok/kulso/841188) – Uniqa Biztosito Zartkoruen Mukodo Reszvenytarsasag – Budapest · **83** · 🆕
 - [Mechatronikai technikus(Budapest)](https://haszno.com/hu/allasok/kulso/841332) – Bardi Auto – Budapest · **85** · 🆕
@@ -15,8 +15,6 @@
 - [Vegyésztechnikus](https://haszno.com/hu/allasok/kulso/841255) – Ball Corporation – Makó · **77** · 🆕
 - [Vegyészeti Specialista](https://haszno.com/hu/allasok/kulso/841256) – Ball Corporation – Makó · **77** · 🆕
 - [Mobil-szerviztechnikus](https://haszno.com/hu/allasok/kulso/832487) – Vertes Ker Kft. – Székesfehérvár · **83** · 🆕
-- [Laboratóriumi technikus](https://haszno.com/hu/allasok/kulso/841220) – Starjobs Magyarország Kft. – Kiralyegyhaza · **83** · 🆕
-- [Product Development Engineer](https://haszno.com/hu/allasok/kulso/832573) – Trenkwalder – Balassagyarmat · **77** · 🆕
 
 ## Affidea SA (1)
 
@@ -936,9 +934,9 @@ Haszno Score: **87**/100
 
 ## SGS (1)
 
-Haszno Score: **90**/100
+Haszno Score: **86**/100
 
-- [Műszaki Koordinátor](https://haszno.com/hu/allasok/kulso/583625) – Budapest · **90**
+- [Műszaki Koordinátor](https://haszno.com/hu/allasok/kulso/583625) – Budapest · **86**
 
 ## Siemens Mobility Korlátolt Felelősségű Társaság (3)
 
@@ -950,9 +948,9 @@ Haszno Score: **75**/100
 
 ## Smart Grid Solutions Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Energiatároló szerviztechnikus](https://haszno.com/hu/allasok/kulso/703512) – Székesfehérvár · **78**
+- [Energiatároló szerviztechnikus](https://haszno.com/hu/allasok/kulso/703512) – Székesfehérvár · **76**
 
 ## Smr Hungary (1)
 
@@ -988,7 +986,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **78**/100
 
-- [Laboratóriumi technikus](https://haszno.com/hu/allasok/kulso/841220) – Kiralyegyhaza · **83** · 🆕
+- [Laboratóriumi technikus](https://haszno.com/hu/allasok/kulso/841220) – Kiralyegyhaza · **83**
 - [Munka- és tűzvédelmi koordinátor](https://haszno.com/hu/allasok/kulso/546252) – Hungary · **73**
 
 ## STÍN KOVO s.r.o. (1)
@@ -1049,7 +1047,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **73**/100
 
-- [Product Development Engineer](https://haszno.com/hu/allasok/kulso/832573) – Balassagyarmat · **77** · 🆕
+- [Product Development Engineer](https://haszno.com/hu/allasok/kulso/832573) – Balassagyarmat · **77**
 - [Szerviztechnikus](https://haszno.com/hu/allasok/kulso/832554) – Jaszarokszallas · **77**
 - [Minőségirányítási mérnök](https://haszno.com/hu/allasok/kulso/832543) – Hungary · **69**
 - [Szerviztechnikus](https://haszno.com/hu/allasok/kulso/813713) – Tiszakecske · **77**

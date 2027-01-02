@@ -1,6 +1,6 @@
 # Spain – Spanyolország
 
-236 open jobs · 113 companies · Haszno Score 73/100 · 🆕 7 new in 24 h
+230 open jobs · 112 companies · Haszno Score 73/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -98,10 +98,10 @@ Haszno Score: **78**/100
 
 ## BMAT (2)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
 - [Senior Treasury Specialist](https://haszno.com/hu/allasok/kulso/840505) – Spain · **73** · 🆕
-- [Backend Python Developer (Mid/Senior) - DSP Processing](https://haszno.com/hu/allasok/kulso/777923) – Spain · **73**
+- [Backend Python Developer (Mid/Senior) - DSP Processing](https://haszno.com/hu/allasok/kulso/777923) – Spain · **68**
 
 ## Boston Scientific (1)
 
@@ -219,9 +219,9 @@ Haszno Score: **85**/100
 
 ## Exoticca (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Sales Agent (Travel Sector) - Full Remote Based in Spain](https://haszno.com/hu/allasok/kulso/777833) – Spain · **70**
+- [Sales Agent (Travel Sector) - Full Remote Based in Spain](https://haszno.com/hu/allasok/kulso/777833) – Spain · **65**
 
 ## Experience IT (2)
 
@@ -251,12 +251,11 @@ Haszno Score: **70**/100
 
 - [(Senior) Manager Quality Management Medical Devices &amp; Combination Products (m/f/](https://haszno.com/hu/allasok/kulso/827278) – Spain · **70**
 
-## Fusion Consulting (2)
+## Fusion Consulting (1)
 
 Haszno Score: **70**/100
 
 - [Senior IT Project Manager - SAP Supply Chain in Pharma](https://haszno.com/hu/allasok/kulso/652702) – Spain · **70**
-- [Senior SAP Supply Chain Project Manager in Pharma](https://haszno.com/hu/allasok/kulso/638148) – Spain · **70**
 
 ## GitLab (1)
 
@@ -368,13 +367,11 @@ Haszno Score: **70**/100
 
 - [Asistencia Técnica en Remoto](https://haszno.com/hu/allasok/kulso/783776) – Spain · **70**
 
-## knowmad mood (3)
+## knowmad mood (1)
 
-Haszno Score: **69**/100
+Haszno Score: **70**/100
 
 - [Junior AI Developer - Remoto](https://haszno.com/hu/allasok/kulso/767448) – Spain · **70**
-- [Java Software Developer + Inglés (100% teletrabajo)](https://haszno.com/hu/allasok/kulso/638066) – Spain · **68**
-- [AWS Cloud Operations Engineer (100% Remoto)](https://haszno.com/hu/allasok/kulso/638056) – Spain · **68**
 
 ## Kong Inc. (1)
 
@@ -499,13 +496,6 @@ Haszno Score: **70**/100
 - [Growth Strategist](https://haszno.com/hu/allasok/kulso/763012) – Spain · **70**
 - [Growth Manager](https://haszno.com/hu/allasok/kulso/763010) – Spain · **70**
 
-## Productive Playhouse (2)
-
-Haszno Score: **68**/100
-
-- [Basque (Euskara) Language Project Contributor](https://haszno.com/hu/allasok/kulso/638118) – Spain · **68**
-- [Bilingual Project Contributor (Basque (Euskara) / English)](https://haszno.com/hu/allasok/kulso/638112) – Spain · **68**
-
 ## PSI CRO (2)
 
 Haszno Score: **77**/100
@@ -565,12 +555,11 @@ Haszno Score: **69**/100
 
 - [Ingeniero/a de IA (LLM, RAG y agentes)](https://haszno.com/hu/allasok/kulso/762285) – Alicante, Valencian Community, Spain · **69**
 
-## SCI Serviclients (2)
+## SCI Serviclients (1)
 
-Haszno Score: **72**/100
+Haszno Score: **75**/100
 
 - [Arquitecto/a de Software Java \| Microservicios \| 100% Remoto](https://haszno.com/hu/allasok/kulso/798449) – Spain · **75**
-- [Programador Senior Java - Teletrabajo](https://haszno.com/hu/allasok/kulso/638092) – Spain · **68**
 
 ## SDG Group (1)
 
@@ -722,10 +711,10 @@ Haszno Score: **75**/100
 
 ## Tusclasesparticulares (5)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Auxiliar Administrativo - Clases de Matemáticas](https://haszno.com/hu/allasok/kulso/782899) – Spain · **77**
-- [Profesor/a de Matemáticas - Con/sin Experiencia](https://haszno.com/hu/allasok/kulso/777943) – Spain · **77**
+- [Profesor/a de Matemáticas - Con/sin Experiencia](https://haszno.com/hu/allasok/kulso/777943) – Spain · **72**
 - [Bolsa de Empleo - Profesor/a Particular en Tusclasesparticulares](https://haszno.com/hu/allasok/kulso/747704) – Spain · **72**
 - [Mentor/a de Reinvención Profesional \| Teletrabajo](https://haszno.com/hu/allasok/kulso/648007) – Spain · **70**
 - [Profesor/a de Diseño de Interiores - Dar Clases Particulares](https://haszno.com/hu/allasok/kulso/648002) – Spain · **70**

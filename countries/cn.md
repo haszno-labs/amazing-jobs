@@ -1,6 +1,6 @@
 # China – Kína
 
-106 open jobs · 55 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
+101 open jobs · 53 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -22,15 +22,14 @@ Haszno Score: **77**/100
 
 - [Sr. Technical Service Specialist](https://haszno.com/hu/allasok/kulso/793673) – China · **77**
 
-## AbbVie (5)
+## AbbVie (4)
 
-Haszno Score: **74**/100
+Haszno Score: **75**/100
 
 - [District Manager](https://haszno.com/hu/allasok/kulso/836313) – China · **77** · 🆕
 - [Sr. KA Manager](https://haszno.com/hu/allasok/kulso/798402) – China · **77**
 - [Territory Supervisor](https://haszno.com/hu/allasok/kulso/767431) – China · **72**
 - [Regional Manager](https://haszno.com/hu/allasok/kulso/747608) – China · **72**
-- [Regional Sales Manager](https://haszno.com/hu/allasok/kulso/638059) – China · **70**
 
 ## adidas (1)
 
@@ -57,13 +56,12 @@ Haszno Score: **69**/100
 - [Machine Learning Engineer, Assistance Engineering](https://haszno.com/hu/allasok/kulso/675343) – Beijing, China · **69**
 - [Senior Machine Learning Engineer, Assistance Engineering](https://haszno.com/hu/allasok/kulso/657159) – Beijing, China · **69**
 
-## Amgen (3)
+## Amgen (2)
 
-Haszno Score: **71**/100
+Haszno Score: **72**/100
 
 - [Biopharmaceutical Rep-Prolia-Ningbo](https://haszno.com/hu/allasok/kulso/763142) – China · **72**
 - [Biopharmaceutical Rep-Combo-Yingkou](https://haszno.com/hu/allasok/kulso/738439) – China · **72**
-- [Regional Marketing Mgr](https://haszno.com/hu/allasok/kulso/638100) – China · **70**
 
 ## AsiaLocalize (1)
 
@@ -185,13 +183,12 @@ Haszno Score: **72**/100
 - [AI Agent 开发工程师](https://haszno.com/hu/allasok/kulso/782616) – Shanghai, China · **72**
 - [AI Agent 开发工程师](https://haszno.com/hu/allasok/kulso/775026) – Suzhou, Jiangsu, China · **72**
 
-## Danaher (3)
+## Danaher (2)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
 - [Sr Product Specialist](https://haszno.com/hu/allasok/kulso/788438) – China · **80**
 - [Application Scientist](https://haszno.com/hu/allasok/kulso/738379) – China · **75**
-- [Advanced Application Expert](https://haszno.com/hu/allasok/kulso/638086) – China · **73**
 
 ## Databricks (1)
 
@@ -219,12 +216,6 @@ Haszno Score: **78**/100
 
 - [Performance Marketer (Remote - Worldwide)](https://haszno.com/hu/allasok/kulso/684000) – China · remote · **78**
 
-## Fortive (1)
-
-Haszno Score: **70**/100
-
-- [Sales Representative](https://haszno.com/hu/allasok/kulso/638140) – China · **70**
-
 ## GE HealthCare (1)
 
 Haszno Score: **73**/100
@@ -237,12 +228,6 @@ Haszno Score: **80**/100
 
 - [Gas Power China Resource Manager](https://haszno.com/hu/allasok/kulso/827421) – China · **80**
 - [Lead Supplier Quality Engineer – Small Parts and Raw Materials](https://haszno.com/hu/allasok/kulso/782902) – China · **80**
-
-## Gilead Sciences (1)
-
-Haszno Score: **65**/100
-
-- [Senior Area Manager I](https://haszno.com/hu/allasok/kulso/638063) – China · **65**
 
 ## Global LT (1)
 
@@ -314,9 +299,9 @@ Haszno Score: **73**/100
 
 ## Valeo (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Artificial Intelligence Engineer](https://haszno.com/hu/allasok/kulso/744243) – Wuhan, Hubei, China · **70**
+- [Artificial Intelligence Engineer](https://haszno.com/hu/allasok/kulso/744243) – Wuhan, Hubei, China · **65**
 
 ## VT Markets (1)
 
@@ -332,9 +317,9 @@ Haszno Score: **76**/100
 
 ## 北京汽车研究总院有限公司 (1)
 
-Haszno Score: **64**/100
+Haszno Score: **62**/100
 
-- [AI Agent开发工程师](https://haszno.com/hu/allasok/kulso/697455) – Beijing, China · **64**
+- [AI Agent开发工程师](https://haszno.com/hu/allasok/kulso/697455) – Beijing, China · **62**
 
 ## 友邦科技 (1)
 

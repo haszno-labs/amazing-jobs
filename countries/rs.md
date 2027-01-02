@@ -1,6 +1,6 @@
 # Serbia – Szerbia
 
-1,623 open jobs · 961 companies · Haszno Score 61/100 · 🆕 3 new in 24 h
+1,622 open jobs · 961 companies · Haszno Score 61/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -4622,12 +4622,11 @@ Haszno Score: **56**/100
 
 - [Vozač B i C kategorije za međunarodni...](https://haszno.com/hu/allasok/kulso/549592) – Ada · **56**
 
-## Precision Medicine Group (2)
+## Precision Medicine Group (1)
 
-Haszno Score: **69**/100
+Haszno Score: **72**/100
 
 - [Regulatory Manager / Senior Regulatory Manager](https://haszno.com/hu/allasok/kulso/674878) – Serbia · remote · **72**
-- [Technical Data Specialist](https://haszno.com/hu/allasok/kulso/512522) – Serbia · remote · **66**
 
 ## Predškolska ustanova Kreativna Kockica (1)
 

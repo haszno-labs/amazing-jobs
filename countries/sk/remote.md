@@ -1,6 +1,6 @@
 # Remote work open from here – Innen is végezhető távmunka · Slovakia – Szlovákia
 
-3,213 open jobs · 1,218 companies · Haszno Score 73/100 · 🆕 10 new in 24 h
+3,213 open jobs · 1,218 companies · Haszno Score 73/100 · 🆕 8 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
@@ -8,7 +8,7 @@ Remote jobs advertised in several countries, this one included. – Több orszá
 
 **1** · [2](remote-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
 - [Software Engineer in Hardware Infrastructure](https://haszno.com/hu/allasok/kulso/847077) – Nebius – remote · **85** · 🆕
 - [Account Executive (German-Speaking)](https://haszno.com/hu/allasok/kulso/847080) – Supabase – remote · **78** · 🆕
@@ -18,8 +18,6 @@ Remote jobs advertised in several countries, this one included. – Több orszá
 - [Senior Product Designer](https://haszno.com/hu/allasok/kulso/838717) – Super Dispatch – remote · **80** · 🆕
 - [Security Engineer](https://haszno.com/hu/allasok/kulso/835504) – Yousign – remote · **76** · 🆕
 - [RWE Health Economist Europe (remote, part-time)](https://haszno.com/hu/allasok/kulso/833930) – P95 – remote · **71** · 🆕
-- [Sales Director, European Region](https://haszno.com/hu/allasok/kulso/832695) – ZymoChem – remote · **76** · 🆕
-- [Head of Sales B2B (m/w/d) – Mitglied der Geschäftsleitung](https://haszno.com/hu/allasok/kulso/835044) – Kruut GmbH – remote · **84** · 🆕
 
 ## 2trde (1)
 
@@ -1593,7 +1591,7 @@ Haszno Score: **71**/100
 
 - [Junior Finance Manager](https://haszno.com/hu/allasok/kulso/635817) – remote · **71**
 
-## Clickhouse (1)
+## ClickHouse (1)
 
 Haszno Score: **75**/100
 
@@ -4353,7 +4351,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **84**/100
 
-- [Head of Sales B2B (m/w/d) – Mitglied der Geschäftsleitung](https://haszno.com/hu/allasok/kulso/835044) – remote · **84** · 🆕
+- [Head of Sales B2B (m/w/d) – Mitglied der Geschäftsleitung](https://haszno.com/hu/allasok/kulso/835044) – remote · **84**
 
 ## L21s GmbH (1)
 
@@ -6012,9 +6010,9 @@ Haszno Score: **70**/100
 
 ## Orbis Operations LLC (1)
 
-Haszno Score: **84**/100
+Haszno Score: **81**/100
 
-- [Staff Security Engineer](https://haszno.com/hu/allasok/kulso/525787) – remote · **84**
+- [Staff Security Engineer](https://haszno.com/hu/allasok/kulso/525787) – remote · **81**
 
 ## Origin (1)
 
@@ -6597,10 +6595,10 @@ Haszno Score: **76**/100
 
 ## Qivalis B.V. (3)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
 - [Senior IT Support Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/264907) – remote · **71**
-- [Senior InfoSec Engineer - Detection &amp; Response (m/f/d)](https://haszno.com/hu/allasok/kulso/264900) – remote · **71**
+- [Senior InfoSec Engineer - Detection &amp; Response (m/f/d)](https://haszno.com/hu/allasok/kulso/264900) – remote · **67**
 - [Senior InfoSec Engineer - Identity &amp; Assurance (m/f/d)](https://haszno.com/hu/allasok/kulso/264420) – remote · **67**
 
 ## Qualifyze (1)
@@ -7812,9 +7810,9 @@ Haszno Score: **73**/100
 
 ## Tailscale (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Senior Forward-Deployed Engineer, Digital &amp; AI Sovereignty](https://haszno.com/hu/allasok/kulso/525786) – remote · **78**
+- [Senior Forward-Deployed Engineer, Digital &amp; AI Sovereignty](https://haszno.com/hu/allasok/kulso/525786) – remote · **75**
 
 ## Talan (4)
 
@@ -8948,3 +8946,15 @@ Haszno Score: **74**/100
 Haszno Score: **71**/100
 
 - [Sales Executive, EMEA (MSP Market)](https://haszno.com/hu/allasok/kulso/227995) – remote · **71**
+
+## WeCookIT (1)
+
+Haszno Score: **72**/100
+
+- [Partner Investor / Sales Director (management buy-in, joint ventures)](https://haszno.com/hu/allasok/kulso/392000) – remote · **72**
+
+## Weflow (1)
+
+Haszno Score: **69**/100
+
+- [Senior Platform Engineer (w/m/d) (remote within the EU)](https://haszno.com/hu/allasok/kulso/187674) – remote · **69**

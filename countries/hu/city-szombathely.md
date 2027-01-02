@@ -1,15 +1,13 @@
 # Szombathely · Hungary – Magyarország
 
-40 open jobs · 23 companies · Haszno Score 80/100 · 🆕 4 new in 24 h
+40 open jobs · 23 companies · Haszno Score 80/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Fólia gépkezelő](https://haszno.com/hu/allasok/kulso/832637) – Faerch Hungary Kft. – Szombathely · **85** · 🆕
 - [Villanyszerelő](https://haszno.com/hu/allasok/kulso/832638) – Faerch Hungary Kft. – Szombathely · **85** · 🆕
-- [Karbantartó gépbeállító](https://haszno.com/hu/allasok/kulso/832641) – Faerch Hungary Kft. – Szombathely · **85** · 🆕
-- [Operátor](https://haszno.com/hu/allasok/kulso/832642) – Faerch Hungary Kft. – Szombathely · **85** · 🆕
 
 ## Aladdin Medical Kft. (1)
 
@@ -39,8 +37,8 @@ Haszno Score: **78**/100
 
 Haszno Score: **84**/100
 
-- [Operátor](https://haszno.com/hu/allasok/kulso/832642) – Szombathely · **85** · 🆕
-- [Karbantartó gépbeállító](https://haszno.com/hu/allasok/kulso/832641) – Szombathely · **85** · 🆕
+- [Operátor](https://haszno.com/hu/allasok/kulso/832642) – Szombathely · **85**
+- [Karbantartó gépbeállító](https://haszno.com/hu/allasok/kulso/832641) – Szombathely · **85**
 - [Villanyszerelő](https://haszno.com/hu/allasok/kulso/832638) – Szombathely · **85** · 🆕
 - [Fólia gépkezelő](https://haszno.com/hu/allasok/kulso/832637) – Szombathely · **85** · 🆕
 - [Nyomdagép kezelő](https://haszno.com/hu/allasok/kulso/678670) – Szombathely · **83**

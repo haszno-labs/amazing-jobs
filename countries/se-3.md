@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-8,553 open jobs · 2,190 companies · Haszno Score 76/100 · 🆕 126 new in 24 h
+8,553 open jobs · 2,190 companies · Haszno Score 76/100 · 🆕 122 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -161,9 +161,9 @@ Haszno Score: **78**/100
 
 ## Restaurang Fortunato AB (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Heltid Pizzabagare till Pazzi Vasastan Neapolitansk pizza i Stockholm](https://haszno.com/hu/allasok/kulso/697594) – Stockholm · **70**
+- [Heltid Pizzabagare till Pazzi Vasastan Neapolitansk pizza i Stockholm](https://haszno.com/hu/allasok/kulso/697594) – Stockholm · **68**
 
 ## Restaurang Kometen i Göteborg AB (2)
 
@@ -1226,7 +1226,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **72**/100
 
-- [Sommarjobba som butikssäljare på Hamnplan i Visby 2027](https://haszno.com/hu/allasok/kulso/829922) – Gotland · **72** · 🆕
+- [Sommarjobba som butikssäljare på Hamnplan i Visby 2027](https://haszno.com/hu/allasok/kulso/829922) – Gotland · **72**
 - [Operativ butiksansvarig till Hamnplan 5 i Visby sommaren 2027](https://haszno.com/hu/allasok/kulso/828118) – Gotland · **72**
 
 ## Skill Kompetenspartner AB (26)
@@ -4680,7 +4680,7 @@ Haszno Score: **83**/100
 - [Network Engineer – Cisco and Fortinet Large-Scale Rollout](https://haszno.com/hu/allasok/kulso/641975) – Stockholm · **81**
 - [Kubernetes &amp; AI/MLOps Engineer – Model Deployment &amp; Monitoring](https://haszno.com/hu/allasok/kulso/641974) – Uppsala · **77**
 - [Data &amp; Analytics Lead – Master Data, BI &amp; Data Warehouse](https://haszno.com/hu/allasok/kulso/641973) – Stockholm · **79**
-- [Android Developer – AOSP, Kotlin &amp; Vehicle Integration](https://haszno.com/hu/allasok/kulso/638914) – Göteborg · **79**
+- [Android Developer – AOSP, Kotlin &amp; Vehicle Integration](https://haszno.com/hu/allasok/kulso/638914) – Göteborg · **74**
 
 ## Verket För Innovationssystem (1)
 
@@ -5074,7 +5074,7 @@ Haszno Score: **72**/100
 - [Ledsagare i Sollentuna](https://haszno.com/hu/allasok/kulso/586532) – Sollentuna · **73**
 - [Hemstädare i Åkersberga och norra Stockholm](https://haszno.com/hu/allasok/kulso/580167) – Sollentuna · **73**
 - [Snickare](https://haszno.com/hu/allasok/kulso/542198) – Sollentuna · **70**
-- [Flyttarbetare](https://haszno.com/hu/allasok/kulso/541094) – Sollentuna · **73**
+- [Flyttarbetare](https://haszno.com/hu/allasok/kulso/541094) – Sollentuna · **70**
 
 ## WELCOME 2 SWEDEN AB (1)
 
@@ -5157,7 +5157,7 @@ Haszno Score: **64**/100
 
 ## Wikan Personal AB (38)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
 - [Löneadministratör](https://haszno.com/hu/allasok/kulso/789367) – Östra Göinge · **84**
 - [CFO](https://haszno.com/hu/allasok/kulso/787368) – Bromölla · **84**
@@ -5176,11 +5176,11 @@ Haszno Score: **79**/100
 - [Erfaren svetsare till tillverkande industri](https://haszno.com/hu/allasok/kulso/701861) – Markaryd · **79**
 - [Vi söker skickliga svetsare till industrin!](https://haszno.com/hu/allasok/kulso/701859) – Ljungby · **79**
 - [Svetsare med känsla för kvalitet och precision](https://haszno.com/hu/allasok/kulso/701858) – Örkelljunga · **79**
-- [Teknisk maskinoperatör](https://haszno.com/hu/allasok/kulso/697596) – Växjö · **79**
-- [Driven CNC-operatör till tillverkande industri](https://haszno.com/hu/allasok/kulso/697595) – Växjö · **77**
-- [Engagerade operatörer sökes till företag söder om Ljungby](https://haszno.com/hu/allasok/kulso/697592) – Ljungby · **79**
-- [Operatör med känsla för teknik och kvalitet](https://haszno.com/hu/allasok/kulso/697590) – Markaryd · **79**
-- [Operatör med känsla för underhåll och mekanik sökes!](https://haszno.com/hu/allasok/kulso/697589) – Örkelljunga · **79**
+- [Teknisk maskinoperatör](https://haszno.com/hu/allasok/kulso/697596) – Växjö · **77**
+- [Driven CNC-operatör till tillverkande industri](https://haszno.com/hu/allasok/kulso/697595) – Växjö · **75**
+- [Engagerade operatörer sökes till företag söder om Ljungby](https://haszno.com/hu/allasok/kulso/697592) – Ljungby · **77**
+- [Operatör med känsla för teknik och kvalitet](https://haszno.com/hu/allasok/kulso/697590) – Markaryd · **77**
+- [Operatör med känsla för underhåll och mekanik sökes!](https://haszno.com/hu/allasok/kulso/697589) – Örkelljunga · **77**
 - [Eftermarknadsansvarig till Svensk Husproduktion](https://haszno.com/hu/allasok/kulso/677960) – Haninge · **77**
 - [Löneadministratör](https://haszno.com/hu/allasok/kulso/677959) – Kristianstad · **77**
 - [Fabrikschef till välrenommerad husfabrik](https://haszno.com/hu/allasok/kulso/677956) – Bromölla · **77**

@@ -1,17 +1,14 @@
 # Székesfehérvár · Hungary – Magyarország
 
-93 open jobs · 61 companies · Haszno Score 78/100 · 🆕 6 new in 24 h
+93 open jobs · 61 companies · Haszno Score 78/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Automatizálási mérnök](https://haszno.com/hu/allasok/kulso/841254) – Howmet Kofem Kft. Kerektermekgyar – Székesfehérvár · **81** · 🆕
 - [Mobil-szerviztechnikus](https://haszno.com/hu/allasok/kulso/832487) – Vertes Ker Kft. – Székesfehérvár · **83** · 🆕
 - [Bútor összeszerelő](https://haszno.com/hu/allasok/kulso/832490) – Momax – Székesfehérvár · **75** · 🆕
-- [Elektromos karbantartó](https://haszno.com/hu/allasok/kulso/832494) – Adecco Kft. – Székesfehérvár · **85** · 🆕
-- [Gépészeti karbantartó](https://haszno.com/hu/allasok/kulso/832495) – Adecco Kft. – Székesfehérvár · **85** · 🆕
-- [Targoncavezető, raktáros](https://haszno.com/hu/allasok/kulso/832496) – Alba Zochling Kft. – Székesfehérvár · **78** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -23,8 +20,8 @@ Haszno Score: **73**/100
 
 Haszno Score: **85**/100
 
-- [Gépészeti karbantartó](https://haszno.com/hu/allasok/kulso/832495) – Székesfehérvár · **85** · 🆕
-- [Elektromos karbantartó](https://haszno.com/hu/allasok/kulso/832494) – Székesfehérvár · **85** · 🆕
+- [Gépészeti karbantartó](https://haszno.com/hu/allasok/kulso/832495) – Székesfehérvár · **85**
+- [Elektromos karbantartó](https://haszno.com/hu/allasok/kulso/832494) – Székesfehérvár · **85**
 
 ## Agromilk Co. ltd. (1)
 
@@ -36,7 +33,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **78**/100
 
-- [Targoncavezető, raktáros](https://haszno.com/hu/allasok/kulso/832496) – Székesfehérvár · **78** · 🆕
+- [Targoncavezető, raktáros](https://haszno.com/hu/allasok/kulso/832496) – Székesfehérvár · **78**
 
 ## Ananda Hungary Kft. (1)
 
@@ -343,9 +340,9 @@ Haszno Score: **83**/100
 
 ## Smart Grid Solutions Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Energiatároló szerviztechnikus](https://haszno.com/hu/allasok/kulso/703512) – Székesfehérvár · **78**
+- [Energiatároló szerviztechnikus](https://haszno.com/hu/allasok/kulso/703512) – Székesfehérvár · **76**
 
 ## Spektrum (1)
 

@@ -1,6 +1,6 @@
 # Student and casual work – Diákmunka, alkalmi munka · Hungary – Magyarország
 
-622 open jobs · 138 companies · Haszno Score 79/100 · 🆕 9 new in 24 h
+620 open jobs · 136 companies · Haszno Score 79/100 · 🆕 9 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -425,9 +425,9 @@ Haszno Score: **85**/100
 
 ## Joker Karrier Iskolaszövetkezet (1)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
-- [Irodai munkatárs](https://haszno.com/hu/allasok/kulso/524084) – Budapest · **73**
+- [Irodai munkatárs](https://haszno.com/hu/allasok/kulso/524084) – Budapest · **70**
 
 ## Józsefvárosi Szociális Szolgáltató és Gyermekjóléti Központ (1)
 
@@ -454,12 +454,6 @@ Haszno Score: **72**/100
 
 - [gyógypedagógus](https://haszno.com/hu/allasok/kulso/676918) – Kecskemét · **72**
 
-## Kerekegyházi Közös Önkormányzati Hivatal (1)
-
-Haszno Score: **73**/100
-
-- [szakács](https://haszno.com/hu/allasok/kulso/595190) – Kerekegyháza · **73**
-
 ## KÉSZENLÉTI RENDŐRSÉG (1)
 
 Haszno Score: **70**/100
@@ -477,12 +471,6 @@ Haszno Score: **85**/100
 Haszno Score: **68**/100
 
 - [Óvodai dajka](https://haszno.com/hu/allasok/kulso/659256) – Keszthely · **68**
-
-## KESZTHELYI KÓRHÁZ (1)
-
-Haszno Score: **75**/100
-
-- [szakács](https://haszno.com/hu/allasok/kulso/595191) – Keszthely · **75**
 
 ## Kisvárdai Polgármesteri Hivatal (1)
 
@@ -1016,7 +1004,7 @@ Haszno Score: **72**/100
 Haszno Score: **76**/100
 
 - [Éttermi kisegítő - Diákmunka](https://haszno.com/hu/allasok/kulso/823230) – Sárvár · **83**
-- [Raktári kisegítő diákmunka](https://haszno.com/hu/allasok/kulso/703625) – Zala · **78**
+- [Raktári kisegítő diákmunka](https://haszno.com/hu/allasok/kulso/703625) – Zala · **76**
 - [Árufeltöltő diákmunka](https://haszno.com/hu/allasok/kulso/678580) – Székesfehérvár · **76**
 - [Leltározó - diákmunka](https://haszno.com/hu/allasok/kulso/660578) – Hungary · **68**
 

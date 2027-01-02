@@ -1,6 +1,6 @@
 # Brazil – Brazília
 
-300 open jobs · 193 companies · Haszno Score 70/100 · 🆕 4 new in 24 h
+294 open jobs · 192 companies · Haszno Score 70/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -25,10 +25,10 @@ Haszno Score: **70**/100
 
 ## 7COMm (2)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
 - [Desenvolvedor Full Stack Pleno (.NET e React)](https://haszno.com/hu/allasok/kulso/782988) – Brazil · **73**
-- [Analista de Qualidade (QA) Júnior](https://haszno.com/hu/allasok/kulso/777807) – Brazil · **73**
+- [Analista de Qualidade (QA) Júnior](https://haszno.com/hu/allasok/kulso/777807) – Brazil · **68**
 
 ## 360dialog (1)
 
@@ -45,9 +45,9 @@ Haszno Score: **69**/100
 
 ## Adejo (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Consultor(a) Funcional DRC TaxOne for SAP](https://haszno.com/hu/allasok/kulso/777904) – Brazil · **70**
+- [Consultor(a) Funcional DRC TaxOne for SAP](https://haszno.com/hu/allasok/kulso/777904) – Brazil · **65**
 
 ## Adobe (2)
 
@@ -68,15 +68,12 @@ Haszno Score: **66**/100
 
 - [Marketing Manager, Brazil](https://haszno.com/hu/allasok/kulso/766363) – Brazil · remote · **66**
 
-## AIR (5)
+## AIR (2)
 
-Haszno Score: **71**/100
+Haszno Score: **74**/100
 
 - [Consultor(a) GRC/IRM](https://haszno.com/hu/allasok/kulso/808150) – Brazil · **77**
 - [AI Agents AI Strategist \| Specialist](https://haszno.com/hu/allasok/kulso/680004) – Brazil · **70**
-- [Analista Funcional Salesforce Sr](https://haszno.com/hu/allasok/kulso/638111) – Brazil · **70**
-- [AI Engineer Mid/Senior \| Remote](https://haszno.com/hu/allasok/kulso/638104) – Brazil · **70**
-- [BigData Data Analyst Specialist \| Remote](https://haszno.com/hu/allasok/kulso/638078) – Brazil · **70**
 
 ## ALGAR (2)
 
@@ -137,11 +134,11 @@ Haszno Score: **65**/100
 
 ## Asaas (4)
 
-Haszno Score: **72**/100
+Haszno Score: **69**/100
 
 - [Engenheiro(a) de Software Full Stack Pleno (Segurança de Aplicação)](https://haszno.com/hu/allasok/kulso/812988) – Brazil · **73**
-- [Engenheiro(a) de Software Full Stack Sênior \[Seleção Contínua\]](https://haszno.com/hu/allasok/kulso/777947) – Brazil · **73**
-- [Engenheiro(a) AI Tools Pleno](https://haszno.com/hu/allasok/kulso/777806) – Brazil · **73**
+- [Engenheiro(a) de Software Full Stack Sênior \[Seleção Contínua\]](https://haszno.com/hu/allasok/kulso/777947) – Brazil · **68**
+- [Engenheiro(a) AI Tools Pleno](https://haszno.com/hu/allasok/kulso/777806) – Brazil · **68**
 - [Especialista de Governança e Qualidade de Informações Regulatórias](https://haszno.com/hu/allasok/kulso/767311) – Brazil · **68**
 
 ## AspenTech (1)
@@ -458,10 +455,10 @@ Haszno Score: **65**/100
 
 ## FCamara (4)
 
-Haszno Score: **77**/100
+Haszno Score: **74**/100
 
-- [Pessoa desenvolvedora Fullstack Sênior](https://haszno.com/hu/allasok/kulso/777967) – Brazil · **80**
-- [Arquiteto Software - Especialista](https://haszno.com/hu/allasok/kulso/777950) – Brazil · **80**
+- [Pessoa desenvolvedora Fullstack Sênior](https://haszno.com/hu/allasok/kulso/777967) – Brazil · **75**
+- [Arquiteto Software - Especialista](https://haszno.com/hu/allasok/kulso/777950) – Brazil · **75**
 - [Pessoa Product Designer Pleno](https://haszno.com/hu/allasok/kulso/643396) – Brazil · **73**
 - [Desenvolvedor Fullstack - Júnior](https://haszno.com/hu/allasok/kulso/643368) – Brazil · **73**
 
@@ -619,10 +616,10 @@ Haszno Score: **70**/100
 
 ## Iconit Nextgen Solutions (2)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
 - [Consultor SAP SD Retail - Sênior (Remoto)](https://haszno.com/hu/allasok/kulso/798368) – Brazil · **73**
-- [Consultor(a) SAP ABAP HCM Sênior (Remoto) - 226008-1](https://haszno.com/hu/allasok/kulso/777944) – Brazil · **73**
+- [Consultor(a) SAP ABAP HCM Sênior (Remoto) - 226008-1](https://haszno.com/hu/allasok/kulso/777944) – Brazil · **68**
 
 ## iFood (2)
 
@@ -657,9 +654,9 @@ Haszno Score: **65**/100
 
 ## JumpCloud (2)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Graphic Designer, Creative Services - Brazil](https://haszno.com/hu/allasok/kulso/777800) – Brazil · **77**
+- [Graphic Designer, Creative Services - Brazil](https://haszno.com/hu/allasok/kulso/777800) – Brazil · **72**
 - [Graphic Designer, Creative Services - Brazil](https://haszno.com/hu/allasok/kulso/770670) – Brazil · remote · **73**
 
 ## Jusbrasil (1)
@@ -804,12 +801,11 @@ Haszno Score: **73**/100
 
 - [Coordenadora de Desenvolvimento de Software Dados e Infraestrutura](https://haszno.com/hu/allasok/kulso/662057) – Brazil · **73**
 
-## MTP Métodos e Tecnologia – Brasil (2)
+## MTP Métodos e Tecnologia – Brasil (1)
 
 Haszno Score: **68**/100
 
 - [13071676 - Desenvolvedor CRM Dynamics Senior](https://haszno.com/hu/allasok/kulso/680047) – Brazil · **68**
-- [Analista QA Junior](https://haszno.com/hu/allasok/kulso/638053) – Brazil · **68**
 
 ## Nagro Crédito Agro (1)
 
@@ -829,12 +825,6 @@ Haszno Score: **66**/100
 Haszno Score: **70**/100
 
 - [Analista de Projeto Sr](https://haszno.com/hu/allasok/kulso/782934) – Brazil · **70**
-
-## Nivoda (1)
-
-Haszno Score: **64**/100
-
-- [Risk Operations Analyst, Americas](https://haszno.com/hu/allasok/kulso/621164) – Brazil · remote · **64**
 
 ## NSTECH (5)
 
@@ -900,9 +890,9 @@ Haszno Score: **70**/100
 
 ## PERSONE (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Consultor(a) de Atendimento e Vendas Nível 1 (Home Office)](https://haszno.com/hu/allasok/kulso/777919) – Brazil · **70**
+- [Consultor(a) de Atendimento e Vendas Nível 1 (Home Office)](https://haszno.com/hu/allasok/kulso/777919) – Brazil · **65**
 
 ## Pixeon (1)
 
@@ -930,9 +920,9 @@ Haszno Score: **70**/100
 
 ## Programmers - AI, Data &amp; Software (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Desenvolvedor .NET C\# Pleno com Inglês (Home Office/Brasil)](https://haszno.com/hu/allasok/kulso/777918) – Brazil · **70**
+- [Desenvolvedor .NET C\# Pleno com Inglês (Home Office/Brasil)](https://haszno.com/hu/allasok/kulso/777918) – Brazil · **65**
 
 ## QIMA (1)
 
@@ -1024,19 +1014,18 @@ Haszno Score: **70**/100
 - [Software Engineer II (Brazil)](https://haszno.com/hu/allasok/kulso/767468) – Brazil · **70**
 - [Senior Software Engineer (Brazil)](https://haszno.com/hu/allasok/kulso/767317) – Brazil · **70**
 
-## Sicredi (3)
+## Sicredi (2)
 
-Haszno Score: **70**/100
+Haszno Score: **72**/100
 
 - [CAS \| Especialista de Engenharia de IA](https://haszno.com/hu/allasok/kulso/812982) – Brazil · **75**
 - [CAS \| Engenharia de Software SR (Afirmativa para Pessoa com Deficiência)](https://haszno.com/hu/allasok/kulso/680060) – Brazil · **68**
-- [CAS \| Especialista de Estratégia de TI - Foco em IA](https://haszno.com/hu/allasok/kulso/638080) – Brazil · **68**
 
 ## Sigga Technologies (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Account Executive](https://haszno.com/hu/allasok/kulso/777832) – Brazil · **70**
+- [Account Executive](https://haszno.com/hu/allasok/kulso/777832) – Brazil · **65**
 
 ## SoftDesign (1)
 
@@ -1149,9 +1138,9 @@ Haszno Score: **68**/100
 
 ## VEC (1)
 
-Haszno Score: **60**/100
+Haszno Score: **55**/100
 
-- [DATA ANALYST](https://haszno.com/hu/allasok/kulso/777946) – Brazil · **60**
+- [DATA ANALYST](https://haszno.com/hu/allasok/kulso/777946) – Brazil · **55**
 
 ## VExpenses (1)
 
@@ -1161,9 +1150,9 @@ Haszno Score: **65**/100
 
 ## Viceri SEIDOR (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Aprendiz Paulista - Desenvolvimento de Sistemas](https://haszno.com/hu/allasok/kulso/777816) – Brazil · **70**
+- [Aprendiz Paulista - Desenvolvimento de Sistemas](https://haszno.com/hu/allasok/kulso/777816) – Brazil · **65**
 
 ## VINCI Energies (2)
 

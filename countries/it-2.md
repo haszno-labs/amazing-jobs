@@ -1,18 +1,10 @@
 # Italy – Olaszország
 
-4,415 open jobs · 1,115 companies · Haszno Score 66/100 · 🆕 14 new in 24 h
+4,414 open jobs · 1,115 companies · Haszno Score 66/100 · 🆕 12 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [A–O](it.md) · **O–W**
-
-## Orienta Filiale di Pisa (3)
-
-Haszno Score: **63**/100
-
-- [Infermiere/a – Medicina di Precisione Milano](https://haszno.com/hu/allasok/kulso/618809) – Milano (MI) · **70**
-- [INFERMIERE - INFERMIERA](https://haszno.com/hu/allasok/kulso/565640) – Figline e Incisa Valdarno (FI) · **59**
-- [ANIMATORE/TRICE SOCIALE](https://haszno.com/hu/allasok/kulso/554377) – Figline e Incisa Valdarno (FI) · **59**
 
 ## Orienta Filiale di Rimini (2)
 

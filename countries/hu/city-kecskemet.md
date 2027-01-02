@@ -13,9 +13,9 @@
 
 ## ABB (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Warehouseman](https://haszno.com/hu/allasok/kulso/576392) – Kecskemét · **75**
+- [Warehouseman](https://haszno.com/hu/allasok/kulso/576392) – Kecskemét · **70**
 
 ## Abb Installacios Keszulekek Kft. (1)
 

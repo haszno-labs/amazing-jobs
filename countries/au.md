@@ -1,6 +1,6 @@
 # Australia – Ausztrália
 
-112 open jobs · 61 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
+109 open jobs · 60 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -250,19 +250,12 @@ Haszno Score: **73**/100
 - [AI Systems Engineer](https://haszno.com/hu/allasok/kulso/688936) – Sydney, New South Wales, Australia · remote · **73**
 - [AI Systems Engineer](https://haszno.com/hu/allasok/kulso/658706) – Brisbane, Queensland, Australia · remote · **73**
 
-## infisical (1)
+## Jamf (2)
 
-Haszno Score: **66**/100
-
-- [Solutions Engineer (ANZ)](https://haszno.com/hu/allasok/kulso/621170) – Australia · remote · **66**
-
-## Jamf (3)
-
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
 - [Enterprise Support Engineer, APAC](https://haszno.com/hu/allasok/kulso/737404) – Australia · remote · **75**
 - [Technical Support Engineer, APAC](https://haszno.com/hu/allasok/kulso/706464) – Australia · remote · **75**
-- [Cloud Operations Engineer I (Weekend Shift)](https://haszno.com/hu/allasok/kulso/621167) – Australia · remote · **68**
 
 ## Kinsta (1)
 
@@ -373,11 +366,10 @@ Haszno Score: **71**/100
 
 - [Senior Sales Manager (NSW)](https://haszno.com/hu/allasok/kulso/737482) – Australia · remote · **71**
 
-## Talentful (2)
+## Talentful (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Senior GTM Recruiter (6-month FTC)](https://haszno.com/hu/allasok/kulso/621168) – Australia · remote · **70**
 - [Senior Technical Recruiter (6-month FTC)](https://haszno.com/hu/allasok/kulso/621162) – Australia · remote · **75**
 
 ## TeraRecon, Inc. (1)

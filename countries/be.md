@@ -1,6 +1,6 @@
 # Belgium
 
-245 open jobs · 37 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
+244 open jobs · 36 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -144,12 +144,6 @@ Haszno Score: **74**/100
 Haszno Score: **73**/100
 
 - [C005654 Senior Engineer (Cloud IAM) (NS) - WED 13 Jan](https://haszno.com/hu/allasok/kulso/657460) – Belgium · **73**
-
-## Esko (1)
-
-Haszno Score: **70**/100
-
-- [Strategic Account Manager](https://haszno.com/hu/allasok/kulso/638054) – Belgium · **70**
 
 ## Flosum (1)
 

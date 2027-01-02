@@ -1,12 +1,8 @@
 # Szolnok · Hungary – Magyarország
 
-32 open jobs · 25 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
+32 open jobs · 25 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Minőségügyi mérnök](https://haszno.com/hu/allasok/kulso/832549) – Trenkwalder – Szolnok · **77** · 🆕
 
 ## ALDI (2)
 
@@ -145,7 +141,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **77**/100
 
-- [Minőségügyi mérnök](https://haszno.com/hu/allasok/kulso/832549) – Szolnok · **77** · 🆕
+- [Minőségügyi mérnök](https://haszno.com/hu/allasok/kulso/832549) – Szolnok · **77**
 
 ## WHC Senior (1)
 

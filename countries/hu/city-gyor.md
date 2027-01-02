@@ -1,11 +1,12 @@
 # Győr · Hungary – Magyarország
 
-78 open jobs · 51 companies · Haszno Score 78/100 · 🆕 5 new in 24 h
+79 open jobs · 51 companies · Haszno Score 78/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
+- [Kismama munkalehetőség Győr-Moson-Sopron megyében! (WHC07745)](https://haszno.com/hu/allasok/kulso/848220) – WHC Senior – Győr · **80** · 🆕
 - [Gépészmérnök gyakornok (WHC02803)](https://haszno.com/hu/allasok/kulso/846549) – WHC Diák Iskolaszövetkezet – Győr · **86** · 🆕
 - [Megtaláljuk a számodra megfelelő GYŐRI diákmunkát (WHC02275)](https://haszno.com/hu/allasok/kulso/845935) – WHC Diák Iskolaszövetkezet – Győr · **82** · 🆕
 - [Customer Service Representative (EMEA)](https://haszno.com/hu/allasok/kulso/841237) – Apex Tool Group Hungaria Kft. – Győr · **78** · 🆕
@@ -337,10 +338,11 @@ Haszno Score: **86**/100
 - [Pakoló diákmunka Győrben! (WHC02140)](https://haszno.com/hu/allasok/kulso/812685) – Győr · **79**
 - [Alkalmi diákmunkák Győrben és környékén (WHC023184)](https://haszno.com/hu/allasok/kulso/812682) – Győr · **90**
 
-## WHC Senior (3)
+## WHC Senior (4)
 
 Haszno Score: **81**/100
 
+- [Kismama munkalehetőség Győr-Moson-Sopron megyében! (WHC07745)](https://haszno.com/hu/allasok/kulso/848220) – Győr · **80** · 🆕
 - [Mosó- vasalónő - nyugdíjas/kismama munka (WHC071272)](https://haszno.com/hu/allasok/kulso/814975) – Győr · **80**
 - [Szobaasszony - Nyugdíjas munka Győr (WHC071518)](https://haszno.com/hu/allasok/kulso/814956) – Győr · **82**
 - [Portás - Nyugdíjas/Kismama munkalehetőség (WHC071337)](https://haszno.com/hu/allasok/kulso/814953) – Győr · **80**

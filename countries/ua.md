@@ -94,9 +94,9 @@ Haszno Score: **70**/100
 
 ## Sigma Software (2)
 
-Haszno Score: **72**/100
+Haszno Score: **69**/100
 
-- [Junior Project Manager](https://haszno.com/hu/allasok/kulso/777921) – Ukraine · **75**
+- [Junior Project Manager](https://haszno.com/hu/allasok/kulso/777921) – Ukraine · **70**
 - [Scrum Master / Team Coordinator](https://haszno.com/hu/allasok/kulso/638030) – Ukraine · **68**
 
 ## Tieto (2)

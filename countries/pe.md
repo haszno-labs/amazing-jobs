@@ -1,6 +1,6 @@
 # Peru
 
-105 open jobs · 21 companies · Haszno Score 75/100 · 🆕 10 new in 24 h
+104 open jobs · 20 companies · Haszno Score 75/100 · 🆕 10 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -43,11 +43,11 @@ Haszno Score: **65**/100
 
 ## Atento (8)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Full Remoto! Solo Atencion al cliente/Técnico Movil /Turno Tarde/Descansa Sabado](https://haszno.com/hu/allasok/kulso/802588) – Peru · **77**
 - [¡Trabaja desde Casa! Atención al Cliente Movistar / Part Time / Planilla Complet](https://haszno.com/hu/allasok/kulso/793680) – Peru · **77**
-- [Experto en ventas call de lunes a viernes solo 45hrs/ Trabajo remoto desde casa](https://haszno.com/hu/allasok/kulso/777834) – Peru · **77**
+- [Experto en ventas call de lunes a viernes solo 45hrs/ Trabajo remoto desde casa](https://haszno.com/hu/allasok/kulso/777834) – Peru · **72**
 - [Gestion remoto de lunes a viernes ventas de portabilidad nivel experto/sueldo fi](https://haszno.com/hu/allasok/kulso/771740) – Peru · **72**
 - [45HRS / SIN OJT/ Asesores de portabilidad Senior movistar Perú / Teletrabajo/ To](https://haszno.com/hu/allasok/kulso/767434) – Peru · **72**
 - [45HRS / SIN OJT/ Asesores de portabilidad Senior movistar / Teletrabajo/ Todo La](https://haszno.com/hu/allasok/kulso/757711) – Peru · **72**
@@ -96,14 +96,14 @@ Haszno Score: **73**/100
 
 ## GEA Internacional (11)
 
-Haszno Score: **71**/100
+Haszno Score: **69**/100
 
 - [Trabaja en casa!! Teleoperador Claro Perú / Sin experiencia - Gana más de S/1800](https://haszno.com/hu/allasok/kulso/782930) – Peru · **67**
 - [Trabajo remoto!!! Atención al Cliente / Sin experiencia / Claro Perú - Gana más](https://haszno.com/hu/allasok/kulso/782873) – Peru · **67**
-- [¡Trabaja desde CASA!/ Recepcionista de llamadas Claro/ Con o Sin exp - Call Cent](https://haszno.com/hu/allasok/kulso/777976) – Peru · **77**
-- [Remoto/Agente de atención al cliente Fidelizador/Turno mañana/Ingreso inmediato](https://haszno.com/hu/allasok/kulso/777927) – Peru · **77**
-- [Trabaja sin salir de casa!!! Asesores telefónicos / Sin experiencia / Claro Perú](https://haszno.com/hu/allasok/kulso/777900) – Peru · **67**
-- [¡Trabaja desde CASA! Asesores Telefónicos C/SIN Experiencia Descanso Domingo - L](https://haszno.com/hu/allasok/kulso/777822) – Peru · **77**
+- [¡Trabaja desde CASA!/ Recepcionista de llamadas Claro/ Con o Sin exp - Call Cent](https://haszno.com/hu/allasok/kulso/777976) – Peru · **72**
+- [Remoto/Agente de atención al cliente Fidelizador/Turno mañana/Ingreso inmediato](https://haszno.com/hu/allasok/kulso/777927) – Peru · **72**
+- [Trabaja sin salir de casa!!! Asesores telefónicos / Sin experiencia / Claro Perú](https://haszno.com/hu/allasok/kulso/777900) – Peru · **62**
+- [¡Trabaja desde CASA! Asesores Telefónicos C/SIN Experiencia Descanso Domingo - L](https://haszno.com/hu/allasok/kulso/777822) – Peru · **72**
 - [Asesor de Call Center / Trabajo remoto desde casa / Gana hasta S/1800 + / Todo V](https://haszno.com/hu/allasok/kulso/771645) – Peru · **72**
 - [Todo remoto! Sé parte de nuestro gran equipo / Sin experiencia / Claro Perú - Ga](https://haszno.com/hu/allasok/kulso/671010) – Peru · **70**
 - [Trabajo Remoto/ Asesor de Atención al cliente/ Sueldo Fijo y Bonos - Capacitacio](https://haszno.com/hu/allasok/kulso/657519) – Peru · **70**
@@ -200,12 +200,6 @@ Haszno Score: **80**/100
 - [trabajo R E M O T O/ Asesor en call ¡Capacitación turno tarde! - capacitaciones](https://haszno.com/hu/allasok/kulso/647864) – Peru · **78**
 - [Asesor de portabilidad desde casa sin experiencia / Remoto/ semi full o full tim](https://haszno.com/hu/allasok/kulso/643317) – Peru · **78**
 
-## SGS (1)
-
-Haszno Score: **70**/100
-
-- [Analista Customer Experience](https://haszno.com/hu/allasok/kulso/638110) – Peru · **70**
-
 ## Sodexo Canada Ltd (2)
 
 Haszno Score: **79**/100
@@ -223,6 +217,6 @@ Haszno Score: **81**/100
 
 ## Universidad Continental (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Consultor de Cobranzas Contact Center / Huancayo - Huancayo](https://haszno.com/hu/allasok/kulso/777786) – Peru · **70**
+- [Consultor de Cobranzas Contact Center / Huancayo - Huancayo](https://haszno.com/hu/allasok/kulso/777786) – Peru · **65**

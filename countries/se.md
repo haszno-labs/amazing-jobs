@@ -1,12 +1,12 @@
 # Sweden – Svédország
 
-8,553 open jobs · 2,190 companies · Haszno Score 76/100 · 🆕 126 new in 24 h
+8,553 open jobs · 2,190 companies · Haszno Score 76/100 · 🆕 122 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **#–I** · [I–R](se-2.md) · [R–Z](se-3.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (126)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (122)
 
 - [Property Services (Fastighetsskötare) Scandic Crown, 75%](https://haszno.com/hu/allasok/kulso/847692) – Scandic Hotels Aktiebolag – Göteborg · **76** · 🆕
 - [Saneringsmedarbetare](https://haszno.com/hu/allasok/kulso/847691) – Livsmedelsstädarna i Sverige AB – Trelleborg · **78** · 🆕
@@ -48,7 +48,7 @@
 - [Bärsäljare Nybro](https://haszno.com/hu/allasok/kulso/844974) – Svenska bärteamet AB – Nybro · **76** · 🆕
 - [Bärsäljare Ljungby](https://haszno.com/hu/allasok/kulso/844973) – Svenska bärteamet AB – Ljungby · **76** · 🆕
 - [Bärsäljare Vetlanda](https://haszno.com/hu/allasok/kulso/844972) – Svenska bärteamet AB – Vetlanda · **76** · 🆕
-- … 86 more, marked 🆕 in the company list (all parts)
+- … 82 more, marked 🆕 in the company list (all parts)
 
 ## 2Complete AB (3)
 
@@ -4639,7 +4639,7 @@ Haszno Score: **63**/100
 
 Haszno Score: **80**/100
 
-- [Strategisk inköpare elektronik \| Saab Dynamics \| Karlskoga](https://haszno.com/hu/allasok/kulso/829920) – Karlskoga · **84** · 🆕
+- [Strategisk inköpare elektronik \| Saab Dynamics \| Karlskoga](https://haszno.com/hu/allasok/kulso/829920) – Karlskoga · **84**
 - [Svetsare till Uddcomb](https://haszno.com/hu/allasok/kulso/792768) – Karlskrona · **84**
 - [Operativ inköpare till industriföretag i Ludvika](https://haszno.com/hu/allasok/kulso/789441) – Ludvika · **84**
 - [Coromatic i Östersund söker en verifikationstekniker](https://haszno.com/hu/allasok/kulso/779956) – Östersund · **84**
@@ -5826,9 +5826,9 @@ Haszno Score: **77**/100
 - [Tjäna 40 000 SEK/M](https://haszno.com/hu/allasok/kulso/736499) – Malmö · **75**
 - [Jobba Som Innesäljare](https://haszno.com/hu/allasok/kulso/736498) – Malmö · **75**
 - [Jobba Som Kundrådgivare](https://haszno.com/hu/allasok/kulso/736496) – Stockholm · **75**
-- [Jobba Som B2B-säljare](https://haszno.com/hu/allasok/kulso/697591) – Stockholm · **75**
-- [Tjäna 35 000 SEK/M](https://haszno.com/hu/allasok/kulso/697587) – Stockholm · **75**
-- [Jobba Som Innesäljare](https://haszno.com/hu/allasok/kulso/697584) – Stockholm · **75**
+- [Jobba Som B2B-säljare](https://haszno.com/hu/allasok/kulso/697591) – Stockholm · **73**
+- [Tjäna 35 000 SEK/M](https://haszno.com/hu/allasok/kulso/697587) – Stockholm · **73**
+- [Jobba Som Innesäljare](https://haszno.com/hu/allasok/kulso/697584) – Stockholm · **73**
 - [Jobba Som Kundrådgivare](https://haszno.com/hu/allasok/kulso/695475) – Malmö · **73**
 - [Tjäna 35 000 SEK/M](https://haszno.com/hu/allasok/kulso/676383) – Stockholm · **73**
 - [Jobba Som Innesäljare](https://haszno.com/hu/allasok/kulso/676381) – Stockholm · **73**
@@ -7234,7 +7234,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **77**/100
 
-- [Erfaren målare till Hus &amp; Hemservice](https://haszno.com/hu/allasok/kulso/829923) – Köping · **77** · 🆕
+- [Erfaren målare till Hus &amp; Hemservice](https://haszno.com/hu/allasok/kulso/829923) – Köping · **77**
 
 ## Husbonden Ekonomisk förening (1)
 

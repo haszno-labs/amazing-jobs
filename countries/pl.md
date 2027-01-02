@@ -1,10 +1,10 @@
 # Poland – Lengyelország
 
-674 open jobs · 105 companies · Haszno Score 74/100 · 🆕 25 new in 24 h
+672 open jobs · 104 companies · Haszno Score 74/100 · 🆕 24 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (25)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (24)
 
 - [Senior Site Contracts Specialist](https://haszno.com/hu/allasok/kulso/845770) – Syneos Health India Private Limited – Poland · **88** · 🆕
 - [Senior Program Manager](https://haszno.com/hu/allasok/kulso/840482) – HSP Group – Poland · **80** · 🆕
@@ -30,7 +30,6 @@
 - [AIS ISC Digital &amp; AI Capabilities, Director](https://haszno.com/hu/allasok/kulso/836378) – GE HealthCare – Poland · **80** · 🆕
 - [Field Application Engineer IP&amp;E](https://haszno.com/hu/allasok/kulso/836423) – Arrow Electronics, Inc. – Poland · **88** · 🆕
 - [Lead Business Analyst – Freelance](https://haszno.com/hu/allasok/kulso/837597) – Lingaro – Poland · remote · **84** · 🆕
-- [AI Developer](https://haszno.com/hu/allasok/kulso/829800) – Atos – Wrocław, Dolnośląskie, Poland · **80** · 🆕
 
 ## 360dialog (3)
 
@@ -167,7 +166,7 @@ Haszno Score: **88**/100
 
 Haszno Score: **80**/100
 
-- [AI Developer](https://haszno.com/hu/allasok/kulso/829800) – Wrocław, Dolnośląskie, Poland · **80** · 🆕
+- [AI Developer](https://haszno.com/hu/allasok/kulso/829800) – Wrocław, Dolnośląskie, Poland · **80**
 
 ## AutoStore (1)
 
@@ -372,12 +371,6 @@ Haszno Score: **82**/100
 
 - [Enterprise Account Executive, CEE](https://haszno.com/hu/allasok/kulso/770418) – Poland · remote · **82**
 
-## Housecall Pro (1)
-
-Haszno Score: **65**/100
-
-- [Software Engineer II - Poland](https://haszno.com/hu/allasok/kulso/516737) – Poland · remote · **65**
-
 ## HSP Group (1)
 
 Haszno Score: **80**/100
@@ -416,9 +409,9 @@ Haszno Score: **75**/100
 
 ## JLL (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Senior Associate, Lease Admin](https://haszno.com/hu/allasok/kulso/777783) – Poland · **77**
+- [Senior Associate, Lease Admin](https://haszno.com/hu/allasok/kulso/777783) – Poland · **72**
 
 ## KGHM Polska Miedz (19)
 
@@ -473,7 +466,7 @@ Haszno Score: **76**/100
 - [Fullstack Python Developer - freelance](https://haszno.com/hu/allasok/kulso/793568) – Poland · **77**
 - [Fullstack Python Developer - freelance](https://haszno.com/hu/allasok/kulso/790104) – Poland · remote · **78**
 - [Lead Business Analyst – Freelance](https://haszno.com/hu/allasok/kulso/782980) – Poland · **77**
-- [Senior Business Analyst - Freelance](https://haszno.com/hu/allasok/kulso/777922) – Poland · **77**
+- [Senior Business Analyst - Freelance](https://haszno.com/hu/allasok/kulso/777922) – Poland · **72**
 - [Senior Business Analyst - Freelance](https://haszno.com/hu/allasok/kulso/766145) – Poland · remote · **82**
 - [Smart Manufacturing Consultant (Hands-on IT/OT + Cloud)](https://haszno.com/hu/allasok/kulso/737186) – Poland · remote · **66**
 - [Senior Products Portfolio &amp; Program Lead - T&amp;W](https://haszno.com/hu/allasok/kulso/674882) – Poland · remote · **73**
@@ -1063,12 +1056,11 @@ Haszno Score: **76**/100
 
 - [Asistent/ka obchodného oddelenia – Poznaň, Poľsko](https://haszno.com/hu/allasok/kulso/585238) – Poznaň, Poľsko · **76**
 
-## Strada (2)
+## Strada (1)
 
-Haszno Score: **77**/100
+Haszno Score: **80**/100
 
 - [HR &amp; Payroll Specialist (Polish Payroll)](https://haszno.com/hu/allasok/kulso/808189) – Poland · **80**
-- [Payroll Service Manager UK &amp; Ireland](https://haszno.com/hu/allasok/kulso/638143) – Poland · **73**
 
 ## Surventis Surface Treatment Hungária Kft., organizačná zložka (2)
 

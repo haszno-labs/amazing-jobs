@@ -1,10 +1,10 @@
 # Portugal – Portugália
 
-79 open jobs · 50 companies · Haszno Score 73/100 · 🆕 8 new in 24 h
+78 open jobs · 50 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [Cloudflare Security Engineer (Portuguese and English), Portugal or Angola](https://haszno.com/hu/allasok/kulso/845742) – Vigilbase – Angola, Portugal · **70** · 🆕
 - [Senior Security Engineer - Cloud Security](https://haszno.com/hu/allasok/kulso/840653) – OutSystems – Portugal · **70** · 🆕
@@ -12,8 +12,6 @@
 - [Digital Operations Center Engineer](https://haszno.com/hu/allasok/kulso/834859) – EDP S.A. – Portugalia · **76** · 🆕
 - [Networks Planning &amp; Projects Electrician (Santa Maria da…](https://haszno.com/hu/allasok/kulso/834860) – EDP S.A. – Portugalia · **76** · 🆕
 - [Deal Desk Specialist](https://haszno.com/hu/allasok/kulso/831765) – Bitsight – Portugal · **70** · 🆕
-- [Senior Java Backend Engineer \| Remote](https://haszno.com/hu/allasok/kulso/831777) – Grupo Data – Portugal · **70** · 🆕
-- [Payroll Portugal, Senior Associate (with SAP)](https://haszno.com/hu/allasok/kulso/831807) – Strada – Portugal · **80** · 🆕
 
 ## act digital (1)
 
@@ -160,12 +158,11 @@ Haszno Score: **70**/100
 
 - [Full-Time Cold Email Lead\: AI-Personalized B2B Outbound (Portugal)](https://haszno.com/hu/allasok/kulso/662012) – Portugal · **70**
 
-## Fusion Consulting (2)
+## Fusion Consulting (1)
 
-Haszno Score: **71**/100
+Haszno Score: **72**/100
 
 - [IT Project Manager – OT Security in Pharma (m/f/d)](https://haszno.com/hu/allasok/kulso/771770) – Portugal · **72**
-- [Senior MES SME Consultant - German Speaking](https://haszno.com/hu/allasok/kulso/638113) – Portugal · **70**
 
 ## Fyld (1)
 
@@ -183,7 +180,7 @@ Haszno Score: **66**/100
 
 Haszno Score: **70**/100
 
-- [Senior Java Backend Engineer \| Remote](https://haszno.com/hu/allasok/kulso/831777) – Portugal · **70** · 🆕
+- [Senior Java Backend Engineer \| Remote](https://haszno.com/hu/allasok/kulso/831777) – Portugal · **70**
 
 ## Guesty (1)
 
@@ -251,9 +248,9 @@ Haszno Score: **72**/100
 
 ## Okendo (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Customer Success Manager - Remote, Portugal](https://haszno.com/hu/allasok/kulso/777801) – Portugal · **75**
+- [Customer Success Manager - Remote, Portugal](https://haszno.com/hu/allasok/kulso/777801) – Portugal · **70**
 
 ## OutSystems (1)
 
@@ -301,7 +298,7 @@ Haszno Score: **63**/100
 
 Haszno Score: **80**/100
 
-- [Payroll Portugal, Senior Associate (with SAP)](https://haszno.com/hu/allasok/kulso/831807) – Portugal · **80** · 🆕
+- [Payroll Portugal, Senior Associate (with SAP)](https://haszno.com/hu/allasok/kulso/831807) – Portugal · **80**
 
 ## SupportYourApp (1)
 

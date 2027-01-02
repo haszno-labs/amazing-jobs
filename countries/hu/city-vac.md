@@ -1,12 +1,8 @@
 # Vác · Hungary – Magyarország
 
-19 open jobs · 9 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
+19 open jobs · 9 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Pénzügyi tanácsadó - Vác](https://haszno.com/hu/allasok/kulso/841196) – Mbh Bank Nyrt. – Vác · **85** · 🆕
 
 ## Action Gérontologique (3)
 
@@ -50,7 +46,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **85**/100
 
-- [Pénzügyi tanácsadó - Vác](https://haszno.com/hu/allasok/kulso/841196) – Vác · **85** · 🆕
+- [Pénzügyi tanácsadó - Vác](https://haszno.com/hu/allasok/kulso/841196) – Vác · **85**
 
 ## Praktiker (1)
 

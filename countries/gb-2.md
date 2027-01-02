@@ -1,17 +1,10 @@
 # United Kingdom – Egyesült Királyság
 
-4,984 open jobs · 1,093 companies · Haszno Score 76/100 · 🆕 29 new in 24 h
+4,981 open jobs · 1,091 companies · Haszno Score 76/100 · 🆕 28 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [#–P](gb.md) · **P–Z**
-
-## Prosci (2)
-
-Haszno Score: **68**/100
-
-- [Client Operations Coordinator, UK](https://haszno.com/hu/allasok/kulso/671137) – United Kingdom · **68**
-- [Client Operations Coordinator, German Speaking, UK (6 months)](https://haszno.com/hu/allasok/kulso/666464) – United Kingdom · **68**
 
 ## Prospero Teaching (26)
 
@@ -83,12 +76,6 @@ Haszno Score: **84**/100
 Haszno Score: **79**/100
 
 - [Area Sales Manager - Luxury Retail](https://haszno.com/hu/allasok/kulso/618981) – Alderley Edge · **79**
-
-## PSI CRO (1)
-
-Haszno Score: **73**/100
-
-- [Full stack .NET Developer (Data Management solutions)](https://haszno.com/hu/allasok/kulso/638108) – United Kingdom · **73**
 
 ## PTC (1)
 
@@ -552,7 +539,7 @@ Haszno Score: **75**/100
 - [Supply Chain Co-ordinator - Temporary](https://haszno.com/hu/allasok/kulso/843968) – Redhill · **69**
 - [Science Teacher Needed - Maidstone (Temporary Cover)](https://haszno.com/hu/allasok/kulso/843956) – Maidstone · **71**
 - [Customer Service Associate - Temp Role](https://haszno.com/hu/allasok/kulso/843921) – Burgess Hill · **69**
-- [Upper KS2 Teacher (Temporary) - Primary School, Crewe](https://haszno.com/hu/allasok/kulso/843912) – Crewe · **69**
+- [Upper KS2 Teacher (Temporary) - Primary School, Crewe](https://haszno.com/hu/allasok/kulso/843912) – Crewe · **65**
 - [Temporary Enquiries Coordinator](https://haszno.com/hu/allasok/kulso/843904) – Colchester · **73**
 - [HR Coordinator (Temp to Perm)](https://haszno.com/hu/allasok/kulso/843642) – Norwich · **73**
 - [Payroll Clerk (TEMP to PERM Opportunity)](https://haszno.com/hu/allasok/kulso/843639) – Sherborne · **73**
@@ -2256,9 +2243,9 @@ Haszno Score: **82**/100
 
 ## TJX (3)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
-- [Senior Retail Estates Surveyor](https://haszno.com/hu/allasok/kulso/777784) – United Kingdom · **77**
+- [Senior Retail Estates Surveyor](https://haszno.com/hu/allasok/kulso/777784) – United Kingdom · **72**
 - [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/684578) – United Kingdom · **70**
 - [Buying Administrator](https://haszno.com/hu/allasok/kulso/675644) – United Kingdom · **70**
 
@@ -2486,13 +2473,13 @@ Haszno Score: **71**/100
 
 ## Turning Point (5)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Recovery Support Worker](https://haszno.com/hu/allasok/kulso/651130) – Bognor Regis · **74**
 - [Family Safeguarding Recovery Worker](https://haszno.com/hu/allasok/kulso/608660) – Didcot · **78**
 - [Drug and Alcohol Client Advisor](https://haszno.com/hu/allasok/kulso/550061) – Manchester · **73**
 - [Marketing Coordinator](https://haszno.com/hu/allasok/kulso/550060) – Trowbridge · **70**
-- [Assistant Psychologist - MHTR](https://haszno.com/hu/allasok/kulso/543620) – Leicester · **80**
+- [Assistant Psychologist - MHTR](https://haszno.com/hu/allasok/kulso/543620) – Leicester · **77**
 
 ## TutorSpace GmbH (1)
 
@@ -2535,9 +2522,9 @@ Haszno Score: **73**/100
 
 ## Unit21 (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Solutions Engineer(London)](https://haszno.com/hu/allasok/kulso/777844) – United Kingdom · **73**
+- [Solutions Engineer(London)](https://haszno.com/hu/allasok/kulso/777844) – United Kingdom · **68**
 
 ## University College Birmingham (4)
 
@@ -2937,7 +2924,7 @@ Haszno Score: **76**/100
 
 ## WM Morrisons (21)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Manufacturing Line Leader - Production](https://haszno.com/hu/allasok/kulso/670538) – Northwich · **73**
 - [Store Colleague](https://haszno.com/hu/allasok/kulso/621661) – Cirencester · **71**
@@ -2954,11 +2941,11 @@ Haszno Score: **74**/100
 - [Technical Analyst](https://haszno.com/hu/allasok/kulso/553716) – Grimsby · **75**
 - [Night Manager](https://haszno.com/hu/allasok/kulso/553715) – Nottingham · **75**
 - [Fresh Food Manager](https://haszno.com/hu/allasok/kulso/553713) – Haverfordwest · **75**
-- [Customer Assistant - Market Street &amp; Cafe](https://haszno.com/hu/allasok/kulso/543635) – Newtown · **76**
-- [Customer Assistant - Service](https://haszno.com/hu/allasok/kulso/543634) – Newtown · **76**
-- [Market Street Baker](https://haszno.com/hu/allasok/kulso/543633) – Newtown · **78**
-- [Driver - Home Delivery](https://haszno.com/hu/allasok/kulso/543632) – Seaham · **76**
-- [Online Team Leader](https://haszno.com/hu/allasok/kulso/543631) – Seaham · **74**
+- [Customer Assistant - Market Street &amp; Cafe](https://haszno.com/hu/allasok/kulso/543635) – Newtown · **73**
+- [Customer Assistant - Service](https://haszno.com/hu/allasok/kulso/543634) – Newtown · **73**
+- [Market Street Baker](https://haszno.com/hu/allasok/kulso/543633) – Newtown · **75**
+- [Driver - Home Delivery](https://haszno.com/hu/allasok/kulso/543632) – Seaham · **73**
+- [Online Team Leader](https://haszno.com/hu/allasok/kulso/543631) – Seaham · **71**
 - [Customer Assistant - Market Street &amp; Cafe](https://haszno.com/hu/allasok/kulso/541686) – Paisley · **76**
 
 ## WNS Global Services (1)

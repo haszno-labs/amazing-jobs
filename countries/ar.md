@@ -1,6 +1,6 @@
 # Argentina – Argentína
 
-72 open jobs · 53 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
+68 open jobs · 53 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -73,9 +73,9 @@ Haszno Score: **70**/100
 
 ## CommandLink (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Principal Software Engineer](https://haszno.com/hu/allasok/kulso/777979) – Argentina · **75**
+- [Principal Software Engineer](https://haszno.com/hu/allasok/kulso/777979) – Argentina · **70**
 
 ## CommIT (1)
 
@@ -128,16 +128,12 @@ Haszno Score: **68**/100
 - [Call Center - Atención al cliente Zona Norte - PARA CAMPAÑA DE ELECTRODOMESTICOS](https://haszno.com/hu/allasok/kulso/742937) – Argentina · **68**
 - [Generalista RRHH guardia / Tucumán](https://haszno.com/hu/allasok/kulso/738488) – Argentina · **68**
 
-## Halter (6)
+## Halter (2)
 
-Haszno Score: **69**/100
+Haszno Score: **74**/100
 
 - [Head of Sales, Pampas](https://haszno.com/hu/allasok/kulso/847453) – Argentina · remote · **78** · 🆕
 - [Regional Sales Manager (Sur)](https://haszno.com/hu/allasok/kulso/670304) – Argentina · remote · **69**
-- [Head of Sales, Buenos Aires](https://haszno.com/hu/allasok/kulso/602367) – Argentina · remote · **66**
-- [Head of Sales, Grand Chaco North](https://haszno.com/hu/allasok/kulso/602365) – Argentina · remote · **66**
-- [Head of Sales, Central Argentina](https://haszno.com/hu/allasok/kulso/602364) – Argentina · remote · **66**
-- [Head of Sales, Mesopotamia](https://haszno.com/hu/allasok/kulso/602363) – Argentina · remote · **66**
 
 ## Hello Sunshine Travels (1)
 

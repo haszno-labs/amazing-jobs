@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-8,553 open jobs · 2,190 companies · Haszno Score 76/100 · 🆕 126 new in 24 h
+8,553 open jobs · 2,190 companies · Haszno Score 76/100 · 🆕 122 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -391,9 +391,9 @@ Haszno Score: **79**/100
 
 ## Jamf (2)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Director, Global Service Provider Partnerships](https://haszno.com/hu/allasok/kulso/777799) – Sweden · **77**
+- [Director, Global Service Provider Partnerships](https://haszno.com/hu/allasok/kulso/777799) – Sweden · **72**
 - [Director, Global Service Provider Partnerships](https://haszno.com/hu/allasok/kulso/766142) – Sweden · remote · **75**
 
 ## Jamil, Muhammad Hamza (1)
@@ -1301,7 +1301,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **77**/100
 
-- [Copper Fox söker serveringspersonal och vinkunnig medarbetare](https://haszno.com/hu/allasok/kulso/829921) – Stockholm · **77** · 🆕
+- [Copper Fox söker serveringspersonal och vinkunnig medarbetare](https://haszno.com/hu/allasok/kulso/829921) – Stockholm · **77**
 
 ## Kölnan Städ &amp; Flytt AB (1)
 
@@ -4926,9 +4926,9 @@ Haszno Score: **70**/100
 
 ## Östgöta bc Entreprenad AB (1)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [Maskinförare för gräsklippning – säsongen 2027](https://haszno.com/hu/allasok/kulso/541095) – Norrköping · **75**
+- [Maskinförare för gräsklippning – säsongen 2027](https://haszno.com/hu/allasok/kulso/541095) – Norrköping · **72**
 
 ## Östhammars kommun (2)
 
@@ -5434,9 +5434,9 @@ Haszno Score: **73**/100
 
 ## PK möbler sälj AB (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Vikariat](https://haszno.com/hu/allasok/kulso/697593) – Borlänge · **70**
+- [Vikariat](https://haszno.com/hu/allasok/kulso/697593) – Borlänge · **68**
 
 ## Placitum AB (2)
 
@@ -5769,10 +5769,10 @@ Haszno Score: **78**/100
 
 ## Pulgarin Franco, Carl Santi (2)
 
-Haszno Score: **67**/100
+Haszno Score: **65**/100
 
-- [Account manager - Stockholm - Upscale Sales Nordic AB](https://haszno.com/hu/allasok/kulso/697586) – Stockholm · **67**
-- [Account manager - Stockholm - Upscale Sales start Januari!](https://haszno.com/hu/allasok/kulso/697585) – Stockholm · **67**
+- [Account manager - Stockholm - Upscale Sales Nordic AB](https://haszno.com/hu/allasok/kulso/697586) – Stockholm · **65**
+- [Account manager - Stockholm - Upscale Sales start Januari!](https://haszno.com/hu/allasok/kulso/697585) – Stockholm · **65**
 
 ## Purple Rekrytering &amp; Interim AB (1)
 
@@ -5915,9 +5915,9 @@ Haszno Score: **72**/100
 
 ## RAGNAR EL AB (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [leverans och installation av vitvaror](https://haszno.com/hu/allasok/kulso/697588) – Hudiksvall · **70**
+- [leverans och installation av vitvaror](https://haszno.com/hu/allasok/kulso/697588) – Hudiksvall · **68**
 
 ## Ragunda kommun (1)
 

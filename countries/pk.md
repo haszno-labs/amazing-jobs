@@ -78,10 +78,10 @@ Haszno Score: **65**/100
 
 ## HR Ways (2)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
 - [International Sales Representative - Remote from Pakistan \| Salary in PKR](https://haszno.com/hu/allasok/kulso/793620) – Pakistan · **73**
-- [Statistical Inventory Reconciliation (SIR) Analyst Remote from Pakistan \| USD Sa](https://haszno.com/hu/allasok/kulso/777952) – Pakistan · **73**
+- [Statistical Inventory Reconciliation (SIR) Analyst Remote from Pakistan \| USD Sa](https://haszno.com/hu/allasok/kulso/777952) – Pakistan · **68**
 
 ## Huzzle (1)
 
@@ -111,9 +111,9 @@ Haszno Score: **70**/100
 
 ## Mashreq (2)
 
-Haszno Score: **72**/100
+Haszno Score: **69**/100
 
-- [Assistant Manager - Citrix Support.MGN Pak- TECH - TOPS - End - User Services.MI](https://haszno.com/hu/allasok/kulso/777907) – Pakistan · **75**
+- [Assistant Manager - Citrix Support.MGN Pak- TECH - TOPS - End - User Services.MI](https://haszno.com/hu/allasok/kulso/777907) – Pakistan · **70**
 - [Legal Counsel - Islamic Finance](https://haszno.com/hu/allasok/kulso/657458) – Pakistan · **68**
 
 ## Mindrift (1)

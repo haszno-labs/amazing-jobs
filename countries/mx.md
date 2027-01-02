@@ -1,6 +1,6 @@
 # Mexico – Mexikó
 
-166 open jobs · 103 companies · Haszno Score 73/100 · 🆕 11 new in 24 h
+162 open jobs · 100 companies · Haszno Score 73/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -271,12 +271,6 @@ Haszno Score: **70**/100
 
 - [Inside Sales](https://haszno.com/hu/allasok/kulso/675113) – Mexico · remote · **70**
 
-## Horizon3.ai (1)
-
-Haszno Score: **67**/100
-
-- [Mid-Enterprise Account Executive, Mexico City](https://haszno.com/hu/allasok/kulso/439157) – Mexico · remote · **67**
-
 ## Housecall Pro (2)
 
 Haszno Score: **71**/100
@@ -390,9 +384,9 @@ Haszno Score: **70**/100
 
 ## Mission Inbox (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Content Orchestrator (LinkedIn &amp; X)](https://haszno.com/hu/allasok/kulso/777857) – Mexico · **73**
+- [Content Orchestrator (LinkedIn &amp; X)](https://haszno.com/hu/allasok/kulso/777857) – Mexico · **68**
 
 ## Mitek Systems (1)
 
@@ -472,12 +466,6 @@ Haszno Score: **73**/100
 
 - [Customer Care Representative](https://haszno.com/hu/allasok/kulso/840605) – Mexico · **73** · 🆕
 
-## Respond.io (1)
-
-Haszno Score: **70**/100
-
-- [Business Development Representative (NA - Spanish speaker)](https://haszno.com/hu/allasok/kulso/638064) – Mexico · **70**
-
 ## Run away the Escapes (5)
 
 Haszno Score: **75**/100
@@ -530,9 +518,9 @@ Haszno Score: **73**/100
 
 ## Smile Train (3)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Senior Full Stack Engineer, Java and Angular, Lead Developer](https://haszno.com/hu/allasok/kulso/777966) – Mexico · **73**
+- [Senior Full Stack Engineer, Java and Angular, Lead Developer](https://haszno.com/hu/allasok/kulso/777966) – Mexico · **68**
 - [Senior Java Software Engineer](https://haszno.com/hu/allasok/kulso/771736) – Mexico · **68**
 - [Full Stack Software Developer](https://haszno.com/hu/allasok/kulso/767384) – Mexico · **68**
 
@@ -586,12 +574,6 @@ Haszno Score: **70**/100
 Haszno Score: **73**/100
 
 - [Full-Stack Developer](https://haszno.com/hu/allasok/kulso/817689) – Mexico · **73**
-
-## Trend Micro (1)
-
-Haszno Score: **68**/100
-
-- [Regional Account Manager](https://haszno.com/hu/allasok/kulso/638116) – Mexico · **68**
 
 ## Tribe Wellness Sales, Inc. (1)
 
@@ -660,14 +642,13 @@ Haszno Score: **68**/100
 - [Virtual Assistant - Group Product Manager (Consumer Fintech)](https://haszno.com/hu/allasok/kulso/657456) – Mexico · **68**
 - [Media Buyer (Lead Generation)](https://haszno.com/hu/allasok/kulso/657455) – Mexico · **68**
 
-## Welo Global (4)
+## Welo Global (3)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
 - [Customs &amp; Trade Compliance Subject Matter Expert (Mexico)](https://haszno.com/hu/allasok/kulso/790303) – Mexico · remote · **83**
 - [Senior Data Analyst - Analytics and Automation](https://haszno.com/hu/allasok/kulso/747651) – Mexico · **75**
 - [\*Scout Junior Quality Coordinator - Spanish (Mexico)](https://haszno.com/hu/allasok/kulso/670288) – Mexico · remote · **76**
-- [Hydrus - Session Director — Spanish (Mexico)](https://haszno.com/hu/allasok/kulso/602366) – Mexico · remote · **69**
 
 ## WilsonHCG EMEA Ltd (1)
 

@@ -1,6 +1,6 @@
 # France – Franciaország
 
-755 open jobs · 77 companies · Haszno Score 75/100 · 🆕 10 new in 24 h
+753 open jobs · 75 companies · Haszno Score 75/100 · 🆕 10 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -222,12 +222,6 @@ Haszno Score: **74**/100
 - [Senior Account Executive, France &amp; Benelux](https://haszno.com/hu/allasok/kulso/537346) – France · remote · **71**
 - [Senior Channel Account Executive, SEMEA](https://haszno.com/hu/allasok/kulso/537345) – France · remote · **71**
 
-## Fusion Consulting (1)
-
-Haszno Score: **70**/100
-
-- [Senior MES SME Consultant - German Speaking](https://haszno.com/hu/allasok/kulso/638093) – France · **70**
-
 ## Galadrim (1)
 
 Haszno Score: **64**/100
@@ -294,12 +288,6 @@ Haszno Score: **62**/100
 Haszno Score: **70**/100
 
 - [1279 \| Technical Project Manager / Technical Lead](https://haszno.com/hu/allasok/kulso/767426) – France · **70**
-
-## Intuitive (1)
-
-Haszno Score: **68**/100
-
-- [Digital Sales Representative](https://haszno.com/hu/allasok/kulso/638083) – France · **68**
 
 ## LegalPlace (4)
 
@@ -655,9 +643,9 @@ Haszno Score: **85**/100
 
 ## Nagarro (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Senior Sales Manager - Salesforce ecosystem &amp; AI transformation](https://haszno.com/hu/allasok/kulso/777803) – France · **80**
+- [Senior Sales Manager - Salesforce ecosystem &amp; AI transformation](https://haszno.com/hu/allasok/kulso/777803) – France · **75**
 
 ## niederwieser (1)
 

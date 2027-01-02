@@ -3994,9 +3994,9 @@ Haszno Score: **70**/100
 
 ## LIPOELASTIC a.s. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **70**/100
 
-- [Chief Technology Officer](https://haszno.com/hu/allasok/kulso/543817) – Ostrava · **74**
+- [Chief Technology Officer](https://haszno.com/hu/allasok/kulso/543817) – Ostrava · **70**
 
 ## LISTAR CZ GROUP s.r.o. (2)
 

@@ -1,6 +1,6 @@
 # Switzerland – Svájc
 
-261 open jobs · 36 companies · Haszno Score 73/100 · 🆕 9 new in 24 h
+260 open jobs · 35 companies · Haszno Score 73/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -162,9 +162,9 @@ Haszno Score: **75**/100
 
 ## ifeel (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Freelance - Swiss psychologist- Part-time Job](https://haszno.com/hu/allasok/kulso/777828) – Switzerland · **70**
+- [Freelance - Swiss psychologist- Part-time Job](https://haszno.com/hu/allasok/kulso/777828) – Switzerland · **65**
 
 ## Luware (1)
 
@@ -443,12 +443,6 @@ Haszno Score: **70**/100
 Haszno Score: **80**/100
 
 - [Hydrus - Voice Contributor - Swiss German (CH)](https://haszno.com/hu/allasok/kulso/840634) – Switzerland · **80** · 🆕
-
-## Workiva (1)
-
-Haszno Score: **70**/100
-
-- [Lead Account Executive - Switzerland](https://haszno.com/hu/allasok/kulso/638062) – Switzerland · **70**
 
 ## yellowshark AG (2)
 

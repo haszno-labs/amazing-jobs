@@ -1,11 +1,12 @@
 # Other – Egyéb · Hungary – Magyarország
 
-207 open jobs · 117 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
+206 open jobs · 115 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Kismama munkalehetőség Győr-Moson-Sopron megyében! (WHC07745)](https://haszno.com/hu/allasok/kulso/848220) – WHC Senior – Győr · **80** · 🆕
 - [Megtaláljuk a számodra megfelelő GYŐRI diákmunkát (WHC02275)](https://haszno.com/hu/allasok/kulso/845935) – WHC Diák Iskolaszövetkezet – Győr · **82** · 🆕
 
 ## ABACUS MEDICINE (1)
@@ -16,9 +17,9 @@ Haszno Score: **57**/100
 
 ## ABB (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Warehouseman](https://haszno.com/hu/allasok/kulso/576392) – Kecskemét · **75**
+- [Warehouseman](https://haszno.com/hu/allasok/kulso/576392) – Kecskemét · **70**
 
 ## Acronis (1)
 
@@ -109,12 +110,6 @@ Haszno Score: **77**/100
 
 - [Reworker](https://haszno.com/hu/allasok/kulso/820435) – Debrecen · **80**
 - [Aftersales Intern](https://haszno.com/hu/allasok/kulso/644114) – Vecsés · remote · **73**
-
-## Bonafarm Csoport (1)
-
-Haszno Score: **66**/100
-
-- [Üzemi rendszerkezelő](https://haszno.com/hu/allasok/kulso/637750) – Szentes · **66**
 
 ## Bosch (1)
 
@@ -260,12 +255,6 @@ Haszno Score: **67**/100
 
 - [Mérőóra leolvasó](https://haszno.com/hu/allasok/kulso/490895) – Hungary · **67**
 
-## DP World (1)
-
-Haszno Score: **70**/100
-
-- [Rendszeradminisztrátor](https://haszno.com/hu/allasok/kulso/637744) – Debrecen · **70**
-
 ## DŘEVO - PALETY - VLK s. r. o. (1)
 
 Haszno Score: **52**/100
@@ -289,11 +278,11 @@ Haszno Score: **84**/100
 
 ## EPTA GROUP (5)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
 - [Croatian/Serbian Speaking Future Opportunities](https://haszno.com/hu/allasok/kulso/754769) – Budapest · **73**
-- [German Speaking Opportunities](https://haszno.com/hu/allasok/kulso/754764) – Budapest · **76**
-- [Spanish/Portuguese Speaking Future Opportunities](https://haszno.com/hu/allasok/kulso/738166) – Budapest · **76**
+- [German Speaking Opportunities](https://haszno.com/hu/allasok/kulso/754764) – Budapest · **71**
+- [Spanish/Portuguese Speaking Future Opportunities](https://haszno.com/hu/allasok/kulso/738166) – Budapest · **71**
 - [Scandinavian (Swedish, Norwegian, Danish, Finnish) Speaking Future Opportunities](https://haszno.com/hu/allasok/kulso/734136) – Budapest · **71**
 - [Internship Future Opportunities](https://haszno.com/hu/allasok/kulso/734135) – Budapest · **73**
 
@@ -779,10 +768,11 @@ Haszno Score: **86**/100
 - [Töltő-kötő (WHC013983)](https://haszno.com/hu/allasok/kulso/811587) – Szeged · **83**
 - [Készletgazda (WHC014142)](https://haszno.com/hu/allasok/kulso/811583) – Gyál · **88**
 
-## WHC Senior (3)
+## WHC Senior (4)
 
 Haszno Score: **80**/100
 
+- [Kismama munkalehetőség Győr-Moson-Sopron megyében! (WHC07745)](https://haszno.com/hu/allasok/kulso/848220) – Győr · **80** · 🆕
 - [Szaunamester (WHC071367)](https://haszno.com/hu/allasok/kulso/827510) – Lenti · **80**
 - [Kismama regisztráció (WHC071514)](https://haszno.com/hu/allasok/kulso/827509) – Kecskemét · **80**
 - [Mosó- vasalónő - nyugdíjas/kismama munka (WHC071272)](https://haszno.com/hu/allasok/kulso/814975) – Győr · **80**

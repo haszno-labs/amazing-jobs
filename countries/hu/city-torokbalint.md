@@ -1,13 +1,12 @@
 # Törökbálint · Hungary – Magyarország
 
-24 open jobs · 12 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
+24 open jobs · 12 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Senior Data Scientist](https://haszno.com/hu/allasok/kulso/841283) – Yettel Hungary – Törökbálint · **77** · 🆕
-- [Sport manager](https://haszno.com/hu/allasok/kulso/841187) – Diego Ingatlankezelo Kft. – Törökbálint · **78** · 🆕
 
 ## Beck And Partners Kft. (1)
 
@@ -25,7 +24,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **78**/100
 
-- [Sport manager](https://haszno.com/hu/allasok/kulso/841187) – Törökbálint · **78** · 🆕
+- [Sport manager](https://haszno.com/hu/allasok/kulso/841187) – Törökbálint · **78**
 
 ## Flamstop Kft. (1)
 

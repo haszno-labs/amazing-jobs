@@ -1,10 +1,10 @@
 # Philippines – Fülöp-szigetek
 
-209 open jobs · 108 companies · Haszno Score 74/100 · 🆕 14 new in 24 h
+206 open jobs · 107 companies · Haszno Score 74/100 · 🆕 13 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
 
 - [Home Care Services Coordinator](https://haszno.com/hu/allasok/kulso/845752) – Winning Assistants – Philippines · **77** · 🆕
 - [Senior Solutions Consultant - Philippines](https://haszno.com/hu/allasok/kulso/847436) – D2L – Philippines · remote · **82** · 🆕
@@ -19,7 +19,6 @@
 - [Learning and Development Specialist](https://haszno.com/hu/allasok/kulso/836294) – HRTx, Inc. – Philippines · **78** · 🆕
 - [Recruitment &amp; Client Support Virtual Assistant (NDIS/ Aged Care)](https://haszno.com/hu/allasok/kulso/836319) – Outsourced Staff – Philippines · **70** · 🆕
 - [Principal Mining Engineer (Australian Mining Experience)](https://haszno.com/hu/allasok/kulso/831755) – Remote Employee PH – Philippines · **70** · 🆕
-- [Commercial Finance Analyst](https://haszno.com/hu/allasok/kulso/831801) – Stranger Soccer – Philippines · **77** · 🆕
 
 ## 8x8 (1)
 
@@ -249,12 +248,6 @@ Haszno Score: **68**/100
 - [Air Freight Documentation Specialist](https://haszno.com/hu/allasok/kulso/657530) – Philippines · **68**
 - [Sales Development Representative](https://haszno.com/hu/allasok/kulso/647967) – Philippines · **68**
 
-## Forcepoint (1)
-
-Haszno Score: **68**/100
-
-- [Regional Sales Manager - Commercial &amp; Public Sector](https://haszno.com/hu/allasok/kulso/638087) – Philippines · **68**
-
 ## Foundever (1)
 
 Haszno Score: **75**/100
@@ -334,9 +327,9 @@ Haszno Score: **65**/100
 
 ## Kinsta (2)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Support Engineer - APAC - FTC](https://haszno.com/hu/allasok/kulso/777825) – Philippines · **77**
+- [Support Engineer - APAC - FTC](https://haszno.com/hu/allasok/kulso/777825) – Philippines · **72**
 - [Support Engineer - APAC - FTC](https://haszno.com/hu/allasok/kulso/762060) – Philippines · remote · **75**
 
 ## LEVEL (3)
@@ -528,12 +521,11 @@ Haszno Score: **69**/100
 - [HR Generalist (US experience required)](https://haszno.com/hu/allasok/kulso/747673) – Philippines · **70**
 - [Psychometricians](https://haszno.com/hu/allasok/kulso/684596) – Philippines · **68**
 
-## Remote Workmate (2)
+## Remote Workmate (1)
 
-Haszno Score: **72**/100
+Haszno Score: **75**/100
 
 - [Level 1 Technical Support Specialist](https://haszno.com/hu/allasok/kulso/802579) – Philippines · **75**
-- [Corporate Services Coordinator](https://haszno.com/hu/allasok/kulso/638101) – Philippines · **68**
 
 ## Reviver Global (1)
 
@@ -640,7 +632,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **77**/100
 
-- [Commercial Finance Analyst](https://haszno.com/hu/allasok/kulso/831801) – Philippines · **77** · 🆕
+- [Commercial Finance Analyst](https://haszno.com/hu/allasok/kulso/831801) – Philippines · **77**
 - [Specialist, Operations](https://haszno.com/hu/allasok/kulso/783754) – Philippines · **77**
 
 ## Study.com (2)
@@ -656,12 +648,11 @@ Haszno Score: **63**/100
 
 - [Operations Representative - Permanent WFH](https://haszno.com/hu/allasok/kulso/697363) – Philippines · **63**
 
-## SupportNinja (2)
+## SupportNinja (1)
 
-Haszno Score: **72**/100
+Haszno Score: **75**/100
 
 - [Executive Assistant](https://haszno.com/hu/allasok/kulso/793619) – Philippines · **75**
-- [Customer Service Representative II](https://haszno.com/hu/allasok/kulso/638099) – Philippines · **68**
 
 ## SWAT Mobility (1)
 

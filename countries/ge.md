@@ -1,6 +1,6 @@
 # Georgia – Grúzia
 
-10 open jobs · 7 companies · Haszno Score 74/100
+9 open jobs · 6 companies · Haszno Score 74/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -42,9 +42,3 @@ Haszno Score: **78**/100
 Haszno Score: **70**/100
 
 - [Facebook Ads Media Buyer (Georgia) \| B2B Lead Generation + Creative](https://haszno.com/hu/allasok/kulso/767389) – Georgia · **70**
-
-## Tether Operations Limited (1)
-
-Haszno Score: **81**/100
-
-- [Expansion Strategy Manager (100% REMOTE)](https://haszno.com/hu/allasok/kulso/638095) – Georgia · **81**

@@ -1,10 +1,10 @@
 # Construction – Építőipar · Hungary – Magyarország
 
-302 open jobs · 207 companies · Haszno Score 77/100 · 🆕 19 new in 24 h
+302 open jobs · 207 companies · Haszno Score 77/100 · 🆕 14 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (19)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
 
 - [Elektromos karbantartó](https://haszno.com/hu/allasok/kulso/841243) – Trenkwalder – Kecskemét · **77** · 🆕
 - [Segédmunkás](https://haszno.com/hu/allasok/kulso/841333) – Eu Építő Építőipari Kft. – Nagykoros · **78** · 🆕
@@ -20,18 +20,13 @@
 - [Villanyszerelő](https://haszno.com/hu/allasok/kulso/832638) – Faerch Hungary Kft. – Szombathely · **85** · 🆕
 - [Vasúti járműszerelő](https://haszno.com/hu/allasok/kulso/832589) – Szabadteri Neprajzi Muzeum – Szentendre · **73** · 🆕
 - [Hegesztő](https://haszno.com/hu/allasok/kulso/832640) – Doll Hungaria Kft. – Gyongyosfalu · **78** · 🆕
-- [Elektromos szerelő / karbantartó](https://haszno.com/hu/allasok/kulso/832613) – Msk Hungary Bt. – Nyirbator · **78** · 🆕
-- [Elektromos karbantartó](https://haszno.com/hu/allasok/kulso/832494) – Adecco Kft. – Székesfehérvár · **85** · 🆕
-- [Gépészeti karbantartó](https://haszno.com/hu/allasok/kulso/832495) – Adecco Kft. – Székesfehérvár · **85** · 🆕
-- [Karbantartó gépbeállító](https://haszno.com/hu/allasok/kulso/832641) – Faerch Hungary Kft. – Szombathely · **85** · 🆕
-- [Hegesztő üzemvezető](https://haszno.com/hu/allasok/kulso/832529) – Trenkwalder – Hungary · **69** · 🆕
 
 ## Adecco Kft. (2)
 
 Haszno Score: **85**/100
 
-- [Gépészeti karbantartó](https://haszno.com/hu/allasok/kulso/832495) – Székesfehérvár · **85** · 🆕
-- [Elektromos karbantartó](https://haszno.com/hu/allasok/kulso/832494) – Székesfehérvár · **85** · 🆕
+- [Gépészeti karbantartó](https://haszno.com/hu/allasok/kulso/832495) – Székesfehérvár · **85**
+- [Elektromos karbantartó](https://haszno.com/hu/allasok/kulso/832494) – Székesfehérvár · **85**
 
 ## AFRY (1)
 
@@ -369,7 +364,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **85**/100
 
-- [Karbantartó gépbeállító](https://haszno.com/hu/allasok/kulso/832641) – Szombathely · **85** · 🆕
+- [Karbantartó gépbeállító](https://haszno.com/hu/allasok/kulso/832641) – Szombathely · **85**
 - [Villanyszerelő](https://haszno.com/hu/allasok/kulso/832638) – Szombathely · **85** · 🆕
 
 ## Ferro Press Femipari Szolgáltató Kft. (1)
@@ -863,7 +858,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **78**/100
 
-- [Elektromos szerelő / karbantartó](https://haszno.com/hu/allasok/kulso/832613) – Nyirbator · **78** · 🆕
+- [Elektromos szerelő / karbantartó](https://haszno.com/hu/allasok/kulso/832613) – Nyirbator · **78**
 
 ## Mubea Aerostructures Zrt. (1)
 
@@ -1238,7 +1233,7 @@ Haszno Score: **70**/100
 Haszno Score: **71**/100
 
 - [Elektromos karbantartó](https://haszno.com/hu/allasok/kulso/841243) – Kecskemét · **77** · 🆕
-- [Hegesztő üzemvezető](https://haszno.com/hu/allasok/kulso/832529) – Hungary · **69** · 🆕
+- [Hegesztő üzemvezető](https://haszno.com/hu/allasok/kulso/832529) – Hungary · **69**
 - [Villamos karbantartó](https://haszno.com/hu/allasok/kulso/794304) – Jaszarokszallas · **77**
 - [Elektromos Karbantartó / Villanyszerelő](https://haszno.com/hu/allasok/kulso/781595) – Debrecen · **77**
 - [Pályakezdő elektrotechnikai karbantartó](https://haszno.com/hu/allasok/kulso/769669) – Kecskemét · **72**

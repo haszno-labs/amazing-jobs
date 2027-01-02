@@ -1,10 +1,10 @@
 # Management – Menedzsment · Hungary – Magyarország
 
-574 open jobs · 362 companies · Haszno Score 76/100 · 🆕 13 new in 24 h
+574 open jobs · 362 companies · Haszno Score 76/100 · 🆕 8 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
 - [Cloudera szakértő](https://haszno.com/hu/allasok/kulso/841274) – Pont Systems Zrt. – Hungary · **73** · 🆕
 - [Business Analyst or Senior Business Analyst](https://haszno.com/hu/allasok/kulso/841276) – Mckinsey Magyarországi Fióktelepe – Hungary · **75** · 🆕
@@ -14,11 +14,6 @@
 - [Projekt koordinátor](https://haszno.com/hu/allasok/kulso/841282) – Agigent Zrt. – Budapest · **78** · 🆕
 - [Piaci Elemző](https://haszno.com/hu/allasok/kulso/832517) – Beck And Partners Kft. – Debrecen · **85** · 🆕
 - [Project and Product Cost Analyst](https://haszno.com/hu/allasok/kulso/829934) – KUKA – Taksony · **77** · 🆕
-- [Üzleti elemző](https://haszno.com/hu/allasok/kulso/841284) – Eszfk Nonprofit Kft. – Budapest · **78** · 🆕
-- [Közbeszerzési szakértő](https://haszno.com/hu/allasok/kulso/841186) – Visit Hungary Nonprofit Zrt. – Budapest · **83** · 🆕
-- [Sport manager](https://haszno.com/hu/allasok/kulso/841187) – Diego Ingatlankezelo Kft. – Törökbálint · **78** · 🆕
-- [Operational Excellence Expert](https://haszno.com/hu/allasok/kulso/829787) – MOL Group – Budapest · **84** · 🆕
-- [univerzális tanácsadó- Mezőkövesd](https://haszno.com/hu/allasok/kulso/841199) – K H Bank Zrt. – Mezokovesd · **88** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -528,7 +523,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **78**/100
 
-- [Sport manager](https://haszno.com/hu/allasok/kulso/841187) – Törökbálint · **78** · 🆕
+- [Sport manager](https://haszno.com/hu/allasok/kulso/841187) – Törökbálint · **78**
 
 ## Dome Facility Services Kft. (2)
 
@@ -646,7 +641,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **78**/100
 
-- [Üzleti elemző](https://haszno.com/hu/allasok/kulso/841284) – Budapest · **78** · 🆕
+- [Üzleti elemző](https://haszno.com/hu/allasok/kulso/841284) – Budapest · **78**
 
 ## Eth Erd és Tersege Hulladekkezelesi Nonprofit Kft. (1)
 
@@ -1060,7 +1055,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **85**/100
 
-- [univerzális tanácsadó- Mezőkövesd](https://haszno.com/hu/allasok/kulso/841199) – Mezokovesd · **88** · 🆕
+- [univerzális tanácsadó- Mezőkövesd](https://haszno.com/hu/allasok/kulso/841199) – Mezokovesd · **88**
 - [ügyfélszerzési specialista - Veresegyház](https://haszno.com/hu/allasok/kulso/794416) – Veresegyhaz · **88**
 - [univerzális tanácsadó - Nagykanizsa](https://haszno.com/hu/allasok/kulso/781731) – Nagykanizsa · **88**
 - [ügyfélponti tanácsadó - PÁPA](https://haszno.com/hu/allasok/kulso/775554) – Pápa · **88**
@@ -1424,7 +1419,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **78**/100
 
-- [Operational Excellence Expert](https://haszno.com/hu/allasok/kulso/829787) – Budapest · **84** · 🆕
+- [Operational Excellence Expert](https://haszno.com/hu/allasok/kulso/829787) – Budapest · **84**
 - [Üzleti elemző](https://haszno.com/hu/allasok/kulso/829781) – Budapest · **84**
 - [Üzemvezető](https://haszno.com/hu/allasok/kulso/806626) – Hajdúszoboszló · **82**
 - [Intézményi elszámolás szakértő](https://haszno.com/hu/allasok/kulso/787065) – Budapest · **82**
@@ -2280,7 +2275,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **83**/100
 
-- [Közbeszerzési szakértő](https://haszno.com/hu/allasok/kulso/841186) – Budapest · **83** · 🆕
+- [Közbeszerzési szakértő](https://haszno.com/hu/allasok/kulso/841186) – Budapest · **83**
 
 ## VOIS (1)
 
@@ -2296,9 +2291,9 @@ Haszno Score: **80**/100
 
 ## Wb Tax Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **66**/100
 
-- [Egészségbiztosítási tanácsadó](https://haszno.com/hu/allasok/kulso/261360) – Budapest · **70**
+- [Egészségbiztosítási tanácsadó](https://haszno.com/hu/allasok/kulso/261360) – Budapest · **66**
 
 ## wherewework Jobs (4)
 

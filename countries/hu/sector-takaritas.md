@@ -1,6 +1,6 @@
 # Cleaning – Takarítás · Hungary – Magyarország
 
-58 open jobs · 39 companies · Haszno Score 79/100 · 🆕 1 new in 24 h
+59 open jobs · 40 companies · Haszno Score 79/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -200,6 +200,12 @@ Haszno Score: **89**/100
 - [Személy- és vagyonőr (Komárom)](https://haszno.com/hu/allasok/kulso/563901) – Komárom · **88**
 - [Személy- és vagyonőr (Jászfényszaru)](https://haszno.com/hu/allasok/kulso/563900) – Jászfényszaru · **90**
 - [Személy- és vagyonőr (Újhartyán)](https://haszno.com/hu/allasok/kulso/563899) – Újhartyán · **90**
+
+## Takerka (1)
+
+Haszno Score: **75**/100
+
+- [Takarítónő Környe](https://haszno.com/hu/allasok/kulso/848348) – Környe · **75**
 
 ## Terminál Log KFT (1)
 
