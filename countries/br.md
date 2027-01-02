@@ -57,9 +57,9 @@ Haszno Score: **72**/100
 
 ## Afonso França Engenharia (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Analista Contábil](https://haszno.com/hu/allasok/kulso/707590) – Brazil · **65**
+- [Analista Contábil](https://haszno.com/hu/allasok/kulso/707590) – Brazil · **63**
 
 ## Ahrefs (1)
 
@@ -415,9 +415,9 @@ Haszno Score: **65**/100
 
 ## Entelgy Brasil (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [Analista de Automação com n8n e IA \| Projetos Jurídicos](https://haszno.com/hu/allasok/kulso/779469) – São Paulo, Brazil · **71**
+- [Analista de Automação com n8n e IA \| Projetos Jurídicos](https://haszno.com/hu/allasok/kulso/779469) – São Paulo, Brazil · **66**
 
 ## Enterprise Software Solutions (1)
 
@@ -971,9 +971,9 @@ Haszno Score: **65**/100
 
 ## Saint-Gobain Brasil (1)
 
-Haszno Score: **66**/100
+Haszno Score: **61**/100
 
-- [Especialista de MLOps (Automação e Inteligência de Dados)](https://haszno.com/hu/allasok/kulso/640333) – São Paulo, Brazil · **66**
+- [Especialista de MLOps (Automação e Inteligência de Dados)](https://haszno.com/hu/allasok/kulso/640333) – São Paulo, Brazil · **61**
 
 ## SAP (1)
 

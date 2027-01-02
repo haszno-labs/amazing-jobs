@@ -434,11 +434,11 @@ Haszno Score: **90**/100
 
 ## Mav Palyamukodtetesi Zrt. (4)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
 - [Forgalmi szolgálattevő](https://haszno.com/hu/allasok/kulso/781691) – Hungary · **80**
-- [Forgalmi szolgálattevő](https://haszno.com/hu/allasok/kulso/703619) – Vacratot · **83**
-- [Forgalmi szolgálattevő](https://haszno.com/hu/allasok/kulso/703615) – Veroce · **83**
+- [Forgalmi szolgálattevő](https://haszno.com/hu/allasok/kulso/703619) – Vacratot · **81**
+- [Forgalmi szolgálattevő](https://haszno.com/hu/allasok/kulso/703615) – Veroce · **81**
 - [Váltókezelő](https://haszno.com/hu/allasok/kulso/703578) – Tokod · **81**
 
 ## MAVIR Hungarian Transmission Operator Co. (1)

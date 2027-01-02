@@ -149,9 +149,9 @@ Haszno Score: **70**/100
 
 ## DHL Express (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Customs Clearance Production Agent](https://haszno.com/hu/allasok/kulso/778954) – Bratislava · **76**
+- [Customs Clearance Production Agent](https://haszno.com/hu/allasok/kulso/778954) – Bratislava · **71**
 
 ## DHL Group (1)
 

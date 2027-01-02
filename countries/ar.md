@@ -195,9 +195,9 @@ Haszno Score: **77**/100
 
 ## Pomelo (1)
 
-Haszno Score: **64**/100
+Haszno Score: **59**/100
 
-- [Ssr IA Engineer](https://haszno.com/hu/allasok/kulso/640336) – Buenos Aires, Buenos Aires Province, Argentina · **64**
+- [Ssr IA Engineer](https://haszno.com/hu/allasok/kulso/640336) – Buenos Aires, Buenos Aires Province, Argentina · **59**
 
 ## R/GA (1)
 
@@ -238,9 +238,9 @@ Haszno Score: **72**/100
 
 ## Sovos (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Senior AI Automation Engineer](https://haszno.com/hu/allasok/kulso/698652) – San Miguel de Tucumán, Tucumán, Argentina · **68**
+- [Senior AI Automation Engineer](https://haszno.com/hu/allasok/kulso/698652) – San Miguel de Tucumán, Tucumán, Argentina · **66**
 
 ## Spyrosoft Ltd (1)
 

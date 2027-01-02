@@ -718,9 +718,9 @@ Haszno Score: **80**/100
 
 ## BS RECYCLING SRL (1)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [Economist](https://haszno.com/hu/allasok/kulso/544531) – Cluj-Napoca · **75**
+- [Economist](https://haszno.com/hu/allasok/kulso/544531) – Cluj-Napoca · **72**
 
 ## BT Mic (2)
 

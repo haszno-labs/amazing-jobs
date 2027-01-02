@@ -1,10 +1,10 @@
 # Poland – Lengyelország
 
-672 open jobs · 104 companies · Haszno Score 74/100 · 🆕 24 new in 24 h
+672 open jobs · 104 companies · Haszno Score 74/100 · 🆕 23 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (24)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (23)
 
 - [Senior Site Contracts Specialist](https://haszno.com/hu/allasok/kulso/845770) – Syneos Health India Private Limited – Poland · **88** · 🆕
 - [Senior Program Manager](https://haszno.com/hu/allasok/kulso/840482) – HSP Group – Poland · **80** · 🆕
@@ -29,7 +29,6 @@
 - [Inżynierka/Inżynier DevOps](https://haszno.com/hu/allasok/kulso/843898) – PKO Bank Polski – Polonia · **86** · 🆕
 - [AIS ISC Digital &amp; AI Capabilities, Director](https://haszno.com/hu/allasok/kulso/836378) – GE HealthCare – Poland · **80** · 🆕
 - [Field Application Engineer IP&amp;E](https://haszno.com/hu/allasok/kulso/836423) – Arrow Electronics, Inc. – Poland · **88** · 🆕
-- [Lead Business Analyst – Freelance](https://haszno.com/hu/allasok/kulso/837597) – Lingaro – Poland · remote · **84** · 🆕
 
 ## 360dialog (3)
 
@@ -462,7 +461,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **76**/100
 
-- [Lead Business Analyst – Freelance](https://haszno.com/hu/allasok/kulso/837597) – Poland · remote · **84** · 🆕
+- [Lead Business Analyst – Freelance](https://haszno.com/hu/allasok/kulso/837597) – Poland · remote · **84**
 - [Fullstack Python Developer - freelance](https://haszno.com/hu/allasok/kulso/793568) – Poland · **77**
 - [Fullstack Python Developer - freelance](https://haszno.com/hu/allasok/kulso/790104) – Poland · remote · **78**
 - [Lead Business Analyst – Freelance](https://haszno.com/hu/allasok/kulso/782980) – Poland · **77**

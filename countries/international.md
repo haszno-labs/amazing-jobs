@@ -1,6 +1,6 @@
 # International, several countries or worldwide – Nemzetközi, több országban vagy világszerte
 
-4,924 open jobs · 1,574 companies · Haszno Score 73/100 · 🆕 22 new in 24 h
+4,925 open jobs · 1,575 companies · Haszno Score 73/100 · 🆕 22 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1175,9 +1175,9 @@ Haszno Score: **77**/100
 
 ## Bantro (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [(Senior) Growth &amp; Partnerships Associate](https://haszno.com/hu/allasok/kulso/766729) – remote · **72**
+- [(Senior) Growth &amp; Partnerships Associate](https://haszno.com/hu/allasok/kulso/766729) – remote · **67**
 
 ## Basikon (1)
 
@@ -4244,7 +4244,7 @@ Haszno Score: **65**/100
 Haszno Score: **79**/100
 
 - [Senior Treasury Staff Manager - Treasury Infrastructure](https://haszno.com/hu/allasok/kulso/667701) – Hungary, India, Mexico · remote · **81**
-- [Digital Program Manager](https://haszno.com/hu/allasok/kulso/525840) – Hungary, United States · remote · **76**
+- [Digital Program Manager](https://haszno.com/hu/allasok/kulso/525840) – Hungary, United States · remote · **73**
 - [Pull Management Productivity Leader (Operational Excellence / Transactional Flow](https://haszno.com/hu/allasok/kulso/525781) – Germany, Hungary · remote · **81**
 - [Global Logistics Sourcing Leader, Power LCOE](https://haszno.com/hu/allasok/kulso/433351) – Hungary, United States · remote · **78**
 - [Lead Sourcing Specialist 1 - Sourcing Management](https://haszno.com/hu/allasok/kulso/411932) – remote · **80**
@@ -4982,9 +4982,9 @@ Haszno Score: **71**/100
 
 ## iClosed (1)
 
-Haszno Score: **66**/100
+Haszno Score: **69**/100
 
-- [Customer Success Specialist - CET Shift (EMEA)](https://haszno.com/hu/allasok/kulso/260316) – remote · **66**
+- [Customer Success Specialist - CET Shift (EMEA)](https://haszno.com/hu/allasok/kulso/260316) – remote · **69**
 
 ## iDelsoft (5)
 
@@ -5454,9 +5454,9 @@ Haszno Score: **78**/100
 
 ## Irth (1)
 
-Haszno Score: **72**/100
+Haszno Score: **67**/100
 
-- [Business Development Representative](https://haszno.com/hu/allasok/kulso/450328) – remote · **72**
+- [Business Development Representative](https://haszno.com/hu/allasok/kulso/450328) – remote · **67**
 
 ## ISF Advisors (1)
 
@@ -6246,7 +6246,7 @@ Haszno Score: **74**/100
 - [\#147012 - Senior Software Engineer - Java and Full Stack (Platform Migrations)](https://haszno.com/hu/allasok/kulso/521442) – remote · **73**
 - [\#144704 - Mid-Senior Data Engineer - Snowflake, AWS and Python (EMEA Hours)](https://haszno.com/hu/allasok/kulso/473175) – remote · **75**
 - [\#141904 - Senior Data Analyst - SQL, R Shiny and Snowflake](https://haszno.com/hu/allasok/kulso/385543) – remote · **77**
-- [\#111 - Data Engineer](https://haszno.com/hu/allasok/kulso/375020) – remote · **68**
+- [\#111 - Data Engineer](https://haszno.com/hu/allasok/kulso/375020) – remote · **63**
 - [Manager, Amazon Advertising](https://haszno.com/hu/allasok/kulso/324206) – remote · **75**
 - [\#143508 - Senior Salesforce AI Integration Engineer / Architect (Agentforce, Ape](https://haszno.com/hu/allasok/kulso/305328) – remote · **75**
 - [AI Creative Intelligence Analyst - Eastern Europe](https://haszno.com/hu/allasok/kulso/266756) – remote · **73**
@@ -7340,7 +7340,7 @@ Haszno Score: **74**/100
 - [Unreal Engine Developer](https://haszno.com/hu/allasok/kulso/30740) – remote · **72**
 - [Legal Counsel](https://haszno.com/hu/allasok/kulso/30738) – remote · **72**
 - [Attorney](https://haszno.com/hu/allasok/kulso/30737) – remote · **72**
-- [Mathematics Expert (MSc./PhD)](https://haszno.com/hu/allasok/kulso/2956) – remote · **69**
+- [Mathematics Expert (MSc./PhD)](https://haszno.com/hu/allasok/kulso/2956) – remote · **64**
 - [Godot Game Developer](https://haszno.com/hu/allasok/kulso/2299) – remote · **69**
 - [MBSE Engineer - SysML v2](https://haszno.com/hu/allasok/kulso/2254) – remote · **67**
 - [NDT Subject Matter Expert – Laser Shearography (Level II / Level III)](https://haszno.com/hu/allasok/kulso/2251) – remote · **72**

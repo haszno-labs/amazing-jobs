@@ -1,21 +1,13 @@
 # Marketing · Slovakia – Szlovákia
 
-889 open jobs · 517 companies · Haszno Score 73/100 · 🆕 10 new in 24 h
+889 open jobs · 517 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Advokát - Finančné právo &amp; Banking](https://haszno.com/hu/allasok/kulso/843592) – BDO, spol. s r. o. – Bratislava · **74** · 🆕
 - [Poď pracovať ako Zoraďovač/ka do závodu v Leviciach - stabilná práca a mzda až do 1550€](https://haszno.com/hu/allasok/kulso/843585) – INDEX NOSLUŠ s.r.o. – Levice - priemyselný park, Levice · **84** · 🆕
-- [Value Proposition Designer](https://haszno.com/hu/allasok/kulso/830972) – UNIQA CZ – Petržalka · **74** · 🆕
-- [Manager, Service Solutions Marketing](https://haszno.com/hu/allasok/kulso/830971) – Johnson Controls – Bratislava · **83** · 🆕
-- [Senior Event Marketer, Northern Europe](https://haszno.com/hu/allasok/kulso/830970) – Bloomreach – Slovakia · **70** · 🆕
-- [Senior Specialist, Campaign Marketing, Service Solutions](https://haszno.com/hu/allasok/kulso/830969) – Johnson Controls – Bratislava · **85** · 🆕
-- [Growth Marketing Manager](https://haszno.com/hu/allasok/kulso/830968) – The Flex – Bratislava · **80** · 🆕
-- [Digital Marketing Manager](https://haszno.com/hu/allasok/kulso/830967) – The Flex – Bratislava · **80** · 🆕
-- [Marketing Manager - Combustible Products Portfolio](https://haszno.com/hu/allasok/kulso/830966) – Philip Morris International – Bratislava · **80** · 🆕
-- [Marketing Specialist - Combustible Products Portfolio](https://haszno.com/hu/allasok/kulso/830965) – Philip Morris International – Bratislava · **80** · 🆕
 
 ## 3H MOBIL s.r.o. (1)
 
@@ -371,7 +363,7 @@ Haszno Score: **62**/100
 
 Haszno Score: **70**/100
 
-- [Senior Event Marketer, Northern Europe](https://haszno.com/hu/allasok/kulso/830970) – Slovakia · **70** · 🆕
+- [Senior Event Marketer, Northern Europe](https://haszno.com/hu/allasok/kulso/830970) – Slovakia · **70**
 
 ## Bodhi s.r.o. - www&#46;bodhispa.sk (1)
 
@@ -1333,8 +1325,8 @@ Haszno Score: **70**/100
 
 Haszno Score: **84**/100
 
-- [Manager, Service Solutions Marketing](https://haszno.com/hu/allasok/kulso/830971) – Bratislava · **83** · 🆕
-- [Senior Specialist, Campaign Marketing, Service Solutions](https://haszno.com/hu/allasok/kulso/830969) – Bratislava · **85** · 🆕
+- [Manager, Service Solutions Marketing](https://haszno.com/hu/allasok/kulso/830971) – Bratislava · **83**
+- [Senior Specialist, Campaign Marketing, Service Solutions](https://haszno.com/hu/allasok/kulso/830969) – Bratislava · **85**
 
 ## JUDr. Barbora Gereg Kubicová, notár (1)
 
@@ -2287,8 +2279,8 @@ Haszno Score: **79**/100
 
 Haszno Score: **80**/100
 
-- [Marketing Manager - Combustible Products Portfolio](https://haszno.com/hu/allasok/kulso/830966) – Bratislava · **80** · 🆕
-- [Marketing Specialist - Combustible Products Portfolio](https://haszno.com/hu/allasok/kulso/830965) – Bratislava · **80** · 🆕
+- [Marketing Manager - Combustible Products Portfolio](https://haszno.com/hu/allasok/kulso/830966) – Bratislava · **80**
+- [Marketing Specialist - Combustible Products Portfolio](https://haszno.com/hu/allasok/kulso/830965) – Bratislava · **80**
 
 ## Philip Morris Slovakia s.r.o. (1)
 
@@ -3003,8 +2995,8 @@ Haszno Score: **79**/100
 
 Haszno Score: **80**/100
 
-- [Growth Marketing Manager](https://haszno.com/hu/allasok/kulso/830968) – Bratislava · **80** · 🆕
-- [Digital Marketing Manager](https://haszno.com/hu/allasok/kulso/830967) – Bratislava · **80** · 🆕
+- [Growth Marketing Manager](https://haszno.com/hu/allasok/kulso/830968) – Bratislava · **80**
+- [Digital Marketing Manager](https://haszno.com/hu/allasok/kulso/830967) – Bratislava · **80**
 
 ## The Holsters Company, s.r.o. (1)
 
@@ -3158,7 +3150,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **74**/100
 
-- [Value Proposition Designer](https://haszno.com/hu/allasok/kulso/830972) – Petržalka · **74** · 🆕
+- [Value Proposition Designer](https://haszno.com/hu/allasok/kulso/830972) – Petržalka · **74**
 
 ## Univerzitná nemocnica - Nemocnica svätého Michala, a. s. (5)
 

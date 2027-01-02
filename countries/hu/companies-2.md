@@ -6,17 +6,6 @@ All jobs by company – Minden állás cégek szerint · Hungary – Magyarorsz�
 
 [#–N](companies.md) · **N–Z**
 
-## Norsk Hydro (6)
-
-Haszno Score: **78**/100
-
-- [Prés folyamatirányító](https://haszno.com/hu/allasok/kulso/827055) – Székesfehérvár · **85**
-- [Anyagmozgató](https://haszno.com/hu/allasok/kulso/745764) – Székesfehérvár · **78**
-- [Gyártástervezési vezető](https://haszno.com/hu/allasok/kulso/735192) – Székesfehérvár · **78**
-- [Developer, SAP Fiori Development](https://haszno.com/hu/allasok/kulso/675327) – Budapest · **78**
-- [Gépbeállító](https://haszno.com/hu/allasok/kulso/638154) – Székesfehérvár · **78**
-- [Finance Intern (Székesfehérvár, HU, 8000)](https://haszno.com/hu/allasok/kulso/236181) – Székesfehérvár · remote · **72**
-
 ## Nova Human Resources Kft. (2)
 
 Haszno Score: **77**/100
@@ -544,7 +533,7 @@ Haszno Score: **79**/100
 - [Eladó-pénztáros (Kaposvár)](https://haszno.com/hu/allasok/kulso/781675) – Kaposvár · **85**
 - [Üzletvezető (Pécs)](https://haszno.com/hu/allasok/kulso/769781) – Pécs · **80**
 - [Vámügyintéző](https://haszno.com/hu/allasok/kulso/741088) – Gyál · **80**
-- [Eladó-pénztáros (Budaörs)](https://haszno.com/hu/allasok/kulso/703618) – Budaörs · **85**
+- [Eladó-pénztáros (Budaörs)](https://haszno.com/hu/allasok/kulso/703618) – Budaörs · **83**
 - [Csoportvezető (Esztergom)](https://haszno.com/hu/allasok/kulso/660607) – Esztergom · **83**
 - [Eladó-pénztáros (Mezőkövácsháza)](https://haszno.com/hu/allasok/kulso/629864) – Mezokovacshaza · **78**
 - [Eladó-pénztáros (Maglód)](https://haszno.com/hu/allasok/kulso/546255) – Maglod · **83**
@@ -692,9 +681,9 @@ Haszno Score: **73**/100
 
 ## Pipelife Hungaria Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **66**/100
 
-- [Irodavezető](https://haszno.com/hu/allasok/kulso/261346) – Debrecen · **70**
+- [Irodavezető](https://haszno.com/hu/allasok/kulso/261346) – Debrecen · **66**
 
 ## Planet Energy Magyarország Mernoki Tanacsado és Szolgáltató Kft. (1)
 
@@ -3153,7 +3142,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **78**/100
 
-- [German-Speaking Customer Logistics Specialist](https://haszno.com/hu/allasok/kulso/841359) – Budapest · **83** · 🆕
+- [German-Speaking Customer Logistics Specialist](https://haszno.com/hu/allasok/kulso/841359) – Budapest · **83**
 - [German-speaking Customer Service &amp; Technical Support](https://haszno.com/hu/allasok/kulso/484032) – Budapest · **73**
 
 ## TransPerfect (3)
@@ -4116,9 +4105,9 @@ Haszno Score: **79**/100
 - [Árufeltöltő nyugdíjas munka Letenye (WHC071532)](https://haszno.com/hu/allasok/kulso/787169) – Letenye · **71**
 - [Raktári kisegítő -cimkéző (WHC071172)](https://haszno.com/hu/allasok/kulso/644100) – Budapest XXI. kerület · **73**
 
-## wherewework Jobs (27)
+## wherewework Jobs (22)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
 - [Villamos célgépépítő technikus /McP - kéziszerszám gyár/](https://haszno.com/hu/allasok/kulso/829261) – Miskolc · **84**
 - [Foglalkozás-egészségügyi szakorvos](https://haszno.com/hu/allasok/kulso/829258) – Budapest · **84**
@@ -4140,13 +4129,8 @@ Haszno Score: **78**/100
 - [Gyártástervező mérnök - teljesítményelektronika előszerelés \| Line planner](https://haszno.com/hu/allasok/kulso/660394) – Hatvan · **77**
 - [Junior Automatizálási Mérnök /McP kéziszerszámgyár/](https://haszno.com/hu/allasok/kulso/660393) – Miskolc · **75**
 - [Erste World tanácsadó - Budapest (HillSide irodaház)](https://haszno.com/hu/allasok/kulso/654116) – Budapest · **75**
-- [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/639766) – Törökbálint · **70**
 - [Product Management Team Leader](https://haszno.com/hu/allasok/kulso/639765) – Törökbálint · **73**
-- [Villamos karbantartó mérnök /McP kéziszerszámgyár/](https://haszno.com/hu/allasok/kulso/639764) – Miskolc · **70**
 - [Fejlesztőmérnök - eBike termékfejlesztés \| Development engineer - eBike systems](https://haszno.com/hu/allasok/kulso/639763) – Miskolc · **77**
-- [Internal Control Financial Reporting Lead](https://haszno.com/hu/allasok/kulso/639761) – Törökbálint · **68**
-- [Head of Digital Sales](https://haszno.com/hu/allasok/kulso/639759) – Törökbálint · **68**
-- [Service Manager](https://haszno.com/hu/allasok/kulso/639757) – Törökbálint · **68**
 
 ## Wibeba Hungaria Faipari Korlátolt Felelősségű Társaság (1)
 

@@ -6695,9 +6695,9 @@ Haszno Score: **65**/100
 
 ## BriteCore (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Senior Implementation Analyst](https://haszno.com/hu/allasok/kulso/737493) – United States · remote · **72**
+- [Senior Implementation Analyst](https://haszno.com/hu/allasok/kulso/737493) – United States · remote · **70**
 
 ## Britt B LeBlanc (1)
 
@@ -7172,9 +7172,9 @@ Haszno Score: **66**/100
 
 ## Butterfly Network, Inc. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Staff Software Engineer, iOS](https://haszno.com/hu/allasok/kulso/737487) – United States · remote · **76**
+- [Staff Software Engineer, iOS](https://haszno.com/hu/allasok/kulso/737487) – United States · remote · **74**
 
 ## Button Farms General Partnership (1)
 
@@ -8678,7 +8678,7 @@ Haszno Score: **80**/100
 - [Clinical Admissions Therapist (Arizona)](https://haszno.com/hu/allasok/kulso/746652) – United States · remote · **77**
 - [Clinical Admissions Therapist (California)](https://haszno.com/hu/allasok/kulso/746647) – United States · remote · **77**
 - [Clinical Admissions Therapist (Colorado)](https://haszno.com/hu/allasok/kulso/746644) – United States · remote · **77**
-- [Clinical Administrator (Part-Time)](https://haszno.com/hu/allasok/kulso/737483) – United States · remote · **75**
+- [Clinical Administrator (Part-Time)](https://haszno.com/hu/allasok/kulso/737483) – United States · remote · **73**
 
 ## CharterUP (1)
 
@@ -9207,9 +9207,9 @@ Haszno Score: **72**/100
 
 ## City of Hope (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Tech Strategy &amp; Ops Partner](https://haszno.com/hu/allasok/kulso/707592) – United States · **65**
+- [Tech Strategy &amp; Ops Partner](https://haszno.com/hu/allasok/kulso/707592) – United States · **63**
 
 ## Cityscape Design LLC (1)
 
@@ -10248,11 +10248,11 @@ Haszno Score: **65**/100
 
 ## Convera (3)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
 - [Partner Marketing Manager](https://haszno.com/hu/allasok/kulso/763056) – United States · **70**
-- [Director, Cash Management and Corporate Liquidity](https://haszno.com/hu/allasok/kulso/737489) – United States · remote · **73**
-- [Senior Manager – Software Engineering (REF\# ME0826)](https://haszno.com/hu/allasok/kulso/737485) – United States · remote · **75**
+- [Director, Cash Management and Corporate Liquidity](https://haszno.com/hu/allasok/kulso/737489) – United States · remote · **71**
+- [Senior Manager – Software Engineering (REF\# ME0826)](https://haszno.com/hu/allasok/kulso/737485) – United States · remote · **73**
 
 ## Convergent Research (1)
 

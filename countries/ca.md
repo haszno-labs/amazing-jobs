@@ -1465,11 +1465,11 @@ Haszno Score: **65**/100
 
 ## Vantage (3)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Product Manager, Measurement Experience](https://haszno.com/hu/allasok/kulso/814762) – Canada · remote · **72**
-- [Engineering Manager](https://haszno.com/hu/allasok/kulso/737490) – Canada · remote · **75**
-- [Sr People Partner](https://haszno.com/hu/allasok/kulso/737486) – Canada · remote · **73**
+- [Engineering Manager](https://haszno.com/hu/allasok/kulso/737490) – Canada · remote · **73**
+- [Sr People Partner](https://haszno.com/hu/allasok/kulso/737486) – Canada · remote · **71**
 
 ## Varicent (1)
 

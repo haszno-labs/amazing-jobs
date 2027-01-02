@@ -1,17 +1,16 @@
 # Management – Menedzsment · Hungary – Magyarország
 
-574 open jobs · 362 companies · Haszno Score 76/100 · 🆕 6 new in 24 h
+572 open jobs · 361 companies · Haszno Score 76/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [Cloudera szakértő](https://haszno.com/hu/allasok/kulso/841274) – Pont Systems Zrt. – Hungary · **73** · 🆕
 - [Business Analyst or Senior Business Analyst](https://haszno.com/hu/allasok/kulso/841276) – Mckinsey Magyarországi Fióktelepe – Hungary · **75** · 🆕
 - [Operatív vezető helyettes](https://haszno.com/hu/allasok/kulso/841176) – Mysoft Kft. – Budapest · **81** · 🆕
 - [Befektetési tanácsadó](https://haszno.com/hu/allasok/kulso/841189) – Borondy Zsuzsanna Erzsebet – Győr · **73** · 🆕
 - [Projektvezető](https://haszno.com/hu/allasok/kulso/841177) – Humania Hrs Group Zrt. – Csongrad · **83** · 🆕
-- [Projekt koordinátor](https://haszno.com/hu/allasok/kulso/841282) – Agigent Zrt. – Budapest · **78** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -62,7 +61,7 @@ Haszno Score: **66**/100
 
 Haszno Score: **78**/100
 
-- [Projekt koordinátor](https://haszno.com/hu/allasok/kulso/841282) – Budapest · **78** · 🆕
+- [Projekt koordinátor](https://haszno.com/hu/allasok/kulso/841282) – Budapest · **78**
 
 ## Aktiv Magyarország Nonprofit Kft. (1)
 
@@ -1180,12 +1179,6 @@ Haszno Score: **73**/100
 
 - [Műhelyirányító / Szervizkoordinátor](https://haszno.com/hu/allasok/kulso/740990) – Biatorbágy · **73**
 
-## Lidl Magyarország (1)
-
-Haszno Score: **70**/100
-
-- [Culture &amp; Engagement vezető](https://haszno.com/hu/allasok/kulso/639758) – Budapest · **70**
-
 ## Lpp Hungary Kft. (5)
 
 Haszno Score: **77**/100
@@ -2293,14 +2286,13 @@ Haszno Score: **66**/100
 
 - [Egészségbiztosítási tanácsadó](https://haszno.com/hu/allasok/kulso/261360) – Budapest · **66**
 
-## wherewework Jobs (4)
+## wherewework Jobs (3)
 
-Haszno Score: **75**/100
+Haszno Score: **77**/100
 
 - [ILS Szerviz műveleti vezető](https://haszno.com/hu/allasok/kulso/829253) – Zalaegerszeg · **84**
 - [Erste World tanácsadó - Budapest (HillSide irodaház)](https://haszno.com/hu/allasok/kulso/654116) – Budapest · **75**
 - [Product Management Team Leader](https://haszno.com/hu/allasok/kulso/639765) – Törökbálint · **73**
-- [Service Manager](https://haszno.com/hu/allasok/kulso/639757) – Törökbálint · **68**
 
 ## Wilhelm AG (1)
 

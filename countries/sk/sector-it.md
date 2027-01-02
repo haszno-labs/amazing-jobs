@@ -1659,7 +1659,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **68**/100
 
-- [Anaplan Developer/Analyst](https://haszno.com/hu/allasok/kulso/698643) – Nitra Region · **77**
+- [Anaplan Developer/Analyst](https://haszno.com/hu/allasok/kulso/698643) – Nitra Region · **75**
 - [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/608809) – Remote work · **64**
 - [SAP Developer (Abap, Java &amp; SAP Fiori)](https://haszno.com/hu/allasok/kulso/607508) – Remote work · **64**
 

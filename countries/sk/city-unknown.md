@@ -205,7 +205,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **76**/100
 
-- [Senior Event Marketer, Northern Europe](https://haszno.com/hu/allasok/kulso/830970) – Slovakia · **70** · 🆕
+- [Senior Event Marketer, Northern Europe](https://haszno.com/hu/allasok/kulso/830970) – Slovakia · **70**
 - [Senior DevOps Engineer](https://haszno.com/hu/allasok/kulso/790060) – Slovakia · remote · **80**
 - [Senior Data Engineer, Datacraft team](https://haszno.com/hu/allasok/kulso/737152) – Slovakia · remote · **78**
 
@@ -1362,9 +1362,9 @@ Haszno Score: **79**/100
 
 ## Thermo Fisher Scientific (1)
 
-Haszno Score: **74**/100
+Haszno Score: **69**/100
 
-- [FSP Principal Clinical Trial Coordinator](https://haszno.com/hu/allasok/kulso/778948) – Slovakia · **74**
+- [FSP Principal Clinical Trial Coordinator](https://haszno.com/hu/allasok/kulso/778948) – Slovakia · **69**
 
 ## THG Elektro s. r. o. (2)
 

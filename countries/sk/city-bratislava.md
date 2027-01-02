@@ -1,10 +1,10 @@
 # Bratislava · Slovakia – Szlovákia
 
-2,548 open jobs · 990 companies · Haszno Score 72/100 · 🆕 14 new in 24 h
+2,548 open jobs · 990 companies · Haszno Score 72/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
 - [Hľadáme skúseného ofsetového tlačiara (M/Ž)](https://haszno.com/hu/allasok/kulso/846561) – Bittner print s.r.o. – Bratislava · **84** · 🆕
 - [Pracovník infolinky pre ČSOB (M/Ž)](https://haszno.com/hu/allasok/kulso/843596) – ČSOB Finančná skupina – Bratislava · **78** · 🆕
@@ -13,13 +13,6 @@
 - [Advokát - Real Estate, M&amp;A &amp; Energy](https://haszno.com/hu/allasok/kulso/843593) – BDO, spol. s r. o. – Bratislava · **74** · 🆕
 - [Advokát - Finančné právo &amp; Banking](https://haszno.com/hu/allasok/kulso/843592) – BDO, spol. s r. o. – Bratislava · **74** · 🆕
 - [Process and Quality Manager with German](https://haszno.com/hu/allasok/kulso/843587) – Deutsche Telekom Services Europe Slovakia s.r.o. – Bratislava · **88** · 🆕
-- [ELT Consultant](https://haszno.com/hu/allasok/kulso/830973) – Macmillan Education – Bratislava · remote · **73** · 🆕
-- [Manager, Service Solutions Marketing](https://haszno.com/hu/allasok/kulso/830971) – Johnson Controls – Bratislava · **83** · 🆕
-- [Senior Specialist, Campaign Marketing, Service Solutions](https://haszno.com/hu/allasok/kulso/830969) – Johnson Controls – Bratislava · **85** · 🆕
-- [Growth Marketing Manager](https://haszno.com/hu/allasok/kulso/830968) – The Flex – Bratislava · **80** · 🆕
-- [Digital Marketing Manager](https://haszno.com/hu/allasok/kulso/830967) – The Flex – Bratislava · **80** · 🆕
-- [Marketing Manager - Combustible Products Portfolio](https://haszno.com/hu/allasok/kulso/830966) – Philip Morris International – Bratislava · **80** · 🆕
-- [Marketing Specialist - Combustible Products Portfolio](https://haszno.com/hu/allasok/kulso/830965) – Philip Morris International – Bratislava · **80** · 🆕
 
 ## 1 Click, s. r. o. (1)
 
@@ -1786,9 +1779,9 @@ Haszno Score: **80**/100
 
 ## DHL Express (2)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Customs Clearance Production Agent](https://haszno.com/hu/allasok/kulso/778954) – Bratislava · **76**
+- [Customs Clearance Production Agent](https://haszno.com/hu/allasok/kulso/778954) – Bratislava · **71**
 - [Customer Service Advisor (Male/Female)](https://haszno.com/hu/allasok/kulso/625542) – Bratislava · **74**
 
 ## DHL Group (7)
@@ -3201,8 +3194,8 @@ Haszno Score: **65**/100
 
 Haszno Score: **84**/100
 
-- [Manager, Service Solutions Marketing](https://haszno.com/hu/allasok/kulso/830971) – Bratislava · **83** · 🆕
-- [Senior Specialist, Campaign Marketing, Service Solutions](https://haszno.com/hu/allasok/kulso/830969) – Bratislava · **85** · 🆕
+- [Manager, Service Solutions Marketing](https://haszno.com/hu/allasok/kulso/830971) – Bratislava · **83**
+- [Senior Specialist, Campaign Marketing, Service Solutions](https://haszno.com/hu/allasok/kulso/830969) – Bratislava · **85**
 - [Accounting &amp; Finance Rotational I](https://haszno.com/hu/allasok/kulso/795752) – Bratislava · **83**
 
 ## JUDr. Dominika Doušek, notár (1)
@@ -3791,7 +3784,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **73**/100
 
-- [ELT Consultant](https://haszno.com/hu/allasok/kulso/830973) – Bratislava · remote · **73** · 🆕
+- [ELT Consultant](https://haszno.com/hu/allasok/kulso/830973) – Bratislava · remote · **73**
 
 ## madarasdental s. r. o. (1)
 
@@ -5004,8 +4997,8 @@ Haszno Score: **76**/100
 
 Haszno Score: **80**/100
 
-- [Marketing Manager - Combustible Products Portfolio](https://haszno.com/hu/allasok/kulso/830966) – Bratislava · **80** · 🆕
-- [Marketing Specialist - Combustible Products Portfolio](https://haszno.com/hu/allasok/kulso/830965) – Bratislava · **80** · 🆕
+- [Marketing Manager - Combustible Products Portfolio](https://haszno.com/hu/allasok/kulso/830966) – Bratislava · **80**
+- [Marketing Specialist - Combustible Products Portfolio](https://haszno.com/hu/allasok/kulso/830965) – Bratislava · **80**
 
 ## Philip Morris Slovakia s.r.o. (2)
 
@@ -6517,9 +6510,9 @@ Haszno Score: **59**/100
 
 ## Synpulse (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Finance Controller - Internal controller and regional business support (80-100%)](https://haszno.com/hu/allasok/kulso/698642) – Bratislava · remote · **72**
+- [Finance Controller - Internal controller and regional business support (80-100%)](https://haszno.com/hu/allasok/kulso/698642) – Bratislava · remote · **70**
 
 ## Synpulse Slovakia s.r.o. (3)
 
@@ -6789,8 +6782,8 @@ Haszno Score: **74**/100
 
 Haszno Score: **80**/100
 
-- [Growth Marketing Manager](https://haszno.com/hu/allasok/kulso/830968) – Bratislava · **80** · 🆕
-- [Digital Marketing Manager](https://haszno.com/hu/allasok/kulso/830967) – Bratislava · **80** · 🆕
+- [Growth Marketing Manager](https://haszno.com/hu/allasok/kulso/830968) – Bratislava · **80**
+- [Digital Marketing Manager](https://haszno.com/hu/allasok/kulso/830967) – Bratislava · **80**
 
 ## The Holsters Company, s.r.o. (1)
 
@@ -6945,9 +6938,9 @@ Haszno Score: **80**/100
 
 ## Unilabs Slovensko, s. r. o. (8)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
-- [Administratívny pracovník / Administratívna pracovníčka do laboratória](https://haszno.com/hu/allasok/kulso/778949) – Bratislava · **74**
+- [Administratívny pracovník / Administratívna pracovníčka do laboratória](https://haszno.com/hu/allasok/kulso/778949) – Bratislava · **69**
 - [Zdravotnícky laborant/ka - laboratórium patologickej anatómie BA](https://haszno.com/hu/allasok/kulso/758086) – Bratislava · **76**
 - [Administratívny pracovník / Administratívna pracovníčka do laboratória](https://haszno.com/hu/allasok/kulso/758085) – Bratislava · **78**
 - [Zdravotnícky laborant/ka - Centrálne laboratórium BA (hemat.,biochémia, mikrobiológia)](https://haszno.com/hu/allasok/kulso/758083) – Bratislava-Dúbravka 1187/, Bratislava · **78**

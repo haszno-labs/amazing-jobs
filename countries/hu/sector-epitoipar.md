@@ -1,6 +1,6 @@
 # Construction – Építőipar · Hungary – Magyarország
 
-302 open jobs · 207 companies · Haszno Score 77/100 · 🆕 13 new in 24 h
+301 open jobs · 207 companies · Haszno Score 77/100 · 🆕 13 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -498,9 +498,9 @@ Haszno Score: **68**/100
 
 ## Harom Piller Kft. (1)
 
-Haszno Score: **62**/100
+Haszno Score: **58**/100
 
-- [Épületgépész szerelő](https://haszno.com/hu/allasok/kulso/261223) – Hungary · **62**
+- [Épületgépész szerelő](https://haszno.com/hu/allasok/kulso/261223) – Hungary · **58**
 
 ## Haz Gep Kft. (1)
 
@@ -1348,11 +1348,10 @@ Haszno Score: **88**/100
 - [Mechnanikus karbantartó (WHC014178)](https://haszno.com/hu/allasok/kulso/814973) – Komárom · **88**
 - [Villanyszerelő! (WHC014250)](https://haszno.com/hu/allasok/kulso/812113) – Szeged · **83**
 
-## wherewework Jobs (4)
+## wherewework Jobs (3)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
 - [Villamos célgépépítő technikus /McP - kéziszerszám gyár/](https://haszno.com/hu/allasok/kulso/829261) – Miskolc · **84**
 - [Villamos karbantartó technikus / McP - kéziszerszám gyár/](https://haszno.com/hu/allasok/kulso/660399) – Miskolc · **77**
 - [Villamos karbantartó technikus (eBike területre) / McP - kéziszerszám gyár/](https://haszno.com/hu/allasok/kulso/660397) – Miskolc · **77**
-- [Villamos karbantartó mérnök /McP kéziszerszámgyár/](https://haszno.com/hu/allasok/kulso/639764) – Miskolc · **70**

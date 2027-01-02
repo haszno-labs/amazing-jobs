@@ -4021,9 +4021,9 @@ Haszno Score: **59**/100
 
 ## Synpulse (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Finance Controller - Internal controller and regional business support (80-100%)](https://haszno.com/hu/allasok/kulso/698642) – Bratislava · remote · **72**
+- [Finance Controller - Internal controller and regional business support (80-100%)](https://haszno.com/hu/allasok/kulso/698642) – Bratislava · remote · **70**
 
 ## Synpulse Slovakia s.r.o. (3)
 
@@ -4884,8 +4884,8 @@ Haszno Score: **69**/100
 
 Haszno Score: **80**/100
 
-- [Growth Marketing Manager](https://haszno.com/hu/allasok/kulso/830968) – Bratislava · **80** · 🆕
-- [Digital Marketing Manager](https://haszno.com/hu/allasok/kulso/830967) – Bratislava · **80** · 🆕
+- [Growth Marketing Manager](https://haszno.com/hu/allasok/kulso/830968) – Bratislava · **80**
+- [Digital Marketing Manager](https://haszno.com/hu/allasok/kulso/830967) – Bratislava · **80**
 
 ## The Holsters Company, s.r.o. (1)
 
@@ -4914,9 +4914,9 @@ Haszno Score: **79**/100
 
 ## Thermo Fisher Scientific (1)
 
-Haszno Score: **74**/100
+Haszno Score: **69**/100
 
-- [FSP Principal Clinical Trial Coordinator](https://haszno.com/hu/allasok/kulso/778948) – Slovakia · **74**
+- [FSP Principal Clinical Trial Coordinator](https://haszno.com/hu/allasok/kulso/778948) – Slovakia · **69**
 
 ## TheRooms.eu s.r.o. (1)
 
@@ -5818,11 +5818,11 @@ Haszno Score: **65**/100
 
 ## Unilabs Slovensko, s. r. o. (14)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Zdravotnícky laborant/ka - CL Stropkov mikrobiológia, hematológia, serológia](https://haszno.com/hu/allasok/kulso/832682) – Stropkov · **76**
 - [Zdravotnícky laborant/ka - Centrálne laboratórium BA (hemat.,biochémia, mikrobiológia)](https://haszno.com/hu/allasok/kulso/795748) – Dúbravka · **72**
-- [Administratívny pracovník / Administratívna pracovníčka do laboratória](https://haszno.com/hu/allasok/kulso/778949) – Bratislava · **74**
+- [Administratívny pracovník / Administratívna pracovníčka do laboratória](https://haszno.com/hu/allasok/kulso/778949) – Bratislava · **69**
 - [Zdravotnícky laborant/ka - laboratórium patologickej anatómie BA](https://haszno.com/hu/allasok/kulso/758086) – Bratislava · **76**
 - [Administratívny pracovník / Administratívna pracovníčka do laboratória](https://haszno.com/hu/allasok/kulso/758085) – Bratislava · **78**
 - [Zdravotnícky laborant / ka - nemoc.prevádzka - Lab. klinickej biochémie Partizánske](https://haszno.com/hu/allasok/kulso/758084) – Partizánske · **78**
@@ -5887,7 +5887,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **71**/100
 
-- [Value Proposition Designer](https://haszno.com/hu/allasok/kulso/830972) – Petržalka · **74** · 🆕
+- [Value Proposition Designer](https://haszno.com/hu/allasok/kulso/830972) – Petržalka · **74**
 - [Klientský poradca junior (m/ž) - Bratislava](https://haszno.com/hu/allasok/kulso/673618) – Petržalka · **71**
 - [Klientský poradca (m/ž) - Piešťany](https://haszno.com/hu/allasok/kulso/673617) – Piešťany · **67**
 
@@ -5897,9 +5897,9 @@ Haszno Score: **66**/100
 
 - [Referent/ka administratívy s nemeckým jazykom na úrovni C1 v Prešove](https://haszno.com/hu/allasok/kulso/792447) – Prešov · **78**
 - [Lead Developer - Agentic AI Platform](https://haszno.com/hu/allasok/kulso/789095) – Nitra Region · **84**
-- [Referent/ka administratívy s nemeckým jazykom na úrovni C1](https://haszno.com/hu/allasok/kulso/778950) – Nitra · **78**
+- [Referent/ka administratívy s nemeckým jazykom na úrovni C1](https://haszno.com/hu/allasok/kulso/778950) – Nitra · **73**
 - [UGS-IT Business Development Manager](https://haszno.com/hu/allasok/kulso/748564) – Nitra Region · **77**
-- [Anaplan Developer/Analyst](https://haszno.com/hu/allasok/kulso/698643) – Nitra Region · **77**
+- [Anaplan Developer/Analyst](https://haszno.com/hu/allasok/kulso/698643) – Nitra Region · **75**
 - [Anaplan Model Builder – Finance \| 4 days home office \| 13th salary \| International team in Vienna](https://haszno.com/hu/allasok/kulso/640300) – Bratislava · **80**
 - [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/608809) – Remote work · **64**
 - [SAP Developer (Abap, Java &amp; SAP Fiori)](https://haszno.com/hu/allasok/kulso/607508) – Remote work · **64**

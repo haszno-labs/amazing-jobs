@@ -1,6 +1,6 @@
 # IT · Hungary – Magyarország
 
-371 open jobs · 229 companies · Haszno Score 77/100 · 🆕 5 new in 24 h
+370 open jobs · 229 companies · Haszno Score 77/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1457,12 +1457,11 @@ Haszno Score: **77**/100
 
 - [Rendszermérnök Csoportvezető](https://haszno.com/hu/allasok/kulso/625015) – Budapest IX. kerület · remote · **77**
 
-## wherewework Jobs (2)
+## wherewework Jobs (1)
 
-Haszno Score: **76**/100
+Haszno Score: **82**/100
 
 - [Manufacturing IT &amp; MES Engineer](https://haszno.com/hu/allasok/kulso/807182) – Maklár · remote · **82**
-- [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/639766) – Törökbálint · **70**
 
 ## Wise (5)
 

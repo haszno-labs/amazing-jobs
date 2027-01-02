@@ -213,9 +213,9 @@ Haszno Score: **73**/100
 
 ## Igepa Nederland B.V. (1)
 
-Haszno Score: **64**/100
+Haszno Score: **59**/100
 
-- [AI Engineer (Automation &amp; Integration)](https://haszno.com/hu/allasok/kulso/640331) – Tiel, Gelderland, Netherlands · **64**
+- [AI Engineer (Automation &amp; Integration)](https://haszno.com/hu/allasok/kulso/640331) – Tiel, Gelderland, Netherlands · **59**
 
 ## IMI (1)
 

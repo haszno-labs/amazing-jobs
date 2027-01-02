@@ -1244,9 +1244,9 @@ Haszno Score: **69**/100
 
 ## UNIQA Group Services (5)
 
-Haszno Score: **64**/100
+Haszno Score: **63**/100
 
-- [Referent/ka administratívy s nemeckým jazykom na úrovni C1](https://haszno.com/hu/allasok/kulso/778950) – Nitra · **78**
+- [Referent/ka administratívy s nemeckým jazykom na úrovni C1](https://haszno.com/hu/allasok/kulso/778950) – Nitra · **73**
 - [Referent/ka administratívy s nemeckým jazykom na úrovni C1](https://haszno.com/hu/allasok/kulso/576425) – Nitra · **61**
 - [Operational Process Support](https://haszno.com/hu/allasok/kulso/562250) – Nitra · **61**
 - [Medical Spezialist mit Deutschkenntnissen (m/w/d)](https://haszno.com/hu/allasok/kulso/557769) – Nitra · **61**

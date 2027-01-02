@@ -405,9 +405,9 @@ Haszno Score: **73**/100
 
 ## Pipelife Hungaria Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **66**/100
 
-- [Irodavezető](https://haszno.com/hu/allasok/kulso/261346) – Debrecen · **70**
+- [Irodavezető](https://haszno.com/hu/allasok/kulso/261346) – Debrecen · **66**
 
 ## Postaflotta Kft. (2)
 

@@ -6252,9 +6252,9 @@ Haszno Score: **78**/100
 
 ## Motus (1)
 
-Haszno Score: **68**/100
+Haszno Score: **63**/100
 
-- [AI &amp; Automation Engineer, Revenue Operations](https://haszno.com/hu/allasok/kulso/640337) – Chicago, IL · **68**
+- [AI &amp; Automation Engineer, Revenue Operations](https://haszno.com/hu/allasok/kulso/640337) – Chicago, IL · **63**
 
 ## Mounier Farms LLC (1)
 

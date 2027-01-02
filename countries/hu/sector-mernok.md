@@ -177,12 +177,12 @@ Haszno Score: **70**/100
 
 ## Cloud Network Technology Kft. (4)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
 - [Rendszer technikus](https://haszno.com/hu/allasok/kulso/794345) – Komárom · **85**
 - [Teszt mérnök](https://haszno.com/hu/allasok/kulso/794344) – Komárom · **85**
 - [ESD technikus](https://haszno.com/hu/allasok/kulso/392354) – Komárom · **80**
-- [Hardware Designer (Hardvertervező mérnök)](https://haszno.com/hu/allasok/kulso/261329) – Komárom · **75**
+- [Hardware Designer (Hardvertervező mérnök)](https://haszno.com/hu/allasok/kulso/261329) – Komárom · **71**
 
 ## Comfidence Kft. (1)
 

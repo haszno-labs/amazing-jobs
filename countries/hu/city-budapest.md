@@ -1,10 +1,10 @@
 # Budapest · Hungary – Magyarország
 
-1,701 open jobs · 708 companies · Haszno Score 78/100 · 🆕 29 new in 24 h
+1,698 open jobs · 706 companies · Haszno Score 78/100 · 🆕 27 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (29)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (27)
 
 - [HoReCa Értékesítési Képviselő - Budapest](https://haszno.com/hu/allasok/kulso/841231) – Culligan Hungary Kft. – Budapest · **83** · 🆕
 - [Risk Engineer](https://haszno.com/hu/allasok/kulso/841188) – Uniqa Biztosito Zartkoruen Mukodo Reszvenytarsasag – Budapest · **83** · 🆕
@@ -33,8 +33,6 @@
 - [Éttermi munkatárs - Corvin Pláza](https://haszno.com/hu/allasok/kulso/841379) – Kfc – Budapest · **77** · 🆕
 - [Pénzügyi és üzleti kontroller](https://haszno.com/hu/allasok/kulso/841347) – Img Solution Zrt. – Budapest · **78** · 🆕
 - [Informatikai szolgáltatás fejlesztés vezető](https://haszno.com/hu/allasok/kulso/841280) – Mav Zrt. – Budapest · **78** · 🆕
-- [Projekt koordinátor](https://haszno.com/hu/allasok/kulso/841282) – Agigent Zrt. – Budapest · **78** · 🆕
-- [German-Speaking Customer Logistics Specialist](https://haszno.com/hu/allasok/kulso/841359) – Transcosmos Kft. – Budapest · **83** · 🆕
 
 ## 4flow (1)
 
@@ -200,7 +198,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **78**/100
 
-- [Projekt koordinátor](https://haszno.com/hu/allasok/kulso/841282) – Budapest · **78** · 🆕
+- [Projekt koordinátor](https://haszno.com/hu/allasok/kulso/841282) – Budapest · **78**
 
 ## Agroinform Media Kft. (1)
 
@@ -1762,9 +1760,9 @@ Haszno Score: **78**/100
 
 ## Foot Locker Hungary Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **66**/100
 
-- [Bolti eladó](https://haszno.com/hu/allasok/kulso/268360) – Budapest · **70**
+- [Bolti eladó](https://haszno.com/hu/allasok/kulso/268360) – Budapest · **66**
 
 ## Ford Magyarország (1)
 
@@ -1870,12 +1868,6 @@ Haszno Score: **81**/100
 Haszno Score: **80**/100
 
 - [Pénzügyi és Számviteli koordinátor](https://haszno.com/hu/allasok/kulso/654659) – Budapest · **80**
-
-## Fővárosi Önkormányzat Vázsonyi Vilmos Idősek Otthona (1)
-
-Haszno Score: **75**/100
-
-- [Szakápoló](https://haszno.com/hu/allasok/kulso/622146) – Budapest · **75**
 
 ## Fressnapf Deutschland (3)
 
@@ -2800,13 +2792,6 @@ Haszno Score: **77**/100
 
 - [Bolti dolgozó - Budapest XVII. Pesti út 2. (8,7,6,5,4 órás munkaidő)](https://haszno.com/hu/allasok/kulso/644058) – Budapest · **77**
 - [Bolti dolgozó- Budapest XVII.ker, Pesti út 237/H (8,6,5,4 órás munkaidő)](https://haszno.com/hu/allasok/kulso/644057) – Budapest · **77**
-
-## Lidl Magyarország (2)
-
-Haszno Score: **69**/100
-
-- [Head of HR Services](https://haszno.com/hu/allasok/kulso/639760) – Budapest · **68**
-- [Culture &amp; Engagement vezető](https://haszno.com/hu/allasok/kulso/639758) – Budapest · **70**
 
 ## Liszt Ferenc Zeneművészeti Egyetem (2)
 
@@ -4817,7 +4802,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **78**/100
 
-- [German-Speaking Customer Logistics Specialist](https://haszno.com/hu/allasok/kulso/841359) – Budapest · **83** · 🆕
+- [German-Speaking Customer Logistics Specialist](https://haszno.com/hu/allasok/kulso/841359) – Budapest · **83**
 - [German-speaking Customer Service &amp; Technical Support](https://haszno.com/hu/allasok/kulso/484032) – Budapest · **73**
 
 ## Trendo Corner Kft. (1)

@@ -1,19 +1,14 @@
 # Logistics – Logisztika · Hungary – Magyarország
 
-378 open jobs · 237 companies · Haszno Score 78/100 · 🆕 8 new in 24 h
+378 open jobs · 237 companies · Haszno Score 78/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Autóbuszvezető](https://haszno.com/hu/allasok/kulso/841203) – Cser Roland Szallitasi Kereskedelmi és Szolgáltató Kft. – Hungary · **70** · 🆕
 - [Targoncavezető](https://haszno.com/hu/allasok/kulso/844969) – Humán Centrum Kft. – Miskolc · **82** · 🆕
 - [Vasúti járművezető (Skanzenvasút)](https://haszno.com/hu/allasok/kulso/832586) – Szabadteri Neprajzi Muzeum – Szentendre · **73** · 🆕
-- [Vevői diszponens supervisor](https://haszno.com/hu/allasok/kulso/832547) – Adecco Kft. – Turkeve · **85** · 🆕
-- [Szállítási koordinátor](https://haszno.com/hu/allasok/kulso/841206) – Havi Logistics Kft. – Hungary · **78** · 🆕
-- [Operatív beszerző](https://haszno.com/hu/allasok/kulso/841207) – Cabtec Kft. – Kecskemét · **83** · 🆕
-- [German-Speaking Customer Logistics Specialist](https://haszno.com/hu/allasok/kulso/841359) – Transcosmos Kft. – Budapest · **83** · 🆕
-- [Raktári adminisztrátor](https://haszno.com/hu/allasok/kulso/841181) – Duvenbeck Immo Kft. – Kecskemét · **86** · 🆕
 
 ## A.P. Moller - Maersk (2)
 
@@ -56,7 +51,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **85**/100
 
-- [Vevői diszponens supervisor](https://haszno.com/hu/allasok/kulso/832547) – Turkeve · **85** · 🆕
+- [Vevői diszponens supervisor](https://haszno.com/hu/allasok/kulso/832547) – Turkeve · **85**
 - [Áruátvevő-árukiadó targoncavezető](https://haszno.com/hu/allasok/kulso/813791) – Tiszaújváros · **85**
 
 ## Airbus Helicopters Magyarország Korlátolt Felelősségű Társaság (1)
@@ -228,7 +223,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **80**/100
 
-- [Operatív beszerző](https://haszno.com/hu/allasok/kulso/841207) – Kecskemét · **83** · 🆕
+- [Operatív beszerző](https://haszno.com/hu/allasok/kulso/841207) – Kecskemét · **83**
 - [Raktáros](https://haszno.com/hu/allasok/kulso/687653) – Kecskemét · **76**
 
 ## Cafe Co Kft. (1)
@@ -394,7 +389,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **86**/100
 
-- [Raktári adminisztrátor](https://haszno.com/hu/allasok/kulso/841181) – Kecskemét · **86** · 🆕
+- [Raktári adminisztrátor](https://haszno.com/hu/allasok/kulso/841181) – Kecskemét · **86**
 
 ## Eatrend Kft. (1)
 
@@ -617,7 +612,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **71**/100
 
-- [Szállítási koordinátor](https://haszno.com/hu/allasok/kulso/841206) – Hungary · **78** · 🆕
+- [Szállítási koordinátor](https://haszno.com/hu/allasok/kulso/841206) – Hungary · **78**
 - [Gépkocsivezető](https://haszno.com/hu/allasok/kulso/218883) – Hungary · **64**
 
 ## Hgl Group Hungary Kft. (1)
@@ -1391,7 +1386,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **83**/100
 
-- [German-Speaking Customer Logistics Specialist](https://haszno.com/hu/allasok/kulso/841359) – Budapest · **83** · 🆕
+- [German-Speaking Customer Logistics Specialist](https://haszno.com/hu/allasok/kulso/841359) – Budapest · **83**
 
 ## Trenkwalder (4)
 

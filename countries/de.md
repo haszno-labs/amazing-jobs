@@ -1,10 +1,10 @@
 # Germany – Németország
 
-2,166 open jobs · 761 companies · Haszno Score 75/100 · 🆕 112 new in 24 h
+2,165 open jobs · 760 companies · Haszno Score 75/100 · 🆕 110 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (112)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (110)
 
 - [Principal Product Manager - AI/ML](https://haszno.com/hu/allasok/kulso/845524) – ClickHouse – Germany · **78** · 🆕
 - [Customer Success Specialist - B2C (m/w/d)](https://haszno.com/hu/allasok/kulso/845528) – Stackfuel – Berlin · **78** · 🆕
@@ -46,7 +46,7 @@
 - [Business Development Representative](https://haszno.com/hu/allasok/kulso/840269) – Dandy – Germany - Berlin · **82** · 🆕
 - [Software Developer .Net, Cloud and AI (m/w/d)](https://haszno.com/hu/allasok/kulso/843730) – Dräger – Germania · **76** · 🆕
 - [Einrichter (m/w/d) im Bereich Medizinische Beatmungsfilter](https://haszno.com/hu/allasok/kulso/843731) – Dräger – Germania · **76** · 🆕
-- … 72 more, marked 🆕 in the company list (all parts)
+- … 70 more, marked 🆕 in the company list (all parts)
 
 ## 0G (1)
 
@@ -545,9 +545,9 @@ Haszno Score: **88**/100
 
 ## Arsipa GmbH (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [(Senior) M&amp;A Associate (w/m/d)](https://haszno.com/hu/allasok/kulso/707191) – Homeoffice, Remote · **72**
+- [(Senior) M&amp;A Associate (w/m/d)](https://haszno.com/hu/allasok/kulso/707191) – Homeoffice, Remote · **70**
 
 ## Artemis (3)
 
@@ -2746,7 +2746,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **72**/100
 
-- [Forward Deployed Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/831544) – Hamburg · **78** · 🆕
+- [Forward Deployed Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/831544) – Hamburg · **78**
 - [CMM Programmer (m/w/d)](https://haszno.com/hu/allasok/kulso/738181) – Hamburg · **73**
 - [CMM-Programmierer (m/w/d)](https://haszno.com/hu/allasok/kulso/738180) – Hamburg · **71**
 - [CNC Machinist (m/w/d)](https://haszno.com/hu/allasok/kulso/738179) – Hamburg · **71**
@@ -3690,9 +3690,9 @@ Haszno Score: **73**/100
 
 ## nanacom Kommunikationskollektiv GmbH (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Executive Assistant &amp; Business Operations Manager (m/w/d)](https://haszno.com/hu/allasok/kulso/707193) – Munich · **72**
+- [Executive Assistant &amp; Business Operations Manager (m/w/d)](https://haszno.com/hu/allasok/kulso/707193) – Munich · **70**
 
 ## Naturschule Deutschland e.V. (1)
 
@@ -3783,9 +3783,9 @@ Haszno Score: **78**/100
 
 ## Netfonds AG (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Automation Engineer - Cloud &amp; AI (w/m/d)](https://haszno.com/hu/allasok/kulso/625550) – Hamburg, Germany · **76**
+- [Automation Engineer - Cloud &amp; AI (w/m/d)](https://haszno.com/hu/allasok/kulso/625550) – Hamburg, Germany · **71**
 
 ## Netlight (2)
 
@@ -4653,12 +4653,6 @@ Haszno Score: **70**/100
 Haszno Score: **73**/100
 
 - [Senior Solution Architect (German speaking)](https://haszno.com/hu/allasok/kulso/742747) – Remote in Germany · **73**
-
-## Santana Consulting GmbH (1)
-
-Haszno Score: **78**/100
-
-- [Senior Frontend Developer (Webflow &amp; Framer) (m/w/d)](https://haszno.com/hu/allasok/kulso/763027) – Germany · **78**
 
 ## SAP Fioneer (1)
 
@@ -5590,7 +5584,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **71**/100
 
-- [AI Automation Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/830993) – Darmstadt, Hesse, Germany · **71** · 🆕
+- [AI Automation Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/830993) – Darmstadt, Hesse, Germany · **71**
 
 ## Veeam Software (1)
 

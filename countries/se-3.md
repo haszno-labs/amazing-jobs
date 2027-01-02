@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-8,565 open jobs · 2,198 companies · Haszno Score 76/100 · 🆕 130 new in 24 h
+8,565 open jobs · 2,198 companies · Haszno Score 76/100 · 🆕 125 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1279,7 +1279,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **71**/100
 
-- [Förvaltare med inriktning mot lokaler och avtal](https://haszno.com/hu/allasok/kulso/831020) – Skellefteå · **76** · 🆕
+- [Förvaltare med inriktning mot lokaler och avtal](https://haszno.com/hu/allasok/kulso/831020) – Skellefteå · **76**
 - [Arbetsterapeut till rehabenheten](https://haszno.com/hu/allasok/kulso/747947) – Skellefteå · **71**
 - [Sommarjobb, enhetschefer vård och omsorg](https://haszno.com/hu/allasok/kulso/701685) – Skellefteå · **66**
 - [Sommarjobb för sjuksköterskestudenter och erfarna undersköterskor](https://haszno.com/hu/allasok/kulso/701461) – Skellefteå · **71**
@@ -5272,7 +5272,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **77**/100
 
-- [Blomsterleverantör i Haninge/Stockholm!](https://haszno.com/hu/allasok/kulso/831022) – Haninge · **77** · 🆕
+- [Blomsterleverantör i Haninge/Stockholm!](https://haszno.com/hu/allasok/kulso/831022) – Haninge · **77**
 
 ## WiLLY\:S AB (41)
 

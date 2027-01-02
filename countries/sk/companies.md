@@ -3411,7 +3411,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **76**/100
 
-- [Senior Event Marketer, Northern Europe](https://haszno.com/hu/allasok/kulso/830970) – Slovakia · **70** · 🆕
+- [Senior Event Marketer, Northern Europe](https://haszno.com/hu/allasok/kulso/830970) – Slovakia · **70**
 - [Senior DevOps Engineer](https://haszno.com/hu/allasok/kulso/790060) – Slovakia · remote · **80**
 - [Senior Data Engineer, Datacraft team](https://haszno.com/hu/allasok/kulso/737152) – Slovakia · remote · **78**
 
@@ -6214,9 +6214,9 @@ Haszno Score: **70**/100
 
 ## DHL Express (2)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Customs Clearance Production Agent](https://haszno.com/hu/allasok/kulso/778954) – Bratislava · **76**
+- [Customs Clearance Production Agent](https://haszno.com/hu/allasok/kulso/778954) – Bratislava · **71**
 - [Customer Service Advisor (Male/Female)](https://haszno.com/hu/allasok/kulso/625542) – Bratislava · **74**
 
 ## DHL Group (15)

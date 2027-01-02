@@ -2527,9 +2527,9 @@ Haszno Score: **73**/100
 
 ## Enumerate (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [SDR](https://haszno.com/hu/allasok/kulso/737492) – United States · remote · **70**
+- [SDR](https://haszno.com/hu/allasok/kulso/737492) – United States · remote · **68**
 
 ## Enveda (1)
 
@@ -9584,9 +9584,9 @@ Haszno Score: **70**/100
 
 ## Hyperion Materials &amp; Technologies (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Territory Sales Associate (Dublin, OH, US, 43017)](https://haszno.com/hu/allasok/kulso/707588) – United States · **65**
+- [Territory Sales Associate (Dublin, OH, US, 43017)](https://haszno.com/hu/allasok/kulso/707588) – United States · **63**
 
 ## Hyve Solutions (1)
 

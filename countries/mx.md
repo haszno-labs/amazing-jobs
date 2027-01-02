@@ -313,10 +313,10 @@ Haszno Score: **65**/100
 
 ## IT SCOUT (2)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
 - [VIP Customer Support Specialist - Spanish and English](https://haszno.com/hu/allasok/kulso/738445) – Mexico · **68**
-- [HR Manager](https://haszno.com/hu/allasok/kulso/707586) – Mexico · **68**
+- [HR Manager](https://haszno.com/hu/allasok/kulso/707586) – Mexico · **66**
 
 ## Ituran (1)
 

@@ -1,10 +1,10 @@
 # Student and casual work – Diákmunka, alkalmi munka · Hungary – Magyarország
 
-620 open jobs · 136 companies · Haszno Score 79/100 · 🆕 8 new in 24 h
+619 open jobs · 135 companies · Haszno Score 79/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
 - [Gépészmérnök gyakornok (WHC02803)](https://haszno.com/hu/allasok/kulso/846549) – WHC Diák Iskolaszövetkezet – Győr · **86** · 🆕
 - [Megtaláljuk a számodra megfelelő GYŐRI diákmunkát (WHC02275)](https://haszno.com/hu/allasok/kulso/845935) – WHC Diák Iskolaszövetkezet – Győr · **82** · 🆕
@@ -13,7 +13,6 @@
 - [HR gyakornok](https://haszno.com/hu/allasok/kulso/841260) – Furge Diak Iskolaszövetkezet – Budapest · **85** · 🆕
 - [Belső kommunikációs gyakornok](https://haszno.com/hu/allasok/kulso/841304) – Furge Diak Iskolaszövetkezet – Budapest · **85** · 🆕
 - [Sales Excellence Intern - Italian Speaker - diákmunka](https://haszno.com/hu/allasok/kulso/841348) – Mind-Diák Iskolaszövetkezet – Hungary · **77** · 🆕
-- [HR gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/841263) – Mind-Diák Iskolaszövetkezet – Hungary · **77** · 🆕
 
 ## Abai Fórum Étterem (1)
 
@@ -73,14 +72,14 @@ Haszno Score: **72**/100
 
 ## Bardi Auto (7)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Kirendeltség vezető](https://haszno.com/hu/allasok/kulso/811493) – Miskolc · **82**
 - [Kiszállító](https://haszno.com/hu/allasok/kulso/779481) – Cegléd · **84**
 - [Kiszállító](https://haszno.com/hu/allasok/kulso/640304) – Győr · **77**
 - [Külkereskedelmi adminisztrátor](https://haszno.com/hu/allasok/kulso/609026) – Budapest · **77**
 - [Területi képviselő](https://haszno.com/hu/allasok/kulso/585799) – Tatabánya · **75**
-- [Területi képviselő](https://haszno.com/hu/allasok/kulso/585206) – Győr · **75**
+- [Területi képviselő](https://haszno.com/hu/allasok/kulso/585206) – Győr · **70**
 - [Kiszállító](https://haszno.com/hu/allasok/kulso/585203) – Mátészalka · **77**
 
 ## Békés Megyei Központi Kórház (1)
@@ -320,12 +319,6 @@ Haszno Score: **72**/100
 Haszno Score: **72**/100
 
 - [Klub vezető(terápiás munkatárs)-Idősek nappali ellátása](https://haszno.com/hu/allasok/kulso/575282) – Budapest · **72**
-
-## Fővárosi Önkormányzat Vázsonyi Vilmos Idősek Otthona (1)
-
-Haszno Score: **75**/100
-
-- [Szakápoló](https://haszno.com/hu/allasok/kulso/622146) – Budapest · **75**
 
 ## Furge Diak Iskolaszövetkezet (11)
 
@@ -693,7 +686,7 @@ Haszno Score: **80**/100
 - [Pártfogó toborzó](https://haszno.com/hu/allasok/kulso/843571) – Szeged · **84** · 🆕
 - [Sales Excellence Intern - Italian Speaker - diákmunka](https://haszno.com/hu/allasok/kulso/841348) – Hungary · **77** · 🆕
 - [HR gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/841271) – Miskolc · **85**
-- [HR gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/841263) – Hungary · **77** · 🆕
+- [HR gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/841263) – Hungary · **77**
 - [QA gyakornok - Termékellenőrzés - diákmunka](https://haszno.com/hu/allasok/kulso/841229) – Veresegyhaz · **85**
 - [QC labor támogató gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/841222) – Hungary · **77**
 - [EHS gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/823276) – Fuzesgyarmat · **85**

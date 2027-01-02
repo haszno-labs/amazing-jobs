@@ -2047,7 +2047,7 @@
 
 ## Turkeve (4)
 
-- [Vevői diszponens supervisor](https://haszno.com/hu/allasok/kulso/832547) – Adecco Kft. – Turkeve · **85** · 🆕
+- [Vevői diszponens supervisor](https://haszno.com/hu/allasok/kulso/832547) – Adecco Kft. – Turkeve · **85**
 - [Vevői diszponens supervisor](https://haszno.com/hu/allasok/kulso/832548) – Trenkwalder – Turkeve · **77**
 - [Projektmérnök](https://haszno.com/hu/allasok/kulso/832551) – Smr Hungary – Turkeve · **70**
 - [Projektmérnök](https://haszno.com/hu/allasok/kulso/641813) – Reed Magyarország Kft. – Turkeve · **76**
@@ -2074,7 +2074,7 @@
 
 ## Vacratot (1)
 
-- [Forgalmi szolgálattevő](https://haszno.com/hu/allasok/kulso/703619) – Mav Palyamukodtetesi Zrt. – Vacratot · **83**
+- [Forgalmi szolgálattevő](https://haszno.com/hu/allasok/kulso/703619) – Mav Palyamukodtetesi Zrt. – Vacratot · **81**
 
 ## Varmegye (1)
 
@@ -2095,7 +2095,7 @@
 
 ## Veroce (1)
 
-- [Forgalmi szolgálattevő](https://haszno.com/hu/allasok/kulso/703615) – Mav Palyamukodtetesi Zrt. – Veroce · **83**
+- [Forgalmi szolgálattevő](https://haszno.com/hu/allasok/kulso/703615) – Mav Palyamukodtetesi Zrt. – Veroce · **81**
 
 ## Versicherungen (2)
 

@@ -1,6 +1,6 @@
 # Finance – Pénzügy · Hungary – Magyarország
 
-364 open jobs · 220 companies · Haszno Score 77/100 · 🆕 6 new in 24 h
+363 open jobs · 220 companies · Haszno Score 77/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1449,13 +1449,12 @@ Haszno Score: **83**/100
 
 - [Payroll Specialist](https://haszno.com/hu/allasok/kulso/774549) – Budapest · **83**
 
-## wherewework Jobs (3)
+## wherewework Jobs (2)
 
-Haszno Score: **78**/100
+Haszno Score: **83**/100
 
 - [Bankfióki tanácsadó - Balassagyarmat](https://haszno.com/hu/allasok/kulso/829255) – Balassagyarmat · **82**
 - [Global Pricing Standardization](https://haszno.com/hu/allasok/kulso/816673) – Budapest · remote · **84**
-- [Internal Control Financial Reporting Lead](https://haszno.com/hu/allasok/kulso/639761) – Törökbálint · **68**
 
 ## Wise Payments Limited Magyarországi Fióktelepe (1)
 

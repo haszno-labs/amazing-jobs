@@ -3386,7 +3386,7 @@ Haszno Score: **73**/100
 - [Claims Adjuster - General Liability \| Jurisdiction\: All States \| Licensing\: Home](https://haszno.com/hu/allasok/kulso/827281) – United States · **77**
 - [Claims Examiner, Commercial Auto \| Bodily Injury \| Remote \| Litigation Required](https://haszno.com/hu/allasok/kulso/782958) – United States · **77**
 - [Client Services Director \| Captive](https://haszno.com/hu/allasok/kulso/782887) – United States · **77**
-- [IT Security Engineer III/AI App Tester](https://haszno.com/hu/allasok/kulso/707589) – United States · **72**
+- [IT Security Engineer III/AI App Tester](https://haszno.com/hu/allasok/kulso/707589) – United States · **70**
 - [Claims Examiner - Liability \| General and Product Liability \| Jurisdiction\: All](https://haszno.com/hu/allasok/kulso/684488) – United States · **70**
 - [General Liability Claims Examiner](https://haszno.com/hu/allasok/kulso/684422) – United States · **70**
 - [Claims Examiner WC \| Jurisdiction\: SE States\| Licensing\: Required](https://haszno.com/hu/allasok/kulso/666393) – United States · **70**
@@ -4766,10 +4766,10 @@ Haszno Score: **72**/100
 
 ## Sonatype (4)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Public Sector Marketing Manager](https://haszno.com/hu/allasok/kulso/790459) – United States · remote · **80**
-- [Senior Sales Operations Analyst](https://haszno.com/hu/allasok/kulso/737491) – United States · remote · **73**
+- [Senior Sales Operations Analyst](https://haszno.com/hu/allasok/kulso/737491) – United States · remote · **71**
 - [Associate Sales Engineer](https://haszno.com/hu/allasok/kulso/652077) – United States · remote · **73**
 - [Sales Engineer, Strategic/Key Accounts](https://haszno.com/hu/allasok/kulso/652073) – United States · remote · **73**
 
@@ -10801,8 +10801,8 @@ Haszno Score: **79**/100
 - [Nurse Practitioner (CA License)](https://haszno.com/hu/allasok/kulso/814751) – United States · remote · **82**
 - [Collaborating Physician](https://haszno.com/hu/allasok/kulso/814748) – United States · remote · **80**
 - [Clinical Outreach Specialist](https://haszno.com/hu/allasok/kulso/814746) – United States · remote · **82**
-- [Community Outreach Specialist (Evergreen)](https://haszno.com/hu/allasok/kulso/737488) – United States · remote · **77**
-- [Director, Enhanced Care Management](https://haszno.com/hu/allasok/kulso/737484) – United States · remote · **75**
+- [Community Outreach Specialist (Evergreen)](https://haszno.com/hu/allasok/kulso/737488) – United States · remote · **75**
+- [Director, Enhanced Care Management](https://haszno.com/hu/allasok/kulso/737484) – United States · remote · **73**
 - [Sr. Human Resources Business Partner](https://haszno.com/hu/allasok/kulso/656907) – United States · remote · **73**
 
 ## Vyne Dental (1)

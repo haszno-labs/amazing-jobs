@@ -72,9 +72,9 @@ Haszno Score: **76**/100
 
 ## Gast Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Szakács](https://haszno.com/hu/allasok/kulso/703673) – Veszprém · **73**
+- [Szakács](https://haszno.com/hu/allasok/kulso/703673) – Veszprém · **71**
 
 ## Humán Centrum Kft. (2)
 

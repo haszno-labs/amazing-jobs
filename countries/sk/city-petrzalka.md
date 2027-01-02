@@ -1,12 +1,8 @@
 # Petržalka · Slovakia – Szlovákia
 
-132 open jobs · 87 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
+132 open jobs · 87 companies · Haszno Score 72/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Value Proposition Designer](https://haszno.com/hu/allasok/kulso/830972) – UNIQA CZ – Petržalka · **74** · 🆕
 
 ## A-MED Slovakia s. r. o. (1)
 
@@ -534,7 +530,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **73**/100
 
-- [Value Proposition Designer](https://haszno.com/hu/allasok/kulso/830972) – Petržalka · **74** · 🆕
+- [Value Proposition Designer](https://haszno.com/hu/allasok/kulso/830972) – Petržalka · **74**
 - [Klientský poradca junior (m/ž) - Bratislava](https://haszno.com/hu/allasok/kulso/673618) – Petržalka · **71**
 
 ## Veolia Energia Slovensko, a. s. (2)

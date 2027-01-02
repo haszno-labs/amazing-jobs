@@ -771,9 +771,9 @@ Haszno Score: **76**/100
 
 ## Synpulse (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Finance Controller - Internal controller and regional business support (80-100%)](https://haszno.com/hu/allasok/kulso/698642) – Bratislava · remote · **72**
+- [Finance Controller - Internal controller and regional business support (80-100%)](https://haszno.com/hu/allasok/kulso/698642) – Bratislava · remote · **70**
 
 ## Synpulse Slovakia s.r.o. (1)
 

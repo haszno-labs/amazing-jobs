@@ -423,7 +423,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **73**/100
 
-- [ELT Consultant](https://haszno.com/hu/allasok/kulso/830973) – Bratislava · remote · **73** · 🆕
+- [ELT Consultant](https://haszno.com/hu/allasok/kulso/830973) – Bratislava · remote · **73**
 
 ## madarasdental s. r. o. (1)
 
@@ -5147,8 +5147,8 @@ Haszno Score: **76**/100
 
 Haszno Score: **80**/100
 
-- [Marketing Manager - Combustible Products Portfolio](https://haszno.com/hu/allasok/kulso/830966) – Bratislava · **80** · 🆕
-- [Marketing Specialist - Combustible Products Portfolio](https://haszno.com/hu/allasok/kulso/830965) – Bratislava · **80** · 🆕
+- [Marketing Manager - Combustible Products Portfolio](https://haszno.com/hu/allasok/kulso/830966) – Bratislava · **80**
+- [Marketing Specialist - Combustible Products Portfolio](https://haszno.com/hu/allasok/kulso/830965) – Bratislava · **80**
 
 ## Philip Morris Slovakia s.r.o. (3)
 

@@ -5116,8 +5116,8 @@ Haszno Score: **72**/100
 
 Haszno Score: **84**/100
 
-- [Manager, Service Solutions Marketing](https://haszno.com/hu/allasok/kulso/830971) – Bratislava · **83** · 🆕
-- [Senior Specialist, Campaign Marketing, Service Solutions](https://haszno.com/hu/allasok/kulso/830969) – Bratislava · **85** · 🆕
+- [Manager, Service Solutions Marketing](https://haszno.com/hu/allasok/kulso/830971) – Bratislava · **83**
+- [Senior Specialist, Campaign Marketing, Service Solutions](https://haszno.com/hu/allasok/kulso/830969) – Bratislava · **85**
 - [Accounting &amp; Finance Rotational I](https://haszno.com/hu/allasok/kulso/795752) – Bratislava · **83**
 
 ## JOHNNY SERVIS s.r.o. (2)

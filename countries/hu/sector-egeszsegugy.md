@@ -1,6 +1,6 @@
 # Healthcare – Egészségügy · Hungary – Magyarország
 
-174 open jobs · 99 companies · Haszno Score 76/100 · 🆕 3 new in 24 h
+173 open jobs · 98 companies · Haszno Score 76/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -225,12 +225,6 @@ Haszno Score: **73**/100
 Haszno Score: **72**/100
 
 - [Klub vezető(terápiás munkatárs)-Idősek nappali ellátása](https://haszno.com/hu/allasok/kulso/575282) – Budapest · **72**
-
-## Fővárosi Önkormányzat Vázsonyi Vilmos Idősek Otthona (1)
-
-Haszno Score: **75**/100
-
-- [Szakápoló](https://haszno.com/hu/allasok/kulso/622146) – Budapest · **75**
 
 ## Goodwill Pharma Nyrt. (1)
 

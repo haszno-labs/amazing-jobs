@@ -159,9 +159,9 @@ Haszno Score: **72**/100
 
 ## Verve (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [CRM &amp; Lead Generation Executive](https://haszno.com/hu/allasok/kulso/802631) – South Africa · **77**
+- [CRM &amp; Lead Generation Executive](https://haszno.com/hu/allasok/kulso/802631) – South Africa · **75**
 
 ## World Fuel Services (2)
 

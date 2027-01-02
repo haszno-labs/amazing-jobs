@@ -33,10 +33,10 @@ Haszno Score: **69**/100
 
 ## Bardi Auto (2)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
 - [Kiszállító](https://haszno.com/hu/allasok/kulso/640304) – Győr · **77**
-- [Területi képviselő](https://haszno.com/hu/allasok/kulso/585206) – Győr · **75**
+- [Területi képviselő](https://haszno.com/hu/allasok/kulso/585206) – Győr · **70**
 
 ## Bardon Bardon Kft. (1)
 

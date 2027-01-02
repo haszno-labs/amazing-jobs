@@ -1,16 +1,15 @@
 # Management – Menedzsment · Slovakia – Szlovákia
 
-1,085 open jobs · 551 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
+1,085 open jobs · 551 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [Podpora projektového tímu ČSOB (M/Ž)](https://haszno.com/hu/allasok/kulso/843595) – ČSOB Finančná skupina – Bratislava · **76** · 🆕
 - [Process and Quality Manager with German](https://haszno.com/hu/allasok/kulso/843588) – Deutsche Telekom Services Europe Slovakia s.r.o. – Košice · **88** · 🆕
 - [Process and Quality Manager with German](https://haszno.com/hu/allasok/kulso/843587) – Deutsche Telekom Services Europe Slovakia s.r.o. – Bratislava · **88** · 🆕
 - [Team Lead and Domain Expert for Credit &amp; Collection](https://haszno.com/hu/allasok/kulso/843586) – Deutsche Telekom Services Europe Slovakia s.r.o. – Košice · **86** · 🆕
-- [ELT Consultant](https://haszno.com/hu/allasok/kulso/830973) – Macmillan Education – Bratislava · remote · **73** · 🆕
 
 ## + AN CARGO s.r.o. (1)
 
@@ -1964,7 +1963,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **73**/100
 
-- [ELT Consultant](https://haszno.com/hu/allasok/kulso/830973) – Bratislava · remote · **73** · 🆕
+- [ELT Consultant](https://haszno.com/hu/allasok/kulso/830973) – Bratislava · remote · **73**
 
 ## MAFRESTAV, s. r. o. (1)
 

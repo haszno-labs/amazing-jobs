@@ -1,10 +1,10 @@
 # India
 
-339 open jobs · 230 companies · Haszno Score 72/100 · 🆕 21 new in 24 h
+339 open jobs · 230 companies · Haszno Score 72/100 · 🆕 20 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (21)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (20)
 
 - [Senior DevOps Engineer](https://haszno.com/hu/allasok/kulso/845802) – o9 Solutions, Inc. – India · **78** · 🆕
 - [Lead Software Developer](https://haszno.com/hu/allasok/kulso/845808) – Numerix – India · **70** · 🆕
@@ -26,7 +26,6 @@
 - [Staff Software Engineer](https://haszno.com/hu/allasok/kulso/836346) – GitLab – India · **77** · 🆕
 - [Measurement Technician](https://haszno.com/hu/allasok/kulso/836358) – Porch Group – India · **75** · 🆕
 - [HubSpot Business Analyst](https://haszno.com/hu/allasok/kulso/836431) – Scale IR – India · **70** · 🆕
-- [Software Engineer - Senior (Automation &amp; AI)](https://haszno.com/hu/allasok/kulso/830992) – Cummins India – Pune Division, Maharashtra, India · **73** · 🆕
 
 ## A10 Networks (2)
 
@@ -331,9 +330,9 @@ Haszno Score: **77**/100
 
 ## Connect Career (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [AI Automation Developer](https://haszno.com/hu/allasok/kulso/779472) – Bengaluru, Karnataka, India · **71**
+- [AI Automation Developer](https://haszno.com/hu/allasok/kulso/779472) – Bengaluru, Karnataka, India · **66**
 
 ## ConnexR Solutions (2)
 
@@ -365,7 +364,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **73**/100
 
-- [Software Engineer - Senior (Automation &amp; AI)](https://haszno.com/hu/allasok/kulso/830992) – Pune Division, Maharashtra, India · **73** · 🆕
+- [Software Engineer - Senior (Automation &amp; AI)](https://haszno.com/hu/allasok/kulso/830992) – Pune Division, Maharashtra, India · **73**
 
 ## Customertimes (1)
 
@@ -528,9 +527,9 @@ Haszno Score: **70**/100
 
 ## Flix (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [Process Automation Developer – AI &amp; n8n (m/f/d)](https://haszno.com/hu/allasok/kulso/640335) – Gurugram, Haryana, India · **69**
+- [Process Automation Developer – AI &amp; n8n (m/f/d)](https://haszno.com/hu/allasok/kulso/640335) – Gurugram, Haryana, India · **64**
 
 ## Forbes (1)
 
@@ -568,9 +567,9 @@ Haszno Score: **73**/100
 
 ## GE HealthCare (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Senior AI Engineer – Intelligent Automation](https://haszno.com/hu/allasok/kulso/640330) – Bengaluru, Karnataka, India · **76**
+- [Senior AI Engineer – Intelligent Automation](https://haszno.com/hu/allasok/kulso/640330) – Bengaluru, Karnataka, India · **71**
 
 ## Genpact (1)
 

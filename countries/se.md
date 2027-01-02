@@ -1,12 +1,12 @@
 # Sweden – Svédország
 
-8,565 open jobs · 2,198 companies · Haszno Score 76/100 · 🆕 130 new in 24 h
+8,565 open jobs · 2,198 companies · Haszno Score 76/100 · 🆕 125 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **#–I** · [I–R](se-2.md) · [R–Z](se-3.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (130)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (125)
 
 - [Lastbilschaufför](https://haszno.com/hu/allasok/kulso/848873) – MOLKON AB – Stockholm · **76** · 🆕
 - [SERVITRIS DAGTID LUNCH; BIG BEN PUB &amp; RESTAURANG](https://haszno.com/hu/allasok/kulso/848872) – Restaurang M &amp; I Aktiebolag – Stockholm · **58** · 🆕
@@ -48,7 +48,7 @@
 - [Bartender – säsongsarbete sommaren 2027 – Lilla Huset Visby](https://haszno.com/hu/allasok/kulso/847677) – 295 Agentur AB – Gotland · **82** · 🆕
 - [Diskare/Städ – säsongsarbete sommaren 2027 – Lilla Huset Visby](https://haszno.com/hu/allasok/kulso/847678) – 295 Agentur AB – Gotland · **82** · 🆕
 - [Servis – säsongsarbete sommaren 2027 – Lilla Huset Visby](https://haszno.com/hu/allasok/kulso/847679) – 295 Agentur AB – Gotland · **82** · 🆕
-- … 90 more, marked 🆕 in the company list (all parts)
+- … 85 more, marked 🆕 in the company list (all parts)
 
 ## 2Complete AB (3)
 
@@ -1880,7 +1880,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **76**/100
 
-- [Avloppstekniker Reliningstekniker](https://haszno.com/hu/allasok/kulso/831023) – Sweden · **72** · 🆕
+- [Avloppstekniker Reliningstekniker](https://haszno.com/hu/allasok/kulso/831023) – Sweden · **72**
 - [Avloppshjälte Avloppstekniker](https://haszno.com/hu/allasok/kulso/772214) – Hörby · **80**
 
 ## Avonova Hälsa AB (1)
@@ -2891,7 +2891,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **67**/100
 
-- [Servispersonal med kaffe erfarenhet](https://haszno.com/hu/allasok/kulso/831021) – Sweden · **67** · 🆕
+- [Servispersonal med kaffe erfarenhet](https://haszno.com/hu/allasok/kulso/831021) – Sweden · **67**
 
 ## Brunneby Musteri AB (2)
 
@@ -3731,7 +3731,7 @@ Haszno Score: **77**/100
 
 Haszno Score: **77**/100
 
-- [Deltidsarbete som delgivare till Enköping/Sala](https://haszno.com/hu/allasok/kulso/831013) – Enköping · **77** · 🆕
+- [Deltidsarbete som delgivare till Enköping/Sala](https://haszno.com/hu/allasok/kulso/831013) – Enköping · **77**
 
 ## Dellenäng Butik AB (1)
 
@@ -4291,9 +4291,9 @@ Haszno Score: **79**/100
 
 ## Emploify AB (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [B2B-säljare till Emploify\: ansvar från första samtal till avtal](https://haszno.com/hu/allasok/kulso/701895) – Stockholm · **72**
+- [B2B-säljare till Emploify\: ansvar från första samtal till avtal](https://haszno.com/hu/allasok/kulso/701895) – Stockholm · **70**
 
 ## En Hel Del El AB (2)
 
@@ -4427,9 +4427,9 @@ Haszno Score: **75**/100
 
 ## Ericsson (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Digital Solutions Engineer](https://haszno.com/hu/allasok/kulso/698653) – Stockholm, Stockholm County, Sweden · **73**
+- [Digital Solutions Engineer](https://haszno.com/hu/allasok/kulso/698653) – Stockholm, Stockholm County, Sweden · **71**
 
 ## Ericsson AB (10)
 
@@ -7263,9 +7263,9 @@ Haszno Score: **72**/100
 
 ## Husova Fastighet AB (1)
 
-Haszno Score: **72**/100
+Haszno Score: **69**/100
 
-- [Städare / förbereda Airbnb boende / Incheckningsvärd](https://haszno.com/hu/allasok/kulso/541080) – Härryda · **72**
+- [Städare / förbereda Airbnb boende / Incheckningsvärd](https://haszno.com/hu/allasok/kulso/541080) – Härryda · **69**
 
 ## Hydraulpump Svenska AB (1)
 

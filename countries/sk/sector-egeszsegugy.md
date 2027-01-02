@@ -993,9 +993,9 @@ Haszno Score: **70**/100
 
 ## Thermo Fisher Scientific (1)
 
-Haszno Score: **74**/100
+Haszno Score: **69**/100
 
-- [FSP Principal Clinical Trial Coordinator](https://haszno.com/hu/allasok/kulso/778948) – Slovakia · **74**
+- [FSP Principal Clinical Trial Coordinator](https://haszno.com/hu/allasok/kulso/778948) – Slovakia · **69**
 
 ## TOPDENT, s. r. o. (1)
 

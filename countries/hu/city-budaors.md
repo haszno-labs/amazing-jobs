@@ -169,9 +169,9 @@ Haszno Score: **81**/100
 
 ## Pepco Hungary Kft. (1)
 
-Haszno Score: **85**/100
+Haszno Score: **83**/100
 
-- [Eladó-pénztáros (Budaörs)](https://haszno.com/hu/allasok/kulso/703618) – Budaörs · **85**
+- [Eladó-pénztáros (Budaörs)](https://haszno.com/hu/allasok/kulso/703618) – Budaörs · **83**
 
 ## Tchibo Budapest Kft. (1)
 

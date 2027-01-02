@@ -834,8 +834,8 @@ Haszno Score: **75**/100
 - [Operations Analyst](https://haszno.com/hu/allasok/kulso/554257) – London · **75**
 - [.NET Developer (C\# / .NET / BLAZOR / SQL SERVER)](https://haszno.com/hu/allasok/kulso/543849) – Birmingham · **73**
 - [Solutions Developer \| SQL Server / T-SQL / Business Systems](https://haszno.com/hu/allasok/kulso/543847) – Birmingham · **73**
-- [Recruitment Consultant](https://haszno.com/hu/allasok/kulso/541700) – Sheffield · **80**
-- [Recruitment Consultant - Graduate Training Scheme](https://haszno.com/hu/allasok/kulso/541697) – Sheffield · **80**
+- [Recruitment Consultant](https://haszno.com/hu/allasok/kulso/541700) – Sheffield · **77**
+- [Recruitment Consultant - Graduate Training Scheme](https://haszno.com/hu/allasok/kulso/541697) – Sheffield · **77**
 
 ## Reed in Partnership (2)
 
@@ -1288,7 +1288,7 @@ Haszno Score: **74**/100
 - [Lift &amp; Escalator Service Engineer](https://haszno.com/hu/allasok/kulso/612806) – Central London · **74**
 - [Escalator Service Engineer](https://haszno.com/hu/allasok/kulso/612805) – Central London · **74**
 - [Lift Installation Engineer](https://haszno.com/hu/allasok/kulso/612585) – Glasgow · **74**
-- [Lift Engineers - Join Our Talent Pool in Greater Manchester](https://haszno.com/hu/allasok/kulso/541699) – Greater Manchester · **74**
+- [Lift Engineers - Join Our Talent Pool in Greater Manchester](https://haszno.com/hu/allasok/kulso/541699) – Greater Manchester · **71**
 - [Lift Engineers - Join Our Talent Pool in Aberdeen](https://haszno.com/hu/allasok/kulso/541695) – Aberdeen · **74**
 - [Lift Engineers - Join Our Talent Pool in Buckinghamshire](https://haszno.com/hu/allasok/kulso/541694) – Buckinghamshire · **74**
 - [Lift Engineers - Join Our Talent Pool in Scotland](https://haszno.com/hu/allasok/kulso/541693) – Edinburgh · **74**

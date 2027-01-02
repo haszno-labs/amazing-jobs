@@ -51,9 +51,9 @@ Haszno Score: **70**/100
 
 ## Freightos (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Senior Sales Manager AMEA](https://haszno.com/hu/allasok/kulso/707587) – Thailand · **70**
+- [Senior Sales Manager AMEA](https://haszno.com/hu/allasok/kulso/707587) – Thailand · **68**
 
 ## GE Vernova (1)
 

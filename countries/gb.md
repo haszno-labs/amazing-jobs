@@ -2057,9 +2057,9 @@ Haszno Score: **64**/100
 
 ## Collen Construction (1)
 
-Haszno Score: **68**/100
+Haszno Score: **63**/100
 
-- [AI Applications Engineer/Specialist](https://haszno.com/hu/allasok/kulso/640334) – City Of London, England, UK · **68**
+- [AI Applications Engineer/Specialist](https://haszno.com/hu/allasok/kulso/640334) – City Of London, England, UK · **63**
 
 ## CommandLink (2)
 
@@ -3866,7 +3866,7 @@ Haszno Score: **83**/100
 - [Personal Assistant - Temporary](https://haszno.com/hu/allasok/kulso/844834) – Sheffield · **79**
 - [Temporary Customer Scheduler - North Nottingham](https://haszno.com/hu/allasok/kulso/844813) – Nottinghamshire · **81**
 - [HR Officer Temporary](https://haszno.com/hu/allasok/kulso/844111) – Pontypool · **73**
-- [HR Coordinator -Temporary 3-6 months](https://haszno.com/hu/allasok/kulso/843910) – Normanton · **81**
+- [HR Coordinator -Temporary 3-6 months](https://haszno.com/hu/allasok/kulso/843910) – Normanton · **77**
 - [Temporary Parking Administrator x 1](https://haszno.com/hu/allasok/kulso/843756) – Thetford · **83**
 - [Assistant Premises Manager - Temp](https://haszno.com/hu/allasok/kulso/843631) – North Shields · **83**
 - [Accounts Payable Manager Temporary](https://haszno.com/hu/allasok/kulso/820656) – Esher · **79**

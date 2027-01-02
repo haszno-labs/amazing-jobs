@@ -1,6 +1,6 @@
 # Sales – Értékesítés · Hungary – Magyarország
 
-444 open jobs · 255 companies · Haszno Score 77/100 · 🆕 7 new in 24 h
+443 open jobs · 255 companies · Haszno Score 77/100 · 🆕 7 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -149,10 +149,10 @@ Haszno Score: **81**/100
 
 ## Bardi Auto (2)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
 - [Területi képviselő](https://haszno.com/hu/allasok/kulso/585799) – Tatabánya · **75**
-- [Területi képviselő](https://haszno.com/hu/allasok/kulso/585206) – Győr · **75**
+- [Területi képviselő](https://haszno.com/hu/allasok/kulso/585206) – Győr · **70**
 
 ## Baseee (1)
 
@@ -561,9 +561,9 @@ Haszno Score: **67**/100
 
 ## Foot Locker Hungary Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **66**/100
 
-- [Bolti eladó](https://haszno.com/hu/allasok/kulso/268360) – Budapest · **70**
+- [Bolti eladó](https://haszno.com/hu/allasok/kulso/268360) – Budapest · **66**
 
 ## Formel D Magyarország Kft. (1)
 
@@ -1196,7 +1196,7 @@ Haszno Score: **78**/100
 - [Eladó-pénztáros (Dabas)](https://haszno.com/hu/allasok/kulso/794460) – Dabas · **85**
 - [Eladó-pénztáros (Kaposvár)](https://haszno.com/hu/allasok/kulso/781675) – Kaposvár · **85**
 - [Üzletvezető (Pécs)](https://haszno.com/hu/allasok/kulso/769781) – Pécs · **80**
-- [Eladó-pénztáros (Budaörs)](https://haszno.com/hu/allasok/kulso/703618) – Budaörs · **85**
+- [Eladó-pénztáros (Budaörs)](https://haszno.com/hu/allasok/kulso/703618) – Budaörs · **83**
 - [Eladó-pénztáros (Mezőkövácsháza)](https://haszno.com/hu/allasok/kulso/629864) – Mezokovacshaza · **78**
 - [Eladó-pénztáros (Maglód)](https://haszno.com/hu/allasok/kulso/546255) – Maglod · **83**
 - [Eladó-pénztáros (Balatonalmádi)](https://haszno.com/hu/allasok/kulso/491036) – Balatonalmadi · **80**
@@ -1689,12 +1689,11 @@ Haszno Score: **82**/100
 
 - [Nyudíjas pénztáros (WHC071201)](https://haszno.com/hu/allasok/kulso/814960) – Szombathely · **82**
 
-## wherewework Jobs (2)
+## wherewework Jobs (1)
 
-Haszno Score: **75**/100
+Haszno Score: **82**/100
 
 - [Telefonos Értékesítő (TeleSales)](https://haszno.com/hu/allasok/kulso/829252) – Törökbálint · **82**
-- [Head of Digital Sales](https://haszno.com/hu/allasok/kulso/639759) – Törökbálint · **68**
 
 ## WIN SOURCE (1)
 

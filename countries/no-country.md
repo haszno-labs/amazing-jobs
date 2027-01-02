@@ -1,10 +1,10 @@
 # Country not given – Ország nincs megadva
 
-1,580 open jobs · 630 companies · Haszno Score 73/100 · 🆕 60 new in 24 h
+1,579 open jobs · 629 companies · Haszno Score 73/100 · 🆕 59 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (60)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (59)
 
 - [Lagerist / Lagermitarbeiter (m/f/d)](https://haszno.com/hu/allasok/kulso/845527) – Sereact GmbH – Stuttgart Schockenriedstr. 17 · **86** · 🆕
 - [Robotics Project Manager (m/f/d)](https://haszno.com/hu/allasok/kulso/845526) – Sereact GmbH – Stuttgart Schockenriedstr. 17 · **92** · 🆕
@@ -46,7 +46,7 @@
 - [French–English Customer Support Specialist (Remote, Contract-Based)](https://haszno.com/hu/allasok/kulso/836332) – TransPerfect – Morocco · **80** · 🆕
 - [Web3 Engineer (Contract Role)](https://haszno.com/hu/allasok/kulso/836340) – Asset Bridge – Afghanistan, Albania, Andorra, Argentina, Armenia, Austria, Azerbaijan, Bahrain, Bangladesh, Belarus, Belgium, Belize, Bhutan, Bolivia, Bosnia and Herzegovina, Brazil, Brunei Darussalam, Bulgaria, Cam · **73** · 🆕
 - [UI/UX Designer \[Stage PFE\]](https://haszno.com/hu/allasok/kulso/836339) – Tuniboat – Tunisia · **73** · 🆕
-- … 20 more, marked 🆕 in the company list (all parts)
+- … 19 more, marked 🆕 in the company list (all parts)
 
 ## 2innovate (1)
 
@@ -514,9 +514,9 @@ Haszno Score: **73**/100
 
 ## Banking Circle (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [AI &amp; Automation Engineer](https://haszno.com/hu/allasok/kulso/779463) – Copenhagen Metropolitan Area · **83**
+- [AI &amp; Automation Engineer](https://haszno.com/hu/allasok/kulso/779463) – Copenhagen Metropolitan Area · **78**
 
 ## BanQsi Inc. (1)
 
@@ -1700,7 +1700,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **71**/100
 
-- [Senior Intelligent Automation Engineer-ServiceNow](https://haszno.com/hu/allasok/kulso/830994) – Mumbai Metropolitan Region · **71** · 🆕
+- [Senior Intelligent Automation Engineer-ServiceNow](https://haszno.com/hu/allasok/kulso/830994) – Mumbai Metropolitan Region · **71**
 
 ## GenScript (2)
 
@@ -2057,9 +2057,9 @@ Haszno Score: **68**/100
 
 ## Invesco (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Principal Automation &amp; AI Engineer](https://haszno.com/hu/allasok/kulso/779464) – Atlanta, GA · **77**
+- [Principal Automation &amp; AI Engineer](https://haszno.com/hu/allasok/kulso/779464) – Atlanta, GA · **72**
 
 ## ioet (1)
 
@@ -2189,9 +2189,9 @@ Haszno Score: **60**/100
 
 ## Keen Software House (1)
 
-Haszno Score: **79**/100
+Haszno Score: **75**/100
 
-- [QA Lead - Space Engineers franchise](https://haszno.com/hu/allasok/kulso/628145) – Prague, Czech Republic (On-site) / Remote within Europe · **79**
+- [QA Lead - Space Engineers franchise](https://haszno.com/hu/allasok/kulso/628145) – Prague, Czech Republic (On-site) / Remote within Europe · **75**
 
 ## KeyNest (1)
 
@@ -3032,10 +3032,10 @@ Haszno Score: **56**/100
 
 ## Parexel (3)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Central Monitor II (Senior Data Surveillance Analyst) - Spain / Poland / Serbia](https://haszno.com/hu/allasok/kulso/817637) – Poland, Romania, Serbia, Spain · **80**
-- [Proposals and Contracts Specialist](https://haszno.com/hu/allasok/kulso/707593) – Poland, Serbia · **75**
+- [Proposals and Contracts Specialist](https://haszno.com/hu/allasok/kulso/707593) – Poland, Serbia · **73**
 - [Executive Director, HEOR Modeling](https://haszno.com/hu/allasok/kulso/684534) – Ireland, United Kingdom · **73**
 
 ## payabl. (1)
@@ -3167,10 +3167,10 @@ Haszno Score: **78**/100
 
 ## PraxisEins (3)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
 - [Ausbildung zur Medizinischen Fachangestellten (m/w/d)](https://haszno.com/hu/allasok/kulso/822322) – Bottrop-Eigen · **74**
-- [Medizinische Fachangestellte (m/w/d)](https://haszno.com/hu/allasok/kulso/707190) – Linden Dahlhausen · **69**
+- [Medizinische Fachangestellte (m/w/d)](https://haszno.com/hu/allasok/kulso/707190) – Linden Dahlhausen · **67**
 - [Ausbildung zur Medizinischen Fachangestellten (m/w/d)](https://haszno.com/hu/allasok/kulso/666150) – Holsterhausen · **67**
 
 ## Primion Technology GmbH (1)
@@ -4169,12 +4169,6 @@ Haszno Score: **83**/100
 - [Influencer Manager (m/w/d) - Fokus Schweizer Markt](https://haszno.com/hu/allasok/kulso/793364) – Ansbach · **84**
 - [PLM Specialist – Product Creation &amp; Development (m/w/d)](https://haszno.com/hu/allasok/kulso/793360) – Ansbach · **82**
 
-## Thales (1)
-
-Haszno Score: **68**/100
-
-- [AI Engineer - Graduate](https://haszno.com/hu/allasok/kulso/639773) – Orlando, FL · **68**
-
 ## Thanx (1)
 
 Haszno Score: **70**/100
@@ -4482,10 +4476,10 @@ Haszno Score: **70**/100
 
 ## Verve (2)
 
-Haszno Score: **88**/100
+Haszno Score: **86**/100
 
-- [Senior Full Stack Engineer - Verve for Advertisers (VFA) (contract)](https://haszno.com/hu/allasok/kulso/812107) – Worldwide - remote · **93**
-- [Senior Machine Learning Engineer – Verve for Advertisers (VFA)](https://haszno.com/hu/allasok/kulso/586394) – Worldwide - remote · **82**
+- [Senior Full Stack Engineer - Verve for Advertisers (VFA) (contract)](https://haszno.com/hu/allasok/kulso/812107) – Worldwide - remote · **91**
+- [Senior Machine Learning Engineer – Verve for Advertisers (VFA)](https://haszno.com/hu/allasok/kulso/586394) – Worldwide - remote · **80**
 
 ## VGW EU (1)
 
