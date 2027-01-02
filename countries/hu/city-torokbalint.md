@@ -1,8 +1,13 @@
 # Törökbálint · Hungary – Magyarország
 
-22 open jobs · 11 companies · Haszno Score 73/100
+24 open jobs · 12 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+
+- [Senior Data Scientist](https://haszno.com/hu/allasok/kulso/841283) – Yettel Hungary – Törökbálint · **77** · 🆕
+- [Sport manager](https://haszno.com/hu/allasok/kulso/841187) – Diego Ingatlankezelo Kft. – Törökbálint · **78** · 🆕
 
 ## Beck And Partners Kft. (1)
 
@@ -16,11 +21,17 @@ Haszno Score: **73**/100
 
 - [Táplálkozási szakember](https://haszno.com/hu/allasok/kulso/650758) – Törökbálint · **73**
 
+## Diego Ingatlankezelo Kft. (1)
+
+Haszno Score: **78**/100
+
+- [Sport manager](https://haszno.com/hu/allasok/kulso/841187) – Törökbálint · **78** · 🆕
+
 ## Ela Solutions Ipari Kereskedelmi és Szolgáltató Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [CNC gépkezelő](https://haszno.com/hu/allasok/kulso/629760) – Törökbálint · **76**
+- [CNC gépkezelő](https://haszno.com/hu/allasok/kulso/629760) – Törökbálint · **71**
 
 ## Flamstop Kft. (1)
 
@@ -63,10 +74,11 @@ Haszno Score: **75**/100
 - [Head of Digital Sales](https://haszno.com/hu/allasok/kulso/639759) – Törökbálint · **73**
 - [Service Manager](https://haszno.com/hu/allasok/kulso/639757) – Törökbálint · **73**
 
-## Yettel Hungary (7)
+## Yettel Hungary (8)
 
-Haszno Score: **70**/100
+Haszno Score: **71**/100
 
+- [Senior Data Scientist](https://haszno.com/hu/allasok/kulso/841283) – Törökbálint · **77** · 🆕
 - [People &amp; Organizational Transformation Senior Expert](https://haszno.com/hu/allasok/kulso/660396) – Törökbálint · **71**
 - [Senior Segment Manager](https://haszno.com/hu/allasok/kulso/657114) – Törökbálint · **73**
 - [Customer Value Management Group Manager](https://haszno.com/hu/allasok/kulso/587241) – Törökbálint · **75**

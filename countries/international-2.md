@@ -1,6 +1,6 @@
 # International, several countries or worldwide – Nemzetközi, több országban vagy világszerte
 
-4,951 open jobs · 1,579 companies · Haszno Score 73/100 · 🆕 23 new in 24 h
+4,944 open jobs · 1,575 companies · Haszno Score 73/100 · 🆕 21 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -74,7 +74,7 @@ Haszno Score: **79**/100
 - [Staff / Senior Software Engineer (Agentic Search) – Web Rendering Engineer](https://haszno.com/hu/allasok/kulso/442772) – remote · **78**
 - [Staff / Principal Applied AI Researcher (Agentic Search)](https://haszno.com/hu/allasok/kulso/442717) – remote · **78**
 - [Application Integration Developer](https://haszno.com/hu/allasok/kulso/442001) – remote · **76**
-- [Senior Customer AI Engineer - Token Factory](https://haszno.com/hu/allasok/kulso/368703) – remote · **80**
+- [Senior Customer AI Engineer - Token Factory](https://haszno.com/hu/allasok/kulso/368703) – remote · **75**
 - [Technical Project Manager (Major Maintenances)](https://haszno.com/hu/allasok/kulso/353878) – remote · **78**
 - [Senior Software Engineer (YDB Team)](https://haszno.com/hu/allasok/kulso/351661) – remote · **78**
 - [Senior HPC Cluster Engineer](https://haszno.com/hu/allasok/kulso/321721) – remote · **78**
@@ -314,10 +314,10 @@ Haszno Score: **72**/100
 
 ## Nuitée (3)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
-- [Senior Product Manager, Payments &amp; Finance](https://haszno.com/hu/allasok/kulso/474309) – remote · **78**
-- [Marketing Director, PR &amp; Events](https://haszno.com/hu/allasok/kulso/436250) – remote · **76**
+- [Senior Product Manager, Payments &amp; Finance](https://haszno.com/hu/allasok/kulso/474309) – remote · **73**
+- [Marketing Director, PR &amp; Events](https://haszno.com/hu/allasok/kulso/436250) – remote · **71**
 - [Market Manager Flights](https://haszno.com/hu/allasok/kulso/53227) – remote · **72**
 
 ## Numab (1)
@@ -1101,7 +1101,7 @@ Haszno Score: **65**/100
 Haszno Score: **74**/100
 
 - [Brand Partnerships Intern (Commercial &amp; Sales)](https://haszno.com/hu/allasok/kulso/519267) – remote · **73**
-- [Influencer Management &amp; Influencer Marketing Coordinator](https://haszno.com/hu/allasok/kulso/519263) – remote · **78**
+- [Influencer Management &amp; Influencer Marketing Coordinator](https://haszno.com/hu/allasok/kulso/519263) – remote · **75**
 - [Influencer Management &amp; PR Intern](https://haszno.com/hu/allasok/kulso/510113) – remote · **75**
 - [Communications &amp; Social Media Intern](https://haszno.com/hu/allasok/kulso/495441) – remote · **73**
 - [Founder's Associate Intern (Strategy &amp; Operations)](https://haszno.com/hu/allasok/kulso/495440) – remote · **73**
@@ -1672,10 +1672,10 @@ Haszno Score: **73**/100
 
 ## REPLUG (2)
 
-Haszno Score: **80**/100
+Haszno Score: **77**/100
 
-- [Head of Sales - Mobile Performance Advertising](https://haszno.com/hu/allasok/kulso/600789) – remote · **81**
-- [Senior Sales Manager – Mobile Performance Advertising](https://haszno.com/hu/allasok/kulso/585029) – remote · **79**
+- [Head of Sales - Mobile Performance Advertising](https://haszno.com/hu/allasok/kulso/600789) – remote · **78**
+- [Senior Sales Manager – Mobile Performance Advertising](https://haszno.com/hu/allasok/kulso/585029) – remote · **76**
 
 ## Represent (2)
 
@@ -2172,9 +2172,9 @@ Haszno Score: **78**/100
 
 ## SEARADAR (5)
 
-Haszno Score: **79**/100
+Haszno Score: **78**/100
 
-- [Customer Success Manager](https://haszno.com/hu/allasok/kulso/694508) – remote · **78**
+- [Customer Success Manager](https://haszno.com/hu/allasok/kulso/694508) – remote · **76**
 - [Head of Sales](https://haszno.com/hu/allasok/kulso/688967) – remote · **80**
 - [Data analyst](https://haszno.com/hu/allasok/kulso/685836) – remote · **76**
 - [Financial Business Partner](https://haszno.com/hu/allasok/kulso/675759) – remote · **80**
@@ -3704,7 +3704,7 @@ Haszno Score: **80**/100
 
 - [Project Manager - Interpreting](https://haszno.com/hu/allasok/kulso/499691) – remote · **80**
 
-## TransPerfect (26)
+## TransPerfect (25)
 
 Haszno Score: **75**/100
 
@@ -3723,7 +3723,6 @@ Haszno Score: **75**/100
 - [Language Champion - French](https://haszno.com/hu/allasok/kulso/293834) – remote · **76**
 - [Language Champion - Spanish](https://haszno.com/hu/allasok/kulso/289997) – remote · **76**
 - [Technical and Marketing MTPE EN&gt;NL-BE](https://haszno.com/hu/allasok/kulso/256441) – remote · **72**
-- [Linguist](https://haszno.com/hu/allasok/kulso/248843) – remote · **67**
 - [Freelance Japanese into Korean Patent Translator](https://haszno.com/hu/allasok/kulso/248842) – remote · **72**
 - [Freelance Long-Term EN &gt; Traditional Chinese (HK) Life Science translator](https://haszno.com/hu/allasok/kulso/248832) – remote · **72**
 - [Digital Analytics Engineer](https://haszno.com/hu/allasok/kulso/243325) – remote · **72**
@@ -3886,9 +3885,9 @@ Haszno Score: **71**/100
 
 ## Tufin (1)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
-- [Channel Account Manager - EMEA](https://haszno.com/hu/allasok/kulso/499718) – remote · **73**
+- [Channel Account Manager - EMEA](https://haszno.com/hu/allasok/kulso/499718) – remote · **70**
 
 ## Tulip Interfaces (3)
 

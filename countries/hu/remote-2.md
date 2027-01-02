@@ -1,52 +1,12 @@
 # Remote work open from here – Innen is végezhető távmunka · Hungary – Magyarország
 
-3,444 open jobs · 1,258 companies · Haszno Score 73/100 · 🆕 13 new in 24 h
+3,437 open jobs · 1,254 companies · Haszno Score 73/100 · 🆕 12 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
-
-## Trax Technologies (3)
-
-Haszno Score: **70**/100
-
-- [Data Architect](https://haszno.com/hu/allasok/kulso/107996) – remote · **70**
-- [Principal Engineer](https://haszno.com/hu/allasok/kulso/103603) – remote · **68**
-- [Product Manager, Transformation](https://haszno.com/hu/allasok/kulso/100944) – remote · **72**
-
-## TRB Executive Search Limited (1)
-
-Haszno Score: **79**/100
-
-- [Senior React Native Developer - Remote - Europe or APAC - Trading](https://haszno.com/hu/allasok/kulso/1696) – remote · **79**
-
-## Trek Travel (1)
-
-Haszno Score: **73**/100
-
-- [Trip Design Coordinator - Europe](https://haszno.com/hu/allasok/kulso/662284) – remote · **73**
-
-## Tremendous (1)
-
-Haszno Score: **68**/100
-
-- [SDR Manager International](https://haszno.com/hu/allasok/kulso/499926) – remote · **68**
-
-## TRG Research and Development (2)
-
-Haszno Score: **73**/100
-
-- [Principal Data Engineer](https://haszno.com/hu/allasok/kulso/672523) – remote · **76**
-- [Marketing Team Lead (B2G &amp; B2B Enterprise)](https://haszno.com/hu/allasok/kulso/305342) – remote · **69**
-
-## Trimble (2)
-
-Haszno Score: **75**/100
-
-- [Software Engineer (JavaScript, Node.js)](https://haszno.com/hu/allasok/kulso/759113) – Hungary, Portugal, Spain · remote · **80**
-- [Business Development Representative\_German and / or Dutch speaker](https://haszno.com/hu/allasok/kulso/442813) – remote · **69**
 
 ## Trindent Consulting (1)
 
@@ -131,9 +91,9 @@ Haszno Score: **71**/100
 
 ## Tufin (1)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
-- [Channel Account Manager - EMEA](https://haszno.com/hu/allasok/kulso/499718) – remote · **73**
+- [Channel Account Manager - EMEA](https://haszno.com/hu/allasok/kulso/499718) – remote · **70**
 
 ## Tulip Interfaces (3)
 

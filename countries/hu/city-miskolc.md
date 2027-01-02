@@ -1,12 +1,13 @@
 # Miskolc · Hungary – Magyarország
 
-83 open jobs · 31 companies · Haszno Score 80/100 · 🆕 1 new in 24 h
+84 open jobs · 31 companies · Haszno Score 80/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Villamos célgépépítő technikus /McP - kéziszerszám gyár/](https://haszno.com/hu/allasok/kulso/829261) – wherewework Jobs – Miskolc · **84** · 🆕
+- [HR gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/841271) – Mind-Diák Iskolaszövetkezet – Miskolc · **85** · 🆕
 
 ## Auchan Mh Magyarország Kft. (1)
 
@@ -34,22 +35,22 @@ Haszno Score: **70**/100
 
 ## Beck And Partners Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Pénzügyi munkatárs](https://haszno.com/hu/allasok/kulso/619768) – Miskolc · **78**
+- [Pénzügyi munkatárs](https://haszno.com/hu/allasok/kulso/619768) – Miskolc · **73**
 
 ## Borsod Abauj Zemplen Varmegyei Kozponti Kórház és Egyetemi Oktatokorhaz (8)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [Dietetikus](https://haszno.com/hu/allasok/kulso/769807) – Miskolc · **83**
-- [Pszichiáter szakorvos](https://haszno.com/hu/allasok/kulso/769803) – Miskolc · **83**
-- [Szemész szakorvos](https://haszno.com/hu/allasok/kulso/769801) – Miskolc · **83**
-- [Műszermérnök](https://haszno.com/hu/allasok/kulso/769739) – Miskolc · **83**
-- [Technológiai ügyintéző/technológiai mérnök](https://haszno.com/hu/allasok/kulso/769738) – Miskolc · **83**
-- [Technológiai karbantartó](https://haszno.com/hu/allasok/kulso/769679) – Miskolc · **83**
-- [Eladó-pénztáros](https://haszno.com/hu/allasok/kulso/769677) – Miskolc · **83**
-- [Építész technikus](https://haszno.com/hu/allasok/kulso/769640) – Miskolc · **83**
+- [Dietetikus](https://haszno.com/hu/allasok/kulso/769807) – Miskolc · **78**
+- [Pszichiáter szakorvos](https://haszno.com/hu/allasok/kulso/769803) – Miskolc · **78**
+- [Szemész szakorvos](https://haszno.com/hu/allasok/kulso/769801) – Miskolc · **78**
+- [Műszermérnök](https://haszno.com/hu/allasok/kulso/769739) – Miskolc · **78**
+- [Technológiai ügyintéző/technológiai mérnök](https://haszno.com/hu/allasok/kulso/769738) – Miskolc · **78**
+- [Technológiai karbantartó](https://haszno.com/hu/allasok/kulso/769679) – Miskolc · **78**
+- [Eladó-pénztáros](https://haszno.com/hu/allasok/kulso/769677) – Miskolc · **78**
+- [Építész technikus](https://haszno.com/hu/allasok/kulso/769640) – Miskolc · **78**
 
 ## Bosch (19)
 
@@ -77,9 +78,9 @@ Haszno Score: **87**/100
 
 ## Boseg Trade Kft. (1)
 
-Haszno Score: **66**/100
+Haszno Score: **61**/100
 
-- [Kereskedelmi munkatárs](https://haszno.com/hu/allasok/kulso/254376) – Miskolc · **66**
+- [Kereskedelmi munkatárs](https://haszno.com/hu/allasok/kulso/254376) – Miskolc · **61**
 
 ## Continental Dohanyipari Zrt. (1)
 
@@ -128,12 +129,12 @@ Haszno Score: **78**/100
 
 ## Hamori Waldorf Altalanos Iskola Gimnazium és Alapfoku Muveszeti Iskola (5)
 
-Haszno Score: **78**/100
+Haszno Score: **82**/100
 
-- [Osztálytanító](https://haszno.com/hu/allasok/kulso/750198) – Miskolc · **80**
-- [Osztálytanító](https://haszno.com/hu/allasok/kulso/687684) – Miskolc · **78**
-- [Testnevelés és Bothmer gimnasztika tanár](https://haszno.com/hu/allasok/kulso/669286) – Miskolc · **78**
-- [Tanító](https://haszno.com/hu/allasok/kulso/669285) – Miskolc · **78**
+- [Osztálytanító](https://haszno.com/hu/allasok/kulso/750198) – Miskolc · **85**
+- [Osztálytanító](https://haszno.com/hu/allasok/kulso/687684) – Miskolc · **83**
+- [Testnevelés és Bothmer gimnasztika tanár](https://haszno.com/hu/allasok/kulso/669286) – Miskolc · **83**
+- [Tanító](https://haszno.com/hu/allasok/kulso/669285) – Miskolc · **83**
 - [Osztálytanító](https://haszno.com/hu/allasok/kulso/669283) – Miskolc · **78**
 
 ## Hell Energy Magyarország Kft. (1)
@@ -163,10 +164,10 @@ Haszno Score: **73**/100
 
 ## K H Bank Zrt. (2)
 
-Haszno Score: **78**/100
+Haszno Score: **81**/100
 
-- [banki tanácsadó (kkv) - Miskolc](https://haszno.com/hu/allasok/kulso/687690) – Miskolc · **78**
-- [KKV Akvizítor - Miskolc](https://haszno.com/hu/allasok/kulso/678548) – Miskolc · **78**
+- [banki tanácsadó (kkv) - Miskolc](https://haszno.com/hu/allasok/kulso/687690) – Miskolc · **81**
+- [KKV Akvizítor - Miskolc](https://haszno.com/hu/allasok/kulso/678548) – Miskolc · **81**
 
 ## Kfc (1)
 
@@ -174,10 +175,11 @@ Haszno Score: **75**/100
 
 - [Éttermi munkatárs - Miskolc Pláza](https://haszno.com/hu/allasok/kulso/687691) – Miskolc · **75**
 
-## Mind-Diák Iskolaszövetkezet (10)
+## Mind-Diák Iskolaszövetkezet (11)
 
 Haszno Score: **80**/100
 
+- [HR gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/841271) – Miskolc · **85** · 🆕
 - [HR gyakornok toborzási területen - diákmunka](https://haszno.com/hu/allasok/kulso/813724) – Miskolc · **85**
 - [HR gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/813723) – Miskolc · **85**
 - [Beszerzési gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/813679) – Miskolc · **85**

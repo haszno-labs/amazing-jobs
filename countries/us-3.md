@@ -6493,11 +6493,11 @@ Haszno Score: **68**/100
 
 ## Mozilla (3)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Executive Communications Lead](https://haszno.com/hu/allasok/kulso/833580) – United States · remote · **78** · 🆕
 - [Head of Marketing Operations, Firefox Marketing](https://haszno.com/hu/allasok/kulso/833576) – United States · remote · **78** · 🆕
-- [AI Policy Manager](https://haszno.com/hu/allasok/kulso/696333) – United States · remote · **77**
+- [AI Policy Manager](https://haszno.com/hu/allasok/kulso/696333) – United States · remote · **75**
 
 ## MP LANDSCAPING SERVICES CORP (1)
 
@@ -6964,9 +6964,9 @@ Haszno Score: **73**/100
 
 ## National Immigration Law Center (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Senior Staff Attorney](https://haszno.com/hu/allasok/kulso/689848) – United States · **65**
+- [Senior Staff Attorney](https://haszno.com/hu/allasok/kulso/689848) – United States · **63**
 
 ## National Life Insurance Company (4)
 

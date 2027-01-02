@@ -1,14 +1,20 @@
 # Szeged · Hungary – Magyarország
 
-47 open jobs · 40 companies · Haszno Score 78/100
+50 open jobs · 43 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+
+- [Adminisztratív és kommunikációs munkatárs](https://haszno.com/hu/allasok/kulso/841174) – Szent Gyorgyi Albert Agora – Szeged · **70** · 🆕
+- [Senior ügyfélkapcsolati szakértő](https://haszno.com/hu/allasok/kulso/841363) – E Hungary Zrt. – Szeged · **83** · 🆕
+- [Kínai tolmács diákmunka](https://haszno.com/hu/allasok/kulso/841321) – Furge Diak Iskolaszövetkezet – Szeged · **85** · 🆕
+
 ## Alarm Trade Kft. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Kintlevőség kezelő és ügyfélszolgálati munkatárs](https://haszno.com/hu/allasok/kulso/383893) – Szeged · **75**
+- [Kintlevőség kezelő és ügyfélszolgálati munkatárs](https://haszno.com/hu/allasok/kulso/383893) – Szeged · **70**
 
 ## Antikvárium.hu Kft. (1)
 
@@ -18,9 +24,9 @@ Haszno Score: **74**/100
 
 ## Bafu Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Pultos](https://haszno.com/hu/allasok/kulso/629888) – Szeged · **73**
+- [Pultos](https://haszno.com/hu/allasok/kulso/629888) – Szeged · **68**
 
 ## Bonafarm Csoport (1)
 
@@ -60,9 +66,9 @@ Haszno Score: **73**/100
 
 ## Cib Bank Zrt. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [Kiemelt prémium, magnifica bankár (Szeged)](https://haszno.com/hu/allasok/kulso/619614) – Szeged · **83**
+- [Kiemelt prémium, magnifica bankár (Szeged)](https://haszno.com/hu/allasok/kulso/619614) – Szeged · **78**
 
 ## Csongrád-Csanád Megyei Kormányhivatal (3)
 
@@ -78,17 +84,29 @@ Haszno Score: **72**/100
 
 - [Értékesítési munkatárs](https://haszno.com/hu/allasok/kulso/659296) – Szeged · **72**
 
+## E Hungary Zrt. (1)
+
+Haszno Score: **83**/100
+
+- [Senior ügyfélkapcsolati szakértő](https://haszno.com/hu/allasok/kulso/841363) – Szeged · **83** · 🆕
+
 ## Friss Kertesz Kft. (1)
 
 Haszno Score: **78**/100
 
 - [Üzemvezető](https://haszno.com/hu/allasok/kulso/823420) – Szeged · **78**
 
+## Furge Diak Iskolaszövetkezet (1)
+
+Haszno Score: **85**/100
+
+- [Kínai tolmács diákmunka](https://haszno.com/hu/allasok/kulso/841321) – Szeged · **85** · 🆕
+
 ## Gaszmann Autoszerviz Kereskedelmi és Szolgáltató Kft. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [Autószerelő, Autóvillamossági szerelő vagy gépjárműtechnikus](https://haszno.com/hu/allasok/kulso/769809) – Szeged · **81**
+- [Autószerelő, Autóvillamossági szerelő vagy gépjárműtechnikus](https://haszno.com/hu/allasok/kulso/769809) – Szeged · **76**
 
 ## Helo Kft. (1)
 
@@ -116,9 +134,9 @@ Haszno Score: **75**/100
 
 ## Lpp Hungary Kft. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Department Manager Szeged RESERVED](https://haszno.com/hu/allasok/kulso/484164) – Szeged · **80**
+- [Department Manager Szeged RESERVED](https://haszno.com/hu/allasok/kulso/484164) – Szeged · **75**
 
 ## Magyarországi Kis- és Középvállalkozások Egyesülete (1)
 
@@ -140,9 +158,9 @@ Haszno Score: **80**/100
 
 ## Metrans Szeged Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Logisztikai adminisztrátor (SZEGED)](https://haszno.com/hu/allasok/kulso/629894) – Szeged · **73**
+- [Logisztikai adminisztrátor (SZEGED)](https://haszno.com/hu/allasok/kulso/629894) – Szeged · **68**
 
 ## Mind-Diák Iskolaszövetkezet (2)
 
@@ -183,9 +201,9 @@ Haszno Score: **81**/100
 
 ## Pc Trade Systems Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Hálózatépítő technikus](https://haszno.com/hu/allasok/kulso/629897) – Szeged · **73**
+- [Hálózatépítő technikus](https://haszno.com/hu/allasok/kulso/629897) – Szeged · **68**
 
 ## Phoenix Pharma Zrt. (1)
 
@@ -207,21 +225,27 @@ Haszno Score: **92**/100
 
 ## Sherry Tavasz Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Könyvelő](https://haszno.com/hu/allasok/kulso/383980) – Szeged · **70**
+- [Könyvelő](https://haszno.com/hu/allasok/kulso/383980) – Szeged · **65**
 
 ## Szegedi Kornyezetgazdalkodasi Nonprofit Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Kataszteri ügyintéző](https://haszno.com/hu/allasok/kulso/629896) – Szeged · **73**
+- [Kataszteri ügyintéző](https://haszno.com/hu/allasok/kulso/629896) – Szeged · **68**
 
 ## Szegedi Nemzetkozi Altalanos Iskola (1)
 
 Haszno Score: **71**/100
 
 - [Preschool Teacher](https://haszno.com/hu/allasok/kulso/687694) – Szeged · **71**
+
+## Szent Gyorgyi Albert Agora (1)
+
+Haszno Score: **70**/100
+
+- [Adminisztratív és kommunikációs munkatárs](https://haszno.com/hu/allasok/kulso/841174) – Szeged · **70** · 🆕
 
 ## Tanci Szolgáltató és Kereskedelmi Kft. (2)
 
@@ -241,9 +265,9 @@ Haszno Score: **83**/100
 
 ## Xeronext Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Szerviztechnikus](https://haszno.com/hu/allasok/kulso/307818) – Szeged · **70**
+- [Szerviztechnikus](https://haszno.com/hu/allasok/kulso/307818) – Szeged · **65**
 
 ## Yettel Hungary (1)
 

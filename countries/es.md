@@ -642,9 +642,9 @@ Haszno Score: **73**/100
 
 Haszno Score: **70**/100
 
-- [Programador](https://haszno.com/hu/allasok/kulso/689849) – Spain · **72**
-- [Soporte Técnico con francés](https://haszno.com/hu/allasok/kulso/689842) – Spain · **72**
-- [PRUEBA ESTHER](https://haszno.com/hu/allasok/kulso/689840) – Spain · **62**
+- [Programador](https://haszno.com/hu/allasok/kulso/689849) – Spain · **70**
+- [Soporte Técnico con francés](https://haszno.com/hu/allasok/kulso/689842) – Spain · **70**
+- [PRUEBA ESTHER](https://haszno.com/hu/allasok/kulso/689840) – Spain · **60**
 - [Analista Programador/a Java](https://haszno.com/hu/allasok/kulso/689819) – Spain · **72**
 - [My Test Job for SSG SPAIN - 26.06.2024](https://haszno.com/hu/allasok/kulso/689818) – Spain · **72**
 - [PRUEBA ANDREA](https://haszno.com/hu/allasok/kulso/689816) – Spain · **62**

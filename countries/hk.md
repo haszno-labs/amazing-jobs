@@ -1,22 +1,15 @@
 # Hong Kong SAR China – Hongkong KKT
 
-46 open jobs · 12 companies · Haszno Score 74/100 · 🆕 11 new in 24 h
+46 open jobs · 12 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [Technical Product Manager](https://haszno.com/hu/allasok/kulso/840527) – Bjak – Hong Kong · **80** · 🆕
 - [Lead Engineer (Hong Kong)](https://haszno.com/hu/allasok/kulso/829001) – Bjak – Hong Kong SAR China · remote · **76** · 🆕
 - [Lead Engineer - AI Payments App](https://haszno.com/hu/allasok/kulso/829002) – Bjak – Hong Kong SAR China · remote · **76** · 🆕
 - [Lead Engineer - Travel FX App](https://haszno.com/hu/allasok/kulso/829003) – Bjak – Hong Kong SAR China · remote · **76** · 🆕
-- [Lead Engineer - Wealth Management App](https://haszno.com/hu/allasok/kulso/829016) – Bjak – Hong Kong SAR China · remote · **76** · 🆕
-- [Lead Engineer - Stock Trading App](https://haszno.com/hu/allasok/kulso/829017) – Bjak – Hong Kong SAR China · remote · **76** · 🆕
-- [Engineering Manager](https://haszno.com/hu/allasok/kulso/829019) – Bjak – Hong Kong SAR China · remote · **76** · 🆕
-- [Engineering Manager - AI Payments App](https://haszno.com/hu/allasok/kulso/829020) – Bjak – Hong Kong SAR China · remote · **76** · 🆕
-- [Engineering Manager - Travel FX App](https://haszno.com/hu/allasok/kulso/829021) – Bjak – Hong Kong SAR China · remote · **76** · 🆕
-- [Lead Engineer - AI-Native Email App](https://haszno.com/hu/allasok/kulso/829022) – Bjak – Hong Kong SAR China · remote · **76** · 🆕
-- [Engineering Manager - Wealth Management App](https://haszno.com/hu/allasok/kulso/829023) – Bjak – Hong Kong SAR China · remote · **76** · 🆕
 
 ## Agilent Technologies (1)
 
@@ -39,13 +32,13 @@ Haszno Score: **75**/100
 - [Technical Product Manager](https://haszno.com/hu/allasok/kulso/840527) – Hong Kong · **80** · 🆕
 - [Engineering Manager - AI-Native Email App](https://haszno.com/hu/allasok/kulso/829036) – Hong Kong SAR China · remote · **76**
 - [Engineering Manager - Stock Trading App](https://haszno.com/hu/allasok/kulso/829035) – Hong Kong SAR China · remote · **76**
-- [Engineering Manager - Wealth Management App](https://haszno.com/hu/allasok/kulso/829023) – Hong Kong SAR China · remote · **76** · 🆕
-- [Lead Engineer - AI-Native Email App](https://haszno.com/hu/allasok/kulso/829022) – Hong Kong SAR China · remote · **76** · 🆕
-- [Engineering Manager - Travel FX App](https://haszno.com/hu/allasok/kulso/829021) – Hong Kong SAR China · remote · **76** · 🆕
-- [Engineering Manager - AI Payments App](https://haszno.com/hu/allasok/kulso/829020) – Hong Kong SAR China · remote · **76** · 🆕
-- [Engineering Manager](https://haszno.com/hu/allasok/kulso/829019) – Hong Kong SAR China · remote · **76** · 🆕
-- [Lead Engineer - Stock Trading App](https://haszno.com/hu/allasok/kulso/829017) – Hong Kong SAR China · remote · **76** · 🆕
-- [Lead Engineer - Wealth Management App](https://haszno.com/hu/allasok/kulso/829016) – Hong Kong SAR China · remote · **76** · 🆕
+- [Engineering Manager - Wealth Management App](https://haszno.com/hu/allasok/kulso/829023) – Hong Kong SAR China · remote · **76**
+- [Lead Engineer - AI-Native Email App](https://haszno.com/hu/allasok/kulso/829022) – Hong Kong SAR China · remote · **76**
+- [Engineering Manager - Travel FX App](https://haszno.com/hu/allasok/kulso/829021) – Hong Kong SAR China · remote · **76**
+- [Engineering Manager - AI Payments App](https://haszno.com/hu/allasok/kulso/829020) – Hong Kong SAR China · remote · **76**
+- [Engineering Manager](https://haszno.com/hu/allasok/kulso/829019) – Hong Kong SAR China · remote · **76**
+- [Lead Engineer - Stock Trading App](https://haszno.com/hu/allasok/kulso/829017) – Hong Kong SAR China · remote · **76**
+- [Lead Engineer - Wealth Management App](https://haszno.com/hu/allasok/kulso/829016) – Hong Kong SAR China · remote · **76**
 - [Lead Engineer - Travel FX App](https://haszno.com/hu/allasok/kulso/829003) – Hong Kong SAR China · remote · **76** · 🆕
 - [Lead Engineer - AI Payments App](https://haszno.com/hu/allasok/kulso/829002) – Hong Kong SAR China · remote · **76** · 🆕
 - [Lead Engineer (Hong Kong)](https://haszno.com/hu/allasok/kulso/829001) – Hong Kong SAR China · remote · **76** · 🆕

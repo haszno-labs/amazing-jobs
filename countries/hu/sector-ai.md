@@ -209,9 +209,9 @@ Haszno Score: **64**/100
 
 ## Tudatos Diak Iskolaszövetkezet (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [AI és folyamatautomatizáló gyakornok - Diákmunka](https://haszno.com/hu/allasok/kulso/813643) – Hungary · **77**
+- [AI és folyamatautomatizáló gyakornok - Diákmunka](https://haszno.com/hu/allasok/kulso/813643) – Hungary · **75**
 
 ## Ujhaz (1)
 

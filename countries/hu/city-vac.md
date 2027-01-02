@@ -1,8 +1,12 @@
 # Vác · Hungary – Magyarország
 
-17 open jobs · 8 companies · Haszno Score 70/100
+19 open jobs · 9 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Pénzügyi tanácsadó - Vác](https://haszno.com/hu/allasok/kulso/841196) – Mbh Bank Nyrt. – Vác · **85** · 🆕
 
 ## Action Gérontologique (3)
 
@@ -12,12 +16,13 @@ Haszno Score: **61**/100
 - [Aide-soignant / ASG pour EHPAD Le Val d'Evre 28/35 (H/F)](https://haszno.com/hu/allasok/kulso/710057) – Vác · **55**
 - [Agent de soins de jour CDD - EHPAD le Val d'Evre (H/F)](https://haszno.com/hu/allasok/kulso/671804) – Vác · **55**
 
-## Bernath Kalman Reformatus Gimnazium (2)
+## Bernath Kalman Reformatus Gimnazium (3)
 
-Haszno Score: **84**/100
+Haszno Score: **81**/100
 
-- [Iskolalelkészi](https://haszno.com/hu/allasok/kulso/750199) – Vác · **86**
-- [Matematika tanár](https://haszno.com/hu/allasok/kulso/417707) – Vác · **81**
+- [Matematika tanár](https://haszno.com/hu/allasok/kulso/841329) – Vác · **83**
+- [Iskolalelkészi](https://haszno.com/hu/allasok/kulso/750199) – Vác · **83**
+- [Matematika tanár](https://haszno.com/hu/allasok/kulso/417707) – Vác · **78**
 
 ## Centre technique Municipal (2)
 
@@ -40,6 +45,12 @@ Haszno Score: **67**/100
 Haszno Score: **78**/100
 
 - [Raktáros](https://haszno.com/hu/allasok/kulso/781663) – Vác · **78**
+
+## Mbh Bank Nyrt. (1)
+
+Haszno Score: **85**/100
+
+- [Pénzügyi tanácsadó - Vác](https://haszno.com/hu/allasok/kulso/841196) – Vác · **85** · 🆕
 
 ## Praktiker (1)
 

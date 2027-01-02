@@ -42,9 +42,9 @@ Haszno Score: **83**/100
 
 ## K H Bank Zrt. (1)
 
-Haszno Score: **85**/100
+Haszno Score: **88**/100
 
-- [kiemelt privát banki tanácsadó - Eger](https://haszno.com/hu/allasok/kulso/813656) – Eger · **85**
+- [kiemelt privát banki tanácsadó - Eger](https://haszno.com/hu/allasok/kulso/813656) – Eger · **88**
 
 ## Lidl (1)
 

@@ -1,8 +1,12 @@
 # Cleaning – Takarítás · Hungary – Magyarország
 
-57 open jobs · 38 companies · Haszno Score 79/100
+58 open jobs · 39 companies · Haszno Score 79/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Létesítés támogató munkatárs (Dél-Pest)](https://haszno.com/hu/allasok/kulso/841178) – Elmu Halozati Eloszto Kft. – Budapest · **83** · 🆕
 
 ## Accor (1)
 
@@ -94,6 +98,12 @@ Haszno Score: **74**/100
 
 - [Információs és parkolóirodai munkatárs](https://haszno.com/hu/allasok/kulso/678700) – Budapest · **74**
 
+## Elmu Halozati Eloszto Kft. (1)
+
+Haszno Score: **83**/100
+
+- [Létesítés támogató munkatárs (Dél-Pest)](https://haszno.com/hu/allasok/kulso/841178) – Budapest · **83** · 🆕
+
 ## Festo (1)
 
 Haszno Score: **73**/100
@@ -146,9 +156,9 @@ Haszno Score: **75**/100
 
 ## Nemzeti Elelmiszerlanc Biztonsagi Hivatal (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Inspektor](https://haszno.com/hu/allasok/kulso/284217) – Budapest · **80**
+- [Inspektor](https://haszno.com/hu/allasok/kulso/284217) – Budapest · **75**
 
 ## Nyergesújfalu Város Önkormányzata (1)
 
@@ -177,9 +187,9 @@ Haszno Score: **81**/100
 
 ## Samsung Sdi Magyarország Zrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Létesítményi tűzoltó](https://haszno.com/hu/allasok/kulso/434364) – Göd · **78**
+- [Létesítményi tűzoltó](https://haszno.com/hu/allasok/kulso/434364) – Göd · **73**
 
 ## Securitas (5)
 
@@ -199,10 +209,10 @@ Haszno Score: **83**/100
 
 ## The St Regis Budapest Hotel (2)
 
-Haszno Score: **68**/100
+Haszno Score: **65**/100
 
 - [Executive housekeeper](https://haszno.com/hu/allasok/kulso/434329) – Budapest · **65**
-- [Housekeeping supervisor](https://haszno.com/hu/allasok/kulso/276658) – Budapest · **70**
+- [Housekeeping supervisor](https://haszno.com/hu/allasok/kulso/276658) – Budapest · **65**
 
 ## Top Clean 87 Kft (1)
 

@@ -633,7 +633,7 @@ Haszno Score: **76**/100
 
 - [Senior Software Engineer, Windows/Enterprise](https://haszno.com/hu/allasok/kulso/824058) – France · remote · **82**
 - [Strategic Account Manager, Firefox Enterprise](https://haszno.com/hu/allasok/kulso/809730) – France · remote · **82**
-- [Contract Senior Software Engineer, Firefox](https://haszno.com/hu/allasok/kulso/696093) – France · remote · **78**
+- [Contract Senior Software Engineer, Firefox](https://haszno.com/hu/allasok/kulso/696093) – France · remote · **76**
 - [Firefox Enterprise Partnership Lead (France)](https://haszno.com/hu/allasok/kulso/665665) – France · remote · **71**
 - [Staff Performance Engineer, JavaScript Engine (SpiderMonkey)](https://haszno.com/hu/allasok/kulso/516723) – France · remote · **68**
 
@@ -1047,13 +1047,13 @@ Haszno Score: **72**/100
 
 ## Sopra Steria (13)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
-- [My Job For Spain](https://haszno.com/hu/allasok/kulso/689854) – France · **72**
-- [consultant](https://haszno.com/hu/allasok/kulso/689853) – France · **72**
-- [Ingénieur cloud](https://haszno.com/hu/allasok/kulso/689834) – France · **72**
-- [RS Ingénieur Cloud - Paris](https://haszno.com/hu/allasok/kulso/689832) – France · **72**
-- [Manager Architecte Entreprise](https://haszno.com/hu/allasok/kulso/689830) – France · **72**
+- [My Job For Spain](https://haszno.com/hu/allasok/kulso/689854) – France · **70**
+- [consultant](https://haszno.com/hu/allasok/kulso/689853) – France · **70**
+- [Ingénieur cloud](https://haszno.com/hu/allasok/kulso/689834) – France · **70**
+- [RS Ingénieur Cloud - Paris](https://haszno.com/hu/allasok/kulso/689832) – France · **70**
+- [Manager Architecte Entreprise](https://haszno.com/hu/allasok/kulso/689830) – France · **70**
 - [dev java 2](https://haszno.com/hu/allasok/kulso/689815) – France · **72**
 - [Java/Angular Module Lead](https://haszno.com/hu/allasok/kulso/689798) – France · **72**
 - [Hiring Manager - Sopra Steria Germany](https://haszno.com/hu/allasok/kulso/689793) – France · **72**

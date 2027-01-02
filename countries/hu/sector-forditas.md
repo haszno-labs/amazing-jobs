@@ -1,8 +1,12 @@
 # Translation – Fordítás · Hungary – Magyarország
 
-43 open jobs · 26 companies · Haszno Score 75/100
+44 open jobs · 27 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Kínai tolmács diákmunka](https://haszno.com/hu/allasok/kulso/841321) – Furge Diak Iskolaszövetkezet – Szeged · **85** · 🆕
 
 ## ABACUS MEDICINE (1)
 
@@ -45,6 +49,12 @@ Haszno Score: **78**/100
 Haszno Score: **75**/100
 
 - [Vendor Operations Coordinator - Czech Speaker](https://haszno.com/hu/allasok/kulso/659359) – Budapest · **75**
+
+## Furge Diak Iskolaszövetkezet (1)
+
+Haszno Score: **85**/100
+
+- [Kínai tolmács diákmunka](https://haszno.com/hu/allasok/kulso/841321) – Szeged · **85** · 🆕
 
 ## GE HealthCare (1)
 
@@ -100,9 +110,9 @@ Haszno Score: **78**/100
 
 ## One World Global Services (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Hungarian\:Interpreter](https://haszno.com/hu/allasok/kulso/375021) – Hungary · remote · **77**
+- [Hungarian\:Interpreter](https://haszno.com/hu/allasok/kulso/375021) – Hungary · remote · **75**
 
 ## Opella (1)
 

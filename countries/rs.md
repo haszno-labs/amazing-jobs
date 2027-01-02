@@ -736,9 +736,9 @@ Haszno Score: **56**/100
 
 ## Ball Corporation (1)
 
-Haszno Score: **62**/100
+Haszno Score: **64**/100
 
-- [Operater/-ka u proizvodnji](https://haszno.com/hu/allasok/kulso/687811) – Beograd · **62**
+- [Operater/-ka u proizvodnji](https://haszno.com/hu/allasok/kulso/687811) – Beograd · **64**
 
 ## Banca Intesa a.d. (1)
 

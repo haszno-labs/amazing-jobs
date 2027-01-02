@@ -1,10 +1,10 @@
 # China – Kína
 
-109 open jobs · 56 companies · Haszno Score 72/100 · 🆕 8 new in 24 h
+109 open jobs · 56 companies · Haszno Score 72/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
 - [Technical Product Manager - AI Neobank](https://haszno.com/hu/allasok/kulso/840477) – Bjak – China · **80** · 🆕
 - [CEO - AI Neobank](https://haszno.com/hu/allasok/kulso/840544) – Bjak – China · **80** · 🆕
@@ -13,7 +13,6 @@
 - [Senior MSL (Home Office, CN)](https://haszno.com/hu/allasok/kulso/827318) – Grifols – China · **73** · 🆕
 - [Lead Engineer (China)](https://haszno.com/hu/allasok/kulso/828999) – Bjak – China · remote · **76** · 🆕
 - [Gas Power China Resource Manager](https://haszno.com/hu/allasok/kulso/827421) – GE Vernova – China · **80** · 🆕
-- [Lead Engineer - Wealth Management Apps](https://haszno.com/hu/allasok/kulso/829018) – Bjak – China · remote · **76** · 🆕
 
 ## ABB (1)
 
@@ -105,7 +104,7 @@ Haszno Score: **75**/100
 - [Founder's Office](https://haszno.com/hu/allasok/kulso/829042) – China · remote · **78**
 - [Chief of Staff - AI Neobank App](https://haszno.com/hu/allasok/kulso/829040) – China · remote · **76**
 - [Special Officer](https://haszno.com/hu/allasok/kulso/829037) – China · remote · **76**
-- [Lead Engineer - Wealth Management Apps](https://haszno.com/hu/allasok/kulso/829018) – China · remote · **76** · 🆕
+- [Lead Engineer - Wealth Management Apps](https://haszno.com/hu/allasok/kulso/829018) – China · remote · **76**
 - [Lead Engineer (China)](https://haszno.com/hu/allasok/kulso/828999) – China · remote · **76** · 🆕
 - [Technical Product Manager - AI Finance](https://haszno.com/hu/allasok/kulso/822696) – China · **80**
 - [Product Manager - AI Finance](https://haszno.com/hu/allasok/kulso/822682) – China · **80**

@@ -1,11 +1,12 @@
 # Székesfehérvár · Hungary – Magyarország
 
-91 open jobs · 60 companies · Haszno Score 78/100 · 🆕 7 new in 24 h
+93 open jobs · 61 companies · Haszno Score 78/100 · 🆕 8 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
+- [Automatizálási mérnök](https://haszno.com/hu/allasok/kulso/841254) – Howmet Kofem Kft. Kerektermekgyar – Székesfehérvár · **81** · 🆕
 - [Mobil-szerviztechnikus](https://haszno.com/hu/allasok/kulso/832487) – Vertes Ker Kft. – Székesfehérvár · **83** · 🆕
 - [Bútor összeszerelő](https://haszno.com/hu/allasok/kulso/832490) – Momax – Székesfehérvár · **75** · 🆕
 - [Elektromos karbantartó](https://haszno.com/hu/allasok/kulso/832494) – Adecco Kft. – Székesfehérvár · **85** · 🆕
@@ -53,9 +54,9 @@ Haszno Score: **73**/100
 
 ## Arconic Kofem Mill Products Hungary Kft. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Junior Logisztikai munkatárs](https://haszno.com/hu/allasok/kulso/484080) – Székesfehérvár · **75**
+- [Junior Logisztikai munkatárs](https://haszno.com/hu/allasok/kulso/484080) – Székesfehérvár · **70**
 
 ## ASSA ABLOY Group (2)
 
@@ -109,9 +110,9 @@ Haszno Score: **65**/100
 
 ## Futar Hr Kft. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [Étel- és Csomagfutár (Székesfehérvár)](https://haszno.com/hu/allasok/kulso/769772) – Székesfehérvár · **81**
+- [Étel- és Csomagfutár (Székesfehérvár)](https://haszno.com/hu/allasok/kulso/769772) – Székesfehérvár · **76**
 
 ## Garzon Butor Zrt. (1)
 
@@ -153,11 +154,12 @@ Haszno Score: **74**/100
 - [Gépjárműszerelő](https://haszno.com/hu/allasok/kulso/694406) – Székesfehérvár · **68**
 - [Vízműkezelő](https://haszno.com/hu/allasok/kulso/620215) – Székesfehérvár · **71**
 
-## Howmet Kofem Kft. Kerektermekgyar (1)
+## Howmet Kofem Kft. Kerektermekgyar (2)
 
-Haszno Score: **78**/100
+Haszno Score: **81**/100
 
-- [EHS mérnök](https://haszno.com/hu/allasok/kulso/781571) – Székesfehérvár · **78**
+- [Automatizálási mérnök](https://haszno.com/hu/allasok/kulso/841254) – Székesfehérvár · **81** · 🆕
+- [EHS mérnök](https://haszno.com/hu/allasok/kulso/781571) – Székesfehérvár · **81**
 
 ## Howmet-Köfém Kft. (4)
 
@@ -190,9 +192,9 @@ Haszno Score: **76**/100
 
 ## K H Bank Zrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **81**/100
 
-- [szakmai gyakorlat – (nagy)vállalati banki hálózat - Székesfehérvár](https://haszno.com/hu/allasok/kulso/589158) – Székesfehérvár · **78**
+- [szakmai gyakorlat – (nagy)vállalati banki hálózat - Székesfehérvár](https://haszno.com/hu/allasok/kulso/589158) – Székesfehérvár · **81**
 
 ## Kfc (1)
 
@@ -223,6 +225,12 @@ Haszno Score: **66**/100
 Haszno Score: **77**/100
 
 - [Bolti dolgozó - Székesfehérvár, Farkasvermi köz 1. (8 órás munkaidő)](https://haszno.com/hu/allasok/kulso/644109) – Székesfehérvár · **77**
+
+## Mads Marton Aron Iskolaszövetkezet (1)
+
+Haszno Score: **85**/100
+
+- [Hétvégi promóter diákmunka Székesfehérváron](https://haszno.com/hu/allasok/kulso/841314) – Székesfehérvár · **85**
 
 ## Magyar Posta Zrt. (2)
 
@@ -311,7 +319,7 @@ Haszno Score: **82**/100
 - [Elektromos gépkarbantaró - kiemelkedő juttatásokkal](https://haszno.com/hu/allasok/kulso/781558) – Székesfehérvár · **85**
 - [Gazdasági ügyvezető](https://haszno.com/hu/allasok/kulso/672929) – Székesfehérvár · **85**
 - [Műszaki értékesítési vezető](https://haszno.com/hu/allasok/kulso/672927) – Székesfehérvár · **85**
-- [Gazdasági ügyvezető](https://haszno.com/hu/allasok/kulso/629802) – Székesfehérvár · **83**
+- [Gazdasági ügyvezető](https://haszno.com/hu/allasok/kulso/629802) – Székesfehérvár · **78**
 - [Bérszámfejtő](https://haszno.com/hu/allasok/kulso/619689) – Székesfehérvár · **78**
 - [Gépkezelő](https://haszno.com/hu/allasok/kulso/546163) – Székesfehérvár · **78**
 - [Junior vállalati jogi munkatárs – német nyelvtudással](https://haszno.com/hu/allasok/kulso/366629) – Székesfehérvár · **80**

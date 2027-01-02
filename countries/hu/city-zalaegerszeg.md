@@ -1,11 +1,12 @@
 # Zalaegerszeg · Hungary – Magyarország
 
-38 open jobs · 19 companies · Haszno Score 79/100 · 🆕 1 new in 24 h
+39 open jobs · 20 companies · Haszno Score 79/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Építőipari szakmunkások, segédmunkás](https://haszno.com/hu/allasok/kulso/841334) – Architect Dent Kereskedelmi és Szolgáltató Kft. – Zalaegerszeg · **78** · 🆕
 - [Raktári anyagmozgató-targoncás](https://haszno.com/hu/allasok/kulso/832669) – Flextronics International Kft. – Zalaegerszeg · **85** · 🆕
 
 ## Anton Paar (1)
@@ -13,6 +14,12 @@
 Haszno Score: **70**/100
 
 - [CNC Machinist (m/f/d)](https://haszno.com/hu/allasok/kulso/693669) – Zalaegerszeg · **70**
+
+## Architect Dent Kereskedelmi és Szolgáltató Kft. (1)
+
+Haszno Score: **78**/100
+
+- [Építőipari szakmunkások, segédmunkás](https://haszno.com/hu/allasok/kulso/841334) – Zalaegerszeg · **78** · 🆕
 
 ## Biofilter Zrt. (1)
 

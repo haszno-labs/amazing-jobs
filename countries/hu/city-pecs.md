@@ -1,6 +1,6 @@
 # Pécs · Hungary – Magyarország
 
-65 open jobs · 43 companies · Haszno Score 79/100
+65 open jobs · 43 companies · Haszno Score 78/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -18,9 +18,9 @@ Haszno Score: **71**/100
 
 ## Ballia Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Konyhai dolgozó](https://haszno.com/hu/allasok/kulso/769780) – Pécs · **78**
+- [Konyhai dolgozó](https://haszno.com/hu/allasok/kulso/769780) – Pécs · **73**
 
 ## Bat Pecsi Dohanygyar Kft. (1)
 
@@ -30,9 +30,9 @@ Haszno Score: **73**/100
 
 ## Cnc Partner Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [CNC Gépbeállító](https://haszno.com/hu/allasok/kulso/629860) – Pécs · **73**
+- [CNC Gépbeállító](https://haszno.com/hu/allasok/kulso/629860) – Pécs · **68**
 
 ## Concentrix (9)
 
@@ -57,17 +57,17 @@ Haszno Score: **81**/100
 
 ## Decathlon (3)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
-- [Sporttanácsadó - Pécs](https://haszno.com/hu/allasok/kulso/769786) – Pécs · **77**
+- [Sporttanácsadó - Pécs](https://haszno.com/hu/allasok/kulso/769786) – Pécs · **72**
 - [Vevőszolgálati munkatárs - Pécs](https://haszno.com/hu/allasok/kulso/644016) – Pécs · **75**
 - [Sporttanácsadó - Pécs (részmunkaidő)](https://haszno.com/hu/allasok/kulso/593752) – Pécs · **77**
 
 ## Elmu Halozati Eloszto Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
-- [Hálózati tervezési szakértő](https://haszno.com/hu/allasok/kulso/459098) – Pécs · **70**
+- [Hálózati tervezési szakértő](https://haszno.com/hu/allasok/kulso/459098) – Pécs · **73**
 
 ## EUTALENTS (1)
 
@@ -173,22 +173,22 @@ Haszno Score: **74**/100
 
 ## Padthaiwokbar Kft. (2)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [éttermi dolgozó (wok-előkészítő) - Pécs](https://haszno.com/hu/allasok/kulso/629858) – Pécs · **78**
-- [Mosogató - Pécs](https://haszno.com/hu/allasok/kulso/629857) – Pécs · **78**
+- [éttermi dolgozó (wok-előkészítő) - Pécs](https://haszno.com/hu/allasok/kulso/629858) – Pécs · **73**
+- [Mosogató - Pécs](https://haszno.com/hu/allasok/kulso/629857) – Pécs · **73**
 
 ## Pepco Hungary Kft. (1)
 
-Haszno Score: **85**/100
+Haszno Score: **80**/100
 
-- [Üzletvezető (Pécs)](https://haszno.com/hu/allasok/kulso/769781) – Pécs · **85**
+- [Üzletvezető (Pécs)](https://haszno.com/hu/allasok/kulso/769781) – Pécs · **80**
 
 ## Prec Tech Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [CNC gépkezelő / fémforgácsoló](https://haszno.com/hu/allasok/kulso/629859) – Pécs · **73**
+- [CNC gépkezelő / fémforgácsoló](https://haszno.com/hu/allasok/kulso/629859) – Pécs · **68**
 
 ## Prodiák Iskolaszövetkezet (4)
 
@@ -213,9 +213,9 @@ Haszno Score: **78**/100
 
 ## Seiren Hungary Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Mechanikus karbantartó](https://haszno.com/hu/allasok/kulso/629855) – Pécs · **76**
+- [Mechanikus karbantartó](https://haszno.com/hu/allasok/kulso/629855) – Pécs · **71**
 
 ## Shell Pécs Zsolnay Vilmos utca 4. (1)
 
@@ -231,9 +231,9 @@ Haszno Score: **75**/100
 
 ## Szabo Nandor Belane (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Szakács](https://haszno.com/hu/allasok/kulso/769779) – Pécs · **70**
+- [Szakács](https://haszno.com/hu/allasok/kulso/769779) – Pécs · **65**
 
 ## Tettye Forrásház Zrt. (2)
 
@@ -244,15 +244,15 @@ Haszno Score: **86**/100
 
 ## Toyota Anyagmozgatas Magyarország Kft. (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Szerviztechnikus- Pécs és vonzáskörzete](https://haszno.com/hu/allasok/kulso/484127) – Pécs · **70**
+- [Szerviztechnikus- Pécs és vonzáskörzete](https://haszno.com/hu/allasok/kulso/484127) – Pécs · **65**
 
 ## Trenkwalder (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Recruitment tanácsadó](https://haszno.com/hu/allasok/kulso/769776) – Pécs · **77**
+- [Recruitment tanácsadó](https://haszno.com/hu/allasok/kulso/769776) – Pécs · **72**
 
 ## Unicredit Bank Zrt. (1)
 
@@ -268,9 +268,9 @@ Haszno Score: **88**/100
 
 ## Warema Sun Shading Systems Hungary Korlátolt Felelősségű Társaság (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Árnyékoló összeszerelő](https://haszno.com/hu/allasok/kulso/769788) – Pécs · **78**
+- [Árnyékoló összeszerelő](https://haszno.com/hu/allasok/kulso/769788) – Pécs · **73**
 
 ## WHC Diák Iskolaszövetkezet (1)
 

@@ -1,15 +1,16 @@
 # Debrecen · Hungary – Magyarország
 
-119 open jobs · 80 companies · Haszno Score 77/100 · 🆕 8 new in 24 h
+120 open jobs · 80 companies · Haszno Score 77/100 · 🆕 9 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
+- [Termelési technikus (FAM)](https://haszno.com/hu/allasok/kulso/841244) – Contemporary Amperex Technology Hungary Kft. Cath – Debrecen · **88** · 🆕
 - [Export Sales Coordinator](https://haszno.com/hu/allasok/kulso/832516) – Beck And Partners Kft. – Debrecen · **85** · 🆕
 - [Piaci Elemző](https://haszno.com/hu/allasok/kulso/832517) – Beck And Partners Kft. – Debrecen · **85** · 🆕
 - [Brand Manager](https://haszno.com/hu/allasok/kulso/832518) – Beck And Partners Kft. – Debrecen · **85** · 🆕
-- [ügyfélszolgálati munkatárs - Debrecen](https://haszno.com/hu/allasok/kulso/832521) – K H Bank Zrt. – Debrecen · **85** · 🆕
+- [ügyfélszolgálati munkatárs - Debrecen](https://haszno.com/hu/allasok/kulso/832521) – K H Bank Zrt. – Debrecen · **88** · 🆕
 - [Targoncavezető](https://haszno.com/hu/allasok/kulso/832523) – Landewyck Magyarország Kft. – Debrecen · **81** · 🆕
 - [Projektmérnök](https://haszno.com/hu/allasok/kulso/832525) – Grafton Recruitment – Debrecen · **77** · 🆕
 - [Csomagolási operátor - külső csomagolási projektek](https://haszno.com/hu/allasok/kulso/832526) – Deufol Hungary Kft. – Debrecen · **78** · 🆕
@@ -103,12 +104,13 @@ Haszno Score: **76**/100
 - [Szerszámkészítõ](https://haszno.com/hu/allasok/kulso/650851) – Debrecen · **76**
 - [CNC marós](https://haszno.com/hu/allasok/kulso/650772) – Debrecen · **76**
 
-## Contemporary Amperex Technology Hungary Kft. Cath (5)
+## Contemporary Amperex Technology Hungary Kft. Cath (6)
 
-Haszno Score: **81**/100
+Haszno Score: **83**/100
 
+- [Termelési technikus (FAM)](https://haszno.com/hu/allasok/kulso/841244) – Debrecen · **88** · 🆕
 - [Raktári csomagoló](https://haszno.com/hu/allasok/kulso/781596) – Debrecen · **84**
-- [Termelési oktató](https://haszno.com/hu/allasok/kulso/760965) – Debrecen · **79**
+- [Termelési oktató](https://haszno.com/hu/allasok/kulso/760965) – Debrecen · **83**
 - [Targoncavezető - Greenpower Energy](https://haszno.com/hu/allasok/kulso/760905) – Debrecen · **83**
 - [Raktári adminisztrátor](https://haszno.com/hu/allasok/kulso/760831) – Debrecen · **83**
 - [Raktári kézi anyagmozgató](https://haszno.com/hu/allasok/kulso/248577) – Debrecen · **74**
@@ -164,9 +166,9 @@ Haszno Score: **69**/100
 
 ## Dhl Supply Chain Magyarország Kft. (1)
 
-Haszno Score: **71**/100
+Haszno Score: **74**/100
 
-- [HR Koordinátor](https://haszno.com/hu/allasok/kulso/248579) – Debrecen · **71**
+- [HR Koordinátor](https://haszno.com/hu/allasok/kulso/248579) – Debrecen · **74**
 
 ## DP World (2)
 
@@ -282,9 +284,9 @@ Haszno Score: **73**/100
 
 ## K H Bank Zrt. (1)
 
-Haszno Score: **85**/100
+Haszno Score: **88**/100
 
-- [ügyfélszolgálati munkatárs - Debrecen](https://haszno.com/hu/allasok/kulso/832521) – Debrecen · **85** · 🆕
+- [ügyfélszolgálati munkatárs - Debrecen](https://haszno.com/hu/allasok/kulso/832521) – Debrecen · **88** · 🆕
 
 ## Keri Pharma Hungary Kft. (1)
 
@@ -307,9 +309,9 @@ Haszno Score: **74**/100
 
 ## Lvc Diamond Kft. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **71**/100
 
-- [Helpdesk szakértő (Debrecen)](https://haszno.com/hu/allasok/kulso/629778) – Debrecen · **76**
+- [Helpdesk szakértő (Debrecen)](https://haszno.com/hu/allasok/kulso/629778) – Debrecen · **71**
 
 ## Mads Marton Aron Iskolaszövetkezet (2)
 
@@ -496,9 +498,9 @@ Haszno Score: **67**/100
 
 ## Tranzit Ker Zrt. (2)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Állattenyésztő mérnök](https://haszno.com/hu/allasok/kulso/629742) – Debrecen · **81**
+- [Állattenyésztő mérnök](https://haszno.com/hu/allasok/kulso/629742) – Debrecen · **76**
 - [Munkaügyi, bér- és TB ügyintéző](https://haszno.com/hu/allasok/kulso/248578) – Debrecen · **69**
 
 ## Trenkwalder (3)

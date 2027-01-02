@@ -1271,7 +1271,7 @@ Haszno Score: **68**/100
 
 Haszno Score: **72**/100
 
-- [Test Job for SR8](https://haszno.com/hu/allasok/kulso/689833) – India · **72**
+- [Test Job for SR8](https://haszno.com/hu/allasok/kulso/689833) – India · **70**
 - [R&amp;D Project Lead-Mobile (iOS)](https://haszno.com/hu/allasok/kulso/689827) – India · **72**
 - [Copy of test release july 25 remote](https://haszno.com/hu/allasok/kulso/689807) – India · **72**
 - [TPL\_SSG\_INDIA\_EN 29th Dec](https://haszno.com/hu/allasok/kulso/689796) – India · **72**

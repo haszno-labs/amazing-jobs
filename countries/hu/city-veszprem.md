@@ -183,9 +183,9 @@ Haszno Score: **76**/100
 
 ## Tudatos Diak Iskolaszövetkezet (1)
 
-Haszno Score: **85**/100
+Haszno Score: **83**/100
 
-- [AI &amp; Social Marketing Gyakornok - Veszprém - Diákmunka](https://haszno.com/hu/allasok/kulso/813763) – Veszprém · **85**
+- [AI &amp; Social Marketing Gyakornok - Veszprém - Diákmunka](https://haszno.com/hu/allasok/kulso/813763) – Veszprém · **83**
 
 ## Valeo (6)
 

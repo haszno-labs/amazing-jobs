@@ -54,11 +54,11 @@ Haszno Score: **79**/100
 
 ## 6ix (3)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [SaaS Account Executive, Public Companies](https://haszno.com/hu/allasok/kulso/689858) – Canada · **68**
-- [Digital Marketing Strategist](https://haszno.com/hu/allasok/kulso/689855) – Canada · **68**
-- [Digital Project Manager](https://haszno.com/hu/allasok/kulso/689851) – Canada · **68**
+- [SaaS Account Executive, Public Companies](https://haszno.com/hu/allasok/kulso/689858) – Canada · **66**
+- [Digital Marketing Strategist](https://haszno.com/hu/allasok/kulso/689855) – Canada · **66**
+- [Digital Project Manager](https://haszno.com/hu/allasok/kulso/689851) – Canada · **66**
 
 ## Aequilibrium (2)
 
@@ -1104,9 +1104,9 @@ Haszno Score: **64**/100
 
 ## One World Global Services (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Canadian Spanish Interpreter](https://haszno.com/hu/allasok/kulso/793573) – Canada · **77**
+- [Canadian Spanish Interpreter](https://haszno.com/hu/allasok/kulso/793573) – Canada · **75**
 
 ## Onlea (1)
 

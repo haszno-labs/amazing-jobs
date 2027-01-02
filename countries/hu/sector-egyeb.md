@@ -1,15 +1,12 @@
 # Other – Egyéb · Hungary – Magyarország
 
-209 open jobs · 118 companies · Haszno Score 75/100 · 🆕 4 new in 24 h
+204 open jobs · 114 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
-- [Vasútforgalmi munkatárs](https://haszno.com/hu/allasok/kulso/832584) – Szabadteri Neprajzi Muzeum – Szentendre · **73** · 🆕
-- [Készletgazda - Gyál](https://haszno.com/hu/allasok/kulso/832595) – Dhl Supply Chain Magyarország Kft. – Gyál · **85** · 🆕
 - [Nemzetközi ellátástervező](https://haszno.com/hu/allasok/kulso/832619) – Trenkwalder – Mateszalka · **77** · 🆕
-- [Patikalátogató (Fejér/Somogy/Veszprém/Pest vármegyék)](https://haszno.com/hu/allasok/kulso/832606) – Krka Magyarország Kft. – Veszprém · **70** · 🆕
 
 ## ABACUS MEDICINE (1)
 
@@ -88,13 +85,13 @@ Haszno Score: **78**/100
 
 ## Bkk Zrt. (6)
 
-Haszno Score: **71**/100
+Haszno Score: **68**/100
 
 - [Várostérségi Koordinációs Munkatárs](https://haszno.com/hu/allasok/kulso/659325) – Budapest · **71**
-- [Forgalmi Modellező](https://haszno.com/hu/allasok/kulso/629827) – Hungary · **70**
-- [Közösségi Közlekedési Hálózattervező](https://haszno.com/hu/allasok/kulso/629826) – Hungary · **70**
-- [Senior Minőségmenedzsment Munkatárs](https://haszno.com/hu/allasok/kulso/629824) – Hungary · **70**
-- [Senior Szolgáltatásmonitoring Munkatárs](https://haszno.com/hu/allasok/kulso/629823) – Hungary · **70**
+- [Forgalmi Modellező](https://haszno.com/hu/allasok/kulso/629827) – Hungary · **65**
+- [Közösségi Közlekedési Hálózattervező](https://haszno.com/hu/allasok/kulso/629826) – Hungary · **65**
+- [Senior Minőségmenedzsment Munkatárs](https://haszno.com/hu/allasok/kulso/629824) – Hungary · **65**
+- [Senior Szolgáltatásmonitoring Munkatárs](https://haszno.com/hu/allasok/kulso/629823) – Hungary · **65**
 - [Részvételiségi munkatárs (Határozott időre)](https://haszno.com/hu/allasok/kulso/585208) – Budapest · **75**
 
 ## BlackBelt (2)
@@ -204,14 +201,14 @@ Haszno Score: **78**/100
 
 ## Decathlon (7)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
 - [Sporttanácsadó - Dunakeszi](https://haszno.com/hu/allasok/kulso/780983) – Dunakeszi · **80**
 - [Sporttanácsadó - Maglód](https://haszno.com/hu/allasok/kulso/780982) – Eger · **80**
 - [Fitnesz sporttanácsadó – Maglód (részmunkaidő)](https://haszno.com/hu/allasok/kulso/780981) – Eger · **82**
 - [Sporttanácsadó - Corvin](https://haszno.com/hu/allasok/kulso/780977) – Budapest · **82**
 - [Futás Sporttanácsadó - Budaörs](https://haszno.com/hu/allasok/kulso/780974) – Budaörs · **82**
-- [Sporttanácsadó - Pécs](https://haszno.com/hu/allasok/kulso/769786) – Pécs · **77**
+- [Sporttanácsadó - Pécs](https://haszno.com/hu/allasok/kulso/769786) – Pécs · **72**
 - [Sporttanácsadó - Pécs (részmunkaidő)](https://haszno.com/hu/allasok/kulso/593752) – Pécs · **77**
 
 ## Deutsche Telekom (1)
@@ -225,12 +222,6 @@ Haszno Score: **62**/100
 Haszno Score: **84**/100
 
 - [Net Ops Agent](https://haszno.com/hu/allasok/kulso/775550) – Budapest · **84**
-
-## Dhl Supply Chain Magyarország Kft. (1)
-
-Haszno Score: **85**/100
-
-- [Készletgazda - Gyál](https://haszno.com/hu/allasok/kulso/832595) – Gyál · **85** · 🆕
 
 ## Diákmunka \| euDiákok Iskolaszövetkezet (24)
 
@@ -370,12 +361,6 @@ Haszno Score: **77**/100
 
 - [iskolapszichológus](https://haszno.com/hu/allasok/kulso/579447) – Győr · **77**
 
-## Hamori Waldorf Altalanos Iskola Gimnazium és Alapfoku Muveszeti Iskola (1)
-
-Haszno Score: **78**/100
-
-- [Osztálytanító](https://haszno.com/hu/allasok/kulso/687684) – Miskolc · **78**
-
 ## Hotel Ozon Kft. (1)
 
 Haszno Score: **78**/100
@@ -432,12 +417,6 @@ Haszno Score: **73**/100
 Haszno Score: **72**/100
 
 - [Gát- és csatornaőr](https://haszno.com/hu/allasok/kulso/644080) – Szeghalom · **72**
-
-## Krka Magyarország Kft. (1)
-
-Haszno Score: **70**/100
-
-- [Patikalátogató (Fejér/Somogy/Veszprém/Pest vármegyék)](https://haszno.com/hu/allasok/kulso/832606) – Veszprém · **70** · 🆕
 
 ## Lidl (3)
 
@@ -530,9 +509,9 @@ Haszno Score: **80**/100
 
 ## Mortoff Informatikai Tanacsado és Szolgáltató Kft. (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [BI fejlesztő](https://haszno.com/hu/allasok/kulso/769754) – Hungary · **75**
+- [BI fejlesztő](https://haszno.com/hu/allasok/kulso/769754) – Hungary · **70**
 
 ## MŰISZ Iskolaszövetkezet (2)
 
@@ -565,11 +544,10 @@ Haszno Score: **76**/100
 
 - [Kockázatkezelő munkatárs – vállalati üzletág](https://haszno.com/hu/allasok/kulso/640302) – Budapest · **76**
 
-## Pannonjob Kft. (2)
+## Pannonjob Kft. (1)
 
 Haszno Score: **85**/100
 
-- [Üzemviteli munkatárs](https://haszno.com/hu/allasok/kulso/781560) – Székesfehérvár · **85**
 - [Elektromos gépkarbantaró - kiemelkedő juttatásokkal](https://haszno.com/hu/allasok/kulso/781558) – Székesfehérvár · **85**
 
 ## Photon Energy Group (1)
@@ -594,10 +572,10 @@ Haszno Score: **91**/100
 
 ## Puppetworks Budapest Produkcios Kft. (2)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Sculptor](https://haszno.com/hu/allasok/kulso/769758) – Hungary · **75**
-- [Illustrator](https://haszno.com/hu/allasok/kulso/769756) – Hungary · **75**
+- [Sculptor](https://haszno.com/hu/allasok/kulso/769758) – Hungary · **70**
+- [Illustrator](https://haszno.com/hu/allasok/kulso/769756) – Hungary · **70**
 
 ## Quaker Houghton (1)
 
@@ -692,12 +670,6 @@ Haszno Score: **68**/100
 Haszno Score: **73**/100
 
 - [Change &amp; Engagement Specialist](https://haszno.com/hu/allasok/kulso/787062) – Budapest · **73**
-
-## Szabadteri Neprajzi Muzeum (1)
-
-Haszno Score: **73**/100
-
-- [Vasútforgalmi munkatárs](https://haszno.com/hu/allasok/kulso/832584) – Szentendre · **73** · 🆕
 
 ## T a M trans spedition, s.r.o. (1)
 

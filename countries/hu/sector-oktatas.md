@@ -1,8 +1,14 @@
 # Education – Oktatás · Hungary – Magyarország
 
-71 open jobs · 51 companies · Haszno Score 73/100
+77 open jobs · 55 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+
+- [Vasútforgalmi munkatárs](https://haszno.com/hu/allasok/kulso/832584) – Szabadteri Neprajzi Muzeum – Szentendre · **73** · 🆕
+- [Iskolaigazgató-helyettes](https://haszno.com/hu/allasok/kulso/841323) – Eduforyou Szakkepzo Iskola és Technikum – Pilisjaszfalu · **78** · 🆕
+- [Patikalátogató (Fejér/Somogy/Veszprém/Pest vármegyék)](https://haszno.com/hu/allasok/kulso/832606) – Krka Magyarország Kft. – Veszprém · **70** · 🆕
 
 ## Audi Hungaria Iskolakozpont Gyor (1)
 
@@ -24,12 +30,13 @@ Haszno Score: **63**/100
 - [Gyógypedagógus](https://haszno.com/hu/allasok/kulso/710043) – Berettyóújfalu · **63**
 - [Gyógypedagógus (értelmileg akadályozottak pedagógiája szakirányon)](https://haszno.com/hu/allasok/kulso/686433) – Hajdúszoboszló · **63**
 
-## Bernath Kalman Reformatus Gimnazium (2)
+## Bernath Kalman Reformatus Gimnazium (3)
 
-Haszno Score: **84**/100
+Haszno Score: **81**/100
 
-- [Iskolalelkészi](https://haszno.com/hu/allasok/kulso/750199) – Vác · **86**
-- [Matematika tanár](https://haszno.com/hu/allasok/kulso/417707) – Vác · **81**
+- [Matematika tanár](https://haszno.com/hu/allasok/kulso/841329) – Vác · **83**
+- [Iskolalelkészi](https://haszno.com/hu/allasok/kulso/750199) – Vác · **83**
+- [Matematika tanár](https://haszno.com/hu/allasok/kulso/417707) – Vác · **78**
 
 ## Bobita Varazspalota (1)
 
@@ -81,9 +88,9 @@ Haszno Score: **84**/100
 
 ## Contemporary Amperex Technology Hungary Kft. Cath (1)
 
-Haszno Score: **79**/100
+Haszno Score: **83**/100
 
-- [Termelési oktató](https://haszno.com/hu/allasok/kulso/760965) – Debrecen · **79**
+- [Termelési oktató](https://haszno.com/hu/allasok/kulso/760965) – Debrecen · **83**
 
 ## DATAPAO (1)
 
@@ -118,6 +125,12 @@ Haszno Score: **72**/100
 - [Német nyelv-bármely szakos tanár](https://haszno.com/hu/allasok/kulso/716694) – Sárkeresztúr · **71**
 - [Matematika szakos tanár](https://haszno.com/hu/allasok/kulso/716693) – Sárkeresztúr · **71**
 - [Magyar nyelv és irodalom szakos tanár](https://haszno.com/hu/allasok/kulso/716692) – Sárkeresztúr · **71**
+
+## Eduforyou Szakkepzo Iskola és Technikum (1)
+
+Haszno Score: **78**/100
+
+- [Iskolaigazgató-helyettes](https://haszno.com/hu/allasok/kulso/841323) – Pilisjaszfalu · **78** · 🆕
 
 ## Egri Tankerületi Központ (1)
 
@@ -164,13 +177,14 @@ Haszno Score: **83**/100
 
 - [Kisgyermeknevelő](https://haszno.com/hu/allasok/kulso/754796) – Győrladamér · **83**
 
-## Hamori Waldorf Altalanos Iskola Gimnazium és Alapfoku Muveszeti Iskola (4)
+## Hamori Waldorf Altalanos Iskola Gimnazium és Alapfoku Muveszeti Iskola (5)
 
-Haszno Score: **79**/100
+Haszno Score: **82**/100
 
-- [Osztálytanító](https://haszno.com/hu/allasok/kulso/750198) – Miskolc · **80**
-- [Testnevelés és Bothmer gimnasztika tanár](https://haszno.com/hu/allasok/kulso/669286) – Miskolc · **78**
-- [Tanító](https://haszno.com/hu/allasok/kulso/669285) – Miskolc · **78**
+- [Osztálytanító](https://haszno.com/hu/allasok/kulso/750198) – Miskolc · **85**
+- [Osztálytanító](https://haszno.com/hu/allasok/kulso/687684) – Miskolc · **83**
+- [Testnevelés és Bothmer gimnasztika tanár](https://haszno.com/hu/allasok/kulso/669286) – Miskolc · **83**
+- [Tanító](https://haszno.com/hu/allasok/kulso/669285) – Miskolc · **83**
 - [Osztálytanító](https://haszno.com/hu/allasok/kulso/669283) – Miskolc · **78**
 
 ## Harmonia Alapfoku Muveszeti Iskola (3)
@@ -210,6 +224,18 @@ Haszno Score: **68**/100
 Haszno Score: **80**/100
 
 - [óvodapedagógus](https://haszno.com/hu/allasok/kulso/754808) – Budapest · **80**
+
+## Krka Magyarország Kft. (1)
+
+Haszno Score: **70**/100
+
+- [Patikalátogató (Fejér/Somogy/Veszprém/Pest vármegyék)](https://haszno.com/hu/allasok/kulso/832606) – Veszprém · **70** · 🆕
+
+## Kucko (1)
+
+Haszno Score: **70**/100
+
+- [Óvópedagógus](https://haszno.com/hu/allasok/kulso/841330) – Maganovoda · **70**
 
 ## Laura Vicuna Romai Katolikus Ovoda (1)
 
@@ -271,6 +297,12 @@ Haszno Score: **78**/100
 Haszno Score: **78**/100
 
 - [Nevelőszülői tanácsadó](https://haszno.com/hu/allasok/kulso/507658) – Kecskemét · **78**
+
+## Szabadteri Neprajzi Muzeum (1)
+
+Haszno Score: **73**/100
+
+- [Vasútforgalmi munkatárs](https://haszno.com/hu/allasok/kulso/832584) – Szentendre · **73** · 🆕
 
 ## Szederinda Óvoda és Konyha (1)
 

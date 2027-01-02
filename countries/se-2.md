@@ -4562,9 +4562,9 @@ Haszno Score: **79**/100
 
 ## Mozilla (2)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
-- [Certificate Authority Program Steward](https://haszno.com/hu/allasok/kulso/696094) – Sweden · remote · **80**
+- [Certificate Authority Program Steward](https://haszno.com/hu/allasok/kulso/696094) – Sweden · remote · **78**
 - [Senior Security GRC Engineer](https://haszno.com/hu/allasok/kulso/537340) – Sweden · remote · **71**
 
 ## Mölndals kommun (12)

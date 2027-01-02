@@ -1,6 +1,6 @@
 # Switzerland – Svájc
 
-255 open jobs · 37 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+256 open jobs · 37 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -110,10 +110,11 @@ Haszno Score: **76**/100
 
 - [Account Manager Switzerland Remote](https://haszno.com/hu/allasok/kulso/684552) – Switzerland · **76**
 
-## Eth (7)
+## Eth (8)
 
 Haszno Score: **75**/100
 
+- [Bioinformatician Spatial Transcriptomics and Single-Cell Analysis](https://haszno.com/hu/allasok/kulso/841328) – Zurich · **75**
 - [Doctoral Student in Environmental Bioengineering](https://haszno.com/hu/allasok/kulso/823350) – Zurich · **75**
 - [Observatory Systems Engineer for LIFE Space Mission](https://haszno.com/hu/allasok/kulso/823349) – Zurich · **75**
 - [Program Manager, Global Industrial Technology Cooperation Center](https://haszno.com/hu/allasok/kulso/823335) – Zurich · **75**

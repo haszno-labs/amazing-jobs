@@ -2540,8 +2540,8 @@ Haszno Score: **70**/100
 - [New Member Onboarding Specialist - Remote](https://haszno.com/hu/allasok/kulso/697258) – United States · **70**
 - [Part-Time Client Experience Specialist - Remote](https://haszno.com/hu/allasok/kulso/697255) – United States · **70**
 - [Part-Time Remote Enrollment Advisor](https://haszno.com/hu/allasok/kulso/697253) – United States · **70**
-- [Work From Home - Part-Time Sales Representative](https://haszno.com/hu/allasok/kulso/689852) – United States · **70**
-- [Work From Home - Part-Time Enrollment Specialist](https://haszno.com/hu/allasok/kulso/689847) – United States · **70**
+- [Work From Home - Part-Time Sales Representative](https://haszno.com/hu/allasok/kulso/689852) – United States · **68**
+- [Work From Home - Part-Time Enrollment Specialist](https://haszno.com/hu/allasok/kulso/689847) – United States · **68**
 - [Remote Family Coverage Specialist](https://haszno.com/hu/allasok/kulso/689829) – United States · **70**
 - [Work From Home - Part-Time Client Services Representative](https://haszno.com/hu/allasok/kulso/689821) – United States · **70**
 - [Work From Home - Supplemental Insurance Representative](https://haszno.com/hu/allasok/kulso/689813) – United States · **70**
@@ -3764,9 +3764,9 @@ Haszno Score: **69**/100
 
 ## Ball Corporation (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Mgr, Automation and Support Systems (Remote, US)](https://haszno.com/hu/allasok/kulso/670969) – United States · **68**
+- [Mgr, Automation and Support Systems (Remote, US)](https://haszno.com/hu/allasok/kulso/670969) – United States · **70**
 
 ## Ballard Fish &amp; Oyster Co., LLC (1)
 
@@ -7819,7 +7819,7 @@ Haszno Score: **87**/100
 
 Haszno Score: **72**/100
 
-- [Workforce Modernization Architect](https://haszno.com/hu/allasok/kulso/696328) – United States · remote · **73**
+- [Workforce Modernization Architect](https://haszno.com/hu/allasok/kulso/696328) – United States · remote · **71**
 - [Senior Project Manager](https://haszno.com/hu/allasok/kulso/688734) – United States · remote · **69**
 - [Accounting Supervisor (west coast)](https://haszno.com/hu/allasok/kulso/675111) – United States · remote · **73**
 - [Business Analyst - Workforce Development Software](https://haszno.com/hu/allasok/kulso/675106) – United States · remote · **73**
@@ -8109,9 +8109,9 @@ Haszno Score: **70**/100
 
 ## Catalyst Pharmaceuticals, Inc. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Sr. Manager Medical Communications &amp; Congress Strategy](https://haszno.com/hu/allasok/kulso/689838) – United States · **73**
+- [Sr. Manager Medical Communications &amp; Congress Strategy](https://haszno.com/hu/allasok/kulso/689838) – United States · **71**
 
 ## CATER LAND CO, LLC (1)
 
@@ -8962,10 +8962,10 @@ Haszno Score: **69**/100
 
 ## Chooch AI (4)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
-- [Backend Software Engineer, Integrations](https://haszno.com/hu/allasok/kulso/689856) – United States · **68**
-- [Frontend Engineer, Product UI](https://haszno.com/hu/allasok/kulso/689841) – United States · **68**
+- [Backend Software Engineer, Integrations](https://haszno.com/hu/allasok/kulso/689856) – United States · **66**
+- [Frontend Engineer, Product UI](https://haszno.com/hu/allasok/kulso/689841) – United States · **66**
 - [Healthcare Implementation Project Coordinator](https://haszno.com/hu/allasok/kulso/689825) – United States · **68**
 - [Forward Deployed Engineer - Inventory Control Tower](https://haszno.com/hu/allasok/kulso/689823) – United States · **68**
 

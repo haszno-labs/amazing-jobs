@@ -2550,9 +2550,9 @@ Haszno Score: **70**/100
 
 ## Encyclopaedia Britannica, Inc. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Encyclopaedia Britannica Summer 2027 Internship Program](https://haszno.com/hu/allasok/kulso/689844) – United States · **73**
+- [Encyclopaedia Britannica Summer 2027 Internship Program](https://haszno.com/hu/allasok/kulso/689844) – United States · **71**
 
 ## Energage (2)
 
@@ -2919,10 +2919,10 @@ Haszno Score: **68**/100
 
 ## eSimplicity (2)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [DevSecOps Engineer](https://haszno.com/hu/allasok/kulso/689850) – United States · **68**
-- [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/689845) – United States · **68**
+- [DevSecOps Engineer](https://haszno.com/hu/allasok/kulso/689850) – United States · **66**
+- [Senior Data Engineer](https://haszno.com/hu/allasok/kulso/689845) – United States · **66**
 
 ## Esken Landscaping LLC (1)
 
@@ -3014,8 +3014,8 @@ Haszno Score: **70**/100
 
 Haszno Score: **70**/100
 
-- [Utilization Review Specialist](https://haszno.com/hu/allasok/kulso/689839) – United States · **70**
-- [Regional Account Manager - Midwest](https://haszno.com/hu/allasok/kulso/689835) – United States · **70**
+- [Utilization Review Specialist](https://haszno.com/hu/allasok/kulso/689839) – United States · **68**
+- [Regional Account Manager - Midwest](https://haszno.com/hu/allasok/kulso/689835) – United States · **68**
 - [Scheduling Coordinator](https://haszno.com/hu/allasok/kulso/689814) – United States · **70**
 - [Regional Account Manager - Kansas City](https://haszno.com/hu/allasok/kulso/689781) – United States · **70**
 - [Agentic AI Software Developer](https://haszno.com/hu/allasok/kulso/689773) – United States · **70**
@@ -3091,11 +3091,11 @@ Haszno Score: **76**/100
 
 ## Eve (3)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Director of Sales, Sales Development](https://haszno.com/hu/allasok/kulso/696332) – United States · remote · **71**
-- [Integrations Engineer](https://haszno.com/hu/allasok/kulso/696331) – United States · remote · **71**
-- [Legal AI Architect](https://haszno.com/hu/allasok/kulso/696329) – United States · remote · **69**
+- [Director of Sales, Sales Development](https://haszno.com/hu/allasok/kulso/696332) – United States · remote · **69**
+- [Integrations Engineer](https://haszno.com/hu/allasok/kulso/696331) – United States · remote · **69**
+- [Legal AI Architect](https://haszno.com/hu/allasok/kulso/696329) – United States · remote · **67**
 
 ## Event Flooring Contractors, LLC (1)
 
@@ -11125,11 +11125,11 @@ Haszno Score: **79**/100
 
 ## Jamf (3)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Account Executive \| SMB \| New Logo](https://haszno.com/hu/allasok/kulso/696334) – United States · remote · **79**
-- [Professional Services Engineer I](https://haszno.com/hu/allasok/kulso/696330) – United States · remote · **73**
-- [Senior Sales Development Representative \| LATAM](https://haszno.com/hu/allasok/kulso/696327) – United States · remote · **77**
+- [Account Executive \| SMB \| New Logo](https://haszno.com/hu/allasok/kulso/696334) – United States · remote · **77**
+- [Professional Services Engineer I](https://haszno.com/hu/allasok/kulso/696330) – United States · remote · **71**
+- [Senior Sales Development Representative \| LATAM](https://haszno.com/hu/allasok/kulso/696327) – United States · remote · **75**
 
 ## Jamie And Sons Painting, Inc. (1)
 

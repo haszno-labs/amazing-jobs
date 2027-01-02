@@ -7493,9 +7493,9 @@ Haszno Score: **67**/100
 
 ## The "REAL" Insurance Lady (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Agency Associate](https://haszno.com/hu/allasok/kulso/689831) – United States · **65**
+- [Agency Associate](https://haszno.com/hu/allasok/kulso/689831) – United States · **63**
 
 ## The Accomazzo Company (1)
 
@@ -11331,9 +11331,9 @@ Haszno Score: **67**/100
 
 ## Ware Malcomb (3)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
-- [Studio Manager, Architecture - Advanced Projects Group](https://haszno.com/hu/allasok/kulso/696335) – United States · remote · **73**
+- [Studio Manager, Architecture - Advanced Projects Group](https://haszno.com/hu/allasok/kulso/696335) – United States · remote · **71**
 - [Job Captain, Architecture - Advanced Projects Group](https://haszno.com/hu/allasok/kulso/642874) – United States · remote · **73**
 - [Project Manager, Architecture - Advanced Projects Group](https://haszno.com/hu/allasok/kulso/642863) – United States · remote · **73**
 

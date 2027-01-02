@@ -1,10 +1,10 @@
 # Country not given – Ország nincs megadva
 
-1,628 open jobs · 657 companies · Haszno Score 73/100 · 🆕 75 new in 24 h
+1,625 open jobs · 656 companies · Haszno Score 73/100 · 🆕 73 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (75)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (73)
 
 - [Copywriter](https://haszno.com/hu/allasok/kulso/840261) – Pergolux – Berlin \| Global Team · **80** · 🆕
 - [Unsolicited Application / Initiativbewerbung (all genders)](https://haszno.com/hu/allasok/kulso/840268) – væridion – Munich HQ · **80** · 🆕
@@ -15,7 +15,6 @@
 - [Medical Lab Report Holder - Freelance AI Data Contributor](https://haszno.com/hu/allasok/kulso/840529) – Mindrift – Brazil, Canada, Germany, Indonesia, Ireland, Israel, Norway, Poland, Portugal, Spain, Switzerland, Turkey, United Arab Emirates, United Kingdom · **57** · 🆕
 - [Korean Consecutive Interpreter](https://haszno.com/hu/allasok/kulso/840554) – Reviver Global – Mongolia · **73** · 🆕
 - [Product Quality Engineer (AI-Era Testing)](https://haszno.com/hu/allasok/kulso/840567) – Vidispine – Germany, Malaysia, Portugal · **75** · 🆕
-- [Senior Product Designer](https://haszno.com/hu/allasok/kulso/840569) – Super Dispatch – Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy Se · **77** · 🆕
 - [Medical Monitor, Rheumatology, Canada or Argentina](https://haszno.com/hu/allasok/kulso/840575) – Indero – Argentina, Canada · **80** · 🆕
 - [Werkstudentin oder Werkstudent Social Media und Content](https://haszno.com/hu/allasok/kulso/840273) – MACHacademy – Osnabrück · **69** · 🆕
 - [Enterprise Account Executive](https://haszno.com/hu/allasok/kulso/840601) – Wintermeyer Ventures – United Kingdom, United States · **80** · 🆕
@@ -46,7 +45,8 @@
 - [Application Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/836048) – MY Humancapital GmbH – Pfaffenhofen an der Ilm · **86** · 🆕
 - [Prozessingenieur (m/w/d)](https://haszno.com/hu/allasok/kulso/836051) – MY Humancapital GmbH – Pfaffenhofen an der Ilm · **86** · 🆕
 - [Teamleiter Technischer Vertrieb (m/w/d)](https://haszno.com/hu/allasok/kulso/836055) – MY Humancapital GmbH – Ulm · **88** · 🆕
-- … 35 more, marked 🆕 in the company list (all parts)
+- [Personalreferent HR Administration (m/w/d)](https://haszno.com/hu/allasok/kulso/836064) – MY Humancapital GmbH – Kassel · **86** · 🆕
+- … 33 more, marked 🆕 in the company list (all parts)
 
 ## 2innovate (1)
 
@@ -2788,9 +2788,9 @@ Haszno Score: **73**/100
 
 - [\#22 Forward Deployed Airflow Specialist](https://haszno.com/hu/allasok/kulso/783793) – Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dom · **73**
 
-## MY Humancapital GmbH (10)
+## MY Humancapital GmbH (8)
 
-Haszno Score: **84**/100
+Haszno Score: **85**/100
 
 - [(Senior) Sales Manager (m/w/d) - Technischer Vertrieb](https://haszno.com/hu/allasok/kulso/836071) – Burghausen · **88** · 🆕
 - [Private Banking Berater (m/w/d)](https://haszno.com/hu/allasok/kulso/836066) – Ulm · **88** · 🆕
@@ -2799,8 +2799,6 @@ Haszno Score: **84**/100
 - [Prozessingenieur (m/w/d)](https://haszno.com/hu/allasok/kulso/836051) – Pfaffenhofen an der Ilm · **86** · 🆕
 - [Application Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/836048) – Pfaffenhofen an der Ilm · **86** · 🆕
 - [Personalreferent HR Administration (m/w/d)](https://haszno.com/hu/allasok/kulso/679800) – Kassel · **79**
-- [Private Banking Berater (m/w/d)](https://haszno.com/hu/allasok/kulso/679797) – Ulm · **81**
-- [Teamleiter Technischer Vertrieb (m/w/d)](https://haszno.com/hu/allasok/kulso/679791) – Ulm · **81**
 - [Application Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/679782) – Pfaffenhofen an der Ilm · **79**
 
 ## Myanma Posts and Telecommunications (1)
@@ -3036,10 +3034,10 @@ Haszno Score: **70**/100
 
 ## One World Global Services (2)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [Lao Interpreter](https://haszno.com/hu/allasok/kulso/784252) – Lao People's Democratic Republic · **77**
-- [Spanish Graveyard OPI Interpreters](https://haszno.com/hu/allasok/kulso/666371) – Guatemala · **70**
+- [Lao Interpreter](https://haszno.com/hu/allasok/kulso/784252) – Lao People's Democratic Republic · **75**
+- [Spanish Graveyard OPI Interpreters](https://haszno.com/hu/allasok/kulso/666371) – Guatemala · **68**
 
 ## OneIMS Group (1)
 
@@ -4133,12 +4131,6 @@ Haszno Score: **58**/100
 
 - ["التسجيل الصوتي والتفريغ النصي – اللغة القبائلية"](https://haszno.com/hu/allasok/kulso/684520) – Algeria · **58**
 
-## Super Dispatch (1)
-
-Haszno Score: **77**/100
-
-- [Senior Product Designer](https://haszno.com/hu/allasok/kulso/840569) – Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy Se · **77** · 🆕
-
 ## Supersub (1)
 
 Haszno Score: **75**/100
@@ -4716,9 +4708,9 @@ Haszno Score: **63**/100
 
 ## Viseven (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Freelance Pharma &amp; Life Sciences Marketing Writer](https://haszno.com/hu/allasok/kulso/689846) – Romania, Ukraine · **68**
+- [Freelance Pharma &amp; Life Sciences Marketing Writer](https://haszno.com/hu/allasok/kulso/689846) – Romania, Ukraine · **66**
 
 ## Vision Markets - Your global growth in Machine Vision (1)
 
@@ -4792,7 +4784,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **68**/100
 
-- [Public Policy &amp; Government Affairs Senior Manager — EU](https://haszno.com/hu/allasok/kulso/827084) – Europe · **68** · 🆕
+- [Public Policy &amp; Government Affairs Senior Manager — EU](https://haszno.com/hu/allasok/kulso/827084) – Europe · **68**
 
 ## Western Governors University (1)
 

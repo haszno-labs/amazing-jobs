@@ -2970,10 +2970,10 @@ Haszno Score: **77**/100
 
 ## Sopra Steria (5)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
-- [Utvecklare C++](https://haszno.com/hu/allasok/kulso/689837) – Sweden · **72**
-- [Systemutvecklare .NET](https://haszno.com/hu/allasok/kulso/689836) – Sweden · **72**
+- [Utvecklare C++](https://haszno.com/hu/allasok/kulso/689837) – Sweden · **70**
+- [Systemutvecklare .NET](https://haszno.com/hu/allasok/kulso/689836) – Sweden · **70**
 - [Senior Supply Chain Management Specialist Microsoft Dynamics 365 F&amp;O](https://haszno.com/hu/allasok/kulso/689817) – Sweden · **72**
 - [My Test Job for Sweden](https://haszno.com/hu/allasok/kulso/689805) – Sweden · **72**
 - [Accelerate 2027 Test för annons](https://haszno.com/hu/allasok/kulso/689780) – Sweden · **72**

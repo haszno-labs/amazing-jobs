@@ -1,14 +1,19 @@
 # Budaörs · Hungary – Magyarország
 
-49 open jobs · 32 companies · Haszno Score 79/100
+51 open jobs · 34 companies · Haszno Score 79/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+
+- [Beszerzési csoportvezető](https://haszno.com/hu/allasok/kulso/841211) – Er Partners Consulting Korlátolt Felelősségű Társaság – Budaörs · **78** · 🆕
+- [Univerzális tanácsadó - Budaörs/Törökbálint](https://haszno.com/hu/allasok/kulso/841200) – Mbh Bank Nyrt. – Budaörs · **85** · 🆕
+
 ## Adok Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Műszaki értékesítési koordinátor](https://haszno.com/hu/allasok/kulso/769737) – Budaörs · **78**
+- [Műszaki értékesítési koordinátor](https://haszno.com/hu/allasok/kulso/769737) – Budaörs · **73**
 
 ## As Hungaria Kft. (1)
 
@@ -34,6 +39,12 @@ Haszno Score: **82**/100
 
 - [Vevőszolgálati munkatárs - Budaörs](https://haszno.com/hu/allasok/kulso/780975) – Budaörs · **82**
 - [Futás Sporttanácsadó - Budaörs](https://haszno.com/hu/allasok/kulso/780974) – Budaörs · **82**
+
+## Er Partners Consulting Korlátolt Felelősségű Társaság (1)
+
+Haszno Score: **78**/100
+
+- [Beszerzési csoportvezető](https://haszno.com/hu/allasok/kulso/841211) – Budaörs · **78** · 🆕
 
 ## Extor Energy Zrt. (1)
 
@@ -96,6 +107,12 @@ Haszno Score: **70**/100
 Haszno Score: **78**/100
 
 - [Pizza Hut Budaörs Auchan – pörgős csapat, rugalmas beosztás! - Diákmunka](https://haszno.com/hu/allasok/kulso/687518) – Budaörs · **78**
+
+## Mbh Bank Nyrt. (1)
+
+Haszno Score: **85**/100
+
+- [Univerzális tanácsadó - Budaörs/Törökbálint](https://haszno.com/hu/allasok/kulso/841200) – Budaörs · **85** · 🆕
 
 ## Medi Radiopharma Kft. (1)
 
