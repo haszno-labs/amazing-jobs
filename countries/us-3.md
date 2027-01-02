@@ -1,10 +1,29 @@
 # United States – Egyesült Államok
 
-10,978 open jobs · 7,795 companies · Haszno Score 71/100 · 🆕 454 new in 24 h
+11,000 open jobs · 7,804 companies · Haszno Score 71/100 · 🆕 456 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-[#–D](us.md) · [D–K](us-2.md) · **K–R** · [R–X](us-4.md) · [X–Z](us-5.md)
+[#–D](us.md) · [D–K](us-2.md) · **K–R** · [R–W](us-4.md) · [W–Z](us-5.md)
+
+## Kal-Mac Farms (1)
+
+Haszno Score: **71**/100
+
+- [Farm Worker](https://haszno.com/hu/allasok/kulso/774090) – Lake Cormorant, MS · **71**
+
+## Kalir Enterprises Inc (1)
+
+Haszno Score: **74**/100
+
+- [Farmworkers (45-2092)](https://haszno.com/hu/allasok/kulso/701010) – Brockport, NY · **74**
+
+## Kalshi (2)
+
+Haszno Score: **72**/100
+
+- [State (Regional, West)](https://haszno.com/hu/allasok/kulso/837857) – United States · remote · **74** · 🆕
+- [Payments Lead](https://haszno.com/hu/allasok/kulso/766365) – United States · remote · **69**
 
 ## Kamada (1)
 
@@ -638,10 +657,11 @@ Haszno Score: **74**/100
 
 - [Beekeeper](https://haszno.com/hu/allasok/kulso/701782) – Vidalia, LA · **74**
 
-## Kimbrell Agency (11)
+## Kimbrell Agency (12)
 
 Haszno Score: **73**/100
 
+- [Remote Life Insurance Agent \| Cary](https://haszno.com/hu/allasok/kulso/850146) – United States · **77** · 🆕
 - [Life Insurance Agent - Remote \| Newport News](https://haszno.com/hu/allasok/kulso/836252) – United States · **77** · 🆕
 - [Work-From-Home Life Insurance Agent \| Glendale](https://haszno.com/hu/allasok/kulso/808287) – United States · **77**
 - [Remote Life Insurance Agent \| Chattanooga](https://haszno.com/hu/allasok/kulso/782946) – United States · **77**
@@ -658,9 +678,9 @@ Haszno Score: **73**/100
 
 Haszno Score: **78**/100
 
-- [Bilingual Licensed Customer Service Agent (8am - 5pm CST)](https://haszno.com/hu/allasok/kulso/837890) – United States · remote · **78** · 🆕
-- [Licensed Customer Service Agent (10am - 7pm CST)](https://haszno.com/hu/allasok/kulso/837887) – United States · remote · **78** · 🆕
-- [Engineering Manager](https://haszno.com/hu/allasok/kulso/837884) – United States · remote · **76** · 🆕
+- [Bilingual Licensed Customer Service Agent (8am - 5pm CST)](https://haszno.com/hu/allasok/kulso/837890) – United States · remote · **78**
+- [Licensed Customer Service Agent (10am - 7pm CST)](https://haszno.com/hu/allasok/kulso/837887) – United States · remote · **78**
+- [Engineering Manager](https://haszno.com/hu/allasok/kulso/837884) – United States · remote · **76**
 - [Senior Software Engineer, Back-End Focus](https://haszno.com/hu/allasok/kulso/804287) – United States · remote · **76**
 - [Insurance Sales Representative (Base Salary + Monthly Incentives)](https://haszno.com/hu/allasok/kulso/804283) – United States · remote · **82**
 
@@ -1016,10 +1036,11 @@ Haszno Score: **88**/100
 - [Software Engineering Manager, Managed Gateways SREs](https://haszno.com/hu/allasok/kulso/790474) – United States · remote · **88**
 - [Enterprise Account Executive - Chicago](https://haszno.com/hu/allasok/kulso/790470) – United States · remote · **88**
 
-## Koniag Government Services (6)
+## Koniag Government Services (7)
 
 Haszno Score: **77**/100
 
+- [Security / Firewall Network Engineer](https://haszno.com/hu/allasok/kulso/850170) – United States · **77** · 🆕
 - [Controls and Testing Lead](https://haszno.com/hu/allasok/kulso/812917) – United States · **77**
 - [ISSM - Remote](https://haszno.com/hu/allasok/kulso/808254) – United States · **77**
 - [SOC 1 Audit Lead](https://haszno.com/hu/allasok/kulso/808231) – United States · **77**
@@ -1845,9 +1866,9 @@ Haszno Score: **74**/100
 
 Haszno Score: **79**/100
 
-- [International Audio/Video Remote Karen and Thai Interpreter](https://haszno.com/hu/allasok/kulso/837889) – United States · remote · **78** · 🆕
-- [International Audio/Video Remote Mandarin/Cantonese Interpreter](https://haszno.com/hu/allasok/kulso/837886) – United States · remote · **80** · 🆕
-- [International Remote Bassa Interpreter](https://haszno.com/hu/allasok/kulso/837883) – United States · remote · **80** · 🆕
+- [International Audio/Video Remote Karen and Thai Interpreter](https://haszno.com/hu/allasok/kulso/837889) – United States · remote · **78**
+- [International Audio/Video Remote Mandarin/Cantonese Interpreter](https://haszno.com/hu/allasok/kulso/837886) – United States · remote · **80**
+- [International Remote Bassa Interpreter](https://haszno.com/hu/allasok/kulso/837883) – United States · remote · **80**
 
 ## LanguageLine Solutions (2)
 
@@ -1878,8 +1899,8 @@ Haszno Score: **78**/100
 
 Haszno Score: **76**/100
 
-- [VP Consultant Relations - Texas &amp; Southeast](https://haszno.com/hu/allasok/kulso/837881) – United States · remote · **74** · 🆕
-- [VP, Strategic Accounts – West](https://haszno.com/hu/allasok/kulso/837878) – United States · remote · **78** · 🆕
+- [VP Consultant Relations - Texas &amp; Southeast](https://haszno.com/hu/allasok/kulso/837881) – United States · remote · **74**
+- [VP, Strategic Accounts – West](https://haszno.com/hu/allasok/kulso/837878) – United States · remote · **78**
 - [Solutions Consultant (Health Plans)](https://haszno.com/hu/allasok/kulso/790379) – United States · remote · **76**
 
 ## Lanny Bosnick and Sons Partnership (1)
@@ -2330,9 +2351,9 @@ Haszno Score: **72**/100
 - [Cloud Solutions Subject Matter Expert (Senior)](https://haszno.com/hu/allasok/kulso/738408) – United States · **72**
 - [MBSE Engineer](https://haszno.com/hu/allasok/kulso/738364) – United States · **72**
 - [Senior Space Solutions Architect](https://haszno.com/hu/allasok/kulso/738350) – United States · **72**
-- [Systems Administrator (Senior)](https://haszno.com/hu/allasok/kulso/707573) – United States · **72**
-- [Cloud Network Engineer](https://haszno.com/hu/allasok/kulso/707564) – United States · **72**
-- [Backup &amp; Storage Administrator](https://haszno.com/hu/allasok/kulso/707539) – United States · **72**
+- [Systems Administrator (Senior)](https://haszno.com/hu/allasok/kulso/707573) – United States · **70**
+- [Cloud Network Engineer](https://haszno.com/hu/allasok/kulso/707564) – United States · **70**
+- [Backup &amp; Storage Administrator](https://haszno.com/hu/allasok/kulso/707539) – United States · **70**
 - [Tier 1 Customer Service Representative](https://haszno.com/hu/allasok/kulso/697326) – United States · **70**
 - [Senior Threat Hunter](https://haszno.com/hu/allasok/kulso/697314) – United States · **70**
 - [Senior Digital Thread Functional Lead Kinaxis Maestro](https://haszno.com/hu/allasok/kulso/697297) – United States · **70**
@@ -2572,11 +2593,13 @@ Haszno Score: **65**/100
 
 - [Hospital Call Center Scheduler](https://haszno.com/hu/allasok/kulso/777962) – United States · **65**
 
-## LifeStance Health (1)
+## LifeStance Health (3)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
-- [Licensed Clinical Social Worker (LCSW)-Telehealth Only](https://haszno.com/hu/allasok/kulso/827455) – United States · **70**
+- [Intake Coordinator (Call Center Representative)](https://haszno.com/hu/allasok/kulso/850179) – United States · **73** · 🆕
+- [Behavioral Health Intake Coordinator](https://haszno.com/hu/allasok/kulso/850166) – United States · **73** · 🆕
+- [Licensed Clinical Social Worker (LCSW)-Telehealth Only](https://haszno.com/hu/allasok/kulso/827455) – United States · **73**
 
 ## Lifestyle Landscaping, Inc. (1)
 
@@ -2901,6 +2924,12 @@ Haszno Score: **76**/100
 Haszno Score: **69**/100
 
 - [Agricultural equipment operator](https://haszno.com/hu/allasok/kulso/784695) – Dermott, AR · **69**
+
+## LMSI, LLC dba Lighthouse Lab Services (1)
+
+Haszno Score: **78**/100
+
+- [Controller](https://haszno.com/hu/allasok/kulso/850169) – United States · **78** · 🆕
 
 ## LoanCare (1)
 
@@ -4781,6 +4810,12 @@ Haszno Score: **70**/100
 
 - [Ag Equipment Operator](https://haszno.com/hu/allasok/kulso/700024) – Kennett, MO · **70**
 
+## MD Integrations (1)
+
+Haszno Score: **70**/100
+
+- [Sr. Product Manager](https://haszno.com/hu/allasok/kulso/850150) – United States · **70** · 🆕
+
 ## Mde Farms LLC (1)
 
 Haszno Score: **70**/100
@@ -5691,10 +5726,11 @@ Haszno Score: **70**/100
 
 - [Junior Sales Development Representative – US Market](https://haszno.com/hu/allasok/kulso/845812) – United States · **70** · 🆕
 
-## Mindrift (12)
+## Mindrift (13)
 
-Haszno Score: **67**/100
+Haszno Score: **66**/100
 
+- [Health Insurance Card Images - Freelance AI Data Contributor](https://haszno.com/hu/allasok/kulso/850185) – United States · **57** · 🆕
 - [Finance Expert (FP&amp;A / Controllership / Accounting Ops)\: AI Evaluation](https://haszno.com/hu/allasok/kulso/845803) – United States · **77** · 🆕
 - [US Adult with Health Insurance - Freelance AI Data Contributor](https://haszno.com/hu/allasok/kulso/840478) – United States · **57** · 🆕
 - [Health Insurance Card Holder - Freelance AI Data Contributor](https://haszno.com/hu/allasok/kulso/831881) – United States · **57**
@@ -6249,12 +6285,6 @@ Haszno Score: **77**/100
 Haszno Score: **78**/100
 
 - [Food Blogger / Ghost Writer (Flex-Time) (Remote/USA)](https://haszno.com/hu/allasok/kulso/627007) – United States · **78**
-
-## Motus (1)
-
-Haszno Score: **63**/100
-
-- [AI &amp; Automation Engineer, Revenue Operations](https://haszno.com/hu/allasok/kulso/640337) – Chicago, IL · **63**
 
 ## Mounier Farms LLC (1)
 
@@ -6846,7 +6876,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **76**/100
 
-- [New Business Case Management Specialist - Mandarin Speaking](https://haszno.com/hu/allasok/kulso/837880) – United States · remote · **78** · 🆕
+- [New Business Case Management Specialist - Mandarin Speaking](https://haszno.com/hu/allasok/kulso/837880) – United States · remote · **78**
 - [Director, Independent Distribution (External Wholesaler)](https://haszno.com/hu/allasok/kulso/776769) – United States · remote · **78**
 - [AVP, UW Innovation](https://haszno.com/hu/allasok/kulso/751218) – United States · remote · **73**
 - [Key Account, Life Sales Development – Bilingual (English/Spanish)](https://haszno.com/hu/allasok/kulso/751211) – United States · remote · **73**
@@ -9157,11 +9187,12 @@ Haszno Score: **72**/100
 
 - [Agricultural Equipment Operator](https://haszno.com/hu/allasok/kulso/699936) – West Plains, MO · **72**
 
-## PaceMate™ (1)
+## PaceMate™ (2)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
-- [Inside Sales Account Executive](https://haszno.com/hu/allasok/kulso/831768) – United States · **70**
+- [Cardiac Device Specialist - Weekend Availability Needed](https://haszno.com/hu/allasok/kulso/850173) – United States · **73** · 🆕
+- [Inside Sales Account Executive](https://haszno.com/hu/allasok/kulso/831768) – United States · **73**
 
 ## Pacific Ag Services LLC (1)
 
@@ -9576,6 +9607,12 @@ Haszno Score: **78**/100
 Haszno Score: **68**/100
 
 - [Balance Sheet Strategy Analyst](https://haszno.com/hu/allasok/kulso/751229) – United States · remote · **68**
+
+## PatientIQ (1)
+
+Haszno Score: **70**/100
+
+- [Enterprise Account Executive](https://haszno.com/hu/allasok/kulso/850183) – United States · **70** · 🆕
 
 ## Patino Nursery (1)
 
@@ -12065,68 +12102,3 @@ Haszno Score: **77**/100
 - [AI Engineer — Federal Health IT](https://haszno.com/hu/allasok/kulso/824291) – United States · remote · **80**
 - [Backend Software Engineer — Secure Mission Systems](https://haszno.com/hu/allasok/kulso/824288) – United States · remote · **76**
 - [FDA - Platform Engineer](https://haszno.com/hu/allasok/kulso/666527) – United States · **68**
-
-## Radiology Partners (24)
-
-Haszno Score: **72**/100
-
-- [Remote Evening Body Radiologist - Radiology Partners Houston](https://haszno.com/hu/allasok/kulso/788376) – United States · **77**
-- [Manager, Revenue Cycle](https://haszno.com/hu/allasok/kulso/784222) – United States · **77**
-- [Remote Evening Neuroradiologist - Synergy Radiology Associates](https://haszno.com/hu/allasok/kulso/747783) – United States · **72**
-- [Remote Early AM General Radiologist - Radiology Partners Houston](https://haszno.com/hu/allasok/kulso/747782) – United States · **72**
-- [Remote Overnight General Radiologist - Distributed Radiology Services](https://haszno.com/hu/allasok/kulso/747743) – United States · **72**
-- [All Remote Teleradiologist \| Part-Time or Independent Contractor \| Evenings &amp; Ov](https://haszno.com/hu/allasok/kulso/747636) – United States · **72**
-- [Remote Evening General Radiologist - Radiology Partners Valley](https://haszno.com/hu/allasok/kulso/747633) – United States · **72**
-- [Remote Day Pediatric Radiologist - Pediatric Radiology Alliance](https://haszno.com/hu/allasok/kulso/747632) – United States · **72**
-- [Remote General Early Morning/Swing Radiologist - Southern Alliance Radiology](https://haszno.com/hu/allasok/kulso/747631) – United States · **72**
-- [Remote Overnight General Radiologist - Red Rock](https://haszno.com/hu/allasok/kulso/747630) – United States · **72**
-- [Remote Body Radiologist - Radiology Partners Valley](https://haszno.com/hu/allasok/kulso/747626) – United States · **72**
-- [Remote Weekend General Radiologist - SEAL TEAM](https://haszno.com/hu/allasok/kulso/747625) – United States · **72**
-- [RP Palmetto - Hop on/Hop off](https://haszno.com/hu/allasok/kulso/747624) – United States · **72**
-- [Remote Overnight General Radiologist - SEAL TEAM](https://haszno.com/hu/allasok/kulso/747623) – United States · **72**
-- [Remote General Daytime With Cardiothoracic Or Body Radiologist - RP Florida](https://haszno.com/hu/allasok/kulso/747622) – United States · **72**
-- [RP Palmetto - Nighthawk Remote Neuroradiologist](https://haszno.com/hu/allasok/kulso/747621) – United States · **72**
-- [Remote General Daytime With Cardiothoracic or Body Radiologist - Radiology Partn](https://haszno.com/hu/allasok/kulso/747620) – United States · **72**
-- [Remote General Radiologist- Diagnostic Radiology Services](https://haszno.com/hu/allasok/kulso/747619) – United States · **72**
-- [Remote Pediatric Radiologist - Pediatric Radiology Alliance](https://haszno.com/hu/allasok/kulso/747618) – United States · **72**
-- [VP, Clinical Operations Transformation](https://haszno.com/hu/allasok/kulso/747597) – United States · **72**
-- [Remote General Radiologist- Diagnostic Radiology Services](https://haszno.com/hu/allasok/kulso/684406) – United States · **70**
-- [Remote Body Radiologist - Radiology Partners Valley](https://haszno.com/hu/allasok/kulso/684403) – United States · **70**
-- [Remote Daytime General Radiologist with Body a Plus- Mori, Bean &amp; Brooks](https://haszno.com/hu/allasok/kulso/680116) – United States · **70**
-- [Remote General Early Morning/Swing Radiologist - Southern Alliance Radiology](https://haszno.com/hu/allasok/kulso/680072) – United States · **70**
-
-## RAE Security (1)
-
-Haszno Score: **70**/100
-
-- [Specification Consultant](https://haszno.com/hu/allasok/kulso/788470) – United States · **70**
-
-## Rafter 7 Ranch LLC (1)
-
-Haszno Score: **77**/100
-
-- [Farmworkers, Farm &amp; Ranch Animals](https://haszno.com/hu/allasok/kulso/784509) – Lathrop, MO · **77**
-
-## Rahman Livestock &amp; Grain LLC (1)
-
-Haszno Score: **74**/100
-
-- [Farm Workers and Laborers, Crop](https://haszno.com/hu/allasok/kulso/701968) – Ferdinand, IN · **74**
-
-## RAIN CONTROL IRRIGATION, LLC (1)
-
-Haszno Score: **77**/100
-
-- [Landscaping and Groundskeeping Worker](https://haszno.com/hu/allasok/kulso/784415) – Ambridge, PA · **77**
-
-## Rain-Tec LLC (1)
-
-Haszno Score: **68**/100
-
-- [Landscape Laborer](https://haszno.com/hu/allasok/kulso/701644) – Ambridge, PA · **68**
-
-## RainFocus (1)
-
-Haszno Score: **70**/100
-
-- [CloudOps Engineer](https://haszno.com/hu/allasok/kulso/802545) – United States · **70**

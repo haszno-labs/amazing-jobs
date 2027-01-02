@@ -35,7 +35,7 @@ Haszno Score: **76**/100
 - [Product Manager - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822563) – Thailand · **80**
 - [Product Owner, Technical - AI Finance](https://haszno.com/hu/allasok/kulso/822559) – Thailand · **80**
 - [Technical Product Lead - AI Investing](https://haszno.com/hu/allasok/kulso/822549) – Thailand · **80**
-- [Technical Lead](https://haszno.com/hu/allasok/kulso/737479) – Thailand · remote · **71**
+- [Technical Lead](https://haszno.com/hu/allasok/kulso/737479) – Thailand · remote · **69**
 - [Business Unit Head - AI Payments App](https://haszno.com/hu/allasok/kulso/737435) – Thailand · remote · **71**
 - [Product Manager - AI Neobank App](https://haszno.com/hu/allasok/kulso/688770) – Thailand · remote · **69**
 - [Technical Product Manager](https://haszno.com/hu/allasok/kulso/688768) – Thailand · remote · **69**

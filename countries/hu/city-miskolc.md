@@ -20,7 +20,7 @@ Haszno Score: **78**/100
 
 - [Group &amp; Event Manager](https://haszno.com/hu/allasok/kulso/803292) – Miskolc · **78**
 
-## Bardi Auto (1)
+## Bardi Auto Zrt. (1)
 
 Haszno Score: **82**/100
 

@@ -6,6 +6,39 @@ All jobs by company – Minden állás cégek szerint · Slovakia – Szlovákia
 
 [1](companies.md) · [2](companies-2.md) · [3](companies-3.md) · **4** · [5](companies-5.md)
 
+## PwC (20)
+
+Haszno Score: **71**/100
+
+- [Junior daňový konzultant / Junior daňová konzultantka](https://haszno.com/hu/allasok/kulso/594252) – Bratislava · **62**
+- [Business Consultant – Technology Consulting (German Projects) (m/f)](https://haszno.com/hu/allasok/kulso/592542) – Bratislava · **68**
+- [Senior Business Consultant – Technology Consulting (German Projects) (m/f)](https://haszno.com/hu/allasok/kulso/592541) – Bratislava · **68**
+- [Process Consultant – Technology Consulting (German Projects) (m/f)](https://haszno.com/hu/allasok/kulso/592540) – Bratislava · **69**
+- [Senior Process Consultant – Technology Consulting (German Projects) (m/f)](https://haszno.com/hu/allasok/kulso/592539) – Bratislava · **73**
+- [Senior Payment Consultant - Technology Consulting (German Projects) (m/f)](https://haszno.com/hu/allasok/kulso/592538) – Bratislava · **69**
+- [Špecialista/ka platieb - účtovník/čka](https://haszno.com/hu/allasok/kulso/592401) – Bratislava · **66**
+- [Senior aktuár/aktuárka s nemeckým jazykom](https://haszno.com/hu/allasok/kulso/591712) – Bratislava · **67**
+- [Účtovník/čka pre pobočky PwC](https://haszno.com/hu/allasok/kulso/588006) – Bratislava · **71**
+- [Manažér/ka valuácií – Treasury &amp; Financial Risk Management (m/ž)](https://haszno.com/hu/allasok/kulso/585753) – Bratislava · **69**
+- [Business Analyst – BPM &amp; Digital Solutions (m/f)](https://haszno.com/hu/allasok/kulso/585384) – Bratislava · **75**
+- [German-Speaking Senior Valuation Consultant (m/f)](https://haszno.com/hu/allasok/kulso/585318) – Bratislava · **73**
+- [Senior Treasury Management System Implementation Specialist (m/f)](https://haszno.com/hu/allasok/kulso/585317) – Bratislava · **73**
+- [BI &amp; Data Specialist (m/f)](https://haszno.com/hu/allasok/kulso/582311) – Bratislava · **77**
+- [AI/Software Engineering Manager (m/f)](https://haszno.com/hu/allasok/kulso/578871) – Bratislava · **76**
+- [Data &amp; AI Governance Consultant – Technology Consulting (German Projects) (m/f)](https://haszno.com/hu/allasok/kulso/567024) – Bratislava · **75**
+- [Data Quality Consultant – Technology Consulting (German Projects) (m/f)](https://haszno.com/hu/allasok/kulso/567023) – Bratislava · **75**
+- [Senior IT Consultant – Technology Consulting (German Projects) (m/f)](https://haszno.com/hu/allasok/kulso/567022) – Bratislava · **73**
+- [Asistent/ka back office (m/ž)](https://haszno.com/hu/allasok/kulso/565782) – Bratislava · **71**
+- [Senior AP Accountant (m/f)](https://haszno.com/hu/allasok/kulso/552585) – Bratislava · **75**
+
+## PwC Slovakia (3)
+
+Haszno Score: **76**/100
+
+- [Senior Corporate Income TAX Consultant (CIT, M&amp;A) (m/f)](https://haszno.com/hu/allasok/kulso/782649) – Bratislava · **78**
+- [AR - Credit and Collection Support (m/f)](https://haszno.com/hu/allasok/kulso/778953) – Bratislava · **82**
+- [Project Manager with German (m/f)](https://haszno.com/hu/allasok/kulso/662178) – Košice · **69**
+
 ## QLF Slovakia s. r. o. (2)
 
 Haszno Score: **64**/100

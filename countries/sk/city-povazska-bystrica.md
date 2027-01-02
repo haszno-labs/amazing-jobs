@@ -1,8 +1,12 @@
 # Považská Bystrica · Slovakia – Szlovákia
 
-122 open jobs · 42 companies · Haszno Score 74/100
+123 open jobs · 43 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Čašník/čašníčka a vedúci/vedúca obsluhy /Olympia Pilsner Urquell Restaurant](https://haszno.com/hu/allasok/kulso/849919) – OLYMPIE s.r.o. – Lánska 941/53, Považská Bystrica · **79** · 🆕
 
 ## Alpin Consulting s.r.o. (1)
 
@@ -197,6 +201,12 @@ Haszno Score: **79**/100
 Haszno Score: **76**/100
 
 - [Pracovník/čka čerpacej stanice SHELL Považská Bystrica D1 - TPP v čistom mzda 1000€ - 1350€ + možná aj práca na dohodu](https://haszno.com/hu/allasok/kulso/576420) – Shell Považská Bystrica, D1, D1, Považská Bystrica · **76**
+
+## OLYMPIE s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Čašník/čašníčka a vedúci/vedúca obsluhy /Olympia Pilsner Urquell Restaurant](https://haszno.com/hu/allasok/kulso/849919) – Lánska 941/53, Považská Bystrica · **79** · 🆕
 
 ## Ostrov pomoci (1)
 

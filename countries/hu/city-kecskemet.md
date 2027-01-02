@@ -53,9 +53,9 @@ Haszno Score: **79**/100
 
 ## Elelmiszerlanc Biztonsagi Centrum Nonprofit Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **69**/100
 
-- [Laboratóriumi referens](https://haszno.com/hu/allasok/kulso/261325) – Kecskemét · **73**
+- [Laboratóriumi referens](https://haszno.com/hu/allasok/kulso/261325) – Kecskemét · **69**
 
 ## Enloyd Kft. (1)
 
@@ -98,9 +98,9 @@ Haszno Score: **81**/100
 
 ## Fuyao Glass Eastern Europe Kft. (2)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [Karbantartó technikus](https://haszno.com/hu/allasok/kulso/623729) – Kecskemét · **83**
+- [Karbantartó technikus](https://haszno.com/hu/allasok/kulso/623729) – Kecskemét · **78**
 - [Gyártósori operátor (bővítés miatt)](https://haszno.com/hu/allasok/kulso/589217) – Kecskemét · **83**
 
 ## Graboplast Zrt. (1)

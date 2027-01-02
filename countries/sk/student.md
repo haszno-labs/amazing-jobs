@@ -351,9 +351,9 @@ Haszno Score: **79**/100
 
 ## Depaul Slovensko, n.o. (1)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
-- [Pomáhajúci pracovník/Pomáhajúca pracovníčka v Ošetrovni sv. Alžbety](https://haszno.com/hu/allasok/kulso/784986) – Námestie 1. mája 1, Bratislava · **76**
+- [Pomáhajúci pracovník/Pomáhajúca pracovníčka v Ošetrovni sv. Alžbety](https://haszno.com/hu/allasok/kulso/784986) – Námestie 1. mája 1, Bratislava · **78**
 
 ## Deutsche Telekom Services Europe Slovakia s.r.o. (2)
 

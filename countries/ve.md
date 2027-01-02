@@ -8,7 +8,7 @@
 
 Haszno Score: **73**/100
 
-- [Executive Assistant](https://haszno.com/hu/allasok/kulso/702968) – Municipio San Francisco, Zulia State, Venezuela · **77**
+- [Executive Assistant](https://haszno.com/hu/allasok/kulso/702968) – Municipio San Francisco, Zulia State, Venezuela · **75**
 - [Venture Lead, Creator Services - Adobe Incubator](https://haszno.com/hu/allasok/kulso/693691) – Municipio San Francisco, Zulia State, Venezuela · **71**
 - [Lead Machine Learning Engineer - Incubation](https://haszno.com/hu/allasok/kulso/684181) – Municipio San Francisco, Zulia State, Venezuela · **73**
 - [Senior Engineer, Backend &amp; AI Systems](https://haszno.com/hu/allasok/kulso/684180) – Municipio San Francisco, Zulia State, Venezuela · **71**

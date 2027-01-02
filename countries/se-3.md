@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-8,565 open jobs · 2,198 companies · Haszno Score 76/100 · 🆕 125 new in 24 h
+8,577 open jobs · 2,206 companies · Haszno Score 76/100 · 🆕 131 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -718,9 +718,9 @@ Haszno Score: **68**/100
 
 ## Sandviks Brygga restaurang AB (1)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [Erfarna kockar till Sandviks Brygga – sommarsäsongen 2027](https://haszno.com/hu/allasok/kulso/700339) – Borgholm · **77**
+- [Erfarna kockar till Sandviks Brygga – sommarsäsongen 2027](https://haszno.com/hu/allasok/kulso/700339) – Borgholm · **75**
 
 ## SANY Northern Europe AB (1)
 
@@ -3562,9 +3562,9 @@ Haszno Score: **79**/100
 
 ## Today Consulting Syd AB (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Arms &amp; Ammo Center söker nya medarbetare!](https://haszno.com/hu/allasok/kulso/701860) – Falkenberg · **72**
+- [Arms &amp; Ammo Center söker nya medarbetare!](https://haszno.com/hu/allasok/kulso/701860) – Falkenberg · **70**
 
 ## Tomelilla kommun (1)
 
@@ -5237,15 +5237,15 @@ Haszno Score: **78**/100
 - [Montör med erfarenhet av ritningsläsning sökes!](https://haszno.com/hu/allasok/kulso/752611) – Halmstad · **79**
 - [Produktionstekniker](https://haszno.com/hu/allasok/kulso/752544) – Olofström · **79**
 - [Vi söker driven ekonom med löneansvar!](https://haszno.com/hu/allasok/kulso/752528) – Kristianstad · **79**
-- [Truckförare till tillverkande industri](https://haszno.com/hu/allasok/kulso/701894) – Markaryd · **79**
-- [Erfaren truckförare sökes till industriverksamhet](https://haszno.com/hu/allasok/kulso/701868) – Ljungby · **79**
-- [Truckförare med erfarenhet av B1 och B3 sökes!](https://haszno.com/hu/allasok/kulso/701867) – Örkelljunga · **79**
-- [Tekniskt intresserad montör till tillverkande industri](https://haszno.com/hu/allasok/kulso/701866) – Markaryd · **79**
-- [Praktiskt lagd och tekniskt nyfiken? Bli montör!](https://haszno.com/hu/allasok/kulso/701864) – Ljungby · **79**
-- [Händig montör med intresse för teknik och mekanik](https://haszno.com/hu/allasok/kulso/701863) – Örkelljunga · **79**
-- [Erfaren svetsare till tillverkande industri](https://haszno.com/hu/allasok/kulso/701861) – Markaryd · **79**
-- [Vi söker skickliga svetsare till industrin!](https://haszno.com/hu/allasok/kulso/701859) – Ljungby · **79**
-- [Svetsare med känsla för kvalitet och precision](https://haszno.com/hu/allasok/kulso/701858) – Örkelljunga · **79**
+- [Truckförare till tillverkande industri](https://haszno.com/hu/allasok/kulso/701894) – Markaryd · **77**
+- [Erfaren truckförare sökes till industriverksamhet](https://haszno.com/hu/allasok/kulso/701868) – Ljungby · **77**
+- [Truckförare med erfarenhet av B1 och B3 sökes!](https://haszno.com/hu/allasok/kulso/701867) – Örkelljunga · **77**
+- [Tekniskt intresserad montör till tillverkande industri](https://haszno.com/hu/allasok/kulso/701866) – Markaryd · **77**
+- [Praktiskt lagd och tekniskt nyfiken? Bli montör!](https://haszno.com/hu/allasok/kulso/701864) – Ljungby · **77**
+- [Händig montör med intresse för teknik och mekanik](https://haszno.com/hu/allasok/kulso/701863) – Örkelljunga · **77**
+- [Erfaren svetsare till tillverkande industri](https://haszno.com/hu/allasok/kulso/701861) – Markaryd · **77**
+- [Vi söker skickliga svetsare till industrin!](https://haszno.com/hu/allasok/kulso/701859) – Ljungby · **77**
+- [Svetsare med känsla för kvalitet och precision](https://haszno.com/hu/allasok/kulso/701858) – Örkelljunga · **77**
 - [Teknisk maskinoperatör](https://haszno.com/hu/allasok/kulso/697596) – Växjö · **77**
 - [Driven CNC-operatör till tillverkande industri](https://haszno.com/hu/allasok/kulso/697595) – Växjö · **75**
 - [Engagerade operatörer sökes till företag söder om Ljungby](https://haszno.com/hu/allasok/kulso/697592) – Ljungby · **77**

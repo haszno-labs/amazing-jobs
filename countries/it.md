@@ -1,13 +1,14 @@
 # Italy – Olaszország
 
-4,414 open jobs · 1,115 companies · Haszno Score 66/100 · 🆕 12 new in 24 h
+4,415 open jobs · 1,115 companies · Haszno Score 66/100 · 🆕 13 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **A–O** · [O–W](it-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
 
+- [Insegnante di Fisica - Part Time](https://haszno.com/hu/allasok/kulso/850168) – LeTueLezioni – Italy · **77** · 🆕
 - [Cercasi Laureati in Scienze Economiche per Lezioni di Statistica](https://haszno.com/hu/allasok/kulso/845791) – LeTueLezioni – Italy · **77** · 🆕
 - [Insegnante di Tedesco per Aziende](https://haszno.com/hu/allasok/kulso/845831) – LeTueLezioni – Italy · **77** · 🆕
 - [RECRUITER PER RETI DI AFFILIAZIONE POINT LUCE GAS E PAGAMENTI ELETTRONICI](https://haszno.com/hu/allasok/kulso/846571) – Sentra Energia S.p.A. – Biella · **66** · 🆕
@@ -4715,10 +4716,11 @@ Haszno Score: **72**/100
 - [ADDETTO e ADDETTA ALLA MANUTENZIONE MECCANICA](https://haszno.com/hu/allasok/kulso/809077) – Lucca · **72**
 - [MECCANICO e MECCANICA VEICOLI](https://haszno.com/hu/allasok/kulso/807305) – Carrara · **72**
 
-## LeTueLezioni (9)
+## LeTueLezioni (10)
 
 Haszno Score: **73**/100
 
+- [Insegnante di Fisica - Part Time](https://haszno.com/hu/allasok/kulso/850168) – Italy · **77** · 🆕
 - [Insegnante di Tedesco per Aziende](https://haszno.com/hu/allasok/kulso/845831) – Italy · **77** · 🆕
 - [Cercasi Laureati in Scienze Economiche per Lezioni di Statistica](https://haszno.com/hu/allasok/kulso/845791) – Italy · **77** · 🆕
 - [Traduttore di Tedesco per Lezioni Private Online](https://haszno.com/hu/allasok/kulso/831797) – Italy · **77**
@@ -6838,11 +6840,3 @@ Haszno Score: **66**/100
 - [ADDETTO/A MENSA SANITARIA](https://haszno.com/hu/allasok/kulso/549228) – Verona (VR) · **61**
 - [Operatore/Operatrice di Cucina](https://haszno.com/hu/allasok/kulso/545166) – Pastrengo (VR) · **71**
 - [addetto/a mensa](https://haszno.com/hu/allasok/kulso/545162) – Tregnago (VR) · **71**
-
-## Orienta Filiale di Pisa (3)
-
-Haszno Score: **63**/100
-
-- [Infermiere/a – Medicina di Precisione Milano](https://haszno.com/hu/allasok/kulso/618809) – Milano (MI) · **70**
-- [INFERMIERE - INFERMIERA](https://haszno.com/hu/allasok/kulso/565640) – Figline e Incisa Valdarno (FI) · **59**
-- [ANIMATORE/TRICE SOCIALE](https://haszno.com/hu/allasok/kulso/554377) – Figline e Incisa Valdarno (FI) · **59**

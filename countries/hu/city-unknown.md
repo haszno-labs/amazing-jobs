@@ -528,9 +528,9 @@ Haszno Score: **75**/100
 
 ## DeutschAkademie (1)
 
-Haszno Score: **71**/100
+Haszno Score: **67**/100
 
-- [Customer Service Mitarbeiter\:in – Back Office 100% Remote](https://haszno.com/hu/allasok/kulso/264923) – Hungary · remote · **71**
+- [Customer Service Mitarbeiter\:in – Back Office 100% Remote](https://haszno.com/hu/allasok/kulso/264923) – Hungary · remote · **67**
 
 ## Devop.One (2)
 
@@ -759,9 +759,9 @@ Haszno Score: **79**/100
 
 ## GE Vernova (1)
 
-Haszno Score: **83**/100
+Haszno Score: **80**/100
 
-- [Total Rewards Partner](https://haszno.com/hu/allasok/kulso/525807) – Hungary · remote · **83**
+- [Total Rewards Partner](https://haszno.com/hu/allasok/kulso/525807) – Hungary · remote · **80**
 
 ## General Building Ingatlanforgalmazo Építőipari Szolgáltató és Kereskedelmi Kft. (1)
 
@@ -1379,7 +1379,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **76**/100
 
-- [Sales Excellence Intern - Italian Speaker - diákmunka](https://haszno.com/hu/allasok/kulso/841348) – Hungary · **77** · 🆕
+- [Sales Excellence Intern - Italian Speaker - diákmunka](https://haszno.com/hu/allasok/kulso/841348) – Hungary · **77**
 - [HR gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/841263) – Hungary · **77**
 - [QC labor támogató gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/841222) – Hungary · **77**
 - [Marketing gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/813693) – Hungary · **77**

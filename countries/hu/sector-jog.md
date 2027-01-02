@@ -312,10 +312,10 @@ Haszno Score: **78**/100
 
 ## VOIS (3)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
 - [Senior Legal Advisor (Contracting)](https://haszno.com/hu/allasok/kulso/816669) – Budapest · remote · **80**
-- [Experienced Legal Advisor](https://haszno.com/hu/allasok/kulso/780130) – Budapest · remote · **78**
+- [Experienced Legal Advisor](https://haszno.com/hu/allasok/kulso/780130) – Budapest · remote · **73**
 - [Experienced Legal Advisor](https://haszno.com/hu/allasok/kulso/268294) – Budapest · **61**
 
 ## WHC Ltd (1)

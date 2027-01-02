@@ -1,11 +1,12 @@
 # Administration – Adminisztráció · Slovakia – Szlovákia
 
-563 open jobs · 426 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+564 open jobs · 427 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
+- [Senior Executive Assistant – strategická podpora CEO](https://haszno.com/hu/allasok/kulso/849915) – Naterra, a. s. – Dolná 62, Banská Bystrica · **69** · 🆕
 - [Recruiter / Špecialista výberu pre metropolu východu](https://haszno.com/hu/allasok/kulso/843591) – Lugera &amp; Maklér spol.s r.o. – Košice · **78** · 🆕
 
 ## 1 Click, s. r. o. (1)
@@ -1617,6 +1618,12 @@ Haszno Score: **72**/100
 Haszno Score: **87**/100
 
 - [IT Recruiter](https://haszno.com/hu/allasok/kulso/567136) – Bratislava · **87**
+
+## Naterra, a. s. (1)
+
+Haszno Score: **69**/100
+
+- [Senior Executive Assistant – strategická podpora CEO](https://haszno.com/hu/allasok/kulso/849915) – Dolná 62, Banská Bystrica · **69** · 🆕
 
 ## NATURAL, s.r.o. (1)
 

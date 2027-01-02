@@ -1,12 +1,8 @@
 # Education – Oktatás · Hungary – Magyarország
 
-79 open jobs · 57 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
+79 open jobs · 57 companies · Haszno Score 74/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Vasútforgalmi munkatárs](https://haszno.com/hu/allasok/kulso/832584) – Szabadteri Neprajzi Muzeum – Szentendre · **73** · 🆕
 
 ## Audi Hungaria Iskolakozpont Gyor (1)
 
@@ -306,7 +302,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **73**/100
 
-- [Vasútforgalmi munkatárs](https://haszno.com/hu/allasok/kulso/832584) – Szentendre · **73** · 🆕
+- [Vasútforgalmi munkatárs](https://haszno.com/hu/allasok/kulso/832584) – Szentendre · **73**
 
 ## Szederinda Óvoda és Konyha (1)
 

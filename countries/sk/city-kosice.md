@@ -1274,10 +1274,10 @@ Haszno Score: **64**/100
 
 ## Partneri Slovak Telekom – Telekom Doma a Telekom Centrum (2)
 
-Haszno Score: **56**/100
+Haszno Score: **59**/100
 
 - [Obchodný zástupca/obchodná zástupkyňa - Košice](https://haszno.com/hu/allasok/kulso/564293) – Košice · **56**
-- [Obchodný zástupca/obchodná zástupkyňa - Košice](https://haszno.com/hu/allasok/kulso/554494) – Košice · **56**
+- [Obchodný zástupca/obchodná zástupkyňa - Košice](https://haszno.com/hu/allasok/kulso/554494) – Košice · **61**
 
 ## Partneri Slovak Telekom – Telekom Kontakt a Telekom Biznis (1)
 

@@ -1,6 +1,6 @@
 # Netherlands – Hollandia
 
-183 open jobs · 67 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+182 open jobs · 66 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -39,9 +39,9 @@ Haszno Score: **68**/100
 
 ## Algolia (1)
 
-Haszno Score: **76**/100
+Haszno Score: **74**/100
 
-- [Enterprise Account Executive](https://haszno.com/hu/allasok/kulso/737190) – Netherlands · remote · **76**
+- [Enterprise Account Executive](https://haszno.com/hu/allasok/kulso/737190) – Netherlands · remote · **74**
 
 ## ANVA (1)
 
@@ -143,11 +143,11 @@ Haszno Score: **84**/100
 
 ## Exotec (3)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [HR Operations Manager](https://haszno.com/hu/allasok/kulso/697291) – Netherlands · **73**
-- [Senior Account Manager - Warehouse Automation (Japanese Speaking) - BENELUX](https://haszno.com/hu/allasok/kulso/697290) – Netherlands · **73**
-- [Lead Account Manager - Warehouse Automation - BENELUX](https://haszno.com/hu/allasok/kulso/697289) – Netherlands · **73**
+- [HR Operations Manager](https://haszno.com/hu/allasok/kulso/697291) – Netherlands · **75**
+- [Senior Account Manager - Warehouse Automation (Japanese Speaking) - BENELUX](https://haszno.com/hu/allasok/kulso/697290) – Netherlands · **75**
+- [Lead Account Manager - Warehouse Automation - BENELUX](https://haszno.com/hu/allasok/kulso/697289) – Netherlands · **75**
 
 ## Fareon-Z Nederland B.V. (8)
 
@@ -210,12 +210,6 @@ Haszno Score: **75**/100
 Haszno Score: **73**/100
 
 - [AI Agent Engineer](https://haszno.com/hu/allasok/kulso/818333) – Hilversum, North Holland, Netherlands · remote · **73**
-
-## Igepa Nederland B.V. (1)
-
-Haszno Score: **59**/100
-
-- [AI Engineer (Automation &amp; Integration)](https://haszno.com/hu/allasok/kulso/640331) – Tiel, Gelderland, Netherlands · **59**
 
 ## IMI (1)
 

@@ -1,6 +1,6 @@
 # Czechia – Csehország
 
-7,708 open jobs · 4,589 companies · Haszno Score 67/100 · 🆕 11 new in 24 h
+7,709 open jobs · 4,590 companies · Haszno Score 67/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -3886,6 +3886,12 @@ Haszno Score: **59**/100
 Haszno Score: **64**/100
 
 - [Pomocní skladníci (m/ž)](https://haszno.com/hu/allasok/kulso/560774) – Kozomín · **64**
+
+## Lidová konzervatoř a Múzická škola, příspěvková organizace (1)
+
+Haszno Score: **54**/100
+
+- [Uklízeč/Uklízečka](https://haszno.com/hu/allasok/kulso/849913) – Ostrava · **54**
 
 ## Liftago (1)
 
@@ -10575,10 +10581,3 @@ Haszno Score: **73**/100
 
 - [Seřizovači montážní linky](https://haszno.com/hu/allasok/kulso/564583) – Valašské Meziříčí · **73**
 - [Operátoři výroby](https://haszno.com/hu/allasok/kulso/564451) – Valašské Meziříčí · **73**
-
-## PZP HEATING a.s. (2)
-
-Haszno Score: **75**/100
-
-- [Skladový manipulant / skladová manipulantka](https://haszno.com/hu/allasok/kulso/558795) – Opočno · **75**
-- [strojírenský dělník / strojírenská dělnice](https://haszno.com/hu/allasok/kulso/558784) – Opočno · **75**

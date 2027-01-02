@@ -1,6 +1,6 @@
 # Argentina – Argentína
 
-68 open jobs · 53 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
+67 open jobs · 52 companies · Haszno Score 72/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -193,12 +193,6 @@ Haszno Score: **77**/100
 
 - [Customer Support Manager - Mendoza](https://haszno.com/hu/allasok/kulso/836390) – Argentina · **77** · 🆕
 
-## Pomelo (1)
-
-Haszno Score: **59**/100
-
-- [Ssr IA Engineer](https://haszno.com/hu/allasok/kulso/640336) – Buenos Aires, Buenos Aires Province, Argentina · **59**
-
 ## R/GA (1)
 
 Haszno Score: **68**/100
@@ -250,9 +244,9 @@ Haszno Score: **78**/100
 
 ## Stefanini (1)
 
-Haszno Score: **68**/100
+Haszno Score: **70**/100
 
-- [Ingeniero de IA Aplicada y Automatización Semi senior avanzado / Senior](https://haszno.com/hu/allasok/kulso/767363) – Argentina · **68**
+- [Ingeniero de IA Aplicada y Automatización Semi senior avanzado / Senior](https://haszno.com/hu/allasok/kulso/767363) – Argentina · **70**
 
 ## Superside (1)
 
@@ -290,9 +284,9 @@ Haszno Score: **70**/100
 
 ## Teleperformance (1)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Escucha, traduce y conecta . Intérprete con impacto humano. - Intérprete inglés](https://haszno.com/hu/allasok/kulso/707570) – Argentina · **68**
+- [Escucha, traduce y conecta . Intérprete con impacto humano. - Intérprete inglés](https://haszno.com/hu/allasok/kulso/707570) – Argentina · **66**
 
 ## Toplent (1)
 

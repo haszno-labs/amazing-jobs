@@ -265,12 +265,12 @@ Haszno Score: **73**/100
 
 ## Mindrift (5)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/798400) – Bulgaria · **77**
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/793717) – Bulgaria · **77**
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/738391) – Bulgaria · **72**
-- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/707552) – Bulgaria · **72**
+- [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/707552) – Bulgaria · **70**
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/697265) – Bulgaria · **70**
 
 ## MV Reinigungsservice GmbH (1)

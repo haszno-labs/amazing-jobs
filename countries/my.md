@@ -1,11 +1,12 @@
 # Malaysia – Malajzia
 
-29 open jobs · 22 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
+30 open jobs · 23 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Associate, Customer Success (Advisor) (Japanese)](https://haszno.com/hu/allasok/kulso/850187) – Concentrix – Malaysia · **77** · 🆕
 - [Technical Manager (Kuala Lumpur, Malaysia)](https://haszno.com/hu/allasok/kulso/842236) – Ajax Systems – Malaysia · remote · **82** · 🆕
 - [Customer Success Manager - SEA (Malaysia)](https://haszno.com/hu/allasok/kulso/836398) – Uplift People Consulting – Malaysia · **73** · 🆕
 
@@ -44,6 +45,12 @@ Haszno Score: **80**/100
 Haszno Score: **76**/100
 
 - [Operations Associate](https://haszno.com/hu/allasok/kulso/790463) – Malaysia · remote · **76**
+
+## Concentrix (1)
+
+Haszno Score: **77**/100
+
+- [Associate, Customer Success (Advisor) (Japanese)](https://haszno.com/hu/allasok/kulso/850187) – Malaysia · **77** · 🆕
 
 ## CONFIDENTIAL (1)
 

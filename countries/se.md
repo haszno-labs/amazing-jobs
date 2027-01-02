@@ -1,13 +1,25 @@
 # Sweden – Svédország
 
-8,565 open jobs · 2,198 companies · Haszno Score 76/100 · 🆕 125 new in 24 h
+8,577 open jobs · 2,206 companies · Haszno Score 76/100 · 🆕 131 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **#–I** · [I–R](se-2.md) · [R–Z](se-3.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (125)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (131)
 
+- [Lagerarbetare med truckvana i Nässjöområdet](https://haszno.com/hu/allasok/kulso/849927) – Letsgig AB – Nässjö · **77** · 🆕
+- [SOMMARJOBB 2027 ÄR DET DIG VI SÖKER?](https://haszno.com/hu/allasok/kulso/849926) – My Camping Halen AB – Olofström · **75** · 🆕
+- [Reception- och eller servicepersonal städ](https://haszno.com/hu/allasok/kulso/849925) – My Camping Tredenborg AB – Sölvesborg · **75** · 🆕
+- [Medarbetare sökes till Smash-N-Go i Frölunda och på Lindholmen](https://haszno.com/hu/allasok/kulso/849924) – Karchaoui, Aladdin – Göteborg · **69** · 🆕
+- [Svetskunnig verkstadsmedarbetare sökes!](https://haszno.com/hu/allasok/kulso/849923) – OnePartnerGroup Halland AB – Laholm · **84** · 🆕
+- [Produktionsmedarbetare i Halmstad](https://haszno.com/hu/allasok/kulso/849922) – OnePartnerGroup Halland AB – Halmstad · **84** · 🆕
+- [Städpersonal](https://haszno.com/hu/allasok/kulso/849920) – Karolak, Agnieszka – Sweden · **51** · 🆕
+- [Restaurangchef sökes till Kärlekens Pizzeria &amp; Pub](https://haszno.com/hu/allasok/kulso/849928) – Akl, Roland – Halmstad · **69** · 🆕
+- [Servicechef Energisystem](https://haszno.com/hu/allasok/kulso/849929) – Dynami AB – Vara · **80** · 🆕
+- [Sjuksköterska för injektionsbehandlingar.](https://haszno.com/hu/allasok/kulso/849921) – Baileys Beauty – Stockholm · **67** · 🆕
+- [Servitris till Hjortviken Country Club](https://haszno.com/hu/allasok/kulso/849930) – ESS Hotel Group AB – Härryda · **82** · 🆕
+- [SOMMARJOBB 2027 ÄR DET DIG VI SÖKER?](https://haszno.com/hu/allasok/kulso/849931) – My Camping Kollevik AB – Karlshamn · **75** · 🆕
 - [Lastbilschaufför](https://haszno.com/hu/allasok/kulso/848873) – MOLKON AB – Stockholm · **76** · 🆕
 - [SERVITRIS DAGTID LUNCH; BIG BEN PUB &amp; RESTAURANG](https://haszno.com/hu/allasok/kulso/848872) – Restaurang M &amp; I Aktiebolag – Stockholm · **58** · 🆕
 - [KOCK sökes till Big Ben Pub &amp; Restaurang](https://haszno.com/hu/allasok/kulso/848871) – Restaurang M &amp; I Aktiebolag – Stockholm · **70** · 🆕
@@ -36,19 +48,7 @@
 - [Interim avdelningschef stadsbyggnad, kommunal verksamhet i Kiruna](https://haszno.com/hu/allasok/kulso/847674) – VårdIX AB – Kiruna · **82** · 🆕
 - [Sommarjobb 2027 Skövde Bygg](https://haszno.com/hu/allasok/kulso/847693) – Peab Sverige AB – Skövde · **84** · 🆕
 - [Köksbiträde och kassapersonal](https://haszno.com/hu/allasok/kulso/847694) – Big Daddys AB – Perstorp · **70** · 🆕
-- [Team Member Sillekrog 20-50%](https://haszno.com/hu/allasok/kulso/847695) – Mister York AB – Nyköping · **82** · 🆕
-- [CNC-OPERATÖR / PROGRAMMERARE – FRÄS TILL KUND I ÖRNSKÖLDSVIK](https://haszno.com/hu/allasok/kulso/847696) – Kombi konsult Norrland AB – Örnsköldsvik · **77** · 🆕
-- [Studiehandledare/modersmålslärare Pashto åk F-9](https://haszno.com/hu/allasok/kulso/847697) – Apolloniosskolan AB – Stockholm · **82** · 🆕
-- [Vi söker skolsköterska till Vittra Röda stan](https://haszno.com/hu/allasok/kulso/847698) – AcadeMedia Support AB – Norrköping · **84** · 🆕
-- [Studiehandledare/modersmålslärare Urdu åk F-9](https://haszno.com/hu/allasok/kulso/847699) – Apolloniosskolan AB – Stockholm · **78** · 🆕
-- [Apolloniosskolan söker legitimerad lärare i svenska och SO för åk 1–2](https://haszno.com/hu/allasok/kulso/847700) – Apolloniosskolan AB – Stockholm · **82** · 🆕
-- [Grundskollärare i fysik, kemi och matematik åk 6–9](https://haszno.com/hu/allasok/kulso/847701) – Apolloniosskolan AB – Stockholm · **80** · 🆕
-- [Köksmästare sökes till Sundby Gård](https://haszno.com/hu/allasok/kulso/847702) – SG Förvaltning AB – Huddinge · **77** · 🆕
-- [MAX Kalmar 1 - Gamla Polishuset söker restaurangbiträde](https://haszno.com/hu/allasok/kulso/847703) – Max Burgers Aktiebolag – Kalmar · **76** · 🆕
-- [Bartender – säsongsarbete sommaren 2027 – Lilla Huset Visby](https://haszno.com/hu/allasok/kulso/847677) – 295 Agentur AB – Gotland · **82** · 🆕
-- [Diskare/Städ – säsongsarbete sommaren 2027 – Lilla Huset Visby](https://haszno.com/hu/allasok/kulso/847678) – 295 Agentur AB – Gotland · **82** · 🆕
-- [Servis – säsongsarbete sommaren 2027 – Lilla Huset Visby](https://haszno.com/hu/allasok/kulso/847679) – 295 Agentur AB – Gotland · **82** · 🆕
-- … 85 more, marked 🆕 in the company list (all parts)
+- … 91 more, marked 🆕 in the company list (all parts)
 
 ## 2Complete AB (3)
 
@@ -790,6 +790,12 @@ Haszno Score: **77**/100
 Haszno Score: **62**/100
 
 - [Akkel AB](https://haszno.com/hu/allasok/kulso/744338) – Sweden · **62**
+
+## Akl, Roland (1)
+
+Haszno Score: **69**/100
+
+- [Restaurangchef sökes till Kärlekens Pizzeria &amp; Pub](https://haszno.com/hu/allasok/kulso/849928) – Halmstad · **69** · 🆕
 
 ## AKS Krog AB (1)
 
@@ -2039,6 +2045,12 @@ Haszno Score: **77**/100
 - [Svetsare till Starke Arvid](https://haszno.com/hu/allasok/kulso/685270) – Uddevalla · **75**
 - [Butiksansvarig till Jaco Maskinservice](https://haszno.com/hu/allasok/kulso/633009) – Säffle · **75**
 
+## Baileys Beauty (1)
+
+Haszno Score: **67**/100
+
+- [Sjuksköterska för injektionsbehandlingar.](https://haszno.com/hu/allasok/kulso/849921) – Stockholm · **67** · 🆕
+
 ## Bälingebygdens församling (1)
 
 Haszno Score: **69**/100
@@ -3203,9 +3215,9 @@ Haszno Score: **79**/100
 
 ## Cheo Spa AB (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Nagelterapeut](https://haszno.com/hu/allasok/kulso/701862) – Västerås · **70**
+- [Nagelterapeut](https://haszno.com/hu/allasok/kulso/701862) – Västerås · **68**
 
 ## Cherry Spelglädje AB (3)
 
@@ -3530,7 +3542,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **77**/100
 
-- [Behandlare behandlingspedagog](https://haszno.com/hu/allasok/kulso/831019) – Älmhult · **77** · 🆕
+- [Behandlare behandlingspedagog](https://haszno.com/hu/allasok/kulso/831019) – Älmhult · **77**
 
 ## Cria Nordic AB (1)
 
@@ -4003,10 +4015,11 @@ Haszno Score: **77**/100
 
 - [Personlig assistent till kvinna i Älvsjö](https://haszno.com/hu/allasok/kulso/758322) – Stockholm · **77**
 
-## Dynami AB (2)
+## Dynami AB (3)
 
 Haszno Score: **80**/100
 
+- [Servicechef Energisystem](https://haszno.com/hu/allasok/kulso/849929) – Vara · **80** · 🆕
 - [Elektriker energisystem](https://haszno.com/hu/allasok/kulso/847683) – Vara · **80** · 🆕
 - [Montör Energisystem](https://haszno.com/hu/allasok/kulso/847682) – Vara · **80** · 🆕
 
@@ -4505,12 +4518,13 @@ Haszno Score: **73**/100
 - [BARISTA, 5 &amp; 15 timmar/veckan, Jönköping Central](https://haszno.com/hu/allasok/kulso/789310) – Jönköping · **74**
 - [Coffee Shop Manager till 15-huset, Karlstad](https://haszno.com/hu/allasok/kulso/774502) – Karlstad · **72**
 
-## ESS Hotel Group AB (2)
+## ESS Hotel Group AB (3)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Pool Club Supervisor](https://haszno.com/hu/allasok/kulso/792766) – Landskrona · **80**
-- [Sommarjobba på Ystad Saltsjöbad, Shuffle &amp; Villan!](https://haszno.com/hu/allasok/kulso/701613) – Ystad · **75**
+- [Servitris till Hjortviken Country Club](https://haszno.com/hu/allasok/kulso/849930) – Härryda · **82** · 🆕
+- [Pool Club Supervisor](https://haszno.com/hu/allasok/kulso/792766) – Landskrona · **82**
+- [Sommarjobba på Ystad Saltsjöbad, Shuffle &amp; Villan!](https://haszno.com/hu/allasok/kulso/701613) – Ystad · **77**
 
 ## Ess-Farin Aktiebolag (2)
 
@@ -4984,7 +4998,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **77**/100
 
-- [Spaterapeut/Massör](https://haszno.com/hu/allasok/kulso/831015) – Karlskrona · **77** · 🆕
+- [Spaterapeut/Massör](https://haszno.com/hu/allasok/kulso/831015) – Karlskrona · **77**
 
 ## Fiskeby Board AB (1)
 
@@ -6518,9 +6532,9 @@ Haszno Score: **72**/100
 
 Haszno Score: **80**/100
 
-- [Prepp kock](https://haszno.com/hu/allasok/kulso/831018) – Göteborg · **80** · 🆕
-- [Servis &amp; Runner](https://haszno.com/hu/allasok/kulso/831016) – Göteborg · **80** · 🆕
-- [Restaurangchef](https://haszno.com/hu/allasok/kulso/831014) – Göteborg · **80** · 🆕
+- [Prepp kock](https://haszno.com/hu/allasok/kulso/831018) – Göteborg · **80**
+- [Servis &amp; Runner](https://haszno.com/hu/allasok/kulso/831016) – Göteborg · **80**
+- [Restaurangchef](https://haszno.com/hu/allasok/kulso/831014) – Göteborg · **80**
 
 ## Hår i Småland AB (1)
 

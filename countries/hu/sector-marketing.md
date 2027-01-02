@@ -1,6 +1,6 @@
 # Marketing · Hungary – Magyarország
 
-157 open jobs · 106 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
+156 open jobs · 105 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -11,9 +11,9 @@
 
 ## 4flow (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Director UX (d/f/m)](https://haszno.com/hu/allasok/kulso/780128) – Budapest · remote · **78**
+- [Director UX (d/f/m)](https://haszno.com/hu/allasok/kulso/780128) – Budapest · remote · **73**
 
 ## ADAMA Ltd. (1)
 
@@ -33,7 +33,7 @@ Haszno Score: **78**/100
 
 - [Content Manager &amp; Digital Marketing Expert](https://haszno.com/hu/allasok/kulso/601691) – Hungary · remote · **78**
 
-## Bardi Auto (2)
+## Bardi Auto Zrt. (2)
 
 Haszno Score: **80**/100
 
@@ -492,12 +492,6 @@ Haszno Score: **72**/100
 Haszno Score: **81**/100
 
 - [Prémium ügyfélkapcsolati tanácsadó-1075 Budapest, Károly krt. 25.](https://haszno.com/hu/allasok/kulso/653363) – Budapest · **81**
-
-## PENNY Hungary (1)
-
-Haszno Score: **65**/100
-
-- [CORPORATE COMMUNICATIONS TRAINEE](https://haszno.com/hu/allasok/kulso/640596) – Alsónémedi · **65**
 
 ## Pharma Print Kft. (1)
 

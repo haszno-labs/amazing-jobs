@@ -1,30 +1,12 @@
 # Remote work open from here – Innen is végezhető távmunka · Slovakia – Szlovákia
 
-3,212 open jobs · 1,217 companies · Haszno Score 73/100 · 🆕 10 new in 24 h
+3,202 open jobs · 1,213 companies · Haszno Score 73/100 · 🆕 12 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
-
-## Weflow (1)
-
-Haszno Score: **69**/100
-
-- [Senior Platform Engineer (w/m/d) (remote within the EU)](https://haszno.com/hu/allasok/kulso/187674) – remote · **69**
-
-## Weiler Consult GmbH (1)
-
-Haszno Score: **72**/100
-
-- [Projektmanager (m/w/d) Power BI mit Entscheidungsbefugnis](https://haszno.com/hu/allasok/kulso/264902) – remote · **72**
-
-## Wellio (1)
-
-Haszno Score: **71**/100
-
-- [Senior Product Manager](https://haszno.com/hu/allasok/kulso/791832) – remote · **71**
 
 ## Welo Global (8)
 
@@ -46,11 +28,10 @@ Haszno Score: **71**/100
 - [Projektmanager / Assistenz Geschäftsführung(m/w/d)](https://haszno.com/hu/allasok/kulso/441110) – remote · **71**
 - [Microsoft Dynamics &amp; Power Platform Engineer (w/m/d)](https://haszno.com/hu/allasok/kulso/427755) – remote · **71**
 
-## Whistle (2)
+## Whistle (1)
 
 Haszno Score: **65**/100
 
-- [Sales Development Representative - SaaS](https://haszno.com/hu/allasok/kulso/442740) – remote · **65**
 - [Sales Development Representative - SaaS](https://haszno.com/hu/allasok/kulso/442735) – remote · **65**
 
 ## Whitecollars (1)

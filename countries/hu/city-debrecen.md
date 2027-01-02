@@ -325,9 +325,9 @@ Haszno Score: **92**/100
 
 ## Mav Palyamukodtetesi Zrt. (2)
 
-Haszno Score: **80**/100
+Haszno Score: **79**/100
 
-- [Pályakarbantartó](https://haszno.com/hu/allasok/kulso/703533) – Debrecen · **83**
+- [Pályakarbantartó](https://haszno.com/hu/allasok/kulso/703533) – Debrecen · **81**
 - [Műszerész (biztosítóberendezési területre)](https://haszno.com/hu/allasok/kulso/641792) – Debrecen · **77**
 
 ## McCone Properties (2)
@@ -375,9 +375,9 @@ Haszno Score: **82**/100
 
 ## Nemzeti Elelmiszerlanc Biztonsagi Hivatal (1)
 
-Haszno Score: **75**/100
+Haszno Score: **71**/100
 
-- [Laboratóriumi állatorvos](https://haszno.com/hu/allasok/kulso/261238) – Debrecen · **75**
+- [Laboratóriumi állatorvos](https://haszno.com/hu/allasok/kulso/261238) – Debrecen · **71**
 
 ## Noritta Trade Kft. (1)
 

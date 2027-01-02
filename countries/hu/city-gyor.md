@@ -1,6 +1,6 @@
 # Győr · Hungary – Magyarország
 
-79 open jobs · 51 companies · Haszno Score 78/100 · 🆕 6 new in 24 h
+78 open jobs · 51 companies · Haszno Score 78/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -31,12 +31,11 @@ Haszno Score: **69**/100
 
 - [Gyógypedagógus](https://haszno.com/hu/allasok/kulso/226423) – Győr · **69**
 
-## Bardi Auto (2)
+## Bardi Auto Zrt. (1)
 
-Haszno Score: **74**/100
+Haszno Score: **77**/100
 
 - [Kiszállító](https://haszno.com/hu/allasok/kulso/640304) – Győr · **77**
-- [Területi képviselő](https://haszno.com/hu/allasok/kulso/585206) – Győr · **70**
 
 ## Bardon Bardon Kft. (1)
 

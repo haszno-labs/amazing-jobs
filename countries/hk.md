@@ -18,7 +18,7 @@ Haszno Score: **76**/100
 
 ## Bjak (25)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Technical Product Manager](https://haszno.com/hu/allasok/kulso/840527) – Hong Kong · **80** · 🆕
 - [Engineering Manager - AI-Native Email App](https://haszno.com/hu/allasok/kulso/829036) – Hong Kong SAR China · remote · **76**
@@ -36,8 +36,8 @@ Haszno Score: **75**/100
 - [Technical Lead](https://haszno.com/hu/allasok/kulso/822665) – Hong Kong · **80**
 - [Business Operations Associate](https://haszno.com/hu/allasok/kulso/752396) – Hong Kong · **75**
 - [People Operations Specialist - Regional](https://haszno.com/hu/allasok/kulso/742042) – Hong Kong SAR China · remote · **75**
-- [Product Owner, Technical - AI Investing](https://haszno.com/hu/allasok/kulso/737481) – Hong Kong SAR China · remote · **71**
-- [Product Manager - AI Stockbroking](https://haszno.com/hu/allasok/kulso/737478) – Hong Kong SAR China · remote · **71**
+- [Product Owner, Technical - AI Investing](https://haszno.com/hu/allasok/kulso/737481) – Hong Kong SAR China · remote · **69**
+- [Product Manager - AI Stockbroking](https://haszno.com/hu/allasok/kulso/737478) – Hong Kong SAR China · remote · **69**
 - [Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/737454) – Hong Kong SAR China · remote · **71**
 - [CEO - AI Finance](https://haszno.com/hu/allasok/kulso/737453) – Hong Kong SAR China · remote · **71**
 - [CEO - AI Neobank](https://haszno.com/hu/allasok/kulso/737452) – Hong Kong SAR China · remote · **71**

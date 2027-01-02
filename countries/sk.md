@@ -1,29 +1,29 @@
 # Slovakia – Szlovákia
 
-10,737 open jobs · 3,716 companies · Haszno Score 73/100 · 🆕 17 new in 24 h
+10,743 open jobs · 3,718 companies · Haszno Score 73/100 · 🆕 23 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok) · [Atom feed](https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/sk.xml)
 
 - [All jobs by company (A–Z) – Minden állás cégek szerint (A–Z)](sk/companies.md) ([1](sk/companies.md) · [2](sk/companies-2.md) · [3](sk/companies-3.md) · [4](sk/companies-4.md) · [5](sk/companies-5.md))
-- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,212)
+- [Remote work open from here – Innen is végezhető távmunka](sk/remote.md) (3,202)
 
 ## By city – Települések szerint
 
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
-| [Bratislava](sk/city-bratislava.md) | 2,548 | 7 |
+| [Bratislava](sk/city-bratislava.md) | 2,549 | 8 |
 | [Košice](sk/city-kosice.md) | 535 | 3 |
-| [Nitra](sk/city-nitra.md) | 370 |  |
+| [Nitra](sk/city-nitra.md) | 371 | 1 |
 | [Trnava](sk/city-trnava.md) | 285 |  |
 | [Žilina](sk/city-zilina.md) | 277 |  |
+| [Banská Bystrica](sk/city-banska-bystrica.md) | 197 | 1 |
 | [Prešov](sk/city-presov.md) | 197 |  |
-| [Banská Bystrica](sk/city-banska-bystrica.md) | 196 |  |
 | [Bratislavský kraj](sk/city-bratislavsky-kraj.md) | 153 |  |
 | [Trenčín](sk/city-trencin.md) | 150 |  |
 | [Nitriansky kraj](sk/city-nitriansky-kraj.md) | 143 |  |
 | [Petržalka](sk/city-petrzalka.md) | 132 |  |
 | [Košický kraj](sk/city-kosicky-kraj.md) | 130 |  |
-| [Považská Bystrica](sk/city-povazska-bystrica.md) | 122 |  |
+| [Považská Bystrica](sk/city-povazska-bystrica.md) | 123 | 1 |
 | [Nové Mesto nad Váhom](sk/city-nove-mesto-nad-vahom.md) | 110 |  |
 | [Poprad](sk/city-poprad.md) | 104 |  |
 | [Zvolen](sk/city-zvolen.md) | 104 |  |
@@ -49,8 +49,8 @@
 | [Pezinok](sk/city-pezinok.md) | 49 |  |
 | [Galanta](sk/city-galanta.md) | 46 |  |
 | [Kechnec](sk/city-kechnec.md) | 45 |  |
+| [Ružomberok](sk/city-ruzomberok.md) | 45 | 1 |
 | [Komárno](sk/city-komarno.md) | 44 |  |
-| [Ružomberok](sk/city-ruzomberok.md) | 44 |  |
 | [Hlohovec](sk/city-hlohovec.md) | 43 |  |
 | [Valaliky](sk/city-valaliky.md) | 43 |  |
 | [Michalovce](sk/city-michalovce.md) | 41 |  |
@@ -65,10 +65,10 @@
 | [Lučenec](sk/city-lucenec.md) | 33 |  |
 | [Rimavská Sobota](sk/city-rimavska-sobota.md) | 33 |  |
 | [Dúbravka](sk/city-dubravka.md) | 32 |  |
+| [Vysoké Tatry](sk/city-vysoke-tatry.md) | 32 | 1 |
 | [Lozorno](sk/city-lozorno.md) | 31 |  |
 | [Šaľa](sk/city-sala.md) | 31 |  |
 | [Skalica](sk/city-skalica.md) | 31 |  |
-| [Vysoké Tatry](sk/city-vysoke-tatry.md) | 31 |  |
 | [Bardejov](sk/city-bardejov.md) | 29 |  |
 | [Demänovská Dolina](sk/city-demanovska-dolina.md) | 29 |  |
 | [Devínska Nová Ves](sk/city-devinska-nova-ves.md) | 29 |  |
@@ -112,18 +112,18 @@
 | | Jobs · Állás | 🆕 24 h |
 |---|--:|--:|
 | [**Student and casual work – Diákmunka, alkalmi munka**](sk/student.md) | 368 | 1 |
-| [Other – Egyéb](sk/sector-egyeb.md) | 4,766 | 6 |
+| [Other – Egyéb](sk/sector-egyeb.md) | 4,767 | 7 |
 | [Management – Menedzsment](sk/sector-menedzsment.md) | 1,085 | 4 |
-| [Marketing](sk/sector-marketing.md) | 889 | 2 |
+| [Marketing](sk/sector-marketing.md) | 891 | 4 |
 | [Engineering – Mérnöki munka](sk/sector-mernok.md) | 724 |  |
-| [Administration – Adminisztráció](sk/sector-adminisztracio.md) | 563 | 1 |
+| [Administration – Adminisztráció](sk/sector-adminisztracio.md) | 564 | 2 |
 | [IT](sk/sector-it.md) | 536 | 1 |
 | [Sales – Értékesítés](sk/sector-ertekesites.md) | 499 |  |
 | [Manufacturing – Gyártás](sk/sector-gyartas.md) | 481 | 2 |
 | [Finance – Pénzügy](sk/sector-penzugy.md) | 279 |  |
 | [Healthcare – Egészségügy](sk/sector-egeszsegugy.md) | 258 |  |
 | [Logistics – Logisztika](sk/sector-logisztika.md) | 151 |  |
-| [Hospitality – Vendéglátás](sk/sector-vendeglatas.md) | 141 |  |
+| [Hospitality – Vendéglátás](sk/sector-vendeglatas.md) | 143 | 2 |
 | [Construction – Építőipar](sk/sector-epitoipar.md) | 112 | 1 |
 | [AI – MI](sk/sector-ai.md) | 62 |  |
 | [Customer service – Ügyfélszolgálat](sk/sector-ugyfelszolgalat.md) | 47 |  |
@@ -134,8 +134,14 @@
 | [Agriculture – Mezőgazdaság](sk/sector-mezogazdasag.md) | 15 |  |
 | [Beauty – Szépségipar](sk/sector-szepsegipar.md) | 8 |  |
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (23)
 
+- [Čašník/čašníčka a vedúci/vedúca obsluhy /Olympia Pilsner Urquell Restaurant](https://haszno.com/hu/allasok/kulso/849919) – OLYMPIE s.r.o. – Lánska 941/53, Považská Bystrica · **79** · 🆕
+- [Obchodný zástupca/obchodná zástupkyňa - Ružomberok](https://haszno.com/hu/allasok/kulso/849918) – Partneri Slovak Telekom – Telekom Doma a Telekom Centrum – Ružomberok · **66** · 🆕
+- [Prípravár/ka, žeriavnik/čka s platom až 1887 € m/ž](https://haszno.com/hu/allasok/kulso/849917) – FARGUELL Nitra s.r.o. – Dolné hony 8, Nitra · **86** · 🆕
+- [PR a Marketing špecialista/ka](https://haszno.com/hu/allasok/kulso/849916) – Depaul Slovensko, n.o. – Opavská 24, Bratislava · **76** · 🆕
+- [Senior Executive Assistant – strategická podpora CEO](https://haszno.com/hu/allasok/kulso/849915) – Naterra, a. s. – Dolná 62, Banská Bystrica · **69** · 🆕
+- [Barman/ka pre Hotel Lomnica\*\*\*\*\*](https://haszno.com/hu/allasok/kulso/849914) – ZAR, a.s. – Hotel Lomnica, Tatranská Lomnica, Vysoké Tatry · **86** · 🆕
 - [Brigáda v McDonald´s diaľničnú prevádzku Nová Polhora/ priemerná mzda 577€](https://haszno.com/hu/allasok/kulso/848865) – McDonald's – Nová Polhora · **66** · 🆕
 - [Zubný Lekár v zabehnutej klinike v Topoľčanoch](https://haszno.com/hu/allasok/kulso/846563) – TOPDENT, s. r. o. – Topdental - Zubná klinika Topoľčany, Streďanská, Topoľčany · **74** · 🆕
 - [Čašník/servírka](https://haszno.com/hu/allasok/kulso/846562) – Zerrenpach s.r.o. – Látky, , Prašivá, Látky · **84** · 🆕

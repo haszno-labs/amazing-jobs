@@ -135,9 +135,9 @@ Haszno Score: **80**/100
 
 ## Raiffeisen Bank Polska S.A. (1)
 
-Haszno Score: **88**/100
+Haszno Score: **83**/100
 
-- [KISVÁLLALATI TANÁCSADÓ - NYÍREGYHÁZA](https://haszno.com/hu/allasok/kulso/763246) – Nyíregyháza · **88**
+- [KISVÁLLALATI TANÁCSADÓ - NYÍREGYHÁZA](https://haszno.com/hu/allasok/kulso/763246) – Nyíregyháza · **83**
 
 ## Raiffeisen Bank Zrt. (3)
 

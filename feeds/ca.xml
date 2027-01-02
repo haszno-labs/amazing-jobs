@@ -5,7 +5,23 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/ca.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2027-01-02T13:11:26.349Z</updated>
+  <updated>2027-01-02T17:11:23.492Z</updated>
+  <entry>
+    <title>Security Engineer – Kredete</title>
+    <id>https://haszno.com/hu/allasok/kulso/850149</id>
+    <link href="https://haszno.com/hu/allasok/kulso/850149"/>
+    <published>2027-01-02T13:46:31.000Z</published>
+    <updated>2027-01-02T13:46:31.000Z</updated>
+    <summary>Canada · Haszno Score 73/100</summary>
+  </entry>
+  <entry>
+    <title>Talent Acquisition Partner - Health (Pharmacy &amp; Optical) – Walmart - Internal</title>
+    <id>https://haszno.com/hu/allasok/kulso/850181</id>
+    <link href="https://haszno.com/hu/allasok/kulso/850181"/>
+    <published>2027-01-02T09:47:49.000Z</published>
+    <updated>2027-01-02T09:47:49.000Z</updated>
+    <summary>Canada · Haszno Score 77/100</summary>
+  </entry>
   <entry>
     <title>Scaled Implementation Consultant, Canada – Samsara</title>
     <id>https://haszno.com/hu/allasok/kulso/845744</id>
@@ -389,21 +405,5 @@
     <published>2027-01-01T03:36:24.000Z</published>
     <updated>2027-01-01T03:36:24.000Z</updated>
     <summary>Canada · Haszno Score 70/100</summary>
-  </entry>
-  <entry>
-    <title>Software Engineering Manager, Insurance (Hands-On) - Canada – NerdWallet</title>
-    <id>https://haszno.com/hu/allasok/kulso/824316</id>
-    <link href="https://haszno.com/hu/allasok/kulso/824316"/>
-    <published>2027-01-01T00:02:11.000Z</published>
-    <updated>2027-01-02T13:11:26.349Z</updated>
-    <summary>remote · Haszno Score 72/100</summary>
-  </entry>
-  <entry>
-    <title>Spécialiste IA et automatisation de processus – EXFO</title>
-    <id>https://haszno.com/hu/allasok/kulso/818342</id>
-    <link href="https://haszno.com/hu/allasok/kulso/818342"/>
-    <published>2026-12-31T23:43:42.187Z</published>
-    <updated>2026-12-31T23:43:42.187Z</updated>
-    <summary>Québec, Quebec, Canada · Haszno Score 71/100</summary>
   </entry>
 </feed>

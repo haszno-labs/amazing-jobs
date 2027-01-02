@@ -1,6 +1,6 @@
 # Agriculture – Mezőgazdaság · Hungary – Magyarország
 
-29 open jobs · 24 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
+29 open jobs · 24 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -82,11 +82,11 @@ Haszno Score: **65**/100
 
 ## Nemzeti Elelmiszerlanc Biztonsagi Hivatal (3)
 
-Haszno Score: **75**/100
+Haszno Score: **71**/100
 
-- [Laboratóriumi boncolói asszisztens (állategészségügy)](https://haszno.com/hu/allasok/kulso/261381) – Budapest · **75**
-- [Laboratóriumi állatorvos](https://haszno.com/hu/allasok/kulso/261238) – Debrecen · **75**
-- [Laboratóriumi állatorvos](https://haszno.com/hu/allasok/kulso/261237) – Budapest · **75**
+- [Laboratóriumi boncolói asszisztens (állategészségügy)](https://haszno.com/hu/allasok/kulso/261381) – Budapest · **71**
+- [Laboratóriumi állatorvos](https://haszno.com/hu/allasok/kulso/261238) – Debrecen · **71**
+- [Laboratóriumi állatorvos](https://haszno.com/hu/allasok/kulso/261237) – Budapest · **71**
 
 ## Nyirsegviz Zrt. (1)
 
@@ -96,10 +96,10 @@ Haszno Score: **81**/100
 
 ## Pest Megyei Kormányhivatal (2)
 
-Haszno Score: **84**/100
+Haszno Score: **81**/100
 
 - [hatósági állatorvos](https://haszno.com/hu/allasok/kulso/754811) – Budapest · **81**
-- [határállomási hatósági állatorvos](https://haszno.com/hu/allasok/kulso/754810) – Budapest · **86**
+- [határállomási hatósági állatorvos](https://haszno.com/hu/allasok/kulso/754810) – Budapest · **81**
 
 ## Royal Traktor Zrt. (2)
 

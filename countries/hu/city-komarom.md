@@ -32,10 +32,10 @@ Haszno Score: **75**/100
 
 ## Mav Palyamukodtetesi Zrt. (2)
 
-Haszno Score: **82**/100
+Haszno Score: **81**/100
 
 - [Kitérő lakatos (pályamunkás)](https://haszno.com/hu/allasok/kulso/703585) – Komárom · **81**
-- [Egyéb vasúti járművezető](https://haszno.com/hu/allasok/kulso/703576) – Komárom · **83**
+- [Egyéb vasúti járművezető](https://haszno.com/hu/allasok/kulso/703576) – Komárom · **81**
 
 ## Menton Jobs Kft. (2)
 

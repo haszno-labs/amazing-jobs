@@ -120,7 +120,7 @@ Haszno Score: **73**/100
 
 - [Irodavezető](https://haszno.com/hu/allasok/kulso/687656) – Tiszakecske · **73**
 
-## Bardi Auto (3)
+## Bardi Auto Zrt. (3)
 
 Haszno Score: **77**/100
 
@@ -400,10 +400,10 @@ Haszno Score: **69**/100
 
 ## Elelmiszerlanc Biztonsagi Centrum Nonprofit Kft. (2)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
 - [Növényvédőszer értékelési referens](https://haszno.com/hu/allasok/kulso/589053) – Budapest · **76**
-- [Laboratóriumi referens](https://haszno.com/hu/allasok/kulso/261325) – Kecskemét · **73**
+- [Laboratóriumi referens](https://haszno.com/hu/allasok/kulso/261325) – Kecskemét · **69**
 
 ## Eto Futball Kft. (1)
 
@@ -504,9 +504,9 @@ Haszno Score: **76**/100
 
 ## GE Vernova (1)
 
-Haszno Score: **83**/100
+Haszno Score: **80**/100
 
-- [Total Rewards Partner](https://haszno.com/hu/allasok/kulso/525807) – Hungary · remote · **83**
+- [Total Rewards Partner](https://haszno.com/hu/allasok/kulso/525807) – Hungary · remote · **80**
 
 ## Givaudan (1)
 

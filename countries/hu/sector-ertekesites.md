@@ -1,10 +1,10 @@
 # Sales – Értékesítés · Hungary – Magyarország
 
-443 open jobs · 255 companies · Haszno Score 77/100 · 🆕 7 new in 24 h
+442 open jobs · 255 companies · Haszno Score 77/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [Boltvezető (Somogy megye)](https://haszno.com/hu/allasok/kulso/841230) – Spar Magyarország Kft. – Bicske · **88** · 🆕
 - [HoReCa Értékesítési Képviselő - Budapest](https://haszno.com/hu/allasok/kulso/841231) – Culligan Hungary Kft. – Budapest · **83** · 🆕
@@ -12,7 +12,6 @@
 - [Zöldség-gyümölcs értékesítőpozíció](https://haszno.com/hu/allasok/kulso/841234) – Krimzon Kereskedelmi és Szolgáltató Kft. – Deszk · **81** · 🆕
 - [Kereskedelmi képviselő](https://haszno.com/hu/allasok/kulso/841236) – Jh Janser Kft. – Budapest · **78** · 🆕
 - [Multinacionális üzleteket látogató területi képviselő](https://haszno.com/hu/allasok/kulso/841241) – Beck And Partners Kft. – Hungary · **77** · 🆕
-- [Sales Excellence Intern - Italian Speaker - diákmunka](https://haszno.com/hu/allasok/kulso/841348) – Mind-Diák Iskolaszövetkezet – Hungary · **77** · 🆕
 
 ## Abacus Medicine Group (1)
 
@@ -147,12 +146,11 @@ Haszno Score: **81**/100
 - [Bemutatótermi értékesítő - Jászberény](https://haszno.com/hu/allasok/kulso/832552) – Jászberény · **81**
 - [Bemutatótermi értékesítő - Gyöngyös](https://haszno.com/hu/allasok/kulso/832534) – Gyöngyös · **81**
 
-## Bardi Auto (2)
+## Bardi Auto Zrt. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
 - [Területi képviselő](https://haszno.com/hu/allasok/kulso/585799) – Tatabánya · **75**
-- [Területi képviselő](https://haszno.com/hu/allasok/kulso/585206) – Győr · **70**
 
 ## Baseee (1)
 
@@ -204,9 +202,9 @@ Haszno Score: **75**/100
 
 ## Bidfood Hungary Kft. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
-- [Területi értékesítési tanácsadó – Budapest/Balaton](https://haszno.com/hu/allasok/kulso/703504) – Budapest · **78**
+- [Területi értékesítési tanácsadó – Budapest/Balaton](https://haszno.com/hu/allasok/kulso/703504) – Budapest · **76**
 
 ## Biokopri Kft. (1)
 
@@ -1032,7 +1030,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **77**/100
 
-- [Sales Excellence Intern - Italian Speaker - diákmunka](https://haszno.com/hu/allasok/kulso/841348) – Hungary · **77** · 🆕
+- [Sales Excellence Intern - Italian Speaker - diákmunka](https://haszno.com/hu/allasok/kulso/841348) – Hungary · **77**
 - [Bútorbolti értékesítő](https://haszno.com/hu/allasok/kulso/632459) – Budapest XVIII. · **78**
 - [Bútorbolti értékesítő](https://haszno.com/hu/allasok/kulso/632458) – Budaörs · **78**
 - [Bútorbolti értékesítő](https://haszno.com/hu/allasok/kulso/605825) – Budapest XIII. · **78**
@@ -1189,7 +1187,7 @@ Haszno Score: **79**/100
 
 ## Pepco Hungary Kft. (24)
 
-Haszno Score: **78**/100
+Haszno Score: **77**/100
 
 - [Üzletvezető (Budapest, KÖKI)](https://haszno.com/hu/allasok/kulso/794462) – Budapest · **85**
 - [Üzletvezető (Budapest, Lurdy Ház)](https://haszno.com/hu/allasok/kulso/794461) – Budapest · **85**
@@ -1211,10 +1209,10 @@ Haszno Score: **78**/100
 - [Eladó-pénztáros (Tiszavasvári)](https://haszno.com/hu/allasok/kulso/276568) – Tiszavasvari · **75**
 - [Eladó-pénztáros (Tiszafüred)](https://haszno.com/hu/allasok/kulso/276567) – Tiszafüred · **75**
 - [Eladó-pénztáros (Szeghalom)](https://haszno.com/hu/allasok/kulso/276560) – Szeghalom · **75**
-- [Eladó-pénztáros (Orosháza)](https://haszno.com/hu/allasok/kulso/261398) – Orosháza · **75**
-- [Eladó-pénztáros (Zirc)](https://haszno.com/hu/allasok/kulso/261397) – Zirc · **75**
-- [Eladó-pénztáros (Kapuvár)](https://haszno.com/hu/allasok/kulso/261396) – Kapuvar · **75**
-- [Eladó-pénztáros (Ajka)](https://haszno.com/hu/allasok/kulso/261395) – Ajka · **75**
+- [Eladó-pénztáros (Orosháza)](https://haszno.com/hu/allasok/kulso/261398) – Orosháza · **71**
+- [Eladó-pénztáros (Zirc)](https://haszno.com/hu/allasok/kulso/261397) – Zirc · **71**
+- [Eladó-pénztáros (Kapuvár)](https://haszno.com/hu/allasok/kulso/261396) – Kapuvar · **71**
+- [Eladó-pénztáros (Ajka)](https://haszno.com/hu/allasok/kulso/261395) – Ajka · **71**
 
 ## Petite Geneve Petrovic Kft. (1)
 

@@ -1,8 +1,12 @@
 # Banská Bystrica · Slovakia – Szlovákia
 
-196 open jobs · 135 companies · Haszno Score 72/100
+197 open jobs · 136 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Senior Executive Assistant – strategická podpora CEO](https://haszno.com/hu/allasok/kulso/849915) – Naterra, a. s. – Dolná 62, Banská Bystrica · **69** · 🆕
 
 ## ACCOM Slovakia s.r.o. (1)
 
@@ -497,6 +501,12 @@ Haszno Score: **69**/100
 - [Vedúci/Vedúca predajne (m/ž) Banská Bystrica - Müller Drogérie Slovensko s.r.o](https://haszno.com/hu/allasok/kulso/591009) – Europa Shopping Center, Na Troskách, Banská Bystrica · **67**
 - [Müller Drogérie - Vedúci/Vedúca oddelenia Drogéria/Parfüméria/Hračky a Papiernictvo](https://haszno.com/hu/allasok/kulso/547517) – Europa Shopping Center, Na Troskách, Banská Bystrica · **71**
 
+## Naterra, a. s. (1)
+
+Haszno Score: **69**/100
+
+- [Senior Executive Assistant – strategická podpora CEO](https://haszno.com/hu/allasok/kulso/849915) – Dolná 62, Banská Bystrica · **69** · 🆕
+
 ## NB Consult s.r.o. (1)
 
 Haszno Score: **70**/100
@@ -561,11 +571,11 @@ Haszno Score: **70**/100
 
 ## Partneri Slovak Telekom – Telekom Doma a Telekom Centrum (3)
 
-Haszno Score: **56**/100
+Haszno Score: **58**/100
 
 - [Špecialista/ Špecialistka starostlivosti o zákazníka - Partnerské Telekom centrum Banská Bystrica (OC Európa)](https://haszno.com/hu/allasok/kulso/576820) – Banská Bystrica · **56**
 - [Obchodný zástupca/obchodná zástupkyňa - Banská Bystrica](https://haszno.com/hu/allasok/kulso/564294) – Banská Bystrica · **56**
-- [Obchodný zástupca/obchodná zástupkyňa - Banská Bystrica](https://haszno.com/hu/allasok/kulso/554493) – Banská Bystrica · **56**
+- [Obchodný zástupca/obchodná zástupkyňa - Banská Bystrica](https://haszno.com/hu/allasok/kulso/554493) – Banská Bystrica · **61**
 
 ## PAVIJAL s.r.o. (2)
 

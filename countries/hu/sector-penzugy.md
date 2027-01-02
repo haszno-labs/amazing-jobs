@@ -1,17 +1,16 @@
 # Finance – Pénzügy · Hungary – Magyarország
 
-363 open jobs · 220 companies · Haszno Score 77/100 · 🆕 6 new in 24 h
+362 open jobs · 219 companies · Haszno Score 77/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [Kontroller](https://haszno.com/hu/allasok/kulso/841343) – Humanfield Kft. – Hungary · **80** · 🆕
 - [Pénzügyi - számviteli osztály csoportvezető](https://haszno.com/hu/allasok/kulso/841344) – Papai Grof Esterhazy Kórház és Rendelointezeti Szakrendelo – Pápa · **78** · 🆕
 - [Kontroller](https://haszno.com/hu/allasok/kulso/841345) – Varga Istvan – Budapest · **70** · 🆕
 - [Főkönyvelő](https://haszno.com/hu/allasok/kulso/841346) – Mysoft Kft. – Budapest · **81** · 🆕
 - [Biztosítási szaktanácsadó](https://haszno.com/hu/allasok/kulso/841238) – Borondy Zsuzsanna Erzsebet – Győr · **73** · 🆕
-- [Pénzügyi és üzleti kontroller](https://haszno.com/hu/allasok/kulso/841347) – Img Solution Zrt. – Budapest · **78** · 🆕
 
 ## ABBYY (15)
 
@@ -686,7 +685,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **78**/100
 
-- [Pénzügyi és üzleti kontroller](https://haszno.com/hu/allasok/kulso/841347) – Budapest · **78** · 🆕
+- [Pénzügyi és üzleti kontroller](https://haszno.com/hu/allasok/kulso/841347) – Budapest · **78**
 
 ## Intersnack Magyarország Kft. (1)
 
@@ -741,9 +740,9 @@ Haszno Score: **78**/100
 
 ## KOSTAL Global Business Services Center (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [Global Compensation &amp; Benefits Specialist](https://haszno.com/hu/allasok/kulso/760250) – Budapest · **71**
+- [Global Compensation &amp; Benefits Specialist](https://haszno.com/hu/allasok/kulso/760250) – Budapest · **66**
 
 ## KOSTAL Group (2)
 
@@ -983,12 +982,6 @@ Haszno Score: **82**/100
 - [Business Finance Analyst Intern](https://haszno.com/hu/allasok/kulso/357058) – Budapest XIII. kerület · **87**
 - [PÉNZÜGYI TÁMOGATÓ](https://haszno.com/hu/allasok/kulso/353870) – Dunaharaszti · **81**
 
-## MVM (1)
-
-Haszno Score: **73**/100
-
-- [Proprietary trader – balkan markets](https://haszno.com/hu/allasok/kulso/640589) – Budapest · **73**
-
 ## Mvm Informatika Zrt. (1)
 
 Haszno Score: **76**/100
@@ -1015,9 +1008,9 @@ Haszno Score: **81**/100
 
 ## Nemzeti Kommunikációs Hivatal (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [Számviteli referens](https://haszno.com/hu/allasok/kulso/716448) – Budapest · **83**
+- [Számviteli referens](https://haszno.com/hu/allasok/kulso/716448) – Budapest · **78**
 
 ## Norsk Hydro (1)
 
@@ -1157,10 +1150,10 @@ Haszno Score: **73**/100
 
 ## Raiffeisen Bank Polska S.A. (2)
 
-Haszno Score: **88**/100
+Haszno Score: **86**/100
 
 - [KISVÁLLALATI TANÁCSADÓ - DEBRECEN](https://haszno.com/hu/allasok/kulso/785221) – Debrecen · **88**
-- [KISVÁLLALATI TANÁCSADÓ - NYÍREGYHÁZA](https://haszno.com/hu/allasok/kulso/763246) – Nyíregyháza · **88**
+- [KISVÁLLALATI TANÁCSADÓ - NYÍREGYHÁZA](https://haszno.com/hu/allasok/kulso/763246) – Nyíregyháza · **83**
 
 ## Raiffeisen Bank Zrt. (7)
 

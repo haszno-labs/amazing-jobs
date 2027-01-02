@@ -39,9 +39,9 @@ Haszno Score: **72**/100
 
 ## Applaudo (1)
 
-Haszno Score: **72**/100
+Haszno Score: **70**/100
 
-- [Product Manager](https://haszno.com/hu/allasok/kulso/707533) – Mexico · **72**
+- [Product Manager](https://haszno.com/hu/allasok/kulso/707533) – Mexico · **70**
 
 ## Aprende Institute (5)
 
@@ -159,9 +159,9 @@ Haszno Score: **76**/100
 
 ## CCS - Consulta, Capacita y Selecciona (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Aplicador de estudios estudios San Mateo Tlaltenango](https://haszno.com/hu/allasok/kulso/707549) – Mexico · **65**
+- [Aplicador de estudios estudios San Mateo Tlaltenango](https://haszno.com/hu/allasok/kulso/707549) – Mexico · **63**
 
 ## DaCodes (2)
 
@@ -248,9 +248,9 @@ Haszno Score: **65**/100
 
 ## Grupo Caliente (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Copywriter](https://haszno.com/hu/allasok/kulso/707558) – Mexico · **65**
+- [Copywriter](https://haszno.com/hu/allasok/kulso/707558) – Mexico · **63**
 
 ## GSB Solutions (2)
 
@@ -344,9 +344,9 @@ Haszno Score: **68**/100
 
 ## Lideres en Ventas (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Business Development Manager - Industrial Services, USA Market](https://haszno.com/hu/allasok/kulso/707563) – Mexico · **65**
+- [Business Development Manager - Industrial Services, USA Market](https://haszno.com/hu/allasok/kulso/707563) – Mexico · **63**
 
 ## Lingaro (2)
 
@@ -363,10 +363,10 @@ Haszno Score: **77**/100
 
 ## MaxiSend (3)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
 - [Analista de Prevención de Fraude - Home Office](https://haszno.com/hu/allasok/kulso/738386) – Mexico · **68**
-- [Analista Sr. De BI - Home Office](https://haszno.com/hu/allasok/kulso/707579) – Mexico · **68**
+- [Analista Sr. De BI - Home Office](https://haszno.com/hu/allasok/kulso/707579) – Mexico · **66**
 - [Product Analyst - Home Office](https://haszno.com/hu/allasok/kulso/707434) – Mexico · **68**
 
 ## Mindrift (2)

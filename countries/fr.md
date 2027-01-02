@@ -104,7 +104,7 @@ Haszno Score: **77**/100
 
 - [Senior Site Reliability Engineer - Search](https://haszno.com/hu/allasok/kulso/776544) – France · remote · **78**
 - [Senior Software Engineer - Search Infrastructure](https://haszno.com/hu/allasok/kulso/776543) – France · remote · **78**
-- [Solutions Architect](https://haszno.com/hu/allasok/kulso/737189) – France · remote · **76**
+- [Solutions Architect](https://haszno.com/hu/allasok/kulso/737189) – France · remote · **74**
 
 ## ALTEN (1)
 
@@ -163,11 +163,11 @@ Haszno Score: **81**/100
 
 ## Deloitte (3)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [Manager AI Expert F/H](https://haszno.com/hu/allasok/kulso/806642) – Grenoble, Auvergne-Rhône-Alpes, France · **76**
 - [AI Engineer / Scientist confirmé F/H](https://haszno.com/hu/allasok/kulso/760270) – Lyon, Auvergne-Rhône-Alpes, France · **69**
-- [AI Engineer / Scientist confirmé F/H](https://haszno.com/hu/allasok/kulso/702970) – Grenoble, Auvergne-Rhône-Alpes, France · **73**
+- [AI Engineer / Scientist confirmé F/H](https://haszno.com/hu/allasok/kulso/702970) – Grenoble, Auvergne-Rhône-Alpes, France · **71**
 
 ## Doctolib (1)
 
@@ -1030,9 +1030,9 @@ Haszno Score: **69**/100
 
 ## Skiill (2)
 
-Haszno Score: **68**/100
+Haszno Score: **67**/100
 
-- [Consultant en recrutement H/F](https://haszno.com/hu/allasok/kulso/707528) – France · **68**
+- [Consultant en recrutement H/F](https://haszno.com/hu/allasok/kulso/707528) – France · **66**
 - [Mandataire en assurance H/F](https://haszno.com/hu/allasok/kulso/707517) – France · **68**
 
 ## Skillbourg (9)

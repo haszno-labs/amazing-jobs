@@ -1,13 +1,12 @@
 # Székesfehérvár · Hungary – Magyarország
 
-93 open jobs · 61 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
+93 open jobs · 61 companies · Haszno Score 78/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Automatizálási mérnök](https://haszno.com/hu/allasok/kulso/841254) – Howmet Kofem Kft. Kerektermekgyar – Székesfehérvár · **81** · 🆕
-- [Mobil-szerviztechnikus](https://haszno.com/hu/allasok/kulso/832487) – Vertes Ker Kft. – Székesfehérvár · **83** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -380,7 +379,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **83**/100
 
-- [Mobil-szerviztechnikus](https://haszno.com/hu/allasok/kulso/832487) – Székesfehérvár · **83** · 🆕
+- [Mobil-szerviztechnikus](https://haszno.com/hu/allasok/kulso/832487) – Székesfehérvár · **83**
 
 ## Vm Car Mobility Kft. (1)
 

@@ -1178,10 +1178,11 @@ Haszno Score: **73**/100
 
 - [Recruiter technical professions (English + PL/HU/RO/ES/CZ/SK)](https://haszno.com/hu/allasok/kulso/582574) – Liptovský Mikuláš · **73**
 
-## FARGUELL Nitra s.r.o. (5)
+## FARGUELL Nitra s.r.o. (6)
 
 Haszno Score: **82**/100
 
+- [Prípravár/ka, žeriavnik/čka s platom až 1887 € m/ž](https://haszno.com/hu/allasok/kulso/849917) – Dolné hony 8, Nitra · **86** · 🆕
 - [Purchaser / Master Planner (1800 € variable pay and great bonuses)](https://haszno.com/hu/allasok/kulso/683033) – Dolné hony, Nitra · **86**
 - [Supply chain analyst (1550€ + variable pay and great bonuses)](https://haszno.com/hu/allasok/kulso/683032) – Dolné hony, Nitra · **88**
 - [Operátor/ka výroby bodové zváranie až 1537 Eur + zaujímavé benefity - Pracujte s nami!](https://haszno.com/hu/allasok/kulso/579271) – Nitra · **72**

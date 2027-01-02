@@ -1,11 +1,15 @@
 # Brazil – Brazília
 
-294 open jobs · 192 companies · Haszno Score 70/100 · 🆕 3 new in 24 h
+297 open jobs · 195 companies · Haszno Score 70/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
+- [Cloudflare Security Engineer (Portuguese and English), Brazil](https://haszno.com/hu/allasok/kulso/850155) – Vigilbase – Brazil · **73** · 🆕
+- [Global Lead, Red Teaming](https://haszno.com/hu/allasok/kulso/850163) – Danaher – Brazil · **80** · 🆕
+- [Consultor SAP SD Sênior](https://haszno.com/hu/allasok/kulso/850174) – Softtek – Brazil · **75** · 🆕
+- [Deal Desk Manager - Hybrid](https://haszno.com/hu/allasok/kulso/850175) – Palo Alto Networks – Brazil · **80** · 🆕
 - [Default Job Template](https://haszno.com/hu/allasok/kulso/840492) – Chainlink Labs – Brazil · **70** · 🆕
 - [24Ours \| Consultor(a) de Viagens Pleno/Sênior \| Plantão Emergencial \| Remoto](https://haszno.com/hu/allasok/kulso/836259) – COPASTUR VIAGENS E TURISMO – Brazil · **70** · 🆕
 - [Senior Full Stack Software Engineer (Brazil)](https://haszno.com/hu/allasok/kulso/836338) – Parade – Brazil · **70** · 🆕
@@ -344,6 +348,12 @@ Haszno Score: **70**/100
 Haszno Score: **68**/100
 
 - [Lead Qualifier (US Market, B2C)](https://haszno.com/hu/allasok/kulso/662066) – Brazil · **68**
+
+## Danaher (1)
+
+Haszno Score: **80**/100
+
+- [Global Lead, Red Teaming](https://haszno.com/hu/allasok/kulso/850163) – Brazil · **80** · 🆕
 
 ## Datacom (1)
 
@@ -774,7 +784,7 @@ Haszno Score: **74**/100
 
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/793624) – Brazil · **77**
 - [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/793614) – Brazil · **77**
-- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/707556) – Brazil · **72**
+- [Record First-Person Videos of Everyday Tasks](https://haszno.com/hu/allasok/kulso/707556) – Brazil · **70**
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/697391) – Brazil · **70**
 
 ## MJV INNOVATION (5)
@@ -868,6 +878,12 @@ Haszno Score: **77**/100
 Haszno Score: **70**/100
 
 - [DBA Architect - Oracle to PostgreSQL ( 102 )](https://haszno.com/hu/allasok/kulso/812965) – Brazil · **70**
+
+## Palo Alto Networks (1)
+
+Haszno Score: **80**/100
+
+- [Deal Desk Manager - Hybrid](https://haszno.com/hu/allasok/kulso/850175) – Brazil · **80** · 🆕
 
 ## Parade (1)
 
@@ -969,12 +985,6 @@ Haszno Score: **65**/100
 
 - [Não encontrou uma vaga pra você? Deixe seu currículo aqui!](https://haszno.com/hu/allasok/kulso/752286) – Brazil · **65**
 
-## Saint-Gobain Brasil (1)
-
-Haszno Score: **61**/100
-
-- [Especialista de MLOps (Automação e Inteligência de Dados)](https://haszno.com/hu/allasok/kulso/640333) – São Paulo, Brazil · **61**
-
 ## SAP (1)
 
 Haszno Score: **78**/100
@@ -1038,6 +1048,12 @@ Haszno Score: **65**/100
 
 - [Técnico(a) de Suporte](https://haszno.com/hu/allasok/kulso/767312) – Brazil · **65**
 
+## Softtek (1)
+
+Haszno Score: **75**/100
+
+- [Consultor SAP SD Sênior](https://haszno.com/hu/allasok/kulso/850174) – Brazil · **75** · 🆕
+
 ## Starian (1)
 
 Haszno Score: **65**/100
@@ -1052,10 +1068,10 @@ Haszno Score: **65**/100
 
 ## Stefanini (2)
 
-Haszno Score: **66**/100
+Haszno Score: **68**/100
 
-- [ANALISTA REDES JR](https://haszno.com/hu/allasok/kulso/812920) – Brazil · **63**
-- [SAP Security &amp; Authorization Consultant](https://haszno.com/hu/allasok/kulso/771596) – Brazil · **68**
+- [ANALISTA REDES JR](https://haszno.com/hu/allasok/kulso/812920) – Brazil · **65**
+- [SAP Security &amp; Authorization Consultant](https://haszno.com/hu/allasok/kulso/771596) – Brazil · **70**
 
 ## Stefanini Cyber (2)
 
@@ -1152,6 +1168,12 @@ Haszno Score: **65**/100
 Haszno Score: **65**/100
 
 - [Aprendiz Paulista - Desenvolvimento de Sistemas](https://haszno.com/hu/allasok/kulso/777816) – Brazil · **65**
+
+## Vigilbase (1)
+
+Haszno Score: **73**/100
+
+- [Cloudflare Security Engineer (Portuguese and English), Brazil](https://haszno.com/hu/allasok/kulso/850155) – Brazil · **73** · 🆕
 
 ## VINCI Energies (2)
 

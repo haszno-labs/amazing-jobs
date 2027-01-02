@@ -1,6 +1,6 @@
 # Other – Egyéb · Hungary – Magyarország
 
-205 open jobs · 114 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
+204 open jobs · 114 companies · Haszno Score 75/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -478,13 +478,12 @@ Haszno Score: **81**/100
 - [Kutatási labor gyakornok](https://haszno.com/hu/allasok/kulso/559946) – Budapest IV. · **79**
 - [Operatív gyakornok](https://haszno.com/hu/allasok/kulso/405082) – Budapest · **85**
 
-## MOL Group (3)
+## MOL Group (2)
 
 Haszno Score: **74**/100
 
 - [Polimer szegmens menedzsment üzlettámogatási gyakornok](https://haszno.com/hu/allasok/kulso/708141) – Budapest · **73**
 - [Group Job Architecture &amp; Design Expert](https://haszno.com/hu/allasok/kulso/681787) – Budapest · **75**
-- [Kockázatkezelési gyakornok](https://haszno.com/hu/allasok/kulso/640590) – Budapest · **73**
 
 ## Monori Polgármesteri Hivatal (1)
 
@@ -621,9 +620,9 @@ Haszno Score: **75**/100
 
 ## SCHOTT (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Supplier Development Specialist (m/f/d)\*](https://haszno.com/hu/allasok/kulso/763241) – Lukácsháza · **78**
+- [Supplier Development Specialist (m/f/d)\*](https://haszno.com/hu/allasok/kulso/763241) – Lukácsháza · **73**
 
 ## Schott Hungary Kft. (1)
 

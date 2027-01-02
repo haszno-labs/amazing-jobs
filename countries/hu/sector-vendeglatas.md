@@ -1,22 +1,14 @@
 # Hospitality – Vendéglátás · Hungary – Magyarország
 
-209 open jobs · 95 companies · Haszno Score 77/100 · 🆕 11 new in 24 h
+208 open jobs · 94 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [Reggelizető szakács](https://haszno.com/hu/allasok/kulso/841368) – Hotel Garam Kft. – Budapest · **78** · 🆕
 - [Vendéglátásból ingatlanba – ingatlantanácsadó a XVIII. kerületben](https://haszno.com/hu/allasok/kulso/845933) – JKMB Kft – Budapest XVIII. kerület · **86** · 🆕
 - [Konyhai kisegítő](https://haszno.com/hu/allasok/kulso/832583) – Lirego Kft. – Monor · **78** · 🆕
-- [Éttermi munkatárs - Móricz Zsigmond körtér](https://haszno.com/hu/allasok/kulso/841373) – Kfc – Budapest · **77** · 🆕
-- [Éttermi munkatárs - Újpest Stop Shop](https://haszno.com/hu/allasok/kulso/841372) – Kfc – Budapest · **77** · 🆕
-- [Éttermi munkatárs - Deák Ferenc tér](https://haszno.com/hu/allasok/kulso/841374) – Kfc – Budapest · **77** · 🆕
-- [Éttermi munkatárs - Allee](https://haszno.com/hu/allasok/kulso/841376) – Kfc – Budapest · **77** · 🆕
-- [Éttermi munkatárs - Keleti Pályaudvar](https://haszno.com/hu/allasok/kulso/841378) – Kfc – Budapest · **77** · 🆕
-- [Éttermi munkatárs - Savoya Park](https://haszno.com/hu/allasok/kulso/841377) – Kfc – Budapest · **77** · 🆕
-- [Éttermi munkatárs - Corvin Pláza](https://haszno.com/hu/allasok/kulso/841379) – Kfc – Budapest · **77** · 🆕
-- [Éttermi kisegítő - Szilveszter éjszakára](https://haszno.com/hu/allasok/kulso/832599) – Munka Mindenkinek Szocialis Szövetkezet – Zalakaros · **78** · 🆕
 
 ## Abacus Medicine Group (1)
 
@@ -300,13 +292,13 @@ Haszno Score: **78**/100
 
 Haszno Score: **74**/100
 
-- [Éttermi munkatárs - Corvin Pláza](https://haszno.com/hu/allasok/kulso/841379) – Budapest · **77** · 🆕
-- [Éttermi munkatárs - Keleti Pályaudvar](https://haszno.com/hu/allasok/kulso/841378) – Budapest · **77** · 🆕
-- [Éttermi munkatárs - Savoya Park](https://haszno.com/hu/allasok/kulso/841377) – Budapest · **77** · 🆕
-- [Éttermi munkatárs - Allee](https://haszno.com/hu/allasok/kulso/841376) – Budapest · **77** · 🆕
-- [Éttermi munkatárs - Deák Ferenc tér](https://haszno.com/hu/allasok/kulso/841374) – Budapest · **77** · 🆕
-- [Éttermi munkatárs - Móricz Zsigmond körtér](https://haszno.com/hu/allasok/kulso/841373) – Budapest · **77** · 🆕
-- [Éttermi munkatárs - Újpest Stop Shop](https://haszno.com/hu/allasok/kulso/841372) – Budapest · **77** · 🆕
+- [Éttermi munkatárs - Corvin Pláza](https://haszno.com/hu/allasok/kulso/841379) – Budapest · **77**
+- [Éttermi munkatárs - Keleti Pályaudvar](https://haszno.com/hu/allasok/kulso/841378) – Budapest · **77**
+- [Éttermi munkatárs - Savoya Park](https://haszno.com/hu/allasok/kulso/841377) – Budapest · **77**
+- [Éttermi munkatárs - Allee](https://haszno.com/hu/allasok/kulso/841376) – Budapest · **77**
+- [Éttermi munkatárs - Deák Ferenc tér](https://haszno.com/hu/allasok/kulso/841374) – Budapest · **77**
+- [Éttermi munkatárs - Móricz Zsigmond körtér](https://haszno.com/hu/allasok/kulso/841373) – Budapest · **77**
+- [Éttermi munkatárs - Újpest Stop Shop](https://haszno.com/hu/allasok/kulso/841372) – Budapest · **77**
 - [Éttermi munkatárs - Duna Pláza](https://haszno.com/hu/allasok/kulso/803304) – Budapest · **77**
 - [Éttermi munkatárs - Szentendre](https://haszno.com/hu/allasok/kulso/803303) – Szentendre · **77**
 - [Éttermi munkatárs - Soroksár Auchan Autós Étterem](https://haszno.com/hu/allasok/kulso/803302) – Budapest · **77**
@@ -498,7 +490,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **78**/100
 
-- [Éttermi kisegítő - Szilveszter éjszakára](https://haszno.com/hu/allasok/kulso/832599) – Zalakaros · **78** · 🆕
+- [Éttermi kisegítő - Szilveszter éjszakára](https://haszno.com/hu/allasok/kulso/832599) – Zalakaros · **78**
 
 ## MŰISZ Iskolaszövetkezet (1)
 
@@ -586,12 +578,6 @@ Haszno Score: **71**/100
 Haszno Score: **73**/100
 
 - [Konyhai kisegítő munkatárs](https://haszno.com/hu/allasok/kulso/760988) – Pilisvörösvár · **73**
-
-## Remedios Magyarország Kft. (1)
-
-Haszno Score: **74**/100
-
-- [Felszolgáló - Anantara New York Palace Hotel\*\*\*\*\*](https://haszno.com/hu/allasok/kulso/640594) – Budapest · **74**
 
 ## Ressources Numériques (1)
 

@@ -1,8 +1,12 @@
 # Ružomberok · Slovakia – Szlovákia
 
-44 open jobs · 39 companies · Haszno Score 70/100
+45 open jobs · 40 companies · Haszno Score 70/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Obchodný zástupca/obchodná zástupkyňa - Ružomberok](https://haszno.com/hu/allasok/kulso/849918) – Partneri Slovak Telekom – Telekom Doma a Telekom Centrum – Ružomberok · **66** · 🆕
 
 ## Action Slovakia s.r.o. (1)
 
@@ -187,6 +191,12 @@ Haszno Score: **62**/100
 Haszno Score: **84**/100
 
 - [Kníhkupec na čiastočný úväzok pre Panta Rhei v Ružomberku - je tvoj svet plný príbehov? Pridaj sa do knihožrútskej rodiny Panta Rhei!](https://haszno.com/hu/allasok/kulso/796366) – Panta Rhei Ružomberok - Kníhkupectvo, Podhora, Ružomberok · **84**
+
+## Partneri Slovak Telekom – Telekom Doma a Telekom Centrum (1)
+
+Haszno Score: **66**/100
+
+- [Obchodný zástupca/obchodná zástupkyňa - Ružomberok](https://haszno.com/hu/allasok/kulso/849918) – Ružomberok · **66** · 🆕
 
 ## PK Metrostav a. s. (1)
 

@@ -1,11 +1,13 @@
 # Peru
 
-104 open jobs · 20 companies · Haszno Score 75/100 · 🆕 9 new in 24 h
+106 open jobs · 20 companies · Haszno Score 75/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
+- [Gestor de Llamadas Remoto / Trabaja Desde Casa / Gana Hasta 2000 - 100 Remoto](https://haszno.com/hu/allasok/kulso/850153) – GEA Internacional – Peru · **77** · 🆕
+- [Remoto Piura/ Sueldo 1230!!!/ Entrega de Pc/Trabaja desde casa / Asesor comercia](https://haszno.com/hu/allasok/kulso/850182) – Konecta Brasil – Peru · **67** · 🆕
 - [R E M O T O ! / Claro Perú / Atención al cliente / No ventas / Turno Tarde - Tra](https://haszno.com/hu/allasok/kulso/845773) – MDY – Peru · **77** · 🆕
 - [Asesor de atencion al cliente Remoto / Trabaja desde casa - Capacitaciones corta](https://haszno.com/hu/allasok/kulso/845810) – MDY – Peru · **77** · 🆕
 - [Trabaja con Alfin Banco/ capa 2 dias/ Ingreso Directo /Remoto /Expe minima 3 mes](https://haszno.com/hu/allasok/kulso/845833) – Partner Service SAC – Peru · **85** · 🆕
@@ -93,10 +95,11 @@ Haszno Score: **73**/100
 
 - [Asistente de Operaciones](https://haszno.com/hu/allasok/kulso/738331) – Peru · **73**
 
-## GEA Internacional (11)
+## GEA Internacional (12)
 
-Haszno Score: **69**/100
+Haszno Score: **70**/100
 
+- [Gestor de Llamadas Remoto / Trabaja Desde Casa / Gana Hasta 2000 - 100 Remoto](https://haszno.com/hu/allasok/kulso/850153) – Peru · **77** · 🆕
 - [Trabaja en casa!! Teleoperador Claro Perú / Sin experiencia - Gana más de S/1800](https://haszno.com/hu/allasok/kulso/782930) – Peru · **67**
 - [Trabajo remoto!!! Atención al Cliente / Sin experiencia / Claro Perú - Gana más](https://haszno.com/hu/allasok/kulso/782873) – Peru · **67**
 - [¡Trabaja desde CASA!/ Recepcionista de llamadas Claro/ Con o Sin exp - Call Cent](https://haszno.com/hu/allasok/kulso/777976) – Peru · **72**
@@ -109,10 +112,11 @@ Haszno Score: **69**/100
 - [Recepcionista de llamadas/ Turno Mañana/ Mini Full / Remoto /Con o Sin Experienc](https://haszno.com/hu/allasok/kulso/657409) – Peru · **70**
 - [Recepcionista de llamadas/ Turno Mañana / Remoto / Mini Full/ Con o Sin Experien](https://haszno.com/hu/allasok/kulso/657406) – Peru · **70**
 
-## Konecta Brasil (10)
+## Konecta Brasil (11)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
+- [Remoto Piura/ Sueldo 1230!!!/ Entrega de Pc/Trabaja desde casa / Asesor comercia](https://haszno.com/hu/allasok/kulso/850182) – Peru · **67** · 🆕
 - [Trabaja todo en casa Asesor de ventas / Capa de solo 11 dias y firmas contrato /](https://haszno.com/hu/allasok/kulso/840546) – Peru · **77** · 🆕
 - [¡Trabaja desde casa! / Con entrega de PC. /Asesor de ventas / Turno Mañana - Ben](https://haszno.com/hu/allasok/kulso/831766) – Peru · **77**
 - [¡Trabaja desde CASA! Atención al Cliente / FIJO S/ 1300/ Turno PM /Te Damos LA P](https://haszno.com/hu/allasok/kulso/827431) – Peru · **77**
@@ -151,8 +155,8 @@ Haszno Score: **75**/100
 - [R E M O T O ! / Claro Crosseling / Turno Tarde /Gana S/1830 - Trabaja desde casa](https://haszno.com/hu/allasok/kulso/757660) – Peru · **72**
 - [Trabaja desde casa/Asesor Cross Selling /Full Time/Exccelentes comisiones - Lima](https://haszno.com/hu/allasok/kulso/742929) – Peru · **72**
 - [R E M O T O ! / Claro ATC + Ventas / Turno Tarde /Gana S/1830 - Trabaja desde ca](https://haszno.com/hu/allasok/kulso/738336) – Peru · **72**
-- [Call Center Remoto/ Trabaja desde tu casa/ Solo Atencion al Cliente / Con o Sin](https://haszno.com/hu/allasok/kulso/707562) – Peru · **72**
-- [Call Center Home Office/ Trabaja desde tu CASA/ Solo Atencion al Cliente / Con o](https://haszno.com/hu/allasok/kulso/707561) – Peru · **72**
+- [Call Center Remoto/ Trabaja desde tu casa/ Solo Atencion al Cliente / Con o Sin](https://haszno.com/hu/allasok/kulso/707562) – Peru · **70**
+- [Call Center Home Office/ Trabaja desde tu CASA/ Solo Atencion al Cliente / Con o](https://haszno.com/hu/allasok/kulso/707561) – Peru · **70**
 - [Trabaja desde casa/Solo Atención al Cliente/Turno tarde/No ventas - Pagos Puntua](https://haszno.com/hu/allasok/kulso/684400) – Peru · **70**
 
 ## Mindrift (6)

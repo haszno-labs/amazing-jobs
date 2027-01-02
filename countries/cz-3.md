@@ -1,10 +1,17 @@
 # Czechia – Csehország
 
-7,708 open jobs · 4,589 companies · Haszno Score 67/100 · 🆕 11 new in 24 h
+7,709 open jobs · 4,590 companies · Haszno Score 67/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](cz.md) · [2](cz-2.md) · **3**
+
+## PZP HEATING a.s. (2)
+
+Haszno Score: **75**/100
+
+- [Skladový manipulant / skladová manipulantka](https://haszno.com/hu/allasok/kulso/558795) – Opočno · **75**
+- [strojírenský dělník / strojírenská dělnice](https://haszno.com/hu/allasok/kulso/558784) – Opočno · **75**
 
 ## PZP KOMPLET a.s. (1)
 
@@ -2366,9 +2373,9 @@ Haszno Score: **66**/100
 
 ## Skillmea (1)
 
-Haszno Score: **66**/100
+Haszno Score: **62**/100
 
-- [Digital Marketing Lead (AI-first)](https://haszno.com/hu/allasok/kulso/544141) – Praha · **66**
+- [Digital Marketing Lead (AI-first)](https://haszno.com/hu/allasok/kulso/544141) – Praha · **62**
 
 ## Skinon s.r.o. (1)
 

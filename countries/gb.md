@@ -1,13 +1,15 @@
 # United Kingdom – Egyesült Királyság
 
-4,981 open jobs · 1,091 companies · Haszno Score 76/100 · 🆕 26 new in 24 h
+4,982 open jobs · 1,092 companies · Haszno Score 76/100 · 🆕 28 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **#–P** · [P–Z](gb-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (26)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (28)
 
+- [Bridging Loan Advisor - Fully Remote, UK](https://haszno.com/hu/allasok/kulso/850159) – MyWork – United Kingdom · **70** · 🆕
+- [EAP Counsellor](https://haszno.com/hu/allasok/kulso/850162) – Workplace Options – United Kingdom · **70** · 🆕
 - [Group Financial Controller](https://haszno.com/hu/allasok/kulso/845746) – Global Knowledge – United Kingdom · **70** · 🆕
 - [Principal Regional Enablement Lead Sales](https://haszno.com/hu/allasok/kulso/845772) – PTC – United Kingdom · **75** · 🆕
 - [Offsite Digital Trading Director](https://haszno.com/hu/allasok/kulso/845805) – Sainsbury's – United Kingdom · **70** · 🆕
@@ -16,7 +18,7 @@
 - [Application Support Specialist](https://haszno.com/hu/allasok/kulso/840501) – LineTen – United Kingdom · **70** · 🆕
 - [Incident Response Manager](https://haszno.com/hu/allasok/kulso/840528) – Sygnia Consulting Ltd. – United Kingdom · **81** · 🆕
 - [Kinyamurenge / Kinyarwanda Freelance Interpreter-Remote](https://haszno.com/hu/allasok/kulso/840542) – Premium Linguistic Services – United Kingdom · **73** · 🆕
-- [Security Engineer](https://haszno.com/hu/allasok/kulso/840549) – Kredete – United Kingdom · **70** · 🆕
+- [Security Engineer](https://haszno.com/hu/allasok/kulso/840549) – Kredete – United Kingdom · **73** · 🆕
 - [Workday Functional Architect (HCM / Financials)](https://haszno.com/hu/allasok/kulso/840568) – Cognizant – United Kingdom · **77** · 🆕
 - [Barista](https://haszno.com/hu/allasok/kulso/844850) – Costa Coffee – Cardiff · **80** · 🆕
 - [Corporate Tax Manager](https://haszno.com/hu/allasok/kulso/844851) – Marks Sattin – Leeds · **84** · 🆕
@@ -2055,12 +2057,6 @@ Haszno Score: **64**/100
 
 - [AI Engineer - Permanent](https://haszno.com/hu/allasok/kulso/623725) – London, England, UK · **64**
 
-## Collen Construction (1)
-
-Haszno Score: **63**/100
-
-- [AI Applications Engineer/Specialist](https://haszno.com/hu/allasok/kulso/640334) – City Of London, England, UK · **63**
-
 ## CommandLink (2)
 
 Haszno Score: **73**/100
@@ -2456,9 +2452,9 @@ Haszno Score: **71**/100
 
 ## Deloitte (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/641208) – Birmingham, AL · **73**
+- [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/641208) – Birmingham, AL · **68**
 
 ## Dennis and Robinson T/A Paula Rosa Manhattan (1)
 
@@ -4987,9 +4983,9 @@ Haszno Score: **70**/100
 
 ## Kredete (1)
 
-Haszno Score: **70**/100
+Haszno Score: **73**/100
 
-- [Security Engineer](https://haszno.com/hu/allasok/kulso/840549) – United Kingdom · **70** · 🆕
+- [Security Engineer](https://haszno.com/hu/allasok/kulso/840549) – United Kingdom · **73** · 🆕
 
 ## Kyra (3)
 
@@ -5632,7 +5628,7 @@ Haszno Score: **71**/100
 - [Student Recruitment &amp; Programme Consultant](https://haszno.com/hu/allasok/kulso/844210) – London · **67**
 - [Temporary Education HR Administrator - Enhanced DBS Req](https://haszno.com/hu/allasok/kulso/844071) – Redhill · **67**
 - [Temporary Office Coordinator](https://haszno.com/hu/allasok/kulso/843966) – Teddington · **69**
-- [Temporary Marketing + Comms Assistant](https://haszno.com/hu/allasok/kulso/843909) – Hounslow · **75**
+- [Temporary Marketing + Comms Assistant](https://haszno.com/hu/allasok/kulso/843909) – Hounslow · **71**
 - [Temporary HR Administrator](https://haszno.com/hu/allasok/kulso/787291) – Crawley · **71**
 - [Temporary Operations Administrator](https://haszno.com/hu/allasok/kulso/785820) – Leatherhead · **78**
 - [Purchase Ledger Clerk (Temp)](https://haszno.com/hu/allasok/kulso/772047) – Glasgow · **71**
@@ -6146,6 +6142,12 @@ Haszno Score: **72**/100
 - [Receptionist](https://haszno.com/hu/allasok/kulso/546967) – Bury St. Edmunds · **71**
 - [Dental Therapist](https://haszno.com/hu/allasok/kulso/546966) – Bristol · **71**
 - [Saturday Dental Nurse](https://haszno.com/hu/allasok/kulso/546965) – Hull · **75**
+
+## MyWork (1)
+
+Haszno Score: **70**/100
+
+- [Bridging Loan Advisor - Fully Remote, UK](https://haszno.com/hu/allasok/kulso/850159) – United Kingdom · **70** · 🆕
 
 ## n8n (2)
 

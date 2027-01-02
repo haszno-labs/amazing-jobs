@@ -62,7 +62,7 @@ Haszno Score: **78**/100
 - [Product Lead - AI Investing](https://haszno.com/hu/allasok/kulso/822631) – Ireland · **80**
 - [Product Engineer - AI Neobank](https://haszno.com/hu/allasok/kulso/822583) – Ireland · **80**
 - [Technical Lead](https://haszno.com/hu/allasok/kulso/822530) – Ireland · **80**
-- [Product Owner, Technical - AI Stockbroking](https://haszno.com/hu/allasok/kulso/737188) – Ireland · remote · **76**
+- [Product Owner, Technical - AI Stockbroking](https://haszno.com/hu/allasok/kulso/737188) – Ireland · remote · **74**
 - [Mobile Engineer](https://haszno.com/hu/allasok/kulso/516718) – Ireland · remote · **66**
 
 ## Blackline Systems Inc (1)

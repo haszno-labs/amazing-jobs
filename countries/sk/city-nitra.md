@@ -1,8 +1,12 @@
 # Nitra · Slovakia – Szlovákia
 
-370 open jobs · 193 companies · Haszno Score 72/100
+371 open jobs · 193 companies · Haszno Score 72/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Prípravár/ka, žeriavnik/čka s platom až 1887 € m/ž](https://haszno.com/hu/allasok/kulso/849917) – FARGUELL Nitra s.r.o. – Dolné hony 8, Nitra · **86** · 🆕
 
 ## "BORINKA - ALZHEIMERCENTRUM", Zariadenie sociálnych služieb Nitra (3)
 
@@ -321,10 +325,11 @@ Haszno Score: **68**/100
 - [Primár/primárka Kardiológia II, Kardiologická klinika](https://haszno.com/hu/allasok/kulso/574645) – Špitálska, Nitra · **69**
 - [Sestra (nepretržitá prevádzka , operačné sály) - náborový príspevok](https://haszno.com/hu/allasok/kulso/557498) – Špitálska, Nitra · **71**
 
-## FARGUELL Nitra s.r.o. (5)
+## FARGUELL Nitra s.r.o. (6)
 
 Haszno Score: **82**/100
 
+- [Prípravár/ka, žeriavnik/čka s platom až 1887 € m/ž](https://haszno.com/hu/allasok/kulso/849917) – Dolné hony 8, Nitra · **86** · 🆕
 - [Purchaser / Master Planner (1800 € variable pay and great bonuses)](https://haszno.com/hu/allasok/kulso/683033) – Dolné hony, Nitra · **86**
 - [Supply chain analyst (1550€ + variable pay and great bonuses)](https://haszno.com/hu/allasok/kulso/683032) – Dolné hony, Nitra · **88**
 - [Operátor/ka výroby bodové zváranie až 1537 Eur + zaujímavé benefity - Pracujte s nami!](https://haszno.com/hu/allasok/kulso/579271) – Nitra · **72**
@@ -924,10 +929,10 @@ Haszno Score: **75**/100
 
 ## Partneri Slovak Telekom – Telekom Doma a Telekom Centrum (2)
 
-Haszno Score: **56**/100
+Haszno Score: **59**/100
 
 - [Špecialista/ špecialistka starostlivosti o zákazníka - Partnerské Telekom centrum Nitra (OC Galéria)](https://haszno.com/hu/allasok/kulso/579317) – Nitra · **56**
-- [Obchodný zástupca/obchodná zástupkyňa - Nitra](https://haszno.com/hu/allasok/kulso/555881) – Nitra · **56**
+- [Obchodný zástupca/obchodná zástupkyňa - Nitra](https://haszno.com/hu/allasok/kulso/555881) – Nitra · **61**
 
 ## Penta Hospitals SK, a. s. (9)
 

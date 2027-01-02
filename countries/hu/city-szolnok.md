@@ -83,9 +83,9 @@ Haszno Score: **92**/100
 
 ## Mav Palyamukodtetesi Zrt. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [Betanított pályakarbantartó](https://haszno.com/hu/allasok/kulso/703563) – Szolnok · **83**
+- [Betanított pályakarbantartó](https://haszno.com/hu/allasok/kulso/703563) – Szolnok · **81**
 
 ## Otp Bank Nyrt. (1)
 

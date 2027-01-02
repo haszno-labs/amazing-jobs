@@ -1,10 +1,10 @@
 # Manufacturing – Gyártás · Hungary – Magyarország
 
-310 open jobs · 182 companies · Haszno Score 78/100 · 🆕 12 new in 24 h
+310 open jobs · 182 companies · Haszno Score 78/100 · 🆕 9 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
 - [Csomagoló](https://haszno.com/hu/allasok/kulso/841331) – Trenkwalder – Hungary · **69** · 🆕
 - [Termelési technikus (FAM)](https://haszno.com/hu/allasok/kulso/841244) – Contemporary Amperex Technology Hungary Kft. Cath – Debrecen · **88** · 🆕
@@ -15,9 +15,6 @@
 - [Faipari forgácsoló, esztergályos munkatárs](https://haszno.com/hu/allasok/kulso/841337) – Komlo Habilitas Nonprofit Kozhasznu Kft. – Komlo · **81** · 🆕
 - [Betanított vizuális ellenőr](https://haszno.com/hu/allasok/kulso/841251) – Freudenberg Sealing Technologies Kft. – Kecskemét · **83** · 🆕
 - [Betanított munkás](https://haszno.com/hu/allasok/kulso/841338) – De Glass Kft. – Nyíregyháza · **78** · 🆕
-- [Fólia gépkezelő](https://haszno.com/hu/allasok/kulso/832637) – Faerch Hungary Kft. – Szombathely · **85** · 🆕
-- [Összeszerelő – csőszerkezeti elemek gyártása](https://haszno.com/hu/allasok/kulso/832588) – Apexhouse Kft. – Veresegyhaz · **78** · 🆕
-- [Termelési szakértő](https://haszno.com/hu/allasok/kulso/841257) – Ball Corporation – Makó · **77** · 🆕
 
 ## ABACUS MEDICINE (1)
 
@@ -81,7 +78,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **78**/100
 
-- [Összeszerelő – csőszerkezeti elemek gyártása](https://haszno.com/hu/allasok/kulso/832588) – Veresegyhaz · **78** · 🆕
+- [Összeszerelő – csőszerkezeti elemek gyártása](https://haszno.com/hu/allasok/kulso/832588) – Veresegyhaz · **78**
 
 ## Autoflex Knott Kft. (2)
 
@@ -94,7 +91,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **77**/100
 
-- [Termelési szakértő](https://haszno.com/hu/allasok/kulso/841257) – Makó · **77** · 🆕
+- [Termelési szakértő](https://haszno.com/hu/allasok/kulso/841257) – Makó · **77**
 
 ## Balmaz Sutode Elelmiszeripari Feldolgozo és Kereskedelmi Kft. (1)
 
@@ -363,7 +360,7 @@ Haszno Score: **77**/100
 Haszno Score: **84**/100
 
 - [Operátor](https://haszno.com/hu/allasok/kulso/832642) – Szombathely · **85**
-- [Fólia gépkezelő](https://haszno.com/hu/allasok/kulso/832637) – Szombathely · **85** · 🆕
+- [Fólia gépkezelő](https://haszno.com/hu/allasok/kulso/832637) – Szombathely · **85**
 - [Nyomdagép kezelő](https://haszno.com/hu/allasok/kulso/678670) – Szombathely · **83**
 - [Műszakvezető](https://haszno.com/hu/allasok/kulso/678669) – Szombathely · **83**
 
@@ -880,9 +877,9 @@ Haszno Score: **69**/100
 
 ## Premium Parts Design Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [CNC üzemvezető – műszaki és termelési vezető](https://haszno.com/hu/allasok/kulso/703606) – Szentendre · **73**
+- [CNC üzemvezető – műszaki és termelési vezető](https://haszno.com/hu/allasok/kulso/703606) – Szentendre · **71**
 
 ## Pro Form Kft. (1)
 

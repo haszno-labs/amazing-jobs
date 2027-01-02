@@ -1,11 +1,12 @@
 # Ukraine – Ukrajna
 
-21 open jobs · 15 companies · Haszno Score 73/100 · 🆕 3 new in 24 h
+22 open jobs · 16 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Principal SONiC-SAI Networking Architect](https://haszno.com/hu/allasok/kulso/850154) – NVIDIA – Ukraine · **77** · 🆕
 - [Performance Marketer (Remote - Ukraine)](https://haszno.com/hu/allasok/kulso/847179) – EverAI – Ukraine · remote · **85** · 🆕
 - [Prompt Engineering / Mentor for Vibe Coding Implementation (Part-Time)](https://haszno.com/hu/allasok/kulso/840570) – Langate – Ukraine · **70** · 🆕
 - [Senior Product Designer](https://haszno.com/hu/allasok/kulso/836362) – Reface – Ukraine · **70** · 🆕
@@ -61,6 +62,12 @@ Haszno Score: **73**/100
 
 - [Technical Onboarding Specialist (Night Shift)](https://haszno.com/hu/allasok/kulso/670066) – Ukraine · remote · **75**
 - [Technical Support Specialist (Night Shift)](https://haszno.com/hu/allasok/kulso/572745) – Ukraine · remote · **71**
+
+## NVIDIA (1)
+
+Haszno Score: **77**/100
+
+- [Principal SONiC-SAI Networking Architect](https://haszno.com/hu/allasok/kulso/850154) – Ukraine · **77** · 🆕
 
 ## OKX (1)
 

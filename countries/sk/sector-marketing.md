@@ -1,11 +1,13 @@
 # Marketing · Slovakia – Szlovákia
 
-889 open jobs · 517 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
+891 open jobs · 519 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Prípravár/ka, žeriavnik/čka s platom až 1887 € m/ž](https://haszno.com/hu/allasok/kulso/849917) – FARGUELL Nitra s.r.o. – Dolné hony 8, Nitra · **86** · 🆕
+- [PR a Marketing špecialista/ka](https://haszno.com/hu/allasok/kulso/849916) – Depaul Slovensko, n.o. – Opavská 24, Bratislava · **76** · 🆕
 - [Advokát - Finančné právo &amp; Banking](https://haszno.com/hu/allasok/kulso/843592) – BDO, spol. s r. o. – Bratislava · **74** · 🆕
 - [Poď pracovať ako Zoraďovač/ka do závodu v Leviciach - stabilná práca a mzda až do 1550€](https://haszno.com/hu/allasok/kulso/843585) – INDEX NOSLUŠ s.r.o. – Levice - priemyselný park, Levice · **84** · 🆕
 
@@ -620,6 +622,12 @@ Haszno Score: **79**/100
 
 - [Špecialista / Špecialistka na predaj a servis stomatologických prístrojov a zariadení](https://haszno.com/hu/allasok/kulso/584539) – Nová Polianka, Vysoké Tatry-Nová Polianka · **79**
 
+## Depaul Slovensko, n.o. (1)
+
+Haszno Score: **76**/100
+
+- [PR a Marketing špecialista/ka](https://haszno.com/hu/allasok/kulso/849916) – Opavská 24, Bratislava · **76** · 🆕
+
 ## Detská fakultná nemocnica s poliklinikou Banská Bystrica (1)
 
 Haszno Score: **62**/100
@@ -888,6 +896,12 @@ Haszno Score: **64**/100
 Haszno Score: **67**/100
 
 - [Lekár/ka pre sonografickú ambulanciu - Poliklinika Famivel Trenčín](https://haszno.com/hu/allasok/kulso/587915) – Trenčín · **67**
+
+## FARGUELL Nitra s.r.o. (1)
+
+Haszno Score: **86**/100
+
+- [Prípravár/ka, žeriavnik/čka s platom až 1887 € m/ž](https://haszno.com/hu/allasok/kulso/849917) – Dolné hony 8, Nitra · **86** · 🆕
 
 ## FaxCopy a.s. (4)
 

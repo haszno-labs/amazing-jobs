@@ -69,9 +69,9 @@ Haszno Score: **77**/100
 
 ## Dower People (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [Analista de Reclutamiento Masivo (Remoto)](https://haszno.com/hu/allasok/kulso/707548) – Colombia · **65**
+- [Analista de Reclutamiento Masivo (Remoto)](https://haszno.com/hu/allasok/kulso/707548) – Colombia · **63**
 
 ## elev8.io (1)
 
@@ -93,8 +93,8 @@ Haszno Score: **70**/100
 - [Buscamos Bachilleres con experiencia en Soporte Técnico // Teletrabajo - Bachill](https://haszno.com/hu/allasok/kulso/738366) – Colombia · **70**
 - [Ventas Call Center // Teletrabajo //Medellín](https://haszno.com/hu/allasok/kulso/738359) – Colombia · **70**
 - [Asesor Comercial // Medellín](https://haszno.com/hu/allasok/kulso/738357) – Colombia · **70**
-- [Asesor de retenciones//Trabajo en casa - Lunes a Sábado](https://haszno.com/hu/allasok/kulso/707559) – Colombia · **70**
-- [Buscamos Asesores de Servicio al Cliente trabajo desde casa - Descansa Domingos](https://haszno.com/hu/allasok/kulso/707550) – Colombia · **70**
+- [Asesor de retenciones//Trabajo en casa - Lunes a Sábado](https://haszno.com/hu/allasok/kulso/707559) – Colombia · **68**
+- [Buscamos Asesores de Servicio al Cliente trabajo desde casa - Descansa Domingos](https://haszno.com/hu/allasok/kulso/707550) – Colombia · **68**
 - [Trabaja desde CASA/ Descansa domingos y festivos](https://haszno.com/hu/allasok/kulso/707447) – Colombia · **70**
 - [Buscamos Asesores de Servicio al Cliente y/o recuperación de cartera / Trabajo d](https://haszno.com/hu/allasok/kulso/707439) – Colombia · **70**
 - [Buscamos personas con discapacidad física trabaja desde casa como Asesor(a) de c](https://haszno.com/hu/allasok/kulso/707422) – Colombia · **70**

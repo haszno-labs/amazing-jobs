@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-8,565 open jobs · 2,198 companies · Haszno Score 76/100 · 🆕 125 new in 24 h
+8,577 open jobs · 2,206 companies · Haszno Score 76/100 · 🆕 131 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -623,7 +623,7 @@ Haszno Score: **62**/100
 
 Haszno Score: **70**/100
 
-- [Kock till Johanna &amp; Familj AB](https://haszno.com/hu/allasok/kulso/831017) – Helsingborg · **70** · 🆕
+- [Kock till Johanna &amp; Familj AB](https://haszno.com/hu/allasok/kulso/831017) – Helsingborg · **70**
 
 ## Johannesen, Oskar (1)
 
@@ -839,6 +839,12 @@ Haszno Score: **78**/100
 - [Butikschef på Kappahl Kramfors](https://haszno.com/hu/allasok/kulso/778297) – Kramfors · **80**
 - [Sommarvikariat som säljare på Kappahl Visby](https://haszno.com/hu/allasok/kulso/701496) – Gotland · **75**
 
+## Karchaoui, Aladdin (1)
+
+Haszno Score: **69**/100
+
+- [Medarbetare sökes till Smash-N-Go i Frölunda och på Lindholmen](https://haszno.com/hu/allasok/kulso/849924) – Göteborg · **69** · 🆕
+
 ## Kargad Elitservice AB (2)
 
 Haszno Score: **78**/100
@@ -943,6 +949,12 @@ Haszno Score: **72**/100
 Haszno Score: **64**/100
 
 - [Sommarvikarierande brandmän till Karlstad](https://haszno.com/hu/allasok/kulso/701161) – Karlstad · **64**
+
+## Karolak, Agnieszka (1)
+
+Haszno Score: **51**/100
+
+- [Städpersonal](https://haszno.com/hu/allasok/kulso/849920) – Sweden · **51** · 🆕
 
 ## Karriärguiden Group Sweden AB (13)
 
@@ -2149,6 +2161,12 @@ Haszno Score: **67**/100
 - [Kanslichef](https://haszno.com/hu/allasok/kulso/634580) – Lerum · **67**
 - [Timvikariat\: Måltidsbiträden till Lerums kommun](https://haszno.com/hu/allasok/kulso/577512) – Lerum · **67**
 - [Elevassistent till Introduktionsprogrammet](https://haszno.com/hu/allasok/kulso/542098) – Lerum · **64**
+
+## Letsgig AB (1)
+
+Haszno Score: **77**/100
+
+- [Lagerarbetare med truckvana i Nässjöområdet](https://haszno.com/hu/allasok/kulso/849927) – Nässjö · **77** · 🆕
 
 ## Levanda Personlig Assistans AB (1)
 
@@ -3580,6 +3598,24 @@ Haszno Score: **49**/100
 
 - [DELTID TAXICHAUFFÖR](https://haszno.com/hu/allasok/kulso/541158) – Botkyrka · **49**
 
+## My Camping Halen AB (1)
+
+Haszno Score: **75**/100
+
+- [SOMMARJOBB 2027 ÄR DET DIG VI SÖKER?](https://haszno.com/hu/allasok/kulso/849926) – Olofström · **75** · 🆕
+
+## My Camping Kollevik AB (1)
+
+Haszno Score: **75**/100
+
+- [SOMMARJOBB 2027 ÄR DET DIG VI SÖKER?](https://haszno.com/hu/allasok/kulso/849931) – Karlshamn · **75** · 🆕
+
+## My Camping Tredenborg AB (1)
+
+Haszno Score: **75**/100
+
+- [Reception- och eller servicepersonal städ](https://haszno.com/hu/allasok/kulso/849925) – Sölvesborg · **75** · 🆕
+
 ## Myndigheten för civilt försvar (1)
 
 Haszno Score: **64**/100
@@ -4134,7 +4170,7 @@ Haszno Score: **81**/100
 - [Sjuksköterska Skäpplandsgården äldreboende](https://haszno.com/hu/allasok/kulso/779948) – Örebro · **84**
 - [Undersköterska sökes till Golife äldreboende](https://haszno.com/hu/allasok/kulso/779863) – Mölndal · **84**
 - [Vi söker undersköterska/vårdbiträde med utökat hälso- och sjukvårdsfokus!](https://haszno.com/hu/allasok/kulso/779845) – Boden · **84**
-- [Emhetschef sökes till Björknäsgårdens äldreboende](https://haszno.com/hu/allasok/kulso/701865) – Boden · **79**
+- [Emhetschef sökes till Björknäsgårdens äldreboende](https://haszno.com/hu/allasok/kulso/701865) – Boden · **77**
 - [Specialistundersköterska välfärdsteknik sökes till Golife äldreboende](https://haszno.com/hu/allasok/kulso/632933) – Mölndal · **77**
 - [Sjuksköterska sökes till Björknäsgårdens äldreboende](https://haszno.com/hu/allasok/kulso/632497) – Boden · **77**
 - [Undersköterska/vårdbiträde sökes till Björknäsgårdens äldreboende](https://haszno.com/hu/allasok/kulso/632473) – Boden · **77**
@@ -4396,9 +4432,9 @@ Haszno Score: **80**/100
 
 ## OAB OUAZZANI INVEST AB (1)
 
-Haszno Score: **65**/100
+Haszno Score: **63**/100
 
-- [rivare med heta arbeten kort. flytande svenska är ett krav](https://haszno.com/hu/allasok/kulso/700167) – Sweden · **65**
+- [rivare med heta arbeten kort. flytande svenska är ett krav](https://haszno.com/hu/allasok/kulso/700167) – Sweden · **63**
 
 ## Oatly AB (1)
 
@@ -4597,10 +4633,12 @@ Haszno Score: **82**/100
 - [Extraarbeta med oss!](https://haszno.com/hu/allasok/kulso/783373) – Värnamo · **82**
 - [Extraarbeta hos våra kundföretag!](https://haszno.com/hu/allasok/kulso/783372) – Vaggeryd · **82**
 
-## OnePartnerGroup Halland AB (5)
+## OnePartnerGroup Halland AB (7)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
+- [Svetskunnig verkstadsmedarbetare sökes!](https://haszno.com/hu/allasok/kulso/849923) – Laholm · **84** · 🆕
+- [Produktionsmedarbetare i Halmstad](https://haszno.com/hu/allasok/kulso/849922) – Halmstad · **84** · 🆕
 - [Ansvarig Automationsingenjör till Helios Innovations](https://haszno.com/hu/allasok/kulso/674249) – Malmö · **77**
 - [Automationsingenjör till Helios Innovations](https://haszno.com/hu/allasok/kulso/674248) – Lund · **77**
 - [Industrielektriker sökes till kundföretag i Hylte Kommun](https://haszno.com/hu/allasok/kulso/634750) – Hylte · **77**

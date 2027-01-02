@@ -16,7 +16,7 @@ Haszno Score: **74**/100
 
 - [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/798430) – Armenia · **77**
 - [Remote POV video recording, choose your own hours](https://haszno.com/hu/allasok/kulso/798316) – Armenia · **77**
-- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/707580) – Armenia · **72**
+- [Record POV Videos with Your Phone](https://haszno.com/hu/allasok/kulso/707580) – Armenia · **70**
 - [Record POV videos at home, flexible schedule](https://haszno.com/hu/allasok/kulso/697283) – Armenia · **70**
 
 ## Munich Ventures (1)

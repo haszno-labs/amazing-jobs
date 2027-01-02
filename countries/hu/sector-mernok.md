@@ -1,20 +1,17 @@
 # Engineering – Mérnöki munka · Hungary – Magyarország
 
-262 open jobs · 177 companies · Haszno Score 77/100 · 🆕 9 new in 24 h
+261 open jobs · 176 companies · Haszno Score 77/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [Risk Engineer](https://haszno.com/hu/allasok/kulso/841188) – Uniqa Biztosito Zartkoruen Mukodo Reszvenytarsasag – Budapest · **83** · 🆕
-- [Mechatronikai technikus(Budapest)](https://haszno.com/hu/allasok/kulso/841332) – Bardi Auto – Budapest · **85** · 🆕
+- [Mechatronikai technikus(Budapest)](https://haszno.com/hu/allasok/kulso/841332) – Bardi Auto Zrt. – Budapest · **85** · 🆕
 - [Vegyésztechnikus](https://haszno.com/hu/allasok/kulso/841247) – Nnk Kornyezetgazdalkodasi Szamitastechnikai Kereskedelmi és Szolgáltató Kft. – Hungary · **70** · 🆕
 - [Regional EHS Manager - Steel, EMEA/SEA](https://haszno.com/hu/allasok/kulso/841248) – Ipackchem Kft. – Hungary · **73** · 🆕
 - [Verification Engineer](https://haszno.com/hu/allasok/kulso/841277) – Arm Hungary Kft. – Hungary · **75** · 🆕
 - [Automatizálási mérnök](https://haszno.com/hu/allasok/kulso/841254) – Howmet Kofem Kft. Kerektermekgyar – Székesfehérvár · **81** · 🆕
-- [Vegyésztechnikus](https://haszno.com/hu/allasok/kulso/841255) – Ball Corporation – Makó · **77** · 🆕
-- [Vegyészeti Specialista](https://haszno.com/hu/allasok/kulso/841256) – Ball Corporation – Makó · **77** · 🆕
-- [Mobil-szerviztechnikus](https://haszno.com/hu/allasok/kulso/832487) – Vertes Ker Kft. – Székesfehérvár · **83** · 🆕
 
 ## Affidea SA (1)
 
@@ -70,10 +67,10 @@ Haszno Score: **83**/100
 
 Haszno Score: **77**/100
 
-- [Vegyészeti Specialista](https://haszno.com/hu/allasok/kulso/841256) – Makó · **77** · 🆕
-- [Vegyésztechnikus](https://haszno.com/hu/allasok/kulso/841255) – Makó · **77** · 🆕
+- [Vegyészeti Specialista](https://haszno.com/hu/allasok/kulso/841256) – Makó · **77**
+- [Vegyésztechnikus](https://haszno.com/hu/allasok/kulso/841255) – Makó · **77**
 
-## Bardi Auto (1)
+## Bardi Auto Zrt. (1)
 
 Haszno Score: **85**/100
 
@@ -621,12 +618,6 @@ Haszno Score: **69**/100
 
 - [Supplier quality engineer](https://haszno.com/hu/allasok/kulso/248632) – Balassagyarmat · **69**
 
-## Mars (1)
-
-Haszno Score: **70**/100
-
-- [Junior EHS Engineer](https://haszno.com/hu/allasok/kulso/640597) – Greater Szeged Area · **70**
-
 ## Matusz Vad Zrt. (1)
 
 Haszno Score: **72**/100
@@ -1110,7 +1101,7 @@ Haszno Score: **90**/100
 
 Haszno Score: **83**/100
 
-- [Mobil-szerviztechnikus](https://haszno.com/hu/allasok/kulso/832487) – Székesfehérvár · **83** · 🆕
+- [Mobil-szerviztechnikus](https://haszno.com/hu/allasok/kulso/832487) – Székesfehérvár · **83**
 
 ## Vertikal Group Nyrt. (1)
 

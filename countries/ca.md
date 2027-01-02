@@ -1,11 +1,13 @@
 # Canada – Kanada
 
-395 open jobs · 236 companies · Haszno Score 72/100 · 🆕 24 new in 24 h
+397 open jobs · 237 companies · Haszno Score 72/100 · 🆕 26 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (24)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (26)
 
+- [Security Engineer](https://haszno.com/hu/allasok/kulso/850149) – Kredete – Canada · **73** · 🆕
+- [Talent Acquisition Partner - Health (Pharmacy &amp; Optical)](https://haszno.com/hu/allasok/kulso/850181) – Walmart - Internal – Canada · **77** · 🆕
 - [Scaled Implementation Consultant, Canada](https://haszno.com/hu/allasok/kulso/845744) – Samsara – Canada · **77** · 🆕
 - [Senior Meta Media Buyer and Creative Strategist](https://haszno.com/hu/allasok/kulso/845751) – Sweat Pants Agency – Canada · **75** · 🆕
 - [Banquier Virtuel Senior- Mandatoire Certification RISR et expérience crédit](https://haszno.com/hu/allasok/kulso/845756) – BMO – Canada · **73** · 🆕
@@ -126,12 +128,12 @@ Haszno Score: **74**/100
 
 ## AO Central (23)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Remote Policyholder Services Representative](https://haszno.com/hu/allasok/kulso/738463) – Canada · **72**
 - [Virtual Benefits Advisor](https://haszno.com/hu/allasok/kulso/738458) – Canada · **72**
 - [Home-Based Insurance Representative](https://haszno.com/hu/allasok/kulso/738436) – Canada · **72**
-- [Virtual Policyholder Support Representative](https://haszno.com/hu/allasok/kulso/707560) – Canada · **72**
+- [Virtual Policyholder Support Representative](https://haszno.com/hu/allasok/kulso/707560) – Canada · **70**
 - [Remote Team Lead - Client Services](https://haszno.com/hu/allasok/kulso/707508) – Canada · **72**
 - [Remote Benefits Solutions Consultant](https://haszno.com/hu/allasok/kulso/707414) – Canada · **72**
 - [Part-Time Benefits Coordinator - Work From Home](https://haszno.com/hu/allasok/kulso/697276) – Canada · **70**
@@ -802,6 +804,12 @@ Haszno Score: **80**/100
 
 - [Senior Software Engineer, Kong Identity](https://haszno.com/hu/allasok/kulso/630859) – Canada · remote · **79**
 - [Enterprise Account Executive, Financial Services](https://haszno.com/hu/allasok/kulso/630845) – Canada · remote · **81**
+
+## Kredete (1)
+
+Haszno Score: **73**/100
+
+- [Security Engineer](https://haszno.com/hu/allasok/kulso/850149) – Canada · **73** · 🆕
 
 ## Launchpad Technologies (1)
 
@@ -1516,10 +1524,11 @@ Haszno Score: **68**/100
 
 - [Senior Manager/Director, Utility Relations](https://haszno.com/hu/allasok/kulso/746670) – Canada · remote · **68**
 
-## Walmart - Internal (1)
+## Walmart - Internal (2)
 
 Haszno Score: **77**/100
 
+- [Talent Acquisition Partner - Health (Pharmacy &amp; Optical)](https://haszno.com/hu/allasok/kulso/850181) – Canada · **77** · 🆕
 - [Senior Manager, Learning and Development - Merchandising](https://haszno.com/hu/allasok/kulso/808163) – Canada · **77**
 
 ## WaterAid (1)

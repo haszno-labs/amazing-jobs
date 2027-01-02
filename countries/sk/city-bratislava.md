@@ -1,11 +1,12 @@
 # Bratislava · Slovakia – Szlovákia
 
-2,548 open jobs · 990 companies · Haszno Score 72/100 · 🆕 7 new in 24 h
+2,549 open jobs · 990 companies · Haszno Score 72/100 · 🆕 8 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
 
+- [PR a Marketing špecialista/ka](https://haszno.com/hu/allasok/kulso/849916) – Depaul Slovensko, n.o. – Opavská 24, Bratislava · **76** · 🆕
 - [Hľadáme skúseného ofsetového tlačiara (M/Ž)](https://haszno.com/hu/allasok/kulso/846561) – Bittner print s.r.o. – Bratislava · **84** · 🆕
 - [Pracovník infolinky pre ČSOB (M/Ž)](https://haszno.com/hu/allasok/kulso/843596) – ČSOB Finančná skupina – Bratislava · **78** · 🆕
 - [Podpora projektového tímu ČSOB (M/Ž)](https://haszno.com/hu/allasok/kulso/843595) – ČSOB Finančná skupina – Bratislava · **76** · 🆕
@@ -1718,12 +1719,13 @@ Haszno Score: **64**/100
 
 - [Finance &amp; Controlling Specialist](https://haszno.com/hu/allasok/kulso/587148) – Vajnorská 100, Bratislava · **64**
 
-## Depaul Slovensko, n.o. (2)
+## Depaul Slovensko, n.o. (3)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Pomáhajúci pracovník/Pomáhajúca pracovníčka v Ošetrovni sv. Alžbety](https://haszno.com/hu/allasok/kulso/784986) – Námestie 1. mája 1, Bratislava · **76**
-- [Pomáhajúci pracovník/pomáhajúca pracovníčka v Nocľahárni sv. Vincenta de Paul](https://haszno.com/hu/allasok/kulso/567048) – Ivanská cesta 32, Bratislava · **69**
+- [PR a Marketing špecialista/ka](https://haszno.com/hu/allasok/kulso/849916) – Opavská 24, Bratislava · **76** · 🆕
+- [Pomáhajúci pracovník/Pomáhajúca pracovníčka v Ošetrovni sv. Alžbety](https://haszno.com/hu/allasok/kulso/784986) – Námestie 1. mája 1, Bratislava · **78**
+- [Pomáhajúci pracovník/pomáhajúca pracovníčka v Nocľahárni sv. Vincenta de Paul](https://haszno.com/hu/allasok/kulso/567048) – Ivanská cesta 32, Bratislava · **71**
 
 ## DER KURIER Slovakia, spol. s r.o. (1)
 

@@ -1,6 +1,6 @@
 # India
 
-339 open jobs · 230 companies · Haszno Score 72/100 · 🆕 20 new in 24 h
+337 open jobs · 228 companies · Haszno Score 72/100 · 🆕 20 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -525,12 +525,6 @@ Haszno Score: **70**/100
 
 - [Senior Analyst - Underwriting (Remote, TT)](https://haszno.com/hu/allasok/kulso/783811) – India · **70**
 
-## Flix (1)
-
-Haszno Score: **64**/100
-
-- [Process Automation Developer – AI &amp; n8n (m/f/d)](https://haszno.com/hu/allasok/kulso/640335) – Gurugram, Haryana, India · **64**
-
 ## Forbes (1)
 
 Haszno Score: **65**/100
@@ -564,12 +558,6 @@ Haszno Score: **73**/100
 
 - [L1 Customer Support Specialist- Night shift (EMEA and US hours)](https://haszno.com/hu/allasok/kulso/836272) – India · **75** · 🆕
 - [Airline Account Manager](https://haszno.com/hu/allasok/kulso/707397) – India · **70**
-
-## GE HealthCare (1)
-
-Haszno Score: **71**/100
-
-- [Senior AI Engineer – Intelligent Automation](https://haszno.com/hu/allasok/kulso/640330) – Bengaluru, Karnataka, India · **71**
 
 ## Genpact (1)
 

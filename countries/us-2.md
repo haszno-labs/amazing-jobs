@@ -1,10 +1,10 @@
 # United States – Egyesült Államok
 
-10,978 open jobs · 7,795 companies · Haszno Score 71/100 · 🆕 454 new in 24 h
+11,000 open jobs · 7,804 companies · Haszno Score 71/100 · 🆕 456 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-[#–D](us.md) · **D–K** · [K–R](us-3.md) · [R–X](us-4.md) · [X–Z](us-5.md)
+[#–D](us.md) · **D–K** · [K–R](us-3.md) · [R–W](us-4.md) · [W–Z](us-5.md)
 
 ## Deepgram (6)
 
@@ -174,7 +174,7 @@ Haszno Score: **71**/100
 
 ## Deloitte (10)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Software Engineer II - Full-stack Developer with Anthropic Experience](https://haszno.com/hu/allasok/kulso/819915) – New York, NY · **80**
 - [Agentic AI Engineer, Senior - Anthropic/Claude](https://haszno.com/hu/allasok/kulso/819913) – Los Angeles, CA · **80**
@@ -184,8 +184,8 @@ Haszno Score: **74**/100
 - [Agentic Delivery Software Engineer III](https://haszno.com/hu/allasok/kulso/734651) – Austin, TX · **71**
 - [Agentic Delivery Software Engineer III](https://haszno.com/hu/allasok/kulso/702967) – Los Angeles, CA · **71**
 - [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/659866) – Austin, TX · **73**
-- [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/641206) – New York, NY · **73**
-- [Anthropic Forward Deployed Engineer - GPS](https://haszno.com/hu/allasok/kulso/641201) – Chicago, IL · **73**
+- [Customer Agentic AI Engineer](https://haszno.com/hu/allasok/kulso/641206) – New York, NY · **68**
+- [Anthropic Forward Deployed Engineer - GPS](https://haszno.com/hu/allasok/kulso/641201) – Chicago, IL · **68**
 
 ## Delta City Planting Co. (1)
 
@@ -3082,6 +3082,12 @@ Haszno Score: **70**/100
 
 - [Senior Director, Energy Procurement](https://haszno.com/hu/allasok/kulso/836268) – United States · **70** · 🆕
 
+## Evidence Based Associates (1)
+
+Haszno Score: **70**/100
+
+- [Senior Product Marketing Manager](https://haszno.com/hu/allasok/kulso/850172) – United States · **70** · 🆕
+
 ## Evio Pharmacy Solutions (1)
 
 Haszno Score: **70**/100
@@ -4199,10 +4205,10 @@ Haszno Score: **74**/100
 
 Haszno Score: **75**/100
 
-- [Founding Account Executive, Los Angeles](https://haszno.com/hu/allasok/kulso/837891) – United States · remote · **78** · 🆕
-- [Founding Account Executive, San Francisco](https://haszno.com/hu/allasok/kulso/837888) – United States · remote · **78** · 🆕
-- [Founding Account Executive, Boston](https://haszno.com/hu/allasok/kulso/837885) – United States · remote · **78** · 🆕
-- [Founding Account Executive, Detroit](https://haszno.com/hu/allasok/kulso/837882) – United States · remote · **78** · 🆕
+- [Founding Account Executive, Los Angeles](https://haszno.com/hu/allasok/kulso/837891) – United States · remote · **78**
+- [Founding Account Executive, San Francisco](https://haszno.com/hu/allasok/kulso/837888) – United States · remote · **78**
+- [Founding Account Executive, Boston](https://haszno.com/hu/allasok/kulso/837885) – United States · remote · **78**
+- [Founding Account Executive, Detroit](https://haszno.com/hu/allasok/kulso/837882) – United States · remote · **78**
 - [Founding Account Executive, Dallas](https://haszno.com/hu/allasok/kulso/751232) – United States · remote · **73**
 - [Founding Account Executive, Chicago](https://haszno.com/hu/allasok/kulso/751227) – United States · remote · **73**
 - [Founding Account Executive, New York](https://haszno.com/hu/allasok/kulso/670299) – United States · remote · **71**
@@ -5601,8 +5607,8 @@ Haszno Score: **74**/100
 - [Data Managment Software Engineer](https://haszno.com/hu/allasok/kulso/742928) – United States · **72**
 - [Test Engineer Principal (Security)](https://haszno.com/hu/allasok/kulso/738456) – United States · **72**
 - [F-35 Senior Systems Analyst \| Active Secret clearance](https://haszno.com/hu/allasok/kulso/738321) – United States · **72**
-- [Solutions Architect Sr Principal](https://haszno.com/hu/allasok/kulso/707578) – United States · **72**
-- [Functional Business Analyst / Product Owner (CMS)](https://haszno.com/hu/allasok/kulso/707554) – United States · **72**
+- [Solutions Architect Sr Principal](https://haszno.com/hu/allasok/kulso/707578) – United States · **70**
+- [Functional Business Analyst / Product Owner (CMS)](https://haszno.com/hu/allasok/kulso/707554) – United States · **70**
 - [Trainer - SME](https://haszno.com/hu/allasok/kulso/675716) – United States · **70**
 - [ERP Analyst Principal - Oracle EHR](https://haszno.com/hu/allasok/kulso/671033) – United States · **70**
 - [Senior Business Process Change Lead](https://haszno.com/hu/allasok/kulso/657462) – United States · **70**
@@ -9202,7 +9208,7 @@ Haszno Score: **62**/100
 
 Haszno Score: **70**/100
 
-- [Sr. Casualty Examiner Construction](https://haszno.com/hu/allasok/kulso/707522) – United States · **70**
+- [Sr. Casualty Examiner Construction](https://haszno.com/hu/allasok/kulso/707522) – United States · **68**
 - [Project Manager](https://haszno.com/hu/allasok/kulso/707513) – United States · **70**
 - [Process Design and Governance Specialist](https://haszno.com/hu/allasok/kulso/707470) – United States · **70**
 - [Private Equity &amp; Real Estate Client Manager](https://haszno.com/hu/allasok/kulso/707450) – United States · **70**
@@ -9382,6 +9388,12 @@ Haszno Score: **71**/100
 - [Account Executive - Pacific Standard Time - Bilingual](https://haszno.com/hu/allasok/kulso/777849) – United States · **70**
 - [Account Executive - Northern California](https://haszno.com/hu/allasok/kulso/777827) – United States · **70**
 - [Account Executive - Mountain West](https://haszno.com/hu/allasok/kulso/777826) – United States · **70**
+
+## Human to Human Hub (1)
+
+Haszno Score: **70**/100
+
+- [Asistente Virtual de Dirección y Apoyo en Marketing Digital](https://haszno.com/hu/allasok/kulso/850147) – United States · **70** · 🆕
 
 ## Humana (27)
 
@@ -9971,6 +9983,12 @@ Haszno Score: **77**/100
 Haszno Score: **65**/100
 
 - [Customer Support Advisor](https://haszno.com/hu/allasok/kulso/666364) – United States · **65**
+
+## InsCipher (1)
+
+Haszno Score: **70**/100
+
+- [Senior Customer Success Specialist](https://haszno.com/hu/allasok/kulso/850145) – United States · **70** · 🆕
 
 ## Insider One (1)
 
@@ -12623,22 +12641,3 @@ Haszno Score: **77**/100
 Haszno Score: **67**/100
 
 - [Agricultural Equipment Operator](https://haszno.com/hu/allasok/kulso/699076) – Langdon, ND · **67**
-
-## Kal-Mac Farms (1)
-
-Haszno Score: **71**/100
-
-- [Farm Worker](https://haszno.com/hu/allasok/kulso/774090) – Lake Cormorant, MS · **71**
-
-## Kalir Enterprises Inc (1)
-
-Haszno Score: **74**/100
-
-- [Farmworkers (45-2092)](https://haszno.com/hu/allasok/kulso/701010) – Brockport, NY · **74**
-
-## Kalshi (2)
-
-Haszno Score: **72**/100
-
-- [State (Regional, West)](https://haszno.com/hu/allasok/kulso/837857) – United States · remote · **74** · 🆕
-- [Payments Lead](https://haszno.com/hu/allasok/kulso/766365) – United States · remote · **69**

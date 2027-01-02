@@ -1,6 +1,6 @@
 # Management – Menedzsment · Hungary – Magyarország
 
-572 open jobs · 361 companies · Haszno Score 76/100 · 🆕 5 new in 24 h
+569 open jobs · 360 companies · Haszno Score 76/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -141,7 +141,7 @@ Haszno Score: **70**/100
 
 - [Étkeztetési koordinátor (Püspökladány)](https://haszno.com/hu/allasok/kulso/741102) – Puspokladany · **70**
 
-## Bardi Auto (1)
+## Bardi Auto Zrt. (1)
 
 Haszno Score: **82**/100
 
@@ -1253,12 +1253,6 @@ Haszno Score: **78**/100
 
 - [Recruitment consultant](https://haszno.com/hu/allasok/kulso/813725) – Budapest · **78**
 
-## Matchmaking (1)
-
-Haszno Score: **70**/100
-
-- [Co-General Manager](https://haszno.com/hu/allasok/kulso/640591) – Budapest · **70**
-
 ## MÁV Felépítménykarbantartó és Gépjavító Kft. (1)
 
 Haszno Score: **92**/100
@@ -1406,7 +1400,7 @@ Haszno Score: **78**/100
 
 - [Senior Vevőfolyószámla koordinátor (szlovák vagy lengyel nyelvtudással)](https://haszno.com/hu/allasok/kulso/761001) – Budapest · **78**
 
-## MOL Group (11)
+## MOL Group (10)
 
 Haszno Score: **78**/100
 
@@ -1420,7 +1414,6 @@ Haszno Score: **78**/100
 - [Digital Product &amp; Omnichannel Intern](https://haszno.com/hu/allasok/kulso/676901) – Budapest · **71**
 - [Irányítási Rendszerek és Folyamatfejlesztési szakértő](https://haszno.com/hu/allasok/kulso/673592) – Budapest · **75**
 - [Cash Management Szakértő](https://haszno.com/hu/allasok/kulso/660418) – Budapest · **77**
-- [Ventures Project Manager](https://haszno.com/hu/allasok/kulso/640593) – Budapest · **73**
 
 ## Mol Nyrt. (1)
 
@@ -1460,13 +1453,12 @@ Haszno Score: **87**/100
 
 - [Project Management Intern](https://haszno.com/hu/allasok/kulso/707614) – Szigetszentmiklós · **87**
 
-## MVM (3)
+## MVM (2)
 
-Haszno Score: **81**/100
+Haszno Score: **83**/100
 
 - [Engedélyesi képviselet vezető szakértő](https://haszno.com/hu/allasok/kulso/829780) – Budapest Metropolitan Area · **84**
 - [Vezető javadalmazási szakértő](https://haszno.com/hu/allasok/kulso/783366) – Budapest · **82**
-- [Upstream projektmenedzser](https://haszno.com/hu/allasok/kulso/640592) – Budapest · **77**
 
 ## Mvm Egi Zrt. (1)
 
@@ -1512,10 +1504,10 @@ Haszno Score: **79**/100
 
 ## Nemzeti Elelmiszerlanc Biztonsagi Hivatal (2)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
 - [Osztályvezető (Növény- és Talajvédelmi Nemzeti Referencia Laboratórium)](https://haszno.com/hu/allasok/kulso/686972) – Velence · **81**
-- [Osztályvezető](https://haszno.com/hu/allasok/kulso/261236) – Budapest · **75**
+- [Osztályvezető](https://haszno.com/hu/allasok/kulso/261236) – Budapest · **71**
 
 ## Nemzeti Kulturalis Tamogataskezelo (1)
 
@@ -1616,10 +1608,10 @@ Haszno Score: **75**/100
 
 ## Otp Bank Nyrt. (4)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
 - [Univerzális tanácsadó - Karcag](https://haszno.com/hu/allasok/kulso/813662) – Karcag · **88**
-- [Univerzális tanácsadó - 1094 Budapest, Ferenc körút 13.](https://haszno.com/hu/allasok/kulso/640328) – Budapest · **83**
+- [Univerzális tanácsadó - 1094 Budapest, Ferenc körút 13.](https://haszno.com/hu/allasok/kulso/640328) – Budapest · **78**
 - [Univerzális tanácsadó-Vásárosnamény](https://haszno.com/hu/allasok/kulso/619618) – Vasarosnameny · **81**
 - [Univerzális tanácsadó Pécs-Újmecsekaljai Fiók](https://haszno.com/hu/allasok/kulso/234106) – Pécs · **74**
 
@@ -1731,9 +1723,9 @@ Haszno Score: **78**/100
 
 ## Processhunt Kft. (4)
 
-Haszno Score: **84**/100
+Haszno Score: **83**/100
 
-- [Head of PMO](https://haszno.com/hu/allasok/kulso/780133) – Pest · **86**
+- [Head of PMO](https://haszno.com/hu/allasok/kulso/780133) – Pest · **81**
 - [Head of PMO](https://haszno.com/hu/allasok/kulso/777037) – Budapest · **88**
 - [CRM Menedzser](https://haszno.com/hu/allasok/kulso/703489) – Pest · **81**
 - [CRM Menedzser](https://haszno.com/hu/allasok/kulso/698129) – Budapest · **81**

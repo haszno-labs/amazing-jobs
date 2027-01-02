@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,981 open jobs · 1,091 companies · Haszno Score 76/100 · 🆕 26 new in 24 h
+4,982 open jobs · 1,092 companies · Haszno Score 76/100 · 🆕 28 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -484,8 +484,8 @@ Haszno Score: **81**/100
 - [Mental Health Career Coach](https://haszno.com/hu/allasok/kulso/544289) – Uxbridge · **79**
 - [Graduate Employment Coach - Charity Sector](https://haszno.com/hu/allasok/kulso/544284) – Uxbridge · **81**
 - [Graduate Employment Coach - Charity Sector](https://haszno.com/hu/allasok/kulso/544277) – London · **81**
-- [Graduate Employment Coach - Charity Sector](https://haszno.com/hu/allasok/kulso/541691) – Uxbridge · **84**
-- [Business Development Executive – Charity Sector](https://haszno.com/hu/allasok/kulso/541689) – Uxbridge · **82**
+- [Graduate Employment Coach - Charity Sector](https://haszno.com/hu/allasok/kulso/541691) – Uxbridge · **81**
+- [Business Development Executive – Charity Sector](https://haszno.com/hu/allasok/kulso/541689) – Uxbridge · **79**
 
 ## Red Hat (2)
 
@@ -1014,7 +1014,7 @@ Haszno Score: **83**/100
 - [Datacenter Solution Bid Management Solutions Architect](https://haszno.com/hu/allasok/kulso/556257) – Hemel Hempstead · **81**
 - [Principal Fire Engineer](https://haszno.com/hu/allasok/kulso/555504) – London · **81**
 - [Specification Sales Manager](https://haszno.com/hu/allasok/kulso/554967) – London · **83**
-- [Trainee Recruitment Consultant - US Team - Fast Progression](https://haszno.com/hu/allasok/kulso/541690) – Bristol · **84**
+- [Trainee Recruitment Consultant - US Team - Fast Progression](https://haszno.com/hu/allasok/kulso/541690) – Bristol · **81**
 
 ## Rithum (3)
 
@@ -1281,7 +1281,7 @@ Haszno Score: **73**/100
 
 ## Schindler UK &amp; Ireland (9)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Lift Service Engineer](https://haszno.com/hu/allasok/kulso/613608) – South West England · **74**
 - [Health and Safety Advisor](https://haszno.com/hu/allasok/kulso/612881) – Addlestone · **74**
@@ -1289,9 +1289,9 @@ Haszno Score: **74**/100
 - [Escalator Service Engineer](https://haszno.com/hu/allasok/kulso/612805) – Central London · **74**
 - [Lift Installation Engineer](https://haszno.com/hu/allasok/kulso/612585) – Glasgow · **74**
 - [Lift Engineers - Join Our Talent Pool in Greater Manchester](https://haszno.com/hu/allasok/kulso/541699) – Greater Manchester · **71**
-- [Lift Engineers - Join Our Talent Pool in Aberdeen](https://haszno.com/hu/allasok/kulso/541695) – Aberdeen · **74**
-- [Lift Engineers - Join Our Talent Pool in Buckinghamshire](https://haszno.com/hu/allasok/kulso/541694) – Buckinghamshire · **74**
-- [Lift Engineers - Join Our Talent Pool in Scotland](https://haszno.com/hu/allasok/kulso/541693) – Edinburgh · **74**
+- [Lift Engineers - Join Our Talent Pool in Aberdeen](https://haszno.com/hu/allasok/kulso/541695) – Aberdeen · **71**
+- [Lift Engineers - Join Our Talent Pool in Buckinghamshire](https://haszno.com/hu/allasok/kulso/541694) – Buckinghamshire · **71**
+- [Lift Engineers - Join Our Talent Pool in Scotland](https://haszno.com/hu/allasok/kulso/541693) – Edinburgh · **71**
 
 ## SchoolGrid (1)
 
@@ -1339,9 +1339,9 @@ Haszno Score: **74**/100
 
 ## SEON (1)
 
-Haszno Score: **87**/100
+Haszno Score: **84**/100
 
-- [Senior Security Engineer](https://haszno.com/hu/allasok/kulso/44065) – UK - Remote · **87**
+- [Senior Security Engineer](https://haszno.com/hu/allasok/kulso/44065) – UK - Remote · **84**
 
 ## Sereact (1)
 
@@ -1731,10 +1731,10 @@ Haszno Score: **77**/100
 
 ## Summit &amp; Shore Recruitment Ltd (2)
 
-Haszno Score: **84**/100
+Haszno Score: **82**/100
 
 - [Personal Assistant / Broking Assistant](https://haszno.com/hu/allasok/kulso/549304) – Shrewsbury · **81**
-- [Insurance Reconciliation Accountant – CASS 5](https://haszno.com/hu/allasok/kulso/541692) – Shrewsbury · **86**
+- [Insurance Reconciliation Accountant – CASS 5](https://haszno.com/hu/allasok/kulso/541692) – Shrewsbury · **83**
 
 ## Supabase (1)
 
@@ -2973,6 +2973,12 @@ Haszno Score: **68**/100
 Haszno Score: **72**/100
 
 - [Solution Sales Executive, GRC](https://haszno.com/hu/allasok/kulso/747684) – United Kingdom · **72**
+
+## Workplace Options (1)
+
+Haszno Score: **70**/100
+
+- [EAP Counsellor](https://haszno.com/hu/allasok/kulso/850162) – United Kingdom · **70** · 🆕
 
 ## Workstreet (1)
 

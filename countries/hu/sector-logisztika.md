@@ -1,21 +1,19 @@
 # Logistics – Logisztika · Hungary – Magyarország
 
-378 open jobs · 237 companies · Haszno Score 78/100 · 🆕 3 new in 24 h
+376 open jobs · 236 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
 
 - [Autóbuszvezető](https://haszno.com/hu/allasok/kulso/841203) – Cser Roland Szallitasi Kereskedelmi és Szolgáltató Kft. – Hungary · **70** · 🆕
 - [Targoncavezető](https://haszno.com/hu/allasok/kulso/844969) – Humán Centrum Kft. – Miskolc · **82** · 🆕
-- [Vasúti járművezető (Skanzenvasút)](https://haszno.com/hu/allasok/kulso/832586) – Szabadteri Neprajzi Muzeum – Szentendre · **73** · 🆕
 
-## A.P. Moller - Maersk (2)
+## A.P. Moller - Maersk (1)
 
-Haszno Score: **77**/100
+Haszno Score: **80**/100
 
 - [HU Operations Dispatcher](https://haszno.com/hu/allasok/kulso/807919) – Budapest · **80**
-- [Intermodal Planner](https://haszno.com/hu/allasok/kulso/640598) – Budapest · **73**
 
 ## Abai Fórum Étterem (1)
 
@@ -144,7 +142,7 @@ Haszno Score: **70**/100
 
 - [Kamionsofőr](https://haszno.com/hu/allasok/kulso/284349) – Kerteszsziget · **70**
 
-## Bardi Auto (4)
+## Bardi Auto Zrt. (4)
 
 Haszno Score: **78**/100
 
@@ -560,12 +558,6 @@ Haszno Score: **73**/100
 - [Raktáros](https://haszno.com/hu/allasok/kulso/702959) – Makó · **75**
 - [IM&amp;S R&amp;F Operational Buyer (German-Speaking)](https://haszno.com/hu/allasok/kulso/658072) – Budapest · **71**
 
-## Global Meat Kft. (1)
-
-Haszno Score: **76**/100
-
-- [Logisztikai koordinátor - Román nyelvtudással](https://haszno.com/hu/allasok/kulso/583512) – Dunakeszi · **76**
-
 ## Gold Dekor Kft. (1)
 
 Haszno Score: **73**/100
@@ -879,10 +871,10 @@ Haszno Score: **89**/100
 
 ## Mav Palyamukodtetesi Zrt. (2)
 
-Haszno Score: **83**/100
+Haszno Score: **81**/100
 
-- [Egyéb vasúti járművezető](https://haszno.com/hu/allasok/kulso/703576) – Komárom · **83**
-- [Vasúti járművezető és munkagépkezelő](https://haszno.com/hu/allasok/kulso/703562) – Jaszkiser · **83**
+- [Egyéb vasúti járművezető](https://haszno.com/hu/allasok/kulso/703576) – Komárom · **81**
+- [Vasúti járművezető és munkagépkezelő](https://haszno.com/hu/allasok/kulso/703562) – Jaszkiser · **81**
 
 ## Mbh Bank Nyrt. (1)
 
@@ -1266,9 +1258,9 @@ Haszno Score: **69**/100
 
 ## Spx Trade Kft. (1)
 
-Haszno Score: **85**/100
+Haszno Score: **80**/100
 
-- [Beszerző](https://haszno.com/hu/allasok/kulso/780116) – Dunakeszi · **85**
+- [Beszerző](https://haszno.com/hu/allasok/kulso/780116) – Dunakeszi · **80**
 
 ## Stanley Electric Hungary Kft. (1)
 
@@ -1299,7 +1291,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **73**/100
 
-- [Vasúti járművezető (Skanzenvasút)](https://haszno.com/hu/allasok/kulso/832586) – Szentendre · **73** · 🆕
+- [Vasúti járművezető (Skanzenvasút)](https://haszno.com/hu/allasok/kulso/832586) – Szentendre · **73**
 
 ## Szerencsejatek Zrt. (1)
 

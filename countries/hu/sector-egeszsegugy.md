@@ -426,9 +426,9 @@ Haszno Score: **83**/100
 
 ## Ofotert (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [teljes- és részmunkaidőben OPTOMETRISTA vagy SZEMORVOS munkakörbe munkatársat.](https://haszno.com/hu/allasok/kulso/779502) – Siófok · **75**
+- [teljes- és részmunkaidőben OPTOMETRISTA vagy SZEMORVOS munkakörbe munkatársat.](https://haszno.com/hu/allasok/kulso/779502) – Siófok · **70**
 
 ## Oroshazi Dr Laszlo Elek Kórház és Rendelointezet (1)
 

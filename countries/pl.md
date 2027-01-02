@@ -467,7 +467,7 @@ Haszno Score: **76**/100
 - [Lead Business Analyst – Freelance](https://haszno.com/hu/allasok/kulso/782980) – Poland · **77**
 - [Senior Business Analyst - Freelance](https://haszno.com/hu/allasok/kulso/777922) – Poland · **72**
 - [Senior Business Analyst - Freelance](https://haszno.com/hu/allasok/kulso/766145) – Poland · remote · **82**
-- [Smart Manufacturing Consultant (Hands-on IT/OT + Cloud)](https://haszno.com/hu/allasok/kulso/737186) – Poland · remote · **66**
+- [Smart Manufacturing Consultant (Hands-on IT/OT + Cloud)](https://haszno.com/hu/allasok/kulso/737186) – Poland · remote · **64**
 - [Senior Products Portfolio &amp; Program Lead - T&amp;W](https://haszno.com/hu/allasok/kulso/674882) – Poland · remote · **73**
 - [Data Engineering Tech Lead - freelance](https://haszno.com/hu/allasok/kulso/591147) – Poland · remote · **73**
 
@@ -1102,23 +1102,23 @@ Haszno Score: **77**/100
 
 Haszno Score: **70**/100
 
-- [Nauczyciel matematyki – praca zdalna, elastyczny grafik](https://haszno.com/hu/allasok/kulso/707547) – Poland · **70**
-- [Nauczyciel języka koreańskiego – praca zdalna / elastyczne godziny](https://haszno.com/hu/allasok/kulso/707540) – Poland · **70**
-- [Korepetytor - architektura i budownictwo / praca online](https://haszno.com/hu/allasok/kulso/707538) – Poland · **70**
-- [Nauczyciel / korepetytor wspierający – trudności w rozumieniu ze słuchu](https://haszno.com/hu/allasok/kulso/707537) – Poland · **70**
-- [Korepetytor niemieckiego dla dzieci](https://haszno.com/hu/allasok/kulso/707536) – Poland · **70**
-- [Korepetytor hiszpańskiego dla dzieci](https://haszno.com/hu/allasok/kulso/707535) – Poland · **70**
-- [Prywatny nauczyciel AI – dobre stawki / praca zdalna](https://haszno.com/hu/allasok/kulso/707534) – Poland · **70**
-- [Nauczyciel języka włoskiego – praca zdalna / elastyczne godziny](https://haszno.com/hu/allasok/kulso/707532) – Poland · **70**
-- [Korepetytor – praca zdalna dla studentów i nauczycieli](https://haszno.com/hu/allasok/kulso/707531) – Poland · **70**
-- [Nauczyciel / korepetytor hiszpańskiego - praca zdalna / dobre stawki](https://haszno.com/hu/allasok/kulso/707530) – Poland · **70**
-- [Korepetytor matematyki – praca online, elastyczny grafik](https://haszno.com/hu/allasok/kulso/707529) – Poland · **70**
-- [Nauczyciel języka angielskiego dla dzieci / lekcje online](https://haszno.com/hu/allasok/kulso/707527) – Poland · **70**
-- [Nauczyciel języka rosyjskiego – praca zdalna / elastyczne godziny](https://haszno.com/hu/allasok/kulso/707526) – Poland · **70**
-- [Korepetytor chemii - praca dodatkowa zdalna / korepetycje online](https://haszno.com/hu/allasok/kulso/707525) – Poland · **70**
-- [Nauczyciel informatyki - praca zdalna / korepetycje online](https://haszno.com/hu/allasok/kulso/707524) – Poland · **70**
-- [Nauczyciel / korepeytotr wspierający\: ADHD i organizacja nauki](https://haszno.com/hu/allasok/kulso/707523) – Poland · **70**
-- [Korepetytor online – pomoc w pisaniu pracac dyplomowych](https://haszno.com/hu/allasok/kulso/707521) – Poland · **70**
+- [Nauczyciel matematyki – praca zdalna, elastyczny grafik](https://haszno.com/hu/allasok/kulso/707547) – Poland · **68**
+- [Nauczyciel języka koreańskiego – praca zdalna / elastyczne godziny](https://haszno.com/hu/allasok/kulso/707540) – Poland · **68**
+- [Korepetytor - architektura i budownictwo / praca online](https://haszno.com/hu/allasok/kulso/707538) – Poland · **68**
+- [Nauczyciel / korepetytor wspierający – trudności w rozumieniu ze słuchu](https://haszno.com/hu/allasok/kulso/707537) – Poland · **68**
+- [Korepetytor niemieckiego dla dzieci](https://haszno.com/hu/allasok/kulso/707536) – Poland · **68**
+- [Korepetytor hiszpańskiego dla dzieci](https://haszno.com/hu/allasok/kulso/707535) – Poland · **68**
+- [Prywatny nauczyciel AI – dobre stawki / praca zdalna](https://haszno.com/hu/allasok/kulso/707534) – Poland · **68**
+- [Nauczyciel języka włoskiego – praca zdalna / elastyczne godziny](https://haszno.com/hu/allasok/kulso/707532) – Poland · **68**
+- [Korepetytor – praca zdalna dla studentów i nauczycieli](https://haszno.com/hu/allasok/kulso/707531) – Poland · **68**
+- [Nauczyciel / korepetytor hiszpańskiego - praca zdalna / dobre stawki](https://haszno.com/hu/allasok/kulso/707530) – Poland · **68**
+- [Korepetytor matematyki – praca online, elastyczny grafik](https://haszno.com/hu/allasok/kulso/707529) – Poland · **68**
+- [Nauczyciel języka angielskiego dla dzieci / lekcje online](https://haszno.com/hu/allasok/kulso/707527) – Poland · **68**
+- [Nauczyciel języka rosyjskiego – praca zdalna / elastyczne godziny](https://haszno.com/hu/allasok/kulso/707526) – Poland · **68**
+- [Korepetytor chemii - praca dodatkowa zdalna / korepetycje online](https://haszno.com/hu/allasok/kulso/707525) – Poland · **68**
+- [Nauczyciel informatyki - praca zdalna / korepetycje online](https://haszno.com/hu/allasok/kulso/707524) – Poland · **68**
+- [Nauczyciel / korepeytotr wspierający\: ADHD i organizacja nauki](https://haszno.com/hu/allasok/kulso/707523) – Poland · **68**
+- [Korepetytor online – pomoc w pisaniu pracac dyplomowych](https://haszno.com/hu/allasok/kulso/707521) – Poland · **68**
 - [Doradca / konsultant ślubny](https://haszno.com/hu/allasok/kulso/707519) – Poland · **70**
 - [Korepetytor - statystyka, mechanika, logika / praca online](https://haszno.com/hu/allasok/kulso/707518) – Poland · **70**
 - [Nauczyciel informatyki – korepetycje online, praca zdalna](https://haszno.com/hu/allasok/kulso/707516) – Poland · **70**

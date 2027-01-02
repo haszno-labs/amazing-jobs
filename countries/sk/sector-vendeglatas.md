@@ -1,8 +1,13 @@
 # Hospitality – Vendéglátás · Slovakia – Szlovákia
 
-141 open jobs · 87 companies · Haszno Score 73/100
+143 open jobs · 88 companies · Haszno Score 73/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+
+- [Čašník/čašníčka a vedúci/vedúca obsluhy /Olympia Pilsner Urquell Restaurant](https://haszno.com/hu/allasok/kulso/849919) – OLYMPIE s.r.o. – Lánska 941/53, Považská Bystrica · **79** · 🆕
+- [Barman/ka pre Hotel Lomnica\*\*\*\*\*](https://haszno.com/hu/allasok/kulso/849914) – ZAR, a.s. – Hotel Lomnica, Tatranská Lomnica, Vysoké Tatry · **86** · 🆕
 
 ## Accenture, s.r.o. (1)
 
@@ -389,6 +394,12 @@ Haszno Score: **65**/100
 - [Kuchár/Kuchárka ATLAS Hotel Tatry](https://haszno.com/hu/allasok/kulso/595268) – ATLAS Hotel Tatry, Tatranské Matliare, Vysoké Tatry-Tatranské Matliare · **60**
 - [Čašník/Čašníčka ATLAS Hotel Tatry](https://haszno.com/hu/allasok/kulso/548248) – ATLAS Hotel Tatry, Tatranské Matliare, Vysoké Tatry-Tatranské Matliare · **69**
 
+## OLYMPIE s.r.o. (1)
+
+Haszno Score: **79**/100
+
+- [Čašník/čašníčka a vedúci/vedúca obsluhy /Olympia Pilsner Urquell Restaurant](https://haszno.com/hu/allasok/kulso/849919) – Lánska 941/53, Považská Bystrica · **79** · 🆕
+
 ## OMNITRADE, a.s. (1)
 
 Haszno Score: **82**/100
@@ -564,10 +575,11 @@ Haszno Score: **71**/100
 
 - [Obsluha v kaviarni / barista/ka](https://haszno.com/hu/allasok/kulso/548104) – Bratislava · **71**
 
-## ZAR, a.s. (5)
+## ZAR, a.s. (6)
 
-Haszno Score: **76**/100
+Haszno Score: **78**/100
 
+- [Barman/ka pre Hotel Lomnica\*\*\*\*\*](https://haszno.com/hu/allasok/kulso/849914) – Hotel Lomnica, Tatranská Lomnica, Vysoké Tatry · **86** · 🆕
 - [Barman/ka pre Hotel Lomnica\*\*\*\*\*](https://haszno.com/hu/allasok/kulso/592805) – Hotel Lomnica, Tatranská Lomnica, Vysoké Tatry · **72**
 - [Manažér/ka reštaurácie pre Hotel Lomnica \*\*\*\*\*](https://haszno.com/hu/allasok/kulso/592804) – Hotel Lomnica, Tatranská Lomnica, Vysoké Tatry-Tatranská Lomnica · **72**
 - [Pomocný kuchár/ ka - Demi Chef v PaB Donau](https://haszno.com/hu/allasok/kulso/585465) – Eurovea, Pribinova, Ružinov · **77**

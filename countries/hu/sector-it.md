@@ -1,16 +1,15 @@
 # IT · Hungary – Magyarország
 
-370 open jobs · 229 companies · Haszno Score 77/100 · 🆕 5 new in 24 h
+370 open jobs · 229 companies · Haszno Score 77/100 · 🆕 4 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
 - [Servicenow Developer](https://haszno.com/hu/allasok/kulso/841273) – Pont Systems Zrt. – Hungary · **73** · 🆕
 - [Salesforce Developer (m/f/d)](https://haszno.com/hu/allasok/kulso/841275) – Cws International Kereskedelmi és Szolgáltató Kft. – Hungary · **73** · 🆕
 - [Szoftver tanácsadó, értékesítő](https://haszno.com/hu/allasok/kulso/841239) – Fireg Hu Kft. – Hungary · **70** · 🆕
 - [Senior IT Project Manager](https://haszno.com/hu/allasok/kulso/841279) – Vat Vakuumventile AG – Hungary · **77** · 🆕
-- [Informatikai szolgáltatás fejlesztés vezető](https://haszno.com/hu/allasok/kulso/841280) – Mav Zrt. – Budapest · **78** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -90,9 +89,9 @@ Haszno Score: **73**/100
 
 ## BairesDev (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Backend Engineer (Python &amp; Kafka) - Remote Work](https://haszno.com/hu/allasok/kulso/780132) – Budapest · remote · **80**
+- [Backend Engineer (Python &amp; Kafka) - Remote Work](https://haszno.com/hu/allasok/kulso/780132) – Budapest · remote · **75**
 
 ## Balatonfüredi Tankerületi Központ (1)
 
@@ -870,7 +869,7 @@ Haszno Score: **76**/100
 
 Haszno Score: **78**/100
 
-- [Informatikai szolgáltatás fejlesztés vezető](https://haszno.com/hu/allasok/kulso/841280) – Budapest · **78** · 🆕
+- [Informatikai szolgáltatás fejlesztés vezető](https://haszno.com/hu/allasok/kulso/841280) – Budapest · **78**
 
 ## MAVIR ZRt. (2)
 
