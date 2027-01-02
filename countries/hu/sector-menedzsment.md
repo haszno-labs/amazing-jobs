@@ -1541,11 +1541,11 @@ Haszno Score: **69**/100
 
 ## NielsenIQ (3)
 
-Haszno Score: **86**/100
+Haszno Score: **84**/100
 
 - [Learning Consultant](https://haszno.com/hu/allasok/kulso/754789) – Budapest · remote · **77**
 - [Product Solutions Specialist](https://haszno.com/hu/allasok/kulso/599246) – Budapest · **88**
-- [Data Design Specialist](https://haszno.com/hu/allasok/kulso/599245) – Budapest · **92**
+- [Data Design Specialist](https://haszno.com/hu/allasok/kulso/599245) – Budapest · **88**
 
 ## Nof Nonprofit Kft. (1)
 

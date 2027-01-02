@@ -1,6 +1,6 @@
 # Indonesia – Indonézia
 
-21 open jobs · 13 companies · Haszno Score 74/100 · 🆕 4 new in 24 h
+19 open jobs · 12 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -23,16 +23,15 @@ Haszno Score: **68**/100
 
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/676907) – Jakarta, Indonesia · remote · **68**
 
-## Bjak (6)
+## Bjak (5)
 
-Haszno Score: **78**/100
+Haszno Score: **79**/100
 
 - [Product Manager - AI Finance](https://haszno.com/hu/allasok/kulso/822681) – Indonesia · **80** · 🆕
 - [Lead Software Engineer](https://haszno.com/hu/allasok/kulso/822635) – Indonesia · **80** · 🆕
 - [Product Manager - AI Investing](https://haszno.com/hu/allasok/kulso/822573) – Indonesia · **80** · 🆕
 - [Product Engineer - AI Finance](https://haszno.com/hu/allasok/kulso/822526) – Indonesia · **80** · 🆕
 - [Talent Acquisition Specialist](https://haszno.com/hu/allasok/kulso/631216) – Indonesia · **73**
-- [Talent Acquisition Executive](https://haszno.com/hu/allasok/kulso/626882) – Indonesia · **73**
 
 ## ClinicOS - Powered by NoscAi (1)
 
@@ -60,9 +59,9 @@ Haszno Score: **68**/100
 
 ## NOUS AI, Inc. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [Launch Lead, Indonesia\: AI oral exams or AI interviews (monthly pay)](https://haszno.com/hu/allasok/kulso/767392) – Indonesia · **83**
+- [Launch Lead, Indonesia\: AI oral exams or AI interviews (monthly pay)](https://haszno.com/hu/allasok/kulso/767392) – Indonesia · **78**
 
 ## Rebootmonkey (1)
 
@@ -76,12 +75,6 @@ Haszno Score: **63**/100
 
 - [Business Development Representative (Indonesia)](https://haszno.com/hu/allasok/kulso/680171) – Indonesia · **63**
 
-## Shippit (1)
-
-Haszno Score: **68**/100
-
-- [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/626990) – Indonesia · **68**
-
 ## Write Edge (2)
 
 Haszno Score: **75**/100
@@ -91,8 +84,8 @@ Haszno Score: **75**/100
 
 ## WRS Health (3)
 
-Haszno Score: **75**/100
+Haszno Score: **72**/100
 
 - [Security Engineer](https://haszno.com/hu/allasok/kulso/777955) – Indonesia · **75**
-- [Product Designer](https://haszno.com/hu/allasok/kulso/767341) – Indonesia · **75**
-- [Technical Project Manager](https://haszno.com/hu/allasok/kulso/767336) – Indonesia · **75**
+- [Product Designer](https://haszno.com/hu/allasok/kulso/767341) – Indonesia · **70**
+- [Technical Project Manager](https://haszno.com/hu/allasok/kulso/767336) – Indonesia · **70**

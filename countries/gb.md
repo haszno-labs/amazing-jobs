@@ -1,12 +1,12 @@
 # United Kingdom – Egyesült Királyság
 
-4,651 open jobs · 1,088 companies · Haszno Score 76/100 · 🆕 45 new in 24 h
+4,647 open jobs · 1,086 companies · Haszno Score 76/100 · 🆕 44 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **#–R** · [R–Z](gb-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (45)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (44)
 
 - [Senior Program Manager](https://haszno.com/hu/allasok/kulso/836273) – HSP Group – United Kingdom · **80** · 🆕
 - [Strategic Account Manager Buying Groups – Electrical Products](https://haszno.com/hu/allasok/kulso/836292) – Honeywell International Inc. – United Kingdom · **81** · 🆕
@@ -48,7 +48,7 @@
 - [Manager, Recruiting Operations](https://haszno.com/hu/allasok/kulso/822636) – Kong Inc. – United Kingdom · **75** · 🆕
 - [Product Engineer - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822647) – Bjak – United Kingdom · **80** · 🆕
 - [Communications &amp; PR Manager](https://haszno.com/hu/allasok/kulso/822663) – Corilus – United Kingdom · **70** · 🆕
-- … 5 more, marked 🆕 in the company list (all parts)
+- … 4 more, marked 🆕 in the company list (all parts)
 
 ## 1Password (1)
 
@@ -722,7 +722,7 @@ Haszno Score: **72**/100
 - [Senior Engineering Manager](https://haszno.com/hu/allasok/kulso/607765) – London · **76**
 - [Threat Intelligence Specialist](https://haszno.com/hu/allasok/kulso/607764) – London · **78**
 - [Class 1 ADR Driver - Cylinders](https://haszno.com/hu/allasok/kulso/607763) – Port Talbot · **80**
-- [Software Engineer](https://haszno.com/hu/allasok/kulso/549114) – Leominster · **71**
+- [Software Engineer](https://haszno.com/hu/allasok/kulso/549114) – Leominster · **68**
 
 ## Arco Recruitment Ltd (1)
 
@@ -1143,9 +1143,9 @@ Haszno Score: **71**/100
 
 - [Plant Maintenance Engineer](https://haszno.com/hu/allasok/kulso/613613) – Inverness · **71**
 
-## Bjak (10)
+## Bjak (9)
 
-Haszno Score: **79**/100
+Haszno Score: **80**/100
 
 - [Applied AI Engineer](https://haszno.com/hu/allasok/kulso/822690) – United Kingdom · **80** · 🆕
 - [Product Engineer - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822647) – United Kingdom · **80** · 🆕
@@ -1156,7 +1156,6 @@ Haszno Score: **79**/100
 - [Technical Product Lead - AI Neobank](https://haszno.com/hu/allasok/kulso/822564) – United Kingdom · **80** · 🆕
 - [Product Lead - AI Investing](https://haszno.com/hu/allasok/kulso/822556) – United Kingdom · **80** · 🆕
 - [Product Manager - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822541) – United Kingdom · **80** · 🆕
-- [Head of Compliance and Risk (UK)](https://haszno.com/hu/allasok/kulso/626843) – United Kingdom · **73**
 
 ## Blue Cross (1)
 
@@ -3450,7 +3449,7 @@ Haszno Score: **84**/100
 
 Haszno Score: **77**/100
 
-- [Backend Engineer (Go), Primitives\: Workflow Engine](https://haszno.com/hu/allasok/kulso/824053) – United Kingdom · remote · **80** · 🆕
+- [Backend Engineer (Go), Primitives\: Workflow Engine](https://haszno.com/hu/allasok/kulso/824053) – United Kingdom · remote · **80**
 - [Backend Engineer, Source Code\: Repository Services (Ruby)](https://haszno.com/hu/allasok/kulso/804028) – United Kingdom · remote · **80**
 - [Senior Assigned Support Engineer (EMEA)](https://haszno.com/hu/allasok/kulso/804026) – United Kingdom · remote · **78**
 - [Senior Backend Engineer, Core DevOps](https://haszno.com/hu/allasok/kulso/804025) – United Kingdom · remote · **80**
@@ -4303,13 +4302,12 @@ Haszno Score: **77**/100
 - [Chef Manager](https://haszno.com/hu/allasok/kulso/557815) – Walsall · **75**
 - [Chef Manager](https://haszno.com/hu/allasok/kulso/557809) – Launceston · **75**
 
-## Impact HR (3)
+## Impact HR (2)
 
 Haszno Score: **68**/100
 
 - [Payroll Consultant](https://haszno.com/hu/allasok/kulso/643363) – United Kingdom · **68**
 - [HR Advisor](https://haszno.com/hu/allasok/kulso/638102) – United Kingdom · **68**
-- [Payroll Specialist](https://haszno.com/hu/allasok/kulso/626932) – United Kingdom · **68**
 
 ## IMPRESSION RECRUITMENT LIMITED (1)
 
@@ -6515,12 +6513,6 @@ Haszno Score: **71**/100
 
 - [Medical Sales Representative](https://haszno.com/hu/allasok/kulso/619950) – Liverpool · remote · **71**
 
-## Pavebank (1)
-
-Haszno Score: **78**/100
-
-- [Senior Trader](https://haszno.com/hu/allasok/kulso/626846) – United Kingdom · **78**
-
 ## Pear recruitment (1)
 
 Haszno Score: **66**/100
@@ -7119,9 +7111,9 @@ Haszno Score: **74**/100
 
 ## Qoria (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Associate Education Monitoring Analyst - Shift 2-1030pm](https://haszno.com/hu/allasok/kulso/767361) – United Kingdom · **73**
+- [Associate Education Monitoring Analyst - Shift 2-1030pm](https://haszno.com/hu/allasok/kulso/767361) – United Kingdom · **68**
 
 ## Quadmark (1)
 
@@ -7465,9 +7457,9 @@ Haszno Score: **71**/100
 
 ## Reddit (1)
 
-Haszno Score: **82**/100
+Haszno Score: **80**/100
 
-- [Manager, EMEA Community (Contract)](https://haszno.com/hu/allasok/kulso/688515) – United Kingdom · remote · **82**
+- [Manager, EMEA Community (Contract)](https://haszno.com/hu/allasok/kulso/688515) – United Kingdom · remote · **80**
 
 ## RedTech Recruitment (1)
 

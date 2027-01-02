@@ -367,15 +367,14 @@ Haszno Score: **65**/100
 
 - [Senior Product Manager](https://haszno.com/hu/allasok/kulso/629795) – Hungary · **65**
 
-## CapsLock (5)
+## CapsLock (4)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
 - [Creative Design Team Lead (AI &amp; Performance Marketing)](https://haszno.com/hu/allasok/kulso/677175) – Hungary · remote · **79**
 - [Finance Director](https://haszno.com/hu/allasok/kulso/650375) – Hungary · remote · **83**
 - [Director of Finance (Investment Office)](https://haszno.com/hu/allasok/kulso/473163) – Hungary · remote · **78**
 - [Creative Team Lead (AI &amp; Performance Marketing)](https://haszno.com/hu/allasok/kulso/419608) – Hungary · remote · **76**
-- [IT Systems Engineer](https://haszno.com/hu/allasok/kulso/102721) – Hungary · remote · **69**
 
 ## Carbide Tools Kft. (1)
 

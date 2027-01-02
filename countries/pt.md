@@ -1,6 +1,6 @@
 # Portugal – Portugália
 
-79 open jobs · 48 companies · Haszno Score 73/100 · 🆕 14 new in 24 h
+77 open jobs · 47 companies · Haszno Score 73/100 · 🆕 14 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -179,12 +179,11 @@ Haszno Score: **69**/100
 
 - [Ai Engineer (Genai)](https://haszno.com/hu/allasok/kulso/807935) – Lisbon, Portugal · **69**
 
-## Gopuff (2)
+## Gopuff (1)
 
 Haszno Score: **69**/100
 
 - [Administrative &amp; Support Agent](https://haszno.com/hu/allasok/kulso/661245) – Portugal · remote · **69**
-- [Administrative &amp; Support Agent](https://haszno.com/hu/allasok/kulso/626935) – Portugal · **68**
 
 ## Grupo Data (1)
 
@@ -313,12 +312,6 @@ Haszno Score: **69**/100
 - [TAP - Técnico de Manutenção de Aeronaves - Faro](https://haszno.com/hu/allasok/kulso/608856) – Portugalia · **74**
 - [TAP - Técnico de Manutenção Simuladores - LISBOA](https://haszno.com/hu/allasok/kulso/557330) – Portugalia · **71**
 - [TAP - Técnico de Manutenção Simuladores - TIRES](https://haszno.com/hu/allasok/kulso/557325) – Portugalia · **69**
-
-## Tether Operations Limited (1)
-
-Haszno Score: **81**/100
-
-- [Expansion Strategy Manager (100% REMOTE)](https://haszno.com/hu/allasok/kulso/626918) – Portugal · **81**
 
 ## Teya (1)
 

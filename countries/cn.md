@@ -1,6 +1,6 @@
 # China – Kína
 
-110 open jobs · 58 companies · Haszno Score 72/100 · 🆕 17 new in 24 h
+107 open jobs · 56 companies · Haszno Score 72/100 · 🆕 17 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -39,11 +39,11 @@ Haszno Score: **74**/100
 
 ## AbbVie (5)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [District Manager](https://haszno.com/hu/allasok/kulso/836313) – China · **77** · 🆕
 - [Sr. KA Manager](https://haszno.com/hu/allasok/kulso/798402) – China · **77**
-- [Territory Supervisor](https://haszno.com/hu/allasok/kulso/767431) – China · **77**
+- [Territory Supervisor](https://haszno.com/hu/allasok/kulso/767431) – China · **72**
 - [Regional Manager](https://haszno.com/hu/allasok/kulso/747608) – China · **72**
 - [Regional Sales Manager](https://haszno.com/hu/allasok/kulso/638059) – China · **70**
 
@@ -173,12 +173,6 @@ Haszno Score: **76**/100
 
 - [Technical Consultant, Retail Planning](https://haszno.com/hu/allasok/kulso/680043) – China · **76**
 
-## Chainlink Labs (1)
-
-Haszno Score: **70**/100
-
-- [Sales Executive, APAC - Banking &amp; Capital Markets](https://haszno.com/hu/allasok/kulso/626841) – China · **70**
-
 ## ChinaNetCenter - The leading CDN &amp; IDC provider in China (2)
 
 Haszno Score: **54**/100
@@ -205,14 +199,13 @@ Haszno Score: **72**/100
 - [AI Agent 开发工程师](https://haszno.com/hu/allasok/kulso/782616) – Shanghai, China · **72**
 - [AI Agent 开发工程师](https://haszno.com/hu/allasok/kulso/775026) – Suzhou, Jiangsu, China · **72**
 
-## Danaher (4)
+## Danaher (3)
 
-Haszno Score: **75**/100
+Haszno Score: **76**/100
 
 - [Sr Product Specialist](https://haszno.com/hu/allasok/kulso/788438) – China · **80**
 - [Application Scientist](https://haszno.com/hu/allasok/kulso/738379) – China · **75**
 - [Advanced Application Expert](https://haszno.com/hu/allasok/kulso/638086) – China · **73**
-- [Account Manager](https://haszno.com/hu/allasok/kulso/626971) – China · **73**
 
 ## Databricks (1)
 
@@ -267,9 +260,9 @@ Haszno Score: **65**/100
 
 ## Global LT (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Online Portuguese-speaking Mandarin teacher](https://haszno.com/hu/allasok/kulso/767428) – China · **70**
+- [Online Portuguese-speaking Mandarin teacher](https://haszno.com/hu/allasok/kulso/767428) – China · **65**
 
 ## Grifols (1)
 
@@ -350,12 +343,6 @@ Haszno Score: **72**/100
 Haszno Score: **70**/100
 
 - [Content Manager](https://haszno.com/hu/allasok/kulso/831833) – China · **70** · 🆕
-
-## Watts Water Technologies (1)
-
-Haszno Score: **65**/100
-
-- [After-Sales Service Engineer](https://haszno.com/hu/allasok/kulso/626948) – China · **65**
 
 ## Welo Global (1)
 

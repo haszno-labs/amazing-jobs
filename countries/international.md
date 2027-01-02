@@ -1,6 +1,6 @@
 # International, several countries or worldwide – Nemzetközi, több országban vagy világszerte
 
-4,968 open jobs · 1,585 companies · Haszno Score 73/100 · 🆕 30 new in 24 h
+4,964 open jobs · 1,584 companies · Haszno Score 73/100 · 🆕 30 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -918,9 +918,9 @@ Haszno Score: **72**/100
 
 ## AssessFirst (4)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
-- [GTM Engineer](https://haszno.com/hu/allasok/kulso/519071) – remote · **75**
+- [GTM Engineer](https://haszno.com/hu/allasok/kulso/519071) – remote · **72**
 - [Legal Counsel](https://haszno.com/hu/allasok/kulso/433333) – remote · **72**
 - [Customer Success Manager](https://haszno.com/hu/allasok/kulso/293838) – remote · **72**
 - [Event Manager](https://haszno.com/hu/allasok/kulso/1643) – remote · **68**
@@ -2138,7 +2138,7 @@ Haszno Score: **74**/100
 - [Head of Compliance](https://haszno.com/hu/allasok/kulso/749728) – remote · **80**
 - [Senior User Acquisition Manager](https://haszno.com/hu/allasok/kulso/687096) – remote · **82**
 - [Founding Harness Engineer](https://haszno.com/hu/allasok/kulso/687095) – remote · **80**
-- [Founding Head of Product](https://haszno.com/hu/allasok/kulso/685834) – remote · **80**
+- [Founding Head of Product](https://haszno.com/hu/allasok/kulso/685834) – remote · **78**
 - [Senior Revenue Accountant](https://haszno.com/hu/allasok/kulso/685833) – remote · **75**
 - [Junior Finance Manager](https://haszno.com/hu/allasok/kulso/635817) – remote · **76**
 - [Senior Mobile Engineer](https://haszno.com/hu/allasok/kulso/595872) – remote · **76**
@@ -2787,9 +2787,9 @@ Haszno Score: **80**/100
 
 ## Dataiku (1)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [Sr Data Platform Engineer](https://haszno.com/hu/allasok/kulso/688512) – France, Spain, United Kingdom · remote · **74**
+- [Sr Data Platform Engineer](https://haszno.com/hu/allasok/kulso/688512) – France, Spain, United Kingdom · remote · **72**
 
 ## Dataroid (1)
 
@@ -5506,7 +5506,7 @@ Haszno Score: **67**/100
 Haszno Score: **75**/100
 
 - [Stay in Touch for Future Opportunities](https://haszno.com/hu/allasok/kulso/685835) – remote · **73**
-- [Sales Development Representative (SDR) — Agent Network (Outbound)](https://haszno.com/hu/allasok/kulso/519879) – remote · **81**
+- [Sales Development Representative (SDR) — Agent Network (Outbound)](https://haszno.com/hu/allasok/kulso/519879) – remote · **78**
 - [Customer Success Manager — Agent Partners](https://haszno.com/hu/allasok/kulso/519878) – remote · **81**
 - [Sales Closer](https://haszno.com/hu/allasok/kulso/403582) – remote · **78**
 - [Partnerships Manager – Affiliates &amp; Creators](https://haszno.com/hu/allasok/kulso/399286) – remote · **78**

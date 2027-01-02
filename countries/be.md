@@ -1,10 +1,10 @@
 # Belgium
 
-241 open jobs · 39 companies · Haszno Score 73/100 · 🆕 9 new in 24 h
+241 open jobs · 39 companies · Haszno Score 73/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
 - [VAS Business Process Senior Manager](https://haszno.com/hu/allasok/kulso/826993) – Janssen Pharmaceutica – Belgia · **78** · 🆕
 - [Summer Intern - Statistics &amp; Decision Sciences](https://haszno.com/hu/allasok/kulso/826994) – Janssen Pharmaceutica – Belgia · remote · **76** · 🆕
@@ -13,14 +13,12 @@
 - [Senior Director, Global Development Business Platforms](https://haszno.com/hu/allasok/kulso/826999) – Janssen Pharmaceutica – Belgia · **78** · 🆕
 - [IT Lead - Product Analyst - Legal](https://haszno.com/hu/allasok/kulso/827001) – Janssen Pharmaceutica – Belgia · **78** · 🆕
 - [EMEA IBP RD&amp;S Lead](https://haszno.com/hu/allasok/kulso/827003) – Janssen Pharmaceutica – Belgia · **78** · 🆕
-- [Commercial Management Traineeship Graduate Programme (CMT)…](https://haszno.com/hu/allasok/kulso/820602) – AB InBev – Belgia · **86** · 🆕
-- [Assistant Lab operator](https://haszno.com/hu/allasok/kulso/820642) – Syensqo – Belgia · **78** · 🆕
 
 ## AB InBev (13)
 
 Haszno Score: **80**/100
 
-- [Commercial Management Traineeship Graduate Programme (CMT)…](https://haszno.com/hu/allasok/kulso/820602) – Belgia · **86** · 🆕
+- [Commercial Management Traineeship Graduate Programme (CMT)…](https://haszno.com/hu/allasok/kulso/820602) – Belgia · **86**
 - [Heftruckchauffeur-2](https://haszno.com/hu/allasok/kulso/772341) – Belgia · **82**
 - [Global Specialist, Warehouse Management Systems](https://haszno.com/hu/allasok/kulso/683096) – Belgia · **86**
 - [Packaging Scheduler](https://haszno.com/hu/allasok/kulso/620185) – Belgia · **81**
@@ -298,8 +296,8 @@ Haszno Score: **70**/100
 
 Haszno Score: **72**/100
 
-- [Data Engineer Senior (H/F)](https://haszno.com/hu/allasok/kulso/686455) – Belgia · remote · **76**
-- [Data Scientist Senior (H/F)](https://haszno.com/hu/allasok/kulso/686450) – Belgia · remote · **74**
+- [Data Engineer Senior (H/F)](https://haszno.com/hu/allasok/kulso/686455) – Belgia · remote · **74**
+- [Data Scientist Senior (H/F)](https://haszno.com/hu/allasok/kulso/686450) – Belgia · remote · **72**
 - [Chef de projet informatique (H/F)](https://haszno.com/hu/allasok/kulso/683094) – Belgia · remote · **72**
 - [Medior MLOps Engineer (m/v/x)](https://haszno.com/hu/allasok/kulso/617043) – Belgia · **71**
 - [Junior MLOps Engineer (m/v/x)](https://haszno.com/hu/allasok/kulso/617040) – Belgia · remote · **69**
@@ -365,7 +363,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **76**/100
 
-- [Assistant Lab operator](https://haszno.com/hu/allasok/kulso/820642) – Belgia · **78** · 🆕
+- [Assistant Lab operator](https://haszno.com/hu/allasok/kulso/820642) – Belgia · **78**
 - [AUA - Maintenance technician](https://haszno.com/hu/allasok/kulso/784954) – Belgia · **80**
 - [Change Management Commercial Excellence - Business Analyst…](https://haszno.com/hu/allasok/kulso/618090) – Belgia · **73**
 - [6 month-internship in Virtual Engineering](https://haszno.com/hu/allasok/kulso/610972) – Belgia · **76**

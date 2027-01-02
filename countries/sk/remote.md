@@ -1,6 +1,6 @@
 # Remote work open from here – Innen is végezhető távmunka · Slovakia – Szlovákia
 
-3,243 open jobs · 1,230 companies · Haszno Score 73/100 · 🆕 13 new in 24 h
+3,239 open jobs · 1,229 companies · Haszno Score 73/100 · 🆕 13 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
@@ -695,9 +695,9 @@ Haszno Score: **72**/100
 
 ## AssessFirst (4)
 
-Haszno Score: **72**/100
+Haszno Score: **71**/100
 
-- [GTM Engineer](https://haszno.com/hu/allasok/kulso/519071) – remote · **75**
+- [GTM Engineer](https://haszno.com/hu/allasok/kulso/519071) – remote · **72**
 - [Legal Counsel](https://haszno.com/hu/allasok/kulso/433333) – remote · **72**
 - [Customer Success Manager](https://haszno.com/hu/allasok/kulso/293838) – remote · **72**
 - [Event Manager](https://haszno.com/hu/allasok/kulso/1643) – remote · **68**
@@ -5596,7 +5596,7 @@ Haszno Score: **78**/100
 - [Senior Account Executive Public Sector (m/w/d)](https://haszno.com/hu/allasok/kulso/150617) – remote · **72**
 - [Senior Sales Engineer (m/w/d)](https://haszno.com/hu/allasok/kulso/1632) – remote · **72**
 
-## Nebius (79)
+## Nebius (78)
 
 Haszno Score: **79**/100
 
@@ -5670,7 +5670,6 @@ Haszno Score: **79**/100
 - [AI Science Writer, Nebius Academy (Contract)](https://haszno.com/hu/allasok/kulso/243334) – remote · **72**
 - [Technical Program Manager, Data Centers](https://haszno.com/hu/allasok/kulso/228310) – remote · **76**
 - [Security Analyst (compliance and controls)](https://haszno.com/hu/allasok/kulso/214243) – remote · **76**
-- [Director, Power Procurement](https://haszno.com/hu/allasok/kulso/188952) – remote · **67**
 - [Senior Machine Learning Engineer, LLM Inference Optimization](https://haszno.com/hu/allasok/kulso/185245) – remote · **74**
 - [Technical Product Manager - AI Compute Platform](https://haszno.com/hu/allasok/kulso/67237) – remote · **74**
 - [Offensive Security Engineer](https://haszno.com/hu/allasok/kulso/65339) – remote · **72**
@@ -6662,11 +6661,11 @@ Haszno Score: **76**/100
 
 ## Qivalis B.V. (3)
 
-Haszno Score: **71**/100
+Haszno Score: **70**/100
 
 - [Senior IT Support Engineer (m/f/d)](https://haszno.com/hu/allasok/kulso/264907) – remote · **71**
 - [Senior InfoSec Engineer - Detection &amp; Response (m/f/d)](https://haszno.com/hu/allasok/kulso/264900) – remote · **71**
-- [Senior InfoSec Engineer - Identity &amp; Assurance (m/f/d)](https://haszno.com/hu/allasok/kulso/264420) – remote · **71**
+- [Senior InfoSec Engineer - Identity &amp; Assurance (m/f/d)](https://haszno.com/hu/allasok/kulso/264420) – remote · **67**
 
 ## Qualifyze (1)
 
@@ -6759,12 +6758,11 @@ Haszno Score: **67**/100
 
 - [Senior Growth Analyst - Calendars](https://haszno.com/hu/allasok/kulso/81635) – remote · **67**
 
-## RealAdvisor S.A. (3)
+## RealAdvisor S.A. (2)
 
-Haszno Score: **74**/100
+Haszno Score: **75**/100
 
 - [AI-Native Social Media Producer - English C2 + Spanish and/or French](https://haszno.com/hu/allasok/kulso/406635) – remote · **78**
-- [Sales Setter B2B - Real Estate \| Freelance \| Comisión \| Remoto](https://haszno.com/hu/allasok/kulso/352285) – remote · **71**
 - [Setter Commerciale B2B - Real Estate - da REMOTO - Freelance](https://haszno.com/hu/allasok/kulso/170536) – remote · **72**
 
 ## Reborrn (1)
@@ -7271,12 +7269,11 @@ Haszno Score: **59**/100
 
 - [COPYWRITER \| COPY, FUNNELS &amp; AUTOMATIONS](https://haszno.com/hu/allasok/kulso/824911) – remote · **59**
 
-## Semble (2)
+## Semble (1)
 
-Haszno Score: **66**/100
+Haszno Score: **67**/100
 
 - [Junior Technical Solutions Engineer (Remote from EU)](https://haszno.com/hu/allasok/kulso/184812) – remote · **67**
-- [Technical Solutions Engineer - OutSystems (Remote from EU)](https://haszno.com/hu/allasok/kulso/183575) – remote · **65**
 
 ## Semgrep (1)
 
@@ -8884,9 +8881,9 @@ Haszno Score: **84**/100
 
 ## vidIQ (1)
 
-Haszno Score: **76**/100
+Haszno Score: **73**/100
 
-- [Security Engineer](https://haszno.com/hu/allasok/kulso/519707) – remote · **76**
+- [Security Engineer](https://haszno.com/hu/allasok/kulso/519707) – remote · **73**
 
 ## Vimachem (2)
 
@@ -8923,3 +8920,11 @@ Haszno Score: **72**/100
 
 - [Senior Product Manager, New Services](https://haszno.com/hu/allasok/kulso/419887) – remote · **73**
 - [Procurement Lead](https://haszno.com/hu/allasok/kulso/305330) – remote · **71**
+
+## VMRay (3)
+
+Haszno Score: **73**/100
+
+- [Analysis Engine Engineer (M/F/D)](https://haszno.com/hu/allasok/kulso/372649) – remote · **73**
+- [Channel &amp; Field Marketing Manager - MEA &amp; Southern Europe (M/F/D) - Remote](https://haszno.com/hu/allasok/kulso/327553) – remote · **73**
+- [Global Head of Channel (M/F/D)](https://haszno.com/hu/allasok/kulso/313984) – remote · **73**

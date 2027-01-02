@@ -1844,7 +1844,7 @@
 - [Vasútforgalmi munkatárs](https://haszno.com/hu/allasok/kulso/832584) – Szabadteri Neprajzi Muzeum – Szentendre · **73** · 🆕
 - [Vasúti járművezető (Skanzenvasút)](https://haszno.com/hu/allasok/kulso/832586) – Szabadteri Neprajzi Muzeum – Szentendre · **73** · 🆕
 - [Vasúti járműszerelő](https://haszno.com/hu/allasok/kulso/832589) – Szabadteri Neprajzi Muzeum – Szentendre · **73** · 🆕
-- [Aftersales Finance Analyst](https://haszno.com/hu/allasok/kulso/820440) – Ford Magyarország – Szentendre · **84** · 🆕
+- [Aftersales Finance Analyst](https://haszno.com/hu/allasok/kulso/820440) – Ford Magyarország – Szentendre · **84**
 - [HR generalista](https://haszno.com/hu/allasok/kulso/813729) – Abz Innovation Kft. – Szentendre · **78**
 - [Éttermi munkatárs - Szentendre](https://haszno.com/hu/allasok/kulso/803303) – Kfc – Szentendre · **77**
 - [Owner Information Coordinator](https://haszno.com/hu/allasok/kulso/740334) – Ford Magyarország – Szentendre · **82**

@@ -1,10 +1,10 @@
 # Budapest · Hungary – Magyarország
 
-1,664 open jobs · 691 companies · Haszno Score 77/100 · 🆕 32 new in 24 h
+1,664 open jobs · 691 companies · Haszno Score 77/100 · 🆕 30 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (32)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (30)
 
 - [Accounts Receivable Specialist, French-speaking](https://haszno.com/hu/allasok/kulso/829933) – Chart Industries, Inc. – Budapest · **88** · 🆕
 - [Solution Architect](https://haszno.com/hu/allasok/kulso/829788) – MOL Group – Budapest · **82** · 🆕
@@ -36,8 +36,6 @@
 - [Barista diákmunka a Starbucks-ban - Fashion street](https://haszno.com/hu/allasok/kulso/823283) – Mads Marton Aron Iskolaszövetkezet – Budapest · **85** · 🆕
 - [Wolt futár diákmunka - Gödöllőn, suli mellett](https://haszno.com/hu/allasok/kulso/823284) – Mads Marton Aron Iskolaszövetkezet – Budapest · **85** · 🆕
 - [Kávé, szép kilátás, laza hangulat - barista diákmunka a Promenade Starbucks-ban](https://haszno.com/hu/allasok/kulso/823285) – Mads Marton Aron Iskolaszövetkezet – Budapest · **85** · 🆕
-- [Foglalkozás-egészségügyi szakorvos](https://haszno.com/hu/allasok/kulso/820438) – Bosch Hungary – Budapest · **80** · 🆕
-- [Foglalkozás-egészségügyi szakápoló ( 2 év határozott idős kismama pótlás)](https://haszno.com/hu/allasok/kulso/820437) – wherewework Jobs – Budapest · **84** · 🆕
 
 ## 4flow (1)
 
@@ -569,7 +567,7 @@ Haszno Score: **90**/100
 Haszno Score: **79**/100
 
 - [AI Engineer – Agentic AI](https://haszno.com/hu/allasok/kulso/827067) – Budapest · **76** · 🆕
-- [Foglalkozás-egészségügyi szakorvos](https://haszno.com/hu/allasok/kulso/820438) – Budapest · **80** · 🆕
+- [Foglalkozás-egészségügyi szakorvos](https://haszno.com/hu/allasok/kulso/820438) – Budapest · **80**
 - [Osztályos asszisztens gyakornok](https://haszno.com/hu/allasok/kulso/814937) – Budapest · **80**
 
 ## Boston Consulting Group (BCG) (2)
@@ -3458,11 +3456,11 @@ Haszno Score: **78**/100
 
 ## NielsenIQ (3)
 
-Haszno Score: **86**/100
+Haszno Score: **84**/100
 
 - [Learning Consultant](https://haszno.com/hu/allasok/kulso/754789) – Budapest · remote · **77**
 - [Product Solutions Specialist](https://haszno.com/hu/allasok/kulso/599246) – Budapest · **88**
-- [Data Design Specialist](https://haszno.com/hu/allasok/kulso/599245) – Budapest · **92**
+- [Data Design Specialist](https://haszno.com/hu/allasok/kulso/599245) – Budapest · **88**
 
 ## Nke Campus Xxi Nonprofit Kft. (1)
 
@@ -5024,7 +5022,7 @@ Haszno Score: **81**/100
 
 - [Foglalkozás-egészségügyi szakorvos](https://haszno.com/hu/allasok/kulso/829258) – Budapest · **84**
 - [MES Application Engineer (Manufacturing &amp; Traceability Systems)](https://haszno.com/hu/allasok/kulso/829257) – Budapest · remote · **84**
-- [Foglalkozás-egészségügyi szakápoló ( 2 év határozott idős kismama pótlás)](https://haszno.com/hu/allasok/kulso/820437) – Budapest · **84** · 🆕
+- [Foglalkozás-egészségügyi szakápoló ( 2 év határozott idős kismama pótlás)](https://haszno.com/hu/allasok/kulso/820437) – Budapest · **84**
 - [Global Pricing Standardization](https://haszno.com/hu/allasok/kulso/816673) – Budapest · remote · **84**
 - [Demand planning intern](https://haszno.com/hu/allasok/kulso/661744) – Budapest · remote · **77**
 - [Erste World tanácsadó - Budapest (HillSide irodaház)](https://haszno.com/hu/allasok/kulso/654116) – Budapest · **75**

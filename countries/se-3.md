@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-9,732 open jobs · 2,376 companies · Haszno Score 76/100 · 🆕 79 new in 24 h
+9,731 open jobs · 2,376 companies · Haszno Score 76/100 · 🆕 72 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -932,7 +932,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **73**/100
 
-- [Leg. hälso- och sjukvårdskurator till Verksamhetsenhet kirurgi i Malmö](https://haszno.com/hu/allasok/kulso/820577) – Malmö · **76** · 🆕
+- [Leg. hälso- och sjukvårdskurator till Verksamhetsenhet kirurgi i Malmö](https://haszno.com/hu/allasok/kulso/820577) – Malmö · **76**
 - [Biomedicinska analytiker till Laboratoriemedicin bas i Kristianstad](https://haszno.com/hu/allasok/kulso/792764) – Kristianstad · **76**
 - [Sjuksköterskor till Neurologiavdelning i Lund](https://haszno.com/hu/allasok/kulso/791407) – Lund · **76**
 - [Taktisk tillgångsförvaltare för nya Öresundståg till Skånetrafiken](https://haszno.com/hu/allasok/kulso/791393) – Hässleholm · **76**
@@ -4122,8 +4122,8 @@ Haszno Score: **72**/100
 
 Haszno Score: **72**/100
 
-- [Timvikarier sökes till Svalövs kommun 2027](https://haszno.com/hu/allasok/kulso/820575) – Svalöv · **72** · 🆕
-- [Sommarjobb 2027 – Vård och omsorg samt Funktionsstöd](https://haszno.com/hu/allasok/kulso/820574) – Svalöv · **72** · 🆕
+- [Timvikarier sökes till Svalövs kommun 2027](https://haszno.com/hu/allasok/kulso/820575) – Svalöv · **72**
+- [Sommarjobb 2027 – Vård och omsorg samt Funktionsstöd](https://haszno.com/hu/allasok/kulso/820574) – Svalöv · **72**
 
 ## Svea Bank AB (1)
 
@@ -4960,7 +4960,7 @@ Haszno Score: **79**/100
 
 Haszno Score: **78**/100
 
-- [Farmaceut till DOZ Apotek Falun Britsarvet](https://haszno.com/hu/allasok/kulso/820578) – Falun · **84** · 🆕
+- [Farmaceut till DOZ Apotek Falun Britsarvet](https://haszno.com/hu/allasok/kulso/820578) – Falun · **84**
 - [Teknikintresserad besiktningsingenjör - Göteborg](https://haszno.com/hu/allasok/kulso/810944) – Göteborg · **84**
 - [Psykolog med psykologiskt ledningsansvar (PLA) till INM Lund](https://haszno.com/hu/allasok/kulso/650943) – Lund · **77**
 - [Psykolog till Modigo klinisk kvalitet och moderna arbetssätt](https://haszno.com/hu/allasok/kulso/650942) – Göteborg · **77**

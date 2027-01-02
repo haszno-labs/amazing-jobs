@@ -1,6 +1,6 @@
 # Serbia – Szerbia
 
-1,591 open jobs · 951 companies · Haszno Score 61/100
+1,590 open jobs · 951 companies · Haszno Score 61/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -5490,12 +5490,11 @@ Haszno Score: **56**/100
 
 - [Bravar - zavarivač](https://haszno.com/hu/allasok/kulso/544778) – Alibunar · **56**
 
-## Syneos Health India Private Limited (2)
+## Syneos Health India Private Limited (1)
 
 Haszno Score: **81**/100
 
 - [Patient Reimbursement Coordinator - Serbia](https://haszno.com/hu/allasok/kulso/662069) – Serbia · **81**
-- [Clinical Trial Manager II or Senior - Regional or Global - Serbia](https://haszno.com/hu/allasok/kulso/626915) – Serbia · **81**
 
 ## Syntegra Pro d.o.o. (1)
 

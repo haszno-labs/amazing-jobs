@@ -1,10 +1,10 @@
 # Romania – Románia
 
-1,804 open jobs · 523 companies · Haszno Score 73/100 · 🆕 17 new in 24 h
+1,804 open jobs · 523 companies · Haszno Score 73/100 · 🆕 16 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (17)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
 
 - [Sales Development Representative, Channel](https://haszno.com/hu/allasok/kulso/835488) – Veeam – București · **78** · 🆕
 - [Team Leader, Sales Development, UK&amp;I](https://haszno.com/hu/allasok/kulso/835489) – Veeam – București · **80** · 🆕
@@ -22,7 +22,6 @@
 - [Stivuitorist senior](https://haszno.com/hu/allasok/kulso/835501) – DRÄXLMAIER Group – Satu Mare (Satu Mare) · **76** · 🆕
 - [Senior Endpoint Management Engineer](https://haszno.com/hu/allasok/kulso/831867) – SAP Fioneer – Romania · **75** · 🆕
 - [Asistent/a medicina veterinara](https://haszno.com/hu/allasok/kulso/826981) – SACHE VET S.R.L. – Tărtășești · **67** · 🆕
-- [Lekarz/Lekarka Radiolog (Teleradiologia) - Opisy TK/MR](https://haszno.com/hu/allasok/kulso/820591) – Lux Med – Romania · remote · **76** · 🆕
 
 ## 2D BARCODE SOLUTIONS SRL (1)
 
@@ -862,9 +861,9 @@ Haszno Score: **66**/100
 
 ## Codekeeper (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Software Verification Engineer](https://haszno.com/hu/allasok/kulso/767439) – Romania · **75**
+- [Software Verification Engineer](https://haszno.com/hu/allasok/kulso/767439) – Romania · **70**
 
 ## Cognizant (2)
 
@@ -2477,7 +2476,7 @@ Haszno Score: **81**/100
 
 Haszno Score: **75**/100
 
-- [Lekarz/Lekarka Radiolog (Teleradiologia) - Opisy TK/MR](https://haszno.com/hu/allasok/kulso/820591) – Romania · remote · **76** · 🆕
+- [Lekarz/Lekarka Radiolog (Teleradiologia) - Opisy TK/MR](https://haszno.com/hu/allasok/kulso/820591) – Romania · remote · **76**
 - [Telemedycyna Lekarz / Lekarka medycyna rodzinna/choroby…](https://haszno.com/hu/allasok/kulso/783397) – Romania · remote · **74**
 
 ## LYONSHIELD S.R.L. (1)

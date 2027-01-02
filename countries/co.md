@@ -52,9 +52,9 @@ Haszno Score: **74**/100
 
 ## Codekeeper (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Customer Success Specialist (LegalTech)](https://haszno.com/hu/allasok/kulso/767440) – Colombia · **75**
+- [Customer Success Specialist (LegalTech)](https://haszno.com/hu/allasok/kulso/767440) – Colombia · **70**
 
 ## Conduent (1)
 

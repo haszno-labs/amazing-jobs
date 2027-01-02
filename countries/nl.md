@@ -1,10 +1,10 @@
 # Netherlands – Hollandia
 
-182 open jobs · 68 companies · Haszno Score 73/100 · 🆕 7 new in 24 h
+181 open jobs · 67 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [Technical Product Lead - AI Finance](https://haszno.com/hu/allasok/kulso/822536) – Bjak – Netherlands · **80** · 🆕
 - [Product Engineer - AI Finance](https://haszno.com/hu/allasok/kulso/822612) – Bjak – Netherlands · **80** · 🆕
@@ -12,7 +12,6 @@
 - [Product Lead - AI Finance](https://haszno.com/hu/allasok/kulso/822684) – Bjak – Netherlands · **80** · 🆕
 - [Product Engineer - AI Investing](https://haszno.com/hu/allasok/kulso/822707) – Bjak – Netherlands · **80** · 🆕
 - [Product Engineer - AI Neobank](https://haszno.com/hu/allasok/kulso/822708) – Bjak – Netherlands · **80** · 🆕
-- [Outbound Account Development Representative - BeNeLux](https://haszno.com/hu/allasok/kulso/824054) – Samsara – Netherlands · remote · **80** · 🆕
 
 ## ABN AMRO Bank N.V. (1)
 
@@ -53,12 +52,6 @@ Haszno Score: **76**/100
 Haszno Score: **73**/100
 
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/817385) – Amersfoort, Utrecht, Netherlands · **73**
-
-## Arkipel (1)
-
-Haszno Score: **65**/100
-
-- [Platform Lead at Arkipel](https://haszno.com/hu/allasok/kulso/626907) – Netherlands · **65**
 
 ## ATENA (2)
 
@@ -434,7 +427,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **79**/100
 
-- [Outbound Account Development Representative - BeNeLux](https://haszno.com/hu/allasok/kulso/824054) – Netherlands · remote · **80** · 🆕
+- [Outbound Account Development Representative - BeNeLux](https://haszno.com/hu/allasok/kulso/824054) – Netherlands · remote · **80**
 - [Mid Market Account Executive - Benelux](https://haszno.com/hu/allasok/kulso/696082) – Netherlands · remote · **78**
 
 ## Sopra Steria (2)

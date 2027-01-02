@@ -1,6 +1,6 @@
 # United Arab Emirates – Egyesült Arab Emírségek
 
-36 open jobs · 32 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
+35 open jobs · 31 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -194,12 +194,6 @@ Haszno Score: **70**/100
 Haszno Score: **71**/100
 
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/655430) – Dubai, United Arab Emirates · **71**
-
-## Tufin (1)
-
-Haszno Score: **68**/100
-
-- [Inside Channel Account Manager - UAE](https://haszno.com/hu/allasok/kulso/626883) – United Arab Emirates · **68**
 
 ## Zscaler (1)
 

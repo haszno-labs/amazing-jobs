@@ -1,6 +1,6 @@
 # India
 
-346 open jobs · 233 companies · Haszno Score 72/100 · 🆕 28 new in 24 h
+342 open jobs · 230 companies · Haszno Score 72/100 · 🆕 28 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -173,10 +173,10 @@ Haszno Score: **80**/100
 
 ## Bayer (2)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
 - [Medical Science Liaison](https://haszno.com/hu/allasok/kulso/777862) – India · **75**
-- [Area Business Lead CKM](https://haszno.com/hu/allasok/kulso/767461) – India · **75**
+- [Area Business Lead CKM](https://haszno.com/hu/allasok/kulso/767461) – India · **70**
 
 ## Berlitz (1)
 
@@ -242,9 +242,9 @@ Haszno Score: **80**/100
 
 ## Capgemini Technology Services (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [FBS SAP PaPM Developer](https://haszno.com/hu/allasok/kulso/767340) – India · **73**
+- [FBS SAP PaPM Developer](https://haszno.com/hu/allasok/kulso/767340) – India · **68**
 
 ## Chainguard (1)
 
@@ -394,12 +394,11 @@ Haszno Score: **63**/100
 
 - [Senior Statistical Programmer FSP](https://haszno.com/hu/allasok/kulso/684432) – India · **63**
 
-## Danaher (2)
+## Danaher (1)
 
 Haszno Score: **73**/100
 
 - [Compliance Auditing &amp; Monitoring Analyst](https://haszno.com/hu/allasok/kulso/657548) – India · **73**
-- [Strategic Account Manager, India, Ahmedabad/Mumbai](https://haszno.com/hu/allasok/kulso/626930) – India · **73**
 
 ## Databricks (1)
 
@@ -621,9 +620,9 @@ Haszno Score: **74**/100
 
 ## Give (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Creative Intern](https://haszno.com/hu/allasok/kulso/533834) – India · **70**
+- [Creative Intern](https://haszno.com/hu/allasok/kulso/533834) – India · **65**
 
 ## Globex Digital (3)
 
@@ -901,9 +900,9 @@ Haszno Score: **73**/100
 
 ## MKS Instruments (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Global HS Classification Specialist](https://haszno.com/hu/allasok/kulso/767456) – India · **75**
+- [Global HS Classification Specialist](https://haszno.com/hu/allasok/kulso/767456) – India · **70**
 
 ## MKS PAMP GROUP (1)
 
@@ -924,12 +923,6 @@ Haszno Score: **73**/100
 - [Product Manager, Performance Management](https://haszno.com/hu/allasok/kulso/783829) – India · **77**
 - [Project Intern, MDS](https://haszno.com/hu/allasok/kulso/757703) – India · **72**
 - [Platform Engineer, MDS SAP Security](https://haszno.com/hu/allasok/kulso/666494) – India · **70**
-
-## MoneyGram (1)
-
-Haszno Score: **68**/100
-
-- [Customer Care Tech Analyst](https://haszno.com/hu/allasok/kulso/626819) – India · **68**
 
 ## MSD (1)
 
@@ -977,9 +970,9 @@ Haszno Score: **64**/100
 
 ## NOUS AI, Inc. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [Launch Lead, India\: AI oral exams or AI job interviews (monthly pay + bonuses)](https://haszno.com/hu/allasok/kulso/767394) – India · **83**
+- [Launch Lead, India\: AI oral exams or AI job interviews (monthly pay + bonuses)](https://haszno.com/hu/allasok/kulso/767394) – India · **78**
 
 ## Novatus Global Ltd (1)
 
@@ -1018,12 +1011,6 @@ Haszno Score: **73**/100
 - [RPA-CoPilot Automation Developer and Support Engineer](https://haszno.com/hu/allasok/kulso/680049) – India · **73**
 - [Regulatory Affairs Consultant, Biologics- CMC Post Approval Variations](https://haszno.com/hu/allasok/kulso/671093) – India · **73**
 
-## People10 Technologies, Inc. (1)
-
-Haszno Score: **73**/100
-
-- [Quality Analyst](https://haszno.com/hu/allasok/kulso/626856) – India · **73**
-
 ## Persistent Systems (3)
 
 Haszno Score: **69**/100
@@ -1034,9 +1021,9 @@ Haszno Score: **69**/100
 
 ## phData (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Sr. Data Engineer](https://haszno.com/hu/allasok/kulso/767334) – India · **73**
+- [Sr. Data Engineer](https://haszno.com/hu/allasok/kulso/767334) – India · **68**
 
 ## Photon Interactive UK Limited (6)
 
@@ -1252,12 +1239,6 @@ Haszno Score: **70**/100
 
 - [Artificial Intelligence Engineer](https://haszno.com/hu/allasok/kulso/646001) – Ahmedabad, Gujarat, India · **70**
 
-## SkyCell AG (1)
-
-Haszno Score: **76**/100
-
-- [2nd Level Support Specialist](https://haszno.com/hu/allasok/kulso/626965) – India · **76**
-
 ## Snapscale (1)
 
 Haszno Score: **75**/100
@@ -1288,9 +1269,9 @@ Haszno Score: **72**/100
 
 ## Spreetail Inc. (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [Senior Product Designer- Brand Experience](https://haszno.com/hu/allasok/kulso/767352) – India · **81**
+- [Senior Product Designer- Brand Experience](https://haszno.com/hu/allasok/kulso/767352) – India · **76**
 
 ## Sprinto (2)
 
@@ -1439,9 +1420,9 @@ Haszno Score: **68**/100
 
 ## Vertex Inc. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [Tax Processing Specialist](https://haszno.com/hu/allasok/kulso/767452) – India · **83**
+- [Tax Processing Specialist](https://haszno.com/hu/allasok/kulso/767452) – India · **78**
 
 ## Vertis Digital (1)
 
@@ -1488,9 +1469,9 @@ Haszno Score: **73**/100
 
 ## WeboConnect (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Business Development Manager – High-Ticket Appointment Setting (AI-Assisted)](https://haszno.com/hu/allasok/kulso/767406) – India · **70**
+- [Business Development Manager – High-Ticket Appointment Setting (AI-Assisted)](https://haszno.com/hu/allasok/kulso/767406) – India · **65**
 
 ## Weekday (1)
 

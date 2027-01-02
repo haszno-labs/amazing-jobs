@@ -1,6 +1,6 @@
 # IT · Hungary – Magyarország
 
-370 open jobs · 228 companies · Haszno Score 77/100 · 🆕 9 new in 24 h
+369 open jobs · 227 companies · Haszno Score 77/100 · 🆕 9 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -240,12 +240,6 @@ Haszno Score: **73**/100
 Haszno Score: **72**/100
 
 - [Senior Java Software Engineer](https://haszno.com/hu/allasok/kulso/234183) – Budapest · **72**
-
-## CapsLock (1)
-
-Haszno Score: **69**/100
-
-- [IT Systems Engineer](https://haszno.com/hu/allasok/kulso/102721) – Hungary · remote · **69**
 
 ## Cib Bank Zrt. (1)
 

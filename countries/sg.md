@@ -1,10 +1,10 @@
 # Singapore – Szingapúr
 
-99 open jobs · 54 companies · Haszno Score 71/100 · 🆕 15 new in 24 h
+99 open jobs · 54 companies · Haszno Score 71/100 · 🆕 14 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
 
 - [Sales Manager (Marine, India Market)](https://haszno.com/hu/allasok/kulso/836305) – Talent Titans Pte Ltd – Singapore · **78** · 🆕
 - [Practice Lead / Capability Lead (Modernisation / Cloud / AI Ops) - APAC](https://haszno.com/hu/allasok/kulso/827406) – FPT Asia Pacific Pte Ltd – Singapore · **81** · 🆕
@@ -20,7 +20,6 @@
 - [Software Lead](https://haszno.com/hu/allasok/kulso/820447) – Codex Solutions – Singapore · **70** · 🆕
 - [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/820446) – Codex Solutions – Singapore · **70** · 🆕
 - [Software Engineer](https://haszno.com/hu/allasok/kulso/820445) – Codex Solutions – Singapore · **70** · 🆕
-- [Forward Deployed Engineer, APJ](https://haszno.com/hu/allasok/kulso/824299) – Arize AI – Singapore · remote · **76** · 🆕
 
 ## A\*STAR - Agency for Science, Technology and Research (1)
 
@@ -38,7 +37,7 @@ Haszno Score: **62**/100
 
 Haszno Score: **77**/100
 
-- [Forward Deployed Engineer, APJ](https://haszno.com/hu/allasok/kulso/824299) – Singapore · remote · **76** · 🆕
+- [Forward Deployed Engineer, APJ](https://haszno.com/hu/allasok/kulso/824299) – Singapore · remote · **76**
 - [AI Application Engineer, APJ](https://haszno.com/hu/allasok/kulso/804245) – Singapore · remote · **78**
 
 ## AsiaLocalize (2)

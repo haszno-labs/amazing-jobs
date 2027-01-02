@@ -1,6 +1,6 @@
 # Australia – Ausztrália
 
-111 open jobs · 61 companies · Haszno Score 73/100 · 🆕 14 new in 24 h
+109 open jobs · 60 companies · Haszno Score 73/100 · 🆕 14 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -282,12 +282,11 @@ Haszno Score: **70**/100
 
 - [Project Engineer – Electrical](https://haszno.com/hu/allasok/kulso/802570) – Australia · **70**
 
-## LINC Education (2)
+## LINC Education (1)
 
 Haszno Score: **68**/100
 
 - [Nursing Informatics- Online Facilitation](https://haszno.com/hu/allasok/kulso/631195) – Australia · **68**
-- [Psychological Therapies - Online Facilitation](https://haszno.com/hu/allasok/kulso/626951) – Australia · **68**
 
 ## MATTR (1)
 
@@ -312,12 +311,6 @@ Haszno Score: **73**/100
 Haszno Score: **73**/100
 
 - [Customer Success Manager, APAC](https://haszno.com/hu/allasok/kulso/783768) – Australia · **73**
-
-## One World Global Services (1)
-
-Haszno Score: **70**/100
-
-- [Cantonese interpreter](https://haszno.com/hu/allasok/kulso/626870) – Australia · **70**
 
 ## Parexel (1)
 

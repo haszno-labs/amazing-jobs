@@ -1,20 +1,12 @@
 # Remote work open from here – Innen is végezhető távmunka · Slovakia – Szlovákia
 
-3,243 open jobs · 1,230 companies · Haszno Score 73/100 · 🆕 13 new in 24 h
+3,239 open jobs · 1,229 companies · Haszno Score 73/100 · 🆕 13 new in 24 h
 
 Remote jobs advertised in several countries, this one included. – Több országban meghirdetett távmunkák, amelyekben ez az ország is szerepel. Worldwide remote jobs are on the international page. – A világszerte végezhetők a nemzetközi oldalon vannak.
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](remote.md) · **2**
-
-## VMRay (3)
-
-Haszno Score: **73**/100
-
-- [Analysis Engine Engineer (M/F/D)](https://haszno.com/hu/allasok/kulso/372649) – remote · **73**
-- [Channel &amp; Field Marketing Manager - MEA &amp; Southern Europe (M/F/D) - Remote](https://haszno.com/hu/allasok/kulso/327553) – remote · **73**
-- [Global Head of Channel (M/F/D)](https://haszno.com/hu/allasok/kulso/313984) – remote · **73**
 
 ## Volaris Group (1)
 
@@ -257,12 +249,6 @@ Haszno Score: **78**/100
 Haszno Score: **72**/100
 
 - [Account Executive DACH (Swiss German-speaking) / (German + French-speaking)](https://haszno.com/hu/allasok/kulso/474339) – remote · **72**
-
-## WorkNomads (1)
-
-Haszno Score: **67**/100
-
-- [Genesys Cloud Developer](https://haszno.com/hu/allasok/kulso/321718) – remote · **67**
 
 ## Workpay (1)
 

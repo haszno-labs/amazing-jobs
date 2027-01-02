@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,651 open jobs · 1,088 companies · Haszno Score 76/100 · 🆕 45 new in 24 h
+4,647 open jobs · 1,086 companies · Haszno Score 76/100 · 🆕 44 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1203,12 +1203,6 @@ Haszno Score: **79**/100
 Haszno Score: **69**/100
 
 - [Refuse Loader](https://haszno.com/hu/allasok/kulso/619044) – Guildford · **69**
-
-## Suvoda (1)
-
-Haszno Score: **68**/100
-
-- [Project Delivery Manager](https://haszno.com/hu/allasok/kulso/626895) – United Kingdom · **68**
 
 ## Sweat Pants Agency (1)
 

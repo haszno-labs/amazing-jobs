@@ -42,9 +42,9 @@ Haszno Score: **77**/100
 
 ## RateHawk (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Business Development Manager, Kenya](https://haszno.com/hu/allasok/kulso/767420) – Kenya · **70**
+- [Business Development Manager, Kenya](https://haszno.com/hu/allasok/kulso/767420) – Kenya · **65**
 
 ## Smile Train (1)
 

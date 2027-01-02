@@ -1,10 +1,10 @@
 # Finance – Pénzügy · Hungary – Magyarország
 
-354 open jobs · 211 companies · Haszno Score 77/100 · 🆕 7 new in 24 h
+354 open jobs · 211 companies · Haszno Score 77/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [Bankfióki tanácsadó - Nyíregyháza](https://haszno.com/hu/allasok/kulso/832612) – Erste Bank Hungary Zrt. – Nyíregyháza · **85** · 🆕
 - [Accounts Receivable Specialist, French-speaking](https://haszno.com/hu/allasok/kulso/829933) – Chart Industries, Inc. – Budapest · **88** · 🆕
@@ -12,7 +12,6 @@
 - [Bérszámfejtési és juttatási tanácsadó](https://haszno.com/hu/allasok/kulso/832527) – Bmw AG – Debrecen · **78** · 🆕
 - [Pénzügyi tanácsadó - Nagycenk](https://haszno.com/hu/allasok/kulso/832511) – Mbh Bank Nyrt. – Nagycenk · **85** · 🆕
 - [Senior accountant](https://haszno.com/hu/allasok/kulso/832658) – Knapp Hungary Kft. – Nemesvamos · **78** · 🆕
-- [Aftersales Finance Analyst](https://haszno.com/hu/allasok/kulso/820440) – Ford Magyarország – Szentendre · **84** · 🆕
 
 ## ABBYY (15)
 
@@ -467,7 +466,7 @@ Haszno Score: **83**/100
 
 Haszno Score: **81**/100
 
-- [Aftersales Finance Analyst](https://haszno.com/hu/allasok/kulso/820440) – Szentendre · **84** · 🆕
+- [Aftersales Finance Analyst](https://haszno.com/hu/allasok/kulso/820440) – Szentendre · **84**
 - [Finance Analyst - France](https://haszno.com/hu/allasok/kulso/749098) – Szentendre · **77**
 
 ## Ford Petrányi (1)

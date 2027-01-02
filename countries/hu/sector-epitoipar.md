@@ -1,10 +1,10 @@
 # Construction – Építőipar · Hungary – Magyarország
 
-304 open jobs · 206 companies · Haszno Score 77/100 · 🆕 15 new in 24 h
+304 open jobs · 206 companies · Haszno Score 77/100 · 🆕 14 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
 
 - [Villanyszerelő](https://haszno.com/hu/allasok/kulso/832638) – Faerch Hungary Kft. – Szombathely · **85** · 🆕
 - [Vasúti járműszerelő](https://haszno.com/hu/allasok/kulso/832589) – Szabadteri Neprajzi Muzeum – Szentendre · **73** · 🆕
@@ -20,7 +20,6 @@
 - [Oktatási csoportvezető – FAM és kábelszerelő képzések](https://haszno.com/hu/allasok/kulso/832528) – Opus Titasz Zrt. – Hajdúszoboszló · **85** · 🆕
 - [Alállomási villanyszerelő](https://haszno.com/hu/allasok/kulso/832512) – E On Eszak Dunantuli Aramhalozati Zrt. – Győr · **83** · 🆕
 - [Leltározó diákmunka Soroksáron](https://haszno.com/hu/allasok/kulso/823281) – Mads Marton Aron Iskolaszövetkezet – Budapest · **85** · 🆕
-- [Szerszámkarbantartó](https://haszno.com/hu/allasok/kulso/820436) – Schaeffler – Szombathely · **82** · 🆕
 
 ## Adecco Kft. (2)
 
@@ -1085,7 +1084,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **79**/100
 
-- [Szerszámkarbantartó](https://haszno.com/hu/allasok/kulso/820436) – Szombathely · **82** · 🆕
+- [Szerszámkarbantartó](https://haszno.com/hu/allasok/kulso/820436) – Szombathely · **82**
 - [Villamos karbantartó - Karbantartás területen](https://haszno.com/hu/allasok/kulso/696504) – Debrecen · **75**
 
 ## Schaeffler Debrecen Kft. (1)

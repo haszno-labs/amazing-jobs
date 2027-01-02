@@ -1,17 +1,16 @@
 # Szombathely · Hungary – Magyarország
 
-40 open jobs · 23 companies · Haszno Score 80/100 · 🆕 6 new in 24 h
+40 open jobs · 23 companies · Haszno Score 80/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [Fólia gépkezelő](https://haszno.com/hu/allasok/kulso/832637) – Faerch Hungary Kft. – Szombathely · **85** · 🆕
 - [Villanyszerelő](https://haszno.com/hu/allasok/kulso/832638) – Faerch Hungary Kft. – Szombathely · **85** · 🆕
 - [Karbantartó gépbeállító](https://haszno.com/hu/allasok/kulso/832641) – Faerch Hungary Kft. – Szombathely · **85** · 🆕
 - [Operátor](https://haszno.com/hu/allasok/kulso/832642) – Faerch Hungary Kft. – Szombathely · **85** · 🆕
 - [Értékesítési szaktanácsadó - Szombathely](https://haszno.com/hu/allasok/kulso/832644) – Hora Hungary Kft. – Szombathely · **81** · 🆕
-- [Szerszámkarbantartó](https://haszno.com/hu/allasok/kulso/820436) – Schaeffler – Szombathely · **82** · 🆕
 
 ## Aladdin Medical Kft. (1)
 
@@ -104,7 +103,7 @@ Haszno Score: **88**/100
 
 Haszno Score: **78**/100
 
-- [Szerszámkarbantartó](https://haszno.com/hu/allasok/kulso/820436) – Szombathely · **82** · 🆕
+- [Szerszámkarbantartó](https://haszno.com/hu/allasok/kulso/820436) – Szombathely · **82**
 - [Gépkezelő](https://haszno.com/hu/allasok/kulso/740930) – Szombathely · **77**
 - [Gépkezelő - E-mobility forgácsolás](https://haszno.com/hu/allasok/kulso/713970) – Szombathely · **77**
 - [Anyagmozgató (belső logisztika)](https://haszno.com/hu/allasok/kulso/654663) – Szombathely · **77**

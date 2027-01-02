@@ -1,6 +1,6 @@
 # Spain – Spanyolország
 
-239 open jobs · 113 companies · Haszno Score 73/100 · 🆕 14 new in 24 h
+238 open jobs · 113 companies · Haszno Score 73/100 · 🆕 14 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -231,10 +231,10 @@ Haszno Score: **70**/100
 
 ## Experience IT (2)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
 - [Data Engineer.AI Engineer (Airflow OpenSearch BM25)](https://haszno.com/hu/allasok/kulso/783003) – Spain · **73**
-- [DBA Oracle \| Performance &amp; Troubleshooting. Remoto](https://haszno.com/hu/allasok/kulso/767414) – Spain · **73**
+- [DBA Oracle \| Performance &amp; Troubleshooting. Remoto](https://haszno.com/hu/allasok/kulso/767414) – Spain · **68**
 
 ## Falcon Funded (1)
 
@@ -257,13 +257,12 @@ Haszno Score: **70**/100
 
 - [(Senior) Manager Quality Management Medical Devices &amp; Combination Products (m/f/](https://haszno.com/hu/allasok/kulso/827278) – Spain · **70** · 🆕
 
-## Fusion Consulting (3)
+## Fusion Consulting (2)
 
 Haszno Score: **70**/100
 
 - [Senior IT Project Manager - SAP Supply Chain in Pharma](https://haszno.com/hu/allasok/kulso/652702) – Spain · **70**
 - [Senior SAP Supply Chain Project Manager in Pharma](https://haszno.com/hu/allasok/kulso/638148) – Spain · **70**
-- [Senior MES SME Consultant - German Speaking](https://haszno.com/hu/allasok/kulso/627013) – Spain · **70**
 
 ## GitLab (1)
 
@@ -372,9 +371,9 @@ Haszno Score: **70**/100
 
 ## knowmad mood (3)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
-- [Junior AI Developer - Remoto](https://haszno.com/hu/allasok/kulso/767448) – Spain · **75**
+- [Junior AI Developer - Remoto](https://haszno.com/hu/allasok/kulso/767448) – Spain · **70**
 - [Java Software Developer + Inglés (100% teletrabajo)](https://haszno.com/hu/allasok/kulso/638066) – Spain · **68**
 - [AWS Cloud Operations Engineer (100% Remoto)](https://haszno.com/hu/allasok/kulso/638056) – Spain · **68**
 
@@ -741,11 +740,11 @@ Haszno Score: **82**/100
 
 ## Twtspain (3)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
 - [Consultor/A Power Platform/Copilot - Remoto (España)](https://haszno.com/hu/allasok/kulso/812914) – Spain · **77**
 - [Analista Programador/a Senior - Remoto (España) - Sector Bancario](https://haszno.com/hu/allasok/kulso/808292) – Spain · **77**
-- [Desarrollador Full-Stack Senior\: Node.js / Angular - 100% Remoto](https://haszno.com/hu/allasok/kulso/767430) – Spain · **77**
+- [Desarrollador Full-Stack Senior\: Node.js / Angular - 100% Remoto](https://haszno.com/hu/allasok/kulso/767430) – Spain · **72**
 
 ## Universidad Europea (1)
 
@@ -815,9 +814,9 @@ Haszno Score: **70**/100
 
 ## Zexter (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Senior Frontend Developer](https://haszno.com/hu/allasok/kulso/767470) – Spain · **70**
+- [Senior Frontend Developer](https://haszno.com/hu/allasok/kulso/767470) – Spain · **65**
 
 ## Zone &amp;\#038; Co (1)
 

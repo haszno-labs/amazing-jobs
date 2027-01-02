@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-9,732 open jobs · 2,376 companies · Haszno Score 76/100 · 🆕 79 new in 24 h
+9,731 open jobs · 2,376 companies · Haszno Score 76/100 · 🆕 72 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -228,8 +228,8 @@ Haszno Score: **71**/100
 
 Haszno Score: **72**/100
 
-- [Enhetschef förvaltningsstöd till samhällsbyggnadsförvaltningen](https://haszno.com/hu/allasok/kulso/820576) – Växjö · **76** · 🆕
-- [Socialsekreterare till Stöd och utredningsteam 0-12 år](https://haszno.com/hu/allasok/kulso/820573) – Växjö · **76** · 🆕
+- [Enhetschef förvaltningsstöd till samhällsbyggnadsförvaltningen](https://haszno.com/hu/allasok/kulso/820576) – Växjö · **76**
+- [Socialsekreterare till Stöd och utredningsteam 0-12 år](https://haszno.com/hu/allasok/kulso/820573) – Växjö · **76**
 - [Handledare till storkök, Aktivitetscenter](https://haszno.com/hu/allasok/kulso/758269) – Växjö · **76**
 - [Vi söker förskollärare till Alpgatan](https://haszno.com/hu/allasok/kulso/752595) – Växjö · **76**
 - [Personlig assistent till kvinna i centrala Växjö](https://haszno.com/hu/allasok/kulso/747957) – Växjö · **76**

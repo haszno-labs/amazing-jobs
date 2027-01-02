@@ -1,6 +1,6 @@
 # South Korea – Dél-Korea
 
-39 open jobs · 21 companies · Haszno Score 74/100 · 🆕 6 new in 24 h
+38 open jobs · 21 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -25,7 +25,7 @@ Haszno Score: **69**/100
 
 - [Generative AI Systems Developer](https://haszno.com/hu/allasok/kulso/815579) – Seoul, South Korea · **69**
 
-## Bjak (13)
+## Bjak (12)
 
 Haszno Score: **76**/100
 
@@ -41,7 +41,6 @@ Haszno Score: **76**/100
 - [Lead Engineer - Wealth Management App](https://haszno.com/hu/allasok/kulso/631330) – South Korea · **73**
 - [Lead Engineer - AI-Native Email App](https://haszno.com/hu/allasok/kulso/631289) – South Korea · **73**
 - [Engineering Manager - Stock Trading App](https://haszno.com/hu/allasok/kulso/631266) – South Korea · **73**
-- [Engineering Manager - Travel FX App](https://haszno.com/hu/allasok/kulso/626864) – South Korea · **73**
 
 ## Blendbee Executive Search &amp; Talent Development (1)
 
@@ -132,9 +131,9 @@ Haszno Score: **70**/100
 
 ## New Energy Nexus (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Engagement Manager (South Korea)](https://haszno.com/hu/allasok/kulso/767343) – South Korea · **73**
+- [Engagement Manager (South Korea)](https://haszno.com/hu/allasok/kulso/767343) – South Korea · **68**
 
 ## SiTime (1)
 

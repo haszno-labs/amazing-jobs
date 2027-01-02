@@ -1,10 +1,10 @@
 # Philippines – Fülöp-szigetek
 
-207 open jobs · 107 companies · Haszno Score 74/100 · 🆕 16 new in 24 h
+205 open jobs · 106 companies · Haszno Score 74/100 · 🆕 15 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
 
 - [Medical Billing Specialist, Workers' Compensation and No-Fault (ModMed, Neurosur](https://haszno.com/hu/allasok/kulso/836236) – RCM Staff LLC – Philippines · **78** · 🆕
 - [Website Developer](https://haszno.com/hu/allasok/kulso/836241) – Mira Staffing – Philippines · **70** · 🆕
@@ -21,7 +21,6 @@
 - [Technical Product Manager - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822670) – Bjak – Philippines · **80** · 🆕
 - [Product Lead - AI Investing](https://haszno.com/hu/allasok/kulso/822679) – Bjak – Philippines · **80** · 🆕
 - [Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822718) – Bjak – Philippines · **80** · 🆕
-- [Apparel Designer (Tech Packs)](https://haszno.com/hu/allasok/kulso/824301) – Fresh Prints – Philippines · remote · **80** · 🆕
 
 ## 8x8 (1)
 
@@ -69,9 +68,9 @@ Haszno Score: **77**/100
 
 ## AtlasBrands (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Bookkeeper](https://haszno.com/hu/allasok/kulso/767473) – Philippines · **73**
+- [Bookkeeper](https://haszno.com/hu/allasok/kulso/767473) – Philippines · **68**
 
 ## Atticus Advisory Solutions Inc. (23)
 
@@ -114,9 +113,9 @@ Haszno Score: **83**/100
 - [Social &amp; Content Manager](https://haszno.com/hu/allasok/kulso/804242) – Philippines · remote · **84**
 - [Binance Accelerator Program - Marketing (South East Asia)](https://haszno.com/hu/allasok/kulso/790354) – Philippines · remote · **82**
 
-## Bjak (12)
+## Bjak (11)
 
-Haszno Score: **76**/100
+Haszno Score: **77**/100
 
 - [Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822718) – Philippines · **80** · 🆕
 - [Product Lead - AI Investing](https://haszno.com/hu/allasok/kulso/822679) – Philippines · **80** · 🆕
@@ -129,7 +128,6 @@ Haszno Score: **76**/100
 - [Mobile Engineer - AI Finance Agent](https://haszno.com/hu/allasok/kulso/684016) – Philippines · remote · **69**
 - [Engineering Manager](https://haszno.com/hu/allasok/kulso/631252) – Philippines · **73**
 - [Lead Engineer - AI-Native Email App](https://haszno.com/hu/allasok/kulso/631222) – Philippines · **73**
-- [Lead Engineer (Philippines)](https://haszno.com/hu/allasok/kulso/626836) – Philippines · **73**
 
 ## Boomering Inc (2)
 
@@ -171,9 +169,9 @@ Haszno Score: **80**/100
 
 ## Codekeeper (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [UI/UX Designer](https://haszno.com/hu/allasok/kulso/767458) – Philippines · **75**
+- [UI/UX Designer](https://haszno.com/hu/allasok/kulso/767458) – Philippines · **70**
 
 ## Cognizant (2)
 
@@ -270,7 +268,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **76**/100
 
-- [Apparel Designer (Tech Packs)](https://haszno.com/hu/allasok/kulso/824301) – Philippines · remote · **80** · 🆕
+- [Apparel Designer (Tech Packs)](https://haszno.com/hu/allasok/kulso/824301) – Philippines · remote · **80**
 - [Influencer Marketing Coordinator (Jr. Associate)](https://haszno.com/hu/allasok/kulso/783057) – Philippines · **77**
 - [Influencer Marketing Coordinator (Jr. Associate)](https://haszno.com/hu/allasok/kulso/766354) – Philippines · remote · **80**
 - [Product Development Associate (Fashion Designer)](https://haszno.com/hu/allasok/kulso/670311) – Philippines · remote · **73**
@@ -377,12 +375,6 @@ Haszno Score: **75**/100
 - [Customer Insights Data Analyst (Permanent work from home)](https://haszno.com/hu/allasok/kulso/630805) – Philippines · remote · **73**
 - [Account Manager (Permanent Work from home)](https://haszno.com/hu/allasok/kulso/630802) – Philippines · remote · **73**
 
-## LiveAboard.com BV (1)
-
-Haszno Score: **73**/100
-
-- [Rates and Availability Agent](https://haszno.com/hu/allasok/kulso/626974) – Philippines · **73**
-
 ## Lyra Health (1)
 
 Haszno Score: **82**/100
@@ -397,9 +389,9 @@ Haszno Score: **70**/100
 
 ## NOUS AI, Inc. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [Launch Lead, Philippines\: AI oral exams or AI interviews (monthly pay)](https://haszno.com/hu/allasok/kulso/767393) – Philippines · **83**
+- [Launch Lead, Philippines\: AI oral exams or AI interviews (monthly pay)](https://haszno.com/hu/allasok/kulso/767393) – Philippines · **78**
 
 ## Offshore 247 Pty Ltd (1)
 

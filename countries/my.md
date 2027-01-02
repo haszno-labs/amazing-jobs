@@ -1,6 +1,6 @@
 # Malaysia – Malajzia
 
-31 open jobs · 22 companies · Haszno Score 74/100 · 🆕 9 new in 24 h
+29 open jobs · 21 companies · Haszno Score 73/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -28,9 +28,9 @@ Haszno Score: **84**/100
 
 - [Customer Service Representative (Arabic &amp; English)](https://haszno.com/hu/allasok/kulso/766374) – Malaysia · remote · **84**
 
-## Bjak (9)
+## Bjak (8)
 
-Haszno Score: **78**/100
+Haszno Score: **79**/100
 
 - [Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822668) – Malaysia · **80** · 🆕
 - [Technical Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822646) – Malaysia · **80** · 🆕
@@ -40,7 +40,6 @@ Haszno Score: **78**/100
 - [Technical Product Lead - AI Investing](https://haszno.com/hu/allasok/kulso/822568) – Malaysia · **80** · 🆕
 - [Technical Product Manager](https://haszno.com/hu/allasok/kulso/822547) – Malaysia · **80** · 🆕
 - [Creative Brand Strategist](https://haszno.com/hu/allasok/kulso/631203) – Malaysia · **73**
-- [Talent Acquisition Executive](https://haszno.com/hu/allasok/kulso/626888) – Malaysia · **73**
 
 ## CoinGecko (1)
 
@@ -92,27 +91,21 @@ Haszno Score: **73**/100
 
 ## New Energy Nexus (1)
 
-Haszno Score: **73**/100
+Haszno Score: **68**/100
 
-- [Growth Associate](https://haszno.com/hu/allasok/kulso/767349) – Malaysia · **73**
+- [Growth Associate](https://haszno.com/hu/allasok/kulso/767349) – Malaysia · **68**
 
 ## NOUS AI, Inc. (1)
 
-Haszno Score: **83**/100
-
-- [Launch Lead, Malaysia\: AI oral exams or AI interviews (monthly pay)](https://haszno.com/hu/allasok/kulso/767391) – Malaysia · **83**
-
-## Pavebank (1)
-
 Haszno Score: **78**/100
 
-- [Senior Frontend Engineer](https://haszno.com/hu/allasok/kulso/626827) – Malaysia · **78**
+- [Launch Lead, Malaysia\: AI oral exams or AI interviews (monthly pay)](https://haszno.com/hu/allasok/kulso/767391) – Malaysia · **78**
 
 ## PRISM (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Customer Service Executive (Confidential Projects)](https://haszno.com/hu/allasok/kulso/767412) – Malaysia · **70**
+- [Customer Service Executive (Confidential Projects)](https://haszno.com/hu/allasok/kulso/767412) – Malaysia · **65**
 
 ## SEAhub Asia (2)
 

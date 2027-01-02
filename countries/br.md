@@ -1,10 +1,10 @@
 # Brazil – Brazília
 
-318 open jobs · 201 companies · Haszno Score 71/100 · 🆕 8 new in 24 h
+313 open jobs · 200 companies · Haszno Score 71/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
 - [24Ours \| Consultor(a) de Viagens Pleno/Sênior \| Plantão Emergencial \| Remoto](https://haszno.com/hu/allasok/kulso/836259) – COPASTUR VIAGENS E TURISMO – Brazil · **70** · 🆕
 - [Senior Full Stack Software Engineer (Brazil)](https://haszno.com/hu/allasok/kulso/836338) – Parade – Brazil · **70** · 🆕
@@ -13,7 +13,6 @@
 - [Security Engineer](https://haszno.com/hu/allasok/kulso/831852) – BEON.tech – Brazil · **70** · 🆕
 - [Promo Writer](https://haszno.com/hu/allasok/kulso/831878) – PocketFM – Brazil · **70** · 🆕
 - [Pessoa Analista de Atendimento a Titulares (LGPD)](https://haszno.com/hu/allasok/kulso/831918) – BigDataCorp – Brazil · **70** · 🆕
-- [Senior Backend Software Engineer \| CX Tech](https://haszno.com/hu/allasok/kulso/824297) – Wellhub – Brazil · remote · **78** · 🆕
 
 ## \#VEMPRAIT4US (7)
 
@@ -86,7 +85,7 @@ Haszno Score: **71**/100
 
 - [Marketing Manager, Brazil](https://haszno.com/hu/allasok/kulso/766363) – Brazil · remote · **71**
 
-## AIR (6)
+## AIR (5)
 
 Haszno Score: **71**/100
 
@@ -95,7 +94,6 @@ Haszno Score: **71**/100
 - [Analista Funcional Salesforce Sr](https://haszno.com/hu/allasok/kulso/638111) – Brazil · **70**
 - [AI Engineer Mid/Senior \| Remote](https://haszno.com/hu/allasok/kulso/638104) – Brazil · **70**
 - [BigData Data Analyst Specialist \| Remote](https://haszno.com/hu/allasok/kulso/638078) – Brazil · **70**
-- [AI Engineer Senior \| Remote](https://haszno.com/hu/allasok/kulso/626866) – Brazil · **70**
 
 ## ALGAR (2)
 
@@ -444,13 +442,11 @@ Haszno Score: **70**/100
 
 - [Consultor Senior SAP ABAP/BTP](https://haszno.com/hu/allasok/kulso/771604) – Brazil · **70**
 
-## Emiteai Solucoes em Tecnologia Ltda (3)
+## Emiteai Solucoes em Tecnologia Ltda (1)
 
 Haszno Score: **68**/100
 
 - [SDR Especialista – Auditoria de Fretes](https://haszno.com/hu/allasok/kulso/662108) – Brazil · **68**
-- [Especialista em Cloud e Plataforma (SRE/DevOps Engineer Sênior)](https://haszno.com/hu/allasok/kulso/626899) – Brazil · **68**
-- [Coordenador de Desenvolvimento de Software (Engineering Manager](https://haszno.com/hu/allasok/kulso/626890) – Brazil · **68**
 
 ## Entelgy Brasil (1)
 
@@ -1066,9 +1062,9 @@ Haszno Score: **73**/100
 
 ## Sezzle (2)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
-- [Software Engineer II (Brazil)](https://haszno.com/hu/allasok/kulso/767468) – Brazil · **75**
+- [Software Engineer II (Brazil)](https://haszno.com/hu/allasok/kulso/767468) – Brazil · **70**
 - [Senior Software Engineer (Brazil)](https://haszno.com/hu/allasok/kulso/767317) – Brazil · **75**
 
 ## Sicredi (3)
@@ -1207,13 +1203,6 @@ Haszno Score: **60**/100
 
 - [DATA ANALYST](https://haszno.com/hu/allasok/kulso/777946) – Brazil · **60**
 
-## Vetta Tecnologia (2)
-
-Haszno Score: **68**/100
-
-- [Analista DevOps Pleno](https://haszno.com/hu/allasok/kulso/626998) – Brazil · **68**
-- [Estagiário em TI](https://haszno.com/hu/allasok/kulso/626945) – Brazil · **68**
-
 ## VExpenses (1)
 
 Haszno Score: **65**/100
@@ -1278,7 +1267,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **77**/100
 
-- [Senior Backend Software Engineer \| CX Tech](https://haszno.com/hu/allasok/kulso/824297) – Brazil · remote · **78** · 🆕
+- [Senior Backend Software Engineer \| CX Tech](https://haszno.com/hu/allasok/kulso/824297) – Brazil · remote · **78**
 - [Financial Systems Senior Manager (NetSuite)](https://haszno.com/hu/allasok/kulso/770687) – Brazil · remote · **82**
 - [Senior Frontend Software Engineer \| Fraud Services](https://haszno.com/hu/allasok/kulso/770686) – Brazil · remote · **80**
 - [Mid-level Backend Software Engineer \| Professional Services](https://haszno.com/hu/allasok/kulso/696323) – Brazil · remote · **75**

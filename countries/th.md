@@ -1,6 +1,6 @@
 # Thailand – Thaiföld
 
-33 open jobs · 16 companies · Haszno Score 74/100 · 🆕 12 new in 24 h
+32 open jobs · 15 companies · Haszno Score 74/100 · 🆕 12 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -85,15 +85,9 @@ Haszno Score: **77**/100
 
 ## NOUS AI, Inc. (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [Launch Lead, Thailand\: AI oral exams or AI interviews (monthly pay)](https://haszno.com/hu/allasok/kulso/767390) – Thailand · **83**
-
-## Osotspa (1)
-
-Haszno Score: **65**/100
-
-- [Field Activation Executive](https://haszno.com/hu/allasok/kulso/626910) – Thailand · **65**
+- [Launch Lead, Thailand\: AI oral exams or AI interviews (monthly pay)](https://haszno.com/hu/allasok/kulso/767390) – Thailand · **78**
 
 ## Seagate Technology, LLC (1)
 

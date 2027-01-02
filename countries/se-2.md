@@ -1,6 +1,6 @@
 # Sweden – Svédország
 
-9,732 open jobs · 2,376 companies · Haszno Score 76/100 · 🆕 79 new in 24 h
+9,731 open jobs · 2,376 companies · Haszno Score 76/100 · 🆕 72 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -4695,9 +4695,9 @@ Haszno Score: **69**/100
 
 ## MY CAB 2023 (1)
 
-Haszno Score: **57**/100
+Haszno Score: **54**/100
 
-- [DELTID TAXICHAUFFÖR](https://haszno.com/hu/allasok/kulso/541158) – Botkyrka · **57**
+- [DELTID TAXICHAUFFÖR](https://haszno.com/hu/allasok/kulso/541158) – Botkyrka · **54**
 
 ## Myndigheten för civilt försvar (2)
 

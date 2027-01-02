@@ -1,30 +1,16 @@
 # Austria – Ausztria
 
-368 open jobs · 53 companies · Haszno Score 75/100 · 🆕 19 new in 24 h
+367 open jobs · 52 companies · Haszno Score 75/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (19)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
 - [Microsoft Security &amp; AI Governance Specialist](https://haszno.com/hu/allasok/kulso/836405) – Experts Inside AG – Austria · **85** · 🆕
 - [Product Owner, Technical - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822531) – Bjak – Austria · **80** · 🆕
 - [Technical Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822542) – Bjak – Austria · **80** · 🆕
 - [Product Engineer - AI Finance](https://haszno.com/hu/allasok/kulso/822548) – Bjak – Austria · **80** · 🆕
 - [Product Manager - AI Finance](https://haszno.com/hu/allasok/kulso/822671) – Bjak – Austria · **80** · 🆕
-- [Ferialjobs Produktion Saison 2027](https://haszno.com/hu/allasok/kulso/820586) – Voestalpine – Austria · **78** · 🆕
-- [Junior SAP Application Specialist (m/w/d) - befristet](https://haszno.com/hu/allasok/kulso/820590) – Voestalpine – Austria · **76** · 🆕
-- [Ferialjob Forschung Saison 2027](https://haszno.com/hu/allasok/kulso/820592) – Voestalpine – Austria · **76** · 🆕
-- [Internship International Q-Commerce](https://haszno.com/hu/allasok/kulso/820596) – Red Bull GmbH – Austria · **86** · 🆕
-- [Produktionsplaner\:in](https://haszno.com/hu/allasok/kulso/820599) – ÖBB – Austria · **76** · 🆕
-- [OT-Security-Governance Profi (m/w/x) \| Werkstätten &amp; Anlagen](https://haszno.com/hu/allasok/kulso/820601) – ÖBB – Austria · **76** · 🆕
-- [Mitarbeiter\:in Küche](https://haszno.com/hu/allasok/kulso/820643) – Voestalpine – Austria · **76** · 🆕
-- [Mitarbeiter\:in Internes Audit](https://haszno.com/hu/allasok/kulso/820644) – ÖBB – Austria · **76** · 🆕
-- [Ferialjobs Produktion Saison 2027](https://haszno.com/hu/allasok/kulso/820645) – Voestalpine – Austria · **76** · 🆕
-- [Senior Spezialist\:in Bilanzierung und Steuern mit Fokus…](https://haszno.com/hu/allasok/kulso/820646) – ÖBB – Austria · **76** · 🆕
-- [Senior Spezialist\:in Europathemen Eisenbahninfrastruktur](https://haszno.com/hu/allasok/kulso/820649) – ÖBB – Austria · **76** · 🆕
-- [Werkstudent\:in Customer Experience – mit Schwerpunkt…](https://haszno.com/hu/allasok/kulso/820581) – ÖBB – Austria · **76** · 🆕
-- [Ferialjobs Produktion Saison 2027](https://haszno.com/hu/allasok/kulso/820650) – Voestalpine – Austria · **76** · 🆕
-- [Spieltagsmitarbeiter/in Bullstore](https://haszno.com/hu/allasok/kulso/820651) – Red Bull GmbH – Austria · **84** · 🆕
 
 ## A1 Telekom Austria (11)
 
@@ -185,12 +171,6 @@ Haszno Score: **69**/100
 
 - [Obchodný zástupca pre Rakúsko s nemčinou – čerpacie stanice](https://haszno.com/hu/allasok/kulso/585239) – Rakúsko · **69**
 
-## Fusion Consulting (1)
-
-Haszno Score: **70**/100
-
-- [Senior MES SME Consultant - German Speaking](https://haszno.com/hu/allasok/kulso/626991) – Austria · **70**
-
 ## GastroAgency s.r.o. (8)
 
 Haszno Score: **70**/100
@@ -311,19 +291,19 @@ Haszno Score: **68**/100
 
 Haszno Score: **73**/100
 
-- [Senior Spezialist\:in Europathemen Eisenbahninfrastruktur](https://haszno.com/hu/allasok/kulso/820649) – Austria · **76** · 🆕
-- [Senior Spezialist\:in Bilanzierung und Steuern mit Fokus…](https://haszno.com/hu/allasok/kulso/820646) – Austria · **76** · 🆕
-- [Mitarbeiter\:in Internes Audit](https://haszno.com/hu/allasok/kulso/820644) – Austria · **76** · 🆕
-- [OT-Security-Governance Profi (m/w/x) \| Werkstätten &amp; Anlagen](https://haszno.com/hu/allasok/kulso/820601) – Austria · **76** · 🆕
-- [Produktionsplaner\:in](https://haszno.com/hu/allasok/kulso/820599) – Austria · **76** · 🆕
-- [Werkstudent\:in Customer Experience – mit Schwerpunkt…](https://haszno.com/hu/allasok/kulso/820581) – Austria · **76** · 🆕
+- [Senior Spezialist\:in Europathemen Eisenbahninfrastruktur](https://haszno.com/hu/allasok/kulso/820649) – Austria · **76**
+- [Senior Spezialist\:in Bilanzierung und Steuern mit Fokus…](https://haszno.com/hu/allasok/kulso/820646) – Austria · **76**
+- [Mitarbeiter\:in Internes Audit](https://haszno.com/hu/allasok/kulso/820644) – Austria · **76**
+- [OT-Security-Governance Profi (m/w/x) \| Werkstätten &amp; Anlagen](https://haszno.com/hu/allasok/kulso/820601) – Austria · **76**
+- [Produktionsplaner\:in](https://haszno.com/hu/allasok/kulso/820599) – Austria · **76**
+- [Werkstudent\:in Customer Experience – mit Schwerpunkt…](https://haszno.com/hu/allasok/kulso/820581) – Austria · **76**
 - [Jurist\:in mit Schwerpunkt Kartell- und Regulierungsrecht](https://haszno.com/hu/allasok/kulso/805768) – Austria · **76**
 - [Werkstudent\:in im Bereich System- und Betriebstechnik…](https://haszno.com/hu/allasok/kulso/772328) – Austria · **76**
 - [Werkstudent\:in IT-Architektur, -portfolio und InfoSec](https://haszno.com/hu/allasok/kulso/772327) – Austria · **76**
 - [Pflichtpraktikant\:in Arbeitsfähigkeit &amp; Gesundheit](https://haszno.com/hu/allasok/kulso/747920) – Austria · **76**
 - [Werkstudent\:in Central Support (19,25 Stunden/Woche)](https://haszno.com/hu/allasok/kulso/747917) – Austria · **76**
-- [Projektleiter\:in DSTW und BFS-Vorhaben](https://haszno.com/hu/allasok/kulso/687821) – Austria · **76**
-- [Senior Immobilienanalyst\:in für Datenmanagement &amp;…](https://haszno.com/hu/allasok/kulso/686454) – Austria · **76**
+- [Projektleiter\:in DSTW und BFS-Vorhaben](https://haszno.com/hu/allasok/kulso/687821) – Austria · **74**
+- [Senior Immobilienanalyst\:in für Datenmanagement &amp;…](https://haszno.com/hu/allasok/kulso/686454) – Austria · **74**
 - [HR-Business Partner\:innen Support (Teilzeit 30h)](https://haszno.com/hu/allasok/kulso/683097) – Austria · **74**
 - [Pflichtpraktikant\:in Engineering im IT-Bereich (3 Monate)](https://haszno.com/hu/allasok/kulso/683087) – Austria · **74**
 - [Praktikant\:innen Raummanagement und Office Guidelines](https://haszno.com/hu/allasok/kulso/683085) – Austria · **74**
@@ -386,8 +366,8 @@ Haszno Score: **74**/100
 
 Haszno Score: **83**/100
 
-- [Spieltagsmitarbeiter/in Bullstore](https://haszno.com/hu/allasok/kulso/820651) – Austria · **84** · 🆕
-- [Internship International Q-Commerce](https://haszno.com/hu/allasok/kulso/820596) – Austria · **86** · 🆕
+- [Spieltagsmitarbeiter/in Bullstore](https://haszno.com/hu/allasok/kulso/820651) – Austria · **84**
+- [Internship International Q-Commerce](https://haszno.com/hu/allasok/kulso/820596) – Austria · **86**
 - [International Key Account Manager - Catering](https://haszno.com/hu/allasok/kulso/818692) – Austria · **86**
 - [IT Service Owner – Enterprise Email &amp; Messaging Services](https://haszno.com/hu/allasok/kulso/796394) – Austria · **84**
 - [Replenishment Planning Specialist](https://haszno.com/hu/allasok/kulso/796393) – Austria · **88**
@@ -401,7 +381,7 @@ Haszno Score: **83**/100
 - [Studentische Aushilfe - Legal Servus Media](https://haszno.com/hu/allasok/kulso/747918) – Austria · **84**
 - [Working Student Knowledge Management](https://haszno.com/hu/allasok/kulso/710112) – Austria · **81**
 - [Working Student Manufacturing](https://haszno.com/hu/allasok/kulso/710111) – Austria · **83**
-- [Shopper Data &amp; Insights Specialist](https://haszno.com/hu/allasok/kulso/685272) – Austria · **86**
+- [Shopper Data &amp; Insights Specialist](https://haszno.com/hu/allasok/kulso/685272) – Austria · **84**
 - [(Junior) Marketing Controller](https://haszno.com/hu/allasok/kulso/683086) – Austria · **84**
 - [IT Service Owner – Enterprise Email &amp; Messaging Services](https://haszno.com/hu/allasok/kulso/645458) – Austria · **84**
 - [IT Security Manager – Global Infrastructure](https://haszno.com/hu/allasok/kulso/645448) – Austria · **86**
@@ -615,12 +595,12 @@ Haszno Score: **64**/100
 
 Haszno Score: **74**/100
 
-- [Ferialjobs Produktion Saison 2027](https://haszno.com/hu/allasok/kulso/820650) – Austria · **76** · 🆕
-- [Ferialjobs Produktion Saison 2027](https://haszno.com/hu/allasok/kulso/820645) – Austria · **76** · 🆕
-- [Mitarbeiter\:in Küche](https://haszno.com/hu/allasok/kulso/820643) – Austria · **76** · 🆕
-- [Ferialjob Forschung Saison 2027](https://haszno.com/hu/allasok/kulso/820592) – Austria · **76** · 🆕
-- [Junior SAP Application Specialist (m/w/d) - befristet](https://haszno.com/hu/allasok/kulso/820590) – Austria · **76** · 🆕
-- [Ferialjobs Produktion Saison 2027](https://haszno.com/hu/allasok/kulso/820586) – Austria · **78** · 🆕
+- [Ferialjobs Produktion Saison 2027](https://haszno.com/hu/allasok/kulso/820650) – Austria · **76**
+- [Ferialjobs Produktion Saison 2027](https://haszno.com/hu/allasok/kulso/820645) – Austria · **76**
+- [Mitarbeiter\:in Küche](https://haszno.com/hu/allasok/kulso/820643) – Austria · **76**
+- [Ferialjob Forschung Saison 2027](https://haszno.com/hu/allasok/kulso/820592) – Austria · **76**
+- [Junior SAP Application Specialist (m/w/d) - befristet](https://haszno.com/hu/allasok/kulso/820590) – Austria · **76**
+- [Ferialjobs Produktion Saison 2027](https://haszno.com/hu/allasok/kulso/820586) – Austria · **78**
 - [Fachingenieur\:in für Anlagenservice Mechanik](https://haszno.com/hu/allasok/kulso/784940) – Austria · **76**
 - [Expert\:in Kaufmännische Prozesse, Digitalisierung &amp; SAP](https://haszno.com/hu/allasok/kulso/784939) – Austria · **78**
 - [Mitarbeiter\:in Inside Sales (Bereich Other Industries)](https://haszno.com/hu/allasok/kulso/717446) – Austria · **78**

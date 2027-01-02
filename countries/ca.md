@@ -1,6 +1,6 @@
 # Canada – Kanada
 
-398 open jobs · 242 companies · Haszno Score 72/100 · 🆕 33 new in 24 h
+391 open jobs · 237 companies · Haszno Score 72/100 · 🆕 33 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -280,12 +280,6 @@ Haszno Score: **65**/100
 
 - [Directrice ou directeur, Communications](https://haszno.com/hu/allasok/kulso/670981) – Canada · **65**
 
-## Carbon60 (1)
-
-Haszno Score: **65**/100
-
-- [Principal Architect](https://haszno.com/hu/allasok/kulso/626862) – Canada · **65**
-
 ## Cardata (1)
 
 Haszno Score: **70**/100
@@ -310,12 +304,11 @@ Haszno Score: **70**/100
 
 - [QA Practitioner](https://haszno.com/hu/allasok/kulso/802645) – Canada · **70**
 
-## Charter (2)
+## Charter (1)
 
 Haszno Score: **68**/100
 
 - [Senior Business Architect – Digital Health](https://haszno.com/hu/allasok/kulso/631349) – Canada · **68**
-- [Senior Change Manager – Digital Health](https://haszno.com/hu/allasok/kulso/626983) – Canada · **68**
 
 ## Chartwell Retirement Residences (1)
 
@@ -405,12 +398,6 @@ Haszno Score: **73**/100
 
 - [Staff Software Engineer, Backend](https://haszno.com/hu/allasok/kulso/630837) – Canada · remote · **73**
 
-## Cyera (1)
-
-Haszno Score: **70**/100
-
-- [Sales Engineer, Identity Security - Canada](https://haszno.com/hu/allasok/kulso/626919) – Canada · **70**
-
 ## D2L (4)
 
 Haszno Score: **75**/100
@@ -433,12 +420,11 @@ Haszno Score: **73**/100
 - [Consultant or Senior Consultant](https://haszno.com/hu/allasok/kulso/746853) – Toronto, Ontario, Canada · **73**
 - [Senior Consultant / Consultant, SAP AI &amp; BTP Full-Stack Engineer](https://haszno.com/hu/allasok/kulso/662690) – Calgary, Alberta, Canada · **73**
 
-## Dot Compliance (2)
+## Dot Compliance (1)
 
-Haszno Score: **72**/100
+Haszno Score: **75**/100
 
 - [Global Senior Manager, Sales Development](https://haszno.com/hu/allasok/kulso/788482) – Canada · **75**
-- [Director, Channel Partnerships](https://haszno.com/hu/allasok/kulso/626942) – Canada · **68**
 
 ## DraftKings Inc. (1)
 
@@ -604,12 +590,6 @@ Haszno Score: **78**/100
 
 - [Enterprise Account Executive, Canada](https://haszno.com/hu/allasok/kulso/809995) – Canada · remote · **78**
 
-## Global Payments (1)
-
-Haszno Score: **68**/100
-
-- [Senior Product Manager, Interac &amp; Canadian Payments](https://haszno.com/hu/allasok/kulso/626992) – Canada · **68**
-
 ## GLS (1)
 
 Haszno Score: **70**/100
@@ -721,12 +701,6 @@ Haszno Score: **64**/100
 Haszno Score: **75**/100
 
 - [Automation &amp; AI Specialist](https://haszno.com/hu/allasok/kulso/805608) – Toronto, Ontario, Canada · **75**
-
-## IMAX (1)
-
-Haszno Score: **65**/100
-
-- [Senior Manager, Customer Success and Live Operations, Streaming and Consumer Tec](https://haszno.com/hu/allasok/kulso/626916) – Canada · **65**
 
 ## Improvado (2)
 
@@ -1187,9 +1161,9 @@ Haszno Score: **71**/100
 
 ## Prince Rupert Port Authority (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [GIS Specialist (16-Month Contract)](https://haszno.com/hu/allasok/kulso/767415) – Canada · **70**
+- [GIS Specialist (16-Month Contract)](https://haszno.com/hu/allasok/kulso/767415) – Canada · **65**
 
 ## PSP Investments \| Investissements PSP (2)
 
@@ -1248,11 +1222,11 @@ Haszno Score: **71**/100
 
 ## Samsara (4)
 
-Haszno Score: **76**/100
+Haszno Score: **75**/100
 
 - [Account Development Representative - Canada](https://haszno.com/hu/allasok/kulso/814733) – Canada · remote · **78**
 - [Applied Scientist, Safety AI](https://haszno.com/hu/allasok/kulso/814726) – Canada · remote · **78**
-- [Sales Director, Mid-Market](https://haszno.com/hu/allasok/kulso/767360) – Canada · **77**
+- [Sales Director, Mid-Market](https://haszno.com/hu/allasok/kulso/767360) – Canada · **72**
 - [Account Development Representative - Canada](https://haszno.com/hu/allasok/kulso/569301) – Canada · **70**
 
 ## Savi Security, Inc. (1)
@@ -1564,17 +1538,11 @@ Haszno Score: **65**/100
 
 - [WaterAid Canada Volunteer Board Director](https://haszno.com/hu/allasok/kulso/657389) – Canada · **65**
 
-## WCG Services (1)
-
-Haszno Score: **65**/100
-
-- [Curriculum Development Specialist](https://haszno.com/hu/allasok/kulso/626996) – Canada · **65**
-
 ## Wintermeyer Ventures (1)
 
-Haszno Score: **80**/100
+Haszno Score: **75**/100
 
-- [Implementation Specialist](https://haszno.com/hu/allasok/kulso/767475) – Anguilla, Antigua and Barbuda, Aruba, Bahamas, Barbados, Belize, Bermuda, Bonaire, Sint Eustatius and Saba, Canada, Cayman Islands, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, El Salvador · **80**
+- [Implementation Specialist](https://haszno.com/hu/allasok/kulso/767475) – Anguilla, Antigua and Barbuda, Aruba, Bahamas, Barbados, Belize, Bermuda, Bonaire, Sint Eustatius and Saba, Canada, Cayman Islands, Costa Rica, Cuba, Curaçao, Dominica, Dominican Republic, El Salvador · **75**
 
 ## Wolters Kluwer (1)
 

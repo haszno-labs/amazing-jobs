@@ -1,10 +1,10 @@
 # Japan – Japán
 
-52 open jobs · 32 companies · Haszno Score 76/100 · 🆕 12 new in 24 h
+51 open jobs · 31 companies · Haszno Score 76/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
 - [Account Manager, Japan](https://haszno.com/hu/allasok/kulso/833598) – StackAdapt – Japan · remote · **78** · 🆕
 - [Principal Solutions Architect, Japan](https://haszno.com/hu/allasok/kulso/833601) – Nebius – Japan · remote · **83** · 🆕
@@ -17,7 +17,6 @@
 - [Technical Lead](https://haszno.com/hu/allasok/kulso/822661) – Bjak – Japan · **80** · 🆕
 - [Product Lead - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822702) – Bjak – Japan · **80** · 🆕
 - [Product Engineer - AI Finance](https://haszno.com/hu/allasok/kulso/822719) – Bjak – Japan · **80** · 🆕
-- [Sr. Account Executive](https://haszno.com/hu/allasok/kulso/824300) – Instructure – Japan · remote · **87** · 🆕
 
 ## Acquia, Inc. (1)
 
@@ -157,7 +156,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **87**/100
 
-- [Sr. Account Executive](https://haszno.com/hu/allasok/kulso/824300) – Japan · remote · **87** · 🆕
+- [Sr. Account Executive](https://haszno.com/hu/allasok/kulso/824300) – Japan · remote · **87**
 
 ## Keywords Studios Plc (6)
 
@@ -175,12 +174,6 @@ Haszno Score: **82**/100
 Haszno Score: **83**/100
 
 - [Principal Solutions Architect, Japan](https://haszno.com/hu/allasok/kulso/833601) – Japan · remote · **83** · 🆕
-
-## One World Global Services (1)
-
-Haszno Score: **70**/100
-
-- [Cantonese interpreter](https://haszno.com/hu/allasok/kulso/626903) – Japan · **70**
 
 ## Rakuten (1)
 

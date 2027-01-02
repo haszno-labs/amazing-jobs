@@ -45,9 +45,9 @@ Haszno Score: **80**/100
 
 ## Scalify (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Facebook Ads Media Buyer (Georgia) \| B2B Lead Generation + Creative](https://haszno.com/hu/allasok/kulso/767389) – Georgia · **75**
+- [Facebook Ads Media Buyer (Georgia) \| B2B Lead Generation + Creative](https://haszno.com/hu/allasok/kulso/767389) – Georgia · **70**
 
 ## Tether Operations Limited (1)
 

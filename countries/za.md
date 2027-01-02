@@ -1,6 +1,6 @@
 # South Africa – Dél-afrikai Köztársaság
 
-40 open jobs · 23 companies · Haszno Score 73/100 · 🆕 6 new in 24 h
+40 open jobs · 23 companies · Haszno Score 72/100 · 🆕 6 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -51,12 +51,12 @@ Haszno Score: **70**/100
 
 ## Codekeeper (4)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Project Manager](https://haszno.com/hu/allasok/kulso/767455) – South Africa · **75**
-- [Content Marketing Strategist](https://haszno.com/hu/allasok/kulso/767450) – South Africa · **75**
-- [Talent &amp; Performance Coordinator](https://haszno.com/hu/allasok/kulso/767446) – South Africa · **75**
-- [Sales Representative](https://haszno.com/hu/allasok/kulso/767436) – South Africa · **75**
+- [Project Manager](https://haszno.com/hu/allasok/kulso/767455) – South Africa · **70**
+- [Content Marketing Strategist](https://haszno.com/hu/allasok/kulso/767450) – South Africa · **70**
+- [Talent &amp; Performance Coordinator](https://haszno.com/hu/allasok/kulso/767446) – South Africa · **70**
+- [Sales Representative](https://haszno.com/hu/allasok/kulso/767436) – South Africa · **70**
 
 ## Cognisys (1)
 
@@ -75,9 +75,9 @@ Haszno Score: **73**/100
 
 ## Flight Centre Travel Group (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [RSA - Flight Centre Your Way (Nationwide, South Africa)](https://haszno.com/hu/allasok/kulso/469017) – South Africa · **75**
+- [RSA - Flight Centre Your Way (Nationwide, South Africa)](https://haszno.com/hu/allasok/kulso/469017) – South Africa · **70**
 
 ## Huzzle (2)
 

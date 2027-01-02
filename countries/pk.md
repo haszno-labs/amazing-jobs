@@ -20,9 +20,9 @@ Haszno Score: **70**/100
 
 ## AceCPAs (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [Accounting Recruiter (US Accounting &amp; Finance Roles)](https://haszno.com/hu/allasok/kulso/767339) – Pakistan · **70**
+- [Accounting Recruiter (US Accounting &amp; Finance Roles)](https://haszno.com/hu/allasok/kulso/767339) – Pakistan · **65**
 
 ## Any Where Talent (1)
 

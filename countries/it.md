@@ -1,6 +1,6 @@
 # Italy – Olaszország
 
-4,453 open jobs · 1,130 companies · Haszno Score 66/100 · 🆕 3 new in 24 h
+4,452 open jobs · 1,129 companies · Haszno Score 66/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -1833,12 +1833,6 @@ Haszno Score: **61**/100
 Haszno Score: **70**/100
 
 - [Fractional Head of Marketing](https://haszno.com/hu/allasok/kulso/802580) – Italy · **70**
-
-## Bitsight (1)
-
-Haszno Score: **68**/100
-
-- [Account Executive](https://haszno.com/hu/allasok/kulso/626873) – Italy · **68**
 
 ## C2C (1)
 

@@ -71,9 +71,9 @@ Haszno Score: **66**/100
 
 ## Codekeeper (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Client Success Specialist (LegalTech)](https://haszno.com/hu/allasok/kulso/767441) – Argentina · **75**
+- [Client Success Specialist (LegalTech)](https://haszno.com/hu/allasok/kulso/767441) – Argentina · **70**
 
 ## CommandLink (1)
 
@@ -257,9 +257,9 @@ Haszno Score: **78**/100
 
 ## Stefanini (1)
 
-Haszno Score: **77**/100
+Haszno Score: **72**/100
 
-- [Ingeniero de IA Aplicada y Automatización Semi senior avanzado / Senior](https://haszno.com/hu/allasok/kulso/767363) – Argentina · **77**
+- [Ingeniero de IA Aplicada y Automatización Semi senior avanzado / Senior](https://haszno.com/hu/allasok/kulso/767363) – Argentina · **72**
 
 ## Superside (1)
 

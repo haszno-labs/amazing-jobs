@@ -86,9 +86,9 @@ Haszno Score: **61**/100
 
 ## Sezzle (1)
 
-Haszno Score: **75**/100
+Haszno Score: **70**/100
 
-- [Software Engineer II (LATAM)](https://haszno.com/hu/allasok/kulso/767478) – Turkey · **75**
+- [Software Engineer II (LATAM)](https://haszno.com/hu/allasok/kulso/767478) – Turkey · **70**
 
 ## Simplyright GmbH (5)
 
@@ -115,9 +115,9 @@ Haszno Score: **80**/100
 
 ## Welo Global (1)
 
-Haszno Score: **58**/100
+Haszno Score: **56**/100
 
-- [Ads Quality Rater - Farsi (Turkey)](https://haszno.com/hu/allasok/kulso/688747) – Türkiye · remote · **58**
+- [Ads Quality Rater - Farsi (Turkey)](https://haszno.com/hu/allasok/kulso/688747) – Türkiye · remote · **56**
 
 ## Yapı Kredi Teknoloji (1)
 

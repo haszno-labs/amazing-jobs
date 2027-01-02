@@ -1498,7 +1498,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **78**/100
 
-- [Reworker](https://haszno.com/hu/allasok/kulso/820435) – Debrecen · **80** · 🆕
+- [Reworker](https://haszno.com/hu/allasok/kulso/820435) – Debrecen · **80**
 - [Car mechanic](https://haszno.com/hu/allasok/kulso/783365) – Debrecen · **80**
 - [Aftersales Intern](https://haszno.com/hu/allasok/kulso/644114) – Vecsés · remote · **73**
 
@@ -1681,7 +1681,7 @@ Haszno Score: **79**/100
 
 - [HR Operations Specialist in Organizational Management](https://haszno.com/hu/allasok/kulso/829925) – Vecsés · **80**
 - [AI Engineer – Agentic AI](https://haszno.com/hu/allasok/kulso/827067) – Budapest · **76** · 🆕
-- [Foglalkozás-egészségügyi szakorvos](https://haszno.com/hu/allasok/kulso/820438) – Budapest · **80** · 🆕
+- [Foglalkozás-egészségügyi szakorvos](https://haszno.com/hu/allasok/kulso/820438) – Budapest · **80**
 - [Osztályos asszisztens gyakornok](https://haszno.com/hu/allasok/kulso/814937) – Budapest · **80**
 
 ## Boschung Ejt Kft. (2)
@@ -2049,15 +2049,14 @@ Haszno Score: **72**/100
 
 - [Senior Java Software Engineer](https://haszno.com/hu/allasok/kulso/234183) – Budapest · **72**
 
-## CapsLock (5)
+## CapsLock (4)
 
-Haszno Score: **77**/100
+Haszno Score: **79**/100
 
 - [Creative Design Team Lead (AI &amp; Performance Marketing)](https://haszno.com/hu/allasok/kulso/677175) – Hungary · remote · **79**
 - [Finance Director](https://haszno.com/hu/allasok/kulso/650375) – Hungary · remote · **83**
 - [Director of Finance (Investment Office)](https://haszno.com/hu/allasok/kulso/473163) – Hungary · remote · **78**
 - [Creative Team Lead (AI &amp; Performance Marketing)](https://haszno.com/hu/allasok/kulso/419608) – Hungary · remote · **76**
-- [IT Systems Engineer](https://haszno.com/hu/allasok/kulso/102721) – Hungary · remote · **69**
 
 ## Carbide Tools Kft. (1)
 
@@ -4326,7 +4325,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **79**/100
 
-- [Aftersales Finance Analyst](https://haszno.com/hu/allasok/kulso/820440) – Szentendre · **84** · 🆕
+- [Aftersales Finance Analyst](https://haszno.com/hu/allasok/kulso/820440) – Szentendre · **84**
 - [Finance Analyst - France](https://haszno.com/hu/allasok/kulso/749098) – Szentendre · **77**
 - [Owner Information Coordinator](https://haszno.com/hu/allasok/kulso/740334) – Szentendre · **82**
 - [Service Publications Engineer – Ford Alliances (Geely &amp; Renault)](https://haszno.com/hu/allasok/kulso/740326) – Szentendre · **77**
@@ -9028,11 +9027,11 @@ Haszno Score: **75**/100
 
 ## NielsenIQ (3)
 
-Haszno Score: **86**/100
+Haszno Score: **84**/100
 
 - [Learning Consultant](https://haszno.com/hu/allasok/kulso/754789) – Budapest · remote · **77**
 - [Product Solutions Specialist](https://haszno.com/hu/allasok/kulso/599246) – Budapest · **88**
-- [Data Design Specialist](https://haszno.com/hu/allasok/kulso/599245) – Budapest · **92**
+- [Data Design Specialist](https://haszno.com/hu/allasok/kulso/599245) – Budapest · **88**
 
 ## Nilfisk (2)
 
@@ -9224,3 +9223,9 @@ Haszno Score: **81**/100
 Haszno Score: **85**/100
 
 - [Gyártáselőkészítő (Industrial Engineer)](https://haszno.com/hu/allasok/kulso/831003) – PE · **85**
+
+## Obudai Egyesitett (1)
+
+Haszno Score: **65**/100
+
+- [Gazdasági előadó](https://haszno.com/hu/allasok/kulso/571912) – Bolcsodek · **65**
