@@ -1,13 +1,15 @@
 # Italy – Olaszország
 
-4,406 open jobs · 1,115 companies · Haszno Score 66/100 · 🆕 5 new in 24 h
+4,408 open jobs · 1,115 companies · Haszno Score 66/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **A–O** · [O–W](it-2.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
+- [Cercasi Laureati in Scienze Economiche per Lezioni di Statistica](https://haszno.com/hu/allasok/kulso/845791) – LeTueLezioni – Italy · **77** · 🆕
+- [Insegnante di Tedesco per Aziende](https://haszno.com/hu/allasok/kulso/845831) – LeTueLezioni – Italy · **77** · 🆕
 - [RECRUITER PER RETI DI AFFILIAZIONE POINT LUCE GAS E PAGAMENTI ELETTRONICI](https://haszno.com/hu/allasok/kulso/843574) – Sentra Energia S.p.A. – Brindisi · **66** · 🆕
 - [RECRUITER PER RETI DI AFFILIAZIONE POINT LUCE GAS E PAGAMENTI ELETTRONICI](https://haszno.com/hu/allasok/kulso/843573) – Sentra Energia S.p.A. – Cagliari · **66** · 🆕
 - [RECRUITER PER RETI DI AFFILIAZIONE POINT LUCE GAS E PAGAMENTI ELETTRONICI](https://haszno.com/hu/allasok/kulso/843572) – Sentra Energia S.p.A. – Caltanissetta · **66** · 🆕
@@ -4704,10 +4706,12 @@ Haszno Score: **72**/100
 - [ADDETTO e ADDETTA ALLA MANUTENZIONE MECCANICA](https://haszno.com/hu/allasok/kulso/809077) – Lucca · **72**
 - [MECCANICO e MECCANICA VEICOLI](https://haszno.com/hu/allasok/kulso/807305) – Carrara · **72**
 
-## LeTueLezioni (7)
+## LeTueLezioni (9)
 
-Haszno Score: **71**/100
+Haszno Score: **73**/100
 
+- [Insegnante di Tedesco per Aziende](https://haszno.com/hu/allasok/kulso/845831) – Italy · **77** · 🆕
+- [Cercasi Laureati in Scienze Economiche per Lezioni di Statistica](https://haszno.com/hu/allasok/kulso/845791) – Italy · **77** · 🆕
 - [Traduttore di Tedesco per Lezioni Private Online](https://haszno.com/hu/allasok/kulso/831797) – Italy · **77** · 🆕
 - [Insegnante di Francese - Part Time](https://haszno.com/hu/allasok/kulso/747612) – Italy · **72**
 - [Insegnante per il Sostegno Scolastico e l'Aiuto Compiti - Part Time](https://haszno.com/hu/allasok/kulso/675711) – Italy · **70**
@@ -6108,9 +6112,9 @@ Haszno Score: **68**/100
 
 ## NHRG Agenzia per il lavoro - Filiale di Pordenone (4)
 
-Haszno Score: **68**/100
+Haszno Score: **66**/100
 
-- [Operaio/a per montaggi elettrici](https://haszno.com/hu/allasok/kulso/653565) – Portogruaro (VE) · **70**
+- [Operaio/a per montaggi elettrici](https://haszno.com/hu/allasok/kulso/653565) – Portogruaro (VE) · **65**
 - [OPERAIO/A APPARTENENTE ALLE CATEGORIE PROTETTE (L. 68/99) con patentino del muletto](https://haszno.com/hu/allasok/kulso/614190) – Pordenone (PN) · **70**
 - [Operaio/a per montaggi meccanici](https://haszno.com/hu/allasok/kulso/614031) – Portogruaro (VE) · **65**
 - [Operaio/a per pickng PART TIME](https://haszno.com/hu/allasok/kulso/612077) – Vigasio (VR) · **65**
@@ -6868,12 +6872,3 @@ Haszno Score: **65**/100
 Haszno Score: **59**/100
 
 - [ADDETTO AL FRONT OFFICE](https://haszno.com/hu/allasok/kulso/613156) – Saluzzo (CN) · **59**
-
-## Orienta Filiale di San Bendetto del Tronto (4)
-
-Haszno Score: **61**/100
-
-- [ADDETTO/A ALLA PRODUZIONE - LAVANDERIA INDUSTRIALE E TINTORIA](https://haszno.com/hu/allasok/kulso/554381) – Maltignano (AP) · **61**
-- [ASSISTENTE TECNICO - JUNIOR](https://haszno.com/hu/allasok/kulso/554380) – Castellalto (TE) · **61**
-- [MANOVALI EDILI](https://haszno.com/hu/allasok/kulso/554379) – provincia di L'Aquila · **61**
-- [MANOVALE EDILE](https://haszno.com/hu/allasok/kulso/554378) – Castellalto (TE) · **61**

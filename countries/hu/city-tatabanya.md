@@ -1,15 +1,14 @@
 # Tatabánya · Hungary – Magyarország
 
-29 open jobs · 27 companies · Haszno Score 77/100 · 🆕 4 new in 24 h
+29 open jobs · 27 companies · Haszno Score 77/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
 - [RFP helyszíni ellenőrzési referens (Tatabánya)](https://haszno.com/hu/allasok/kulso/832558) – Magyar Allamkincstar – Tatabánya · **85** · 🆕
 - [Szállítási munkatárs](https://haszno.com/hu/allasok/kulso/832561) – Tatabanya Eromu Kft. – Tatabánya · **81** · 🆕
 - [Értékesítési szaktanácsadó - Tatabánya](https://haszno.com/hu/allasok/kulso/832564) – Hora Hungary Kft. – Tatabánya · **81** · 🆕
-- [Eladó szaktanácsadó-Tatabánya (Tesco)](https://haszno.com/hu/allasok/kulso/832565) – BioTech Usa Kft – Tatabánya · **75** · 🆕
 
 ## Bardi Auto (1)
 
@@ -21,7 +20,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **75**/100
 
-- [Eladó szaktanácsadó-Tatabánya (Tesco)](https://haszno.com/hu/allasok/kulso/832565) – Tatabánya · **75** · 🆕
+- [Eladó szaktanácsadó-Tatabánya (Tesco)](https://haszno.com/hu/allasok/kulso/832565) – Tatabánya · **75**
 
 ## Coloplast Hungary Kft. Tatabanya (1)
 

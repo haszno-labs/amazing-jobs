@@ -1,6 +1,6 @@
 # Switzerland – Svájc
 
-262 open jobs · 37 companies · Haszno Score 73/100 · 🆕 9 new in 24 h
+261 open jobs · 36 companies · Haszno Score 73/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -213,12 +213,6 @@ Haszno Score: **74**/100
 - [Category Clinical Strategy Manager](https://haszno.com/hu/allasok/kulso/549083) – Elvetia · **75**
 - [Head of Connected Consumer Experience](https://haszno.com/hu/allasok/kulso/545885) – Elvetia · **71**
 - [Manufacturing Management Intern](https://haszno.com/hu/allasok/kulso/545285) – Elvetia · **73**
-
-## Neural Concept (1)
-
-Haszno Score: **63**/100
-
-- [Lead Product Quality Engineer &amp; Test Automation](https://haszno.com/hu/allasok/kulso/634238) – Lausanne, Vaud, Switzerland · **63**
 
 ## OTTO'S AG (1)
 

@@ -1,11 +1,12 @@
 # Australia – Ausztrália
 
-110 open jobs · 60 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
+111 open jobs · 60 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [Technical Product Manager - AI Neobank](https://haszno.com/hu/allasok/kulso/845826) – Bjak – Australia · **80** · 🆕
 - [Technical Product Manager - AI Investing](https://haszno.com/hu/allasok/kulso/840476) – Bjak – Australia · **80** · 🆕
 - [VIP &amp; Institutional Sales](https://haszno.com/hu/allasok/kulso/842235) – Binance – Australia · remote · **80** · 🆕
 - [Sales Development Representative - Australia](https://haszno.com/hu/allasok/kulso/836314) – MATTR – Australia · **70** · 🆕
@@ -60,10 +61,11 @@ Haszno Score: **80**/100
 
 - [VIP &amp; Institutional Sales](https://haszno.com/hu/allasok/kulso/842235) – Australia · remote · **80** · 🆕
 
-## Bjak (25)
+## Bjak (26)
 
-Haszno Score: **75**/100
+Haszno Score: **76**/100
 
+- [Technical Product Manager - AI Neobank](https://haszno.com/hu/allasok/kulso/845826) – Australia · **80** · 🆕
 - [Technical Product Manager - AI Investing](https://haszno.com/hu/allasok/kulso/840476) – Australia · **80** · 🆕
 - [Product Owner, Technical - AI Stockbroking](https://haszno.com/hu/allasok/kulso/822709) – Australia · **80**
 - [Product Lead - AI Finance](https://haszno.com/hu/allasok/kulso/822705) – Australia · **80**

@@ -1,12 +1,8 @@
 # Hatvan · Hungary – Magyarország
 
-31 open jobs · 9 companies · Haszno Score 82/100 · 🆕 1 new in 24 h
+31 open jobs · 9 companies · Haszno Score 82/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [Értékesítési szaktanácsadó - Hatvan](https://haszno.com/hu/allasok/kulso/832533) – Hora Hungary Kft. – Hatvan · **81** · 🆕
 
 ## Bosch (15)
 
@@ -38,7 +34,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **81**/100
 
-- [Értékesítési szaktanácsadó - Hatvan](https://haszno.com/hu/allasok/kulso/832533) – Hatvan · **81** · 🆕
+- [Értékesítési szaktanácsadó - Hatvan](https://haszno.com/hu/allasok/kulso/832533) – Hatvan · **81**
 
 ## Johnson Electric Hungary Kft. (1)
 

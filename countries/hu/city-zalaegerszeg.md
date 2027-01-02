@@ -141,9 +141,9 @@ Haszno Score: **75**/100
 
 ## wherewework Jobs (4)
 
-Haszno Score: **81**/100
+Haszno Score: **80**/100
 
 - [ILS Szerviz műveleti vezető](https://haszno.com/hu/allasok/kulso/829253) – Zalaegerszeg · **84**
 - [Raktáros](https://haszno.com/hu/allasok/kulso/819872) – Zalaegerszeg · **84**
 - [On-Site support TeamLead (Hungary Romania)](https://haszno.com/hu/allasok/kulso/807185) – Zalaegerszeg · **80**
-- [Hegesztő](https://haszno.com/hu/allasok/kulso/635303) – Zalaegerszeg · **75**
+- [Hegesztő](https://haszno.com/hu/allasok/kulso/635303) – Zalaegerszeg · **70**

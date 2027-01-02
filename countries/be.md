@@ -1,6 +1,6 @@
 # Belgium
 
-246 open jobs · 38 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
+245 open jobs · 37 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -61,12 +61,6 @@ Haszno Score: **73**/100
 Haszno Score: **78**/100
 
 - [Technical Account Manager - C-UAS](https://haszno.com/hu/allasok/kulso/683796) – Belgium · remote · **78**
-
-## Capyx (1)
-
-Haszno Score: **55**/100
-
-- [Cybersecurity &amp; AI Experts (Medior, Senior, Expert)](https://haszno.com/hu/allasok/kulso/589026) – Brussels, Brussels Region, Belgium · **55**
 
 ## Car Specialist, s. r. o. (2)
 

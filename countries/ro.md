@@ -1,6 +1,6 @@
 # Romania – Románia
 
-1,799 open jobs · 533 companies · Haszno Score 73/100 · 🆕 45 new in 24 h
+1,800 open jobs · 534 companies · Haszno Score 73/100 · 🆕 45 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -8,6 +8,7 @@
 
 - [ASISTENT BROKER, ACCES DIRECT LA MARII ASIGURATORII, ALLIANZ ȚIRIAC, GROUPAMA, GENERALII, SIGNAL INDUNA, NN ETC](https://haszno.com/hu/allasok/kulso/843727) – MORARU V. P. GHEORGHE PERSOANĂ FIZICĂ AUTORIZATĂ – București · remote · **49** · 🆕
 - [Operator Magazin online si masina gravare laser](https://haszno.com/hu/allasok/kulso/843728) – MARINA GIFT S.R.L. – Alba Iulia · **67** · 🆕
+- [ASISTENT(A) DE VANZARI-MAGAZIN DE MODA DAME DIN MALL BANEASA](https://haszno.com/hu/allasok/kulso/844997) – OFY GRUP SRL – București · **77** · 🆕
 - [Fractional Head of Sales (DACH)](https://haszno.com/hu/allasok/kulso/843744) – Remote Labs SRL – București · remote · **88** · 🆕
 - [LLM Application Developer](https://haszno.com/hu/allasok/kulso/843749) – Remote Labs SRL – București · remote · **88** · 🆕
 - [Technical Project Manager](https://haszno.com/hu/allasok/kulso/843839) – Remote Labs SRL – București · remote · **90** · 🆕
@@ -45,7 +46,6 @@
 - [Invoice Resolution Analyst - Indirect Procurement](https://haszno.com/hu/allasok/kulso/843942) – Celestica – Oradea · **78** · 🆕
 - [Manager, Global Quality](https://haszno.com/hu/allasok/kulso/843943) – Celestica – Oradea · **78** · 🆕
 - [SDE Orchestration](https://haszno.com/hu/allasok/kulso/843944) – Atos – Brașov · **76** · 🆕
-- [LEGAL CONTRACT MANAGER](https://haszno.com/hu/allasok/kulso/843945) – Atos – Timișoara · **68** · 🆕
 - … 5 more, marked 🆕 in the company list (all parts)
 
 ## 2D BARCODE SOLUTIONS SRL (1)
@@ -2729,7 +2729,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **69**/100
 
-- [Reprezentant vanzari auto](https://haszno.com/hu/allasok/kulso/843988) – București · **69** · 🆕
+- [Reprezentant vanzari auto](https://haszno.com/hu/allasok/kulso/843988) – București · **69**
 
 ## Mesopotamia (1)
 
@@ -3006,6 +3006,12 @@ Haszno Score: **71**/100
 Haszno Score: **64**/100
 
 - [Bucatar / Ajutor bucatar](https://haszno.com/hu/allasok/kulso/613144) – Fălticeni · **64**
+
+## OFY GRUP SRL (1)
+
+Haszno Score: **77**/100
+
+- [ASISTENT(A) DE VANZARI-MAGAZIN DE MODA DAME DIN MALL BANEASA](https://haszno.com/hu/allasok/kulso/844997) – București · **77** · 🆕
 
 ## Olala! (1)
 

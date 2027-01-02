@@ -1,11 +1,12 @@
 # Thailand – Thaiföld
 
-32 open jobs · 15 companies · Haszno Score 74/100 · 🆕 2 new in 24 h
+33 open jobs · 16 companies · Haszno Score 74/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Chinese Mandarin Consecutive Interpreter](https://haszno.com/hu/allasok/kulso/845737) – Reviver Global – Thailand · **75** · 🆕
 - [Project Manager Digital - German speaking (m/w/x \| Bangkok / Remote)](https://haszno.com/hu/allasok/kulso/836289) – Useware Systems GmbH – Thailand · **78** · 🆕
 - [Security Project Engineer - Data Centres](https://haszno.com/hu/allasok/kulso/831845) – JLL – Thailand · **77** · 🆕
 
@@ -78,6 +79,12 @@ Haszno Score: **77**/100
 Haszno Score: **78**/100
 
 - [Launch Lead, Thailand\: AI oral exams or AI interviews (monthly pay)](https://haszno.com/hu/allasok/kulso/767390) – Thailand · **78**
+
+## Reviver Global (1)
+
+Haszno Score: **75**/100
+
+- [Chinese Mandarin Consecutive Interpreter](https://haszno.com/hu/allasok/kulso/845737) – Thailand · **75** · 🆕
 
 ## Seagate Technology, LLC (1)
 

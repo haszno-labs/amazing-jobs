@@ -1,11 +1,12 @@
 # Portugal – Portugália
 
-79 open jobs · 49 companies · Haszno Score 73/100 · 🆕 8 new in 24 h
+80 open jobs · 50 companies · Haszno Score 73/100 · 🆕 9 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
+- [Cloudflare Security Engineer (Portuguese and English), Portugal or Angola](https://haszno.com/hu/allasok/kulso/845742) – Vigilbase – Angola, Portugal · **70** · 🆕
 - [Senior Security Engineer - Cloud Security](https://haszno.com/hu/allasok/kulso/840653) – OutSystems – Portugal · **70** · 🆕
 - [Customer Success Engineer with Portuguese](https://haszno.com/hu/allasok/kulso/840657) – Infotree Global Solutions – Portugal · **73** · 🆕
 - [Digital Operations Center Engineer](https://haszno.com/hu/allasok/kulso/834859) – EDP S.A. – Portugalia · **76** · 🆕
@@ -338,3 +339,9 @@ Haszno Score: **82**/100
 Haszno Score: **68**/100
 
 - [Application Support Consultant (North America Work Hours)](https://haszno.com/hu/allasok/kulso/763114) – Portugal · **68**
+
+## Vigilbase (1)
+
+Haszno Score: **70**/100
+
+- [Cloudflare Security Engineer (Portuguese and English), Portugal or Angola](https://haszno.com/hu/allasok/kulso/845742) – Angola, Portugal · **70** · 🆕

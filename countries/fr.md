@@ -1,6 +1,6 @@
 # France – Franciaország
 
-751 open jobs · 77 companies · Haszno Score 75/100 · 🆕 10 new in 24 h
+755 open jobs · 77 companies · Haszno Score 75/100 · 🆕 10 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -671,10 +671,14 @@ Haszno Score: **63**/100
 
 - [Cloud Architect](https://haszno.com/hu/allasok/kulso/684548) – France · **63**
 
-## Orange S.A. France (246)
+## Orange S.A. France (250)
 
 Haszno Score: **70**/100
 
+- [Stage - Assistant Marketing Manager - RCS service F/H](https://haszno.com/hu/allasok/kulso/844996) – Franta · **76**
+- [Ingénieur Logiciels et IA des APIs F/H](https://haszno.com/hu/allasok/kulso/844994) – Franta · **76**
+- [Ingénieur Junior RSSI F/H](https://haszno.com/hu/allasok/kulso/844993) – Franta · **76**
+- [MLOps/DataOps Engineer F/H](https://haszno.com/hu/allasok/kulso/844991) – Franta · **78**
 - [Consultant confirmé F/H](https://haszno.com/hu/allasok/kulso/843887) – Franta · **76** · 🆕
 - [Ingénieur commercial Connectivité/Workplace F/H](https://haszno.com/hu/allasok/kulso/843838) – Franta · **76** · 🆕
 - [Architect PHP/Symfony F/H](https://haszno.com/hu/allasok/kulso/843835) – Franta · **76** · 🆕
@@ -1008,9 +1012,9 @@ Haszno Score: **70**/100
 
 ## Salt Search (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Vulnerability Management Analyst &amp; Automation specialist](https://haszno.com/hu/allasok/kulso/544062) – Hauts-de-France · **78**
+- [Vulnerability Management Analyst &amp; Automation specialist](https://haszno.com/hu/allasok/kulso/544062) – Hauts-de-France · **75**
 
 ## Samsara (3)
 

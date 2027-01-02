@@ -1,10 +1,10 @@
 # Management – Menedzsment · Hungary – Magyarország
 
-575 open jobs · 362 companies · Haszno Score 76/100 · 🆕 18 new in 24 h
+574 open jobs · 362 companies · Haszno Score 76/100 · 🆕 16 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (18)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (16)
 
 - [Cloudera szakértő](https://haszno.com/hu/allasok/kulso/841274) – Pont Systems Zrt. – Hungary · **73** · 🆕
 - [Business Analyst or Senior Business Analyst](https://haszno.com/hu/allasok/kulso/841276) – Mckinsey Magyarországi Fióktelepe – Hungary · **75** · 🆕
@@ -22,8 +22,6 @@
 - [Univerzális tanácsadó - Budaörs/Törökbálint](https://haszno.com/hu/allasok/kulso/841200) – Mbh Bank Nyrt. – Budaörs · **85** · 🆕
 - [Master Data specialista](https://haszno.com/hu/allasok/kulso/841287) – Mirbesz Kft. – Biatorbágy · **78** · 🆕
 - [Digital / Media Manager](https://haszno.com/hu/allasok/kulso/829259) – Opella – Budapest · **78** · 🆕
-- [Manager, Vendor Onboarding Design](https://haszno.com/hu/allasok/kulso/827056) – foodora – Budapest · **78** · 🆕
-- [MPS Business Operations Manager DACH](https://haszno.com/hu/allasok/kulso/827054) – Xerox – Budapest · **80** · 🆕
 
 ## A Credit Kft. (1)
 
@@ -181,9 +179,9 @@ Haszno Score: **82**/100
 
 ## Békés Megyei Központi Kórház (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [ápolási igazgató (magasabb vezető)](https://haszno.com/hu/allasok/kulso/754814) – Orosháza · **83**
+- [ápolási igazgató (magasabb vezető)](https://haszno.com/hu/allasok/kulso/754814) – Orosháza · **78**
 
 ## Beyond New Concept Advisory Kft. (2)
 
@@ -584,13 +582,12 @@ Haszno Score: **83**/100
 
 - [ÜIK csoportvezető](https://haszno.com/hu/allasok/kulso/832513) – Győr · **83**
 
-## Ebury (3)
+## Ebury (2)
 
-Haszno Score: **79**/100
+Haszno Score: **82**/100
 
 - [Client Portfolio Manager / FX Dealer](https://haszno.com/hu/allasok/kulso/672363) – Budapest · **73**
 - [Client Portfolio Manager / FX Dealer](https://haszno.com/hu/allasok/kulso/667053) – Budapest · **91**
-- [Client Portfolio Manager / FX Dealer](https://haszno.com/hu/allasok/kulso/530284) – Budapest · **74**
 
 ## Ecseg Farm Kft. (1)
 
@@ -728,7 +725,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **79**/100
 
-- [Manager, Vendor Onboarding Design](https://haszno.com/hu/allasok/kulso/827056) – Budapest · **78** · 🆕
+- [Manager, Vendor Onboarding Design](https://haszno.com/hu/allasok/kulso/827056) – Budapest · **78**
 - [Senior Workforce Management Analyst](https://haszno.com/hu/allasok/kulso/810699) – Budapest · **80**
 - [Service Operations Lead](https://haszno.com/hu/allasok/kulso/783363) – Budapest · **78**
 
@@ -1217,9 +1214,9 @@ Haszno Score: **83**/100
 
 ## Lvc Digital (1)
 
-Haszno Score: **62**/100
+Haszno Score: **58**/100
 
-- [Online Póker Üzletágvezető (Head of Online Poker)](https://haszno.com/hu/allasok/kulso/261299) – Budapest · **62**
+- [Online Póker Üzletágvezető (Head of Online Poker)](https://haszno.com/hu/allasok/kulso/261299) – Budapest · **58**
 
 ## Magyar Agrar Elelmiszergazdasagi és Videkfejlesztesi Kamara (1)
 
@@ -2383,7 +2380,7 @@ Haszno Score: **74**/100
 
 Haszno Score: **80**/100
 
-- [MPS Business Operations Manager DACH](https://haszno.com/hu/allasok/kulso/827054) – Budapest · **80** · 🆕
+- [MPS Business Operations Manager DACH](https://haszno.com/hu/allasok/kulso/827054) – Budapest · **80**
 
 ## Yettel Hungary (2)
 

@@ -30,9 +30,9 @@ Haszno Score: **75**/100
 
 ## Bonafarm Zrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Senior OpEx mérnök](https://haszno.com/hu/allasok/kulso/532555) – Szeged · **78**
+- [Senior OpEx mérnök](https://haszno.com/hu/allasok/kulso/532555) – Szeged · **75**
 
 ## Bonto Kft. (1)
 

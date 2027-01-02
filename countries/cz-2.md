@@ -1,10 +1,16 @@
 # Czechia – Csehország
 
-7,784 open jobs · 4,606 companies · Haszno Score 67/100 · 🆕 10 new in 24 h
+7,785 open jobs · 4,607 companies · Haszno Score 67/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [1](cz.md) · **2** · [3](cz-3.md)
+
+## HP TRONIC, s.r.o. (1)
+
+Haszno Score: **59**/100
+
+- [Maséři (kromě odborných masérů ve zdravotnictví)](https://haszno.com/hu/allasok/kulso/560696) – Czechia · **59**
 
 ## HPM Solution s.r.o. (1)
 

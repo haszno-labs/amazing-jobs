@@ -1,11 +1,12 @@
 # Customer service – Ügyfélszolgálat · Hungary – Magyarország
 
-168 open jobs · 114 companies · Haszno Score 77/100 · 🆕 9 new in 24 h
+169 open jobs · 115 companies · Haszno Score 77/100 · 🆕 10 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
+- [Customer Success Manager](https://haszno.com/hu/allasok/kulso/845828) – iSpeedtoLead – Armenia, Azerbaijan, Bulgaria, Canada, Egypt, Georgia, Germany, Hungary, Moldova, Netherlands, Poland, Portugal, Romania, Serbia, Spain, Ukraine, United Kingdom, United States · **80** · 🆕
 - [Customer Service Representative (EMEA)](https://haszno.com/hu/allasok/kulso/841237) – Apex Tool Group Hungaria Kft. – Győr · **78** · 🆕
 - [Ügyfélszolgálati tanácsadó](https://haszno.com/hu/allasok/kulso/841357) – Borondy Zsuzsanna Erzsebet – Mosonmagyaróvár · **73** · 🆕
 - [Ügyfélkapcsolati munkatárs](https://haszno.com/hu/allasok/kulso/841179) – H Derma Kft. – Budapest · **78** · 🆕
@@ -344,6 +345,12 @@ Haszno Score: **76**/100
 Haszno Score: **93**/100
 
 - [Customer Service Operations Analyst](https://haszno.com/hu/allasok/kulso/465302) – Budapest, Hungary · remote · **93**
+
+## iSpeedtoLead (1)
+
+Haszno Score: **80**/100
+
+- [Customer Success Manager](https://haszno.com/hu/allasok/kulso/845828) – Armenia, Azerbaijan, Bulgaria, Canada, Egypt, Georgia, Germany, Hungary, Moldova, Netherlands, Poland, Portugal, Romania, Serbia, Spain, Ukraine, United Kingdom, United States · **80** · 🆕
 
 ## Jab Josef Anstoetz Kg Magyarországi Kozvetlen Kereskedelmi Kepviselete (1)
 
@@ -688,10 +695,10 @@ Haszno Score: **80**/100
 
 ## VELUX (2)
 
-Haszno Score: **75**/100
+Haszno Score: **73**/100
 
 - [Dutch-Speaking Customer Service Representative](https://haszno.com/hu/allasok/kulso/658081) – Budapest · **75**
-- [Vevőszolgálati tanácsadó](https://haszno.com/hu/allasok/kulso/624261) – Budapest · **75**
+- [Vevőszolgálati tanácsadó](https://haszno.com/hu/allasok/kulso/624261) – Budapest · **70**
 
 ## Velux Magyarország Lkr Kft. (1)
 

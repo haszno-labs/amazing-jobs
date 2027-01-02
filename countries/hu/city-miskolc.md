@@ -1,11 +1,12 @@
 # Miskolc · Hungary – Magyarország
 
-82 open jobs · 29 companies · Haszno Score 80/100 · 🆕 2 new in 24 h
+83 open jobs · 29 companies · Haszno Score 80/100 · 🆕 3 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Targoncavezető](https://haszno.com/hu/allasok/kulso/844969) – Humán Centrum Kft. – Miskolc · **82** · 🆕
 - [Villamos célgépépítő technikus /McP - kéziszerszám gyár/](https://haszno.com/hu/allasok/kulso/829261) – wherewework Jobs – Miskolc · **84** · 🆕
 - [HR gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/841271) – Mind-Diák Iskolaszövetkezet – Miskolc · **85** · 🆕
 
@@ -131,10 +132,11 @@ Haszno Score: **76**/100
 
 - [Senior Bér- és TB ügyintéző](https://haszno.com/hu/allasok/kulso/650794) – Miskolc · **76**
 
-## Humán Centrum Kft. (1)
+## Humán Centrum Kft. (2)
 
-Haszno Score: **81**/100
+Haszno Score: **82**/100
 
+- [Targoncavezető](https://haszno.com/hu/allasok/kulso/844969) – Miskolc · **82** · 🆕
 - [Karbantartó műszerész](https://haszno.com/hu/allasok/kulso/560338) – Miskolc · **81**
 
 ## Joyson Safety Systems Hungary Kft. (2)

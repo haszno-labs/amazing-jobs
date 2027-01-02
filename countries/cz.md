@@ -1,14 +1,15 @@
 # Czechia – Csehország
 
-7,784 open jobs · 4,606 companies · Haszno Score 67/100 · 🆕 10 new in 24 h
+7,785 open jobs · 4,607 companies · Haszno Score 67/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 **1** · [2](cz-2.md) · [3](cz-3.md)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
 - [Obchodní konzultant \| 2Bminer](https://haszno.com/hu/allasok/kulso/843569) – 2Bminer.com – Praha · **74** · 🆕
+- [Technical Account Manager - Openshift Container Platform](https://haszno.com/hu/allasok/kulso/845804) – Red Hat – Czechia · **73** · 🆕
 - [Stavbyvedoucí](https://haszno.com/hu/allasok/kulso/843583) – ManpowerGroup s.r.o. – Pardubický kraj · **84** · 🆕
 - [Stavební Přípravář](https://haszno.com/hu/allasok/kulso/843582) – ManpowerGroup s.r.o. – Královéhradecký kraj · **84** · 🆕
 - [Rozpočtář/ka staveb – hydroizolace a tepelné izolace.](https://haszno.com/hu/allasok/kulso/843581) – ManpowerGroup s.r.o. – Pardubický kraj · **86** · 🆕
@@ -10745,9 +10746,3 @@ Haszno Score: **62**/100
 
 - [DĚLNÍK (m/ž) v oblasti výstavby budov](https://haszno.com/hu/allasok/kulso/560121) – Czechia · **62**
 - [KVALIFIKOVANÝ STAVEBNÍ DĚLNÍK (m/ž) hlavní stavební výroby](https://haszno.com/hu/allasok/kulso/560119) – Czechia · **62**
-
-## HP TRONIC, s.r.o. (1)
-
-Haszno Score: **59**/100
-
-- [Maséři (kromě odborných masérů ve zdravotnictví)](https://haszno.com/hu/allasok/kulso/560696) – Czechia · **59**

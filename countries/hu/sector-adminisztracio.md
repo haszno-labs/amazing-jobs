@@ -519,9 +519,9 @@ Haszno Score: **70**/100
 
 ## GE HealthCare (1)
 
-Haszno Score: **81**/100
+Haszno Score: **76**/100
 
-- [HR Manager - Fixed term contract](https://haszno.com/hu/allasok/kulso/774545) – Budapest · **81**
+- [HR Manager - Fixed term contract](https://haszno.com/hu/allasok/kulso/774545) – Budapest · **76**
 
 ## GE Vernova (1)
 

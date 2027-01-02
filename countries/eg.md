@@ -1,11 +1,12 @@
 # Egypt – Egyiptom
 
-30 open jobs · 22 companies · Haszno Score 71/100 · 🆕 2 new in 24 h
+31 open jobs · 23 companies · Haszno Score 71/100 · 🆕 3 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
+- [Arabic Consecutive Interpreter -Inexperienced](https://haszno.com/hu/allasok/kulso/845807) – Reviver Global – Egypt · **75** · 🆕
 - [Team Coordinator](https://haszno.com/hu/allasok/kulso/836256) – TSMG – Egypt · **80** · 🆕
 - [Senior Data Engineer - 3-months Contract](https://haszno.com/hu/allasok/kulso/831842) – COGNNA – Egypt · **73** · 🆕
 
@@ -122,6 +123,12 @@ Haszno Score: **63**/100
 Haszno Score: **70**/100
 
 - [IT Hardware Purchaser](https://haszno.com/hu/allasok/kulso/662150) – Egypt · **70**
+
+## Reviver Global (1)
+
+Haszno Score: **75**/100
+
+- [Arabic Consecutive Interpreter -Inexperienced](https://haszno.com/hu/allasok/kulso/845807) – Egypt · **75** · 🆕
 
 ## Robusta Technology Group (1)
 

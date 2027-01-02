@@ -1,6 +1,6 @@
 # United Kingdom – Egyesült Királyság
 
-4,983 open jobs · 1,090 companies · Haszno Score 76/100 · 🆕 37 new in 24 h
+4,985 open jobs · 1,094 companies · Haszno Score 76/100 · 🆕 37 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -129,6 +129,12 @@ Haszno Score: **73**/100
 
 - [Full stack .NET Developer (Data Management solutions)](https://haszno.com/hu/allasok/kulso/638108) – United Kingdom · **73**
 
+## PTC (1)
+
+Haszno Score: **75**/100
+
+- [Principal Regional Enablement Lead Sales](https://haszno.com/hu/allasok/kulso/845772) – United Kingdom · **75** · 🆕
+
 ## Purchasing Professionals Ltd (1)
 
 Haszno Score: **79**/100
@@ -178,10 +184,10 @@ Haszno Score: **68**/100
 
 ## qed legal (2)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
 - [Senior Compliance Analyst](https://haszno.com/hu/allasok/kulso/554400) – Greater Manchester · **73**
-- [Employment Law Paralegal](https://haszno.com/hu/allasok/kulso/544273) – Harrogate · **74**
+- [Employment Law Paralegal](https://haszno.com/hu/allasok/kulso/544273) – Harrogate · **71**
 
 ## Qoria (1)
 
@@ -222,10 +228,10 @@ Haszno Score: **72**/100
 
 ## Quantum Scholars (3)
 
-Haszno Score: **73**/100
+Haszno Score: **72**/100
 
 - [AP/EOTAS Tutor](https://haszno.com/hu/allasok/kulso/544470) – Wokingham · **71**
-- [English and Literacy Tutor](https://haszno.com/hu/allasok/kulso/544063) – Minehead · **74**
+- [English and Literacy Tutor](https://haszno.com/hu/allasok/kulso/544063) – Minehead · **71**
 - [Primary Outreach Tutor](https://haszno.com/hu/allasok/kulso/541704) – Worcester · **74**
 
 ## Qube recruitment (1)
@@ -529,9 +535,16 @@ Haszno Score: **81**/100
 - [Employment Advisor](https://haszno.com/hu/allasok/kulso/544290) – London · **79**
 - [Mental Health Career Coach](https://haszno.com/hu/allasok/kulso/544289) – Uxbridge · **79**
 - [Graduate Employment Coach - Charity Sector](https://haszno.com/hu/allasok/kulso/544284) – Uxbridge · **81**
-- [Graduate Employment Coach - Charity Sector](https://haszno.com/hu/allasok/kulso/544277) – London · **84**
+- [Graduate Employment Coach - Charity Sector](https://haszno.com/hu/allasok/kulso/544277) – London · **81**
 - [Graduate Employment Coach - Charity Sector](https://haszno.com/hu/allasok/kulso/541691) – Uxbridge · **84**
 - [Business Development Executive – Charity Sector](https://haszno.com/hu/allasok/kulso/541689) – Uxbridge · **82**
+
+## Red Hat (2)
+
+Haszno Score: **75**/100
+
+- [Financial Controller](https://haszno.com/hu/allasok/kulso/618679) – London · **74**
+- [Finance Manager](https://haszno.com/hu/allasok/kulso/610990) – Chichester · **76**
 
 ## Red King Resourcing (1)
 
@@ -544,13 +557,6 @@ Haszno Score: **71**/100
 Haszno Score: **80**/100
 
 - [Manager, EMEA Community (Contract)](https://haszno.com/hu/allasok/kulso/688515) – United Kingdom · remote · **80**
-
-## Redhat (2)
-
-Haszno Score: **75**/100
-
-- [Financial Controller](https://haszno.com/hu/allasok/kulso/618679) – London · **74**
-- [Finance Manager](https://haszno.com/hu/allasok/kulso/610990) – Chichester · **76**
 
 ## RedTech Recruitment (1)
 
@@ -1269,6 +1275,12 @@ Haszno Score: **71**/100
 
 - [Operations Manager](https://haszno.com/hu/allasok/kulso/613087) – Aylesford · **71**
 
+## Sainsbury's (1)
+
+Haszno Score: **70**/100
+
+- [Offsite Digital Trading Director](https://haszno.com/hu/allasok/kulso/845805) – United Kingdom · **70** · 🆕
+
 ## SalesCaptain (1)
 
 Haszno Score: **71**/100
@@ -1310,14 +1322,14 @@ Haszno Score: **74**/100
 
 ## SANZA Teaching Agency (6)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Lunchtime supervisor - January start in Brent](https://haszno.com/hu/allasok/kulso/557041) – South Brent · **75**
 - [Higher Level Teaching Assistant (HLTA) - Primary School - Brent](https://haszno.com/hu/allasok/kulso/556917) – South Brent · **75**
 - [Float Teaching Assistant - Aspiring Teachers - Brent](https://haszno.com/hu/allasok/kulso/556418) – South Brent · **73**
 - [Early Years Teaching Assistant - Brent](https://haszno.com/hu/allasok/kulso/554709) – South Brent · **75**
 - [Nursery Nurse](https://haszno.com/hu/allasok/kulso/554705) – North London · **71**
-- [Supply Teaching in West London](https://haszno.com/hu/allasok/kulso/544064) – Harrow · **74**
+- [Supply Teaching in West London](https://haszno.com/hu/allasok/kulso/544064) – Harrow · **71**
 
 ## Schindler UK &amp; Ireland (9)
 
@@ -2346,7 +2358,7 @@ Haszno Score: **72**/100
 
 Haszno Score: **75**/100
 
-- [Student Support Officer](https://haszno.com/hu/allasok/kulso/843914) – Corby · **77**
+- [Student Support Officer](https://haszno.com/hu/allasok/kulso/843914) – Corby · **73**
 - [Minibus Driver &amp; Student Support](https://haszno.com/hu/allasok/kulso/843903) – Clitheroe · **75**
 - [Drama Students and Graduates](https://haszno.com/hu/allasok/kulso/820548) – Swindon · **80**
 - [Student Support Worker (SEMH)](https://haszno.com/hu/allasok/kulso/787609) – Blackpool · **73**
@@ -2513,13 +2525,13 @@ Haszno Score: **71**/100
 
 ## Turning Point (5)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
 - [Recovery Support Worker](https://haszno.com/hu/allasok/kulso/651130) – Bognor Regis · **74**
 - [Family Safeguarding Recovery Worker](https://haszno.com/hu/allasok/kulso/608660) – Didcot · **78**
-- [Drug and Alcohol Client Advisor](https://haszno.com/hu/allasok/kulso/550061) – Manchester · **68**
+- [Drug and Alcohol Client Advisor](https://haszno.com/hu/allasok/kulso/550061) – Manchester · **73**
 - [Marketing Coordinator](https://haszno.com/hu/allasok/kulso/550060) – Trowbridge · **70**
-- [Assistant Psychologist - MHTR](https://haszno.com/hu/allasok/kulso/543620) – Leicester · **75**
+- [Assistant Psychologist - MHTR](https://haszno.com/hu/allasok/kulso/543620) – Leicester · **80**
 
 ## TutorSpace GmbH (1)
 
@@ -2945,7 +2957,7 @@ Haszno Score: **71**/100
 
 ## Witherslack Group (14)
 
-Haszno Score: **75**/100
+Haszno Score: **76**/100
 
 - [Maintenance Worker](https://haszno.com/hu/allasok/kulso/651126) – Wolverhampton · **76**
 - [Senior Administrator](https://haszno.com/hu/allasok/kulso/651124) – Bradford · **78**
@@ -2960,7 +2972,7 @@ Haszno Score: **75**/100
 - [Assistant Head Teacher](https://haszno.com/hu/allasok/kulso/617069) – Bolton · **76**
 - [Speech &amp; Language Therapist](https://haszno.com/hu/allasok/kulso/606225) – Birmingham · **76**
 - [Assistant Head Teacher](https://haszno.com/hu/allasok/kulso/606224) – Tadworth · **76**
-- [Designated Safeguarding Lead](https://haszno.com/hu/allasok/kulso/555128) – Bristol · **72**
+- [Designated Safeguarding Lead](https://haszno.com/hu/allasok/kulso/555128) – Bristol · **77**
 
 ## WM Morrisons (21)
 

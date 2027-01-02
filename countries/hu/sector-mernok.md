@@ -1,10 +1,10 @@
 # Engineering – Mérnöki munka · Hungary – Magyarország
 
-263 open jobs · 177 companies · Haszno Score 77/100 · 🆕 15 new in 24 h
+263 open jobs · 177 companies · Haszno Score 77/100 · 🆕 14 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (14)
 
 - [Risk Engineer](https://haszno.com/hu/allasok/kulso/841188) – Uniqa Biztosito Zartkoruen Mukodo Reszvenytarsasag – Budapest · **83** · 🆕
 - [Mechatronikai technikus(Budapest)](https://haszno.com/hu/allasok/kulso/841332) – Bardi Auto – Budapest · **85** · 🆕
@@ -20,7 +20,6 @@
 - [EHS Expert](https://haszno.com/hu/allasok/kulso/832524) – Beck And Partners Kft. – Hungary · **77** · 🆕
 - [Projektmérnök](https://haszno.com/hu/allasok/kulso/832525) – Grafton Recruitment – Debrecen · **77** · 🆕
 - [Projektmérnök](https://haszno.com/hu/allasok/kulso/832551) – Smr Hungary – Turkeve · **70** · 🆕
-- [Szerviztechnikus](https://haszno.com/hu/allasok/kulso/832554) – Trenkwalder – Jaszarokszallas · **77** · 🆕
 
 ## Affidea SA (1)
 
@@ -112,9 +111,9 @@ Haszno Score: **75**/100
 
 ## Bonafarm Zrt. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **75**/100
 
-- [Senior OpEx mérnök](https://haszno.com/hu/allasok/kulso/532555) – Szeged · **78**
+- [Senior OpEx mérnök](https://haszno.com/hu/allasok/kulso/532555) – Szeged · **75**
 
 ## Borsod Abauj Zemplen Varmegyei Kozponti Kórház és Egyetemi Oktatokorhaz (1)
 
@@ -1054,7 +1053,7 @@ Haszno Score: **68**/100
 Haszno Score: **73**/100
 
 - [Product Development Engineer](https://haszno.com/hu/allasok/kulso/832573) – Balassagyarmat · **77** · 🆕
-- [Szerviztechnikus](https://haszno.com/hu/allasok/kulso/832554) – Jaszarokszallas · **77** · 🆕
+- [Szerviztechnikus](https://haszno.com/hu/allasok/kulso/832554) – Jaszarokszallas · **77**
 - [Minőségirányítási mérnök](https://haszno.com/hu/allasok/kulso/832543) – Hungary · **69**
 - [Szerviztechnikus](https://haszno.com/hu/allasok/kulso/813713) – Tiszakecske · **77**
 - [Szerviztechnikus](https://haszno.com/hu/allasok/kulso/703671) – Szombathely · **70**
@@ -1159,10 +1158,10 @@ Haszno Score: **75**/100
 
 ## Yanfeng (2)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
 - [Advanced Manufacturing Engineer](https://haszno.com/hu/allasok/kulso/635299) – Pápa · **69**
-- [Senior Industrial Engineer](https://haszno.com/hu/allasok/kulso/635298) – Pápa · **71**
+- [Senior Industrial Engineer](https://haszno.com/hu/allasok/kulso/635298) – Pápa · **66**
 
 ## Zollner Kft. (1)
 

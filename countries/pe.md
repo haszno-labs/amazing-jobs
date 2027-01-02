@@ -1,11 +1,14 @@
 # Peru
 
-102 open jobs · 21 companies · Haszno Score 75/100 · 🆕 7 new in 24 h
+105 open jobs · 21 companies · Haszno Score 75/100 · 🆕 10 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
+- [R E M O T O ! / Claro Perú / Atención al cliente / No ventas / Turno Tarde - Tra](https://haszno.com/hu/allasok/kulso/845773) – MDY – Peru · **77** · 🆕
+- [Asesor de atencion al cliente Remoto / Trabaja desde casa - Capacitaciones corta](https://haszno.com/hu/allasok/kulso/845810) – MDY – Peru · **77** · 🆕
+- [Trabaja con Alfin Banco/ capa 2 dias/ Ingreso Directo /Remoto /Expe minima 3 mes](https://haszno.com/hu/allasok/kulso/845833) – Partner Service SAC – Peru · **85** · 🆕
 - [Asesor(a) de Atención al Cliente / Sin Experiencia / Turno Tarde / Remoto / Sin](https://haszno.com/hu/allasok/kulso/840524) – MDY – Peru · **77** · 🆕
 - [Trabaja todo en casa Asesor de ventas / Capa de solo 11 dias y firmas contrato /](https://haszno.com/hu/allasok/kulso/840546) – Konecta Brasil – Peru · **77** · 🆕
 - [Asesor de Ventas Turno Tarde Fijo (clientes interesados) / Trabajo Remoto para t](https://haszno.com/hu/allasok/kulso/840547) – TRUSTCORP SAC – Peru · **81** · 🆕
@@ -122,10 +125,12 @@ Haszno Score: **72**/100
 - [Asesores de ventas / turno mañana/ remoto Lima y Callao - Comisiones sin tope ha](https://haszno.com/hu/allasok/kulso/661978) – Peru · **70**
 - [Asesor de ventas / Turno Mañana / R E M O TO / Entregamos PC desdes que firmas d](https://haszno.com/hu/allasok/kulso/647978) – Peru · **70**
 
-## MDY (24)
+## MDY (26)
 
 Haszno Score: **75**/100
 
+- [Asesor de atencion al cliente Remoto / Trabaja desde casa - Capacitaciones corta](https://haszno.com/hu/allasok/kulso/845810) – Peru · **77** · 🆕
+- [R E M O T O ! / Claro Perú / Atención al cliente / No ventas / Turno Tarde - Tra](https://haszno.com/hu/allasok/kulso/845773) – Peru · **77** · 🆕
 - [Asesor(a) de Atención al Cliente / Sin Experiencia / Turno Tarde / Remoto / Sin](https://haszno.com/hu/allasok/kulso/840524) – Peru · **77** · 🆕
 - [Oportunidad Laboral Remota/Atención al Cliente /Full Time - Ingreso inmediato](https://haszno.com/hu/allasok/kulso/836283) – Peru · **77** · 🆕
 - [R.E.M.O.T.O. Asesor Telefónico/Horario Fijo/Descanso Fijo Domingos - Pagos Puntu](https://haszno.com/hu/allasok/kulso/836247) – Peru · **77** · 🆕
@@ -168,10 +173,11 @@ Haszno Score: **77**/100
 
 - [Bootcamp QA LAB (Sólo provincias) - Remoto](https://haszno.com/hu/allasok/kulso/840614) – Peru · **77** · 🆕
 
-## Partner Service SAC (21)
+## Partner Service SAC (22)
 
-Haszno Score: **79**/100
+Haszno Score: **80**/100
 
+- [Trabaja con Alfin Banco/ capa 2 dias/ Ingreso Directo /Remoto /Expe minima 3 mes](https://haszno.com/hu/allasok/kulso/845833) – Peru · **85** · 🆕
 - [Inicia mañana mismo!! asesor de upgrade desde casa / Remoto/ turno mañana / semi](https://haszno.com/hu/allasok/kulso/827392) – Peru · **75**
 - [Trabajo Remoto/ Desde casa/ Asesores para Upgrade/ 6 Horas/ 8 Horas/ Ingreso fác](https://haszno.com/hu/allasok/kulso/812997) – Peru · **85**
 - [¡Buscamos Asesores Y Teleoperadores Para Claro! ¡Elige Tu Horario De 6 U 8 Horas](https://haszno.com/hu/allasok/kulso/798431) – Peru · **85**

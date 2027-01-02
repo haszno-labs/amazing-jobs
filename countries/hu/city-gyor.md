@@ -1,11 +1,12 @@
 # Győr · Hungary – Magyarország
 
-75 open jobs · 50 companies · Haszno Score 77/100 · 🆕 4 new in 24 h
+77 open jobs · 51 companies · Haszno Score 78/100 · 🆕 5 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [Megtaláljuk a számodra megfelelő GYŐRI diákmunkát (WHC02275)](https://haszno.com/hu/allasok/kulso/845935) – WHC Diák Iskolaszövetkezet – Győr · **82** · 🆕
 - [Customer Service Representative (EMEA)](https://haszno.com/hu/allasok/kulso/841237) – Apex Tool Group Hungaria Kft. – Győr · **78** · 🆕
 - [Befektetési tanácsadó](https://haszno.com/hu/allasok/kulso/841189) – Borondy Zsuzsanna Erzsebet – Győr · **73** · 🆕
 - [Biztosítási szaktanácsadó](https://haszno.com/hu/allasok/kulso/841238) – Borondy Zsuzsanna Erzsebet – Győr · **73** · 🆕
@@ -88,10 +89,10 @@ Haszno Score: **72**/100
 
 ## DS Smith (2)
 
-Haszno Score: **78**/100
+Haszno Score: **76**/100
 
 - [Gépbeállító](https://haszno.com/hu/allasok/kulso/783362) – Győr · **78**
-- [Üzemi targoncás](https://haszno.com/hu/allasok/kulso/708713) – Győr · **78**
+- [Üzemi targoncás](https://haszno.com/hu/allasok/kulso/708713) – Győr · **73**
 
 ## E On Eszak Dunantuli Aramhalozati Zrt. (3)
 
@@ -305,6 +306,12 @@ Haszno Score: **73**/100
 
 - [Supply chain team leader](https://haszno.com/hu/allasok/kulso/741084) – Győr · **73**
 
+## UNION Vienna Insurance Group Biztosító Zrt. (1)
+
+Haszno Score: **88**/100
+
+- [Pénzügyi tanácsadó](https://haszno.com/hu/allasok/kulso/845938) – Győr · **88**
+
 ## UNION Vienna Insurance Group Biztosító Zrt. Szombathelyi Igazgatóság (1)
 
 Haszno Score: **86**/100
@@ -317,10 +324,11 @@ Haszno Score: **78**/100
 
 - [Áruházvezető - Győr](https://haszno.com/hu/allasok/kulso/641784) – Győr · **78**
 
-## WHC Diák Iskolaszövetkezet (6)
+## WHC Diák Iskolaszövetkezet (7)
 
-Haszno Score: **87**/100
+Haszno Score: **86**/100
 
+- [Megtaláljuk a számodra megfelelő GYŐRI diákmunkát (WHC02275)](https://haszno.com/hu/allasok/kulso/845935) – Győr · **82** · 🆕
 - [Kasszás/áruösszekészítő diákmunka a győri Tescoban! (WHC024106)](https://haszno.com/hu/allasok/kulso/821241) – Győr · **90**
 - [Szobalány diákmunka Győr (WHC023217)](https://haszno.com/hu/allasok/kulso/821237) – Győr · **88**
 - [Karbantrató gyakornoki diákmunka (WHC024142)](https://haszno.com/hu/allasok/kulso/819921) – Győr · **85**

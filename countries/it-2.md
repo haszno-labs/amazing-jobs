@@ -1,10 +1,19 @@
 # Italy – Olaszország
 
-4,406 open jobs · 1,115 companies · Haszno Score 66/100 · 🆕 5 new in 24 h
+4,408 open jobs · 1,115 companies · Haszno Score 66/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 [A–O](it.md) · **O–W**
+
+## Orienta Filiale di San Bendetto del Tronto (4)
+
+Haszno Score: **61**/100
+
+- [ADDETTO/A ALLA PRODUZIONE - LAVANDERIA INDUSTRIALE E TINTORIA](https://haszno.com/hu/allasok/kulso/554381) – Maltignano (AP) · **61**
+- [ASSISTENTE TECNICO - JUNIOR](https://haszno.com/hu/allasok/kulso/554380) – Castellalto (TE) · **61**
+- [MANOVALI EDILI](https://haszno.com/hu/allasok/kulso/554379) – provincia di L'Aquila · **61**
+- [MANOVALE EDILE](https://haszno.com/hu/allasok/kulso/554378) – Castellalto (TE) · **61**
 
 ## Orienta Filiale di San Bonifacio (63)
 

@@ -1,10 +1,10 @@
 # IT · Hungary – Magyarország
 
-371 open jobs · 229 companies · Haszno Score 77/100 · 🆕 11 new in 24 h
+371 open jobs · 229 companies · Haszno Score 77/100 · 🆕 9 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
 
 - [Servicenow Developer](https://haszno.com/hu/allasok/kulso/841273) – Pont Systems Zrt. – Hungary · **73** · 🆕
 - [Salesforce Developer (m/f/d)](https://haszno.com/hu/allasok/kulso/841275) – Cws International Kereskedelmi és Szolgáltató Kft. – Hungary · **73** · 🆕
@@ -15,8 +15,6 @@
 - [DevOps Platform Engineer](https://haszno.com/hu/allasok/kulso/841285) – Hungarocontrol Zrt. – Budapest · **88** · 🆕
 - [Solution Architect](https://haszno.com/hu/allasok/kulso/829788) – MOL Group – Budapest · **82** · 🆕
 - [Database Quality and Integration Tester](https://haszno.com/hu/allasok/kulso/841286) – Hydro Extrusion Hungary Kft. – Budapest · **83** · 🆕
-- [Staff Engineer Unit Process Development / Engineering (f/m/div)](https://haszno.com/hu/allasok/kulso/827057) – Infineon Technologies – Cegléd · **75** · 🆕
-- [SAP Key User](https://haszno.com/hu/allasok/kulso/832553) – Trenkwalder – Jaszarokszallas · **77** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -690,7 +688,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **75**/100
 
-- [Staff Engineer Unit Process Development / Engineering (f/m/div)](https://haszno.com/hu/allasok/kulso/827057) – Cegléd · **75** · 🆕
+- [Staff Engineer Unit Process Development / Engineering (f/m/div)](https://haszno.com/hu/allasok/kulso/827057) – Cegléd · **75**
 
 ## Innovative Software Solutions Kft. (2)
 
@@ -1159,9 +1157,9 @@ Haszno Score: **71**/100
 
 ## SCADA GROUP (1)
 
-Haszno Score: **70**/100
+Haszno Score: **65**/100
 
-- [IRÁNYÍTÁSTECHNIKAI RENDSZERMÉRNÖK](https://haszno.com/hu/allasok/kulso/774542) – Budapest Metropolitan Area · **70**
+- [IRÁNYÍTÁSTECHNIKAI RENDSZERMÉRNÖK](https://haszno.com/hu/allasok/kulso/774542) – Budapest Metropolitan Area · **65**
 
 ## Scania Hungaria Kft. (1)
 
@@ -1376,7 +1374,7 @@ Haszno Score: **71**/100
 
 Haszno Score: **77**/100
 
-- [SAP Key User](https://haszno.com/hu/allasok/kulso/832553) – Jaszarokszallas · **77** · 🆕
+- [SAP Key User](https://haszno.com/hu/allasok/kulso/832553) – Jaszarokszallas · **77**
 - [MES támogató munkatárs](https://haszno.com/hu/allasok/kulso/794346) – Debrecen · **77**
 
 ## Trenkwalder Hungary (1)

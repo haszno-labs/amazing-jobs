@@ -1,11 +1,13 @@
 # Mexico – Mexikó
 
-164 open jobs · 102 companies · Haszno Score 73/100 · 🆕 13 new in 24 h
+166 open jobs · 103 companies · Haszno Score 73/100 · 🆕 15 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (13)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (15)
 
+- [Senior Meta Media Buyer and Creative Strategist](https://haszno.com/hu/allasok/kulso/845735) – Sweat Pants Agency – Mexico · **75** · 🆕
+- [Senior ML / AI Engineer (USD 5K/month)](https://haszno.com/hu/allasok/kulso/845832) – NOUS Latam – Mexico · **70** · 🆕
 - [Sr. Sales Operations Analyst](https://haszno.com/hu/allasok/kulso/842238) – Samsara – Mexico · remote · **78** · 🆕
 - [Sales Recovery Specialist - Pet Supplements](https://haszno.com/hu/allasok/kulso/840512) – Tribe Wellness Sales, Inc. – Mexico · **78** · 🆕
 - [Regional Sales Director, Enterprise Select](https://haszno.com/hu/allasok/kulso/840550) – Samsara – Mexico · **77** · 🆕
@@ -414,6 +416,12 @@ Haszno Score: **77**/100
 
 - [Senior Software Engineer](https://haszno.com/hu/allasok/kulso/788538) – Mexico · **77**
 
+## NOUS Latam (1)
+
+Haszno Score: **70**/100
+
+- [Senior ML / AI Engineer (USD 5K/month)](https://haszno.com/hu/allasok/kulso/845832) – Mexico · **70** · 🆕
+
 ## NTT DATA (1)
 
 Haszno Score: **72**/100
@@ -551,10 +559,11 @@ Haszno Score: **70**/100
 - [(Spanish and English) Account Manager (Mexico, remote)](https://haszno.com/hu/allasok/kulso/569297) – Mexico · **70**
 - [(Spanish and English) Account Manager (United States, remote)](https://haszno.com/hu/allasok/kulso/551574) – Mexico · **70**
 
-## Sweat Pants Agency (1)
+## Sweat Pants Agency (2)
 
 Haszno Score: **75**/100
 
+- [Senior Meta Media Buyer and Creative Strategist](https://haszno.com/hu/allasok/kulso/845735) – Mexico · **75** · 🆕
 - [Media Buyer / Creative Strategist](https://haszno.com/hu/allasok/kulso/798496) – Mexico · **75**
 
 ## Sweetcarolinatravels (1)

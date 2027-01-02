@@ -5,7 +5,15 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/co.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2027-01-02T08:27:05.981Z</updated>
+  <updated>2027-01-02T11:11:23.303Z</updated>
+  <entry>
+    <title>Digital Operations Manager – Christie</title>
+    <id>https://haszno.com/hu/allasok/kulso/845740</id>
+    <link href="https://haszno.com/hu/allasok/kulso/845740"/>
+    <published>2027-01-02T08:45:36.000Z</published>
+    <updated>2027-01-02T08:45:36.000Z</updated>
+    <summary>Colombia · Haszno Score 73/100</summary>
+  </entry>
   <entry>
     <title>CONSULTOR SSFF – PERCEPTIO S.A.S</title>
     <id>https://haszno.com/hu/allasok/kulso/840499</id>
@@ -397,13 +405,5 @@
     <published>2026-12-27T07:38:19.000Z</published>
     <updated>2026-12-31T20:11:26.857Z</updated>
     <summary>Colombia · Haszno Score 68/100</summary>
-  </entry>
-  <entry>
-    <title>Asesores de Servicio al Cliente – EMTELCO S.A.</title>
-    <id>https://haszno.com/hu/allasok/kulso/738411</id>
-    <link href="https://haszno.com/hu/allasok/kulso/738411"/>
-    <published>2026-12-27T07:29:29.000Z</published>
-    <updated>2026-12-31T20:11:26.857Z</updated>
-    <summary>Colombia · Haszno Score 70/100</summary>
   </entry>
 </feed>

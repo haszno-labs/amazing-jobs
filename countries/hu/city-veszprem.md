@@ -1,6 +1,6 @@
 # Veszprém · Hungary – Magyarország
 
-46 open jobs · 35 companies · Haszno Score 76/100
+47 open jobs · 35 companies · Haszno Score 76/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -184,14 +184,14 @@ Haszno Score: **83**/100
 
 ## Valeo (6)
 
-Haszno Score: **74**/100
+Haszno Score: **73**/100
 
 - [Project Buyer](https://haszno.com/hu/allasok/kulso/735381) – Veszprém · **75**
 - [Projekt logisztikus (Supply Chain PTM)](https://haszno.com/hu/allasok/kulso/706653) – Veszprém · **75**
 - [Projekt logisztikus (Supply Chain PTM)](https://haszno.com/hu/allasok/kulso/706652) – Veszprém · **73**
 - [Tesztmérnök](https://haszno.com/hu/allasok/kulso/706648) – Veszprém · **75**
 - [Project Launch Manager](https://haszno.com/hu/allasok/kulso/702950) – Veszprém · **73**
-- [VIE Finance Controller](https://haszno.com/hu/allasok/kulso/635304) – Veszprém · **71**
+- [VIE Finance Controller](https://haszno.com/hu/allasok/kulso/635304) – Veszprém · **66**
 
 ## Valeo Auto Electric Magyarország Kft. (2)
 
@@ -218,9 +218,10 @@ Haszno Score: **70**/100
 
 - [HR BUSINESS PARTNER (VESZPRÉM)](https://haszno.com/hu/allasok/kulso/644124) – Veszprém · **70**
 
-## WHC PERSONAL KFT. (2)
+## WHC PERSONAL KFT. (3)
 
 Haszno Score: **89**/100
 
+- [Anyagmozgató (WHC013844)](https://haszno.com/hu/allasok/kulso/845960) – Veszprém · **88**
 - [Villamos karbantartó műszerész (WHC014082)](https://haszno.com/hu/allasok/kulso/819917) – Veszprém · **90**
 - [Veszprém környéki munkalehetőségek szakirányú végzettséggel (WHC014090)](https://haszno.com/hu/allasok/kulso/818346) – Veszprém · **88**

@@ -5,7 +5,7 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/cz.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2027-01-02T09:11:39.091Z</updated>
+  <updated>2027-01-02T11:11:23.303Z</updated>
   <entry>
     <title>Obchodní konzultant | 2Bminer – 2Bminer.com</title>
     <id>https://haszno.com/hu/allasok/kulso/843569</id>
@@ -13,6 +13,14 @@
     <published>2027-01-02T07:59:09.000Z</published>
     <updated>2027-01-02T07:59:09.000Z</updated>
     <summary>Praha · Haszno Score 74/100</summary>
+  </entry>
+  <entry>
+    <title>Technical Account Manager - Openshift Container Platform – Red Hat</title>
+    <id>https://haszno.com/hu/allasok/kulso/845804</id>
+    <link href="https://haszno.com/hu/allasok/kulso/845804"/>
+    <published>2027-01-02T04:33:12.000Z</published>
+    <updated>2027-01-02T04:33:12.000Z</updated>
+    <summary>Czechia · Haszno Score 73/100</summary>
   </entry>
   <entry>
     <title>Stavbyvedoucí – ManpowerGroup s.r.o.</title>
@@ -397,13 +405,5 @@
     <published>2026-12-30T00:00:00.000Z</published>
     <updated>2026-12-30T00:00:00.000Z</updated>
     <summary>Jablonec nad Nisou · Haszno Score 73/100</summary>
-  </entry>
-  <entry>
-    <title>UKLÍZEČ/-KA A POMOCNÁ SÍLA V KUCHYNI – TRANSA spol. s r.o.</title>
-    <id>https://haszno.com/hu/allasok/kulso/818428</id>
-    <link href="https://haszno.com/hu/allasok/kulso/818428"/>
-    <published>2026-12-30T00:00:00.000Z</published>
-    <updated>2026-12-30T00:00:00.000Z</updated>
-    <summary>Opava · Haszno Score 60/100</summary>
   </entry>
 </feed>

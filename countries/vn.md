@@ -6,7 +6,7 @@
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
 
-- [Korean Consecutive Interpreter](https://haszno.com/hu/allasok/kulso/836261) – Reviver Global – Vietnam · **73** · 🆕
+- [Korean Consecutive Interpreter](https://haszno.com/hu/allasok/kulso/836261) – Reviver Global – Vietnam · **75** · 🆕
 - [UX Designer (HCMC)](https://haszno.com/hu/allasok/kulso/831828) – Second Talent – Vietnam · **70** · 🆕
 - [Experienced Hmong Interpreter](https://haszno.com/hu/allasok/kulso/831871) – AsiaLocalize – Vietnam · **77** · 🆕
 
@@ -100,9 +100,9 @@ Haszno Score: **70**/100
 
 ## Reviver Global (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Korean Consecutive Interpreter](https://haszno.com/hu/allasok/kulso/836261) – Vietnam · **73** · 🆕
+- [Korean Consecutive Interpreter](https://haszno.com/hu/allasok/kulso/836261) – Vietnam · **75** · 🆕
 
 ## Second Talent (1)
 

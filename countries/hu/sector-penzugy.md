@@ -1,6 +1,6 @@
 # Finance – Pénzügy · Hungary – Magyarország
 
-365 open jobs · 220 companies · Haszno Score 77/100 · 🆕 22 new in 24 h
+365 open jobs · 221 companies · Haszno Score 77/100 · 🆕 22 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -236,9 +236,9 @@ Haszno Score: **81**/100
 
 ## Castrol (1)
 
-Haszno Score: **86**/100
+Haszno Score: **82**/100
 
-- [ARC SME](https://haszno.com/hu/allasok/kulso/603518) – Hungary - Budapest · **86**
+- [ARC SME](https://haszno.com/hu/allasok/kulso/603518) – Hungary - Budapest · **82**
 
 ## Chart Industries, Inc. (3)
 
@@ -385,12 +385,11 @@ Haszno Score: **73**/100
 
 - [Élelmiszerbiztonsági auditor](https://haszno.com/hu/allasok/kulso/332695) – Albertirsa · **73**
 
-## Ebury (2)
+## Ebury (1)
 
-Haszno Score: **83**/100
+Haszno Score: **91**/100
 
 - [Junior FX Structurer](https://haszno.com/hu/allasok/kulso/667055) – Budapest · **91**
-- [Junior FX Structurer](https://haszno.com/hu/allasok/kulso/530286) – Budapest · **74**
 
 ## Elastic Packaging Kft. (1)
 
@@ -719,9 +718,9 @@ Haszno Score: **74**/100
 
 ## Jabil Circuit Magyarország Kft. (1)
 
-Haszno Score: **73**/100
+Haszno Score: **70**/100
 
-- [Junior treasury analyst](https://haszno.com/hu/allasok/kulso/532480) – Szombathely · **73**
+- [Junior treasury analyst](https://haszno.com/hu/allasok/kulso/532480) – Szombathely · **70**
 
 ## Jobsgarden (1)
 
@@ -1154,10 +1153,10 @@ Haszno Score: **92**/100
 
 ## Profession Services (2)
 
-Haszno Score: **70**/100
+Haszno Score: **69**/100
 
 - [Senior könyvelő](https://haszno.com/hu/allasok/kulso/572077) – Budapest · **70**
-- [Bérszámfejtő és tb ügyintéző](https://haszno.com/hu/allasok/kulso/524158) – Budapest · **70**
+- [Bérszámfejtő és tb ügyintéző](https://haszno.com/hu/allasok/kulso/524158) – Budapest · **67**
 
 ## Prohuman Zrt. (2)
 
@@ -1379,6 +1378,12 @@ Haszno Score: **83**/100
 - [Lakossági tanácsadó - Pécs](https://haszno.com/hu/allasok/kulso/741075) – Pécs · **83**
 - [Jelzáloghitel tanácsadó - Békéscsaba](https://haszno.com/hu/allasok/kulso/532533) – Békéscsaba · **83**
 
+## UNION Vienna Insurance Group Biztosító Zrt. (1)
+
+Haszno Score: **88**/100
+
+- [Pénzügyi tanácsadó](https://haszno.com/hu/allasok/kulso/845938) – Győr · **88**
+
 ## UNION Vienna Insurance Group Biztosító Zrt. Szombathelyi Igazgatóság (4)
 
 Haszno Score: **86**/100
@@ -1396,9 +1401,9 @@ Haszno Score: **77**/100
 
 ## Valeo (1)
 
-Haszno Score: **71**/100
+Haszno Score: **66**/100
 
-- [VIE Finance Controller](https://haszno.com/hu/allasok/kulso/635304) – Veszprém · **71**
+- [VIE Finance Controller](https://haszno.com/hu/allasok/kulso/635304) – Veszprém · **66**
 
 ## Varga Istvan (1)
 
@@ -1462,9 +1467,9 @@ Haszno Score: **69**/100
 
 ## WHC Ltd (1)
 
-Haszno Score: **88**/100
+Haszno Score: **83**/100
 
-- [Payroll Specialist](https://haszno.com/hu/allasok/kulso/774549) – Budapest · **88**
+- [Payroll Specialist](https://haszno.com/hu/allasok/kulso/774549) – Budapest · **83**
 
 ## wherewework Jobs (3)
 

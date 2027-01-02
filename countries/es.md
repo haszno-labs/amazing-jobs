@@ -1,18 +1,18 @@
 # Spain – Spanyolország
 
-235 open jobs · 112 companies · Haszno Score 73/100 · 🆕 7 new in 24 h
+237 open jobs · 114 companies · Haszno Score 73/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
+- [Senior Mobile Engineer (Flutter / React Native)](https://haszno.com/hu/allasok/kulso/845741) – Space Dinosaurs – Spain · **70** · 🆕
+- [Senior Program Manager](https://haszno.com/hu/allasok/kulso/845829) – HSP Group – Spain · **80** · 🆕
 - [Senior Treasury Specialist](https://haszno.com/hu/allasok/kulso/840505) – BMAT – Spain · **73** · 🆕
 - [Senior Software Engineer (Mobile SDK, Android)](https://haszno.com/hu/allasok/kulso/840650) – Ookla – Spain · **75** · 🆕
 - [DevOps Engineer](https://haszno.com/hu/allasok/kulso/836234) – Allot – Spain · **70** · 🆕
 - [iOS Developer](https://haszno.com/hu/allasok/kulso/837596) – Airalo – Spain · remote · **85** · 🆕
 - [GenAI Engineer](https://haszno.com/hu/allasok/kulso/830450) – Minsait – Madrid, Community of Madrid, Spain · **69** · 🆕
-- [Basque (Euskara) &amp; English \| Remote Customer Support \| Phone &amp; Email \| Spain](https://haszno.com/hu/allasok/kulso/831920) – ModSquad – Spain · **78** · 🆕
-- [(Senior) Manager Quality Management Medical Devices &amp; Combination Products (m/f/](https://haszno.com/hu/allasok/kulso/827278) – Fresenius Group – Spain · **70** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -249,7 +249,7 @@ Haszno Score: **78**/100
 
 Haszno Score: **70**/100
 
-- [(Senior) Manager Quality Management Medical Devices &amp; Combination Products (m/f/](https://haszno.com/hu/allasok/kulso/827278) – Spain · **70** · 🆕
+- [(Senior) Manager Quality Management Medical Devices &amp; Combination Products (m/f/](https://haszno.com/hu/allasok/kulso/827278) – Spain · **70**
 
 ## Fusion Consulting (2)
 
@@ -313,6 +313,12 @@ Haszno Score: **70**/100
 Haszno Score: **69**/100
 
 - [Senior Machine Learning Engineer, Pricing &amp; Customization](https://haszno.com/hu/allasok/kulso/620936) – Spain · remote · **69**
+
+## HSP Group (1)
+
+Haszno Score: **80**/100
+
+- [Senior Program Manager](https://haszno.com/hu/allasok/kulso/845829) – Spain · **80** · 🆕
 
 ## IBER - CARGO, spol. s r.o. (1)
 
@@ -413,7 +419,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **78**/100
 
-- [Basque (Euskara) &amp; English \| Remote Customer Support \| Phone &amp; Email \| Spain](https://haszno.com/hu/allasok/kulso/831920) – Spain · **78** · 🆕
+- [Basque (Euskara) &amp; English \| Remote Customer Support \| Phone &amp; Email \| Spain](https://haszno.com/hu/allasok/kulso/831920) – Spain · **78**
 
 ## Moniepoint (1)
 
@@ -429,9 +435,9 @@ Haszno Score: **65**/100
 
 ## OGA.ai (1)
 
-Haszno Score: **64**/100
+Haszno Score: **59**/100
 
-- [Generative AI Engineer](https://haszno.com/hu/allasok/kulso/635310) – Camas, Andalusia, Spain · **64**
+- [Generative AI Engineer](https://haszno.com/hu/allasok/kulso/635310) – Camas, Andalusia, Spain · **59**
 
 ## Omilia (1)
 
@@ -651,6 +657,12 @@ Haszno Score: **68**/100
 - [My Test Job for SBS Spain](https://haszno.com/hu/allasok/kulso/689782) – Spain · **70**
 - [Programador Cobol con francés](https://haszno.com/hu/allasok/kulso/689778) – Spain · **70**
 - [Programador/a Senior Java (Sevilla)](https://haszno.com/hu/allasok/kulso/689765) – Spain · **70**
+
+## Space Dinosaurs (1)
+
+Haszno Score: **70**/100
+
+- [Senior Mobile Engineer (Flutter / React Native)](https://haszno.com/hu/allasok/kulso/845741) – Spain · **70** · 🆕
 
 ## START Center for Cancer Research (1)
 

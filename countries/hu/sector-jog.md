@@ -1,13 +1,12 @@
 # Legal – Jog · Hungary – Magyarország
 
-69 open jobs · 53 companies · Haszno Score 77/100 · 🆕 2 new in 24 h
+69 open jobs · 53 companies · Haszno Score 77/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Junior Lawyer / Legal Assistant](https://haszno.com/hu/allasok/kulso/841288) – Lg Electronics Magyar Kft. – Hungary · **75** · 🆕
-- [Jogtanácsos (Munkajogi terület)](https://haszno.com/hu/allasok/kulso/841291) – Magyar Posta Zrt. – Budapest · **85** · 🆕
 
 ## Abacus Medicine Group (2)
 
@@ -197,7 +196,7 @@ Haszno Score: **83**/100
 
 Haszno Score: **85**/100
 
-- [Jogtanácsos (Munkajogi terület)](https://haszno.com/hu/allasok/kulso/841291) – Budapest · **85** · 🆕
+- [Jogtanácsos (Munkajogi terület)](https://haszno.com/hu/allasok/kulso/841291) – Budapest · **85**
 
 ## Magyar Turisztikai Ugynokseg Zrt. (1)
 

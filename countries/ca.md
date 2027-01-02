@@ -1,11 +1,15 @@
 # Canada – Kanada
 
-394 open jobs · 241 companies · Haszno Score 72/100 · 🆕 31 new in 24 h
+398 open jobs · 241 companies · Haszno Score 72/100 · 🆕 32 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (31)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (32)
 
+- [Scaled Implementation Consultant, Canada](https://haszno.com/hu/allasok/kulso/845744) – Samsara – Canada · **77** · 🆕
+- [Senior Meta Media Buyer and Creative Strategist](https://haszno.com/hu/allasok/kulso/845751) – Sweat Pants Agency – Canada · **75** · 🆕
+- [Banquier Virtuel Senior- Mandatoire Certification RISR et expérience crédit](https://haszno.com/hu/allasok/kulso/845756) – BMO – Canada · **73** · 🆕
+- [Ecommerce Performance Marketing Manager](https://haszno.com/hu/allasok/kulso/845765) – Sweat Pants Agency – Canada · **75** · 🆕
 - [Senior Software Engineer (Conductor)](https://haszno.com/hu/allasok/kulso/840485) – PocketHealth – Canada · **70** · 🆕
 - [Release Train Engineer](https://haszno.com/hu/allasok/kulso/840514) – TJX – Canada · **77** · 🆕
 - [Client Support Coordinator](https://haszno.com/hu/allasok/kulso/840525) – Elevate Reach – Canada · **70** · 🆕
@@ -34,9 +38,6 @@
 - [Head of Technology and AI](https://haszno.com/hu/allasok/kulso/831812) – Aequilibrium – Canada · **75** · 🆕
 - [Senior Machine Learning Engineer](https://haszno.com/hu/allasok/kulso/833573) – Mozilla – Canada · remote · **80** · 🆕
 - [Work From Home - Sales Representative](https://haszno.com/hu/allasok/kulso/831861) – American Income Life Insurance Company – Canada · **75** · 🆕
-- [Business Development Representative, DBX Agent Cloud](https://haszno.com/hu/allasok/kulso/833585) – Dropbox – Canada · remote · **82** · 🆕
-- [Senior Growth Manager, Demand](https://haszno.com/hu/allasok/kulso/833595) – Liftoff – Canada · remote · **80** · 🆕
-- [Content Marketing Strategist (Canada)](https://haszno.com/hu/allasok/kulso/833597) – Brafton – Canada · remote · **80** · 🆕
 
 ## 3Y Health (3)
 
@@ -238,17 +239,18 @@ Haszno Score: **65**/100
 
 - [Marketing Writer - Part Time](https://haszno.com/hu/allasok/kulso/657437) – Canada · **65**
 
-## BMO (1)
+## BMO (2)
 
-Haszno Score: **68**/100
+Haszno Score: **71**/100
 
+- [Banquier Virtuel Senior- Mandatoire Certification RISR et expérience crédit](https://haszno.com/hu/allasok/kulso/845756) – Canada · **73** · 🆕
 - [Senior MPS Service Rep](https://haszno.com/hu/allasok/kulso/707441) – Canada · **68**
 
 ## Brafton (2)
 
 Haszno Score: **78**/100
 
-- [Content Marketing Strategist (Canada)](https://haszno.com/hu/allasok/kulso/833597) – Canada · remote · **80** · 🆕
+- [Content Marketing Strategist (Canada)](https://haszno.com/hu/allasok/kulso/833597) – Canada · remote · **80**
 - [Remote Content Marketing Strategist (Canada)](https://haszno.com/hu/allasok/kulso/782979) – Canada · **75**
 
 ## BTA Design Services (1)
@@ -433,7 +435,7 @@ Haszno Score: **73**/100
 
 Haszno Score: **76**/100
 
-- [Business Development Representative, DBX Agent Cloud](https://haszno.com/hu/allasok/kulso/833585) – Canada · remote · **82** · 🆕
+- [Business Development Representative, DBX Agent Cloud](https://haszno.com/hu/allasok/kulso/833585) – Canada · remote · **82**
 - [Global Sales Productivity Lead](https://haszno.com/hu/allasok/kulso/652664) – Canada · **70**
 
 ## Eastwood &amp;\#038; Cleef (1)
@@ -847,7 +849,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **80**/100
 
-- [Senior Growth Manager, Demand](https://haszno.com/hu/allasok/kulso/833595) – Canada · remote · **80** · 🆕
+- [Senior Growth Manager, Demand](https://haszno.com/hu/allasok/kulso/833595) – Canada · remote · **80**
 
 ## Lightspeed Commerce (4)
 
@@ -1222,10 +1224,11 @@ Haszno Score: **71**/100
 
 - [Data Platform Enablement Lead](https://haszno.com/hu/allasok/kulso/642850) – Canada · remote · **71**
 
-## Samsara (4)
+## Samsara (5)
 
 Haszno Score: **75**/100
 
+- [Scaled Implementation Consultant, Canada](https://haszno.com/hu/allasok/kulso/845744) – Canada · **77** · 🆕
 - [Account Development Representative - Canada](https://haszno.com/hu/allasok/kulso/814733) – Canada · remote · **78**
 - [Applied Scientist, Safety AI](https://haszno.com/hu/allasok/kulso/814726) – Canada · remote · **78**
 - [Sales Director, Mid-Market](https://haszno.com/hu/allasok/kulso/767360) – Canada · **72**
@@ -1239,9 +1242,9 @@ Haszno Score: **78**/100
 
 ## Scopely (1)
 
-Haszno Score: **73**/100
+Haszno Score: **71**/100
 
-- [Senior Product Analyst - Tiki Solitaire Tripeaks](https://haszno.com/hu/allasok/kulso/706484) – Canada · remote · **73**
+- [Senior Product Analyst - Tiki Solitaire Tripeaks](https://haszno.com/hu/allasok/kulso/706484) – Canada · remote · **71**
 
 ## Search Atlas (1)
 
@@ -1338,10 +1341,12 @@ Haszno Score: **66**/100
 
 - [Senior AI Engineer](https://haszno.com/hu/allasok/kulso/655972) – Toronto, Ontario, Canada · **66**
 
-## Sweat Pants Agency (2)
+## Sweat Pants Agency (4)
 
 Haszno Score: **75**/100
 
+- [Ecommerce Performance Marketing Manager](https://haszno.com/hu/allasok/kulso/845765) – Canada · **75** · 🆕
+- [Senior Meta Media Buyer and Creative Strategist](https://haszno.com/hu/allasok/kulso/845751) – Canada · **75** · 🆕
 - [Media Buyer / Creative Strategist](https://haszno.com/hu/allasok/kulso/840582) – Canada · **75** · 🆕
 - [Paid Social Strategist, Ecommerce](https://haszno.com/hu/allasok/kulso/831800) – Canada · **75** · 🆕
 
@@ -1525,9 +1530,9 @@ Haszno Score: **72**/100
 
 ## Vertex Inc. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Principal Technical Program Manager (Compliance &amp; Return)](https://haszno.com/hu/allasok/kulso/738513) – Canada · **78**
+- [Principal Technical Program Manager (Compliance &amp; Return)](https://haszno.com/hu/allasok/kulso/738513) – Canada · **80**
 
 ## Vision33 (1)
 

@@ -1,11 +1,12 @@
 # United Arab Emirates – Egyesült Arab Emírségek
 
-35 open jobs · 30 companies · Haszno Score 73/100 · 🆕 4 new in 24 h
+36 open jobs · 31 companies · Haszno Score 73/100 · 🆕 5 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (5)
 
+- [IT Major Incident Manager – Digital Payments &amp; FinTech](https://haszno.com/hu/allasok/kulso/845785) – XAD Technologies – United Arab Emirates · **70** · 🆕
 - [Enterprise Account Executive](https://haszno.com/hu/allasok/kulso/840562) – Kong Inc. – United Arab Emirates · **77** · 🆕
 - [Legal Counsel](https://haszno.com/hu/allasok/kulso/836430) – RGH-Global Limited – United Arab Emirates · **83** · 🆕
 - [Business Development Manager](https://haszno.com/hu/allasok/kulso/831758) – Colab – United Arab Emirates · **70** · 🆕
@@ -189,6 +190,12 @@ Haszno Score: **70**/100
 Haszno Score: **71**/100
 
 - [AI Engineer](https://haszno.com/hu/allasok/kulso/655430) – Dubai, United Arab Emirates · **71**
+
+## XAD Technologies (1)
+
+Haszno Score: **70**/100
+
+- [IT Major Incident Manager – Digital Payments &amp; FinTech](https://haszno.com/hu/allasok/kulso/845785) – United Arab Emirates · **70** · 🆕
 
 ## Zscaler (1)
 

@@ -1,6 +1,6 @@
 # Czechia – Csehország
 
-7,784 open jobs · 4,606 companies · Haszno Score 67/100 · 🆕 10 new in 24 h
+7,785 open jobs · 4,607 companies · Haszno Score 67/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -604,6 +604,12 @@ Haszno Score: **74**/100
 Haszno Score: **77**/100
 
 - [Senior Fullstack Developer PHP Symfony &amp; Vue 3 (Full-Remote, Hradec Králové výhodou)](https://haszno.com/hu/allasok/kulso/755396) – Hradec Králové · **77**
+
+## Red Hat (1)
+
+Haszno Score: **73**/100
+
+- [Technical Account Manager - Openshift Container Platform](https://haszno.com/hu/allasok/kulso/845804) – Czechia · **73** · 🆕
 
 ## Red Hat Czech s.r.o. (1)
 

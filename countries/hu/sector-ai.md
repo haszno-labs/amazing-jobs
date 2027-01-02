@@ -1,12 +1,8 @@
 # AI – MI · Hungary – Magyarország
 
-56 open jobs · 37 companies · Haszno Score 76/100 · 🆕 1 new in 24 h
+56 open jobs · 37 companies · Haszno Score 76/100
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
-
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
-
-- [AI Engineer – Agentic AI](https://haszno.com/hu/allasok/kulso/827067) – Bosch Hungary – Budapest · **76** · 🆕
 
 ## Axelera AI (1)
 
@@ -38,7 +34,7 @@ Haszno Score: **85**/100
 
 Haszno Score: **76**/100
 
-- [AI Engineer – Agentic AI](https://haszno.com/hu/allasok/kulso/827067) – Budapest · **76** · 🆕
+- [AI Engineer – Agentic AI](https://haszno.com/hu/allasok/kulso/827067) – Budapest · **76**
 
 ## Cast AI (1)
 

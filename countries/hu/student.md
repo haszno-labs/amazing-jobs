@@ -1,11 +1,12 @@
 # Student and casual work – Diákmunka, alkalmi munka · Hungary – Magyarország
 
-615 open jobs · 137 companies · Haszno Score 79/100 · 🆕 10 new in 24 h
+621 open jobs · 138 companies · Haszno Score 79/100 · 🆕 10 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
 
+- [Megtaláljuk a számodra megfelelő GYŐRI diákmunkát (WHC02275)](https://haszno.com/hu/allasok/kulso/845935) – WHC Diák Iskolaszövetkezet – Győr · **82** · 🆕
 - [Pártfogó toborzó](https://haszno.com/hu/allasok/kulso/843571) – Mind-Diák Iskolaszövetkezet – Szeged · **84** · 🆕
 - [HR toborzási gyakornok](https://haszno.com/hu/allasok/kulso/841259) – Furge Diak Iskolaszövetkezet – Budapest · **85** · 🆕
 - [HR gyakornok](https://haszno.com/hu/allasok/kulso/841260) – Furge Diak Iskolaszövetkezet – Budapest · **85** · 🆕
@@ -15,7 +16,6 @@
 - [Account manager - Diákmunka](https://haszno.com/hu/allasok/kulso/841360) – Tudatos Diak Iskolaszövetkezet – Hungary · **75** · 🆕
 - [QC labor támogató gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/841222) – Mind-Diák Iskolaszövetkezet – Hungary · **77** · 🆕
 - [HR gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/841271) – Mind-Diák Iskolaszövetkezet – Miskolc · **85** · 🆕
-- [QA gyakornok - Termékellenőrzés - diákmunka](https://haszno.com/hu/allasok/kulso/841229) – Mind-Diák Iskolaszövetkezet – Veresegyhaz · **85** · 🆕
 
 ## Abai Fórum Étterem (1)
 
@@ -87,9 +87,9 @@ Haszno Score: **78**/100
 
 ## Békés Megyei Központi Kórház (1)
 
-Haszno Score: **83**/100
+Haszno Score: **78**/100
 
-- [ápolási igazgató (magasabb vezető)](https://haszno.com/hu/allasok/kulso/754814) – Orosháza · **83**
+- [ápolási igazgató (magasabb vezető)](https://haszno.com/hu/allasok/kulso/754814) – Orosháza · **78**
 
 ## Beled Város Önkormányzata (1)
 
@@ -708,7 +708,7 @@ Haszno Score: **80**/100
 - [Sales Excellence Intern - Italian Speaker - diákmunka](https://haszno.com/hu/allasok/kulso/841348) – Hungary · **77** · 🆕
 - [HR gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/841271) – Miskolc · **85** · 🆕
 - [HR gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/841263) – Hungary · **77** · 🆕
-- [QA gyakornok - Termékellenőrzés - diákmunka](https://haszno.com/hu/allasok/kulso/841229) – Veresegyhaz · **85** · 🆕
+- [QA gyakornok - Termékellenőrzés - diákmunka](https://haszno.com/hu/allasok/kulso/841229) – Veresegyhaz · **85**
 - [QC labor támogató gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/841222) – Hungary · **77** · 🆕
 - [EHS gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/823276) – Fuzesgyarmat · **85**
 - [Környezetvédelmi gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/823266) – Veresegyhaz · **85**
@@ -1243,9 +1243,9 @@ Haszno Score: **78**/100
 
 ## UNION Vienna Insurance Group Biztosító Zrt. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **83**/100
 
-- [Nemzetközi gépjármű kárrendező (angol nyelvtudással)](https://haszno.com/hu/allasok/kulso/671788) – Budapest · **80**
+- [Nemzetközi gépjármű kárrendező (angol nyelvtudással)](https://haszno.com/hu/allasok/kulso/671788) – Budapest · **83**
 
 ## Váci Tankerületi Központ (1)
 
@@ -1265,6 +1265,12 @@ Haszno Score: **78**/100
 
 - [SZERVIZ- ÉS KARBANTARTÁS TÁMOGATÓ MÉRNÖK](https://haszno.com/hu/allasok/kulso/635897) – Veszprém · **78**
 
+## VINDORNYASZŐLŐS KÖZSÉG ÖNKORMÁNYZATA (1)
+
+Haszno Score: **73**/100
+
+- [falugondnok](https://haszno.com/hu/allasok/kulso/845940) – Vindornyaszőlős · **73**
+
 ## Volga Partners (2)
 
 Haszno Score: **72**/100
@@ -1272,10 +1278,15 @@ Haszno Score: **72**/100
 - [AI Evaluator - Musicians, Singers &amp; Music Students (0-3 Yrs) \| Middle East](https://haszno.com/hu/allasok/kulso/658080) – Hungary · remote · **73**
 - [Spanish (Spain) \| Tax, Accounting &amp; Auditing Specialist (SME) - AI Evaluator](https://haszno.com/hu/allasok/kulso/658077) – Hungary · remote · **71**
 
-## WHC Diák Iskolaszövetkezet (34)
+## WHC Diák Iskolaszövetkezet (39)
 
-Haszno Score: **86**/100
+Haszno Score: **87**/100
 
+- [Pénztáros &amp; árutöltő Kiskunhalason (WHC024063)](https://haszno.com/hu/allasok/kulso/845975) – Kiskunhalas · **90**
+- [Minőségügyi gyakornok (WHC024119)](https://haszno.com/hu/allasok/kulso/845973) – Újhartyán · **90**
+- [Csomagoló diákmunka (WHC021887)](https://haszno.com/hu/allasok/kulso/845968) – Sárvár · **88**
+- [Árufeltöltő, kasszás (WHC023103)](https://haszno.com/hu/allasok/kulso/845961) – Tiszafüred · **90**
+- [Megtaláljuk a számodra megfelelő GYŐRI diákmunkát (WHC02275)](https://haszno.com/hu/allasok/kulso/845935) – Győr · **82** · 🆕
 - [Repair termeléstámogató mérnök gyakornok (WHC023931)](https://haszno.com/hu/allasok/kulso/830998) – Veresegyház · **92**
 - [Kasszás diákmunka- Komárom (WHC023462)](https://haszno.com/hu/allasok/kulso/821262) – Komárom · **85**
 - [Hétvégi diákmunka (WHC022101)](https://haszno.com/hu/allasok/kulso/821260) – Szombathely · **83**
@@ -1313,6 +1324,6 @@ Haszno Score: **86**/100
 
 ## WHC Ltd (1)
 
-Haszno Score: **88**/100
+Haszno Score: **83**/100
 
-- [Payroll Specialist](https://haszno.com/hu/allasok/kulso/774549) – Budapest · **88**
+- [Payroll Specialist](https://haszno.com/hu/allasok/kulso/774549) – Budapest · **83**

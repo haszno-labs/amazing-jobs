@@ -1,12 +1,13 @@
 # Hospitality – Vendéglátás · Hungary – Magyarország
 
-212 open jobs · 96 companies · Haszno Score 77/100 · 🆕 11 new in 24 h
+213 open jobs · 97 companies · Haszno Score 77/100 · 🆕 12 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (12)
 
 - [Reggelizető szakács](https://haszno.com/hu/allasok/kulso/841368) – Hotel Garam Kft. – Budapest · **78** · 🆕
+- [Vendéglátásból ingatlanba – ingatlantanácsadó a XVIII. kerületben](https://haszno.com/hu/allasok/kulso/845933) – JKMB Kft – Budapest XVIII. kerület · **86** · 🆕
 - [Konyhai kisegítő](https://haszno.com/hu/allasok/kulso/832583) – Lirego Kft. – Monor · **78** · 🆕
 - [Éttermi munkatárs - Móricz Zsigmond körtér](https://haszno.com/hu/allasok/kulso/841373) – Kfc – Budapest · **77** · 🆕
 - [Éttermi munkatárs - Újpest Stop Shop](https://haszno.com/hu/allasok/kulso/841372) – Kfc – Budapest · **77** · 🆕
@@ -272,6 +273,12 @@ Haszno Score: **73**/100
 Haszno Score: **75**/100
 
 - [Utazásszervező munkatárs](https://haszno.com/hu/allasok/kulso/392397) – Kaposvár · **75**
+
+## JKMB Kft (1)
+
+Haszno Score: **86**/100
+
+- [Vendéglátásból ingatlanba – ingatlantanácsadó a XVIII. kerületben](https://haszno.com/hu/allasok/kulso/845933) – Budapest XVIII. kerület · **86** · 🆕
 
 ## JLL (2)
 

@@ -1,19 +1,18 @@
 # Brazil – Brazília
 
-301 open jobs · 194 companies · Haszno Score 70/100 · 🆕 8 new in 24 h
+300 open jobs · 193 companies · Haszno Score 70/100 · 🆕 7 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (8)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (7)
 
-- [Default Job Template](https://haszno.com/hu/allasok/kulso/840492) – Chainlink Labs – Brazil · **77** · 🆕
+- [Default Job Template](https://haszno.com/hu/allasok/kulso/840492) – Chainlink Labs – Brazil · **70** · 🆕
 - [24Ours \| Consultor(a) de Viagens Pleno/Sênior \| Plantão Emergencial \| Remoto](https://haszno.com/hu/allasok/kulso/836259) – COPASTUR VIAGENS E TURISMO – Brazil · **70** · 🆕
 - [Senior Full Stack Software Engineer (Brazil)](https://haszno.com/hu/allasok/kulso/836338) – Parade – Brazil · **70** · 🆕
 - [Professor de espanhol - Online](https://haszno.com/hu/allasok/kulso/831747) – Grupo TD consulting – Brazil · **70** · 🆕
 - [Director of DFIR](https://haszno.com/hu/allasok/kulso/831834) – Latino Legends – Brazil · **73** · 🆕
 - [Security Engineer](https://haszno.com/hu/allasok/kulso/831852) – BEON.tech – Brazil · **70** · 🆕
 - [Promo Writer](https://haszno.com/hu/allasok/kulso/831878) – PocketFM – Brazil · **70** · 🆕
-- [Pessoa Analista de Atendimento a Titulares (LGPD)](https://haszno.com/hu/allasok/kulso/831918) – BigDataCorp – Brazil · **70** · 🆕
 
 ## \#VEMPRAIT4US (7)
 
@@ -196,7 +195,7 @@ Haszno Score: **70**/100
 
 Haszno Score: **70**/100
 
-- [Pessoa Analista de Atendimento a Titulares (LGPD)](https://haszno.com/hu/allasok/kulso/831918) – Brazil · **70** · 🆕
+- [Pessoa Analista de Atendimento a Titulares (LGPD)](https://haszno.com/hu/allasok/kulso/831918) – Brazil · **70**
 
 ## Binance (1)
 
@@ -257,9 +256,9 @@ Haszno Score: **63**/100
 
 ## Chainlink Labs (1)
 
-Haszno Score: **77**/100
+Haszno Score: **70**/100
 
-- [Default Job Template](https://haszno.com/hu/allasok/kulso/840492) – Brazil · **77** · 🆕
+- [Default Job Template](https://haszno.com/hu/allasok/kulso/840492) – Brazil · **70** · 🆕
 
 ## Cheesecake Labs (1)
 
@@ -468,12 +467,6 @@ Haszno Score: **77**/100
 - [Arquiteto Software - Especialista](https://haszno.com/hu/allasok/kulso/777950) – Brazil · **80**
 - [Pessoa Product Designer Pleno](https://haszno.com/hu/allasok/kulso/643396) – Brazil · **73**
 - [Desenvolvedor Fullstack - Júnior](https://haszno.com/hu/allasok/kulso/643368) – Brazil · **73**
-
-## Flex (1)
-
-Haszno Score: **67**/100
-
-- [Analista de Desenvolvimento de Software III](https://haszno.com/hu/allasok/kulso/634242) – Sorocaba, São Paulo, Brazil · **67**
 
 ## Founder Institute (2)
 

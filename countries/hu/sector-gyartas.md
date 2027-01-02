@@ -1,10 +1,10 @@
 # Manufacturing – Gyártás · Hungary – Magyarország
 
-314 open jobs · 183 companies · Haszno Score 77/100 · 🆕 24 new in 24 h
+317 open jobs · 184 companies · Haszno Score 77/100 · 🆕 23 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (24)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (23)
 
 - [Csomagoló](https://haszno.com/hu/allasok/kulso/841331) – Trenkwalder – Hungary · **69** · 🆕
 - [Termelési technikus (FAM)](https://haszno.com/hu/allasok/kulso/841244) – Contemporary Amperex Technology Hungary Kft. Cath – Debrecen · **88** · 🆕
@@ -29,7 +29,6 @@
 - [Csomagolási operátor - külső csomagolási projektek](https://haszno.com/hu/allasok/kulso/832526) – Deufol Hungary Kft. – Debrecen · **78** · 🆕
 - [QC labor támogató gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/841222) – Mind-Diák Iskolaszövetkezet – Hungary · **77** · 🆕
 - [Élelmiszeripari előkészítő munkatárs](https://haszno.com/hu/allasok/kulso/832643) – Profession Services – Hungary · **77** · 🆕
-- [Termelési ügyintéző](https://haszno.com/hu/allasok/kulso/832616) – Hm Arzenal Zrt. – Nyirtelek · **78** · 🆕
 
 ## ABACUS MEDICINE (1)
 
@@ -229,9 +228,9 @@ Haszno Score: **71**/100
 
 ## Ceva Santé Animale (2)
 
-Haszno Score: **74**/100
+Haszno Score: **72**/100
 
-- [Vakcinagyártó operátor](https://haszno.com/hu/allasok/kulso/635305) – Budapest · **73**
+- [Vakcinagyártó operátor](https://haszno.com/hu/allasok/kulso/635305) – Budapest · **68**
 - [Gyártási technikus (12 órás)](https://haszno.com/hu/allasok/kulso/635301) – Budapest · **75**
 
 ## Civis Mould Szerszamgyarto Kft. (2)
@@ -512,7 +511,7 @@ Haszno Score: **83**/100
 
 Haszno Score: **78**/100
 
-- [Termelési ügyintéző](https://haszno.com/hu/allasok/kulso/832616) – Nyirtelek · **78** · 🆕
+- [Termelési ügyintéző](https://haszno.com/hu/allasok/kulso/832616) – Nyirtelek · **78**
 
 ## Hovany Csoport (1)
 
@@ -919,11 +918,11 @@ Haszno Score: **73**/100
 
 ## Profession Services (4)
 
-Haszno Score: **75**/100
+Haszno Score: **74**/100
 
 - [Élelmiszeripari előkészítő munkatárs](https://haszno.com/hu/allasok/kulso/832643) – Hungary · **77** · 🆕
 - [Minőségbiztosítási mérnök](https://haszno.com/hu/allasok/kulso/832568) – Hungary · **77**
-- [Gépkezelő operátor - Vas megye, keleti régió](https://haszno.com/hu/allasok/kulso/703666) – Hungary · **72**
+- [Gépkezelő operátor - Vas megye, keleti régió](https://haszno.com/hu/allasok/kulso/703666) – Hungary · **70**
 - [Beszállítói minőségbiztosítási mérnök](https://haszno.com/hu/allasok/kulso/491046) – Hungary · **72**
 
 ## Prohuman Zrt. (4)
@@ -1101,7 +1100,7 @@ Haszno Score: **70**/100
 - [Összeszerelő](https://haszno.com/hu/allasok/kulso/781624) – Torokszentmiklos · **77**
 - [Operátor](https://haszno.com/hu/allasok/kulso/769808) – Morahalom · **72**
 - [Termékfejlesztő (sütőipar)](https://haszno.com/hu/allasok/kulso/769652) – Hungary · **64**
-- [Folyamatmérnök - Porfestő üzem](https://haszno.com/hu/allasok/kulso/703628) – Kaposvár · **72**
+- [Folyamatmérnök - Porfestő üzem](https://haszno.com/hu/allasok/kulso/703628) – Kaposvár · **70**
 - [CNC forgácsoló](https://haszno.com/hu/allasok/kulso/703572) – Jaszarokszallas · **70**
 - [Szenior GMP minőségbiztosító](https://haszno.com/hu/allasok/kulso/678569) – Hungary · **62**
 - [Termelés technikus](https://haszno.com/hu/allasok/kulso/660479) – Debrecen · **70**
@@ -1138,6 +1137,12 @@ Haszno Score: **75**/100
 Haszno Score: **66**/100
 
 - [Quality specialist](https://haszno.com/hu/allasok/kulso/248647) – Dunakeszi · **66**
+
+## Újbuda Prizma Közhasznú Nonprofit Kft. (1)
+
+Haszno Score: **81**/100
+
+- [Parkolási ellenőr (XI. ker.)](https://haszno.com/hu/allasok/kulso/846017) – Budapest · **81**
 
 ## Vajda Real Estate Kft. (1)
 
@@ -1206,10 +1211,12 @@ Haszno Score: **83**/100
 
 - [Termelési csapatvezető](https://haszno.com/hu/allasok/kulso/794472) – Celldomolk · **83**
 
-## WHC Diák Iskolaszövetkezet (4)
+## WHC Diák Iskolaszövetkezet (6)
 
-Haszno Score: **91**/100
+Haszno Score: **90**/100
 
+- [Minőségügyi gyakornok (WHC024119)](https://haszno.com/hu/allasok/kulso/845973) – Újhartyán · **90**
+- [Csomagoló diákmunka (WHC021887)](https://haszno.com/hu/allasok/kulso/845968) – Sárvár · **88**
 - [Repair termeléstámogató mérnök gyakornok (WHC023931)](https://haszno.com/hu/allasok/kulso/830998) – Veresegyház · **92**
 - [Webshop csomagoló diákmunka (WHC024073)](https://haszno.com/hu/allasok/kulso/821243) – Törökbálint · **90**
 - [Könnyű fizikai diákmunka (WHC023604)](https://haszno.com/hu/allasok/kulso/821242) – Szentgotthárd · **90**

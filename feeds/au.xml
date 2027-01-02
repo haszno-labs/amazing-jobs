@@ -5,7 +5,15 @@
   <link rel="self" href="https://raw.githubusercontent.com/haszno-labs/amazing-jobs/main/feeds/au.xml"/>
   <link href="https://github.com/haszno-labs/amazing-jobs"/>
   <author><name>Haszno</name><uri>https://haszno.com</uri></author>
-  <updated>2027-01-02T07:11:41.806Z</updated>
+  <updated>2027-01-02T11:11:23.303Z</updated>
+  <entry>
+    <title>Technical Product Manager - AI Neobank – Bjak</title>
+    <id>https://haszno.com/hu/allasok/kulso/845826</id>
+    <link href="https://haszno.com/hu/allasok/kulso/845826"/>
+    <published>2027-01-02T03:35:20.000Z</published>
+    <updated>2027-01-02T03:35:20.000Z</updated>
+    <summary>Australia · Haszno Score 80/100</summary>
+  </entry>
   <entry>
     <title>Technical Product Manager - AI Investing – Bjak</title>
     <id>https://haszno.com/hu/allasok/kulso/840476</id>
@@ -397,13 +405,5 @@
     <published>2026-12-27T03:41:54.000Z</published>
     <updated>2027-01-01T13:11:23.201Z</updated>
     <summary>remote · Haszno Score 73/100</summary>
-  </entry>
-  <entry>
-    <title>Clinical Research Associate – Precision Medicine Group</title>
-    <id>https://haszno.com/hu/allasok/kulso/737408</id>
-    <link href="https://haszno.com/hu/allasok/kulso/737408"/>
-    <published>2026-12-27T03:37:05.000Z</published>
-    <updated>2027-01-01T10:24:33.415Z</updated>
-    <summary>remote · Haszno Score 78/100</summary>
   </entry>
 </feed>

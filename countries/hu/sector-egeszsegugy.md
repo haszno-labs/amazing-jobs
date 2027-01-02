@@ -1,10 +1,10 @@
 # Healthcare – Egészségügy · Hungary – Magyarország
 
-174 open jobs · 99 companies · Haszno Score 76/100 · 🆕 9 new in 24 h
+175 open jobs · 100 companies · Haszno Score 76/100 · 🆕 6 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (9)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (6)
 
 - [Radiográfus](https://haszno.com/hu/allasok/kulso/841216) – Nagyatadi Kórház – Nagyatad · **81** · 🆕
 - [Bőrgyógyász szakorvos](https://haszno.com/hu/allasok/kulso/841217) – Ferencvarosi Egeszsegugyi Szolgalat – Budapest · **73** · 🆕
@@ -12,9 +12,6 @@
 - [Gyógyszertári szakasszisztens](https://haszno.com/hu/allasok/kulso/841221) – Szent Lorinc Patika Bt. – Budapest · **78** · 🆕
 - [Safety Evaluation and Risk Management Physician (LV)](https://haszno.com/hu/allasok/kulso/841223) – Tech People Hungary Kft. – Budapest · **85** · 🆕
 - [Diplomás ápoló](https://haszno.com/hu/allasok/kulso/841226) – Magyar Maltai Szeretetszolgalat Egyesulet Kmr – Budapest · **78** · 🆕
-- [Szakorvos](https://haszno.com/hu/allasok/kulso/841227) – Diaverum Hungary Kft. – Budapest · **86** · 🆕
-- [Nőgyógyász szakorvos (rendelésvezető)](https://haszno.com/hu/allasok/kulso/841228) – Ferencvarosi Egeszsegugyi Szolgalat – Budapest · **73** · 🆕
-- [QA gyakornok - Termékellenőrzés - diákmunka](https://haszno.com/hu/allasok/kulso/841229) – Mind-Diák Iskolaszövetkezet – Veresegyhaz · **85** · 🆕
 
 ## 200510503Z Thermo Fisher Scientific Pte. Ltd. (1)
 
@@ -119,6 +116,12 @@ Haszno Score: **80**/100
 - [Rehabilitációs orvosszakértő](https://haszno.com/hu/allasok/kulso/841218) – Budapest · **85** · 🆕
 - [Családvédelmi védőnő](https://haszno.com/hu/allasok/kulso/459062) – Budapest · **75**
 
+## Budapest Gyógyfürdői és Hévizei Zrt. (1)
+
+Haszno Score: **88**/100
+
+- [HIGIÉNIKUS](https://haszno.com/hu/allasok/kulso/846002) – Budapest · **88**
+
 ## Budapesti Módszertani Szociális Központ és Intézményei (1)
 
 Haszno Score: **75**/100
@@ -184,7 +187,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **84**/100
 
-- [Szakorvos](https://haszno.com/hu/allasok/kulso/841227) – Budapest · **86** · 🆕
+- [Szakorvos](https://haszno.com/hu/allasok/kulso/841227) – Budapest · **86**
 - [Dializáló nővér/ápoló (Budapest)](https://haszno.com/hu/allasok/kulso/813687) – Budapest · **82**
 
 ## Dombovari Szent Lukacs Kórház (1)
@@ -223,7 +226,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **73**/100
 
-- [Nőgyógyász szakorvos (rendelésvezető)](https://haszno.com/hu/allasok/kulso/841228) – Budapest · **73** · 🆕
+- [Nőgyógyász szakorvos (rendelésvezető)](https://haszno.com/hu/allasok/kulso/841228) – Budapest · **73**
 - [Bőrgyógyász szakorvos](https://haszno.com/hu/allasok/kulso/841217) – Budapest · **73** · 🆕
 
 ## Ferencvárosi Szociális és Gyermekjóléti Intézmények Igazgatósága (1)
@@ -391,7 +394,7 @@ Haszno Score: **80**/100
 
 Haszno Score: **78**/100
 
-- [QA gyakornok - Termékellenőrzés - diákmunka](https://haszno.com/hu/allasok/kulso/841229) – Veresegyhaz · **85** · 🆕
+- [QA gyakornok - Termékellenőrzés - diákmunka](https://haszno.com/hu/allasok/kulso/841229) – Veresegyhaz · **85**
 - [Medical Operations Trainee](https://haszno.com/hu/allasok/kulso/755395) – Budapest · **71**
 
 ## Molekularis Ujjlenyomat Kutato Központ Nonprofit Kft. (1)

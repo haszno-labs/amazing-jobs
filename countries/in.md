@@ -1,16 +1,19 @@
 # India
 
-342 open jobs · 231 companies · Haszno Score 72/100 · 🆕 25 new in 24 h
+344 open jobs · 233 companies · Haszno Score 72/100 · 🆕 26 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (25)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (26)
 
+- [Senior DevOps Engineer](https://haszno.com/hu/allasok/kulso/845802) – o9 Solutions, Inc. – India · **78** · 🆕
+- [Lead Software Developer](https://haszno.com/hu/allasok/kulso/845808) – Numerix – India · **70** · 🆕
+- [Sr Analyst - MS Remote Desktop Services (RDS),Remote Desktop Support (IN)](https://haszno.com/hu/allasok/kulso/845822) – HCLTech – India · **73** · 🆕
 - [Contract Analyst II](https://haszno.com/hu/allasok/kulso/840468) – Fortrea – India · **80** · 🆕
-- [Audit Professionals\: Paid Review of Financial Controls](https://haszno.com/hu/allasok/kulso/840472) – Terac – India · **77** · 🆕
+- [Audit Professionals\: Paid Review of Financial Controls](https://haszno.com/hu/allasok/kulso/840472) – Terac – India · **73** · 🆕
 - [Implementation Lead - Liquidity Management](https://haszno.com/hu/allasok/kulso/840473) – Unison Group – India · **70** · 🆕
-- [Sourcing Professionals\: Evaluate Category Management Scenarios](https://haszno.com/hu/allasok/kulso/840498) – Terac – India · **77** · 🆕
-- [Accounts Payable Professionals\: Review Realistic Invoice Scenarios](https://haszno.com/hu/allasok/kulso/840515) – Terac – India · **77** · 🆕
+- [Sourcing Professionals\: Evaluate Category Management Scenarios](https://haszno.com/hu/allasok/kulso/840498) – Terac – India · **73** · 🆕
+- [Accounts Payable Professionals\: Review Realistic Invoice Scenarios](https://haszno.com/hu/allasok/kulso/840515) – Terac – India · **73** · 🆕
 - [Technical Recruiter- India](https://haszno.com/hu/allasok/kulso/840615) – Sizanid HR Inc – India · **78** · 🆕
 - [Temporary Accounts Payable Executive](https://haszno.com/hu/allasok/kulso/836240) – adm Group – India · **75** · 🆕
 - [L1 Customer Support Specialist- Night shift (EMEA and US hours)](https://haszno.com/hu/allasok/kulso/836272) – Freightos – India · **75** · 🆕
@@ -29,8 +32,6 @@
 - [HR Systems Administrator](https://haszno.com/hu/allasok/kulso/831860) – Irth – India · **75** · 🆕
 - [Senior Medical Writer (Abstracts, Manuscripts)](https://haszno.com/hu/allasok/kulso/831904) – Syneos Health India Private Limited – India · **88** · 🆕
 - [Senior Full-Stack Engineer - 3-Months Contract](https://haszno.com/hu/allasok/kulso/831907) – COGNNA – India · **73** · 🆕
-- [Sales Operations Specialist](https://haszno.com/hu/allasok/kulso/831941) – HSP Group – India · **80** · 🆕
-- [Account Executive - Commercial Sales](https://haszno.com/hu/allasok/kulso/831942) – BrowserStack – India · **77** · 🆕
 
 ## A10 Networks (2)
 
@@ -161,10 +162,10 @@ Haszno Score: **68**/100
 
 ## BairesDev (2)
 
-Haszno Score: **80**/100
+Haszno Score: **78**/100
 
 - [AI Engineer (Python) - Remote Work](https://haszno.com/hu/allasok/kulso/784768) – Bhopal, Madhya Pradesh, India · remote · **80**
-- [AI Engineer (Python) - Remote Work](https://haszno.com/hu/allasok/kulso/764433) – Ludhiana, Punjab, India · remote · **80**
+- [AI Engineer (Python) - Remote Work](https://haszno.com/hu/allasok/kulso/764433) – Ludhiana, Punjab, India · remote · **75**
 
 ## Bayer (2)
 
@@ -204,7 +205,7 @@ Haszno Score: **75**/100
 
 Haszno Score: **74**/100
 
-- [Account Executive - Commercial Sales](https://haszno.com/hu/allasok/kulso/831942) – India · **77** · 🆕
+- [Account Executive - Commercial Sales](https://haszno.com/hu/allasok/kulso/831942) – India · **77**
 - [Manager- Demand Generation](https://haszno.com/hu/allasok/kulso/827306) – India · **77**
 - [Senior Account Executive - Inbound Sales](https://haszno.com/hu/allasok/kulso/812910) – India · **77**
 - [TA Consultant](https://haszno.com/hu/allasok/kulso/757692) – India · **72**
@@ -400,12 +401,6 @@ Haszno Score: **73**/100
 Haszno Score: **77**/100
 
 - [Manager - FDE (Forward Deployed Engineering)](https://haszno.com/hu/allasok/kulso/817630) – India · **77**
-
-## Datacolor (1)
-
-Haszno Score: **66**/100
-
-- [JDE Technical Developer](https://haszno.com/hu/allasok/kulso/619579) – Mumbai, Maharashtra, India · remote · **66**
 
 ## Datamark, Inc. (1)
 
@@ -669,6 +664,12 @@ Haszno Score: **77**/100
 
 - [Sr Network Architect](https://haszno.com/hu/allasok/kulso/831756) – India · **77** · 🆕
 
+## HCLTech (1)
+
+Haszno Score: **73**/100
+
+- [Sr Analyst - MS Remote Desktop Services (RDS),Remote Desktop Support (IN)](https://haszno.com/hu/allasok/kulso/845822) – India · **73** · 🆕
+
 ## HighLevel (4)
 
 Haszno Score: **72**/100
@@ -688,7 +689,7 @@ Haszno Score: **69**/100
 
 Haszno Score: **80**/100
 
-- [Sales Operations Specialist](https://haszno.com/hu/allasok/kulso/831941) – India · **80** · 🆕
+- [Sales Operations Specialist](https://haszno.com/hu/allasok/kulso/831941) – India · **80**
 
 ## Info Origin Inc. (1)
 
@@ -975,6 +976,18 @@ Haszno Score: **71**/100
 
 - [Senior Analyst, Platform Managed Services](https://haszno.com/hu/allasok/kulso/680054) – India · **71**
 
+## Numerix (1)
+
+Haszno Score: **70**/100
+
+- [Lead Software Developer](https://haszno.com/hu/allasok/kulso/845808) – India · **70** · 🆕
+
+## o9 Solutions, Inc. (1)
+
+Haszno Score: **78**/100
+
+- [Senior DevOps Engineer](https://haszno.com/hu/allasok/kulso/845802) – India · **78** · 🆕
+
 ## OBEROI LAW CHAMBERS (1)
 
 Haszno Score: **70**/100
@@ -1111,11 +1124,11 @@ Haszno Score: **71**/100
 
 - [GCP Cloud Administrator](https://haszno.com/hu/allasok/kulso/680033) – India · **71**
 
-## Redhat (1)
+## Red Hat (1)
 
-Haszno Score: **70**/100
+Haszno Score: **68**/100
 
-- [Associate Partner Acceleration Lead](https://haszno.com/hu/allasok/kulso/757691) – India · **70**
+- [Associate Partner Acceleration Lead](https://haszno.com/hu/allasok/kulso/757691) – India · **68**
 
 ## Rezifi (14)
 
@@ -1338,11 +1351,11 @@ Haszno Score: **75**/100
 
 ## Terac (3)
 
-Haszno Score: **77**/100
+Haszno Score: **73**/100
 
-- [Accounts Payable Professionals\: Review Realistic Invoice Scenarios](https://haszno.com/hu/allasok/kulso/840515) – India · **77** · 🆕
-- [Sourcing Professionals\: Evaluate Category Management Scenarios](https://haszno.com/hu/allasok/kulso/840498) – India · **77** · 🆕
-- [Audit Professionals\: Paid Review of Financial Controls](https://haszno.com/hu/allasok/kulso/840472) – India · **77** · 🆕
+- [Accounts Payable Professionals\: Review Realistic Invoice Scenarios](https://haszno.com/hu/allasok/kulso/840515) – India · **73** · 🆕
+- [Sourcing Professionals\: Evaluate Category Management Scenarios](https://haszno.com/hu/allasok/kulso/840498) – India · **73** · 🆕
+- [Audit Professionals\: Paid Review of Financial Controls](https://haszno.com/hu/allasok/kulso/840472) – India · **73** · 🆕
 
 ## Teradyne (1)
 
@@ -1422,9 +1435,9 @@ Haszno Score: **75**/100
 
 ## Vertex Inc. (1)
 
-Haszno Score: **78**/100
+Haszno Score: **80**/100
 
-- [Tax Processing Specialist](https://haszno.com/hu/allasok/kulso/767452) – India · **78**
+- [Tax Processing Specialist](https://haszno.com/hu/allasok/kulso/767452) – India · **80**
 
 ## Vertis Digital (1)
 

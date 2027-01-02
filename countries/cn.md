@@ -1,6 +1,6 @@
 # China – Kína
 
-107 open jobs · 55 companies · Haszno Score 72/100 · 🆕 4 new in 24 h
+106 open jobs · 55 companies · Haszno Score 72/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -161,12 +161,11 @@ Haszno Score: **76**/100
 
 - [Technical Consultant, Retail Planning](https://haszno.com/hu/allasok/kulso/680043) – China · **76**
 
-## ChinaNetCenter - The leading CDN &amp; IDC provider in China (2)
+## ChinaNetCenter - The leading CDN &amp; IDC provider in China (1)
 
-Haszno Score: **52**/100
+Haszno Score: **55**/100
 
 - [27届校招-大模型开发工程师](https://haszno.com/hu/allasok/kulso/660436) – Xiamen, Fujian, China · **55**
-- [27届校招-后端开发工程师（C/C++/GO）](https://haszno.com/hu/allasok/kulso/634241) – Xiamen, Fujian, China · **48**
 
 ## Coherent Corp. (1)
 
@@ -371,9 +370,9 @@ Haszno Score: **69**/100
 
 ## 立邦中国 (1)
 
-Haszno Score: **69**/100
+Haszno Score: **64**/100
 
-- [AI Agent开发工程师（26年应届生）](https://haszno.com/hu/allasok/kulso/775025) – Shanghai, China · **69**
+- [AI Agent开发工程师（26年应届生）](https://haszno.com/hu/allasok/kulso/775025) – Shanghai, China · **64**
 
 ## 纬创软件有限公司 (1)
 

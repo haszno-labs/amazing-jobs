@@ -1,11 +1,12 @@
 # Poland – Lengyelország
 
-671 open jobs · 104 companies · Haszno Score 74/100 · 🆕 26 new in 24 h
+674 open jobs · 105 companies · Haszno Score 74/100 · 🆕 26 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (26)
 
+- [Senior Site Contracts Specialist](https://haszno.com/hu/allasok/kulso/845770) – Syneos Health India Private Limited – Poland · **88** · 🆕
 - [Senior Program Manager](https://haszno.com/hu/allasok/kulso/840482) – HSP Group – Poland · **80** · 🆕
 - [Senior Engineering Manager](https://haszno.com/hu/allasok/kulso/841994) – Vonage – Poland · remote · **78** · 🆕
 - [Customer Experience Manager (English, Spanish and Portuguese)](https://haszno.com/hu/allasok/kulso/840494) – GetResponse – Poland · **70** · 🆕
@@ -31,7 +32,6 @@
 - [Lead Business Analyst – Freelance](https://haszno.com/hu/allasok/kulso/837597) – Lingaro – Poland · remote · **84** · 🆕
 - [AI Developer](https://haszno.com/hu/allasok/kulso/829800) – Atos – Wrocław, Dolnośląskie, Poland · **80** · 🆕
 - [Senior Sales Manager](https://haszno.com/hu/allasok/kulso/831865) – Ocado Group – Poland · **70** · 🆕
-- [Senior Technical Support Engineer - Cortex XDR](https://haszno.com/hu/allasok/kulso/831916) – Palo Alto Networks – Poland · **80** · 🆕
 
 ## 360dialog (3)
 
@@ -80,10 +80,12 @@ Haszno Score: **76**/100
 
 - [Sr. Clinical Research Associate (Poland)](https://haszno.com/hu/allasok/kulso/620901) – Poland · remote · **76**
 
-## Allegro (59)
+## Allegro (61)
 
 Haszno Score: **74**/100
 
+- [Senior Growth Specialist (Allegro Klik)](https://haszno.com/hu/allasok/kulso/844995) – Polonia · **78**
+- [Procurement Expert (Marketing&amp;PR)](https://haszno.com/hu/allasok/kulso/844992) – Polonia · **76**
 - [Senior Software Engineer (Java / Kotlin) - Product Page](https://haszno.com/hu/allasok/kulso/843880) – Polonia · **82** · 🆕
 - [Manager, Business Process Management](https://haszno.com/hu/allasok/kulso/843878) – Polonia · **76** · 🆕
 - [Senior Machine Learning Engineer - Data Platform](https://haszno.com/hu/allasok/kulso/820605) – Polonia · **82**
@@ -844,7 +846,7 @@ Haszno Score: **65**/100
 
 Haszno Score: **80**/100
 
-- [Senior Technical Support Engineer - Cortex XDR](https://haszno.com/hu/allasok/kulso/831916) – Poland · **80** · 🆕
+- [Senior Technical Support Engineer - Cortex XDR](https://haszno.com/hu/allasok/kulso/831916) – Poland · **80**
 
 ## Parexel (1)
 
@@ -1081,6 +1083,12 @@ Haszno Score: **79**/100
 Haszno Score: **75**/100
 
 - [Media Buyer / Creative Strategist](https://haszno.com/hu/allasok/kulso/798492) – Poland · **75**
+
+## Syneos Health India Private Limited (1)
+
+Haszno Score: **88**/100
+
+- [Senior Site Contracts Specialist](https://haszno.com/hu/allasok/kulso/845770) – Poland · **88** · 🆕
 
 ## tesa (1)
 

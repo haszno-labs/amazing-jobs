@@ -1,8 +1,12 @@
 # Other – Egyéb · Hungary – Magyarország
 
-200 open jobs · 114 companies · Haszno Score 75/100
+207 open jobs · 117 companies · Haszno Score 75/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Megtaláljuk a számodra megfelelő GYŐRI diákmunkát (WHC02275)](https://haszno.com/hu/allasok/kulso/845935) – WHC Diák Iskolaszövetkezet – Győr · **82** · 🆕
 
 ## ABACUS MEDICINE (1)
 
@@ -398,6 +402,12 @@ Haszno Score: **70**/100
 
 - [Human Rights Sustainability Specialist](https://haszno.com/hu/allasok/kulso/686432) – Budaörs · **70**
 
+## Káron Pakk Kft (1)
+
+Haszno Score: **83**/100
+
+- [Hídmérleg - kezelő](https://haszno.com/hu/allasok/kulso/845941) – Ráckeve · **83**
+
 ## Komfort Bazis Kft. (1)
 
 Haszno Score: **73**/100
@@ -535,6 +545,12 @@ Haszno Score: **70**/100
 Haszno Score: **76**/100
 
 - [Kockázatkezelő munkatárs – vállalati üzletág](https://haszno.com/hu/allasok/kulso/640302) – Budapest · **76**
+
+## Onederland Luckyone Mall (1)
+
+Haszno Score: **77**/100
+
+- [Cook](https://haszno.com/hu/allasok/kulso/845937) – Budapest · **77**
 
 ## Pannonjob Kft. (1)
 
@@ -711,10 +727,13 @@ Haszno Score: **71**/100
 
 - [Medior Order-to-Cash Specialist](https://haszno.com/hu/allasok/kulso/643069) – Budapest · **71**
 
-## Újbuda Prizma Közhasznú Nonprofit Kft. (2)
+## Újbuda Prizma Közhasznú Nonprofit Kft. (5)
 
 Haszno Score: **76**/100
 
+- [Programfejlesztő munkatárs (XI. ker.)](https://haszno.com/hu/allasok/kulso/846030) – Budapest · **78**
+- [Lakossági kérdezőbiztos munkatárs (Érd, Diósd, Törökbálint, Biatorbágy)](https://haszno.com/hu/allasok/kulso/846028) – Biatorbágy · **76**
+- [Lakossági kérdezőbiztos munkatárs (Budaörs)](https://haszno.com/hu/allasok/kulso/846026) – Budaörs · **74**
 - [Parkfenntartási-Közterületi szolgáltatási munkatárs – segédmunka (XI. ker.)](https://haszno.com/hu/allasok/kulso/806066) – Budapest · **75**
 - [Lakossági kérdezőbiztos munkatárs (X., XIV. &amp; XIX. ker.)](https://haszno.com/hu/allasok/kulso/796358) – Budapest · **76**
 
@@ -726,14 +745,21 @@ Haszno Score: **83**/100
 
 ## UNION Vienna Insurance Group Biztosító Zrt. (1)
 
-Haszno Score: **80**/100
+Haszno Score: **83**/100
 
-- [Nemzetközi gépjármű kárrendező (angol nyelvtudással)](https://haszno.com/hu/allasok/kulso/671788) – Budapest · **80**
+- [Nemzetközi gépjármű kárrendező (angol nyelvtudással)](https://haszno.com/hu/allasok/kulso/671788) – Budapest · **83**
 
-## WHC Diák Iskolaszövetkezet (8)
+## VINDORNYASZŐLŐS KÖZSÉG ÖNKORMÁNYZATA (1)
 
-Haszno Score: **86**/100
+Haszno Score: **73**/100
 
+- [falugondnok](https://haszno.com/hu/allasok/kulso/845940) – Vindornyaszőlős · **73**
+
+## WHC Diák Iskolaszövetkezet (9)
+
+Haszno Score: **85**/100
+
+- [Megtaláljuk a számodra megfelelő GYŐRI diákmunkát (WHC02275)](https://haszno.com/hu/allasok/kulso/845935) – Győr · **82** · 🆕
 - [Kasszás diákmunka- Komárom (WHC023462)](https://haszno.com/hu/allasok/kulso/821262) – Komárom · **85**
 - [Hétvégi diákmunka (WHC022101)](https://haszno.com/hu/allasok/kulso/821260) – Szombathely · **83**
 - [Állandó éjszakai diákmunka (WHC022320)](https://haszno.com/hu/allasok/kulso/821259) – Szombathely · **83**

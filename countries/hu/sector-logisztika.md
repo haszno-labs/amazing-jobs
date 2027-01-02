@@ -1,12 +1,13 @@
 # Logistics – Logisztika · Hungary – Magyarország
 
-371 open jobs · 237 companies · Haszno Score 78/100 · 🆕 20 new in 24 h
+377 open jobs · 237 companies · Haszno Score 78/100 · 🆕 20 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
 ## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (20)
 
 - [Autóbuszvezető](https://haszno.com/hu/allasok/kulso/841203) – Cser Roland Szallitasi Kereskedelmi és Szolgáltató Kft. – Hungary · **70** · 🆕
+- [Targoncavezető](https://haszno.com/hu/allasok/kulso/844969) – Humán Centrum Kft. – Miskolc · **82** · 🆕
 - [Vasúti járművezető (Skanzenvasút)](https://haszno.com/hu/allasok/kulso/832586) – Szabadteri Neprajzi Muzeum – Szentendre · **73** · 🆕
 - [Vevői diszponens supervisor](https://haszno.com/hu/allasok/kulso/832547) – Adecco Kft. – Turkeve · **85** · 🆕
 - [Szállítási koordinátor](https://haszno.com/hu/allasok/kulso/841206) – Havi Logistics Kft. – Hungary · **78** · 🆕
@@ -25,7 +26,6 @@
 - [Tengeri fuvarszervező](https://haszno.com/hu/allasok/kulso/841215) – Dsv Air Sea Hungary Kft. – Budapest · **78** · 🆕
 - [Raktáros – ADR gépjárművezető](https://haszno.com/hu/allasok/kulso/832562) – Beck And Partners Kft. – Oroszlány · **85** · 🆕
 - [Raktári anyagmozgató-targoncás](https://haszno.com/hu/allasok/kulso/832669) – Flextronics International Kft. – Zalaegerszeg · **85** · 🆕
-- [Logisztikai vezető](https://haszno.com/hu/allasok/kulso/832577) – Trenkwalder – Kallo · **77** · 🆕
 
 ## A.P. Moller - Maersk (2)
 
@@ -386,9 +386,9 @@ Haszno Score: **74**/100
 
 ## DS Smith (1)
 
-Haszno Score: **78**/100
+Haszno Score: **73**/100
 
-- [Üzemi targoncás](https://haszno.com/hu/allasok/kulso/708713) – Győr · **78**
+- [Üzemi targoncás](https://haszno.com/hu/allasok/kulso/708713) – Győr · **73**
 
 ## Ds Smith Packaging Hungary Kft. (1)
 
@@ -667,10 +667,11 @@ Haszno Score: **75**/100
 
 - [Plazmakezelő és raktári operátor](https://haszno.com/hu/allasok/kulso/507743) – Üllő · **75**
 
-## Humán Centrum Kft. (6)
+## Humán Centrum Kft. (7)
 
 Haszno Score: **78**/100
 
+- [Targoncavezető](https://haszno.com/hu/allasok/kulso/844969) – Miskolc · **82** · 🆕
 - [Raktári operátor](https://haszno.com/hu/allasok/kulso/560004) – Maklár · **75**
 - [Éjszakai targoncás anyagmozgató](https://haszno.com/hu/allasok/kulso/559988) – Ecser · **79**
 - [Targoncás anyagmozgató](https://haszno.com/hu/allasok/kulso/559981) – Ecser · **79**
@@ -1407,7 +1408,7 @@ Haszno Score: **83**/100
 
 Haszno Score: **72**/100
 
-- [Logisztikai vezető](https://haszno.com/hu/allasok/kulso/832577) – Kallo · **77** · 🆕
+- [Logisztikai vezető](https://haszno.com/hu/allasok/kulso/832577) – Kallo · **77**
 - [Vevői diszponens supervisor](https://haszno.com/hu/allasok/kulso/832548) – Turkeve · **77** · 🆕
 - [Materials Planner](https://haszno.com/hu/allasok/kulso/769723) – Hungary · **64**
 - [Raktári csoportvezető](https://haszno.com/hu/allasok/kulso/678677) – Kecskemét · **70**
@@ -1502,10 +1503,11 @@ Haszno Score: **69**/100
 
 - [Raktáros](https://haszno.com/hu/allasok/kulso/248690) – Celldomolk · **69**
 
-## WHC Diák Iskolaszövetkezet (10)
+## WHC Diák Iskolaszövetkezet (11)
 
 Haszno Score: **87**/100
 
+- [Árufeltöltő, kasszás (WHC023103)](https://haszno.com/hu/allasok/kulso/845961) – Tiszafüred · **90**
 - [Raktári kisegítő diákmunka (WHC024174)](https://haszno.com/hu/allasok/kulso/821254) – Zalaegerszeg · **90**
 - [Áruösszekészítő (WHC024053)](https://haszno.com/hu/allasok/kulso/821250) – Debrecen · **92**
 - [Árufeltöltő és áruösszekészítő diákmunka Tatán (WHC022570)](https://haszno.com/hu/allasok/kulso/821247) – Tata · **90**
@@ -1523,10 +1525,14 @@ Haszno Score: **77**/100
 
 - [Logistics Operations Manager](https://haszno.com/hu/allasok/kulso/625014) – Ecser · **77**
 
-## WHC PERSONAL KFT. (3)
+## WHC PERSONAL KFT. (7)
 
 Haszno Score: **89**/100
 
+- [Raktári munka heti fizetéssel (WHC014252)](https://haszno.com/hu/allasok/kulso/846005) – Veresegyház · **88**
+- [Anyagmozgató (WHC013844)](https://haszno.com/hu/allasok/kulso/845960) – Veszprém · **88**
+- [Csomagkezelő (WHC014170)](https://haszno.com/hu/allasok/kulso/845959) – Fót · **90**
+- [Raktáros (WHC01834)](https://haszno.com/hu/allasok/kulso/845949) – Törökbálint · **88**
 - [Raktári munkatárs (WHC014217)](https://haszno.com/hu/allasok/kulso/827486) – Budapest IX. kerület · **88**
 - [Raktáros (WHC01740)](https://haszno.com/hu/allasok/kulso/814966) – Veresegyház · **90**
 - [Anyagmozgató (WHC013857)](https://haszno.com/hu/allasok/kulso/814963) – Pécs · **88**

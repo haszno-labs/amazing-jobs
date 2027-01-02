@@ -143,11 +143,11 @@ Haszno Score: **84**/100
 
 ## Exotec (3)
 
-Haszno Score: **77**/100
+Haszno Score: **75**/100
 
-- [HR Operations Manager](https://haszno.com/hu/allasok/kulso/697291) – Netherlands · **77**
-- [Senior Account Manager - Warehouse Automation (Japanese Speaking) - BENELUX](https://haszno.com/hu/allasok/kulso/697290) – Netherlands · **77**
-- [Lead Account Manager - Warehouse Automation - BENELUX](https://haszno.com/hu/allasok/kulso/697289) – Netherlands · **77**
+- [HR Operations Manager](https://haszno.com/hu/allasok/kulso/697291) – Netherlands · **75**
+- [Senior Account Manager - Warehouse Automation (Japanese Speaking) - BENELUX](https://haszno.com/hu/allasok/kulso/697290) – Netherlands · **75**
+- [Lead Account Manager - Warehouse Automation - BENELUX](https://haszno.com/hu/allasok/kulso/697289) – Netherlands · **75**
 
 ## Fareon-Z Nederland B.V. (8)
 

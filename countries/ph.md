@@ -1,13 +1,14 @@
 # Philippines – Fülöp-szigetek
 
-204 open jobs · 107 companies · Haszno Score 74/100 · 🆕 10 new in 24 h
+205 open jobs · 107 companies · Haszno Score 74/100 · 🆕 11 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (10)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (11)
 
+- [Home Care Services Coordinator](https://haszno.com/hu/allasok/kulso/845752) – Winning Assistants – Philippines · **77** · 🆕
 - [Community Manager (Philippines)](https://haszno.com/hu/allasok/kulso/840508) – Selkirk Sport – Philippines · **70** · 🆕
-- [Chinese Mandarin Consecutive Interpreter](https://haszno.com/hu/allasok/kulso/840522) – Reviver Global – Philippines · **73** · 🆕
+- [Chinese Mandarin Consecutive Interpreter](https://haszno.com/hu/allasok/kulso/840522) – Reviver Global – Philippines · **75** · 🆕
 - [QA Tester (Testing)](https://haszno.com/hu/allasok/kulso/840612) – Volga Partners – Philippines · **77** · 🆕
 - [Medical Billing Specialist, Workers' Compensation and No-Fault (ModMed, Neurosur](https://haszno.com/hu/allasok/kulso/836236) – RCM Staff LLC – Philippines · **78** · 🆕
 - [Website Developer](https://haszno.com/hu/allasok/kulso/836241) – Mira Staffing – Philippines · **70** · 🆕
@@ -524,9 +525,9 @@ Haszno Score: **72**/100
 
 ## Reviver Global (1)
 
-Haszno Score: **73**/100
+Haszno Score: **75**/100
 
-- [Chinese Mandarin Consecutive Interpreter](https://haszno.com/hu/allasok/kulso/840522) – Philippines · **73** · 🆕
+- [Chinese Mandarin Consecutive Interpreter](https://haszno.com/hu/allasok/kulso/840522) – Philippines · **75** · 🆕
 
 ## Salesforce (1)
 
@@ -735,10 +736,11 @@ Haszno Score: **77**/100
 - [Talent Attraction Specialist - Phillipines](https://haszno.com/hu/allasok/kulso/747764) – Philippines · **78**
 - [Talent Attraction Specialist - APAC](https://haszno.com/hu/allasok/kulso/684499) – Philippines · **76**
 
-## Winning Assistants (3)
+## Winning Assistants (4)
 
-Haszno Score: **73**/100
+Haszno Score: **74**/100
 
+- [Home Care Services Coordinator](https://haszno.com/hu/allasok/kulso/845752) – Philippines · **77** · 🆕
 - [Home Health Scheduling Coordinator](https://haszno.com/hu/allasok/kulso/802653) – Philippines · **77**
 - [Healthcare Lead Conversion Specialist](https://haszno.com/hu/allasok/kulso/771626) – Philippines · **72**
 - [Dental Billing &amp; Patient Support Specialist](https://haszno.com/hu/allasok/kulso/657431) – Philippines · **70**

@@ -1,6 +1,6 @@
 # Education – Oktatás · Hungary – Magyarország
 
-77 open jobs · 55 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
+79 open jobs · 57 companies · Haszno Score 74/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -65,6 +65,12 @@ Haszno Score: **71**/100
 Haszno Score: **75**/100
 
 - [Learning Support Assistant](https://haszno.com/hu/allasok/kulso/515941) – Budapest · **75**
+
+## Budapest Gyógyfürdői és Hévizei Zrt. (1)
+
+Haszno Score: **86**/100
+
+- [ÚSZÓMESTER](https://haszno.com/hu/allasok/kulso/845990) – Budapest · **86**
 
 ## Budapesti Gepeszeti Szc Magyar Hajozasi Technikum (1)
 
@@ -353,6 +359,12 @@ Haszno Score: **63**/100
 Haszno Score: **74**/100
 
 - [SMB Onboarding Coach](https://haszno.com/hu/allasok/kulso/598214) – Hungary · **74**
+
+## Újbuda Prizma Közhasznú Nonprofit Kft. (1)
+
+Haszno Score: **75**/100
+
+- [Óvodapedagógus (XII. ker.)](https://haszno.com/hu/allasok/kulso/846014) – Budapest · **75**
 
 ## wppmedia (1)
 

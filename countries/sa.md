@@ -1,6 +1,6 @@
 # Saudi Arabia – Szaúd-Arábia
 
-12 open jobs · 10 companies · Haszno Score 72/100
+12 open jobs · 10 companies · Haszno Score 73/100
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -36,9 +36,9 @@ Haszno Score: **77**/100
 
 ## HCLTech (1)
 
-Haszno Score: **65**/100
+Haszno Score: **68**/100
 
-- [Remote Account Manager - IC (SA, 13521)](https://haszno.com/hu/allasok/kulso/763044) – Saudi Arabia · **65**
+- [Remote Account Manager - IC (SA, 13521)](https://haszno.com/hu/allasok/kulso/763044) – Saudi Arabia · **68**
 
 ## HTrust Human Resources Consultancy (1)
 

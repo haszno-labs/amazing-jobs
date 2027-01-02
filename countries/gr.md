@@ -1,8 +1,12 @@
 # Greece – Görögország
 
-28 open jobs · 18 companies · Haszno Score 72/100
+29 open jobs · 19 companies · Haszno Score 73/100 · 🆕 1 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
+
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
+
+- [Customer Engineer (Greek speaking)](https://haszno.com/hu/allasok/kulso/845799) – Open – Greece · **77** · 🆕
 
 ## Accenture Greece (1)
 
@@ -85,6 +89,12 @@ Haszno Score: **73**/100
 - [Lead .NET Software Engineer](https://haszno.com/hu/allasok/kulso/781554) – Patras, Western Greece, Greece · **78**
 - [Lead .NET Software Engineer](https://haszno.com/hu/allasok/kulso/672938) – Patras, Western Greece, Greece · **71**
 - [Lead .NET Software Engineer](https://haszno.com/hu/allasok/kulso/654675) – Thessaloniki, Central Macedonia, Greece · **71**
+
+## Open (1)
+
+Haszno Score: **77**/100
+
+- [Customer Engineer (Greek speaking)](https://haszno.com/hu/allasok/kulso/845799) – Greece · **77** · 🆕
 
 ## Pro4ia (1)
 

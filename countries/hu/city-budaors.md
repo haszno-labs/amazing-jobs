@@ -1,6 +1,6 @@
 # Budaörs · Hungary – Magyarország
 
-51 open jobs · 34 companies · Haszno Score 79/100 · 🆕 2 new in 24 h
+52 open jobs · 35 companies · Haszno Score 78/100 · 🆕 2 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
@@ -205,6 +205,12 @@ Haszno Score: **73**/100
 Haszno Score: **66**/100
 
 - [Accountant Assistant (m/f/x)](https://haszno.com/hu/allasok/kulso/685788) – Budaörs · **66**
+
+## Újbuda Prizma Közhasznú Nonprofit Kft. (1)
+
+Haszno Score: **74**/100
+
+- [Lakossági kérdezőbiztos munkatárs (Budaörs)](https://haszno.com/hu/allasok/kulso/846026) – Budaörs · **74**
 
 ## Veolia (5)
 

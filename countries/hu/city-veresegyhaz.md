@@ -1,13 +1,12 @@
 # Veresegyház · Hungary – Magyarország
 
-24 open jobs · 12 companies · Haszno Score 80/100 · 🆕 2 new in 24 h
+25 open jobs · 12 companies · Haszno Score 81/100 · 🆕 1 new in 24 h
 
 [All countries](../../README.md) · [Összes ország](../../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (2)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (1)
 
 - [Összeszerelő – csőszerkezeti elemek gyártása](https://haszno.com/hu/allasok/kulso/832588) – Apexhouse Kft. – Veresegyhaz · **78** · 🆕
-- [QA gyakornok - Termékellenőrzés - diákmunka](https://haszno.com/hu/allasok/kulso/841229) – Mind-Diák Iskolaszövetkezet – Veresegyhaz · **85** · 🆕
 
 ## Apexhouse Kft. (1)
 
@@ -52,7 +51,7 @@ Haszno Score: **84**/100
 
 Haszno Score: **80**/100
 
-- [QA gyakornok - Termékellenőrzés - diákmunka](https://haszno.com/hu/allasok/kulso/841229) – Veresegyhaz · **85** · 🆕
+- [QA gyakornok - Termékellenőrzés - diákmunka](https://haszno.com/hu/allasok/kulso/841229) – Veresegyhaz · **85**
 - [Környezetvédelmi gyakornok - diákmunka](https://haszno.com/hu/allasok/kulso/823266) – Veresegyhaz · **85**
 - [Termeléstámogató mérnök gyakornok – Veresegyház](https://haszno.com/hu/allasok/kulso/709962) – Veresegyház · **86**
 - [Shroud termeléstámogató mérnök gyakornok (Veresegyház)](https://haszno.com/hu/allasok/kulso/707623) – Veresegyház · **86**
@@ -87,8 +86,9 @@ Haszno Score: **88**/100
 
 - [Team Assistant](https://haszno.com/hu/allasok/kulso/814934) – Veresegyház · **88**
 
-## WHC PERSONAL KFT. (1)
+## WHC PERSONAL KFT. (2)
 
-Haszno Score: **90**/100
+Haszno Score: **89**/100
 
+- [Raktári munka heti fizetéssel (WHC014252)](https://haszno.com/hu/allasok/kulso/846005) – Veresegyház · **88**
 - [Raktáros (WHC01740)](https://haszno.com/hu/allasok/kulso/814966) – Veresegyház · **90**

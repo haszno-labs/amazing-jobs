@@ -1,11 +1,12 @@
 # Colombia – Kolumbia
 
-98 open jobs · 52 companies · Haszno Score 71/100 · 🆕 3 new in 24 h
+99 open jobs · 53 companies · Haszno Score 71/100 · 🆕 4 new in 24 h
 
 [All countries](../README.md) · [Összes ország](../README.hu.md) · [Search on Haszno](https://haszno.com/hu/allasok)
 
-## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (3)
+## 🆕 New in the last 24 hours · Új az elmúlt 24 órában (4)
 
+- [Digital Operations Manager](https://haszno.com/hu/allasok/kulso/845740) – Christie – Colombia · **73** · 🆕
 - [CONSULTOR SSFF](https://haszno.com/hu/allasok/kulso/840499) – PERCEPTIO S.A.S – Colombia · **81** · 🆕
 - [CONSULTOR SAP TÉCNICO S/4HANA](https://haszno.com/hu/allasok/kulso/840518) – PERCEPTIO S.A.S – Colombia · **81** · 🆕
 - [CPG Paid Advertising Strategist, Client Experience](https://haszno.com/hu/allasok/kulso/840633) – Power Digital Marketing – Colombia · **75** · 🆕
@@ -47,6 +48,12 @@ Haszno Score: **65**/100
 Haszno Score: **77**/100
 
 - [Country Manager, North LATAM, Central America, Caribbean](https://haszno.com/hu/allasok/kulso/822697) – Colombia · **77**
+
+## Christie (1)
+
+Haszno Score: **73**/100
+
+- [Digital Operations Manager](https://haszno.com/hu/allasok/kulso/845740) – Colombia · **73** · 🆕
 
 ## Codekeeper (1)
 
